@@ -1,0 +1,22 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "mub6_continuous_manifold_residue",
+  "description": "Values mub6_continuous_manifold_residue.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "extension_psi_base_term": {
+      "value": "37249/90000",
+      "type": "rational",
+      "kind": "assumed_constant",
+      "reason": "Base term (81/100 - 1/6)^2 added to the triad defect in extension_psi_lower; it is not computed from the candidate basis box and does not depend on the parameter box, so every psi gap is positive. Feeds min_extension_psi_gap and complete in mub_continuous_manifold_residue_cover.json.",
+      "used_at": "src/native/mub6_continuous_manifold_residue.rs"
+    },
+    "sample_box_verified_positive": {
+      "value": true,
+      "type": "bool",
+      "kind": "fixed_verdict",
+      "reason": "verified_positive on each sample box is written as true, not read from a separate check. Feeds certified_sample_boxes[].verified_positive in mub_continuous_manifold_residue_cover.json.",
+      "used_at": "src/native/mub6_continuous_manifold_residue.rs"
+    }
+  }
+}

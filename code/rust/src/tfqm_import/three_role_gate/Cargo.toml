@@ -1,0 +1,16 @@
+[package]
+name = "tfqm_three_role_gate"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[lib]
+name = "tfqm_three_role_gate"
+path = "lib.rs"
+
+[dependencies]
+serde_json = "1.0"
+
+# Contract governance hook (build.rs); see governance/README.md.
+[build-dependencies]
+governance = { path = "../governance" }

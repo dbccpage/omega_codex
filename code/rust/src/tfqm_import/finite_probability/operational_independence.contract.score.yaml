@@ -1,0 +1,302 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/finite_probability/operational_independence.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "authority_effect": "None",
+    "boundaries": [
+      "no derivation of real vector carriers or symmetry restrictions from primitive difference",
+      "no purification or local complex quantum assumption",
+      "no canonical DAG promotion or universal quantum reconstruction"
+    ],
+    "evidence": [
+      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/README.md",
+      "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/verified/receipt.json"
+    ],
+    "owned_invariants": [
+      "exact rational controls for the declared finite involutive operational model",
+      "strict primitive types, complete fixture coverage and duplicate-field rejection",
+      "separate finite fixtures from unrestricted finite-system Lean proofs"
+    ],
+    "schema_id": "finite-qm.code-companion.v1",
+    "source_sha256": "f8d2544b27318c180040d2579d5d8a86db62901ba7ec4ca74fc66a4bf7ad9ec4",
+    "subject": "code/rust/src/finite_probability/operational_independence.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 898,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_independence.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/finite_probability/operational_independence.rs\nsource_sha256: a164380e84203a02aeea67640b78ec6a0383b9aa7e421b7042454d90711504ee\nauthority_effect: None\nowned_invariants:\n- exact rational controls for the declared finite involutive operational model\n- strict primitive types, complete fixture coverage and duplicate-field rejection\n- separate finite fixtures from unrestricted finite-system Lean proofs\nboundaries:\n- no derivation of real vector carriers or symmetry restrictions from primitive difference\n- no purification or local complex quantum assumption\n- no canonical DAG promotion or universal quantum reconstruction\nevidence:\n- dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/README.md\n- dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/verified/receipt.json\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "no derivation of real vector carriers or symmetry restrictions from primitive difference",
+          "no purification or local complex quantum assumption",
+          "no canonical DAG promotion or universal quantum reconstruction"
+        ],
+        "evidence": [
+          "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/README.md",
+          "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/verified/receipt.json"
+        ],
+        "owned_invariants": [
+          "exact rational controls for the declared finite involutive operational model",
+          "strict primitive types, complete fixture coverage and duplicate-field rejection",
+          "separate finite fixtures from unrestricted finite-system Lean proofs"
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "a164380e84203a02aeea67640b78ec6a0383b9aa7e421b7042454d90711504ee",
+        "subject": "code/rust/src/finite_probability/operational_independence.rs"
+      },
+      "sha256": "6c8ef8a53db5cd54e9bc6b5e5c1775c6b9da15fe86cfe607a62181ebd54ce834"
+    },
+    {
+      "bytes": 999,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_independence.contract.score.yaml#code-quality-schema-repair-2026-10-26-path-rebind-2026-11-06"
+      ],
+      "raw_utf8": "{\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"no derivation of real vector carriers or symmetry restrictions from primitive difference\",\n    \"no purification or local complex quantum assumption\",\n    \"no canonical DAG promotion or universal quantum reconstruction\"\n  ],\n  \"evidence\": [\n    \"dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/README.md\",\n    \"dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/verified/receipt.json\"\n  ],\n  \"owned_invariants\": [\n    \"exact rational controls for the declared finite involutive operational model\",\n    \"strict primitive types, complete fixture coverage and duplicate-field rejection\",\n    \"separate finite fixtures from unrestricted finite-system Lean proofs\"\n  ],\n  \"schema_id\": \"finite-qm.code-companion.v1\",\n  \"source_sha256\": \"07f0e55600dc7c5cd28094e8736096130df6f24760327fff752978e01edab893\",\n  \"subject\": \"code/rust/src/finite_probability/operational_independence.rs\"\n}\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "no derivation of real vector carriers or symmetry restrictions from primitive difference",
+          "no purification or local complex quantum assumption",
+          "no canonical DAG promotion or universal quantum reconstruction"
+        ],
+        "evidence": [
+          "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/README.md",
+          "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/verified/receipt.json"
+        ],
+        "owned_invariants": [
+          "exact rational controls for the declared finite involutive operational model",
+          "strict primitive types, complete fixture coverage and duplicate-field rejection",
+          "separate finite fixtures from unrestricted finite-system Lean proofs"
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "07f0e55600dc7c5cd28094e8736096130df6f24760327fff752978e01edab893",
+        "subject": "code/rust/src/finite_probability/operational_independence.rs"
+      },
+      "sha256": "b30092f64a6790e5b47297eb1461e80838a7d07a9c1f849f8dcc23b317e78efd"
+    },
+    {
+      "bytes": 999,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_independence.contract.score.yaml#code-quality-schema-repair-2026-10-26-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"no derivation of real vector carriers or symmetry restrictions from primitive difference\",\n    \"no purification or local complex quantum assumption\",\n    \"no canonical DAG promotion or universal quantum reconstruction\"\n  ],\n  \"evidence\": [\n    \"dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/README.md\",\n    \"dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/verified/receipt.json\"\n  ],\n  \"owned_invariants\": [\n    \"exact rational controls for the declared finite involutive operational model\",\n    \"strict primitive types, complete fixture coverage and duplicate-field rejection\",\n    \"separate finite fixtures from unrestricted finite-system Lean proofs\"\n  ],\n  \"schema_id\": \"finite-qm.code-companion.v1\",\n  \"source_sha256\": \"f8d2544b27318c180040d2579d5d8a86db62901ba7ec4ca74fc66a4bf7ad9ec4\",\n  \"subject\": \"code/rust/src/finite_probability/operational_independence.rs\"\n}\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "no derivation of real vector carriers or symmetry restrictions from primitive difference",
+          "no purification or local complex quantum assumption",
+          "no canonical DAG promotion or universal quantum reconstruction"
+        ],
+        "evidence": [
+          "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/README.md",
+          "dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T202420Z_operational_independence/verified/receipt.json"
+        ],
+        "owned_invariants": [
+          "exact rational controls for the declared finite involutive operational model",
+          "strict primitive types, complete fixture coverage and duplicate-field rejection",
+          "separate finite fixtures from unrestricted finite-system Lean proofs"
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "f8d2544b27318c180040d2579d5d8a86db62901ba7ec4ca74fc66a4bf7ad9ec4",
+        "subject": "code/rust/src/finite_probability/operational_independence.rs"
+      },
+      "sha256": "4676721623348793fa76ddf4d2f7b43b1d80cd93bc65de939780e94d242c87ea"
+    }
+  ],
+  "current_contract": "4676721623348793fa76ddf4d2f7b43b1d80cd93bc65de939780e94d242c87ea",
+  "current_scoring": "1ad3911e839f310c9fb9b7df7a9c2a3de03661265e4cfbee1284419da9da0f5f",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/finite_probability/operational_independence.contract.yaml": "6c8ef8a53db5cd54e9bc6b5e5c1775c6b9da15fe86cfe607a62181ebd54ce834",
+    "code/rust/src/finite_probability/operational_independence.score.yaml": "9484628e15cdc1a9afcc6b09506a99e7a4d4e0932e28f62adc67aa995b6ebf0f"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 359,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_independence.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-assessment.v1\nsubject: code/rust/src/finite_probability/operational_independence.rs\nauthority_effect: None\nassessment: Acceptance is bound to the operational-independence verified receipt and\n  complete source-pin audit.\nclaims:\n- finite numerical controls do not replace the Lean independence theorem or promote\n  the canonical DAG\n",
+      "record": {
+        "assessment": "Acceptance is bound to the operational-independence verified receipt and complete source-pin audit.",
+        "authority_effect": "None",
+        "claims": [
+          "finite numerical controls do not replace the Lean independence theorem or promote the canonical DAG"
+        ],
+        "schema_id": "finite-qm.code-assessment.v1",
+        "subject": "code/rust/src/finite_probability/operational_independence.rs"
+      },
+      "sha256": "9484628e15cdc1a9afcc6b09506a99e7a4d4e0932e28f62adc67aa995b6ebf0f"
+    },
+    {
+      "bytes": 1776,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_independence.contract.score.yaml#unassessed-schema-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/operational_independence.rs\",\n    \"sha256\": \"a164380e84203a02aeea67640b78ec6a0383b9aa7e421b7042454d90711504ee\"\n  },\n  \"assessment_id\": \"code-quality-schema-repair-2026-10-26\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-26T04:00:27.857002+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/operational_independence.rs\",\n      \"sha256\": \"a164380e84203a02aeea67640b78ec6a0383b9aa7e421b7042454d90711504ee\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.\",\n  \"previous_assessment_sha256\": \"9484628e15cdc1a9afcc6b09506a99e7a4d4e0932e28f62adc67aa995b6ebf0f\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/operational_independence.rs",
+          "sha256": "a164380e84203a02aeea67640b78ec6a0383b9aa7e421b7042454d90711504ee"
+        },
+        "assessment_id": "code-quality-schema-repair-2026-10-26",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-26T04:00:27.857002+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/operational_independence.rs",
+            "sha256": "a164380e84203a02aeea67640b78ec6a0383b9aa7e421b7042454d90711504ee"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.",
+        "previous_assessment_sha256": "9484628e15cdc1a9afcc6b09506a99e7a4d4e0932e28f62adc67aa995b6ebf0f",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e5bbeb7fb50db783986cfaf0f439d26df4dc2888ab85e537a5a9b419119edd80"
+    },
+    {
+      "bytes": 2000,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_independence.contract.score.yaml#code-quality-schema-repair-2026-10-26-path-rebind-2026-11-06"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/operational_independence.rs\",\n    \"sha256\": \"07f0e55600dc7c5cd28094e8736096130df6f24760327fff752978e01edab893\"\n  },\n  \"assessment_id\": \"code-quality-schema-repair-2026-10-26-path-rebind-2026-11-06\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-26T04:00:27.857002+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/operational_independence.rs\",\n      \"sha256\": \"07f0e55600dc7c5cd28094e8736096130df6f24760327fff752978e01edab893\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.\",\n  \"previous_assessment_sha256\": \"9484628e15cdc1a9afcc6b09506a99e7a4d4e0932e28f62adc67aa995b6ebf0f\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebind_note\": \"Path-only edit authorized by the maintainer on 2026-11-06 (DAG folder redesign): file paths moved from dag/ to evidence/ and checks/; logic unchanged; score carried over unchanged.\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/operational_independence.rs",
+          "sha256": "07f0e55600dc7c5cd28094e8736096130df6f24760327fff752978e01edab893"
+        },
+        "assessment_id": "code-quality-schema-repair-2026-10-26-path-rebind-2026-11-06",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-26T04:00:27.857002+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/operational_independence.rs",
+            "sha256": "07f0e55600dc7c5cd28094e8736096130df6f24760327fff752978e01edab893"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.",
+        "previous_assessment_sha256": "9484628e15cdc1a9afcc6b09506a99e7a4d4e0932e28f62adc67aa995b6ebf0f",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebind_note": "Path-only edit authorized by the maintainer on 2026-11-06 (DAG folder redesign): file paths moved from dag/ to evidence/ and checks/; logic unchanged; score carried over unchanged.",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "fa8f53ae2af54e8e8ced460344db9176d5e216d8702359cceffdb7d4f29af45b"
+    },
+    {
+      "bytes": 1940,
+      "original_paths": [
+        "code/rust/src/finite_probability/operational_independence.contract.score.yaml#code-quality-schema-repair-2026-10-26-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/operational_independence.rs\",\n    \"sha256\": \"f8d2544b27318c180040d2579d5d8a86db62901ba7ec4ca74fc66a4bf7ad9ec4\"\n  },\n  \"assessment_id\": \"code-quality-schema-repair-2026-10-26-path-rebind-2026-11-16b\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-26T04:00:27.857002+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/operational_independence.rs\",\n      \"sha256\": \"f8d2544b27318c180040d2579d5d8a86db62901ba7ec4ca74fc66a4bf7ad9ec4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.\",\n  \"previous_assessment_sha256\": \"fa8f53ae2af54e8e8ced460344db9176d5e216d8702359cceffdb7d4f29af45b\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebind_note\": \"Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/operational_independence.rs",
+          "sha256": "f8d2544b27318c180040d2579d5d8a86db62901ba7ec4ca74fc66a4bf7ad9ec4"
+        },
+        "assessment_id": "code-quality-schema-repair-2026-10-26-path-rebind-2026-11-16b",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-26T04:00:27.857002+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/operational_independence.rs",
+            "sha256": "f8d2544b27318c180040d2579d5d8a86db62901ba7ec4ca74fc66a4bf7ad9ec4"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.",
+        "previous_assessment_sha256": "fa8f53ae2af54e8e8ced460344db9176d5e216d8702359cceffdb7d4f29af45b",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebind_note": "Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "1ad3911e839f310c9fb9b7df7a9c2a3de03661265e4cfbee1284419da9da0f5f"
+    }
+  ]
+}

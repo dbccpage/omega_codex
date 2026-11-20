@@ -1,0 +1,22 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "d6_exact_path_b_gate_candidates",
+  "description": "Values d6_exact_path_b_gate_candidates.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "omega_mass_disposition_without_survivor": {
+      "value": "A_signal_B_wall_expected_for_scalar_no_go",
+      "type": "string",
+      "kind": "fixed_verdict",
+      "reason": "Disposition for omega_mass whenever Gate A and Gate B do not both pass. It is written without reading which gate passed. Feeds mub6_path_b_gate_candidates_20260725.json.",
+      "used_at": "src/native/d6_exact_path_b_gate_candidates.rs"
+    },
+    "wall_functional_f_disposition_without_survivor": {
+      "value": "A_signal_B_wall_expected_for_scalar_no_go",
+      "type": "string",
+      "kind": "fixed_verdict",
+      "reason": "Disposition for wall_functional_f whenever Gate A and Gate B do not both pass. It is written without reading which gate passed. Feeds mub6_path_b_gate_candidates_20260725.json.",
+      "used_at": "src/native/d6_exact_path_b_gate_candidates.rs"
+    }
+  }
+}

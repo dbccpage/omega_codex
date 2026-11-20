@@ -1,0 +1,16 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "constants"
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+edition = "2021"
+
+# Upstream unit tests and examples are not built here; code/rust only links the library.
+[lib]
+test = false
+doctest = false
+
+[dependencies]
+

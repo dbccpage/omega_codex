@@ -1,0 +1,27 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_fusion_categories"
+version = "0.1.0"
+edition = "2021"
+description = "Exact fusion rings, multiplicity-free fusion, braided and modular data (F- and R-symbols, pentagon, hexagon, Verlinde) over exact number fields (AuthorityEffect None)"
+license = "PolyForm-Noncommercial-1.0.0"
+
+# Upstream unit tests and examples are not built here; code/rust only links the library.
+[lib]
+test = false
+doctest = false
+
+[dependencies]
+# The exact scalar tower (`Field`, `ExactRing`) and the dense matrix storage.
+linear_algebra = { path = "../linear_algebra" }
+# Exact number fields (`Q`, `Q(i)`, `Q(zeta_n)`, ...) the symbols take values in.
+engine_number_theory = { path = "../engine_number_theory" }
+# Tier 0: the exact rational `Interval` used for Frobenius-Perron enclosures.
+num-bigint = "0.4"
+num-integer = "0.1"
+num-rational = "0.4"
+num-traits = "0.2"
+thiserror = "2"
+

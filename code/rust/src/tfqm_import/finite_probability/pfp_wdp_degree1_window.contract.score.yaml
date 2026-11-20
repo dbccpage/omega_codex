@@ -1,0 +1,190 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
+  "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
+  "contract": {
+    "authority_effect": "None",
+    "boundaries": [
+      "No full refined-carrier operad or blanket original-target closure.",
+      "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+    ],
+    "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:6767662bc401337d906e",
+    "evidence": [
+      "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+    ],
+    "owned_invariants": [
+      "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+      "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+    ],
+    "schema_id": "finite-qm.code-companion.v1",
+    "source_sha256": "775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917",
+    "subject": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
+    "symbols": [
+      "Window",
+      "parse_window",
+      "d0_rows",
+      "rank",
+      "phi1_x",
+      "phi1",
+      "dual_y",
+      "witness",
+      "gamma2",
+      "cochain_defect",
+      "diag_class",
+      "line",
+      "replay"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 957,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/finite_probability/pfp_wdp_degree1_window.rs\nsource_sha256: 775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:6767662bc401337d906e\nsymbols:\n- Window\n- parse_window\n- d0_rows\n- rank\n- phi1_x\n- phi1\n- dual_y\n- witness\n- gamma2\n- cochain_defect\n- diag_class\n- line\n- replay\nowned_invariants:\n- Only the literal definitions and declared bounded replay contract of this source are claimed.\n- Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit\n  a mathematical or physical target.\nboundaries:\n- No full refined-carrier operad or blanket original-target closure.\n- No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\nevidence:\n- dag/results/batches/20261021T175809Z_prompts_165_177/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:20261021T175809Z_prompts_165_177:6767662bc401337d906e",
+        "evidence": [
+          "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917",
+        "subject": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
+        "symbols": [
+          "Window",
+          "parse_window",
+          "d0_rows",
+          "rank",
+          "phi1_x",
+          "phi1",
+          "dual_y",
+          "witness",
+          "gamma2",
+          "cochain_defect",
+          "diag_class",
+          "line",
+          "replay"
+        ]
+      },
+      "sha256": "fa2c4f522e625c0b5646b69f863155da6ea2acbc711926382d1d97501df06d26"
+    }
+  ],
+  "current_contract": "fa2c4f522e625c0b5646b69f863155da6ea2acbc711926382d1d97501df06d26",
+  "current_scoring": "58048cb09b549ff9e1ccec08268860119696d6582a38079b2b382c04d67cd53b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs.contract.yaml": "fa2c4f522e625c0b5646b69f863155da6ea2acbc711926382d1d97501df06d26",
+    "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs.score.yaml": "4f1860d3f83ab8366168b84746674885329a743bc57d3c978fed777fbf641494"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 958,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/finite_probability/pfp_wdp_degree1_window.rs\nsource_sha256: 775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: L1\nengineering_grade: null\ncomposite_score: null\nassessment_status: incomplete_no_completed_score_token\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A complete five-gate engineering-grade assessment was not performed. Native/kernel/custody\n  receipts support their stated bounded scopes and do not justify an invented grade.\nevidence:\n- dag/results/batches/20261021T175809Z_prompts_165_177/README.md\n",
+      "record": {
+        "assessment_status": "incomplete_no_completed_score_token",
+        "authority_effect": "None",
+        "capability_level": "L1",
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/batches/20261021T175809Z_prompts_165_177/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A complete five-gate engineering-grade assessment was not performed. Native/kernel/custody receipts support their stated bounded scopes and do not justify an invented grade.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917",
+        "subject": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs"
+      },
+      "sha256": "4f1860d3f83ab8366168b84746674885329a743bc57d3c978fed777fbf641494"
+    },
+    {
+      "bytes": 1772,
+      "original_paths": [
+        "code/rust/src/finite_probability/pfp_wdp_degree1_window.contract.score.yaml#unassessed-schema-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/pfp_wdp_degree1_window.rs\",\n    \"sha256\": \"775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917\"\n  },\n  \"assessment_id\": \"code-quality-schema-repair-2026-10-26\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-26T04:00:27.894853+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/pfp_wdp_degree1_window.rs\",\n      \"sha256\": \"775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.\",\n  \"previous_assessment_sha256\": \"4f1860d3f83ab8366168b84746674885329a743bc57d3c978fed777fbf641494\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
+          "sha256": "775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917"
+        },
+        "assessment_id": "code-quality-schema-repair-2026-10-26",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-26T04:00:27.894853+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
+            "sha256": "775f76e7da37ccbcf9a7a88c2a51777ab7e6fe0ff7c5e50be1003807db27d917"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.",
+        "previous_assessment_sha256": "4f1860d3f83ab8366168b84746674885329a743bc57d3c978fed777fbf641494",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "58048cb09b549ff9e1ccec08268860119696d6582a38079b2b382c04d67cd53b"
+    }
+  ]
+}

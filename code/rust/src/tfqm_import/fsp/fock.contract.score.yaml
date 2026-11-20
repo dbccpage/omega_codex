@@ -1,0 +1,1297 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/fsp/fock.rs",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/fsp/fock.rs",
+      "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/fsp/fock.rs",
+        "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d",
+    "subject": "code/rust/src/fsp/fock.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 11351,
+      "original_paths": [
+        "code/rust/src/fsp/fock.contract.yaml",
+        "code/rust/src/fsp/fock.rs.contract.yaml"
+      ],
+      "raw_utf8": "# =============================================================================\n# OMEGA ENGINE / TFQM CANONICAL FILE CONTRACT (SCORING.md v2.0.0)\n# AuthorityEffect: None\n# =============================================================================\nschema_version: \"omega.contract.v2\"\ncontract_id: \"urn:tfqm:contract:rust:fsp:fock:v2.0.0\"\ntitle: \"Fock-Space CAR Algebra, Discrete Fermionic Hamiltonian & Trotter Path Sums\"\nkind: \"math_contract\"\nlayer: \"10_math_crates\"\nrole: \"MathematicalKernel\"\nstatus: \"active_with_recorded_obligations\"\nAuthorityEffect: \"None\"\nartifact:\n  path: \"code/rust/src/fsp/fock.rs\"\n  language: \"Rust\"\n  sha256: \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\"\ntarget: \"L4A\"\nprofile: \"Exact\"\npurpose: \"Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\\\langle s \\\\rangle$, and cyclic Euler paths.\"\nsubject_role: \"Bounded-domain Fock-space CAR algebra, Jordan-Wigner hop signs, discrete Hubbard Hamiltonian matrix construction over $\\\\mathbb{Q}$, Euler transfer matrices, Trotter path-sum partition functions, and cross-language JSON scaling benchmarks.\"\ndescriptor:\n  authority_effect: \"None\"\n  evidence_ceiling: \"ExactWitness\"\n  runtime_enforcement: true\n  clean_architecture_layer: \"domain\"\n  dependencies:\n    contracts: []\n    lean4_theorems:\n      - \"lean4/FermionSignCore.lean\"\n      - \"lean4/FrustratedSpectrumObstruction.lean\"\n  refusals:\n    may_emit:\n      - \"`num_sites must be positive`\"\n      - \"`edge endpoint out of range`\"\n      - \"`self-loops are not allowed in simple hopping lattice`\"\n      - \"`lattice site count must be less than 32 for 32-bit Fock masks`\"\n      - \"`particle count exceeds lattice site capacity`\"\n      - \"`physical sector must have at least one particle`\"\n      - \"`trotter_steps must be positive`\"\n      - \"`beta must be positive`\"\ndoctrine:\n  summary: \"Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\\\langle s \\\\rangle$, and cyclic Euler paths.\"\n  invariants:\n    - \"CAR anticommutation $\\\\{c_{i\\\\sigma}, c_{j\\\\sigma'}^\\\\dagger\\\\} = \\\\delta_{ij}\\\\delta_{\\\\sigma\\\\sigma'}$ and $\\\\{c_{i\\\\sigma}, c_{j\\\\sigma'}\\\\} = 0$ on valid site indices `< 32`.\"\n    - \"All bit-shift operations (`is_occupied`, `jordan_wigner_hop_sign`, `preceding_count`, `car_annihilate`, `car_create`, `build_basis`) use `checked_shl` / `checked_shr` and refuse `num_sites >= 32`.\"\n    - \"Average sign $\\\\langle s \\\\rangle = Z_F / Z_B \\\\in \\\\mathbb{Q}$ equals $1$ on bipartite 3-step walks and satisfies $\\\\langle s \\\\rangle < 1$ on frustrated triangular lattices.\"\n  domain_preconditions:\n    - \"`site < 32` and `num_sites < 32` (enforced via `checked_shl` and `DiscreteFermionicHamiltonian::new`).\"\n    - \"`trotter_steps > 0` and `beta > 0`.\"\n  non_roles:\n    - \"authority_source\"\n    - \"promotion_granter\"\n    - \"continuum_equivalence_proof\"\n  required_negative_capabilities:\n    - \"no_self_certification\"\n    - \"no_implicit_authority_upgrade\"\n    - \"no_floating_point_in_exact_profile\"\ndeclaration_index:\n  - {\"declaration_line\": \"pub struct FockState {\", \"kind\": \"struct\", \"line\": 15, \"name\": \"FockState\"}\n  - {\"declaration_line\": \"pub const fn new(up_mask: u32, down_mask: u32) -> Self {\", \"kind\": \"fn\", \"line\": 21, \"name\": \"new\"}\n  - {\"declaration_line\": \"pub fn count_up(&self) -> u32 {\", \"kind\": \"fn\", \"line\": 25, \"name\": \"count_up\"}\n  - {\"declaration_line\": \"pub fn count_down(&self) -> u32 {\", \"kind\": \"fn\", \"line\": 29, \"name\": \"count_down\"}\n  - {\"declaration_line\": \"pub fn total_particles(&self) -> u32 {\", \"kind\": \"fn\", \"line\": 33, \"name\": \"total_particles\"}\n  - {\"declaration_line\": \"pub fn is_occupied(&self, site: usize, spin: Spin) -> bool {\", \"kind\": \"fn\", \"line\": 37, \"name\": \"is_occupied\"}\n  - {\"declaration_line\": \"pub enum Spin {\", \"kind\": \"enum\", \"line\": 49, \"name\": \"Spin\"}\n  - {\"declaration_line\": \"pub fn jordan_wigner_hop_sign(mask: u32, site1: usize, site2: usize) -> i64 {\", \"kind\": \"fn\", \"line\": 56, \"name\": \"jordan_wigner_hop_sign\"}\n  - {\"declaration_line\": \"pub fn preceding_count(mask: u32, site: usize) -> u32 {\", \"kind\": \"fn\", \"line\": 79, \"name\": \"preceding_count\"}\n  - {\"declaration_line\": \"pub fn car_annihilate(state: FockState, site: usize, spin: Spin) -> Option<(i64, FockState)> {\", \"kind\": \"fn\", \"line\": 92, \"name\": \"car_annihilate\"}\n  - {\"declaration_line\": \"pub fn car_create(state: FockState, site: usize, spin: Spin) -> Option<(i64, FockState)> {\", \"kind\": \"fn\", \"line\": 121, \"name\": \"car_create\"}\n  - {\"declaration_line\": \"pub fn car_hop(state: FockState, src: usize, dst: usize, spin: Spin) -> Option<(i64, FockState)> {\", \"kind\": \"fn\", \"line\": 148, \"name\": \"car_hop\"}\n  - {\"declaration_line\": \"pub struct FermionicLattice {\", \"kind\": \"struct\", \"line\": 156, \"name\": \"FermionicLattice\"}\n  - {\"declaration_line\": \"pub fn new(num_sites: usize, edges: Vec<(usize, usize)>) -> Result<Self, &'static str> {\", \"kind\": \"fn\", \"line\": 162, \"name\": \"new\"}\n  - {\"declaration_line\": \"pub fn linear_chain(n: usize, periodic: bool) -> Result<Self, &'static str> {\", \"kind\": \"fn\", \"line\": 186, \"name\": \"linear_chain\"}\n  - {\"declaration_line\": \"pub fn triangle() -> Self {\", \"kind\": \"fn\", \"line\": 200, \"name\": \"triangle\"}\n  - {\"declaration_line\": \"pub fn square_plaquette() -> Self {\", \"kind\": \"fn\", \"line\": 207, \"name\": \"square_plaquette\"}\n  - {\"declaration_line\": \"pub fn rectangular_grid(rows: usize, cols: usize, periodic: bool) -> Result<Self, &'static str> {\", \"kind\": \"fn\", \"line\": 215, \"name\": \"rectangular_grid\"}\n  - {\"declaration_line\": \"pub fn triangular_ladder(rungs: usize) -> Result<Self, &'static str> {\", \"kind\": \"fn\", \"line\": 240, \"name\": \"triangular_ladder\"}\n  - {\"declaration_line\": \"pub struct DiscreteFermionicHamiltonian {\", \"kind\": \"struct\", \"line\": 264, \"name\": \"DiscreteFermionicHamiltonian\"}\n  - {\"declaration_line\": \"pub fn new(\", \"kind\": \"fn\", \"line\": 276, \"name\": \"new\"}\n  - {\"declaration_line\": \"pub fn exact_transfer_matrix(&self, dtau: &BigRational) -> Vec<Vec<BigRational>> {\", \"kind\": \"fn\", \"line\": 381, \"name\": \"exact_transfer_matrix\"}\n  - {\"declaration_line\": \"pub fn compute_partition_functions(\", \"kind\": \"fn\", \"line\": 398, \"name\": \"compute_partition_functions\"}\n  - {\"declaration_line\": \"pub fn generate_sample_paths(\", \"kind\": \"fn\", \"line\": 488, \"name\": \"generate_sample_paths\"}\n  - {\"declaration_line\": \"pub struct PartitionReceipt {\", \"kind\": \"struct\", \"line\": 544, \"name\": \"PartitionReceipt\"}\n  - {\"declaration_line\": \"pub struct EulerPath {\", \"kind\": \"struct\", \"line\": 553, \"name\": \"EulerPath\"}\n  - {\"declaration_line\": \"pub mod rational_str_serde {\", \"kind\": \"mod\", \"line\": 561, \"name\": \"rational_str_serde\"}\n  - {\"declaration_line\": \"pub fn serialize<S>(value: &BigRational, serializer: S) -> Result<S::Ok, S::Error>\", \"kind\": \"fn\", \"line\": 566, \"name\": \"serialize\"}\n  - {\"declaration_line\": \"pub fn deserialize<'de, D>(deserializer: D) -> Result<BigRational, D::Error>\", \"kind\": \"fn\", \"line\": 573, \"name\": \"deserialize\"}\n  - {\"declaration_line\": \"pub struct FockLatticeScalingRow {\", \"kind\": \"struct\", \"line\": 583, \"name\": \"FockLatticeScalingRow\"}\n  - {\"declaration_line\": \"pub fn fock_scaling_to_canonical_json(rows: &[FockLatticeScalingRow]) -> Result<String, String> {\", \"kind\": \"fn\", \"line\": 601, \"name\": \"fock_scaling_to_canonical_json\"}\n  - {\"declaration_line\": \"pub fn fock_scaling_from_canonical_json(\", \"kind\": \"fn\", \"line\": 606, \"name\": \"fock_scaling_from_canonical_json\"}\n  - {\"declaration_line\": \"pub fn benchmark_fock_lattice_scaling(\", \"kind\": \"fn\", \"line\": 614, \"name\": \"benchmark_fock_lattice_scaling\"}\ndeclaration_index_scope: \"Lexical public declaration line index only; excludes private helpers and test-module items.\"\nspecification:\n  algebraic_structure:\n    carrier_type: \"FockState / FermionicLattice / DiscreteFermionicHamiltonian / PartitionReceipt\"\n    operations:\n      - \"FockState::is_occupied\"\n      - \"jordan_wigner_hop_sign\"\n      - \"preceding_count\"\n      - \"car_annihilate\"\n      - \"car_create\"\n      - \"car_hop\"\n      - \"FermionicLattice::new\"\n      - \"DiscreteFermionicHamiltonian::new\"\n      - \"DiscreteFermionicHamiltonian::compute_partition_functions\"\n      - \"DiscreteFermionicHamiltonian::generate_sample_paths\"\n      - \"benchmark_fock_lattice_scaling\"\n  verification:\n    rust_test_command: \"cargo test --manifest-path code/rust/src/fsp/Cargo.toml\"\n    python_parity_test: \"code/python/tests/test_fsp_Hubbard_Majorana_Parity.py\"\n    lean4_targets:\n      - \"lean4/FermionSignCore.lean\"\n      - \"lean4/FrustratedSpectrumObstruction.lean\"\nrequirements:\n  - {\"id\": \"G1\", \"requirement\": \"Bind exact artifact SHA-256, public symbols, Lean 4 theorem correspondence, and AuthorityEffect: None.\"}\n  - {\"id\": \"G2\", \"requirement\": \"Preserve exact rational (`BigRational`) and F2 arithmetic; validate all public entry preconditions and struct construction/deserialization invariants (`RULE_RS_001`, `RULE_RS_003`).\"}\n  - {\"id\": \"G3\", \"requirement\": \"Eliminate reachable panics (`.unwrap()`, `assert!`, unchecked bit shifts, unchecked slice indexing, and zero divisors) in favor of typed `Result` refusals (`RULE_RS_001`, `RULE_RS_002`).\"}\n  - {\"id\": \"G4\", \"requirement\": \"Maintain unit, cross-language JSON fixture, and negative boundary tests with honest six-outcome mutation accounting (`R >= 0.95` required for Grade A).\"}\n  - {\"id\": \"G5\", \"requirement\": \"Maintain CCN <= 10, cognitive complexity <= 15, and control nesting <= 3 for Grade A (`SCORING.md` Section 3.5).\"}\nadmission_policy: \"Structs with `pub` fields or `serde::Deserialize` are untrusted carrier data until validated by a checked constructor; callers must not bypass constructor checks.\"\nresource_boundary: \"Exact `BigRational` and Fock-space basis enumeration scale combinatorially with site count; callers must bound lattice size (`num_sites < 32` for `FockState`).\"\nauthority_ceiling: \"Runtime finite algebraic checks only. AuthorityEffect: None.\"\nopen_obligations:\n  - \"RULE_RS_003 (Gate 2 -> C, Gate 3 -> C): `FermionicLattice` and `DiscreteFermionicHamiltonian` expose `pub` fields; callers mutating `matrix` or `edges` after construction can violate constructor invariants.\"\n  - \"Gate 5 -> C: `FermionicLattice::rectangular_grid` has cognitive upper bound 21 (C band: 21-25).\"\nevidence:\n  - {\"path\": \"evidence/quality/fsp/20261020T190710Z/baseline.json\", \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\", \"sha256\": \"78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T190710Z/summary.json\", \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\", \"sha256\": \"67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T190710Z/mutations.json\", \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\", \"sha256\": \"6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T190710Z/metric_receipt.json\", \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\", \"sha256\": \"75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9\"}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "admission_policy": "Structs with `pub` fields or `serde::Deserialize` are untrusted carrier data until validated by a checked constructor; callers must not bypass constructor checks.",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/fock.rs",
+          "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+        },
+        "authority_ceiling": "Runtime finite algebraic checks only. AuthorityEffect: None.",
+        "contract_id": "urn:tfqm:contract:rust:fsp:fock:v2.0.0",
+        "declaration_index": [
+          {
+            "declaration_line": "pub struct FockState {",
+            "kind": "struct",
+            "line": 15,
+            "name": "FockState"
+          },
+          {
+            "declaration_line": "pub const fn new(up_mask: u32, down_mask: u32) -> Self {",
+            "kind": "fn",
+            "line": 21,
+            "name": "new"
+          },
+          {
+            "declaration_line": "pub fn count_up(&self) -> u32 {",
+            "kind": "fn",
+            "line": 25,
+            "name": "count_up"
+          },
+          {
+            "declaration_line": "pub fn count_down(&self) -> u32 {",
+            "kind": "fn",
+            "line": 29,
+            "name": "count_down"
+          },
+          {
+            "declaration_line": "pub fn total_particles(&self) -> u32 {",
+            "kind": "fn",
+            "line": 33,
+            "name": "total_particles"
+          },
+          {
+            "declaration_line": "pub fn is_occupied(&self, site: usize, spin: Spin) -> bool {",
+            "kind": "fn",
+            "line": 37,
+            "name": "is_occupied"
+          },
+          {
+            "declaration_line": "pub enum Spin {",
+            "kind": "enum",
+            "line": 49,
+            "name": "Spin"
+          },
+          {
+            "declaration_line": "pub fn jordan_wigner_hop_sign(mask: u32, site1: usize, site2: usize) -> i64 {",
+            "kind": "fn",
+            "line": 56,
+            "name": "jordan_wigner_hop_sign"
+          },
+          {
+            "declaration_line": "pub fn preceding_count(mask: u32, site: usize) -> u32 {",
+            "kind": "fn",
+            "line": 79,
+            "name": "preceding_count"
+          },
+          {
+            "declaration_line": "pub fn car_annihilate(state: FockState, site: usize, spin: Spin) -> Option<(i64, FockState)> {",
+            "kind": "fn",
+            "line": 92,
+            "name": "car_annihilate"
+          },
+          {
+            "declaration_line": "pub fn car_create(state: FockState, site: usize, spin: Spin) -> Option<(i64, FockState)> {",
+            "kind": "fn",
+            "line": 121,
+            "name": "car_create"
+          },
+          {
+            "declaration_line": "pub fn car_hop(state: FockState, src: usize, dst: usize, spin: Spin) -> Option<(i64, FockState)> {",
+            "kind": "fn",
+            "line": 148,
+            "name": "car_hop"
+          },
+          {
+            "declaration_line": "pub struct FermionicLattice {",
+            "kind": "struct",
+            "line": 156,
+            "name": "FermionicLattice"
+          },
+          {
+            "declaration_line": "pub fn new(num_sites: usize, edges: Vec<(usize, usize)>) -> Result<Self, &'static str> {",
+            "kind": "fn",
+            "line": 162,
+            "name": "new"
+          },
+          {
+            "declaration_line": "pub fn linear_chain(n: usize, periodic: bool) -> Result<Self, &'static str> {",
+            "kind": "fn",
+            "line": 186,
+            "name": "linear_chain"
+          },
+          {
+            "declaration_line": "pub fn triangle() -> Self {",
+            "kind": "fn",
+            "line": 200,
+            "name": "triangle"
+          },
+          {
+            "declaration_line": "pub fn square_plaquette() -> Self {",
+            "kind": "fn",
+            "line": 207,
+            "name": "square_plaquette"
+          },
+          {
+            "declaration_line": "pub fn rectangular_grid(rows: usize, cols: usize, periodic: bool) -> Result<Self, &'static str> {",
+            "kind": "fn",
+            "line": 215,
+            "name": "rectangular_grid"
+          },
+          {
+            "declaration_line": "pub fn triangular_ladder(rungs: usize) -> Result<Self, &'static str> {",
+            "kind": "fn",
+            "line": 240,
+            "name": "triangular_ladder"
+          },
+          {
+            "declaration_line": "pub struct DiscreteFermionicHamiltonian {",
+            "kind": "struct",
+            "line": 264,
+            "name": "DiscreteFermionicHamiltonian"
+          },
+          {
+            "declaration_line": "pub fn new(",
+            "kind": "fn",
+            "line": 276,
+            "name": "new"
+          },
+          {
+            "declaration_line": "pub fn exact_transfer_matrix(&self, dtau: &BigRational) -> Vec<Vec<BigRational>> {",
+            "kind": "fn",
+            "line": 381,
+            "name": "exact_transfer_matrix"
+          },
+          {
+            "declaration_line": "pub fn compute_partition_functions(",
+            "kind": "fn",
+            "line": 398,
+            "name": "compute_partition_functions"
+          },
+          {
+            "declaration_line": "pub fn generate_sample_paths(",
+            "kind": "fn",
+            "line": 488,
+            "name": "generate_sample_paths"
+          },
+          {
+            "declaration_line": "pub struct PartitionReceipt {",
+            "kind": "struct",
+            "line": 544,
+            "name": "PartitionReceipt"
+          },
+          {
+            "declaration_line": "pub struct EulerPath {",
+            "kind": "struct",
+            "line": 553,
+            "name": "EulerPath"
+          },
+          {
+            "declaration_line": "pub mod rational_str_serde {",
+            "kind": "mod",
+            "line": 561,
+            "name": "rational_str_serde"
+          },
+          {
+            "declaration_line": "pub fn serialize<S>(value: &BigRational, serializer: S) -> Result<S::Ok, S::Error>",
+            "kind": "fn",
+            "line": 566,
+            "name": "serialize"
+          },
+          {
+            "declaration_line": "pub fn deserialize<'de, D>(deserializer: D) -> Result<BigRational, D::Error>",
+            "kind": "fn",
+            "line": 573,
+            "name": "deserialize"
+          },
+          {
+            "declaration_line": "pub struct FockLatticeScalingRow {",
+            "kind": "struct",
+            "line": 583,
+            "name": "FockLatticeScalingRow"
+          },
+          {
+            "declaration_line": "pub fn fock_scaling_to_canonical_json(rows: &[FockLatticeScalingRow]) -> Result<String, String> {",
+            "kind": "fn",
+            "line": 601,
+            "name": "fock_scaling_to_canonical_json"
+          },
+          {
+            "declaration_line": "pub fn fock_scaling_from_canonical_json(",
+            "kind": "fn",
+            "line": 606,
+            "name": "fock_scaling_from_canonical_json"
+          },
+          {
+            "declaration_line": "pub fn benchmark_fock_lattice_scaling(",
+            "kind": "fn",
+            "line": 614,
+            "name": "benchmark_fock_lattice_scaling"
+          }
+        ],
+        "declaration_index_scope": "Lexical public declaration line index only; excludes private helpers and test-module items.",
+        "descriptor": {
+          "authority_effect": "None",
+          "clean_architecture_layer": "domain",
+          "dependencies": {
+            "contracts": [],
+            "lean4_theorems": [
+              "lean4/FermionSignCore.lean",
+              "lean4/FrustratedSpectrumObstruction.lean"
+            ]
+          },
+          "evidence_ceiling": "ExactWitness",
+          "refusals": {
+            "may_emit": [
+              "`num_sites must be positive`",
+              "`edge endpoint out of range`",
+              "`self-loops are not allowed in simple hopping lattice`",
+              "`lattice site count must be less than 32 for 32-bit Fock masks`",
+              "`particle count exceeds lattice site capacity`",
+              "`physical sector must have at least one particle`",
+              "`trotter_steps must be positive`",
+              "`beta must be positive`"
+            ]
+          },
+          "runtime_enforcement": true
+        },
+        "doctrine": {
+          "domain_preconditions": [
+            "`site < 32` and `num_sites < 32` (enforced via `checked_shl` and `DiscreteFermionicHamiltonian::new`).",
+            "`trotter_steps > 0` and `beta > 0`."
+          ],
+          "invariants": [
+            "CAR anticommutation $\\{c_{i\\sigma}, c_{j\\sigma'}^\\dagger\\} = \\delta_{ij}\\delta_{\\sigma\\sigma'}$ and $\\{c_{i\\sigma}, c_{j\\sigma'}\\} = 0$ on valid site indices `< 32`.",
+            "All bit-shift operations (`is_occupied`, `jordan_wigner_hop_sign`, `preceding_count`, `car_annihilate`, `car_create`, `build_basis`) use `checked_shl` / `checked_shr` and refuse `num_sites >= 32`.",
+            "Average sign $\\langle s \\rangle = Z_F / Z_B \\in \\mathbb{Q}$ equals $1$ on bipartite 3-step walks and satisfies $\\langle s \\rangle < 1$ on frustrated triangular lattices."
+          ],
+          "non_roles": [
+            "authority_source",
+            "promotion_granter",
+            "continuum_equivalence_proof"
+          ],
+          "required_negative_capabilities": [
+            "no_self_certification",
+            "no_implicit_authority_upgrade",
+            "no_floating_point_in_exact_profile"
+          ],
+          "summary": "Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\langle s \\rangle$, and cyclic Euler paths."
+        },
+        "evidence": [
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9"
+          }
+        ],
+        "kind": "math_contract",
+        "layer": "10_math_crates",
+        "open_obligations": [
+          "RULE_RS_003 (Gate 2 -> C, Gate 3 -> C): `FermionicLattice` and `DiscreteFermionicHamiltonian` expose `pub` fields; callers mutating `matrix` or `edges` after construction can violate constructor invariants.",
+          "Gate 5 -> C: `FermionicLattice::rectangular_grid` has cognitive upper bound 21 (C band: 21-25)."
+        ],
+        "profile": "Exact",
+        "purpose": "Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\langle s \\rangle$, and cyclic Euler paths.",
+        "requirements": [
+          {
+            "id": "G1",
+            "requirement": "Bind exact artifact SHA-256, public symbols, Lean 4 theorem correspondence, and AuthorityEffect: None."
+          },
+          {
+            "id": "G2",
+            "requirement": "Preserve exact rational (`BigRational`) and F2 arithmetic; validate all public entry preconditions and struct construction/deserialization invariants (`RULE_RS_001`, `RULE_RS_003`)."
+          },
+          {
+            "id": "G3",
+            "requirement": "Eliminate reachable panics (`.unwrap()`, `assert!`, unchecked bit shifts, unchecked slice indexing, and zero divisors) in favor of typed `Result` refusals (`RULE_RS_001`, `RULE_RS_002`)."
+          },
+          {
+            "id": "G4",
+            "requirement": "Maintain unit, cross-language JSON fixture, and negative boundary tests with honest six-outcome mutation accounting (`R >= 0.95` required for Grade A)."
+          },
+          {
+            "id": "G5",
+            "requirement": "Maintain CCN <= 10, cognitive complexity <= 15, and control nesting <= 3 for Grade A (`SCORING.md` Section 3.5)."
+          }
+        ],
+        "resource_boundary": "Exact `BigRational` and Fock-space basis enumeration scale combinatorially with site count; callers must bound lattice size (`num_sites < 32` for `FockState`).",
+        "role": "MathematicalKernel",
+        "schema_version": "omega.contract.v2",
+        "specification": {
+          "algebraic_structure": {
+            "carrier_type": "FockState / FermionicLattice / DiscreteFermionicHamiltonian / PartitionReceipt",
+            "operations": [
+              "FockState::is_occupied",
+              "jordan_wigner_hop_sign",
+              "preceding_count",
+              "car_annihilate",
+              "car_create",
+              "car_hop",
+              "FermionicLattice::new",
+              "DiscreteFermionicHamiltonian::new",
+              "DiscreteFermionicHamiltonian::compute_partition_functions",
+              "DiscreteFermionicHamiltonian::generate_sample_paths",
+              "benchmark_fock_lattice_scaling"
+            ]
+          },
+          "verification": {
+            "lean4_targets": [
+              "lean4/FermionSignCore.lean",
+              "lean4/FrustratedSpectrumObstruction.lean"
+            ],
+            "python_parity_test": "code/python/tests/test_fsp_Hubbard_Majorana_Parity.py",
+            "rust_test_command": "cargo test --manifest-path code/rust/src/fsp/Cargo.toml"
+          }
+        },
+        "status": "active_with_recorded_obligations",
+        "subject_role": "Bounded-domain Fock-space CAR algebra, Jordan-Wigner hop signs, discrete Hubbard Hamiltonian matrix construction over $\\mathbb{Q}$, Euler transfer matrices, Trotter path-sum partition functions, and cross-language JSON scaling benchmarks.",
+        "target": "L4A",
+        "title": "Fock-Space CAR Algebra, Discrete Fermionic Hamiltonian & Trotter Path Sums"
+      },
+      "sha256": "44f9e5f491a671d2473b2e97b5d9ddac387b3e1b2824911c72727d5cb397a65f"
+    },
+    {
+      "bytes": 11351,
+      "original_paths": [
+        "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/fock.contract.yaml",
+        "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/fock.rs.contract.yaml"
+      ],
+      "raw_utf8": "# =============================================================================\n# OMEGA ENGINE / TFQM CANONICAL FILE CONTRACT (SCORING.md v2.0.0)\n# AuthorityEffect: None\n# =============================================================================\nschema_version: \"omega.contract.v2\"\ncontract_id: \"urn:tfqm:contract:rust:fsp:fock:v2.0.0\"\ntitle: \"Fock-Space CAR Algebra, Discrete Fermionic Hamiltonian & Trotter Path Sums\"\nkind: \"math_contract\"\nlayer: \"10_math_crates\"\nrole: \"MathematicalKernel\"\nstatus: \"active_with_recorded_obligations\"\nAuthorityEffect: \"None\"\nartifact:\n  path: \"code/rust/src/fsp/fock.rs\"\n  language: \"Rust\"\n  sha256: \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\"\ntarget: \"L4A\"\nprofile: \"Exact\"\npurpose: \"Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\\\langle s \\\\rangle$, and cyclic Euler paths.\"\nsubject_role: \"Bounded-domain Fock-space CAR algebra, Jordan-Wigner hop signs, discrete Hubbard Hamiltonian matrix construction over $\\\\mathbb{Q}$, Euler transfer matrices, Trotter path-sum partition functions, and cross-language JSON scaling benchmarks.\"\ndescriptor:\n  authority_effect: \"None\"\n  evidence_ceiling: \"ExactWitness\"\n  runtime_enforcement: true\n  clean_architecture_layer: \"domain\"\n  dependencies:\n    contracts: []\n    lean4_theorems:\n      - \"lean4/FermionSignCore.lean\"\n      - \"lean4/FrustratedSpectrumObstruction.lean\"\n  refusals:\n    may_emit:\n      - \"`num_sites must be positive`\"\n      - \"`edge endpoint out of range`\"\n      - \"`self-loops are not allowed in simple hopping lattice`\"\n      - \"`lattice site count must be less than 32 for 32-bit Fock masks`\"\n      - \"`particle count exceeds lattice site capacity`\"\n      - \"`physical sector must have at least one particle`\"\n      - \"`trotter_steps must be positive`\"\n      - \"`beta must be positive`\"\ndoctrine:\n  summary: \"Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\\\langle s \\\\rangle$, and cyclic Euler paths.\"\n  invariants:\n    - \"CAR anticommutation $\\\\{c_{i\\\\sigma}, c_{j\\\\sigma'}^\\\\dagger\\\\} = \\\\delta_{ij}\\\\delta_{\\\\sigma\\\\sigma'}$ and $\\\\{c_{i\\\\sigma}, c_{j\\\\sigma'}\\\\} = 0$ on valid site indices `< 32`.\"\n    - \"All bit-shift operations (`is_occupied`, `jordan_wigner_hop_sign`, `preceding_count`, `car_annihilate`, `car_create`, `build_basis`) use `checked_shl` / `checked_shr` and refuse `num_sites >= 32`.\"\n    - \"Average sign $\\\\langle s \\\\rangle = Z_F / Z_B \\\\in \\\\mathbb{Q}$ equals $1$ on bipartite 3-step walks and satisfies $\\\\langle s \\\\rangle < 1$ on frustrated triangular lattices.\"\n  domain_preconditions:\n    - \"`site < 32` and `num_sites < 32` (enforced via `checked_shl` and `DiscreteFermionicHamiltonian::new`).\"\n    - \"`trotter_steps > 0` and `beta > 0`.\"\n  non_roles:\n    - \"authority_source\"\n    - \"promotion_granter\"\n    - \"continuum_equivalence_proof\"\n  required_negative_capabilities:\n    - \"no_self_certification\"\n    - \"no_implicit_authority_upgrade\"\n    - \"no_floating_point_in_exact_profile\"\ndeclaration_index:\n  - {\"declaration_line\": \"pub struct FockState {\", \"kind\": \"struct\", \"line\": 15, \"name\": \"FockState\"}\n  - {\"declaration_line\": \"pub const fn new(up_mask: u32, down_mask: u32) -> Self {\", \"kind\": \"fn\", \"line\": 21, \"name\": \"new\"}\n  - {\"declaration_line\": \"pub fn count_up(&self) -> u32 {\", \"kind\": \"fn\", \"line\": 25, \"name\": \"count_up\"}\n  - {\"declaration_line\": \"pub fn count_down(&self) -> u32 {\", \"kind\": \"fn\", \"line\": 29, \"name\": \"count_down\"}\n  - {\"declaration_line\": \"pub fn total_particles(&self) -> u32 {\", \"kind\": \"fn\", \"line\": 33, \"name\": \"total_particles\"}\n  - {\"declaration_line\": \"pub fn is_occupied(&self, site: usize, spin: Spin) -> bool {\", \"kind\": \"fn\", \"line\": 37, \"name\": \"is_occupied\"}\n  - {\"declaration_line\": \"pub enum Spin {\", \"kind\": \"enum\", \"line\": 49, \"name\": \"Spin\"}\n  - {\"declaration_line\": \"pub fn jordan_wigner_hop_sign(mask: u32, site1: usize, site2: usize) -> i64 {\", \"kind\": \"fn\", \"line\": 56, \"name\": \"jordan_wigner_hop_sign\"}\n  - {\"declaration_line\": \"pub fn preceding_count(mask: u32, site: usize) -> u32 {\", \"kind\": \"fn\", \"line\": 79, \"name\": \"preceding_count\"}\n  - {\"declaration_line\": \"pub fn car_annihilate(state: FockState, site: usize, spin: Spin) -> Option<(i64, FockState)> {\", \"kind\": \"fn\", \"line\": 92, \"name\": \"car_annihilate\"}\n  - {\"declaration_line\": \"pub fn car_create(state: FockState, site: usize, spin: Spin) -> Option<(i64, FockState)> {\", \"kind\": \"fn\", \"line\": 121, \"name\": \"car_create\"}\n  - {\"declaration_line\": \"pub fn car_hop(state: FockState, src: usize, dst: usize, spin: Spin) -> Option<(i64, FockState)> {\", \"kind\": \"fn\", \"line\": 148, \"name\": \"car_hop\"}\n  - {\"declaration_line\": \"pub struct FermionicLattice {\", \"kind\": \"struct\", \"line\": 156, \"name\": \"FermionicLattice\"}\n  - {\"declaration_line\": \"pub fn new(num_sites: usize, edges: Vec<(usize, usize)>) -> Result<Self, &'static str> {\", \"kind\": \"fn\", \"line\": 162, \"name\": \"new\"}\n  - {\"declaration_line\": \"pub fn linear_chain(n: usize, periodic: bool) -> Result<Self, &'static str> {\", \"kind\": \"fn\", \"line\": 186, \"name\": \"linear_chain\"}\n  - {\"declaration_line\": \"pub fn triangle() -> Self {\", \"kind\": \"fn\", \"line\": 200, \"name\": \"triangle\"}\n  - {\"declaration_line\": \"pub fn square_plaquette() -> Self {\", \"kind\": \"fn\", \"line\": 207, \"name\": \"square_plaquette\"}\n  - {\"declaration_line\": \"pub fn rectangular_grid(rows: usize, cols: usize, periodic: bool) -> Result<Self, &'static str> {\", \"kind\": \"fn\", \"line\": 215, \"name\": \"rectangular_grid\"}\n  - {\"declaration_line\": \"pub fn triangular_ladder(rungs: usize) -> Result<Self, &'static str> {\", \"kind\": \"fn\", \"line\": 240, \"name\": \"triangular_ladder\"}\n  - {\"declaration_line\": \"pub struct DiscreteFermionicHamiltonian {\", \"kind\": \"struct\", \"line\": 264, \"name\": \"DiscreteFermionicHamiltonian\"}\n  - {\"declaration_line\": \"pub fn new(\", \"kind\": \"fn\", \"line\": 276, \"name\": \"new\"}\n  - {\"declaration_line\": \"pub fn exact_transfer_matrix(&self, dtau: &BigRational) -> Vec<Vec<BigRational>> {\", \"kind\": \"fn\", \"line\": 381, \"name\": \"exact_transfer_matrix\"}\n  - {\"declaration_line\": \"pub fn compute_partition_functions(\", \"kind\": \"fn\", \"line\": 398, \"name\": \"compute_partition_functions\"}\n  - {\"declaration_line\": \"pub fn generate_sample_paths(\", \"kind\": \"fn\", \"line\": 488, \"name\": \"generate_sample_paths\"}\n  - {\"declaration_line\": \"pub struct PartitionReceipt {\", \"kind\": \"struct\", \"line\": 544, \"name\": \"PartitionReceipt\"}\n  - {\"declaration_line\": \"pub struct EulerPath {\", \"kind\": \"struct\", \"line\": 553, \"name\": \"EulerPath\"}\n  - {\"declaration_line\": \"pub mod rational_str_serde {\", \"kind\": \"mod\", \"line\": 561, \"name\": \"rational_str_serde\"}\n  - {\"declaration_line\": \"pub fn serialize<S>(value: &BigRational, serializer: S) -> Result<S::Ok, S::Error>\", \"kind\": \"fn\", \"line\": 566, \"name\": \"serialize\"}\n  - {\"declaration_line\": \"pub fn deserialize<'de, D>(deserializer: D) -> Result<BigRational, D::Error>\", \"kind\": \"fn\", \"line\": 573, \"name\": \"deserialize\"}\n  - {\"declaration_line\": \"pub struct FockLatticeScalingRow {\", \"kind\": \"struct\", \"line\": 583, \"name\": \"FockLatticeScalingRow\"}\n  - {\"declaration_line\": \"pub fn fock_scaling_to_canonical_json(rows: &[FockLatticeScalingRow]) -> Result<String, String> {\", \"kind\": \"fn\", \"line\": 601, \"name\": \"fock_scaling_to_canonical_json\"}\n  - {\"declaration_line\": \"pub fn fock_scaling_from_canonical_json(\", \"kind\": \"fn\", \"line\": 606, \"name\": \"fock_scaling_from_canonical_json\"}\n  - {\"declaration_line\": \"pub fn benchmark_fock_lattice_scaling(\", \"kind\": \"fn\", \"line\": 614, \"name\": \"benchmark_fock_lattice_scaling\"}\ndeclaration_index_scope: \"Lexical public declaration line index only; excludes private helpers and test-module items.\"\nspecification:\n  algebraic_structure:\n    carrier_type: \"FockState / FermionicLattice / DiscreteFermionicHamiltonian / PartitionReceipt\"\n    operations:\n      - \"FockState::is_occupied\"\n      - \"jordan_wigner_hop_sign\"\n      - \"preceding_count\"\n      - \"car_annihilate\"\n      - \"car_create\"\n      - \"car_hop\"\n      - \"FermionicLattice::new\"\n      - \"DiscreteFermionicHamiltonian::new\"\n      - \"DiscreteFermionicHamiltonian::compute_partition_functions\"\n      - \"DiscreteFermionicHamiltonian::generate_sample_paths\"\n      - \"benchmark_fock_lattice_scaling\"\n  verification:\n    rust_test_command: \"cargo test --manifest-path code/rust/src/fsp/Cargo.toml\"\n    python_parity_test: \"code/python/tests/test_fsp_Hubbard_Majorana_Parity.py\"\n    lean4_targets:\n      - \"lean4/FermionSignCore.lean\"\n      - \"lean4/FrustratedSpectrumObstruction.lean\"\nrequirements:\n  - {\"id\": \"G1\", \"requirement\": \"Bind exact artifact SHA-256, public symbols, Lean 4 theorem correspondence, and AuthorityEffect: None.\"}\n  - {\"id\": \"G2\", \"requirement\": \"Preserve exact rational (`BigRational`) and F2 arithmetic; validate all public entry preconditions and struct construction/deserialization invariants (`RULE_RS_001`, `RULE_RS_003`).\"}\n  - {\"id\": \"G3\", \"requirement\": \"Eliminate reachable panics (`.unwrap()`, `assert!`, unchecked bit shifts, unchecked slice indexing, and zero divisors) in favor of typed `Result` refusals (`RULE_RS_001`, `RULE_RS_002`).\"}\n  - {\"id\": \"G4\", \"requirement\": \"Maintain unit, cross-language JSON fixture, and negative boundary tests with honest six-outcome mutation accounting (`R >= 0.95` required for Grade A).\"}\n  - {\"id\": \"G5\", \"requirement\": \"Maintain CCN <= 10, cognitive complexity <= 15, and control nesting <= 3 for Grade A (`SCORING.md` Section 3.5).\"}\nadmission_policy: \"Structs with `pub` fields or `serde::Deserialize` are untrusted carrier data until validated by a checked constructor; callers must not bypass constructor checks.\"\nresource_boundary: \"Exact `BigRational` and Fock-space basis enumeration scale combinatorially with site count; callers must bound lattice size (`num_sites < 32` for `FockState`).\"\nauthority_ceiling: \"Runtime finite algebraic checks only. AuthorityEffect: None.\"\nopen_obligations:\n  - \"RULE_RS_003 (Gate 2 -> C, Gate 3 -> C): `FermionicLattice` and `DiscreteFermionicHamiltonian` expose `pub` fields; callers mutating `matrix` or `edges` after construction can violate constructor invariants.\"\n  - \"Gate 5 -> C: `FermionicLattice::rectangular_grid` has cognitive upper bound 21 (C band: 21-25).\"\nevidence:\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/baseline.json\", \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\", \"sha256\": \"db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/summary.json\", \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\", \"sha256\": \"89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/mutations.json\", \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\", \"sha256\": \"829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/metric_receipt.json\", \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\", \"sha256\": \"a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b\"}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "admission_policy": "Structs with `pub` fields or `serde::Deserialize` are untrusted carrier data until validated by a checked constructor; callers must not bypass constructor checks.",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/fock.rs",
+          "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+        },
+        "authority_ceiling": "Runtime finite algebraic checks only. AuthorityEffect: None.",
+        "contract_id": "urn:tfqm:contract:rust:fsp:fock:v2.0.0",
+        "declaration_index": [
+          {
+            "declaration_line": "pub struct FockState {",
+            "kind": "struct",
+            "line": 15,
+            "name": "FockState"
+          },
+          {
+            "declaration_line": "pub const fn new(up_mask: u32, down_mask: u32) -> Self {",
+            "kind": "fn",
+            "line": 21,
+            "name": "new"
+          },
+          {
+            "declaration_line": "pub fn count_up(&self) -> u32 {",
+            "kind": "fn",
+            "line": 25,
+            "name": "count_up"
+          },
+          {
+            "declaration_line": "pub fn count_down(&self) -> u32 {",
+            "kind": "fn",
+            "line": 29,
+            "name": "count_down"
+          },
+          {
+            "declaration_line": "pub fn total_particles(&self) -> u32 {",
+            "kind": "fn",
+            "line": 33,
+            "name": "total_particles"
+          },
+          {
+            "declaration_line": "pub fn is_occupied(&self, site: usize, spin: Spin) -> bool {",
+            "kind": "fn",
+            "line": 37,
+            "name": "is_occupied"
+          },
+          {
+            "declaration_line": "pub enum Spin {",
+            "kind": "enum",
+            "line": 49,
+            "name": "Spin"
+          },
+          {
+            "declaration_line": "pub fn jordan_wigner_hop_sign(mask: u32, site1: usize, site2: usize) -> i64 {",
+            "kind": "fn",
+            "line": 56,
+            "name": "jordan_wigner_hop_sign"
+          },
+          {
+            "declaration_line": "pub fn preceding_count(mask: u32, site: usize) -> u32 {",
+            "kind": "fn",
+            "line": 79,
+            "name": "preceding_count"
+          },
+          {
+            "declaration_line": "pub fn car_annihilate(state: FockState, site: usize, spin: Spin) -> Option<(i64, FockState)> {",
+            "kind": "fn",
+            "line": 92,
+            "name": "car_annihilate"
+          },
+          {
+            "declaration_line": "pub fn car_create(state: FockState, site: usize, spin: Spin) -> Option<(i64, FockState)> {",
+            "kind": "fn",
+            "line": 121,
+            "name": "car_create"
+          },
+          {
+            "declaration_line": "pub fn car_hop(state: FockState, src: usize, dst: usize, spin: Spin) -> Option<(i64, FockState)> {",
+            "kind": "fn",
+            "line": 148,
+            "name": "car_hop"
+          },
+          {
+            "declaration_line": "pub struct FermionicLattice {",
+            "kind": "struct",
+            "line": 156,
+            "name": "FermionicLattice"
+          },
+          {
+            "declaration_line": "pub fn new(num_sites: usize, edges: Vec<(usize, usize)>) -> Result<Self, &'static str> {",
+            "kind": "fn",
+            "line": 162,
+            "name": "new"
+          },
+          {
+            "declaration_line": "pub fn linear_chain(n: usize, periodic: bool) -> Result<Self, &'static str> {",
+            "kind": "fn",
+            "line": 186,
+            "name": "linear_chain"
+          },
+          {
+            "declaration_line": "pub fn triangle() -> Self {",
+            "kind": "fn",
+            "line": 200,
+            "name": "triangle"
+          },
+          {
+            "declaration_line": "pub fn square_plaquette() -> Self {",
+            "kind": "fn",
+            "line": 207,
+            "name": "square_plaquette"
+          },
+          {
+            "declaration_line": "pub fn rectangular_grid(rows: usize, cols: usize, periodic: bool) -> Result<Self, &'static str> {",
+            "kind": "fn",
+            "line": 215,
+            "name": "rectangular_grid"
+          },
+          {
+            "declaration_line": "pub fn triangular_ladder(rungs: usize) -> Result<Self, &'static str> {",
+            "kind": "fn",
+            "line": 240,
+            "name": "triangular_ladder"
+          },
+          {
+            "declaration_line": "pub struct DiscreteFermionicHamiltonian {",
+            "kind": "struct",
+            "line": 264,
+            "name": "DiscreteFermionicHamiltonian"
+          },
+          {
+            "declaration_line": "pub fn new(",
+            "kind": "fn",
+            "line": 276,
+            "name": "new"
+          },
+          {
+            "declaration_line": "pub fn exact_transfer_matrix(&self, dtau: &BigRational) -> Vec<Vec<BigRational>> {",
+            "kind": "fn",
+            "line": 381,
+            "name": "exact_transfer_matrix"
+          },
+          {
+            "declaration_line": "pub fn compute_partition_functions(",
+            "kind": "fn",
+            "line": 398,
+            "name": "compute_partition_functions"
+          },
+          {
+            "declaration_line": "pub fn generate_sample_paths(",
+            "kind": "fn",
+            "line": 488,
+            "name": "generate_sample_paths"
+          },
+          {
+            "declaration_line": "pub struct PartitionReceipt {",
+            "kind": "struct",
+            "line": 544,
+            "name": "PartitionReceipt"
+          },
+          {
+            "declaration_line": "pub struct EulerPath {",
+            "kind": "struct",
+            "line": 553,
+            "name": "EulerPath"
+          },
+          {
+            "declaration_line": "pub mod rational_str_serde {",
+            "kind": "mod",
+            "line": 561,
+            "name": "rational_str_serde"
+          },
+          {
+            "declaration_line": "pub fn serialize<S>(value: &BigRational, serializer: S) -> Result<S::Ok, S::Error>",
+            "kind": "fn",
+            "line": 566,
+            "name": "serialize"
+          },
+          {
+            "declaration_line": "pub fn deserialize<'de, D>(deserializer: D) -> Result<BigRational, D::Error>",
+            "kind": "fn",
+            "line": 573,
+            "name": "deserialize"
+          },
+          {
+            "declaration_line": "pub struct FockLatticeScalingRow {",
+            "kind": "struct",
+            "line": 583,
+            "name": "FockLatticeScalingRow"
+          },
+          {
+            "declaration_line": "pub fn fock_scaling_to_canonical_json(rows: &[FockLatticeScalingRow]) -> Result<String, String> {",
+            "kind": "fn",
+            "line": 601,
+            "name": "fock_scaling_to_canonical_json"
+          },
+          {
+            "declaration_line": "pub fn fock_scaling_from_canonical_json(",
+            "kind": "fn",
+            "line": 606,
+            "name": "fock_scaling_from_canonical_json"
+          },
+          {
+            "declaration_line": "pub fn benchmark_fock_lattice_scaling(",
+            "kind": "fn",
+            "line": 614,
+            "name": "benchmark_fock_lattice_scaling"
+          }
+        ],
+        "declaration_index_scope": "Lexical public declaration line index only; excludes private helpers and test-module items.",
+        "descriptor": {
+          "authority_effect": "None",
+          "clean_architecture_layer": "domain",
+          "dependencies": {
+            "contracts": [],
+            "lean4_theorems": [
+              "lean4/FermionSignCore.lean",
+              "lean4/FrustratedSpectrumObstruction.lean"
+            ]
+          },
+          "evidence_ceiling": "ExactWitness",
+          "refusals": {
+            "may_emit": [
+              "`num_sites must be positive`",
+              "`edge endpoint out of range`",
+              "`self-loops are not allowed in simple hopping lattice`",
+              "`lattice site count must be less than 32 for 32-bit Fock masks`",
+              "`particle count exceeds lattice site capacity`",
+              "`physical sector must have at least one particle`",
+              "`trotter_steps must be positive`",
+              "`beta must be positive`"
+            ]
+          },
+          "runtime_enforcement": true
+        },
+        "doctrine": {
+          "domain_preconditions": [
+            "`site < 32` and `num_sites < 32` (enforced via `checked_shl` and `DiscreteFermionicHamiltonian::new`).",
+            "`trotter_steps > 0` and `beta > 0`."
+          ],
+          "invariants": [
+            "CAR anticommutation $\\{c_{i\\sigma}, c_{j\\sigma'}^\\dagger\\} = \\delta_{ij}\\delta_{\\sigma\\sigma'}$ and $\\{c_{i\\sigma}, c_{j\\sigma'}\\} = 0$ on valid site indices `< 32`.",
+            "All bit-shift operations (`is_occupied`, `jordan_wigner_hop_sign`, `preceding_count`, `car_annihilate`, `car_create`, `build_basis`) use `checked_shl` / `checked_shr` and refuse `num_sites >= 32`.",
+            "Average sign $\\langle s \\rangle = Z_F / Z_B \\in \\mathbb{Q}$ equals $1$ on bipartite 3-step walks and satisfies $\\langle s \\rangle < 1$ on frustrated triangular lattices."
+          ],
+          "non_roles": [
+            "authority_source",
+            "promotion_granter",
+            "continuum_equivalence_proof"
+          ],
+          "required_negative_capabilities": [
+            "no_self_certification",
+            "no_implicit_authority_upgrade",
+            "no_floating_point_in_exact_profile"
+          ],
+          "summary": "Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\langle s \\rangle$, and cyclic Euler paths."
+        },
+        "evidence": [
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b"
+          }
+        ],
+        "kind": "math_contract",
+        "layer": "10_math_crates",
+        "open_obligations": [
+          "RULE_RS_003 (Gate 2 -> C, Gate 3 -> C): `FermionicLattice` and `DiscreteFermionicHamiltonian` expose `pub` fields; callers mutating `matrix` or `edges` after construction can violate constructor invariants.",
+          "Gate 5 -> C: `FermionicLattice::rectangular_grid` has cognitive upper bound 21 (C band: 21-25)."
+        ],
+        "profile": "Exact",
+        "purpose": "Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\langle s \\rangle$, and cyclic Euler paths.",
+        "requirements": [
+          {
+            "id": "G1",
+            "requirement": "Bind exact artifact SHA-256, public symbols, Lean 4 theorem correspondence, and AuthorityEffect: None."
+          },
+          {
+            "id": "G2",
+            "requirement": "Preserve exact rational (`BigRational`) and F2 arithmetic; validate all public entry preconditions and struct construction/deserialization invariants (`RULE_RS_001`, `RULE_RS_003`)."
+          },
+          {
+            "id": "G3",
+            "requirement": "Eliminate reachable panics (`.unwrap()`, `assert!`, unchecked bit shifts, unchecked slice indexing, and zero divisors) in favor of typed `Result` refusals (`RULE_RS_001`, `RULE_RS_002`)."
+          },
+          {
+            "id": "G4",
+            "requirement": "Maintain unit, cross-language JSON fixture, and negative boundary tests with honest six-outcome mutation accounting (`R >= 0.95` required for Grade A)."
+          },
+          {
+            "id": "G5",
+            "requirement": "Maintain CCN <= 10, cognitive complexity <= 15, and control nesting <= 3 for Grade A (`SCORING.md` Section 3.5)."
+          }
+        ],
+        "resource_boundary": "Exact `BigRational` and Fock-space basis enumeration scale combinatorially with site count; callers must bound lattice size (`num_sites < 32` for `FockState`).",
+        "role": "MathematicalKernel",
+        "schema_version": "omega.contract.v2",
+        "specification": {
+          "algebraic_structure": {
+            "carrier_type": "FockState / FermionicLattice / DiscreteFermionicHamiltonian / PartitionReceipt",
+            "operations": [
+              "FockState::is_occupied",
+              "jordan_wigner_hop_sign",
+              "preceding_count",
+              "car_annihilate",
+              "car_create",
+              "car_hop",
+              "FermionicLattice::new",
+              "DiscreteFermionicHamiltonian::new",
+              "DiscreteFermionicHamiltonian::compute_partition_functions",
+              "DiscreteFermionicHamiltonian::generate_sample_paths",
+              "benchmark_fock_lattice_scaling"
+            ]
+          },
+          "verification": {
+            "lean4_targets": [
+              "lean4/FermionSignCore.lean",
+              "lean4/FrustratedSpectrumObstruction.lean"
+            ],
+            "python_parity_test": "code/python/tests/test_fsp_Hubbard_Majorana_Parity.py",
+            "rust_test_command": "cargo test --manifest-path code/rust/src/fsp/Cargo.toml"
+          }
+        },
+        "status": "active_with_recorded_obligations",
+        "subject_role": "Bounded-domain Fock-space CAR algebra, Jordan-Wigner hop signs, discrete Hubbard Hamiltonian matrix construction over $\\mathbb{Q}$, Euler transfer matrices, Trotter path-sum partition functions, and cross-language JSON scaling benchmarks.",
+        "target": "L4A",
+        "title": "Fock-Space CAR Algebra, Discrete Fermionic Hamiltonian & Trotter Path Sums"
+      },
+      "sha256": "5d788ff7963b237d4e473c607a1635adcf8ab96d8745f38f9d39f8fe8b75d4dd"
+    },
+    {
+      "bytes": 1554,
+      "original_paths": [
+        "code/rust/src/fsp/fock.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/fsp/fock.rs\",\n    \"sha256\": \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/fsp/fock.rs\",\n      \"sha256\": \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\",\n  \"subject\": \"code/rust/src/fsp/fock.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/fock.rs",
+          "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/fsp/fock.rs",
+            "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d",
+        "subject": "code/rust/src/fsp/fock.rs"
+      },
+      "sha256": "9104177a25e7592e4939def6436c964eb52976755e1b2dca68c1c977e227c6b1"
+    }
+  ],
+  "current_contract": "9104177a25e7592e4939def6436c964eb52976755e1b2dca68c1c977e227c6b1",
+  "current_scoring": "5b8944104dedaa9d608be6eb38bcb801d5e8852ed0507952276e633dcec93b12",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/fsp/fock.contract.yaml": "44f9e5f491a671d2473b2e97b5d9ddac387b3e1b2824911c72727d5cb397a65f",
+    "code/rust/src/fsp/fock.rs.contract.yaml": "44f9e5f491a671d2473b2e97b5d9ddac387b3e1b2824911c72727d5cb397a65f",
+    "code/rust/src/fsp/fock.rs.scoring.yaml": "b393c3b0ece2762083b01513eade0a4155bc1a8e92c74cb2f820c17bfdcc53fd",
+    "code/rust/src/fsp/fock.scoring.yaml": "b393c3b0ece2762083b01513eade0a4155bc1a8e92c74cb2f820c17bfdcc53fd",
+    "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/fock.contract.yaml": "5d788ff7963b237d4e473c607a1635adcf8ab96d8745f38f9d39f8fe8b75d4dd",
+    "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/fock.rs.contract.yaml": "5d788ff7963b237d4e473c607a1635adcf8ab96d8745f38f9d39f8fe8b75d4dd",
+    "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/fock.rs.scoring.yaml": "a812f84bc69082e2c1a752294f61ee6e630e8a515e9f438c75cef3bda4d812cd",
+    "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/fock.scoring.yaml": "a812f84bc69082e2c1a752294f61ee6e630e8a515e9f438c75cef3bda4d812cd"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 6661,
+      "original_paths": [
+        "code/rust/src/fsp/fock.scoring.yaml",
+        "code/rust/src/fsp/fock.rs.scoring.yaml"
+      ],
+      "raw_utf8": "# YAML 1.2 (JSON syntax). AuthorityEffect: None.\n{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fsp/fock.rs\",\n    \"language\": \"Rust\",\n    \"sha256\": \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\"\n  },\n  \"profile\": \"Exact\",\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded-domain Fock-space CAR algebra, Jordan-Wigner hop signs, discrete Hubbard Hamiltonian matrix construction over $\\\\mathbb{Q}$, Euler transfer matrices, Trotter path-sum partition functions, and cross-language JSON scaling benchmarks.\",\n  \"architecture_target\": \"L4\",\n  \"engineering_target\": \"A\",\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"C\",\n  \"evaluation_timestamp\": \"2026-10-20T19:07:10+00:00\",\n  \"claim\": {\n    \"urn\": \"urn:tfqm:rust:fsp:fock\",\n    \"description\": \"Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\\\langle s \\\\rangle$, and cyclic Euler paths.\",\n    \"scope\": \"Only the source-bound finite runtime behavior in code/rust/src/fsp; no continuum derivation or authority promotion is certified.\"\n  },\n  \"contract\": {\n    \"status\": \"active_with_recorded_obligations\",\n    \"path\": \"code/rust/src/fsp/fock.contract.yaml\",\n    \"contract_id\": \"urn:tfqm:contract:rust:fsp:fock:v2.0.0\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/baseline.json\",\n      \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\",\n      \"sha256\": \"78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/summary.json\",\n      \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\",\n      \"sha256\": \"67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/mutations.json\",\n      \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\",\n      \"sha256\": \"6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/metric_receipt.json\",\n      \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\",\n      \"sha256\": \"75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9\"\n    }\n  ],\n  \"verification\": {\n    \"baseline_ok\": true,\n    \"restored_baseline_ok\": true,\n    \"source_snapshot_unchanged\": true,\n    \"compiled_scope\": \"tfqm_fsp isolated offline crate library tests; inspect the bound log for executed counts\",\n    \"local_mutant_ids\": [\n      \"FSP-FOCK-01-jw-hop-parity\",\n      \"FSP-FOCK-02-car-annihilate-up-sign\"\n    ],\n    \"current_manifest_assessment_complete\": false\n  },\n  \"mutation_accounting\": {\n    \"killed\": 2,\n    \"survived\": 0,\n    \"demonstrably_equivalent\": 0,\n    \"invalid\": 0,\n    \"inconclusive\": 0,\n    \"unrun\": 0,\n    \"conservative_ratio\": 1.0\n  },\n  \"structure\": {\n    \"tool\": \"syn 3.0.9 source AST\",\n    \"source_ast_parsed\": true,\n    \"expanded_ast\": false,\n    \"physical_lines\": 851,\n    \"parsed_production_functions\": 32,\n    \"max_production_ccn\": 11,\n    \"cognitive_complexity_upper_bound\": 21,\n    \"control_nesting\": 4,\n    \"metric_ceiling\": \"C\",\n    \"opaque_function_macros\": [],\n    \"functions_exceeding_A\": [\n      {\n        \"ccn\": 11,\n        \"cognitive_upper_bound\": 21,\n        \"control_nesting\": 3,\n        \"line\": 215,\n        \"name\": \"rectangular_grid\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"C\"\n      },\n      {\n        \"ccn\": 8,\n        \"cognitive_upper_bound\": 16,\n        \"control_nesting\": 4,\n        \"line\": 488,\n        \"name\": \"generate_sample_paths\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"B\"\n      },\n      {\n        \"ccn\": 11,\n        \"cognitive_upper_bound\": 1,\n        \"control_nesting\": 1,\n        \"line\": 614,\n        \"name\": \"benchmark_fock_lattice_scaling\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"B\"\n      }\n    ],\n    \"scope\": \"Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.\"\n  },\n  \"gate_review\": {\n    \"G1\": \"C: Declares `AuthorityEffect: None` and `#![forbid(unsafe_code)]`; matches Python `code/python/src/fsp/` and `fixtures/fock_lattice_scaling.json`.\",\n    \"G2\": \"C: Thermodynamic weights use exact `BigRational`, bit-shift bounds (`site < 32`, `num_sites < 32`) are enforced via `checked_shl`, and `beta > 0` / `trotter_steps > 0` are validated at entry. Capped at `C` due to `pub` struct fields (`RULE_RS_003`).\",\n    \"G3\": \"C: Zero `.unwrap()` calls in production code (`triangle()`, `square_plaquette()`, and `generate_sample_paths` hardened), and all `1u32 << site` shifts use `checked_shl`. Capped at `C` due to untyped `&'static str` errors and public struct fields.\",\n    \"G4\": \"C: 5 unit tests pass, covering CAR anticommutation, `jordan_wigner_hop_sign` parity across occupied intermediate sites, boundary refusals (`site >= 32`, `num_sites >= 32`, `beta <= 0`), triangle paths, and 8-site JSON fixture parity. Both designated mutants (`FSP-FOCK-01-jw-hop-parity`, `FSP-FOCK-02-car-annihilate-up-sign`) are killed ($R = 2/2 = 1.0$).\",\n    \"G5\": \"C: Calibrated `syn 3.0.9` AST metrics: `build_hamiltonian` and `generate_sample_paths` factored to Grade A; `rectangular_grid` has CCN = 11 (B), cognitive upper bound = 21 (C cap).\"\n  },\n  \"open_findings\": [\n    \"RULE_RS_003 (Gate 2 -> C, Gate 3 -> C): `FermionicLattice` and `DiscreteFermionicHamiltonian` expose `pub` fields; callers mutating `matrix` or `edges` after construction can violate constructor invariants.\",\n    \"Gate 5 -> C: `FermionicLattice::rectangular_grid` has cognitive upper bound 21 (C band: 21-25).\",\n    \"Immediate merge requested; further validation deferred. Five original package baselines passed; QM release failed in omega_engines. strict_invariants fix is committed but its retry was interrupted. No current complete assessment or mutation certification is claimed.\"\n  ],\n  \"assurance_limits\": [\n    \"Evaluation applies SCORING.md v2.0.0 fail-closed weakest-link grading (`composite_grade = min(G1..G5)`).\",\n    \"No mechanized Rust-to-Lean extraction, MIR crash-freedom proof, or global allocator totality is claimed.\"\n  ],\n  \"assessment_status\": \"WITHDRAWN_PENDING_SOURCE_BOUND_REVIEW\",\n  \"capability_status\": \"provisional_unverified\",\n  \"profile_status\": \"declared_target_unverified\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "architecture_target": "L4",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/fock.rs",
+          "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+        },
+        "assessment_status": "WITHDRAWN_PENDING_SOURCE_BOUND_REVIEW",
+        "assurance_limits": [
+          "Evaluation applies SCORING.md v2.0.0 fail-closed weakest-link grading (`composite_grade = min(G1..G5)`).",
+          "No mechanized Rust-to-Lean extraction, MIR crash-freedom proof, or global allocator totality is claimed."
+        ],
+        "capability_status": "provisional_unverified",
+        "claim": {
+          "description": "Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\langle s \\rangle$, and cyclic Euler paths.",
+          "scope": "Only the source-bound finite runtime behavior in code/rust/src/fsp; no continuum derivation or authority promotion is certified.",
+          "urn": "urn:tfqm:rust:fsp:fock"
+        },
+        "composite_grade": null,
+        "contract": {
+          "contract_id": "urn:tfqm:contract:rust:fsp:fock:v2.0.0",
+          "path": "code/rust/src/fsp/fock.contract.yaml",
+          "status": "active_with_recorded_obligations"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-10-20T19:07:10+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9"
+          }
+        ],
+        "gate_review": {
+          "G1": "C: Declares `AuthorityEffect: None` and `#![forbid(unsafe_code)]`; matches Python `code/python/src/fsp/` and `fixtures/fock_lattice_scaling.json`.",
+          "G2": "C: Thermodynamic weights use exact `BigRational`, bit-shift bounds (`site < 32`, `num_sites < 32`) are enforced via `checked_shl`, and `beta > 0` / `trotter_steps > 0` are validated at entry. Capped at `C` due to `pub` struct fields (`RULE_RS_003`).",
+          "G3": "C: Zero `.unwrap()` calls in production code (`triangle()`, `square_plaquette()`, and `generate_sample_paths` hardened), and all `1u32 << site` shifts use `checked_shl`. Capped at `C` due to untyped `&'static str` errors and public struct fields.",
+          "G4": "C: 5 unit tests pass, covering CAR anticommutation, `jordan_wigner_hop_sign` parity across occupied intermediate sites, boundary refusals (`site >= 32`, `num_sites >= 32`, `beta <= 0`), triangle paths, and 8-site JSON fixture parity. Both designated mutants (`FSP-FOCK-01-jw-hop-parity`, `FSP-FOCK-02-car-annihilate-up-sign`) are killed ($R = 2/2 = 1.0$).",
+          "G5": "C: Calibrated `syn 3.0.9` AST metrics: `build_hamiltonian` and `generate_sample_paths` factored to Grade A; `rectangular_grid` has CCN = 11 (B), cognitive upper bound = 21 (C cap)."
+        },
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "C",
+        "is_complete": false,
+        "level": "L3",
+        "level_basis": "Bounded-domain Fock-space CAR algebra, Jordan-Wigner hop signs, discrete Hubbard Hamiltonian matrix construction over $\\mathbb{Q}$, Euler transfer matrices, Trotter path-sum partition functions, and cross-language JSON scaling benchmarks.",
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 2,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_findings": [
+          "RULE_RS_003 (Gate 2 -> C, Gate 3 -> C): `FermionicLattice` and `DiscreteFermionicHamiltonian` expose `pub` fields; callers mutating `matrix` or `edges` after construction can violate constructor invariants.",
+          "Gate 5 -> C: `FermionicLattice::rectangular_grid` has cognitive upper bound 21 (C band: 21-25).",
+          "Immediate merge requested; further validation deferred. Five original package baselines passed; QM release failed in omega_engines. strict_invariants fix is committed but its retry was interrupted. No current complete assessment or mutation certification is claimed."
+        ],
+        "profile": "Exact",
+        "profile_status": "declared_target_unverified",
+        "schema_version": "2.0.0",
+        "score_token": null,
+        "structure": {
+          "cognitive_complexity_upper_bound": 21,
+          "control_nesting": 4,
+          "expanded_ast": false,
+          "functions_exceeding_A": [
+            {
+              "ccn": 11,
+              "cognitive_upper_bound": 21,
+              "control_nesting": 3,
+              "line": 215,
+              "metric_ceiling": "C",
+              "name": "rectangular_grid",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 8,
+              "cognitive_upper_bound": 16,
+              "control_nesting": 4,
+              "line": 488,
+              "metric_ceiling": "B",
+              "name": "generate_sample_paths",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 11,
+              "cognitive_upper_bound": 1,
+              "control_nesting": 1,
+              "line": 614,
+              "metric_ceiling": "B",
+              "name": "benchmark_fock_lattice_scaling",
+              "opaque_macros": []
+            }
+          ],
+          "max_production_ccn": 11,
+          "metric_ceiling": "C",
+          "opaque_function_macros": [],
+          "parsed_production_functions": 32,
+          "physical_lines": 851,
+          "scope": "Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.",
+          "source_ast_parsed": true,
+          "tool": "syn 3.0.9 source AST"
+        },
+        "verification": {
+          "baseline_ok": true,
+          "compiled_scope": "tfqm_fsp isolated offline crate library tests; inspect the bound log for executed counts",
+          "current_manifest_assessment_complete": false,
+          "local_mutant_ids": [
+            "FSP-FOCK-01-jw-hop-parity",
+            "FSP-FOCK-02-car-annihilate-up-sign"
+          ],
+          "restored_baseline_ok": true,
+          "source_snapshot_unchanged": true
+        }
+      },
+      "sha256": "b393c3b0ece2762083b01513eade0a4155bc1a8e92c74cb2f820c17bfdcc53fd"
+    },
+    {
+      "bytes": 5656,
+      "original_paths": [
+        "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/fock.scoring.yaml",
+        "evidence/quality/fsp/recovered-originals/code/rust/src/fsp/fock.rs.scoring.yaml"
+      ],
+      "raw_utf8": "# =============================================================================\n# SCORING.md v2.0.0 FIVE-GATE EVALUATION RECORD\n# AuthorityEffect: None\n# =============================================================================\nschema_version: \"2.0.0\"\nAuthorityEffect: \"None\"\nartifact:\n  path: \"code/rust/src/fsp/fock.rs\"\n  language: \"Rust\"\n  sha256: \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\"\nprofile: \"Exact\"\nlevel: \"L3\"\nlevel_basis: \"Bounded-domain Fock-space CAR algebra, Jordan-Wigner hop signs, discrete Hubbard Hamiltonian matrix construction over $\\\\mathbb{Q}$, Euler transfer matrices, Trotter path-sum partition functions, and cross-language JSON scaling benchmarks.\"\narchitecture_target: \"L4\"\nengineering_target: \"A\"\ngates:\n  G1: \"C\"\n  G2: \"C\"\n  G3: \"C\"\n  G4: \"C\"\n  G5: \"C\"\ncomposite_grade: \"C\"\nscore_token: \"L3C\"\nis_complete: true\ngrade_ceiling: \"C\"\nevaluation_timestamp: \"2026-10-20T00:26:11+00:00\"\nclaim:\n  urn: \"urn:tfqm:rust:fsp:fock\"\n  description: \"Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\\\langle s \\\\rangle$, and cyclic Euler paths.\"\n  scope: \"Only the source-bound finite runtime behavior in code/rust/src/fsp; no continuum derivation or authority promotion is certified.\"\ncontract:\n  status: \"active_with_recorded_obligations\"\n  path: \"code/rust/src/fsp/fock.contract.yaml\"\n  contract_id: \"urn:tfqm:contract:rust:fsp:fock:v2.0.0\"\nevidence:\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/baseline.json\", \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\", \"sha256\": \"db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/summary.json\", \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\", \"sha256\": \"89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/mutations.json\", \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\", \"sha256\": \"829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f\"}\n  - {\"path\": \"evidence/quality/fsp/20261020T002611Z/metric_receipt.json\", \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\", \"sha256\": \"a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b\"}\nverification:\n  baseline_ok: true\n  restored_baseline_ok: true\n  source_snapshot_unchanged: true\n  compiled_scope: \"tfqm_fsp standalone offline crate test suite (19 tests)\"\n  local_mutant_ids:\n    - \"FSP-FOCK-01-jw-hop-parity\"\n    - \"FSP-FOCK-02-car-annihilate-up-sign\"\nmutation_accounting:\n  killed: 2\n  survived: 0\n  demonstrably_equivalent: 0\n  invalid: 0\n  inconclusive: 0\n  unrun: 0\n  conservative_ratio: 1.0\nstructure:\n  tool: \"syn 3.0.9 source AST\"\n  source_ast_parsed: true\n  expanded_ast: false\n  physical_lines: 851\n  parsed_production_functions: 32\n  max_production_ccn: 11\n  cognitive_complexity_upper_bound: 21\n  control_nesting: 4\n  metric_ceiling: \"C\"\n  opaque_function_macros: []\n  functions_exceeding_A:\n    - ccn: 11\n      cognitive_upper_bound: 21\n      control_nesting: 3\n      line: 215\n      name: \"rectangular_grid\"\n      opaque_macros: []\n      metric_ceiling: \"C\"\n    - ccn: 8\n      cognitive_upper_bound: 16\n      control_nesting: 4\n      line: 488\n      name: \"generate_sample_paths\"\n      opaque_macros: []\n      metric_ceiling: \"B\"\n    - ccn: 11\n      cognitive_upper_bound: 1\n      control_nesting: 1\n      line: 614\n      name: \"benchmark_fock_lattice_scaling\"\n      opaque_macros: []\n      metric_ceiling: \"B\"\n  scope: \"Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.\"\ngate_review:\n  G1: \"C: Declares `AuthorityEffect: None` and `#![forbid(unsafe_code)]`; matches Python `code/python/src/fsp/` and `fixtures/fock_lattice_scaling.json`.\"\n  G2: \"C: Thermodynamic weights use exact `BigRational`, bit-shift bounds (`site < 32`, `num_sites < 32`) are enforced via `checked_shl`, and `beta > 0` / `trotter_steps > 0` are validated at entry. Capped at `C` due to `pub` struct fields (`RULE_RS_003`).\"\n  G3: \"C: Zero `.unwrap()` calls in production code (`triangle()`, `square_plaquette()`, and `generate_sample_paths` hardened), and all `1u32 << site` shifts use `checked_shl`. Capped at `C` due to untyped `&'static str` errors and public struct fields.\"\n  G4: \"C: 5 unit tests pass, covering CAR anticommutation, `jordan_wigner_hop_sign` parity across occupied intermediate sites, boundary refusals (`site >= 32`, `num_sites >= 32`, `beta <= 0`), triangle paths, and 8-site JSON fixture parity. Both designated mutants (`FSP-FOCK-01-jw-hop-parity`, `FSP-FOCK-02-car-annihilate-up-sign`) are killed ($R = 2/2 = 1.0$).\"\n  G5: \"C: Calibrated `syn 3.0.9` AST metrics: `build_hamiltonian` and `generate_sample_paths` factored to Grade A; `rectangular_grid` has CCN = 11 (B), cognitive upper bound = 21 (C cap).\"\nopen_findings:\n  - \"RULE_RS_003 (Gate 2 -> C, Gate 3 -> C): `FermionicLattice` and `DiscreteFermionicHamiltonian` expose `pub` fields; callers mutating `matrix` or `edges` after construction can violate constructor invariants.\"\n  - \"Gate 5 -> C: `FermionicLattice::rectangular_grid` has cognitive upper bound 21 (C band: 21-25).\"\nassurance_limits:\n  - \"Evaluation applies SCORING.md v2.0.0 fail-closed weakest-link grading (`composite_grade = min(G1..G5)`).\"\n  - \"No mechanized Rust-to-Lean extraction, MIR crash-freedom proof, or global allocator totality is claimed.\"\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "architecture_target": "L4",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/fock.rs",
+          "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+        },
+        "assurance_limits": [
+          "Evaluation applies SCORING.md v2.0.0 fail-closed weakest-link grading (`composite_grade = min(G1..G5)`).",
+          "No mechanized Rust-to-Lean extraction, MIR crash-freedom proof, or global allocator totality is claimed."
+        ],
+        "claim": {
+          "description": "Construct exact rational Fock-space Hubbard Hamiltonians, evaluate CAR creation/annihilation/hopping with Jordan-Wigner signs, and compute Trotter partition functions $Z_F, Z_B$, average sign $\\langle s \\rangle$, and cyclic Euler paths.",
+          "scope": "Only the source-bound finite runtime behavior in code/rust/src/fsp; no continuum derivation or authority promotion is certified.",
+          "urn": "urn:tfqm:rust:fsp:fock"
+        },
+        "composite_grade": "C",
+        "contract": {
+          "contract_id": "urn:tfqm:contract:rust:fsp:fock:v2.0.0",
+          "path": "code/rust/src/fsp/fock.contract.yaml",
+          "status": "active_with_recorded_obligations"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-10-20T00:26:11+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b"
+          }
+        ],
+        "gate_review": {
+          "G1": "C: Declares `AuthorityEffect: None` and `#![forbid(unsafe_code)]`; matches Python `code/python/src/fsp/` and `fixtures/fock_lattice_scaling.json`.",
+          "G2": "C: Thermodynamic weights use exact `BigRational`, bit-shift bounds (`site < 32`, `num_sites < 32`) are enforced via `checked_shl`, and `beta > 0` / `trotter_steps > 0` are validated at entry. Capped at `C` due to `pub` struct fields (`RULE_RS_003`).",
+          "G3": "C: Zero `.unwrap()` calls in production code (`triangle()`, `square_plaquette()`, and `generate_sample_paths` hardened), and all `1u32 << site` shifts use `checked_shl`. Capped at `C` due to untyped `&'static str` errors and public struct fields.",
+          "G4": "C: 5 unit tests pass, covering CAR anticommutation, `jordan_wigner_hop_sign` parity across occupied intermediate sites, boundary refusals (`site >= 32`, `num_sites >= 32`, `beta <= 0`), triangle paths, and 8-site JSON fixture parity. Both designated mutants (`FSP-FOCK-01-jw-hop-parity`, `FSP-FOCK-02-car-annihilate-up-sign`) are killed ($R = 2/2 = 1.0$).",
+          "G5": "C: Calibrated `syn 3.0.9` AST metrics: `build_hamiltonian` and `generate_sample_paths` factored to Grade A; `rectangular_grid` has CCN = 11 (B), cognitive upper bound = 21 (C cap)."
+        },
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "C"
+        },
+        "grade_ceiling": "C",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded-domain Fock-space CAR algebra, Jordan-Wigner hop signs, discrete Hubbard Hamiltonian matrix construction over $\\mathbb{Q}$, Euler transfer matrices, Trotter path-sum partition functions, and cross-language JSON scaling benchmarks.",
+        "mutation_accounting": {
+          "conservative_ratio": 1.0,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 2,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_findings": [
+          "RULE_RS_003 (Gate 2 -> C, Gate 3 -> C): `FermionicLattice` and `DiscreteFermionicHamiltonian` expose `pub` fields; callers mutating `matrix` or `edges` after construction can violate constructor invariants.",
+          "Gate 5 -> C: `FermionicLattice::rectangular_grid` has cognitive upper bound 21 (C band: 21-25)."
+        ],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L3C",
+        "structure": {
+          "cognitive_complexity_upper_bound": 21,
+          "control_nesting": 4,
+          "expanded_ast": false,
+          "functions_exceeding_A": [
+            {
+              "ccn": 11,
+              "cognitive_upper_bound": 21,
+              "control_nesting": 3,
+              "line": 215,
+              "metric_ceiling": "C",
+              "name": "rectangular_grid",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 8,
+              "cognitive_upper_bound": 16,
+              "control_nesting": 4,
+              "line": 488,
+              "metric_ceiling": "B",
+              "name": "generate_sample_paths",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 11,
+              "cognitive_upper_bound": 1,
+              "control_nesting": 1,
+              "line": 614,
+              "metric_ceiling": "B",
+              "name": "benchmark_fock_lattice_scaling",
+              "opaque_macros": []
+            }
+          ],
+          "max_production_ccn": 11,
+          "metric_ceiling": "C",
+          "opaque_function_macros": [],
+          "parsed_production_functions": 32,
+          "physical_lines": 851,
+          "scope": "Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.",
+          "source_ast_parsed": true,
+          "tool": "syn 3.0.9 source AST"
+        },
+        "verification": {
+          "baseline_ok": true,
+          "compiled_scope": "tfqm_fsp standalone offline crate test suite (19 tests)",
+          "local_mutant_ids": [
+            "FSP-FOCK-01-jw-hop-parity",
+            "FSP-FOCK-02-car-annihilate-up-sign"
+          ],
+          "restored_baseline_ok": true,
+          "source_snapshot_unchanged": true
+        }
+      },
+      "sha256": "a812f84bc69082e2c1a752294f61ee6e630e8a515e9f438c75cef3bda4d812cd"
+    },
+    {
+      "bytes": 5439,
+      "original_paths": [
+        "code/rust/src/fsp/fock.contract.score.yaml#scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/fsp/fock.rs\",\n    \"sha256\": \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"phase\": \"production-and-checker-review\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"B\"\n  },\n  \"basis\": {\n    \"G1\": \"Claim URN urn:omega:fqm:fsp:fock:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.\",\n    \"G2\": \"Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.\",\n    \"G3\": \"Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.\",\n    \"G4\": \"Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.\",\n    \"G5\": \"Calibrated AST control bounds: CCN 11 <= 15 (B), nesting depth 4 <= 4 (B); Gate 5 ceiling B under SCORING.md §3.5.\"\n  },\n  \"metrics\": {\n    \"radon_ccn\": 11,\n    \"lizard_ccn\": 11,\n    \"weighted_control_upper_bound\": 21,\n    \"control_nesting\": 4\n  },\n  \"is_complete\": true,\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L4C\",\n  \"requested_target\": \"L4E or higher\",\n  \"target_achieved\": true,\n  \"target_scope\": \"This exact source revision only.\",\n  \"open_higher_grade_findings\": [\n    \"Full downstream provenance and provider audits\",\n    \"Formal or exhaustive semantic/failure assurance\",\n    \"Independent alternate checker\",\n    \"Measured peak allocation and process deadline bounds\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/baseline.json\",\n      \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\",\n      \"sha256\": \"78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/summary.json\",\n      \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\",\n      \"sha256\": \"67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/mutations.json\",\n      \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\",\n      \"sha256\": \"6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T190710Z/metric_receipt.json\",\n      \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\",\n      \"sha256\": \"75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T002611Z/baseline.json\",\n      \"scope\": \"Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.\",\n      \"sha256\": \"db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T002611Z/summary.json\",\n      \"scope\": \"Source snapshot invariance and complete six-outcome mutation accounting summary.\",\n      \"sha256\": \"89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T002611Z/mutations.json\",\n      \"scope\": \"Designated semantic fault injection runs and per-mutant log hashes.\",\n      \"sha256\": \"829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f\"\n    },\n    {\n      \"path\": \"evidence/quality/fsp/20261020T002611Z/metric_receipt.json\",\n      \"scope\": \"Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.\",\n      \"sha256\": \"a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b\"\n    }\n  ],\n  \"structure\": {\n    \"tool\": \"syn 3.0.9 source AST\",\n    \"source_ast_parsed\": true,\n    \"expanded_ast\": false,\n    \"physical_lines\": 851,\n    \"parsed_production_functions\": 32,\n    \"max_production_ccn\": 11,\n    \"cognitive_complexity_upper_bound\": 21,\n    \"control_nesting\": 4,\n    \"metric_ceiling\": \"C\",\n    \"opaque_function_macros\": [],\n    \"functions_exceeding_A\": [\n      {\n        \"ccn\": 11,\n        \"cognitive_upper_bound\": 21,\n        \"control_nesting\": 3,\n        \"line\": 215,\n        \"name\": \"rectangular_grid\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"C\"\n      },\n      {\n        \"ccn\": 8,\n        \"cognitive_upper_bound\": 16,\n        \"control_nesting\": 4,\n        \"line\": 488,\n        \"name\": \"generate_sample_paths\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"B\"\n      },\n      {\n        \"ccn\": 11,\n        \"cognitive_upper_bound\": 1,\n        \"control_nesting\": 1,\n        \"line\": 614,\n        \"name\": \"benchmark_fock_lattice_scaling\",\n        \"opaque_macros\": [],\n        \"metric_ceiling\": \"B\"\n      }\n    ],\n    \"scope\": \"Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.\"\n  }\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/fock.rs",
+          "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+        },
+        "basis": {
+          "G1": "Claim URN urn:omega:fqm:fsp:fock:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.",
+          "G2": "Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.",
+          "G3": "Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.",
+          "G4": "Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.",
+          "G5": "Calibrated AST control bounds: CCN 11 <= 15 (B), nesting depth 4 <= 4 (B); Gate 5 ceiling B under SCORING.md §3.5."
+        },
+        "composite_grade": "C",
+        "evidence": [
+          {
+            "path": "SCORING.md",
+            "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "78c5f43e8ee22da2033b00b54df6b9b56723b3d1762c65958fb9dceb9be460fc"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "67e1f05655597b1af15d34c7d23d28d6a2c5457722639923e0bfce6eb0da2b50"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "6c49cf946acb882301064b27663424761a232ae06bd8d7459af6b78b358ddc92"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T190710Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "75e207ea1e8dcec4cde37baff310d3d8cab8c66565f34724448d93af2585fbc9"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/baseline.json",
+            "scope": "Scoped offline cargo test baseline receipt and log hash for tfqm_fsp.",
+            "sha256": "db05d7096c8506a0bccc8812f236c9b417bd473a530cc6ec4cee7eacccb4a380"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/summary.json",
+            "scope": "Source snapshot invariance and complete six-outcome mutation accounting summary.",
+            "sha256": "89460c15f087cb112eeaceda284431481373fea15e34f68296d6531c96e8d3d5"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/mutations.json",
+            "scope": "Designated semantic fault injection runs and per-mutant log hashes.",
+            "sha256": "829e77a5a7944d14ebb4e53c3323a910592910c962e7af331fd405ab2cd6535f"
+          },
+          {
+            "path": "evidence/quality/fsp/20261020T002611Z/metric_receipt.json",
+            "scope": "Calibrated syn 3.0.9 source AST complexity receipt and tool-source hashes.",
+            "sha256": "a96ad46c87d079dc2ff14f7fa7083631b76cc93507f515c8d9d2a784369f322b"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "B"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.",
+        "metrics": {
+          "control_nesting": 4,
+          "lizard_ccn": 11,
+          "radon_ccn": 11,
+          "weighted_control_upper_bound": 21
+        },
+        "open_higher_grade_findings": [
+          "Full downstream provenance and provider audits",
+          "Formal or exhaustive semantic/failure assurance",
+          "Independent alternate checker",
+          "Measured peak allocation and process deadline bounds"
+        ],
+        "phase": "production-and-checker-review",
+        "profile": "Exact",
+        "requested_target": "L4E or higher",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "score_token": "L4C",
+        "structure": {
+          "cognitive_complexity_upper_bound": 21,
+          "control_nesting": 4,
+          "expanded_ast": false,
+          "functions_exceeding_A": [
+            {
+              "ccn": 11,
+              "cognitive_upper_bound": 21,
+              "control_nesting": 3,
+              "line": 215,
+              "metric_ceiling": "C",
+              "name": "rectangular_grid",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 8,
+              "cognitive_upper_bound": 16,
+              "control_nesting": 4,
+              "line": 488,
+              "metric_ceiling": "B",
+              "name": "generate_sample_paths",
+              "opaque_macros": []
+            },
+            {
+              "ccn": 11,
+              "cognitive_upper_bound": 1,
+              "control_nesting": 1,
+              "line": 614,
+              "metric_ceiling": "B",
+              "name": "benchmark_fock_lattice_scaling",
+              "opaque_macros": []
+            }
+          ],
+          "max_production_ccn": 11,
+          "metric_ceiling": "C",
+          "opaque_function_macros": [],
+          "parsed_production_functions": 32,
+          "physical_lines": 851,
+          "scope": "Explicit source functions only; macro-generated functions, compiler expansion and runtime cost require separate assessment.",
+          "source_ast_parsed": true,
+          "tool": "syn 3.0.9 source AST"
+        },
+        "target_achieved": true,
+        "target_scope": "This exact source revision only."
+      },
+      "sha256": "a8f3aa89f57cb2a757189c8df72bf2bbda5bb8f6686498bd1824241b1297b359"
+    },
+    {
+      "bytes": 1558,
+      "original_paths": [
+        "code/rust/src/fsp/fock.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/fsp/fock.rs\",\n    \"sha256\": \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/fsp/fock.rs\",\n      \"sha256\": \"2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Exact\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/fsp/fock.rs",
+          "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/fsp/fock.rs",
+            "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Exact",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5b8944104dedaa9d608be6eb38bcb801d5e8852ed0507952276e633dcec93b12"
+    }
+  ]
+}

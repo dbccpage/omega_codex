@@ -1,0 +1,22 @@
+[package]
+name = "tfqm_variety_fisher"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+
+[lib]
+name = "tfqm_variety_fisher"
+path = "lib.rs"
+
+[features]
+default = []
+
+[dependencies]
+num-rational = "0.4"
+num-bigint = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+
+# Contract governance hook (build.rs); see governance/README.md.
+[build-dependencies]
+governance = { path = "../governance" }

@@ -1,0 +1,347 @@
+
+use std::collections::{BTreeMap, BTreeSet};
+
+use serde::Serialize;
+
+use crate::error::WdpError;
+use crate::types::{blake3_digest, AuthorityEffect};
+
+fn invalid(detail: &str) -> WdpError {
+    WdpError::InvalidInput {
+        detail: detail.to_owned(),
+    }
+}
+
+fn digest<T: Serialize + ?Sized>(data: &T) -> Result<String, WdpError> {
+    serde_json::to_vec(data)
+        .map(|bytes| blake3_digest(&bytes))
+        .map_err(|_| invalid("profile receipt serialization failed"))
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct FiniteProfile {
+    table: BTreeMap<String, bool>,
+    admitted: BTreeSet<String>,
+    refused: BTreeSet<String>,
+    budget: usize,
+}
+
+impl FiniteProfile {
+    pub fn new(
+        table: Vec<(String, bool)>,
+        admitted: BTreeSet<String>,
+        refused: BTreeSet<String>,
+        budget: usize,
+    ) -> Result<Self, WdpError> {
+        let mut checked = BTreeMap::new();
+        for (query, value) in table {
+            if checked.insert(query, value).is_some() {
+                return Err(invalid("duplicate query in semantic table"));
+            }
+        }
+        if admitted.iter().any(|query| !checked.contains_key(query))
+            || !refused.is_subset(&admitted)
+        {
+            return Err(invalid(
+                "admission and policy must reference declared queries",
+            ));
+        }
+        Ok(Self {
+            table: checked,
+            admitted,
+            refused,
+            budget,
+        })
+    }
+
+    pub fn table(&self) -> &BTreeMap<String, bool> {
+        &self.table
+    }
+
+    pub fn admitted(&self) -> &BTreeSet<String> {
+        &self.admitted
+    }
+
+    pub fn refused(&self) -> &BTreeSet<String> {
+        &self.refused
+    }
+
+    pub fn budget(&self) -> usize {
+        self.budget
+    }
+
+    pub fn verify_evidence(&self, evidence: &TableEvidence) -> bool {
+        self.table.get(&evidence.query) == Some(&evidence.value)
+    }
+
+    pub fn status_guards(
+        &self,
+        query: &str,
+        candidates: &[TableEvidence],
+    ) -> Result<[bool; 5], WdpError> {
+        if !self.table.contains_key(query) {
+            return Err(invalid("query is outside the declared ambient grammar"));
+        }
+        let admitted = self.admitted.contains(query);
+        let allowed = admitted && !self.refused.contains(query);
+        let mut proved = false;
+        let mut refuted = false;
+        if allowed {
+            for candidate in candidates.iter().take(self.budget) {
+                if candidate.query == query && self.verify_evidence(candidate) {
+                    proved |= candidate.value;
+                    refuted |= !candidate.value;
+                }
+            }
+        }
+        Ok([
+            proved,
+            refuted,
+            allowed && !proved && !refuted,
+            !admitted,
+            admitted && !allowed,
+        ])
+    }
+
+    pub fn evaluate(
+        &self,
+        query: &str,
+        candidates: &[TableEvidence],
+    ) -> Result<ProfileStatus, WdpError> {
+        let guards = self.status_guards(query, candidates)?;
+        let statuses = [
+            ProfileStatus::Proved,
+            ProfileStatus::Refuted,
+            ProfileStatus::Undetermined,
+            ProfileStatus::OutsideProfile,
+            ProfileStatus::Refused,
+        ];
+        let mut selected = statuses
+            .into_iter()
+            .zip(guards)
+            .filter_map(|(status, holds)| holds.then_some(status));
+        let result = selected
+            .next()
+            .ok_or_else(|| invalid("profile status predicates are not exhaustive"))?;
+        if selected.next().is_some() {
+            return Err(invalid("profile status predicates are not exclusive"));
+        }
+        Ok(result)
+    }
+
+    pub fn evaluate_with_receipt(
+        &self,
+        query: &str,
+        candidates: &[TableEvidence],
+    ) -> Result<ProfileEvaluationReceipt, WdpError> {
+        let status = self.evaluate(query, candidates)?;
+        let allowed = self.admitted.contains(query) && !self.refused.contains(query);
+        let replayed_count = if allowed {
+            candidates.len().min(self.budget)
+        } else {
+            0
+        };
+        let mut receipt = ProfileEvaluationReceipt {
+            query: query.to_owned(),
+            status,
+            replayed_count,
+            profile_digest: digest(self)?,
+            candidates_digest: digest(candidates)?,
+            receipt_digest: String::new(),
+            authority_effect: AuthorityEffect::None,
+        };
+        receipt.receipt_digest = receipt.recompute_digest()?;
+        Ok(receipt)
+    }
+
+    pub fn verify_receipt(
+        &self,
+        query: &str,
+        candidates: &[TableEvidence],
+        receipt: &ProfileEvaluationReceipt,
+    ) -> Result<(), WdpError> {
+        let recomputed = self.evaluate_with_receipt(query, candidates)?;
+        if *receipt != recomputed {
+            return Err(invalid(
+                "profile receipt differs from independent semantic replay",
+            ));
+        }
+        Ok(())
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct TableEvidence {
+    pub query: String,
+    pub value: bool,
+}
+
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
+pub enum ProfileStatus {
+    Proved,
+    Refuted,
+    Undetermined,
+    OutsideProfile,
+    Refused,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct ProfileEvaluationReceipt {
+    pub query: String,
+    pub status: ProfileStatus,
+    pub replayed_count: usize,
+    pub profile_digest: String,
+    pub candidates_digest: String,
+    pub receipt_digest: String,
+    pub authority_effect: AuthorityEffect,
+}
+
+impl ProfileEvaluationReceipt {
+    pub fn recompute_digest(&self) -> Result<String, WdpError> {
+        digest(&(
+            &self.query,
+            self.status,
+            self.replayed_count,
+            &self.profile_digest,
+            &self.candidates_digest,
+            self.authority_effect,
+        ))
+    }
+}
+
+#[derive(Debug, Clone, Serialize)]
+pub struct ProfileTransport {
+    source: FiniteProfile,
+    target: FiniteProfile,
+    mapping: BTreeMap<String, String>,
+}
+
+impl ProfileTransport {
+    pub fn new(
+        source: FiniteProfile,
+        target: FiniteProfile,
+        mapping: Vec<(String, String)>,
+    ) -> Result<Self, WdpError> {
+        let mut checked = BTreeMap::new();
+        for (query, encoded) in mapping {
+            if checked.insert(query, encoded).is_some() {
+                return Err(invalid("transport repeats a source query"));
+            }
+        }
+        if checked.len() != source.table.len()
+            || checked
+                .keys()
+                .any(|query| !source.table.contains_key(query))
+        {
+            return Err(invalid(
+                "transport must encode every source query exactly once",
+            ));
+        }
+        if checked.values().collect::<BTreeSet<_>>().len() != checked.len() {
+            return Err(invalid("transport must be injective"));
+        }
+        for (query, encoded) in &checked {
+            if target.table.get(encoded) != source.table.get(query) {
+                return Err(invalid(
+                    "transport does not preserve the declared Boolean model",
+                ));
+            }
+        }
+        Ok(Self {
+            source,
+            target,
+            mapping: checked,
+        })
+    }
+
+    pub fn source(&self) -> &FiniteProfile {
+        &self.source
+    }
+
+    pub fn target(&self) -> &FiniteProfile {
+        &self.target
+    }
+
+    pub fn transport_evidence(&self, evidence: &TableEvidence) -> Result<TableEvidence, WdpError> {
+        if !self.source.verify_evidence(evidence) {
+            return Err(invalid("source evidence failed semantic replay"));
+        }
+        let query = self
+            .mapping
+            .get(&evidence.query)
+            .ok_or_else(|| invalid("source evidence query has no encoding"))?;
+        let transported = TableEvidence {
+            query: query.clone(),
+            value: evidence.value,
+        };
+        if !self.target.verify_evidence(&transported) {
+            return Err(invalid("target evidence failed semantic replay"));
+        }
+        Ok(transported)
+    }
+
+    pub fn replay_target(
+        &self,
+        source_query: &str,
+        candidates: &[TableEvidence],
+    ) -> Result<TransportEvaluationReceipt, WdpError> {
+        let encoded = self
+            .mapping
+            .get(source_query)
+            .ok_or_else(|| invalid("transported query is outside the source grammar"))?;
+        let transported = candidates
+            .iter()
+            .map(|evidence| self.transport_evidence(evidence))
+            .collect::<Result<Vec<_>, _>>()?;
+        let source_receipt = self
+            .source
+            .evaluate_with_receipt(source_query, candidates)?;
+        let target_receipt = self.target.evaluate_with_receipt(encoded, &transported)?;
+        let mut receipt = TransportEvaluationReceipt {
+            transported_candidates: transported,
+            source_receipt,
+            target_receipt,
+            transport_digest: digest(self)?,
+            receipt_digest: String::new(),
+            authority_effect: AuthorityEffect::None,
+        };
+        receipt.receipt_digest = receipt.recompute_digest()?;
+        Ok(receipt)
+    }
+
+    pub fn verify_target_replay(
+        &self,
+        source_query: &str,
+        candidates: &[TableEvidence],
+        receipt: &TransportEvaluationReceipt,
+    ) -> Result<(), WdpError> {
+        if *receipt != self.replay_target(source_query, candidates)? {
+            return Err(invalid(
+                "transport receipt differs from checked target replay",
+            ));
+        }
+        Ok(())
+    }
+}
+
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct TransportEvaluationReceipt {
+    pub transported_candidates: Vec<TableEvidence>,
+    pub source_receipt: ProfileEvaluationReceipt,
+    pub target_receipt: ProfileEvaluationReceipt,
+    pub transport_digest: String,
+    pub receipt_digest: String,
+    pub authority_effect: AuthorityEffect,
+}
+
+impl TransportEvaluationReceipt {
+    pub fn recompute_digest(&self) -> Result<String, WdpError> {
+        digest(&(
+            &self.transported_candidates,
+            &self.source_receipt,
+            &self.target_receipt,
+            &self.transport_digest,
+            self.authority_effect,
+        ))
+    }
+}

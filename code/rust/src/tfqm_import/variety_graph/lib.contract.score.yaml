@@ -1,0 +1,847 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/variety_graph/lib.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/variety_graph/lib.rs",
+      "sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "The library accepts 2 to 11 points; the census refuses n above 8 without an explicit allowance; the runs recorded are N <= 7.",
+      "Finite model only; no statement about larger N, the ring model or the continuum.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/variety_graph/lib.rs",
+        "sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/variety_graph_engine/admissions.json",
+        "sha256": "8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/variety_graph_engine/mutation_receipt.json",
+        "sha256": "b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/variety_graph_engine/n6_output.txt",
+        "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+      },
+      {
+        "path": "dag/derivations/evidence/least_action/variety_graph_engine/n7_output.txt",
+        "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.",
+    "role": "source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7",
+    "subject": "code/rust/src/variety_graph/lib.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1668,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#assessment"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Coverage baseline only; tests exist in lib.rs but no gate grade is claimed.\",\n    \"Finite model only: graphs on N <= 7 points; no statement about larger N or the continuum.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count and canonical forms; checks Leibnizian iff trivial automorphism group on every connected labelled graph.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count and canonical forms; checks Leibnizian iff trivial automorphism group on every connected labelled graph.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2\",\n  \"subject\": \"code/rust/src/variety_graph/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Coverage baseline only; tests exist in lib.rs but no gate grade is claimed.",
+          "Finite model only: graphs on N <= 7 points; no statement about larger N or the continuum."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count and canonical forms; checks Leibnizian iff trivial automorphism group on every connected labelled graph.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count and canonical forms; checks Leibnizian iff trivial automorphism group on every connected labelled graph.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2",
+        "subject": "code/rust/src/variety_graph/lib.rs"
+      },
+      "sha256": "d7888b1e8196011c44e8fb5a29520b7c0b3ab7e71bef44a15c45ff3570cbe3c3"
+    },
+    {
+      "bytes": 1668,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Coverage baseline only; tests exist in lib.rs but no gate grade is claimed.\",\n    \"Finite model only: graphs on N <= 7 points; no statement about larger N or the continuum.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count and canonical forms; checks Leibnizian iff trivial automorphism group on every connected labelled graph.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count and canonical forms; checks Leibnizian iff trivial automorphism group on every connected labelled graph.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9\",\n  \"subject\": \"code/rust/src/variety_graph/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Coverage baseline only; tests exist in lib.rs but no gate grade is claimed.",
+          "Finite model only: graphs on N <= 7 points; no statement about larger N or the continuum."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count and canonical forms; checks Leibnizian iff trivial automorphism group on every connected labelled graph.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count and canonical forms; checks Leibnizian iff trivial automorphism group on every connected labelled graph.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9",
+        "subject": "code/rust/src/variety_graph/lib.rs"
+      },
+      "sha256": "41a7e7c8b1282f59c9a326fbda1404fab46b742af50a0ab757061a75430d4d56"
+    },
+    {
+      "bytes": 2130,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Graphs on 2 to 11 points are accepted by the library; the enumerations here run for N <= 7 only.\",\n    \"Finite model only; no statement about larger N, the ring model or the continuum.\",\n    \"Graded L3D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"eba3e9ee27eef53c56bb3931c6d6b9c88d7b6f0b85786be22f6b3b5c5685f4b5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, and a census checking Leibnizian iff trivial automorphism group on every connected labelled graph; typed errors on the public API.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, and a census checking Leibnizian iff trivial automorphism group on every connected labelled graph; typed errors on the public API.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6\",\n  \"subject\": \"code/rust/src/variety_graph/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Graphs on 2 to 11 points are accepted by the library; the enumerations here run for N <= 7 only.",
+          "Finite model only; no statement about larger N, the ring model or the continuum.",
+          "Graded L3D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "eba3e9ee27eef53c56bb3931c6d6b9c88d7b6f0b85786be22f6b3b5c5685f4b5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, and a census checking Leibnizian iff trivial automorphism group on every connected labelled graph; typed errors on the public API.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, and a census checking Leibnizian iff trivial automorphism group on every connected labelled graph; typed errors on the public API.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6",
+        "subject": "code/rust/src/variety_graph/lib.rs"
+      },
+      "sha256": "477747a77c700aa030af11da9a674441cc18f88ff3b60e30cb8407f78e158608"
+    },
+    {
+      "bytes": 2815,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs-r3"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"The library accepts 2 to 11 points; the census refuses n above 8 without an explicit allowance; the runs recorded are N <= 7.\",\n    \"Finite model only; no statement about larger N, the ring model or the continuum.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/mutation_receipt.json\",\n      \"sha256\": \"b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/n6_output.txt\",\n      \"sha256\": \"a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/n7_output.txt\",\n      \"sha256\": \"db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70\",\n  \"subject\": \"code/rust/src/variety_graph/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "The library accepts 2 to 11 points; the census refuses n above 8 without an explicit allowance; the runs recorded are N <= 7.",
+          "Finite model only; no statement about larger N, the ring model or the continuum.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/mutation_receipt.json",
+            "sha256": "b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/n6_output.txt",
+            "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/n7_output.txt",
+            "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70",
+        "subject": "code/rust/src/variety_graph/lib.rs"
+      },
+      "sha256": "1052def7ce9cb2238f187debd8359d5f299670c0c0f2eaddc46ecf4158797b8b"
+    },
+    {
+      "bytes": 2815,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs-r4"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"The library accepts 2 to 11 points; the census refuses n above 8 without an explicit allowance; the runs recorded are N <= 7.\",\n    \"Finite model only; no statement about larger N, the ring model or the continuum.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/mutation_receipt.json\",\n      \"sha256\": \"b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/n6_output.txt\",\n      \"sha256\": \"a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/n7_output.txt\",\n      \"sha256\": \"db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a\",\n  \"subject\": \"code/rust/src/variety_graph/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "The library accepts 2 to 11 points; the census refuses n above 8 without an explicit allowance; the runs recorded are N <= 7.",
+          "Finite model only; no statement about larger N, the ring model or the continuum.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/mutation_receipt.json",
+            "sha256": "b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/n6_output.txt",
+            "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/n7_output.txt",
+            "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a",
+        "subject": "code/rust/src/variety_graph/lib.rs"
+      },
+      "sha256": "43348d3303dff58b283efee54c2e8c1bdc476116970e3451a3511748effbbfce"
+    },
+    {
+      "bytes": 2879,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs-r4-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"The library accepts 2 to 11 points; the census refuses n above 8 without an explicit allowance; the runs recorded are N <= 7.\",\n    \"Finite model only; no statement about larger N, the ring model or the continuum.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_graph_engine/mutation_receipt.json\",\n      \"sha256\": \"b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_graph_engine/n6_output.txt\",\n      \"sha256\": \"a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_graph_engine/n7_output.txt\",\n      \"sha256\": \"db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7\",\n  \"subject\": \"code/rust/src/variety_graph/lib.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "The library accepts 2 to 11 points; the census refuses n above 8 without an explicit allowance; the runs recorded are N <= 7.",
+          "Finite model only; no statement about larger N, the ring model or the continuum.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_graph_engine/mutation_receipt.json",
+            "sha256": "b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_graph_engine/n6_output.txt",
+            "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_graph_engine/n7_output.txt",
+            "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Exact finite enumeration of the Barbour-Smolin graph model: marked neighbourhoods, K_ij, R_i, V', connectivity, automorphism count, canonical forms, a census checking Leibnizian iff trivial automorphism group on every connected labelled graph, and text reports for N <= 6 and the census; typed errors and declared resource limits on the public API.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7",
+        "subject": "code/rust/src/variety_graph/lib.rs"
+      },
+      "sha256": "eb6237bd56392b4a1e007c1b38dd5aafe742f28ed306942e10747dcc18d21a06"
+    }
+  ],
+  "current_contract": "eb6237bd56392b4a1e007c1b38dd5aafe742f28ed306942e10747dcc18d21a06",
+  "current_scoring": "a4099f1b01d6ec02ab73c147ffddf465bb4429d50cc311b1279793fefb080672",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1079,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#assessment"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2\"\n  },\n  \"composite_grade\": null,\n  \"contract\": {\n    \"path\": \"code/rust/src/variety_graph/lib.rs.contract.yaml\",\n    \"sha256\": \"29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2\",\n    \"status\": \"coverage_baseline\"\n  },\n  \"engineering_target\": \"A\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A\",\n  \"grade_ceiling_basis\": \"No gate evaluated.\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_basis\": \"Source-pinned coverage record; no gate evidence submitted.\",\n  \"profile\": \"Exact\",\n  \"requested_target\": \"L1A\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2"
+        },
+        "composite_grade": null,
+        "contract": {
+          "path": "code/rust/src/variety_graph/lib.rs.contract.yaml",
+          "sha256": "29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2",
+          "status": "coverage_baseline"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "29cdc34aabeb04cf77f954fd958d377c3da1c7fd34268d8ae30ab5c82c2d2aa2"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A",
+        "grade_ceiling_basis": "No gate evaluated.",
+        "is_complete": false,
+        "level": "L1",
+        "level_basis": "Source-pinned coverage record; no gate evidence submitted.",
+        "profile": "Exact",
+        "requested_target": "L1A",
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "7bf92856fb3f805a28f2ffe93f013b6ad255eb16e07bfe305191f60896ba39f3"
+    },
+    {
+      "bytes": 2449,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9\"\n  },\n  \"assessment_id\": \"variety-graph-2026-11-11-lib.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; definitions quote Barbour-Smolin Sec. 4 and TFQ-2640; AuthorityEffect None; scope is graphs on at most 11 points.\",\n    \"G2\": \"Integers and BigRational only, no floating point; Leibnizian test and automorphism count computed by separate routines and compared on every connected labelled graph; outputs equal the Python check byte for byte.\",\n    \"G3\": \"cargo test passes (11 tests) with no compiler warnings from the crate; limits of n (at most 11) are asserted at entry.\",\n    \"G4\": \"Evidence is the cargo test and diff runs recorded in the report; no mutation suite and no verification script, so this gate is held at D.\",\n    \"G5\": \"Small single-file implementation; recursion depth bounded by n; the N = 7 run takes about 8 s.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"16641ae76829309195a98b0ea514e916d21df11bcd907ca497a631481fd0f5d2\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Gate 4 has no mutation suite; other gates held at D by the same evidence limit.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact finite enumeration with an independent automorphism count, unit tests and a line-for-line comparison with the independent Python check; no verification script and no mutation suite.\",\n  \"open_higher_grade_findings\": [\n    \"No mutation tests of the enumeration code; no independent second implementation beyond the Python check.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9"
+        },
+        "assessment_id": "variety-graph-2026-11-11-lib.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; definitions quote Barbour-Smolin Sec. 4 and TFQ-2640; AuthorityEffect None; scope is graphs on at most 11 points.",
+          "G2": "Integers and BigRational only, no floating point; Leibnizian test and automorphism count computed by separate routines and compared on every connected labelled graph; outputs equal the Python check byte for byte.",
+          "G3": "cargo test passes (11 tests) with no compiler warnings from the crate; limits of n (at most 11) are asserted at entry.",
+          "G4": "Evidence is the cargo test and diff runs recorded in the report; no mutation suite and no verification script, so this gate is held at D.",
+          "G5": "Small single-file implementation; recursion depth bounded by n; the N = 7 run takes about 8 s."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "05310e6bbc7bd19cca9ced24efd351adb1a95a9065b6af83a421372c7b2467a9"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "16641ae76829309195a98b0ea514e916d21df11bcd907ca497a631481fd0f5d2"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Gate 4 has no mutation suite; other gates held at D by the same evidence limit.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact finite enumeration with an independent automorphism count, unit tests and a line-for-line comparison with the independent Python check; no verification script and no mutation suite.",
+        "open_higher_grade_findings": [
+          "No mutation tests of the enumeration code; no independent second implementation beyond the Python check."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "7f5729a6ea670d0742736a0d53da9b1ac39855fe638e7d0a31ef03fe1debfdd9"
+    },
+    {
+      "bytes": 2770,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6\"\n  },\n  \"assessment_id\": \"variety-graph-2026-11-11-lib.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; scope 2 <= n <= 11 enforced by the constructor.\",\n    \"G2\": \"Integers and BigRational only; Leibnizian test and automorphism count are separate routines compared on every connected labelled graph; hand cases, V' pins for six- and seven-point graphs, N = 6 multiset, canonical-form invariance on symmetric graphs, merge and error-path tests; N <= 6 output equals the Python check (diff empty); N = 7 values pinned in an ignored test.\",\n    \"G3\": \"cargo test passes (17 run, 1 ignored N = 7 test passes in release); public functions return GraphError for out-of-range input; internal arrays are indexed by values bounded by the constructor.\",\n    \"G4\": \"Evidence is test runs and the Python diff; no mutation suite and no verification script, so the gate is held at D.\",\n    \"G5\": \"Single file of about 800 lines; N = 7 census takes about 10 s on 4 threads.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"eba3e9ee27eef53c56bb3931c6d6b9c88d7b6f0b85786be22f6b3b5c5685f4b5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"No mutation suite and no verification script for any file; gates held at D.\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Non-trivial domain algorithms with exact arithmetic and typed errors on the public API; held at L3 because there is no mutation suite or verification script, internal recursion relies on documented bounds rather than checked indexing, and the independent cross-check is outside the repository.\",\n  \"open_higher_grade_findings\": [\n    \"No mutation tests of the enumeration code; no second implementation inside the repository beyond the Python check.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6"
+        },
+        "assessment_id": "variety-graph-2026-11-11-lib.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; scope 2 <= n <= 11 enforced by the constructor.",
+          "G2": "Integers and BigRational only; Leibnizian test and automorphism count are separate routines compared on every connected labelled graph; hand cases, V' pins for six- and seven-point graphs, N = 6 multiset, canonical-form invariance on symmetric graphs, merge and error-path tests; N <= 6 output equals the Python check (diff empty); N = 7 values pinned in an ignored test.",
+          "G3": "cargo test passes (17 run, 1 ignored N = 7 test passes in release); public functions return GraphError for out-of-range input; internal arrays are indexed by values bounded by the constructor.",
+          "G4": "Evidence is test runs and the Python diff; no mutation suite and no verification script, so the gate is held at D.",
+          "G5": "Single file of about 800 lines; N = 7 census takes about 10 s on 4 threads."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "eba3e9ee27eef53c56bb3931c6d6b9c88d7b6f0b85786be22f6b3b5c5685f4b5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "No mutation suite and no verification script for any file; gates held at D.",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Non-trivial domain algorithms with exact arithmetic and typed errors on the public API; held at L3 because there is no mutation suite or verification script, internal recursion relies on documented bounds rather than checked indexing, and the independent cross-check is outside the repository.",
+        "open_higher_grade_findings": [
+          "No mutation tests of the enumeration code; no second implementation inside the repository beyond the Python check."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "9958d0d76f0eab4ea96952130c32e31d963e83a8371f3c840b966f9a163baf39"
+    },
+    {
+      "bytes": 2786,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6\"\n  },\n  \"assessment_id\": \"variety-graph-2026-11-11-lib.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; scope 2 <= n <= 11 enforced by the constructor.\",\n    \"G2\": \"Integers and BigRational only; Leibnizian test and automorphism count are separate routines compared on every connected labelled graph; hand cases, V' pins for six- and seven-point graphs, N = 6 multiset, canonical-form invariance on symmetric graphs, merge and error-path tests; N <= 6 output equals the Python check (diff empty); N = 7 values pinned in an ignored test.\",\n    \"G3\": \"cargo test passes (17 run, 1 ignored N = 7 test passes in release); public functions return GraphError for out-of-range input; internal arrays are indexed by values bounded by the constructor.\",\n    \"G4\": \"Evidence is test runs and the Python diff; no mutation suite and no verification script, so the gate is held at D.\",\n    \"G5\": \"Single file of about 960 lines including tests; N = 7 census takes about 10 s on 4 threads.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"eba3e9ee27eef53c56bb3931c6d6b9c88d7b6f0b85786be22f6b3b5c5685f4b5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"No mutation suite and no verification script for any file; gates held at D.\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Non-trivial domain algorithms with exact arithmetic and typed errors on the public API; held at L3 because there is no mutation suite or verification script, internal recursion relies on documented bounds rather than checked indexing, and the independent cross-check is outside the repository.\",\n  \"open_higher_grade_findings\": [\n    \"No mutation tests of the enumeration code; no second implementation inside the repository beyond the Python check.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6"
+        },
+        "assessment_id": "variety-graph-2026-11-11-lib.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; scope 2 <= n <= 11 enforced by the constructor.",
+          "G2": "Integers and BigRational only; Leibnizian test and automorphism count are separate routines compared on every connected labelled graph; hand cases, V' pins for six- and seven-point graphs, N = 6 multiset, canonical-form invariance on symmetric graphs, merge and error-path tests; N <= 6 output equals the Python check (diff empty); N = 7 values pinned in an ignored test.",
+          "G3": "cargo test passes (17 run, 1 ignored N = 7 test passes in release); public functions return GraphError for out-of-range input; internal arrays are indexed by values bounded by the constructor.",
+          "G4": "Evidence is test runs and the Python diff; no mutation suite and no verification script, so the gate is held at D.",
+          "G5": "Single file of about 960 lines including tests; N = 7 census takes about 10 s on 4 threads."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "a149fc1ed047df2ef57f840dd0ffba11aa5771eac3d8e6b08aa5dfe4a7b640d6"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "eba3e9ee27eef53c56bb3931c6d6b9c88d7b6f0b85786be22f6b3b5c5685f4b5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "No mutation suite and no verification script for any file; gates held at D.",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Non-trivial domain algorithms with exact arithmetic and typed errors on the public API; held at L3 because there is no mutation suite or verification script, internal recursion relies on documented bounds rather than checked indexing, and the independent cross-check is outside the repository.",
+        "open_higher_grade_findings": [
+          "No mutation tests of the enumeration code; no second implementation inside the repository beyond the Python check."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "63dcf31c989fd74060ef6dc11b686f97e0bec79f31ca50f0e5fce3f629286810"
+    },
+    {
+      "bytes": 3919,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs-r3"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70\"\n  },\n  \"assessment_id\": \"variety-graph-2026-11-11-lib.rs-r3\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; limits (2 <= n <= 11, census n <= 8 by default) stated in the module header and enforced; held at D because the sources are quoted from the repository record, not re-read in the paper.\",\n    \"G2\": \"Integers and BigRational only; the Leibnizian test and the automorphism count are separate routines compared on every connected labelled graph; the N <= 6 text equals the stdout of the independent Python check (verified once with python3 -I, committed as n6_output.txt); the N = 7 text and multiset are pinned in an ignored test and were cross-checked by an independent atlas recount during review.\",\n    \"G3\": \"Public functions return GraphError and do not panic on any input (pair arithmetic checked, thread spawn failure typed, class-conflict and missing-variety errors, n and allowance refusals); internal fixed arrays are indexed by values bounded by the constructor, argued in the module header rather than by checked indexing, so the gate is held at D.\",\n    \"G4\": \"27 tests (26 run, 1 ignored N = 7 test); mutation campaign of 12 named mutants, 12 killed, R = 12/12, recorded in mutation_receipt.json and compared by a test; one mutant (skipping a single pair check in the automorphism count) is equivalent and was replaced; the mutants are hand-made and cover the logic listed, not every function, so the gate is held at D.\",\n    \"G5\": \"One file; census cost 2^(n(n-1)/2) graphs, N = 7 about 20 s in release on 4 threads, N = 8 not run; worst-case costs of the automorphism count and canonical form are documented.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T12:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/mutation_receipt.json\",\n      \"sha256\": \"b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/n6_output.txt\",\n      \"sha256\": \"a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/n7_output.txt\",\n      \"sha256\": \"db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed failure modes on every public entry point, checked arithmetic, declared resource limits, opaque table type, private partial results, pure census assembly, and a recorded mutation campaign (12 of 12 killed).\",\n  \"open_higher_grade_findings\": [\n    \"Internal indexing relies on documented bounds, not checked indexing.\",\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"N = 8 census not run.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70"
+        },
+        "assessment_id": "variety-graph-2026-11-11-lib.rs-r3",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; limits (2 <= n <= 11, census n <= 8 by default) stated in the module header and enforced; held at D because the sources are quoted from the repository record, not re-read in the paper.",
+          "G2": "Integers and BigRational only; the Leibnizian test and the automorphism count are separate routines compared on every connected labelled graph; the N <= 6 text equals the stdout of the independent Python check (verified once with python3 -I, committed as n6_output.txt); the N = 7 text and multiset are pinned in an ignored test and were cross-checked by an independent atlas recount during review.",
+          "G3": "Public functions return GraphError and do not panic on any input (pair arithmetic checked, thread spawn failure typed, class-conflict and missing-variety errors, n and allowance refusals); internal fixed arrays are indexed by values bounded by the constructor, argued in the module header rather than by checked indexing, so the gate is held at D.",
+          "G4": "27 tests (26 run, 1 ignored N = 7 test); mutation campaign of 12 named mutants, 12 killed, R = 12/12, recorded in mutation_receipt.json and compared by a test; one mutant (skipping a single pair check in the automorphism count) is equivalent and was replaced; the mutants are hand-made and cover the logic listed, not every function, so the gate is held at D.",
+          "G5": "One file; census cost 2^(n(n-1)/2) graphs, N = 7 about 20 s in release on 4 threads, N = 8 not run; worst-case costs of the automorphism count and canonical form are documented."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T12:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "c70c11bd510acb8e18ff3fe7fb71681ee8ba1c0bbc751222acbba50358ee5e70"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/mutation_receipt.json",
+            "sha256": "b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/n6_output.txt",
+            "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/n7_output.txt",
+            "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed failure modes on every public entry point, checked arithmetic, declared resource limits, opaque table type, private partial results, pure census assembly, and a recorded mutation campaign (12 of 12 killed).",
+        "open_higher_grade_findings": [
+          "Internal indexing relies on documented bounds, not checked indexing.",
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "N = 8 census not run."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "484691068d312e038865df63565bfe5b84587a0c9be0cd1537777b0bbdf3083f"
+    },
+    {
+      "bytes": 4169,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs-r4"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a\"\n  },\n  \"assessment_id\": \"variety-graph-2026-11-11-lib.rs-r4\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; limits (2 <= n <= 11, census n <= 8 by default) stated in the module header and enforced; held at D because the sources are quoted from the repository record, not re-read in the paper.\",\n    \"G2\": \"Integers and BigRational only; the Leibnizian test and the automorphism count are separate routines compared on every connected labelled graph; the N <= 6 text equals the stdout of the independent Python check (verified once with python3 -I, committed as n6_output.txt); the N = 7 text and multiset are pinned in an ignored test and were cross-checked by an independent atlas recount during review.\",\n    \"G3\": \"Public functions return GraphError and do not panic on any input (pair arithmetic checked, thread spawn failure typed, class-conflict and missing-variety errors, n and allowance refusals); internal fixed arrays are indexed by values bounded by the constructor, argued in the module header rather than by checked indexing, so the gate is held at D.\",\n    \"G4\": \"28 tests (27 run, 1 ignored N = 7 test), including a test that the six-point variety multiset is {4: 1, 5: 6, 6: 1} with a unique maximizer (five further hand-made mutants of the library and the test were each killed by it, recorded in evidence/least_action/variety_graph_engine/report.md); mutation campaign of 12 named mutants, 12 killed, R = 12/12, recorded in mutation_receipt.json and compared by a test; one mutant (skipping a single pair check in the automorphism count) is equivalent and was replaced; the mutants are hand-made and cover the logic listed, not every function, so the gate is held at D.\",\n    \"G5\": \"One file; census cost 2^(n(n-1)/2) graphs, N = 7 about 20 s in release on 4 threads, N = 8 not run; worst-case costs of the automorphism count and canonical form are documented.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T16:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/mutation_receipt.json\",\n      \"sha256\": \"b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/n6_output.txt\",\n      \"sha256\": \"a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_graph_engine/n7_output.txt\",\n      \"sha256\": \"db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed failure modes on every public entry point, checked arithmetic, declared resource limits, opaque table type, private partial results, pure census assembly, and a recorded mutation campaign (12 of 12 killed).\",\n  \"open_higher_grade_findings\": [\n    \"Internal indexing relies on documented bounds, not checked indexing.\",\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"N = 8 census not run.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a"
+        },
+        "assessment_id": "variety-graph-2026-11-11-lib.rs-r4",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; limits (2 <= n <= 11, census n <= 8 by default) stated in the module header and enforced; held at D because the sources are quoted from the repository record, not re-read in the paper.",
+          "G2": "Integers and BigRational only; the Leibnizian test and the automorphism count are separate routines compared on every connected labelled graph; the N <= 6 text equals the stdout of the independent Python check (verified once with python3 -I, committed as n6_output.txt); the N = 7 text and multiset are pinned in an ignored test and were cross-checked by an independent atlas recount during review.",
+          "G3": "Public functions return GraphError and do not panic on any input (pair arithmetic checked, thread spawn failure typed, class-conflict and missing-variety errors, n and allowance refusals); internal fixed arrays are indexed by values bounded by the constructor, argued in the module header rather than by checked indexing, so the gate is held at D.",
+          "G4": "28 tests (27 run, 1 ignored N = 7 test), including a test that the six-point variety multiset is {4: 1, 5: 6, 6: 1} with a unique maximizer (five further hand-made mutants of the library and the test were each killed by it, recorded in evidence/least_action/variety_graph_engine/report.md); mutation campaign of 12 named mutants, 12 killed, R = 12/12, recorded in mutation_receipt.json and compared by a test; one mutant (skipping a single pair check in the automorphism count) is equivalent and was replaced; the mutants are hand-made and cover the logic listed, not every function, so the gate is held at D.",
+          "G5": "One file; census cost 2^(n(n-1)/2) graphs, N = 7 about 20 s in release on 4 threads, N = 8 not run; worst-case costs of the automorphism count and canonical form are documented."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T16:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/mutation_receipt.json",
+            "sha256": "b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/n6_output.txt",
+            "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+          },
+          {
+            "path": "evidence/least_action/variety_graph_engine/n7_output.txt",
+            "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed failure modes on every public entry point, checked arithmetic, declared resource limits, opaque table type, private partial results, pure census assembly, and a recorded mutation campaign (12 of 12 killed).",
+        "open_higher_grade_findings": [
+          "Internal indexing relies on documented bounds, not checked indexing.",
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "N = 8 census not run."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "a9b2a2c59ae47cfdc33a463ccf3b3a0a69d3a9450356262e67d8faab6495a354"
+    },
+    {
+      "bytes": 4497,
+      "original_paths": [
+        "code/rust/src/variety_graph/lib.contract.score.yaml#variety-graph-2026-11-11-lib.rs-r4-path-rebind-2026-11-16b"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_graph/lib.rs\",\n    \"sha256\": \"4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7\"\n  },\n  \"assessment_id\": \"variety-graph-2026-11-11-lib.rs-r4-path-rebind-2026-11-16b\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; limits (2 <= n <= 11, census n <= 8 by default) stated in the module header and enforced; held at D because the sources are quoted from the repository record, not re-read in the paper.\",\n    \"G2\": \"Integers and BigRational only; the Leibnizian test and the automorphism count are separate routines compared on every connected labelled graph; the N <= 6 text equals the stdout of the independent Python check (verified once with python3 -I, committed as n6_output.txt); the N = 7 text and multiset are pinned in an ignored test and were cross-checked by an independent atlas recount during review.\",\n    \"G3\": \"Public functions return GraphError and do not panic on any input (pair arithmetic checked, thread spawn failure typed, class-conflict and missing-variety errors, n and allowance refusals); internal fixed arrays are indexed by values bounded by the constructor, argued in the module header rather than by checked indexing, so the gate is held at D.\",\n    \"G4\": \"28 tests (27 run, 1 ignored N = 7 test), including a test that the six-point variety multiset is {4: 1, 5: 6, 6: 1} with a unique maximizer (five further hand-made mutants of the library and the test were each killed by it, recorded in evidence/least_action/variety_graph_engine/report.md); mutation campaign of 12 named mutants, 12 killed, R = 12/12, recorded in mutation_receipt.json and compared by a test; one mutant (skipping a single pair check in the automorphism count) is equivalent and was replaced; the mutants are hand-made and cover the logic listed, not every function, so the gate is held at D.\",\n    \"G5\": \"One file; census cost 2^(n(n-1)/2) graphs, N = 7 about 20 s in release on 4 threads, N = 8 not run; worst-case costs of the automorphism count and canonical form are documented.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T16:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_graph/lib.rs\",\n      \"sha256\": \"4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_graph_engine/admissions.json\",\n      \"sha256\": \"8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_graph_engine/mutation_receipt.json\",\n      \"sha256\": \"b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_graph_engine/n6_output.txt\",\n      \"sha256\": \"a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b\"\n    },\n    {\n      \"path\": \"dag/derivations/evidence/least_action/variety_graph_engine/n7_output.txt\",\n      \"sha256\": \"db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Typed failure modes on every public entry point, checked arithmetic, declared resource limits, opaque table type, private partial results, pure census assembly, and a recorded mutation campaign (12 of 12 killed).\",\n  \"open_higher_grade_findings\": [\n    \"Internal indexing relies on documented bounds, not checked indexing.\",\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"N = 8 census not run.\"\n  ],\n  \"previous_assessment_sha256\": \"a9b2a2c59ae47cfdc33a463ccf3b3a0a69d3a9450356262e67d8faab6495a354\",\n  \"profile\": \"Exact\",\n  \"rebind_note\": \"Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_graph/lib.rs",
+          "sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7"
+        },
+        "assessment_id": "variety-graph-2026-11-11-lib.rs-r4-path-rebind-2026-11-16b",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity; definitions quote Barbour-Smolin Sec. 4 / eq. 5 and TFQ-2640; AuthorityEffect None; limits (2 <= n <= 11, census n <= 8 by default) stated in the module header and enforced; held at D because the sources are quoted from the repository record, not re-read in the paper.",
+          "G2": "Integers and BigRational only; the Leibnizian test and the automorphism count are separate routines compared on every connected labelled graph; the N <= 6 text equals the stdout of the independent Python check (verified once with python3 -I, committed as n6_output.txt); the N = 7 text and multiset are pinned in an ignored test and were cross-checked by an independent atlas recount during review.",
+          "G3": "Public functions return GraphError and do not panic on any input (pair arithmetic checked, thread spawn failure typed, class-conflict and missing-variety errors, n and allowance refusals); internal fixed arrays are indexed by values bounded by the constructor, argued in the module header rather than by checked indexing, so the gate is held at D.",
+          "G4": "28 tests (27 run, 1 ignored N = 7 test), including a test that the six-point variety multiset is {4: 1, 5: 6, 6: 1} with a unique maximizer (five further hand-made mutants of the library and the test were each killed by it, recorded in evidence/least_action/variety_graph_engine/report.md); mutation campaign of 12 named mutants, 12 killed, R = 12/12, recorded in mutation_receipt.json and compared by a test; one mutant (skipping a single pair check in the automorphism count) is equivalent and was replaced; the mutants are hand-made and cover the logic listed, not every function, so the gate is held at D.",
+          "G5": "One file; census cost 2^(n(n-1)/2) graphs, N = 7 about 20 s in release on 4 threads, N = 8 not run; worst-case costs of the automorphism count and canonical form are documented."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T16:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_graph/lib.rs",
+            "sha256": "4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_graph_engine/admissions.json",
+            "sha256": "8ec74acb7a96abbc65a5b98b6840da007ab2573a403ab7eabdf382f12e81743c"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_graph_engine/mutation_receipt.json",
+            "sha256": "b16b1cd580790eb97c499dc504c8ab207f248cca005658b1139d5103541d1f4b"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_graph_engine/n6_output.txt",
+            "sha256": "a93cec94a1dbef4a4ac79994b7cb2558827b0c14267e6253c551624ddee2a95b"
+          },
+          {
+            "path": "dag/derivations/evidence/least_action/variety_graph_engine/n7_output.txt",
+            "sha256": "db228ce7947ff123661ee09cd58eb97a9c9328dfc29a0c474d74b578d2c9a20f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Typed failure modes on every public entry point, checked arithmetic, declared resource limits, opaque table type, private partial results, pure census assembly, and a recorded mutation campaign (12 of 12 killed).",
+        "open_higher_grade_findings": [
+          "Internal indexing relies on documented bounds, not checked indexing.",
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "N = 8 census not run."
+        ],
+        "previous_assessment_sha256": "a9b2a2c59ae47cfdc33a463ccf3b3a0a69d3a9450356262e67d8faab6495a354",
+        "profile": "Exact",
+        "rebind_note": "Path-only rebind 2026-11-16: docs/ and evidence/ moved under dag/derivations/ (cited paths repointed); no logic change.",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "a4099f1b01d6ec02ab73c147ffddf465bb4429d50cc311b1279793fefb080672"
+    }
+  ]
+}

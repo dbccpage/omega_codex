@@ -1,0 +1,71 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "mub6_g1_variety",
+  "description": "Values mub6_g1_variety.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "sqrt3_over_2_surrogate": {
+      "value": "433/500",
+      "type": "rational",
+      "kind": "literal",
+      "reason": "Rational stand-in for sqrt(3)/2 in HadamardPoint50::fourier_seed. The point it builds is not on the Hadamard variety.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    },
+    "circulation_gamma": {
+      "value": "12133/5000",
+      "type": "rational",
+      "kind": "assumed_constant",
+      "reason": "Threshold Gamma = 2.4266 for verify_cross_orbit_triad_circulation. No derivation in the crate.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    },
+    "circulation_phi1_tao_szollosi": {
+      "value": "12133/4000",
+      "type": "rational",
+      "kind": "literal",
+      "reason": "Phi1 for the Tao-Szollosi triad. Written as a number; no circulation is computed. Feeds mub6_frontier_report.json.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    },
+    "circulation_phi1_tao_tao": {
+      "value": "12133/3000",
+      "type": "rational",
+      "kind": "literal",
+      "reason": "Phi1 for the Tao-Tao triad. Written as a number; no circulation is computed. Feeds mub6_frontier_report.json.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    },
+    "circulation_phi1_szollosi_szollosi": {
+      "value": "12133/4500",
+      "type": "rational",
+      "kind": "literal",
+      "reason": "Phi1 for the Szollosi-Szollosi triad. Written as a number; no circulation is computed. Feeds mub6_frontier_report.json.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    },
+    "circulation_phi1_haagerup_tao": {
+      "value": "12133/3500",
+      "type": "rational",
+      "kind": "literal",
+      "reason": "Phi1 for the Haagerup-Tao triad. Written as a number; no circulation is computed. Feeds mub6_frontier_report.json.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    },
+    "circulation_duality_gap_zero": {
+      "value": true,
+      "type": "bool",
+      "kind": "fixed_verdict",
+      "reason": "duality_gap_zero is set without solving a dual problem.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    },
+    "g1_ideal_55_poly_status": {
+      "value": "INSUFFICIENT_FOR_CONJECTURE_2",
+      "type": "string",
+      "kind": "fixed_verdict",
+      "reason": "Status string written into mub_target_g1_matolcsi_conjecture2_receipt.json without an ideal-membership computation.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    },
+    "g1_ideal_membership_verdict": {
+      "value": "REFUSED_NON_MEMBERSHIP_TAO_WITNESS",
+      "type": "string",
+      "kind": "fixed_verdict",
+      "reason": "Verdict string written into mub_target_g1_matolcsi_conjecture2_receipt.json without an ideal-membership computation. Tao S6 failing Conjecture 2 does not show non-membership.",
+      "used_at": "src/native/mub6_g1_variety.rs"
+    }
+  }
+}
