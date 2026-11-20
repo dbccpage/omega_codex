@@ -2,7 +2,7 @@
 
 ## Abstract
 
-A reviewer can pay one unit per probe to recover a reward V before a deadline H. A case setter fixes the first successful date, and the reviewer competes with a comparator who knows that date. When failures look alike and V ≥ max(2,H), the minimax additive regret is H(1 − 1/V)ᴴ. The payoff table is the same as discrete ski rental on a restricted set of seasons. We then give a two-probe model in which the first failure sometimes reveals whether the second probe will succeed. For reward three and disclosure probability q, the exact value falls from 8/9 to 2/3. It reaches 2/3 already at q = 3/4. The remaining cost arises from having to decide whether to make the first probe before any signal can arrive.
+A reviewer pays one unit per probe and earns V on the first success. Earlier work gives the finite-horizon minimax additive regret H(1 − 1/V)ᴴ when failures look alike, including the value 8/9 for two probes and reward three. We identify its payoff table with restricted discrete ski rental, where additive regret and the benefit of randomization already have precedents. We then solve a two-probe game for every real reward V ≥ 2. After an unsuccessful first probe, a truthful signal arrives with the same probability q in either remaining case. The exact regret reaches its floor (V − 1)/V when q reaches 1 − 1/(V − 1)². For reward three, that happens at q = 3/4. At that point uncertainty about whether to start accounts for the entire worst-case loss. Priority of the disclosure formula remains open.
 
 ## The baseline and its ski-rental representation
 
@@ -18,9 +18,11 @@ For H = 2, V = 3 the regret vectors in order (first date, second date, empty) ar
 
 ## What a failed probe can disclose
 
-Keep H = 2 and V = 3. Only the observation after a failed first probe changes. With probability q, a trusted reader reveals which of the two remaining cases holds, either “success on the next probe” or “empty”. Otherwise it returns a blank. The probability q is public and the same on both cases. The reader draws independently of the reviewer's coins. The setter fixes the case before either draw. The reader issues nothing before the first probe. The objective still maximizes over cases, now averaging the payoff over both sources of randomness. A disclosure is assumed correct whenever it occurs.
+There are now two probes. Nature fixes first-date success, second-date success, or an empty case. Starting costs one even if both probes fail. After an unsuccessful first probe, a reader can truthfully report the remaining case or return a blank. The reviewer minimizes the largest case-wise expected regret, averaging over the reader's disclosure and the reviewer's private randomization.
 
-**Theorem.** For 0 ≤ q ≤ 3/4 the exact minimax regret is (8 − 4q)/(9 − 2q). For 3/4 ≤ q ≤ 1 it is 2/3.
+**Theorem (two probes with equal disclosure rates).** Let V ≥ 2 be real and a = V − 1. In each of the two late cases the reader discloses the true case with the same probability q ∈ [0,1], independently of the reviewer's coins. The case is fixed before either draw and the first probe precedes the signal. Put q∗ = 1 − 1/a² and L = (a + 1)² − aq. For q ≤ q∗ the minimax additive regret is **a²(2 − q)/L**. For q ≥ q∗ it is **a/(a + 1)**. The expressions agree at q∗. At V = 2 the floor applies throughout.
+
+For V = 3 the value below the breakpoint is (8 − 4q)/(9 − 2q). An optimal policy for this reward is given below.
 
 | Probability of disclosure after failure | Probability of starting an optimal review | Probability of continuing given a blank in that policy | Worst expected regret |
 |---:|---:|---:|---:|
@@ -29,26 +31,26 @@ Keep H = 2 and V = 3. Only the observation after a failed first probe changes. W
 | 3/4 | 2/3 | 0 | 2/3 |
 | 1 | 2/3 | Blank cannot occur | 2/3 |
 
-**Proof.** When a reply predicts second-date success, continuing gains two additional net units. When it discloses the empty case, continuing loses one. Taking those two actions dominates any alternative at the corresponding information sets. Let p be the probability of starting. Put s = 1 − q and let x be the joint probability of starting, receiving a blank and continuing, conditional on either specified late case. A blank looks identical in both cases, so the same x applies to both. Exactly the pairs 0 ≤ p ≤ 1 and 0 ≤ x ≤ ps are feasible. When ps > 0, implement the pair by continuing on a blank with probability x/(ps).
-
-The three expected regrets are
+**Proof.** After a truthful second-date disclosure, the second probe yields an additional net payoff of a. After an empty disclosure it loses one. We may optimize over policies that act on both messages accordingly. Write p for the probability of starting and s = 1 − q. Conditional on either late case, let x be the probability of starting, receiving a blank and continuing. The blank probability s is equal in both cases, and the reader draws independently of the reviewer's coins. On the identical blank history the actor thus has the same joint continuation probability x in both cases. The feasible pairs satisfy 0 ≤ p ≤ 1 and 0 ≤ x ≤ ps. When ps > 0, continue on a blank with probability x/(ps).
 
 | Fixed case | Expected regret | Accounting |
 |---|---|---|
-| First-date success | 2(1 − p) | Passing up the first probe forfeits two units. |
-| Second-date success | 1 + (2s − 1)p − 2x | Never starting loses one. Starting and then stopping on a blank loses two. |
-| Empty | p + x | Every start pays for the first probe. Continuing on a blank pays for one more. |
+| First-date success | a(1 − p) | Declining to start forfeits a. |
+| Second-date success | (a − 1)(1 − p) + a(ps − x) | Declining forfeits a − 1. Starting and stopping on a blank loses a against the informed comparator. |
+| Empty | p + x | The first probe costs p in expectation and the second costs x. |
 
-If q ≤ 3/4, choose p = 5/(9 − 2q) and x = (3 − 4q)/(9 − 2q). These satisfy the feasibility inequalities and make all three regrets equal to (8 − 4q)/(9 − 2q). For a lower bound, weight the cases by (3 − 2q, 2, 4)/(9 − 2q). In their weighted regret the coefficients of both p and x vanish. The constant is precisely the proposed value, so even a privately randomized policy has a case at least that costly.
+For q ≤ q∗, take p = (a² + 1)/L and x = (a²s − 1)/L. The breakpoint is precisely where x reaches zero. These probabilities are feasible since L − (a² + 1) = a(2 − q) and ps − x = (s + 1)/L. Substitution makes every case regret a²(2 − q)/L. For a lower bound, weight first-date success, second-date success and empty by (a + 1 − aq, a, a²)/L. These nonnegative weights sum to one. In the weighted regret both the p and x coefficients cancel. At p = x = 0 the constant evaluates to a²(2 − q)/L. Every policy therefore has some case at least this costly.
 
-If q ≥ 3/4, take p = 2/3 and x = 0. The first and empty regrets equal 2/3. The second is (5 − 4q)/3, at most 2/3. For every policy the larger of the first and empty regrets is at least max(2(1 − p), p), which is at least 2/3. At the boundary both constructions agree. This proves the value over all policies, including randomized choices after a blank.
+For q ≥ q∗, start with probability p = a/(a + 1) and stop on a blank, so x = 0. The first and empty regrets equal a/(a + 1). The second-date regret exceeds that value by (a²s − 1)/(a + 1), which is nonpositive here. Conversely, for every policy the larger of the first and empty regrets is at least max(a(1 − p), p). Its minimum over p is a/(a + 1). This proves the plateau and its lower bound.
 
 ## What the threshold means
 
-At q = 1/2 a reviewer who receives a blank should still sometimes investigate. At q = 3/4 it can stop on every blank. For more frequent disclosures the bottleneck is the first decision. Two cases already enforce the floor: a reviewer who rarely starts misses early successes, and one who always starts pays even on empty files. A revealing instrument available *before* the first decision would change that lower bound. An adversary able to suppress the signal selectively on second-date successes would change the calculation as well. Neither modification can be evaluated by assigning the old parameter q to the new instrument.
+For V = 3 and q = 1/2, an optimal reviewer continues on a blank with probability 2/5. At q = 3/4 it can stop on every blank. The first and empty cases then determine the price. A reviewer who rarely starts misses early successes, and one who always starts pays even on empty files.
 
-Rent-or-buy with expert predictions and ski rental with a randomly timed signal are established subjects. Here the signal has a truthful content, arrives at one fixed decision boundary, and may be blank. The comparator and loss specify an additive, two-date game. The calculation establishes an exact result for these terms. Priority of either closed form remains open. A general H-date disclosure model would need to specify which future alternatives each signal can distinguish and at which decisions it becomes available. [Gollapudi and Panigrahi, *Online Algorithms for Rent-Or-Buy with Expert Advice*](https://proceedings.mlr.press/v97/gollapudi19a.html) · [Cardas, Perotin and Simon, *Ski Rental with Uniform Stochastic Signals*](https://arxiv.org/abs/2610.26214)
+Change only the signal law. Let second-date success always produce a blank and the empty case always disclose. The disclosure rate averaged equally over these two cases is 1/2. Now a blank identifies second-date success. Starting with probability 2/3 and continuing exactly on a blank produces regrets (2/3, 1/3, 2/3). The first and empty cases still force at least 2/3, giving the exact value. The symmetric half-disclosure experiment costs 3/4. An average across cases therefore does not specify the information carried by silence.
+
+Rent-or-buy with expert predictions and stochastic signals are established subjects. Cardas, Perotin and Simon obtain competitive ratios when information comes from a signal's arrival time. Here a message at a fixed decision boundary identifies a remaining case or is blank, and the loss is additive regret. A general H-date extension would have to specify which future alternatives each signal distinguishes and when it becomes available. [Gollapudi and Panigrahi, *Online Algorithms for Rent-Or-Buy with Expert Advice*](https://proceedings.mlr.press/v97/gollapudi19a.html) · [Cardas, Perotin and Simon, *Ski Rental with Uniform Stochastic Signals*](https://arxiv.org/abs/2610.26214)
 
 ## Origin and finite checks
 
-The baseline and its certificates come from the earlier stopping paper at Omega Codex revision `3007c12e592711caed4d98ea4362b483dd818e7a`. This note identifies the ski-rental correspondence and derives the two-date disclosure extension. The supplementary finite check constructs regrets from realized rewards and probe costs, including all eight ways a deterministic entrant can react to the three signals. It checks the upper and lower bounds with integer arithmetic at 21 rational values of q including the threshold. The proof covers every real q in the unit interval. [Earlier manuscript](../stopping_before_the_evidence_arrives.md) · [Baseline arithmetic](../../../../code/rust/src/cognitive_warfare/tests/actor_records.rs) · [Disclosure check](../../../../code/rust/src/cognitive_warfare/tests/paper_synthesis.rs)
+The baseline and its certificates come from the earlier Omega paper at revision `3007c12e592711caed4d98ea4362b483dd818e7a`. The general reward formula was proposed during review of the reward-three disclosure calculation. The proof covers every real V ≥ 2 and q ∈ [0,1]. A finite check reconstructs the regret of every deterministic policy from its realized probe costs and reward. It tests the upper and lower certificates at rewards 2 through 13 and rates 0, 0.01, …, 1, as well as at each reward's exact breakpoint. It also checks the unequal-rate example. [Earlier manuscript](../stopping_before_the_evidence_arrives.md) · [Baseline arithmetic](../../../../code/rust/src/cognitive_warfare/tests/actor_records.rs) · [Disclosure check](../../../../code/rust/src/cognitive_warfare/tests/paper_synthesis.rs)

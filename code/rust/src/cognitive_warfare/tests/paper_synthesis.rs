@@ -156,72 +156,123 @@ fn binary_replies_for_three_singleton_dockets() {
     assert!(functions.contains(&1) && functions.contains(&2) && functions.contains(&4));
 }
 
-fn regret(case: usize, start: bool, again: bool) -> i64 {
-    let oracle = [2, 1, 0][case];
+#[test]
+fn stale_retry_summary_with_current_commit_count() {
+    let restart = |second_key| {
+        let mut committed = BTreeSet::from(['C']);
+        let durable_summary = committed.clone();
+        committed.insert(second_key);
+        // Crash after commit and before publishing the updated key summary.
+        ((committed.len(), durable_summary), committed.contains(&'D'))
+    };
+    let (read_after_d, duplicate_after_d) = restart('D');
+    let (read_after_e, duplicate_after_e) = restart('E');
+    assert_eq!(read_after_d, (2, BTreeSet::from(['C'])));
+    assert_eq!(read_after_d, read_after_e);
+    assert!(duplicate_after_d && !duplicate_after_e);
+}
+
+fn regret(reward: i64, case: usize, start: bool, again: bool) -> i64 {
+    let oracle = [reward - 1, reward - 2, 0][case];
     let mut net = 0;
     if start {
         net -= 1;
         if case == 0 {
-            net += 3;
+            net += reward;
         } else if again {
             net -= 1;
             if case == 1 {
-                net += 3;
+                net += reward;
             }
         }
     }
     oracle - net
 }
 
+// Policy bits choose continuation after a blank, a success disclosure, or
+// an empty disclosure. Row 8 declines to start. Payoffs are scaled by scale.
+fn disclosure_rows(reward: i64, scale: i64, late_rates: [i64; 2]) -> [[i64; 3]; 9] {
+    std::array::from_fn(|policy| {
+        [0, 1, 2].map(|case| {
+            let reveal = [0, late_rates[0], late_rates[1]][case];
+            let start = policy != 8;
+            let follow_blank = policy & 1 != 0;
+            let follow_revelation = policy & (1 << case) != 0;
+            (scale - reveal) * regret(reward, case, start, follow_blank)
+                + reveal * regret(reward, case, start, follow_revelation)
+        })
+    })
+}
+
+fn check_saddle(
+    rows: &[[i64; 3]; 9],
+    actor: [(usize, i64); 3],
+    cases: [i64; 3],
+    scale: i64,
+    value_num: i64,
+    value_den: i64,
+) {
+    let actor_total: i64 = actor.iter().map(|&(_, weight)| weight).sum();
+    let case_total: i64 = cases.iter().sum();
+    assert!(actor_total > 0 && case_total > 0 && value_den > 0);
+    assert!(actor.iter().all(|&(_, weight)| weight >= 0));
+    assert!(cases.iter().all(|&weight| weight >= 0));
+    for case in 0..3 {
+        let cost: i64 = actor.iter().map(|&(r, w)| w * rows[r][case]).sum();
+        assert!(cost * value_den <= scale * actor_total * value_num);
+    }
+    for row in rows {
+        let cost: i64 = (0..3).map(|c| cases[c] * row[c]).sum();
+        assert!(cost * value_den >= scale * case_total * value_num);
+    }
+}
+
+fn check_equal_rates(reward: i64, reveal: i64, scale: i64) {
+    let a = reward - 1;
+    let blank = scale - reveal;
+    let rows = disclosure_rows(reward, scale, [reveal, reveal]);
+    if a * a * blank >= scale {
+        let den = reward * reward * scale - a * reveal;
+        let enter = (a * a + 1) * scale * blank;
+        let follow_blank = scale * (a * a * blank - scale);
+        let actor = [
+            (8, den * blank - enter),
+            (2, enter - follow_blank),
+            (3, follow_blank),
+        ];
+        let cases = [reward * scale - a * reveal, a * scale, a * a * scale];
+        check_saddle(
+            &rows,
+            actor,
+            cases,
+            scale,
+            a * a * (2 * scale - reveal),
+            den,
+        );
+    }
+    if a * a * blank <= scale {
+        // At the breakpoint both certificates must work, even when V = 2.
+        check_saddle(&rows, [(8, 1), (2, a), (3, 0)], [1, 0, a], scale, a, reward);
+    }
+}
+
 #[test]
 fn stopping_with_disclosure_saddle_certificates() {
-    let scale = 20;
-    for reveal in 0..=scale {
-        let blank = scale - reveal;
-        // Eight entrant policies choose independently on a blank, on a date-two
-        // disclosure and on an empty-case disclosure. Policy eight never starts.
-        let rows: Vec<[i64; 3]> = (0..=8)
-            .map(|policy| {
-                [0, 1, 2].map(|case| {
-                    let start = policy != 8;
-                    let follow_blank = policy & 1 != 0;
-                    let follow_revelation = policy & (1 << case) != 0;
-                    blank * regret(case, start, follow_blank)
-                        + reveal * regret(case, start, follow_revelation)
-                })
-            })
-            .collect();
-        let (actor, cases, value_num, value_den) = if 4 * reveal <= 3 * scale {
-            let den = 9 * scale - 2 * reveal;
-            let enter = 5 * scale * blank;
-            let follow_blank = scale * (3 * scale - 4 * reveal);
-            (
-                [den * blank - enter, enter - follow_blank, follow_blank],
-                [3 * scale - 2 * reveal, 2 * scale, 4 * scale],
-                8 * scale - 4 * reveal,
-                den,
-            )
-        } else {
-            ([1, 2, 0], [1, 0, 2], 2, 3)
-        };
-        // The actor mixes skip, obey disclosures, and obey plus follow blanks.
-        let actor_rows = [rows[8], rows[2], rows[3]];
-        let actor_total: i64 = actor.iter().sum();
-        let case_total: i64 = cases.iter().sum();
-        assert!(actor.iter().chain(&cases).all(|&weight| weight >= 0));
-        for case in 0..3 {
-            let cost: i64 = (0..3).map(|r| actor[r] * actor_rows[r][case]).sum();
-            assert!(
-                cost * value_den <= scale * actor_total * value_num,
-                "q={reveal}/20"
-            );
+    for reward in 2..=13 {
+        for reveal in 0..=100 {
+            check_equal_rates(reward, reveal, 100);
         }
-        for row in &rows {
-            let cost: i64 = (0..3).map(|c| cases[c] * row[c]).sum();
-            assert!(
-                cost * value_den >= scale * case_total * value_num,
-                "q={reveal}/20"
-            );
-        }
+        let breakpoint_den = (reward - 1) * (reward - 1);
+        check_equal_rates(reward, breakpoint_den - 1, breakpoint_den);
     }
+}
+
+#[test]
+fn average_half_disclosure_does_not_fix_the_value() {
+    let equal = disclosure_rows(3, 2, [1, 1]);
+    // Start with probability 5/8 and continue on a blank with probability 2/5.
+    check_saddle(&equal, [(8, 3), (2, 3), (3, 2)], [1, 1, 2], 2, 3, 4);
+    let selective = disclosure_rows(3, 2, [0, 2]);
+    // The blank itself identifies date-two success. Continue on that signal.
+    check_saddle(&selective, [(8, 1), (1, 2), (2, 0)], [1, 0, 2], 2, 2, 3);
 }

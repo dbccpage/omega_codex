@@ -168,6 +168,9 @@ fn locating_a_stop() {
     let stops: Vec<_> = (1..=8).collect();
     let prices: Vec<_> = (1..=3).map(|r| tap_price(&stops, 7, r)).collect();
     assert_eq!(prices, [Some(7), Some(4), Some(3)]);
+    let stopped: Vec<_> = (1..=7).collect();
+    let prices: Vec<_> = (1..=3).map(|r| tap_price(&stopped, 7, r)).collect();
+    assert_eq!(prices, [Some(6), Some(4), Some(3)]);
     let mut groups = BTreeMap::<usize, Vec<u32>>::new();
     for enabled in 0u32..128 {
         let stop = (0..7).find(|i| enabled & (1 << i) == 0).unwrap_or(7);
@@ -189,9 +192,8 @@ fn locating_a_stop() {
     }
 }
 
-fn audit_price(grants: &[u32], answers: u32, unread: u32) -> u32 {
-    let ready = |grant: u32| (grant & answers).count_ones();
-    if grants.iter().all(|&g| ready(g) == ready(grants[0])) {
+fn audit_price(grants: &[u32], unread: u32, target: impl Fn(u32) -> u32 + Copy) -> u32 {
+    if grants.iter().all(|&g| target(g) == target(grants[0])) {
         return 0;
     }
     (0..u32::BITS)
@@ -203,15 +205,15 @@ fn audit_price(grants: &[u32], answers: u32, unread: u32) -> u32 {
                 return None;
             }
             Some(
-                1 + audit_price(&yes, answers, unread ^ bit).max(audit_price(
+                1 + audit_price(&yes, unread ^ bit, target).max(audit_price(
                     &no,
-                    answers,
                     unread ^ bit,
+                    target,
                 )),
             )
         })
         .min()
-        .expect("different totals must have different grant bits")
+        .expect("distinct target values must differ on an unread grant bit")
 }
 
 #[test]
@@ -227,8 +229,35 @@ fn matching_warrant_to_mandate() {
                     grants.iter().map(|x| (x & answers).count_ones()).collect();
                 assert_eq!(totals, ((a + g).saturating_sub(n)..=a.min(g)).collect());
                 let expected = if g == 0 || g == n { 0 } else { a.min(n - a) };
-                assert_eq!(audit_price(&grants, answers, universe), expected);
+                assert_eq!(
+                    audit_price(&grants, universe, |g| (g & answers).count_ones()),
+                    expected
+                );
             }
         }
     }
+}
+
+#[test]
+fn lookup_prices_with_different_targets_and_starting_records() {
+    let warrants = 0b0001_0111;
+    let commits = 0b0001_0001;
+    let identities = |g: u32| g & warrants;
+    let count = |g| identities(g).count_ones();
+    let pooled: Vec<_> = (0..=255u32).filter(|g| g.count_ones() == 4).collect();
+    let docket: Vec<_> = pooled
+        .iter()
+        .copied()
+        .filter(|g| (g & 0b1111).count_ones() == 3)
+        .collect();
+    let journal: Vec<_> = docket
+        .iter()
+        .copied()
+        .filter(|g| g & commits == commits)
+        .collect();
+    assert_eq!((pooled.len(), docket.len(), journal.len()), (70, 16, 3));
+    assert_eq!(audit_price(&pooled, 255, count), 4);
+    assert_eq!(audit_price(&docket, 255, count), 2);
+    assert_eq!(audit_price(&docket, 255, identities), 4);
+    assert_eq!(audit_price(&journal, 255, count), 1);
 }

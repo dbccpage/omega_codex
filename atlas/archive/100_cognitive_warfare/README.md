@@ -17,13 +17,13 @@ A desk can possess the correct answer, send a faithful report and still leave a 
 
 ## Combined drafts
 
-| Manuscript | Reading copy | Comparison |
-|---|---|---|
-| [What can an institutional audit establish?](synthesis/institutional_audit.md) | [PDF](synthesis/institutional_audit.pdf) | One eight-case register yields three eligible corrections and two recorded writes. Docket-level grant totals halve the worst-case lookup cost. |
-| [What must survive a handoff?](synthesis/handoff.md) | [PDF](synthesis/handoff.pdf) | With the same dictionary and two visible erasures, a receiver needs ten requests scheduled in advance or six with immediate retry. |
-| [Stopping after an uninformative or revealing failure](synthesis/stopping_with_disclosure.md) | [PDF](synthesis/stopping_with_disclosure.pdf) | A ski-rental reduction gives the baseline. A two-date disclosure model gives the exact additive regret as the disclosure probability varies. |
+| Manuscript | Reading copy | Inherited result | Contribution of the combined draft |
+|---|---|---|---|
+| [What can an institutional audit establish?](synthesis/institutional_audit.md) | [PDF](synthesis/institutional_audit.pdf) | Margin bounds, grant lookups, ordered search, parity and vertex covers. | One eight-case register prices counts and identities under different starting records. A rectangle criterion distinguishes two equal-marginal custody layouts. |
+| [What must survive a handoff?](synthesis/handoff.md) | [PDF](synthesis/handoff.pdf) | Four reliable anchors and ten fixed requests for the six-word dictionary, affine recovery and pair-docket feedback. | Immediate retry costs D + f, giving six requests for that dictionary. Three singleton dockets require three binary response functions. |
+| [Stopping after an uninformative or revealing failure](synthesis/stopping_with_disclosure.md) | [PDF](synthesis/stopping_with_disclosure.pdf) | The finite-horizon baseline, its certificates and the 8/9 example. | A payoff correspondence with ski rental and the exact two-probe disclosure curve for every reward V ≥ 2. Priority remains open. |
 
-The [worked-example checks](../../../code/rust/src/cognitive_warfare/tests/paper_synthesis.rs) run with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test paper_synthesis`. They also compile directly with `rustc --edition=2021 --test` and require only the standard library.
+The [worked-example checks](../../../code/rust/src/cognitive_warfare/tests/paper_synthesis.rs) and [adaptive audit checks](../../../code/rust/src/cognitive_warfare/tests/institutional_interfaces.rs) run with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test paper_synthesis --test institutional_interfaces`. Each also compiles directly with `rustc --edition=2021 --test` and requires only the standard library.
 
 ## Editions and evidence
 
