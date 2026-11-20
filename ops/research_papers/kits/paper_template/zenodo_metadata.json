@@ -1,0 +1,32 @@
+{
+  "title": "{{PAPER_TITLE}}",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "{{PUBLICATION_DATE}}",
+  "description": "<p>{{PAPER_DESCRIPTION_HTML}}</p>",
+  "creators": [
+    {
+      "name": "Carroll, Jeremy H.",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "rights": [
+    {
+      "id": "cc-by-4.0",
+      "description": "Manuscript, figures, and documentation (LICENSE)."
+    },
+    {
+      "id": "polyform-noncommercial-1.0.0",
+      "description": "Source code, Lean files, notebooks, and release tooling (LICENSE-CODE)."
+    }
+  ],
+  "keywords": [
+    "CODA",
+    "Finite Obstruction Calculus",
+    "Applied Topology",
+    "Formal Verification",
+    "Lean 4"
+  ]
+}

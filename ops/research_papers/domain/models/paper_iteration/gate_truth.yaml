@@ -1,0 +1,420 @@
+# Gate-truth table — SAGA-26 S1.
+#
+# Every gate surface in this repository, and whether it actually runs.
+#
+# The problem this exists to kill: a check that prints a warning and exits 0 is
+# indistinguishable, to every consumer, from a check that passed. Before this
+# table there was no way to answer "what actually enforces anything?" without
+# reading nine workflows, four hooks and four scripts and inferring.
+#
+# status:
+#   live        runs automatically on the hosted service for every change.
+#   local-only  runs only on a developer machine, via core.hooksPath. A clone
+#               that has not run scripts/install_git_hooks.* has NO gate at all.
+#   dead        cannot run in the current configuration, whatever it contains.
+#
+# Enforced by tests/test_gate_truth.py: every file matching the three discovery
+# globs must appear here exactly once, and every path here must exist. Adding a
+# workflow without registering it fails the test. The table cannot go stale
+# silently -- that is the point of it.
+#
+# Verified: 2026-07-22.
+
+schema_version: anomalon.gate-truth.v1
+authority_effect: None   # this table records; it enforces nothing by itself
+
+discovery_globs:
+  - ".github/workflows/*.yml"
+  - ".githooks/*"
+  - "omega_engine/omega_engine_operations/*_gate.*"
+
+repository_facts:
+  - id: actions-disabled
+    fact: "GitHub Actions is disabled at the repository level."
+    evidence: "gh api repos/dbccpage/anomalon/actions/permissions -> enabled=false (2026-07-22)"
+    consequence: >-
+      Every workflow below is dead regardless of its content. Re-enabling Actions
+      does not by itself make them live: each must then be re-verified, because
+      several were authored against paths this repository does not contain.
+      That re-verification is SAGA-26 S2, deliberately not done here.
+
+  - id: vercel-attests-only-the-web-deployment
+    fact: >-
+      The Vercel check that appears on pull requests attests the anomalon.com
+      Next.js deployment and nothing else. It carries no Rust, Lean or Python
+      test authority.
+    evidence: >-
+      Observed on PR #1916 (2026-08-05): the only reported status was Vercel --
+      first failing on a daily quota, later green -- while the branch contained
+      only Rust changes and no Actions run existed for the head SHA.
+    consequence: >-
+      A green check on this repository currently signals nothing about the Rust
+      workspace. Combined with actions-disabled, EVERY test count in a commit
+      message, PR body or proof-packet receipt here is AUTHOR-REPORTED. Read
+      "cargo test: N passed" as a claim requiring reproduction, not as
+      attestation, and do not cite a green PR check as evidence that tests ran.
+
+surfaces:
+
+  # ---- workflows: all dead, one cause ----------------------------------------
+  - path: .github/workflows/ci.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+  - path: .github/workflows/codeql.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+  - path: .github/workflows/kaggle-smoke.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+    note: "Targets omega_engine/products/omega_engine_kaggle, removed from the tree."
+  - path: .github/workflows/lean4.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+    note: >-
+      Repaired 2026-07-22, still dead. The cache key hashed 'lean_toolchain'; the
+      file is 'lean-toolchain', so the key could not bust on a toolchain bump --
+      fixed. The sorry-scan was an inline grep over OmegaCore only, so a sorry in
+      any of the other 58 declared lean_lib targets passed it; it now calls
+      omega_engine/lean4/scripts/lean_gate_audit.py over every declared library.
+      The build step now names 1 of 59 targets (OmegaApi); widening it
+      further needs the operator green-list ruling, clause (c) of
+      omega_engine_university/omega_research/programs/omega_engine_auto_allo_p.md:505. DISCLOSE
+      WITH IT: the OmegaApi line is only buildable because the same change
+      registered `lean_lib OmegaApi` in omega_engine/lean4/lakefile.lean, which is
+      clause (b) of that same operator gate. Both the registration and the
+      green-list file are PROPOSALS left in the working tree for the operator, not
+      rulings; if OmegaApi is retired instead, the build line and the policy entry
+      go with it. None of this executes.
+  - path: .github/workflows/omega-contracts-ci.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+  - path: .github/workflows/orphaned-blob-audit.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+  - path: .github/workflows/python-magic.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+  - path: .github/workflows/rust-ci.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+  - path: .github/workflows/rust-core.yml
+    kind: workflow
+    status: dead
+    because: actions-disabled
+
+  # ---- hooks: local-only, and only after installation -------------------------
+  - path: .githooks/pre-commit
+    kind: hook
+    status: local-only
+    invoked_by: "git commit (core.hooksPath = .githooks)"
+    enforces: "contract trio: v1_corpus_gate + dda_file_contract_gate + governance_validator"
+    scope: "path-filtered to contract-governed paths; other commits run no gate"
+    note: >-
+      Self-governing: the filter includes .githooks/ and omega_contracts tests, so a
+      change weakening a validator must pass that validator. Fail-open on a missing
+      toolchain -- a pass is evidence the gate ran, never that the tree is sound.
+  - path: .githooks/commit-msg
+    kind: hook
+    status: local-only
+    invoked_by: "git commit (core.hooksPath = .githooks)"
+    enforces: "packet linkage via scripts/packet_gate.py"
+  - path: .githooks/pre-push
+    kind: hook
+    status: local-only
+    invoked_by: "git push (core.hooksPath = .githooks)"
+    enforces: >-
+      scripts/local_ci.py; and, when the COMMITS BEING PUSHED touch a .lean
+      source, the lakefile, the Lean policy JSON or the audit script, the Lean
+      sorry-scan (omega_engine/lean4/scripts/lean_gate_audit.py --sorry-scan),
+      wired 2026-07-22 and BLOCKING. A second --strict pass runs after it and
+      only WARNS -- see that script's entry under `related` for why the split
+      exists.
+    scope: >-
+      local_ci.py runs on every push. The Lean scan is scoped twice, and both
+      narrowings landed 2026-07-22 after an audit of the first day's wiring.
+      FIRST, to the PUSHED commits: the hook reads the refs git feeds it on
+      stdin and diffs those, never the staged or unstaged working tree. The
+      report-only impacted-crate selector still uses that dirty-tree union and
+      is unchanged; the blocking step must not, or an edit you are not pushing
+      refuses your push. SECOND, to the paths that can change what the scan
+      reports -- *.lean (lakefile.lean included), the policy JSON and the script
+      itself, the last two making the step self-governing. Of the ten tracked
+      non-.lean files under omega_engine/lean4/ exactly those two trigger it: a
+      .md edit does not, and neither does lake-manifest.json, which lake
+      rewrites on every build and which therefore used to make every contributor
+      who had run `lake build` pay the blocking scan on every push. Neither step
+      compiles anything, in Rust or in Lean.
+    note: >-
+      'cargo check --workspace' was removed by operator ruling on 2026-07-21; the
+      hook's own prose still advertises it. Correcting that prose is SAGA-26 S3.
+  - path: .githooks/prepare-commit-msg
+    kind: hook
+    status: local-only
+    invoked_by: "git commit (core.hooksPath = .githooks)"
+    enforces: null
+    note: >-
+      NOT a gate. Appends a co-author trailer. Listed because it is discovered by
+      the .githooks/* glob, and an unlisted surface must never be silently ignored.
+
+  # ---- gate scripts: reached only through the hooks above ----------------------
+  - path: omega_engine/omega_engine_operations/packet_gate.py
+    kind: gate-script
+    status: local-only
+    invoked_by: ".githooks/commit-msg"
+    enforces: "staged packet update OR a Packet-Ref: trailer for packet-governed paths"
+    note: "Matches the trailer as a string; it does not verify the packet exists."
+  - path: omega_engine/omega_engine_operations/v1_contract_gate.ps1
+    kind: gate-script
+    status: local-only
+    invoked_by: "omega_engine_operations/use_cases/cicd/local_ci.py (preferred), itself invoked by .githooks/pre-push"
+    enforces: "every omega.contract.v1 YAML loads and validates"
+  - path: omega_engine/omega_engine_operations/v1_contract_gate.sh
+    kind: gate-script
+    status: local-only
+    invoked_by: "omega_engine_operations/use_cases/cicd/local_ci.py, ONLY as fallback when pwsh is unavailable"
+    enforces: "same corpus check as the .ps1"
+    note: >-
+      Running the .sh by hand can exit 0 while the hook fails, because the hook
+      runs the .ps1. Reproduce a pre-push refusal with local_ci.py itself.
+      RESTORED 2026-08-04: it had been deleted by 637b82c75c ("restore
+      packet_gate.py ..."), which removed 21 files from scripts/ as collateral
+      and re-added only four. While it was absent, local_ci.py's fallback branch
+      set code = 0 and reported "v1 contract gate: PASS" on every POSIX host --
+      a gate reporting green having validated nothing. That branch now SKIPs.
+  - path: omega_engine/omega_engine_operations/receipt_truth_gate.py
+    kind: gate-script
+    status: local-only
+    invoked_by: "a human. NOT yet wired into local_ci.py -- see the note."
+    enforces: >-
+      execution receipts must be RESOLVABLE (every lake target appears in the
+      lakefile, every source path and test file exists) and CONSISTENT (no
+      status: PASS beside a failing arm, no proved claims beside a failing
+      build, no roadmap row disagreeing with the receipt it links to).
+    note: >-
+      Deliberately NOT in the pre-push path yet: it is RED on two real findings
+      (dda_d2_import_ledger_20260802 and dda_d5_witness_extractor_20260802 both
+      cite lake target ProofPacketDDACarrier, absent from the lakefile). Wiring
+      a gate that fails on landing trains people to bypass it. Queued as item 3
+      in .agents/skills/ooutwire/recommended_skills_to_build.md, blocked on those
+      two being fixed or explicitly allowlisted.
+      STATED LIMIT: it cannot check whether a green build proves the claim it is
+      cited for. PaperGT006 builds clean and its own header disclaims mechanized
+      authority; only a human reader caught that. See
+      omega_engine/omega_engine_operations/references/adversarial_receipt_audit.md.
+  - path: omega_engine/omega_engine_operations/lean_target_resolution_gate.py
+    kind: gate-script
+    status: local-only
+    invoked_by: "a human. NOT yet wired into local_ci.py -- see the note."
+    enforces: >-
+      ratchet against lean_target_resolution_baseline.json: a NEWLY unbuildable
+      lake target blocks, an existing one acquiring more unresolvable roots
+      blocks, and a NEW cross-srcDir root-name collision blocks. Improvements
+      are reported, never punished.
+    note: >-
+      Measured 2026-08-06 on origin/main: 63 of 112 lean_lib targets (56%)
+      declare at least one root resolving to no file, so `lake build <T>` fails
+      with "some modules have bad imports" before compiling anything. 903 of
+      1145 declared roots are unresolvable; 688 of 907 .lean files are reached
+      by no lean_lib at all. The baseline records the 63 so the gate lands
+      green -- a gate that fails on landing teaches people to bypass it.
+      VALIDATED AGAINST LAKE IN BOTH DIRECTIONS, not assumed: 5/5 predicted
+      broken (OmegaBiology, MUB, QM, ProofPacketPCC, ProofPacketWave8Wire) fail
+      with bad imports, and 2/2 predicted resolvable (PrimitiveAxiomatics,
+      Phi1PrimalDualCertificate) get past job computation into Mathlib
+      compilation. One-directional validation would not distinguish this from a
+      checker that flags everything.
+      COLLISION CHECK: Lean's module namespace here is flat, so any <name>.lean
+      under any srcDir builds to ONE .olean path. Live in main: `core` is a
+      declared root of PaperAE004/005/006 from three different directories
+      (23/5/43 lines, distinct hashes). Proven by content hash -- building
+      ProofPacketPCC then ProofPacketCGOC wrote different core.olean content to
+      the same path, both exiting 0. Baselined at 1 name. An attempted repair of
+      the 63 unbuildable targets was REVERTED because completing it would have
+      activated this collision, trading 3 honest reds for 3 dishonest greens:
+      see omega_engine/omega_engine_operations/references/lean_target_repair_findings.md.
+  - path: omega_engine/omega_engine_operations/test_receipt_truth_gate.py
+    kind: gate-test
+    status: local-only
+    invoked_by: "a human: cd omega_engine/omega_engine_operations && python -m pytest test_receipt_truth_gate.py -q"
+    enforces: >-
+      anti-vacuity for the gate above: the load-bearing test reconstructs the
+      2026-08-04 false receipt verbatim and asserts the gate goes RED, and the
+      reverse -- an honest receipt passes and target: NONE is not punished.
+    note: >-
+      Without this the gate is itself an unfalsified check, which is the exact
+      failure class it targets. 8 tests, all green at 2026-08-06.
+  - path: omega_engine/omega_engine_operations/c2s2_pilot_contract_gate.ps1
+    kind: gate-script
+    status: local-only
+    invoked_by: "a human, per .agents/skills/rip-oeags/SKILL.md:69 (C2-S2 pilot refuse, when enabled)"
+    enforces: "pilot contract refusal for the OE-contract-002 sprint"
+    note: "No hook and no script invokes this. It runs only when someone runs it."
+
+
+# Registered but outside the discovery globs: named so the chain from hook to
+# corpus check is readable end to end.
+related:
+  - path: omega_engine/omega_engine_operations/rust_module_coverage.py
+    role: >-
+      pre-push BLOCKING step, on pushes touching *.rs or a Cargo.toml: refuses a
+      NEWLY orphaned Rust module -- a .rs file reachable from no `mod` chain,
+      which cargo therefore never opens. Ratcheted against
+      rust_module_coverage_baseline.json.
+    note: >-
+      Added 2026-08-04. It compiles NOTHING (`cargo metadata --no-deps` plus a
+      walk of the mod graph, ~6.5s), so the 2026-07-21 ruling that removed
+      `cargo check --workspace` from pre-push is untouched. Self-check:
+      `python omega_engine/omega_engine_operations/rust_module_coverage.py --test` (14 falsifiers).
+  - path: omega_engine/omega_engine_operations/rust_module_coverage_baseline.json
+    role: >-
+      the accepted-orphan ledger the ratchet reads; enforces nothing by itself.
+      206 files / 27,870 lines recorded as the pre-existing backlog on
+      2026-08-04.
+  - path: omega_engine/omega_engine_operations/impacted_crates.py
+    role: >-
+      pre-push REPORT-ONLY selector: the reverse-dependency closure of the
+      changed paths. Only OMEGA_IMPACTED_GATE=1 turns that selection into a
+      blocking `cargo check -j 1` over the closure -- never --workspace.
+    note: >-
+      RESTORED 2026-08-04; deleted by 637b82c75c alongside v1_contract_gate.sh.
+      .githooks/pre-push guards the whole block with `[ -f "$selector" ]`, so
+      while the file was absent that step -- including the docs-only fast path
+      AND OMEGA_IMPACTED_GATE -- was a SILENT no-op. Self-check:
+      `python omega_engine/omega_engine_operations/impacted_crates.py --test`.
+  - path: omega_engine_operations/use_cases/cicd/local_ci.py
+    role: "pre-push driver; selects and runs the v1 contract gate"
+    note: "Its summary line reports 'a v1 contract did not validate' even when the real failure is a rustc error far above."
+  - path: omega_engine/omega_engine_operations/install_git_hooks.ps1
+    role: "installs core.hooksPath = .githooks; HUMAN-ONLY"
+  - path: omega_engine/omega_engine_operations/install_git_hooks.sh
+    role: "installs core.hooksPath = .githooks; HUMAN-ONLY"
+  - path: omega_engine/lean4/scripts/lean_gate_audit.py
+    role: >-
+      Lean census + tree-wide sorry-scan + static axiom audit. NOW A GATE, and
+      LOCAL-ONLY in the exact sense the status legend above gives: as of
+      2026-07-22 .githooks/pre-push invokes `--sorry-scan` and refuses the push
+      on a blocking finding, whenever the commits being pushed touch a .lean
+      source, the lakefile, this script or its policy JSON. Before that date this
+      entry correctly read "A RUNNABLE TOOL, NOT A GATE" -- no hook invoked it
+      and it constrained nothing. What it still is NOT: live. It runs only in a
+      clone that has run scripts/install_git_hooks.*, never on the hosted
+      service; its other declared caller, .github/workflows/lean4.yml, remains
+      dead. Only the sorry-scan is wired -- the census and axiom checks are still
+      invoked by nothing, and no caller anywhere builds a Lean target. The
+      script's own docstring, its `emit()` banner and its --json `enforces` field
+      each said "enforces nothing" for the first day of that wiring and were
+      corrected 2026-07-22 to the sentence above; a tool that gates must not
+      print that it does not. Stays under `related` rather than `surfaces`
+      because it matches none of the three discovery globs (re-verified
+      2026-07-22), which is the same placement scripts/local_ci.py has, for the
+      same reason.
+    wiring: >-
+      The pre-push wiring is deliberately SPLIT. The non-strict scan BLOCKS: it
+      fires on an unexcused sorry/admit/sorryAx in a file owned by a green-listed
+      library, and all 59 declared lean_libs are green-listed today. A second
+      `--sorry-scan --strict` pass runs afterwards and only WARNS, because
+      --strict additionally promotes to blocking a sorry in a library the policy
+      does NOT green-list and a sorry in a file no lean_lib reaches (zero such
+      modules after the 2026-07-22 ownership migration) -- both clause-(c) territory in
+      omega_engine_university/omega_research/programs/omega_engine_auto_allo_p.md:505, and
+      unruled. Blocking a push on those would be the engine ruling in the
+      operator's place. Verified 2026-07-22 by invoking the hook directly: it
+      exits 0 on the current tree, and exits 1 with the file and line named when
+      a sorry is planted in a green-listed PrimitiveAxiomatics file.
+
+      The TRIGGER was repaired later the same day, after an audit found the
+      as-wired step firing on pushes it had no business firing on. Two causes,
+      composing: the step read the hook's dirty-tree union (pushed UNION staged
+      UNION unstaged), so an unstaged edit another session had left in
+      omega_engine/lean4/001_coda/PaperGT006/GTLA_T49_T52_O023_kernel.lean
+      ran the blocking scan for a push carrying none of it; and the filter
+      matched any path under omega_engine/lean4/, including lake-manifest.json,
+      which lake rewrites on every build -- so every contributor who had ever run
+      `lake build` tripped the scan on every push, forever. Both are closed: the
+      step now diffs the refs git feeds the hook on stdin, and matches only
+      *.lean, the policy JSON and the script. A remote sha this clone does not
+      have widens the range to the upstream rather than silently scanning
+      nothing. Re-verified by invoking the hook directly: a docs-only push with a
+      dirty .lean file in the tree does not scan (the pre-fix hook does); the
+      same push with lake-manifest.json dirty does not scan (the pre-fix hook
+      does); a push whose commit touches
+      007_authority_firewall/PaperAF008/AdversarialRisk.lean scans and exits 0;
+      and with a `sorry` planted in that file the same push exits 1 naming the
+      file and line, so the narrowing did not hollow the gate out.
+    note: >-
+      Has `--self-test` (36 fixture assertions, including that a sorry planted in
+      a green-listed library is blocking, and -- added 2026-07-22 -- that a Lean
+      Char literal whose body is a double quote does not put the tokenizer into
+      string state and thereby hide every later `sorry` in that file). This entry
+      read `23` before that repair while the script printed `24/24`; it was
+      already off by one, and the miscount is recorded here rather than quietly
+      corrected. It read `30` until the six assertions below were added the same
+      day. The pre-ownership-migration live-tree measurement earlier on
+      2026-07-22 was: 50 declared libraries, 0 declared roots missing,
+      16 modules reached by no lean_lib, and 0 unexcused sorry/admit/sorryAx.
+      The tokenizer repair left that live-tree `--json` output byte-identical,
+      so it fixed a latent false negative without moving any finding. After the
+      six-tree ownership migration later that day, the current wiring census is
+      59 declared libraries, 0 declared roots missing, and 0 modules reached by
+      no lean_lib.
+
+      The six added assertions cover two audit findings. FOUR pin `admit`: the
+      scan matched `\badmit\b`, so a field or binder named `admit` -- plausible
+      vocabulary in this repository -- was reported code-unexcused and would have
+      refused a push over an identifier. An `admit` whose next non-space
+      character is `:` is now read as a name; `by admit`, a bare `admit` tactic
+      line and `sorry`/`sorryAx` in any position are untouched, and both
+      directions are fixtured in one file. TWO pin the error paths: a malformed
+      policy JSON, and a declared axiom missing its "file" key, each escaped as
+      an uncaught traceback and exit 1, which the hook then announced as "BLOCKED
+      by the Lean sorry-scan" -- a finding the scan had not made. Both now exit 2
+      as the docstring always promised. This repair also left the live-tree
+      `--json` findings and stats unchanged: the only difference is the
+      `enforces` string itself.
+  - path: omega_engine/lean4/scripts/lean_gate_policy.json
+    role: >-
+      Data read by lean_gate_audit.py: the sorry green-list, the build green-list,
+      and the PER-FILE axiom allowlist. The green-list is RESERVED to the operator
+      (omega_engine_university/omega_research/programs/omega_engine_auto_allo_p.md:505, clause
+      (c)). Held separate from the script so the tool cannot green-list itself out
+      of its own findings.
+    note: >-
+      NOT YET OPERATOR-RULED. The lists in it were authored by the same 2026-07-22
+      agent change that added the script, and the file carries an `operator_gate`
+      block recording that status. Read it as a proposal awaiting clause (c), not
+      as a ruling. Its one `build_expected_green` entry (OmegaApi) additionally
+      depends on the clause-(b) `lean_lib OmegaApi` registration proposal in
+      omega_engine/lean4/lakefile.lean. Machine-checked only in part, and only
+      since 2026-07-22: .githooks/pre-push runs the sorry-scan, so
+      `sorry_free_expected` is exercised on any push touching omega_engine/lean4/
+      in a clone with hooks installed. `build_expected_green` is exercised by
+      NOTHING -- confirming it needs a caller that builds Lean targets, and the
+      only one that would is .github/workflows/lean4.yml, which cannot run.
+      Being machine-checked is not the same as being operator-ruled; the lists
+      are still a proposal.
+
+summary:
+  live: 0
+  local-only: 7
+  dead: 9
+  counts_note: >-
+    UNCHANGED by the 2026-07-22 Lean wiring, and that is not an oversight. These
+    three numbers count entries under `surfaces:`, which is exactly the set the
+    discovery globs find (9 workflows + 4 hooks + 3 gate scripts = 16). Wiring
+    the Lean sorry-scan added a blocking check INSIDE an existing surface
+    (.githooks/pre-push); it created no new surface, and
+    omega_engine/lean4/scripts/lean_gate_audit.py matches no glob, so it stays
+    under `related:`. Read the tally as "how many surfaces", never as "how much
+    is enforced".
+  headline: >-
+    Nothing in this repository is enforced by CI. Every gate that runs is a local
+    git hook, and only in a clone where install_git_hooks has been run. A fresh
+    clone, or any push from an uninstalled checkout, passes through ungated.
