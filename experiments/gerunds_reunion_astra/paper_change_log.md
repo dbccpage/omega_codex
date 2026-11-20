@@ -59,3 +59,7 @@ Added the source-created cue, Bob’s conditional protocol, the curved and flat 
 ## 2026-11-20 — Living Decision review
 
 The interlock replay now retains every issued trial and checks the original records and sealed commands at Bob’s receiving gate. The verifier identifies each required declaration and Rust test, checks the two compiled T06 tables, and defaults to the same mainline core revision as case M. The setting-error derivation now samples the crew’s setting from the source cue before drawing outcomes from the corresponding Born row. The handoff asks which Bob branches the crew’s local records can distinguish. The review receipt records the new verification inputs. [Review replay](derivations/living_decision_review_receipt.json) · [Interlock controls](code/rust/tests/living_decision.rs)
+
+## Prompt 2 — inferring Bob’s branch before commitment
+
+Derived the crew-clock separation for the two ideal schedules and the timing margins for predicting Bob’s branch. Gave two compatible clock offsets that yield the same crew record and opposite branches, then applied the cue-specific decision thresholds to the resulting range of credences. The argument uses the stationary schedule and explicit calibration terms. [Paper calculation](paper.md#what-can-the-crew-infer-before-committing) · [Claim GR-LIVE-INFER](paper_claim_ledger.md)
