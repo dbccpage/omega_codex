@@ -3,9 +3,9 @@
 ## A single derivation joining gravitational causality, quantum coordination, and embodied reasoning
 
 **Independent working derivation — November 19, 2026**  
-**For Jeremy. The [project claim ledger](../gerunds_reunion_astra/paper_claim_ledger.md) records the integrated results.**
+**For Jeremy. The [project claim ledger](../paper_claim_ledger.md) records the integrated results.**
 
-The [audited source](living_decision_derivation_audited_source.md) preserves the exact text cited by the [six-prompt audit](../gerunds_reunion_astra/docs/living_decision_reasoning_and_timing_audit.md).
+The [audited source](living_decision_derivation_audited_source.md) preserves the exact text cited by the [six-prompt audit](../docs/living_decision_reasoning_and_timing_audit.md).
 
 This document develops the encounter already proposed in our conversation. Its organizing question is:
 
@@ -283,9 +283,9 @@ The crew can also notice that its own cue arrived later than the flat model pred
 
 ### 4.3 What the timing record identifies
 
-A second flat comparison allows the platform trajectories and placement to vary. Three stationary common-boost orbits with a transverse separation can reproduce all six earliest clock maps $R_{ij}(u)=(N_j/N_i)u+T_0N_jd_{ij}$ for every emission, the frequency ratios, the camera timing and Bob’s late branch. The earlier fixed-position inertial control still gives early receipt. The simultaneous accelerated fit is an application of known light-transfer constructions. Its existence is proved analytically and its parameters were evaluated numerically. [Construction and sources](../gerunds_reunion_astra/derivations/living_decision_derivation.md#the-same-six-light-transfers-in-an-accelerated-flat-apparatus)
+A second flat comparison allows the platform trajectories and placement to vary. Three stationary common-boost orbits with a transverse separation can reproduce all six earliest clock maps $R_{ij}(u)=(N_j/N_i)u+T_0N_jd_{ij}$ for every emission, the frequency ratios, the camera timing and Bob’s late branch. The earlier fixed-position inertial control still gives early receipt. The simultaneous accelerated fit is an application of known light-transfer constructions. Its existence is proved analytically and its parameters were evaluated numerically. [Construction and sources](../derivations/living_decision_derivation.md#the-same-six-light-transfers-in-an-accelerated-flat-apparatus)
 
-For a stationary common-boost Minkowski apparatus fitting the reciprocal C–L timing and frequency ratio, the vacuum null interval bounds the L acceleration by $a_{\min}=c\log(N_L/N_C)/(T_0N_Ld_{CL})\approx0.7517924009\,\mathrm{m/s^2}$. Arbitrary constant transverse separation can only increase the required boost scale. Supported Schwarzschild predicts $a_S\approx0.3756809518\,\mathrm{m/s^2}$. At exact clock-transfer calibration, uniform readout separation follows for absolute error $\epsilon<(a_{\min}-a_S)/2\approx0.1880557246\,\mathrm{m/s^2}$. A $0.18\,\mathrm{m/s^2}$ error budget and $0.56\,\mathrm{m/s^2}$ threshold suffice. This discriminator addresses the declared stationary class. [Lemma, exact certificate and scope](../gerunds_reunion_astra/derivations/living_decision_derivation.md#a-local-acceleration-measurement)
+For a stationary common-boost Minkowski apparatus fitting the reciprocal C–L timing and frequency ratio, the vacuum null interval bounds the L acceleration by $a_{\min}=c\log(N_L/N_C)/(T_0N_Ld_{CL})\approx0.7517924009\,\mathrm{m/s^2}$. Arbitrary constant transverse separation can only increase the required boost scale. Supported Schwarzschild predicts $a_S\approx0.3756809518\,\mathrm{m/s^2}$. At exact clock-transfer calibration, uniform readout separation follows for absolute error $\epsilon<(a_{\min}-a_S)/2\approx0.1880557246\,\mathrm{m/s^2}$. A $0.18\,\mathrm{m/s^2}$ error budget and $0.56\,\mathrm{m/s^2}$ threshold suffice. This discriminator addresses the declared stationary class. [Lemma, exact certificate and scope](../derivations/living_decision_derivation.md#a-local-acceleration-measurement)
 
 ## 5. The quantum resource and the exact advantage
 
@@ -365,7 +365,7 @@ These are probabilities across the stated ensemble. They do not imply exactly se
 
 Let $\alpha$ be the actual probability of authenticated early receipt by Bob, with the same independent uniform inputs and shared preparation in either branch. Bob sees the flag. The crew sees $x$ and always measures. The original exact schedule has $\alpha=0$. Across all initiated trials the best classical score is $(3+\alpha)/4$ and the prescribed quantum score at visibility $v$ is $1/2+7v(1-\alpha)/20$. Its advantage requires $7v(1-\alpha)>5(1+\alpha)$, with a tie at $19/24$ for $v=1,\alpha=1/6$. If the flag is drawn from $x$ alone with fresh randomness independent of $y$ and the shared resources, the early rates $1/4$ at $x=0$ and $3/4$ at $x=1$ give classical and fixed ideal scores $15/16$ and $53/80$.
 
-Under a different advance agreement Bob can use the crew’s same basis when early and XOR his outcome with $xy$. The ideal amended score is $17/20+3\alpha/20$, with an advantage $(1-\alpha)/10$. The canonical agreement retains the crew’s reason to switch policies. Actual $\alpha$, subjective $\kappa_x$ and local randomization have different roles. [Proof and trial terms](../gerunds_reunion_astra/derivations/living_decision_derivation.md#early-arrival-and-visibility-under-the-prescribed-agreement)
+Under a different advance agreement Bob can use the crew’s same basis when early and XOR his outcome with $xy$. The ideal amended score is $17/20+3\alpha/20$, with an advantage $(1-\alpha)/10$. The canonical agreement retains the crew’s reason to switch policies. Actual $\alpha$, subjective $\kappa_x$ and local randomization have different roles. [Proof and trial terms](../derivations/living_decision_derivation.md#early-arrival-and-visibility-under-the-prescribed-agreement)
 
 ## 6. The reasoning error has a calculable consequence
 
@@ -456,7 +456,7 @@ The calculation supplies a reason relative to an endorsed objective. It does not
 
 The crew has its cue and clock readings, the calibration material it actually retained, B’s objection and its part in the prior agreement. The claimed fresh source, worldlines, propagation to Bob, Bob’s clock zero and faithful execution of the contingency require grounds. The exact terms imply late receipt. If only Bob’s stable normalized display is relaxed to $s-\delta$, $\delta\in\{0,1\}$, the same original local evidence supports either cutoff, 300.5 or 301.5. Bob respectively measures or communicates. Neither possibility carries a probability from the evidence alone.
 
-An authenticated pulse from that same clock at display $-102$ reaches L at 98.695657 or 99.695657, before the fresh cue. Retaining which side of the local $99N_LT_0$ mark it falls on distinguishes the two offsets. One retained bit is sufficient and minimal on those calibration and propagation terms. Without it, after observing $x=0$ commit zero with probability $3/8$, otherwise measure $Z$, guaranteeing $11/16$ in either model. For $x=1$ the mixture is $4/9$ zero and otherwise $X$, guaranteeing $13/18$. The binary-measurement bound in §6.2 proves sharpness. Before observing a uniform cue against one common offset, the separate optimum is $23/32$. [Report-descent application and minimax proof](../gerunds_reunion_astra/derivations/living_decision_derivation.md#which-branch-can-the-crew-justify-locally)
+An authenticated pulse from that same clock at display $-102$ reaches L at 98.695657 or 99.695657, before the fresh cue. Retaining which side of the local $99N_LT_0$ mark it falls on distinguishes the two offsets. One retained bit is sufficient and minimal on those calibration and propagation terms. Without it, after observing $x=0$ commit zero with probability $3/8$, otherwise measure $Z$, guaranteeing $11/16$ in either model. For $x=1$ the mixture is $4/9$ zero and otherwise $X$, guaranteeing $13/18$. The binary-measurement bound in §6.2 proves sharpness. Before observing a uniform cue against one common offset, the separate optimum is $23/32$. [Report-descent application and minimax proof](../derivations/living_decision_derivation.md#which-branch-can-the-crew-justify-locally)
 
 ## 7. Presentation, color, calibration, and information loss
 
@@ -475,6 +475,8 @@ For the static channel,
 The received centers are approximately 531.337 nm and 651.639 nm. They remain well separated. This design does not claim that gravitational transport swaps red and green or makes these two codes indistinguishable. [P1]
 
 The activity can include seeing the indication, attending to its difference, recognizing a code, questioning an interpretation, and proposing an action. An adjectival description such as “red” records a distinction within that activity. **Adverbial priority is the hypothesis being investigated**, not a theorem already extracted from the wavelength formula.
+
+In the [ship’s reserve experiment](README.md), A and B retain the same color name through a maintenance correction. The code, the arrival of the correction and the energy ledger determine what the name can warrant at commitment.
 
 ### 7.2 The calibration condition
 
@@ -714,7 +716,7 @@ The original standalone pass independently checked the finite matrices and arith
 | OWE-11003 | The present clock calibration is scoped to the declared Schwarzschild model; it does not close every physical-calibration obligation. |
 | OWE-11004 | The experiential bridge is concentrated on apprehending, revising, co-deciding, and living through this exact episode. It remains open. |
 
-The [encounter consumer](../gerunds_reunion_astra/lean4/living_decision.lean) connects the existing quantum table and finite timing certificates to the conditional decision rule. The [claim ledger](../gerunds_reunion_astra/paper_claim_ledger.md) records the evidence and scope for the integrated results.
+The [encounter consumer](../lean4/living_decision.lean) connects the existing quantum table and finite timing certificates to the conditional decision rule. The [claim ledger](../paper_claim_ledger.md) records the evidence and scope for the integrated results.
 
 ## 14. Evidence and verification
 
@@ -724,7 +726,7 @@ The full binary-POVM optimization, all-path causal argument, report-descent impl
 
 **Original standalone checks.** The independent arithmetic checks passed. Appendix A preserves their checker and Appendix B their reported output.
 
-**Integration evidence.** The new [source-bound replay](../gerunds_reunion_astra/derivations/living_decision_audit_receipt.json) records 36 existing Lean declarations, both compiled T06 tables and 18 Rust tests. New exact checks include the two clock offsets and calibration bit, packet retractions, cue-conditional minimax and rejection risk, the pre-cue comparison, 256 flagged classical policies, 25 rational visibility/arrival cases, the correlated flag and amended protocol, and the conservative acceleration margin. The three-platform numeric fit is floating-point. Its existence proof, the common-boost acceleration lemma and full measurement-class minimax are paper deductions. The A–B exchange specifies human terms and leaves the explanatory bridge open. [Integrated derivation and evidence](../gerunds_reunion_astra/derivations/living_decision_derivation.md#verification-and-provenance)
+**Integration evidence.** The new [source-bound replay](../derivations/living_decision_audit_receipt.json) records 36 existing Lean declarations, both compiled T06 tables and 18 Rust tests. New exact checks include the two clock offsets and calibration bit, packet retractions, cue-conditional minimax and rejection risk, the pre-cue comparison, 256 flagged classical policies, 25 rational visibility/arrival cases, the correlated flag and amended protocol, and the conservative acceleration margin. The three-platform numeric fit is floating-point. Its existence proof, the common-boost acceleration lemma and full measurement-class minimax are paper deductions. The A–B exchange specifies human terms and leaves the explanatory bridge open. [Integrated derivation and evidence](../derivations/living_decision_derivation.md#verification-and-provenance)
 
 ### Primary references
 
