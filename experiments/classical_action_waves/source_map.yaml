@@ -1,9 +1,11 @@
 # Paths in each entry are relative to its named Git root.
-schema_version: 1
+schema_version: 2
 title: When does classical action give an exact quantum wave?
 roots:
   omega:
     repository: https://github.com/dbccpage/omega_codex
+    rust_inputs_revision: a69ef5b335b321d9b97da6b15d4e906f7deea80a
+    manuscript_revision_location: REPRODUCTION.json field omega_revision in the edition ZIP
     map_relative_to_root: experiments/classical_action_waves/source_map.yaml
   tfqm:
     repository: https://github.com/dbccpage/theory_of_finite_quantum_mechanics
@@ -13,10 +15,26 @@ roots:
 
 manuscript:
   root: omega
+  version: "0.3"
+  guide: experiments/classical_action_waves/README.md
   paper: experiments/classical_action_waves/paper.md
   claims: experiments/classical_action_waves/paper_claim_ledger.md
+  structured_claims: experiments/classical_action_waves/paper_claim_ledger.yaml
   changes: experiments/classical_action_waves/paper_change_log.md
   map: experiments/classical_action_waves/source_map.yaml
+  reproduction: experiments/classical_action_waves/TEST_READY.md
+
+paper_checks:
+  root: omega
+  symbolic: experiments/classical_action_waves/code/replay_paper.py
+  exact_receipt: experiments/classical_action_waves/docs/proof_artifacts/analytic_checks.json
+  figure_source: experiments/classical_action_waves/code/plot_gaussian.py
+  figure: experiments/classical_action_waves/docs/figures/gaussian_transport.png
+  package_verifier: experiments/classical_action_waves/tools/verify_paper.py
+  packager: experiments/classical_action_waves/tools/pack_review.py
+  review_replay: experiments/classical_action_waves/tools/replay_review.py
+  supplied_review: experiments/classical_action_waves/docs/proof_artifacts/classical_action_review_checks.zip
+  reviewed_texts: experiments/classical_action_waves/docs/proof_artifacts/reviewed_texts_v02.zip
 
 sources:
   published:
@@ -39,6 +57,18 @@ sources:
   previous_comment:
     author: Gabor Vattay
     url: https://arxiv.org/abs/2605.02621
+  subsequent_comment:
+    author: Gabor Vattay
+    url: https://arxiv.org/abs/2606.05197
+  time_only_prefactor:
+    authors: [İbrahim Semiz, Koray Düztaş]
+    url: https://doi.org/10.1088/0305-4470/39/47/011
+  short_time_source:
+    authors: [Maurice de Gosson, Basil Hiley]
+    url: https://arxiv.org/abs/1304.4771
+  short_time_action:
+    authors: [Nancy Makri, William H. Miller]
+    url: https://doi.org/10.1016/0009-2614(88)80058-7
   hydrodynamic_form:
     author: Erwin Madelung
     url: https://doi.org/10.1007/BF01400394
@@ -73,7 +103,7 @@ omega_dag:
       lean: lean4/PhaseKernels/ClassicalBranchResidual.lean
       receipt: dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json
       rust: code/rust/src/spine/information/phase_kernels/classical_branch_residual.rs
-      test: code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs
+      cargo_test_target: {package: checks_g07, target: test_phase_kernels_m5_extensions}
       test_at_omega_comparison_base: https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs
     DER-15101:
       topic: Additivity of the one-dimensional residual and finite cancellation
@@ -99,6 +129,9 @@ rust:
   workspace: code/rust/Cargo.toml
   crate: code/rust/src/classical_action_wave
   manifest: code/rust/src/classical_action_wave/Cargo.toml
+  upstream_manifest: code/rust/src/classical_action_wave/Cargo.toml.tfqm
+  paper_crate: experiments/classical_action_waves/code/rust
+  paper_lockfile: experiments/classical_action_waves/code/rust/Cargo.lock
   implementation:
     - code/rust/src/classical_action_wave/lib.rs
     - code/rust/src/classical_action_wave/laurent.rs
@@ -121,6 +154,7 @@ rust:
   replay_cwd: omega
   replay_environment_unset: [TFQM_WRITE_EVIDENCE]
   replay_command: cargo test --offline --locked --release --manifest-path code/rust/Cargo.toml -p tfqm_classical_action_wave -- --include-ignored
+  paper_replay_command: cargo test --offline --locked --release --manifest-path experiments/classical_action_waves/code/rust/Cargo.toml -- --include-ignored
 
 upstream:
   root: tfqm

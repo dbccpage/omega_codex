@@ -41026,7 +41026,7 @@
         "doc_refs": [
           "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
-          "experiments/swarm3/problems/left_tail_06_owe201_formers.md"
+          "experiments/README.md"
         ]
       }
     },
@@ -133364,7 +133364,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/090_representation_abundance_is_not_physical_authority/README.md"
+          "atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/README.md"
         ]
       },
       "holds_on": [
@@ -133387,7 +133387,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/100_role_non_impersonation_and_authority_preservation/README.md"
+          "atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/README.md"
         ]
       },
       "holds_on": [
@@ -133410,7 +133410,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/110_conditional_density_lift_and_dual_witness_xi_functional/README.md"
+          "atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/README.md"
         ]
       },
       "holds_on": [
@@ -133433,7 +133433,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/120_operator_lifts_trace_metrics_and_representation_limits/README.md"
+          "atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/README.md"
         ]
       },
       "holds_on": [
@@ -133456,7 +133456,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md"
+          "atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md"
         ]
       },
       "holds_on": [
@@ -133479,7 +133479,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/140_observer_robust_control_of_obstruction_diagnostics/README.md"
+          "atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/README.md"
         ]
       },
       "holds_on": [
@@ -133502,7 +133502,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md"
+          "atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md"
         ]
       },
       "holds_on": [
@@ -133525,7 +133525,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md"
+          "atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md"
         ]
       },
       "holds_on": [
@@ -133548,7 +133548,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/170_finite_authority_and_non_terminal_computation/README.md"
+          "atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/README.md"
         ]
       },
       "holds_on": [
@@ -133571,7 +133571,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/180_the_anomalon_boundary/README.md"
+          "atlas/archive/070_pea/180_the_anomalon_boundary/README.md"
         ]
       },
       "holds_on": [
@@ -133594,7 +133594,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/lggr/der_16001_lggr_atlas_integration.md",
-          "atlas/archive/100_lggr/190_authority_firewall_and_verification_limits/README.md"
+          "atlas/archive/070_pea/190_authority_firewall_and_verification_limits/README.md"
         ]
       },
       "holds_on": [

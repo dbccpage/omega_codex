@@ -1,0 +1,136 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-22",
+  "source_base": "10be79e94",
+  "result": "Lean module FermionSignHubbardProtected compiles cleanly under Lean 4.35.0 with pinned Mathlib (commit 56a005855ea17e0b0958f73ec801ae140b0a1679). All printed axioms are a subset of {propext, Classical.choice, Quot.sound} with zero sorry, admit, custom axioms, native_decide, or unsafe.",
+  "proof_boundary": "States arithmetic consequences of the pairing relations (nonnegativity of C*(d*d) for C >= 0, and of d_up*d_down when d_down = d_up/det_P with det_P > 0) and the negative product of two stored rational pairs (masks 15721 and 1281). The pairing relations and the identification of the stored pairs with det(I+P_sigma) of the Hubbard transfer matrices are not derived in Lean; the pairs are recomputed by checks/independent/fsp-hubbard-protected-representations.py.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "873856eb9f3941a23ebbd57fa28211dc67e8e2ca7d80d319a724abb4ad8cc9c9",
+    "library": "FermionSignHubbardProtected (lean_lib in lean4/lakefile.lean; not a default target)",
+    "command": "cd lean4 && lake build FermionSignHubbardProtected",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "FermionSignHubbardProtected",
+        "dag_node": "FSP-HUBBARD-PROTECTED-REPRESENTATIONS",
+        "source": "lean4/FermionSignHubbardProtected.lean",
+        "sha256": "365483617d0e2261ff3450ab9e5a891e0c51a8bc2ee69bfecbb702d00544f2e9",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FermionSignHubbardProtected.attractive_pairing_sq_nonneg",
+          "FermionSignHubbardProtected.attractive_weight_nonneg",
+          "FermionSignHubbardProtected.attractive_weight_pos",
+          "FermionSignHubbardProtected.half_filled_bipartite_weight_eq",
+          "FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg",
+          "FermionSignHubbardProtected.half_filled_bipartite_weight_pos",
+          "FermionSignHubbardProtected.opposite_signs_weight_neg",
+          "FermionSignHubbardProtected.witness_doped_ring_d_up_pos",
+          "FermionSignHubbardProtected.witness_doped_ring_d_down_neg",
+          "FermionSignHubbardProtected.witness_doped_ring_weight_neg",
+          "FermionSignHubbardProtected.witness_triangle_d_up_pos",
+          "FermionSignHubbardProtected.witness_triangle_d_down_neg",
+          "FermionSignHubbardProtected.witness_triangle_weight_neg",
+          "FermionSignHubbardProtected.not_unconditional_positivity",
+          "FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FermionSignHubbardProtected.attractive_pairing_sq_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.attractive_weight_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.attractive_weight_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.half_filled_bipartite_weight_eq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.half_filled_bipartite_weight_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.opposite_signs_weight_neg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.witness_doped_ring_d_up_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.witness_doped_ring_d_down_neg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.witness_doped_ring_weight_neg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.witness_triangle_d_up_pos": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.witness_triangle_d_down_neg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.witness_triangle_weight_neg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.not_unconditional_positivity": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        "output": "⚠ [989/990] Built FermionSignHubbardProtected (50s)\ninfo: FermionSignHubbardProtected.lean:198:0: 'FermionSignHubbardProtected.attractive_pairing_sq_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:199:0: 'FermionSignHubbardProtected.attractive_weight_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:200:0: 'FermionSignHubbardProtected.attractive_weight_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:201:0: 'FermionSignHubbardProtected.half_filled_bipartite_weight_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:202:0: 'FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FermionSignHubbardProtected.lean:203:0: 'FermionSignHubbardProtected.half_filled_bipartite_weight_pos' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: FermionSignHubbardProtected.lean:204:0: 'FermionSignHubbardProtected.opposite_signs_weight_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:205:0: 'FermionSignHubbardProtected.witness_doped_ring_d_up_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:206:0: 'FermionSignHubbardProtected.witness_doped_ring_d_down_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:207:0: 'FermionSignHubbardProtected.witness_doped_ring_weight_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:208:0: 'FermionSignHubbardProtected.witness_triangle_d_up_pos' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:209:0: 'FermionSignHubbardProtected.witness_triangle_d_down_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:210:0: 'FermionSignHubbardProtected.witness_triangle_weight_neg' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:211:0: 'FermionSignHubbardProtected.not_unconditional_positivity' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignHubbardProtected.lean:212:0: 'FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\nBuild completed successfully (990 jobs).\n"
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

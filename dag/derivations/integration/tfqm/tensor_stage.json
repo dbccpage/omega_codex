@@ -1,0 +1,1817 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "source_graph": "dag/derivation_dag.json",
+  "source_graph_blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+  "omega_comparison_revision": "a69ef5b335b321d9b97da6b15d4e906f7deea80a",
+  "nodes": [
+    {
+      "id": "TENSOR-TOMOGRAPHIC-COORDINATES",
+      "stage": "TENSOR_COMPOSITION",
+      "status": "PROVED_LEAN",
+      "source_status": "Verified with Lean 4.33.1 and pinned Mathlib; checked theorem scope and remaining prose corollaries are distinguished in the derivation and tensor formalization receipt; replayed with Lean 4.35.0 on 2026-10-21.",
+      "statement": "Independent bilinear preparations and tests with trace-factorized product probabilities and local tomography construct a unique real linear equivalence with joint Hermitian matrices for arbitrary finite local complex dimensions. The equivalence preserves products and all product tests; the deterministic product test is trace. The joint state cone is not assumed.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md",
+        "code/rust/src/tensor_composition/lib.rs",
+        "code/rust/src/tensor_composition/tests/witnesses.rs",
+        "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
+      ],
+      "lean": [
+        "lean4/TensorTomography.lean::product_span",
+        "lean4/TensorTomography.lean::pairing_nondegenerate",
+        "lean4/TensorCoordinates.lean::tomographicEquiv",
+        "lean4/TensorCoordinates.lean::tomographicEquiv_prepare",
+        "lean4/TensorCoordinates.lean::tomographicEquiv_test",
+        "lean4/TensorCoordinates.lean::tomographicEquiv_unique",
+        "lean4/TensorCoordinates.lean::product_calibration",
+        "lean4/TensorCoordinates.lean::finite_frame_calibration",
+        "lean4/TensorComposition.lean::unit_test_is_trace"
+      ],
+      "rust": [
+        "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis"
+      ],
+      "imported_structure": [
+        "finite local complex quantum state and effect spaces",
+        "independent preparations and tests with factorized probabilities",
+        "local tomography",
+        "mixing and linear operational extension"
+      ],
+      "bottleneck": "Lean verifies Hermitian product spanning, nondegenerate trace pairing, finite dual-frame reconstruction, injectivity, surjectivity, uniqueness, and process calibration. Local complex QM and the operational bilinear/tomography premises remain supplied. The displayed positive projector-basis formula and SEP/BP commentary are prose corollaries, not additional Lean claims.",
+      "tags": [
+        "application-branch",
+        "TFQ-0410"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "TENSOR-CONE-ORBIT-KERNEL",
+      "stage": "TENSOR_COMPOSITION",
+      "status": "PROVED_LEAN",
+      "source_status": "Verified with Lean 4.33.1 and pinned Mathlib; checked theorem scope and remaining prose corollaries are distinguished in the derivation and tensor formalization receipt; replayed with Lean 4.35.0 on 2026-10-21.",
+      "statement": "For any finite complex matrix size, a Hermitian set containing zero and closed under addition equals PSD when seed preparations and positive seed tests are transported by preserving operations whose seed-vector orbits cover all vectors.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0411_tensor_cone_orbit_kernel.md",
+        "code/rust/src/tensor_composition/lib.rs",
+        "code/rust/src/tensor_composition/tests/witnesses.rs",
+        "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
+      ],
+      "lean": [
+        "lean4/TensorConeReconstruction.lean::operational_orbit_selects_positive",
+        "lean4/TensorConeReconstruction.lean::positive_mem_of_rankOne"
+      ],
+      "rust": [
+        "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis"
+      ],
+      "imported_structure": [
+        "finite complex matrix and spectral theory",
+        "explicit OrbitData reachability and transport hypotheses"
+      ],
+      "bottleneck": "The general finite-index cone kernel retains explicit OrbitData assumptions. TensorOperationalCone now instantiates its transports and reachability using the proved Schmidt controlled-shift construction; TensorComposition connects that instance to the constructed operational coordinates.",
+      "tags": [
+        "application-branch",
+        "TFQ-0411"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+      "stage": "TENSOR_COMPOSITION",
+      "status": "PROVED_LEAN",
+      "source_status": "Verified state-space theorem with measurement corollaries separately verified in TFQ-0414--TFQ-0416.",
+      "statement": "For arbitrary finite n<=m with m nonzero (the smaller subsystem is the control), supplied local complex QM, independent bilinear preparation/testing, local tomography, positive product tests, finite-sum state closure, and calibrated local-unitary and reversible controlled-shift preservation force the represented state cone to be PSD(nm). Tomographic coordinates, Schmidt reachability, cone equality and trace normalization are verified in Lean.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md",
+        "code/rust/src/tensor_composition/lib.rs",
+        "code/rust/src/tensor_composition/tests/witnesses.rs",
+        "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
+      ],
+      "lean": [
+        "lean4/TensorSchmidt.lean::exists_schmidt_bases",
+        "lean4/TensorReachability.lean::exists_schmidt_coefficients",
+        "lean4/TensorReachability.lean::schmidt_reachability",
+        "lean4/TensorOperationalCone.lean::controlled_shift_selects_positive",
+        "lean4/TensorComposition.lean::quantum_state_cone",
+        "lean4/TensorComposition.lean::unit_test_is_trace"
+      ],
+      "rust": [
+        "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis"
+      ],
+      "imported_structure": [
+        "local complex QM and spectral theory",
+        "independent preparation, testing and convex composition",
+        "local tomography",
+        "all local unitary operations",
+        "coherently calibrated reversible controlled shift",
+        "effect and finite-test saturation for full measurement availability"
+      ],
+      "bottleneck": "Lean constructs complete rectangular Schmidt bases, local unitaries and one modular controlled shift, then checks the operational state cone. TFQ-0414--TFQ-0416 check the generated effect cone, binary interval and finite POVMs with explicit effect and finite-test saturation premises. Calibration and operational preservation remain supplied; primitive difference has not supplied these hypotheses.",
+      "tags": [
+        "application-branch",
+        "TFQ-0412"
+      ],
+      "see_also": [
+        "TENSOR-GENERATED-EFFECT-CONE",
+        "TENSOR-BINARY-EFFECT-INTERVAL",
+        "TENSOR-FINITE-POVM-AVAILABILITY"
+      ]
+    },
+    {
+      "id": "TENSOR-ASSUMPTION-COUNTERMODELS",
+      "stage": "TENSOR_COMPOSITION",
+      "status": "PROVED_LEAN",
+      "source_status": "Lean 4.33.1 with pinned Mathlib verifies the full-cone algebra, exact two-qubit calibration failures, all-dimension cone embeddings, and hidden-coordinate tomography failure. The countermodel receipt records the precise scope and standard-axiom audits; replayed with Lean 4.35.0 on 2026-10-21.",
+      "statement": "Full SEP/BP duality, local preservation and binary-product tomography do not select PSD: exact Bell/partial-transpose separations embed into every n,m>=2. Two-qubit ordinary, twisted and dephased controlled shifts separate calibrated preservation, coherent calibration and reversibility despite matching classical tables. A doubled positive carrier has distinct normalized states with identical product statistics.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md",
+        "code/rust/src/tensor_composition/lib.rs",
+        "code/rust/src/tensor_composition/tests/witnesses.rs",
+        "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+      ],
+      "lean": [
+        "lean4/TensorPartialTranspose.lean::gamma",
+        "lean4/TensorPartialTranspose.lean::pairing_gamma_gamma",
+        "lean4/TensorPartialTranspose.lean::gamma_conjMap_product",
+        "lean4/TensorPartialTranspose.lean::conjMap_inverse",
+        "lean4/TensorCountermodelCones.lean::blockPositive_iff_dual_sep",
+        "lean4/TensorCountermodelCones.lean::sep_ppt",
+        "lean4/TensorCountermodelCones.lean::twisted_self_dual",
+        "lean4/TensorCountermodelCones.lean::sep_local",
+        "lean4/TensorCountermodelCones.lean::bp_local",
+        "lean4/TensorCountermodelCones.lean::twisted_local",
+        "lean4/TensorCountermodelCones.lean::twist_reversible",
+        "lean4/TensorCountermodelCones.lean::twist_trace",
+        "lean4/TensorCountermodelCones.lean::twist_path_continuous",
+        "lean4/TensorCountermodelCones.lean::binary_product_statistics_separate",
+        "lean4/TensorCountermodelCones.lean::bp_salient",
+        "lean4/TensorCountermodelWitnesses.lean::sep_fails_controlled_shift",
+        "lean4/TensorCountermodelWitnesses.lean::bp_fails_inverse_controlled_shift",
+        "lean4/TensorCountermodelWitnesses.lean::twisted_fails_ordinary_calibration",
+        "lean4/TensorCountermodelWitnesses.lean::twisted_same_classical_table",
+        "lean4/TensorCountermodelWitnesses.lean::imaginary_effect_binary",
+        "lean4/TensorCountermodelWitnesses.lean::coherent_calibration_separates",
+        "lean4/TensorCountermodelWitnesses.lean::dephased_same_classical_table",
+        "lean4/TensorCountermodelWitnesses.lean::dephased_controlled_shift_not_injective",
+        "lean4/TensorCountermodelWitnesses.lean::dephased_coherent_calibration_separates",
+        "lean4/TensorCountermodelWitnesses.lean::plus_binary",
+        "lean4/TensorCountermodelWitnesses.lean::seed_normalized",
+        "lean4/TensorCountermodelEmbeddings.lean::cone_separations_all_dimensions",
+        "lean4/TensorHiddenCoordinates.lean::independent_probabilities",
+        "lean4/TensorHiddenCoordinates.lean::doubledConj_inverse",
+        "lean4/TensorHiddenCoordinates.lean::hidden_normalized_states",
+        "lean4/TensorHiddenCoordinates.lean::no_local_tomography",
+        "lean4/TensorHiddenCoordinates.lean::dimension_doubled",
+        "lean4/TensorHiddenCoordinates.lean::basis_state_normalized"
+      ],
+      "rust": [
+        "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis"
+      ],
+      "imported_structure": [
+        "finite complex Hermitian matrix carriers with the real trace pairing",
+        "full local positive and binary matrix tests; operational availability is not inferred",
+        "dimensions n,m>=2 for cone separations; exact two-qubit gate witnesses",
+        "supplied unitary transformations; supplied continuous paths for the continuity theorem",
+        "positive trace-one state for normalized doubled-carrier witnesses; a basis index constructs one"
+      ],
+      "bottleneck": "Countermodels delimit weakened hypotheses, not logical minimality of the sufficient package. No primitive derivation, arbitrary-GPT classification, operational saturation, or new proof of SEP closedness is claimed. The identical-qubit family classification remains external.",
+      "tags": [
+        "application-branch",
+        "TFQ-0413"
+      ],
+      "see_also": [
+        "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+        "TENSOR-BINARY-EFFECT-INTERVAL"
+      ]
+    },
+    {
+      "id": "TENSOR-GENERATED-EFFECT-CONE",
+      "stage": "TENSOR_COMPOSITION",
+      "status": "PROVED_LEAN",
+      "source_status": "Verified with Lean 4.33.1 and pinned Mathlib; theorem premises and standard logical axioms are recorded in the measurement validation receipt; replayed with Lean 4.35.0 on 2026-10-21.",
+      "statement": "The conic hull of represented available effects equals PSD for arbitrary finite n<=m with m nonzero, using the verified state cone, sound effects, all local binary product tests and calibrated local-unitary and controlled-shift pullbacks. Neither effect saturation nor finite-test saturation is required.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md",
+        "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
+      ],
+      "lean": [
+        "lean4/TensorEffectOrder.lean::positive_iff_pairing",
+        "lean4/TensorEffectOrder.lean::positive_ray_binary",
+        "lean4/TensorEffectCone.lean::effect_cone_eq_positive",
+        "lean4/TensorMeasurements.lean::operational_effect_cone"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "state-cone conclusion of quantum_state_cone",
+        "sound operational effects",
+        "all products of local binary effects",
+        "calibrated reversible effect pullbacks"
+      ],
+      "bottleneck": "Operational soundness, local binary product availability and reversible effect pullback closure remain explicit premises. The generated cone does not identify the available binary interval or available finite tests.",
+      "tags": [
+        "application-branch",
+        "TFQ-0414"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "TENSOR-BINARY-EFFECT-INTERVAL",
+      "stage": "TENSOR_COMPOSITION",
+      "status": "PROVED_LEAN",
+      "source_status": "Verified with Lean 4.33.1 and pinned Mathlib; theorem premises and standard logical axioms are recorded in the measurement validation receipt; replayed with Lean 4.35.0 on 2026-10-21.",
+      "statement": "The constructed dual representation identifies functionals satisfying 0<=e(x)<=u(x) on the state cone with Hermitian matrices 0<=E<=I. Homogeneous bounds are equivalent to probabilities in [0,1] on all trace-one PSD states. Soundness plus explicit EffectSaturated identifies the available binary effects with this full interval.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md",
+        "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
+      ],
+      "lean": [
+        "lean4/TensorEffectOrder.lean::binary_iff_bounds",
+        "lean4/TensorEffectOrder.lean::binary_iff_interval",
+        "lean4/TensorEffectOrder.lean::binary_iff_normalized",
+        "lean4/TensorMeasurements.lean::effectRepresentation",
+        "lean4/TensorMeasurements.lean::effectRepresentation_unit",
+        "lean4/TensorMeasurements.lean::effectRepresentation_product",
+        "lean4/TensorMeasurements.lean::validEffect_iff_binary",
+        "lean4/TensorMeasurements.lean::available_effects_eq_interval"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "state-cone conclusion of quantum_state_cone",
+        "sound operational effects",
+        "EffectSaturated: every cone-bounded functional is available"
+      ],
+      "bottleneck": "EffectSaturated is a separate no-restriction premise, not a consequence of state-cone or generated-effect-cone equality. Local complex QM and the state-reconstruction assumptions remain supplied.",
+      "tags": [
+        "application-branch",
+        "TFQ-0415"
+      ],
+      "see_also": []
+    },
+    {
+      "id": "TENSOR-FINITE-POVM-AVAILABILITY",
+      "stage": "TENSOR_COMPOSITION",
+      "status": "PROVED_LEAN",
+      "source_status": "Verified with Lean 4.33.1 and pinned Mathlib; theorem premises and standard logical axioms are recorded in the measurement validation receipt; replayed with Lean 4.35.0 on 2026-10-21.",
+      "statement": "For any finite outcome type, sound available tests correspond to positive Hermitian families summing to I. Conversely every such POVM is available under both EffectSaturated and the separate FiniteTestSaturated premise. The end-to-end quantum_measurements theorem invokes quantum_state_cone and returns the generated cone, binary interval and finite-POVM equivalence.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md",
+        "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
+      ],
+      "lean": [
+        "lean4/TensorMeasurements.lean::povm_binary",
+        "lean4/TensorMeasurements.lean::test_povm_of_sound",
+        "lean4/TensorMeasurements.lean::test_iff_povm",
+        "lean4/TensorMeasurements.lean::quantum_measurements"
+      ],
+      "rust": [],
+      "imported_structure": [
+        "state-cone conclusion of quantum_state_cone",
+        "sound available effects and finite tests",
+        "EffectSaturated",
+        "FiniteTestSaturated"
+      ],
+      "bottleneck": "FiniteTestSaturated requires jointly implementing each finite family of available effects summing to the deterministic unit. It is distinct from individual effect saturation. No availability or classification of instruments or channels is asserted.",
+      "tags": [
+        "application-branch",
+        "TFQ-0416",
+        "alias:MUB6-DERIV-029"
+      ],
+      "see_also": []
+    }
+  ],
+  "records": [
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "TENSOR-TOMOGRAPHIC-COORDINATES"
+      ],
+      "f004_refs": [
+        "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md",
+        "code/rust/src/tensor_composition/lib.rs",
+        "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis",
+        "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
+      ],
+      "id": "TFQ-0410",
+      "lean4": [
+        "lean4/TensorTomography.lean::product_span",
+        "lean4/TensorTomography.lean::pairing_nondegenerate",
+        "lean4/TensorCoordinates.lean::tomographicEquiv",
+        "lean4/TensorCoordinates.lean::tomographicEquiv_prepare",
+        "lean4/TensorCoordinates.lean::tomographicEquiv_test",
+        "lean4/TensorCoordinates.lean::tomographicEquiv_unique",
+        "lean4/TensorCoordinates.lean::product_calibration",
+        "lean4/TensorCoordinates.lean::finite_frame_calibration",
+        "lean4/TensorComposition.lean::unit_test_is_trace"
+      ],
+      "local_id": "TENSOR-TOMOGRAPHIC-COORDINATES",
+      "name": "Composite coordinates from local operational statistics",
+      "obligation": "Lean verifies Hermitian product spanning, nondegenerate trace pairing, finite dual-frame reconstruction, injectivity, surjectivity, uniqueness, and process calibration. Local complex QM and the operational bilinear/tomography premises remain supplied. The displayed positive projector-basis formula and SEP/BP commentary are prose corollaries, not additional Lean claims.",
+      "parent_id": "TFQ-0127",
+      "python": [
+        "code/rust/src/tensor_composition/lib.rs"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "TENSOR_COMPOSITION",
+      "summary": "Independent bilinear preparations and tests with trace-factorized product probabilities and local tomography construct a unique real linear equivalence with joint Hermitian matrices for arbitrary finite local complex dimensions. The equivalence preserves products and all product tests; the deterministic product test is trace. The joint state cone is not assumed.",
+      "uuid": "c1737cb8-173a-54e8-bcfa-f3efbb7422c8"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "TENSOR-CONE-ORBIT-KERNEL"
+      ],
+      "f004_refs": [
+        "dag/derivations/27_tensor_composition/tfq_0411_tensor_cone_orbit_kernel.md",
+        "code/rust/src/tensor_composition/lib.rs",
+        "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis",
+        "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
+      ],
+      "id": "TFQ-0411",
+      "lean4": [
+        "lean4/TensorConeReconstruction.lean::operational_orbit_selects_positive",
+        "lean4/TensorConeReconstruction.lean::positive_mem_of_rankOne"
+      ],
+      "local_id": "TENSOR-CONE-ORBIT-KERNEL",
+      "name": "Positive cone selection by preparations and transported tests",
+      "obligation": "The general finite-index cone kernel retains explicit OrbitData assumptions. TensorOperationalCone now instantiates its transports and reachability using the proved Schmidt controlled-shift construction; TensorComposition connects that instance to the constructed operational coordinates.",
+      "parent_id": "TFQ-0410",
+      "python": [
+        "code/rust/src/tensor_composition/lib.rs"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "TENSOR_COMPOSITION",
+      "summary": "For any finite complex matrix size, a Hermitian set containing zero and closed under addition equals PSD when seed preparations and positive seed tests are transported by preserving operations whose seed-vector orbits cover all vectors.",
+      "uuid": "d848f596-e2a5-5f4d-b4dd-d272fa7da721"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION"
+      ],
+      "f004_refs": [
+        "dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md",
+        "code/rust/src/tensor_composition/lib.rs",
+        "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis",
+        "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
+      ],
+      "id": "TFQ-0412",
+      "lean4": [
+        "lean4/TensorSchmidt.lean::exists_schmidt_bases",
+        "lean4/TensorReachability.lean::exists_schmidt_coefficients",
+        "lean4/TensorReachability.lean::schmidt_reachability",
+        "lean4/TensorOperationalCone.lean::controlled_shift_selects_positive",
+        "lean4/TensorComposition.lean::quantum_state_cone",
+        "lean4/TensorComposition.lean::unit_test_is_trace"
+      ],
+      "local_id": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+      "name": "Quantum composition from a calibrated reversible controlled shift",
+      "obligation": "Lean constructs complete rectangular Schmidt bases, local unitaries and one modular controlled shift, then checks the operational state cone. TFQ-0414--TFQ-0416 check the generated effect cone, binary interval and finite POVMs with explicit effect and finite-test saturation premises. Calibration and operational preservation remain supplied; primitive difference has not supplied these hypotheses.",
+      "parent_id": "TFQ-0411",
+      "python": [
+        "code/rust/src/tensor_composition/lib.rs"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "TENSOR_COMPOSITION",
+      "summary": "For arbitrary finite n<=m with m nonzero (the smaller subsystem is the control), supplied local complex QM, independent bilinear preparation/testing, local tomography, positive product tests, finite-sum state closure, and calibrated local-unitary and reversible controlled-shift preservation force the represented state cone to be PSD(nm). Tomographic coordinates, Schmidt reachability, cone equality and trace normalization are verified in Lean.",
+      "uuid": "6cccaded-526a-5033-ad6e-bf1d0d2d86a0"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "TENSOR-ASSUMPTION-COUNTERMODELS"
+      ],
+      "f004_refs": [
+        "dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md",
+        "code/rust/src/tensor_composition/lib.rs",
+        "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis",
+        "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+      ],
+      "id": "TFQ-0413",
+      "lean4": [
+        "lean4/TensorPartialTranspose.lean::gamma",
+        "lean4/TensorPartialTranspose.lean::pairing_gamma_gamma",
+        "lean4/TensorPartialTranspose.lean::gamma_conjMap_product",
+        "lean4/TensorPartialTranspose.lean::conjMap_inverse",
+        "lean4/TensorCountermodelCones.lean::blockPositive_iff_dual_sep",
+        "lean4/TensorCountermodelCones.lean::sep_ppt",
+        "lean4/TensorCountermodelCones.lean::twisted_self_dual",
+        "lean4/TensorCountermodelCones.lean::sep_local",
+        "lean4/TensorCountermodelCones.lean::bp_local",
+        "lean4/TensorCountermodelCones.lean::twisted_local",
+        "lean4/TensorCountermodelCones.lean::twist_reversible",
+        "lean4/TensorCountermodelCones.lean::twist_trace",
+        "lean4/TensorCountermodelCones.lean::twist_path_continuous",
+        "lean4/TensorCountermodelCones.lean::binary_product_statistics_separate",
+        "lean4/TensorCountermodelCones.lean::bp_salient",
+        "lean4/TensorCountermodelWitnesses.lean::sep_fails_controlled_shift",
+        "lean4/TensorCountermodelWitnesses.lean::bp_fails_inverse_controlled_shift",
+        "lean4/TensorCountermodelWitnesses.lean::twisted_fails_ordinary_calibration",
+        "lean4/TensorCountermodelWitnesses.lean::twisted_same_classical_table",
+        "lean4/TensorCountermodelWitnesses.lean::imaginary_effect_binary",
+        "lean4/TensorCountermodelWitnesses.lean::coherent_calibration_separates",
+        "lean4/TensorCountermodelWitnesses.lean::dephased_same_classical_table",
+        "lean4/TensorCountermodelWitnesses.lean::dephased_controlled_shift_not_injective",
+        "lean4/TensorCountermodelWitnesses.lean::dephased_coherent_calibration_separates",
+        "lean4/TensorCountermodelWitnesses.lean::plus_binary",
+        "lean4/TensorCountermodelWitnesses.lean::seed_normalized",
+        "lean4/TensorCountermodelEmbeddings.lean::cone_separations_all_dimensions",
+        "lean4/TensorHiddenCoordinates.lean::independent_probabilities",
+        "lean4/TensorHiddenCoordinates.lean::doubledConj_inverse",
+        "lean4/TensorHiddenCoordinates.lean::hidden_normalized_states",
+        "lean4/TensorHiddenCoordinates.lean::no_local_tomography",
+        "lean4/TensorHiddenCoordinates.lean::dimension_doubled",
+        "lean4/TensorHiddenCoordinates.lean::basis_state_normalized"
+      ],
+      "local_id": "TENSOR-ASSUMPTION-COUNTERMODELS",
+      "name": "Countermodels and the interaction assumption boundary",
+      "obligation": "Countermodels delimit weakened hypotheses, not logical minimality of the sufficient package. No primitive derivation, arbitrary-GPT classification, operational saturation, or new proof of SEP closedness is claimed. The identical-qubit family classification remains external.",
+      "parent_id": "TFQ-0412",
+      "python": [
+        "code/rust/src/tensor_composition/lib.rs"
+      ],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "TENSOR_COMPOSITION",
+      "summary": "Full SEP/BP duality, local preservation and binary-product tomography do not select PSD: exact Bell/partial-transpose separations embed into every n,m>=2. Two-qubit ordinary, twisted and dephased controlled shifts separate calibrated preservation, coherent calibration and reversibility despite matching classical tables. A doubled positive carrier has distinct normalized states with identical product statistics.",
+      "uuid": "a3dcdee6-32e4-5ed0-a614-dd0d65142ee8"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "TENSOR-GENERATED-EFFECT-CONE"
+      ],
+      "f004_refs": [
+        "dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md",
+        "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
+      ],
+      "id": "TFQ-0414",
+      "lean4": [
+        "lean4/TensorEffectOrder.lean::positive_iff_pairing",
+        "lean4/TensorEffectOrder.lean::positive_ray_binary",
+        "lean4/TensorEffectCone.lean::effect_cone_eq_positive",
+        "lean4/TensorMeasurements.lean::operational_effect_cone"
+      ],
+      "local_id": "TENSOR-GENERATED-EFFECT-CONE",
+      "name": "Generated operational effect cone",
+      "obligation": "Operational soundness, local binary product availability and reversible effect pullback closure remain explicit premises. The generated cone does not identify the available binary interval or available finite tests.",
+      "parent_id": "TFQ-0412",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "TENSOR_COMPOSITION",
+      "summary": "The conic hull of represented available effects equals PSD for arbitrary finite n<=m with m nonzero, using the verified state cone, sound effects, all local binary product tests and calibrated local-unitary and controlled-shift pullbacks. Neither effect saturation nor finite-test saturation is required.",
+      "uuid": "5869bcf8-cac2-5dc9-9017-5ffbb7f6d4fe"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "TENSOR-BINARY-EFFECT-INTERVAL"
+      ],
+      "f004_refs": [
+        "dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md",
+        "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
+      ],
+      "id": "TFQ-0415",
+      "lean4": [
+        "lean4/TensorEffectOrder.lean::binary_iff_bounds",
+        "lean4/TensorEffectOrder.lean::binary_iff_interval",
+        "lean4/TensorEffectOrder.lean::binary_iff_normalized",
+        "lean4/TensorMeasurements.lean::effectRepresentation",
+        "lean4/TensorMeasurements.lean::effectRepresentation_unit",
+        "lean4/TensorMeasurements.lean::effectRepresentation_product",
+        "lean4/TensorMeasurements.lean::validEffect_iff_binary",
+        "lean4/TensorMeasurements.lean::available_effects_eq_interval"
+      ],
+      "local_id": "TENSOR-BINARY-EFFECT-INTERVAL",
+      "name": "Binary effects and explicit effect saturation",
+      "obligation": "EffectSaturated is a separate no-restriction premise, not a consequence of state-cone or generated-effect-cone equality. Local complex QM and the state-reconstruction assumptions remain supplied.",
+      "parent_id": "TFQ-0412",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "TENSOR_COMPOSITION",
+      "summary": "The constructed dual representation identifies functionals satisfying 0<=e(x)<=u(x) on the state cone with Hermitian matrices 0<=E<=I. Homogeneous bounds are equivalent to probabilities in [0,1] on all trace-one PSD states. Soundness plus explicit EffectSaturated identifies the available binary effects with this full interval.",
+      "uuid": "ad896317-3074-5bb0-8b74-2e10d864eee2"
+    },
+    {
+      "coda_atlas_ids": [],
+      "coda_atlas_paths": [],
+      "existing_derivation_dag_ids": [
+        "TENSOR-FINITE-POVM-AVAILABILITY"
+      ],
+      "f004_refs": [
+        "dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md",
+        "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json"
+      ],
+      "id": "TFQ-0416",
+      "lean4": [
+        "lean4/TensorMeasurements.lean::povm_binary",
+        "lean4/TensorMeasurements.lean::test_povm_of_sound",
+        "lean4/TensorMeasurements.lean::test_iff_povm",
+        "lean4/TensorMeasurements.lean::quantum_measurements"
+      ],
+      "local_id": "TENSOR-FINITE-POVM-AVAILABILITY",
+      "name": "Finite POVMs and separate test saturation",
+      "obligation": "FiniteTestSaturated requires jointly implementing each finite family of available effects summing to the deterministic unit. It is distinct from individual effect saturation. No availability or classification of instruments or channels is asserted.",
+      "parent_id": "TFQ-0415",
+      "python": [],
+      "record_status": "PROVED_LEAN",
+      "rust": [],
+      "source_slice": "application_branches",
+      "stage": "TENSOR_COMPOSITION",
+      "summary": "For any finite outcome type, sound available tests correspond to positive Hermitian families summing to I. Conversely every such POVM is available under both EffectSaturated and the separate FiniteTestSaturated premise. The end-to-end quantum_measurements theorem invokes quantum_state_cone and returns the generated cone, binary interval and finite-POVM equivalence.",
+      "uuid": "6a96cc36-69a4-518a-8dc8-698987f61226"
+    }
+  ],
+  "routes": [
+    {
+      "id": "APP-R-TENSOR-TOMOGRAPHIC-COORDINATES",
+      "inputs": [
+        "FQ-DECLARED-QUANTUM-INTERFACE",
+        "FQ-GAP-TENSOR-UNIQUENESS"
+      ],
+      "output": "TENSOR-TOMOGRAPHIC-COORDINATES",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Lean verifies Hermitian product spanning, nondegenerate trace pairing, finite dual-frame reconstruction, injectivity, surjectivity, uniqueness, and process calibration. Local complex QM and the operational bilinear/tomography premises remain supplied. The displayed positive projector-basis formula and SEP/BP commentary are prose corollaries, not additional Lean claims.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md"
+      ]
+    },
+    {
+      "id": "APP-R-TENSOR-CONE-ORBIT-KERNEL",
+      "inputs": [
+        "TENSOR-TOMOGRAPHIC-COORDINATES"
+      ],
+      "output": "TENSOR-CONE-ORBIT-KERNEL",
+      "status": "DERIVED_LEAN",
+      "mechanism": "The general finite-index cone kernel retains explicit OrbitData assumptions. TensorOperationalCone now instantiates its transports and reachability using the proved Schmidt controlled-shift construction; TensorComposition connects that instance to the constructed operational coordinates.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0411_tensor_cone_orbit_kernel.md"
+      ]
+    },
+    {
+      "id": "APP-R-TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+      "inputs": [
+        "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "TENSOR-CONE-ORBIT-KERNEL"
+      ],
+      "output": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Lean constructs complete rectangular Schmidt bases, local unitaries and one modular controlled shift, then checks the operational state cone. TFQ-0414--TFQ-0416 check the generated effect cone, binary interval and finite POVMs with explicit effect and finite-test saturation premises. Calibration and operational preservation remain supplied; primitive difference has not supplied these hypotheses.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md"
+      ]
+    },
+    {
+      "id": "APP-R-TENSOR-ASSUMPTION-COUNTERMODELS",
+      "inputs": [
+        "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+        "TENSOR-BINARY-EFFECT-INTERVAL"
+      ],
+      "output": "TENSOR-ASSUMPTION-COUNTERMODELS",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Full-cone duality and partial-transpose covariance; exact calibrated-gate witnesses; isometric two-level embeddings; a doubled carrier with indistinguishable normalized states. Only the stated matrix and path premises are used.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md",
+        "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+      ]
+    },
+    {
+      "id": "APP-R-TENSOR-GENERATED-EFFECT-CONE",
+      "inputs": [
+        "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION"
+      ],
+      "output": "TENSOR-GENERATED-EFFECT-CONE",
+      "status": "DERIVED_LEAN",
+      "mechanism": "Operational soundness, local binary product availability and reversible effect pullback closure remain explicit premises. The generated cone does not identify the available binary interval or available finite tests.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md"
+      ]
+    },
+    {
+      "id": "APP-R-TENSOR-BINARY-EFFECT-INTERVAL",
+      "inputs": [
+        "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION"
+      ],
+      "output": "TENSOR-BINARY-EFFECT-INTERVAL",
+      "status": "DERIVED_LEAN",
+      "mechanism": "EffectSaturated is a separate no-restriction premise, not a consequence of state-cone or generated-effect-cone equality. Local complex QM and the state-reconstruction assumptions remain supplied.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md"
+      ]
+    },
+    {
+      "id": "APP-R-TENSOR-FINITE-POVM-AVAILABILITY",
+      "inputs": [
+        "TENSOR-BINARY-EFFECT-INTERVAL"
+      ],
+      "output": "TENSOR-FINITE-POVM-AVAILABILITY",
+      "status": "DERIVED_LEAN",
+      "mechanism": "FiniteTestSaturated requires jointly implementing each finite family of available effects summing to the deterministic unit. It is distinct from individual effect saturation. No availability or classification of instruments or channels is asserted.",
+      "source": [
+        "dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md"
+      ]
+    }
+  ],
+  "external_route_nodes": [
+    "FQ-DECLARED-QUANTUM-INTERFACE",
+    "FQ-GAP-TENSOR-UNIQUENESS"
+  ],
+  "edge_semantics": [
+    "A route requires all of its inputs and yields its output.",
+    "Routes with the same output are alternatives.",
+    "GAP_NO_DERIVATION marks a join that the sources assert but do not derive; it carries no source.",
+    "CONDITIONAL_ON_IMPORT marks a join that holds once the named imported structure is supplied.",
+    "see_also on a node lists nodes from other segments that cover the same question under a different source.",
+    "RECORD_PARENT marks the TFQ tree link from a record to its parent record; it asserts reading order, not a derivation."
+  ],
+  "status_legend": {
+    "ADMITTED_PRIMITIVE": "posited as an input of the programme, not derived",
+    "DEFINITION": "a definition in the cited source",
+    "PROVED_PROSE": "a prose proof in the cited source; no Lean artifact",
+    "PROVED_LEAN": "a named Lean declaration exists in the checkout and the source cites it; elaboration was not re-run here",
+    "COMPUTATIONALLY_CHECKED": "an exact finite computation or Rust/Python control; not a proof for the general statement",
+    "CONDITIONAL": "holds under a stated hypothesis that the source does not discharge",
+    "IMPORTED_ASSUMPTION": "structure supplied from outside the derivation and named as such",
+    "OPEN": "unproved, unwritten, or a proposal whose pull request is not merged",
+    "REFUTED": "refuted in the cited source",
+    "SOURCE_RECORD": "a step the cited source records, or a fence label from a TFQ source slice; the DAG assigns it no derivation status"
+  },
+  "source_files": {
+    "dag/derivations/27_tensor_composition/sources/qm_070_product_non_factorization_as_a_bipartite_obstruction.md": {
+      "blob": "83f6d12eb1c0d85018fe0218254fe391fed9141c",
+      "destination": "dag/derivations/27_tensor_composition/sources/qm_070_product_non_factorization_as_a_bipartite_obstruction.md",
+      "destination_blob": "f47ed9beea12610ffbeb148b552e9f86c70ded31"
+    },
+    "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md": {
+      "blob": "35df44d740c86e3499384ba97672afdc23dc51b4",
+      "destination": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+      "destination_blob": "fb5d5bacd2639d2f1ba4431c5e460ae983455922"
+    },
+    "dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md": {
+      "blob": "6286be252661d8adf87ae45acd6c6013f5e2b2d7",
+      "destination": "dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md",
+      "destination_blob": "6286be252661d8adf87ae45acd6c6013f5e2b2d7"
+    },
+    "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md": {
+      "blob": "cfb06b0e10773c1dac214da8c9e0006efa6a385b",
+      "destination": "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md",
+      "destination_blob": "38827891153d67132a1f6651b1de7af4d032572e"
+    },
+    "dag/derivations/27_tensor_composition/tfq_0411_tensor_cone_orbit_kernel.md": {
+      "blob": "d9ba4125b5f1d05e87dc6eb15e341f4c31199740",
+      "destination": "dag/derivations/27_tensor_composition/tfq_0411_tensor_cone_orbit_kernel.md",
+      "destination_blob": "d9ba4125b5f1d05e87dc6eb15e341f4c31199740"
+    },
+    "dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md": {
+      "blob": "e99ecefd65bb89309f7a172eea0fdd825ab265c9",
+      "destination": "dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md",
+      "destination_blob": "9b851b0970bd17b915be1433548f762e5de0187a"
+    },
+    "dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md": {
+      "blob": "5ed9348ee3d9d9e384531a2f9aab78368433a611",
+      "destination": "dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md",
+      "destination_blob": "9fb055968df9b80dd3ec1b700fc6bfbd5435f2e0"
+    },
+    "dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md": {
+      "blob": "60d04c4ae908b3ef83f5e3cff7f6e9edd5f5534a",
+      "destination": "dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md",
+      "destination_blob": "60d04c4ae908b3ef83f5e3cff7f6e9edd5f5534a"
+    },
+    "dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md": {
+      "blob": "ff4943b1fb083bf568d7499fed2b4074418d232f",
+      "destination": "dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md",
+      "destination_blob": "ff4943b1fb083bf568d7499fed2b4074418d232f"
+    },
+    "dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md": {
+      "blob": "657a0eb184af3843ec7234bceab38e7fa20be066",
+      "destination": "dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md",
+      "destination_blob": "657a0eb184af3843ec7234bceab38e7fa20be066"
+    },
+    "lean4/TensorComposition.lean": {
+      "blob": "a148a3ab1beda81eb5bcf3746213dc7e176241de",
+      "destination": "lean4/TensorComposition.lean",
+      "destination_blob": "a148a3ab1beda81eb5bcf3746213dc7e176241de"
+    },
+    "lean4/TensorComposition.contract.score.yaml": {
+      "blob": "8747e054770f208b166d380995d023414765e527",
+      "destination": "lean4/TensorComposition.contract.score.yaml",
+      "destination_blob": "8747e054770f208b166d380995d023414765e527"
+    },
+    "lean4/TensorConeReconstruction.lean": {
+      "blob": "c54872b319fb2bd9189462a90a0e020129c5af00",
+      "destination": "lean4/TensorConeReconstruction.lean",
+      "destination_blob": "c54872b319fb2bd9189462a90a0e020129c5af00"
+    },
+    "lean4/TensorConeReconstruction.contract.score.yaml": {
+      "blob": "0ee3086e073d3ff50a47f38bcd1398e82cca3b2d",
+      "destination": "lean4/TensorConeReconstruction.contract.score.yaml",
+      "destination_blob": "0ee3086e073d3ff50a47f38bcd1398e82cca3b2d"
+    },
+    "lean4/TensorCoordinates.lean": {
+      "blob": "14ab95897eae7277e25460a424d35dc2d27a654b",
+      "destination": "lean4/TensorCoordinates.lean",
+      "destination_blob": "14ab95897eae7277e25460a424d35dc2d27a654b"
+    },
+    "lean4/TensorCoordinates.contract.score.yaml": {
+      "blob": "f4b67c42492138a241039f11724ca6950439be9e",
+      "destination": "lean4/TensorCoordinates.contract.score.yaml",
+      "destination_blob": "f4b67c42492138a241039f11724ca6950439be9e"
+    },
+    "lean4/TensorCountermodelCones.lean": {
+      "blob": "724ba38557b39c2a6fd299832ec0d13c50c28bbc",
+      "destination": "lean4/TensorCountermodelCones.lean",
+      "destination_blob": "724ba38557b39c2a6fd299832ec0d13c50c28bbc"
+    },
+    "lean4/TensorCountermodelCones.contract.score.yaml": {
+      "blob": "2a880f721b5c9e6b37a62af937f87b8b0f2d75c7",
+      "destination": "lean4/TensorCountermodelCones.contract.score.yaml",
+      "destination_blob": "2a880f721b5c9e6b37a62af937f87b8b0f2d75c7"
+    },
+    "lean4/TensorCountermodelEmbeddings.lean": {
+      "blob": "536c4e5073fe198cf8ca0753bbcf8f009fa7bc3d",
+      "destination": "lean4/TensorCountermodelEmbeddings.lean",
+      "destination_blob": "536c4e5073fe198cf8ca0753bbcf8f009fa7bc3d"
+    },
+    "lean4/TensorCountermodelEmbeddings.contract.score.yaml": {
+      "blob": "95fc99b6170840757d7bcdcc689bfb342d3c3683",
+      "destination": "lean4/TensorCountermodelEmbeddings.contract.score.yaml",
+      "destination_blob": "95fc99b6170840757d7bcdcc689bfb342d3c3683"
+    },
+    "lean4/TensorCountermodelWitnesses.lean": {
+      "blob": "6e8a9008122c9e576df2e7f523351a72c56baf03",
+      "destination": "lean4/TensorCountermodelWitnesses.lean",
+      "destination_blob": "6e8a9008122c9e576df2e7f523351a72c56baf03"
+    },
+    "lean4/TensorCountermodelWitnesses.contract.score.yaml": {
+      "blob": "3a4d007d34de93be7fae0350e5fb381243d8b684",
+      "destination": "lean4/TensorCountermodelWitnesses.contract.score.yaml",
+      "destination_blob": "3a4d007d34de93be7fae0350e5fb381243d8b684"
+    },
+    "lean4/TensorEffectCone.lean": {
+      "blob": "473c390ec9259aa5434f6555600e890f3e324bef",
+      "destination": "lean4/TensorEffectCone.lean",
+      "destination_blob": "473c390ec9259aa5434f6555600e890f3e324bef"
+    },
+    "lean4/TensorEffectCone.contract.score.yaml": {
+      "blob": "2128aba198a87f7b24cebabafc3545f1650aea38",
+      "destination": "lean4/TensorEffectCone.contract.score.yaml",
+      "destination_blob": "2128aba198a87f7b24cebabafc3545f1650aea38"
+    },
+    "lean4/TensorEffectOrder.lean": {
+      "blob": "f6f3eed1210727f5326f828433f769ed612dc8dd",
+      "destination": "lean4/TensorEffectOrder.lean",
+      "destination_blob": "f6f3eed1210727f5326f828433f769ed612dc8dd"
+    },
+    "lean4/TensorEffectOrder.contract.score.yaml": {
+      "blob": "67e0234dea6765b0f32a536372380ee38616d717",
+      "destination": "lean4/TensorEffectOrder.contract.score.yaml",
+      "destination_blob": "67e0234dea6765b0f32a536372380ee38616d717"
+    },
+    "lean4/TensorHiddenCoordinates.lean": {
+      "blob": "453227d95f9154d1ba3a5ba0d8531b6e2210f916",
+      "destination": "lean4/TensorHiddenCoordinates.lean",
+      "destination_blob": "453227d95f9154d1ba3a5ba0d8531b6e2210f916"
+    },
+    "lean4/TensorHiddenCoordinates.contract.score.yaml": {
+      "blob": "eec8beac7cf602b80a8eb8dac3aae356409fcd9e",
+      "destination": "lean4/TensorHiddenCoordinates.contract.score.yaml",
+      "destination_blob": "eec8beac7cf602b80a8eb8dac3aae356409fcd9e"
+    },
+    "lean4/TensorMeasurements.lean": {
+      "blob": "879601a82d7e5131ec80757df86a9738bcde516a",
+      "destination": "lean4/TensorMeasurements.lean",
+      "destination_blob": "879601a82d7e5131ec80757df86a9738bcde516a"
+    },
+    "lean4/TensorMeasurements.contract.score.yaml": {
+      "blob": "b1585ce0131bd6d86368b65322cc2d3a6a6c35c7",
+      "destination": "lean4/TensorMeasurements.contract.score.yaml",
+      "destination_blob": "b1585ce0131bd6d86368b65322cc2d3a6a6c35c7"
+    },
+    "lean4/TensorOperationalCone.lean": {
+      "blob": "0c3c379040fb973eb0713320353ad1459f7118cb",
+      "destination": "lean4/TensorOperationalCone.lean",
+      "destination_blob": "0c3c379040fb973eb0713320353ad1459f7118cb"
+    },
+    "lean4/TensorOperationalCone.contract.score.yaml": {
+      "blob": "7c4d333d3cd2b6b46e4bbf068dbefb110be4379b",
+      "destination": "lean4/TensorOperationalCone.contract.score.yaml",
+      "destination_blob": "7c4d333d3cd2b6b46e4bbf068dbefb110be4379b"
+    },
+    "lean4/TensorPartialTranspose.lean": {
+      "blob": "9698b2fa758f1371c267bf1842960cac7ffecafe",
+      "destination": "lean4/TensorPartialTranspose.lean",
+      "destination_blob": "9698b2fa758f1371c267bf1842960cac7ffecafe"
+    },
+    "lean4/TensorPartialTranspose.contract.score.yaml": {
+      "blob": "554b564a438f8fd032d41ed2317f6b8e5e76be59",
+      "destination": "lean4/TensorPartialTranspose.contract.score.yaml",
+      "destination_blob": "554b564a438f8fd032d41ed2317f6b8e5e76be59"
+    },
+    "lean4/TensorReachability.lean": {
+      "blob": "3f5d7b065a560735b963e571b8df22093cfcd2e9",
+      "destination": "lean4/TensorReachability.lean",
+      "destination_blob": "3f5d7b065a560735b963e571b8df22093cfcd2e9"
+    },
+    "lean4/TensorReachability.contract.score.yaml": {
+      "blob": "43b9bfd11950e03cc010ea755abbf4cfc00fe82d",
+      "destination": "lean4/TensorReachability.contract.score.yaml",
+      "destination_blob": "43b9bfd11950e03cc010ea755abbf4cfc00fe82d"
+    },
+    "lean4/TensorSchmidt.lean": {
+      "blob": "f32f6cd9faf3af043a563c51bb33d908fbf4089d",
+      "destination": "lean4/TensorSchmidt.lean",
+      "destination_blob": "f32f6cd9faf3af043a563c51bb33d908fbf4089d"
+    },
+    "lean4/TensorSchmidt.contract.score.yaml": {
+      "blob": "20b2a50eaeda60e1f992ba93a2a2b8bc031ed370",
+      "destination": "lean4/TensorSchmidt.contract.score.yaml",
+      "destination_blob": "20b2a50eaeda60e1f992ba93a2a2b8bc031ed370"
+    },
+    "lean4/TensorTomography.lean": {
+      "blob": "30edcc91a68b047afcbd9226f1395c824a3a0ed3",
+      "destination": "lean4/TensorTomography.lean",
+      "destination_blob": "30edcc91a68b047afcbd9226f1395c824a3a0ed3"
+    },
+    "lean4/TensorTomography.contract.score.yaml": {
+      "blob": "8d07e97b0fd0b06e2fe24c1cfe2db5a9782b72a3",
+      "destination": "lean4/TensorTomography.contract.score.yaml",
+      "destination_blob": "8d07e97b0fd0b06e2fe24c1cfe2db5a9782b72a3"
+    },
+    "code/rust/src/tensor_composition/lib.rs": {
+      "blob": "526ab967449d7fcab6b3eaa32c995a617c072822",
+      "destination": "code/rust/src/tfqm_tensor_composition/lib.rs",
+      "destination_blob": "526ab967449d7fcab6b3eaa32c995a617c072822"
+    },
+    "code/rust/src/tensor_composition/tests/witnesses.rs": {
+      "blob": "21da74949582040a2209a380ab66962f50de7923",
+      "destination": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+      "destination_blob": "21da74949582040a2209a380ab66962f50de7923"
+    },
+    "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json": {
+      "blob": "a9de79fdca02d240ae58e5e8dc5c6b9d50b160d0",
+      "destination": "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+      "destination_blob": "a9de79fdca02d240ae58e5e8dc5c6b9d50b160d0"
+    },
+    "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json": {
+      "blob": "ce05babef24e8f673bcf20146a6ecacc2b91069b",
+      "destination": "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+      "destination_blob": "ce05babef24e8f673bcf20146a6ecacc2b91069b"
+    },
+    "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json": {
+      "blob": "daa9e36f2b7b7b2efe61523f9066a9e9908b5085",
+      "destination": "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json",
+      "destination_blob": "daa9e36f2b7b7b2efe61523f9066a9e9908b5085"
+    },
+    "dag/derivations/evidence/lean_receipts/tensor_countermodel_failed_replay.json": {
+      "blob": "d1b2341c2fe33c63ec144230502398d0dbf66879",
+      "destination": "dag/derivations/evidence/lean_receipts/tensor_countermodel_failed_replay.json",
+      "destination_blob": "d1b2341c2fe33c63ec144230502398d0dbf66879"
+    },
+    "dag/derivations/evidence/lean_receipts/tensor_composition_validation.json": {
+      "blob": "090435574016ef5d586d0a23086e654ae934636b",
+      "destination": "dag/derivations/evidence/lean_receipts/tensor_composition_validation.json",
+      "destination_blob": "090435574016ef5d586d0a23086e654ae934636b"
+    }
+  },
+  "markdown_link_edits": [
+    {
+      "file": "dag/derivations/27_tensor_composition/sources/qm_070_product_non_factorization_as_a_bipartite_obstruction.md",
+      "from": "../finite_quantum_mechanics/finite_quantum_mechanics_source_notes.md#1130-product-non-factorization-in-bipartite-systems-qm-070-merged-and-retired",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md#1130-product-non-factorization-in-bipartite-systems-qm-070-merged-into-qm-071-and-retired"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/sources/qm_070_product_non_factorization_as_a_bipartite_obstruction.md",
+      "from": "../finite_quantum_mechanics/finite_quantum_mechanics_source_notes.md#1130-product-non-factorization-in-bipartite-systems-qm-070-merged-and-retired",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md#1130-product-non-factorization-in-bipartite-systems-qm-070-merged-into-qm-071-and-retired"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+      "from": "../../../../omega_engine/crates_rs/omega_finite_probability/src/joint_table.rs",
+      "to": "../../../../code/rust/src/tfqm_import/engine/engine_finite_probability/src/joint_table.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+      "from": "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/entanglement/product_non_factorization.rs",
+      "to": "../../../../code/rust/tests/tfqm_tensor_entanglement/product_non_factorization.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+      "from": "../../../../omega_engine/crates_rs/omega_finite_probability/src/joint_table.rs",
+      "to": "../../../../code/rust/src/tfqm_import/engine/engine_finite_probability/src/joint_table.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+      "from": "../../../../omega_engine/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+      "to": "../../../../code/rust/src/tfqm_import/engine/engine_solvers/src/solver_convex_finite_hull.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+      "from": "../../../../omega_engine/crates_rs/tests/omega_quantum_physics/entanglement/separability_witness.rs",
+      "to": "../../../../code/rust/tests/tfqm_tensor_entanglement/separability_witness.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
+      "from": "../../../../omega_engine/crates_rs/omega_quantum_physics/src/bipartite_operator.rs",
+      "to": "../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/bipartite_operator.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md",
+      "from": "../21_implementation_core/tfq_0127_hilbert_carriers_and_tensor_index.md",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/21_implementation_core/tfq_0127_hilbert_carriers_and_tensor_index.md"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/tfq_0410_tensor_tomographic_coordinates.md",
+      "from": "../../../code/rust/src/tensor_composition/lib.rs",
+      "to": "../../../code/rust/src/tfqm_tensor_composition/lib.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md",
+      "from": "../../../code/rust/src/tensor_composition/lib.rs",
+      "to": "../../../code/rust/src/tfqm_tensor_composition/lib.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md",
+      "from": "../../../code/rust/src/tensor_composition/tests/witnesses.rs",
+      "to": "../../../code/rust/src/tfqm_tensor_composition/tests/witnesses.rs"
+    },
+    {
+      "file": "dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md",
+      "from": "../../../scripts/replay_tensor_countermodels.py",
+      "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/scripts/replay_tensor_countermodels.py"
+    }
+  ],
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "modules": {
+      "lean4/TensorComposition.lean": {
+        "sha256": "f91adb5ff654e3da899a3b94c1c081433b7338daee17508b2ecc66be49457926",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorConeReconstruction.lean": {
+        "sha256": "b95e0257776bed514b2bb0b08504f399650d11c0a8090668c32949ea576722d8",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorCoordinates.lean": {
+        "sha256": "9f218b9f0a2898ecf2e8307d63ea986089407afe9ac81944a254db1655b3bcba",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorCountermodelCones.lean": {
+        "sha256": "00bb1a1bb491e342fa6aa91f2e55e2827d1d3d52eea5459370f85150cb14a5bd",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorCountermodelEmbeddings.lean": {
+        "sha256": "c9186b3d5bf366ee248f398fff26ecea37b48f828fff7fafdcfe297c64581ae7",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorCountermodelWitnesses.lean": {
+        "sha256": "252376bed56d7ca7eae9e7edc23b64006a5fbdbd01ec640cee956133a8e0a37c",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorEffectCone.lean": {
+        "sha256": "e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorEffectOrder.lean": {
+        "sha256": "7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorHiddenCoordinates.lean": {
+        "sha256": "9dd11ca5ef7eacf97d9ed9f5ea1125a5fb146724ac34eb8bc10fdb4fbef67e27",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorMeasurements.lean": {
+        "sha256": "41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorOperationalCone.lean": {
+        "sha256": "087b80fa37cb33daa2e357d59e4c1d076feabdd7b8cdc01f5e78686b10c1c7c0",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorPartialTranspose.lean": {
+        "sha256": "b1b8ad92013a3edbb5ddf3700beabf705b411a82632f0a50cedcd525eb06580d",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorReachability.lean": {
+        "sha256": "7c0eedbf908441983f51d2f431b01ca335087b44754b35a9db1ccea1f40bd38e",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorSchmidt.lean": {
+        "sha256": "ef05cc11f534a796a50aa1755b06346ce37213a31cebd0c737fc2d0fe7deb528",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      },
+      "lean4/TensorTomography.lean": {
+        "sha256": "eb4c4598cd7763211606bcd097a3bda46e6e0365cf42f7ea8ec97b6aae44b4de",
+        "receipts": [
+          "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+          "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
+        ]
+      }
+    },
+    "citations": [
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorTomography.lean",
+        "symbol": "product_span",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorTomography.lean",
+        "symbol": "pairing_nondegenerate",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorCoordinates.lean",
+        "symbol": "tomographicEquiv",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorCoordinates.lean",
+        "symbol": "tomographicEquiv_prepare",
+        "reported_axioms": null
+      },
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorCoordinates.lean",
+        "symbol": "tomographicEquiv_test",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorCoordinates.lean",
+        "symbol": "tomographicEquiv_unique",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorCoordinates.lean",
+        "symbol": "product_calibration",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorCoordinates.lean",
+        "symbol": "finite_frame_calibration",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
+        "file": "lean4/TensorComposition.lean",
+        "symbol": "unit_test_is_trace",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-CONE-ORBIT-KERNEL",
+        "file": "lean4/TensorConeReconstruction.lean",
+        "symbol": "operational_orbit_selects_positive",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-CONE-ORBIT-KERNEL",
+        "file": "lean4/TensorConeReconstruction.lean",
+        "symbol": "positive_mem_of_rankOne",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+        "file": "lean4/TensorSchmidt.lean",
+        "symbol": "exists_schmidt_bases",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+        "file": "lean4/TensorReachability.lean",
+        "symbol": "exists_schmidt_coefficients",
+        "reported_axioms": null
+      },
+      {
+        "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+        "file": "lean4/TensorReachability.lean",
+        "symbol": "schmidt_reachability",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+        "file": "lean4/TensorOperationalCone.lean",
+        "symbol": "controlled_shift_selects_positive",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+        "file": "lean4/TensorComposition.lean",
+        "symbol": "quantum_state_cone",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
+        "file": "lean4/TensorComposition.lean",
+        "symbol": "unit_test_is_trace",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorPartialTranspose.lean",
+        "symbol": "gamma",
+        "reported_axioms": null
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorPartialTranspose.lean",
+        "symbol": "pairing_gamma_gamma",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorPartialTranspose.lean",
+        "symbol": "gamma_conjMap_product",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorPartialTranspose.lean",
+        "symbol": "conjMap_inverse",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "blockPositive_iff_dual_sep",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "sep_ppt",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "twisted_self_dual",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "sep_local",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "bp_local",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "twisted_local",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "twist_reversible",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "twist_trace",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "twist_path_continuous",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "binary_product_statistics_separate",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelCones.lean",
+        "symbol": "bp_salient",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "sep_fails_controlled_shift",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "bp_fails_inverse_controlled_shift",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "twisted_fails_ordinary_calibration",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "twisted_same_classical_table",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "imaginary_effect_binary",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "coherent_calibration_separates",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "dephased_same_classical_table",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "dephased_controlled_shift_not_injective",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "dephased_coherent_calibration_separates",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "plus_binary",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelWitnesses.lean",
+        "symbol": "seed_normalized",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorCountermodelEmbeddings.lean",
+        "symbol": "cone_separations_all_dimensions",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorHiddenCoordinates.lean",
+        "symbol": "independent_probabilities",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorHiddenCoordinates.lean",
+        "symbol": "doubledConj_inverse",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorHiddenCoordinates.lean",
+        "symbol": "hidden_normalized_states",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorHiddenCoordinates.lean",
+        "symbol": "no_local_tomography",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorHiddenCoordinates.lean",
+        "symbol": "dimension_doubled",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-ASSUMPTION-COUNTERMODELS",
+        "file": "lean4/TensorHiddenCoordinates.lean",
+        "symbol": "basis_state_normalized",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-GENERATED-EFFECT-CONE",
+        "file": "lean4/TensorEffectOrder.lean",
+        "symbol": "positive_iff_pairing",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-GENERATED-EFFECT-CONE",
+        "file": "lean4/TensorEffectOrder.lean",
+        "symbol": "positive_ray_binary",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-GENERATED-EFFECT-CONE",
+        "file": "lean4/TensorEffectCone.lean",
+        "symbol": "effect_cone_eq_positive",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-GENERATED-EFFECT-CONE",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "operational_effect_cone",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-BINARY-EFFECT-INTERVAL",
+        "file": "lean4/TensorEffectOrder.lean",
+        "symbol": "binary_iff_bounds",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-BINARY-EFFECT-INTERVAL",
+        "file": "lean4/TensorEffectOrder.lean",
+        "symbol": "binary_iff_interval",
+        "reported_axioms": null
+      },
+      {
+        "node": "TENSOR-BINARY-EFFECT-INTERVAL",
+        "file": "lean4/TensorEffectOrder.lean",
+        "symbol": "binary_iff_normalized",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-BINARY-EFFECT-INTERVAL",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "effectRepresentation",
+        "reported_axioms": null
+      },
+      {
+        "node": "TENSOR-BINARY-EFFECT-INTERVAL",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "effectRepresentation_unit",
+        "reported_axioms": null
+      },
+      {
+        "node": "TENSOR-BINARY-EFFECT-INTERVAL",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "effectRepresentation_product",
+        "reported_axioms": null
+      },
+      {
+        "node": "TENSOR-BINARY-EFFECT-INTERVAL",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "validEffect_iff_binary",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-BINARY-EFFECT-INTERVAL",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "available_effects_eq_interval",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-FINITE-POVM-AVAILABILITY",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "povm_binary",
+        "reported_axioms": null
+      },
+      {
+        "node": "TENSOR-FINITE-POVM-AVAILABILITY",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "test_povm_of_sound",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-FINITE-POVM-AVAILABILITY",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "test_iff_povm",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      {
+        "node": "TENSOR-FINITE-POVM-AVAILABILITY",
+        "file": "lean4/TensorMeasurements.lean",
+        "symbol": "quantum_measurements",
+        "reported_axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    ],
+    "historical_other_modules": [
+      {
+        "receipt": "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+        "module": "FiniteGraphDressing"
+      },
+      {
+        "receipt": "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+        "module": "SwitchingNormalForm"
+      },
+      {
+        "receipt": "dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json",
+        "module": "MeronCharacter"
+      }
+    ],
+    "prior_failed_replay": "dag/derivations/evidence/lean_receipts/tensor_countermodel_failed_replay.json",
+    "prior_snapshot": "dag/derivations/evidence/lean_receipts/tensor_composition_validation.json"
+  },
+  "rust": {
+    "anomalon_revision": "8c0a3919912078101362db744d557bd15b263691",
+    "engine_files": [
+      {
+        "source": "omega_engine/crates_rs/tests/omega_quantum_physics/entanglement/product_non_factorization.rs",
+        "anomalon_blob": "0422f6c25662021634ba9912be03ce683760b84c",
+        "destination": "code/rust/tests/tfqm_tensor_entanglement/product_non_factorization.rs",
+        "omega_blob": "0422f6c25662021634ba9912be03ce683760b84c"
+      },
+      {
+        "source": "omega_engine/crates_rs/tests/omega_quantum_physics/entanglement/separability_witness.rs",
+        "anomalon_blob": "98cf2f071e1aba941ef5eaaa0e9afd63379edff0",
+        "destination": "code/rust/tests/tfqm_tensor_entanglement/separability_witness.rs",
+        "omega_blob": "98cf2f071e1aba941ef5eaaa0e9afd63379edff0"
+      },
+      {
+        "source": "omega_engine/crates_rs/omega_finite_probability/src/joint_table.rs",
+        "anomalon_blob": "f41e7c207c97509e235382c39df7ebe25333233a",
+        "destination": "code/rust/src/tfqm_import/engine/engine_finite_probability/src/joint_table.rs",
+        "omega_blob": "7935d85a420be34542923ac1f345d4456aed74e7"
+      },
+      {
+        "source": "omega_engine/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
+        "anomalon_blob": "2f7d441f3195b5b7b4c279e89fa2d1f8c92037c7",
+        "destination": "code/rust/src/tfqm_import/engine/engine_solvers/src/solver_convex_finite_hull.rs",
+        "omega_blob": "cf910942879fc6be99f4dac07095d72d191bbc1d"
+      },
+      {
+        "source": "omega_engine/crates_rs/omega_quantum_physics/src/bipartite_operator.rs",
+        "anomalon_blob": "3b6cae42ad4729fb130daf482c409e30d444e6bd",
+        "destination": "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/bipartite_operator.rs",
+        "omega_blob": "8f426d356317d1dc91b1dda85c3bd95a9c8b7f44"
+      }
+    ],
+    "test_manifest": "code/rust/tests/tfqm_tensor_entanglement/Cargo.toml",
+    "license": "code/rust/src/tfqm_import/engine/LICENSE",
+    "performed_replay": {
+      "cases": {
+        "engine_entanglement": [
+          "a_mixture_of_product_maps_creates_product_defect_from_a_product_table",
+          "bell_state_and_classical_mixture_share_a_table_but_not_entanglement",
+          "diagonal_half_is_correlated_with_uniform_marginals_and_uniform_quarter_is_a_product",
+          "l4_boundary_admits_and_refuses_096f3e10",
+          "local_product_maps_keep_products_and_do_not_raise_the_defect_mass",
+          "maps_that_are_not_row_stochastic_cannot_be_built",
+          "product_defect_mass_vanishes_exactly_on_tables_with_vanishing_minors",
+          "tables_refuse_empty_ragged_negative_and_zero_declarations",
+          "the_decomposable_witness_is_nonnegative_on_declared_product_states",
+          "the_defect_mass_is_the_distance_to_the_marginal_product_not_to_the_product_set",
+          "the_descent_and_the_witness_refuse_malformed_inputs",
+          "the_product_defect_depends_on_the_declared_product_basis",
+          "a_functional_valid_on_the_family_never_separates_a_decomposed_vector",
+          "a_map_keeping_members_in_the_target_hull_carries_decompositions_and_a_leaking_map_is_refused",
+          "certificate_verifiers_refuse_what_does_not_check",
+          "every_grid_point_gets_a_verified_certificate_that_matches_the_square",
+          "l4_boundary_admits_and_refuses_66c56055",
+          "nonseparability_relative_to_a_declared_family_is_not_entanglement",
+          "worked_examples_are_certified_by_hand_and_by_the_decision"
+        ],
+        "tfqm_tensor_composition": [
+          "controlled_shift_is_unitary_with_the_stated_action",
+          "controlled_shift_prepares_declared_schmidt_coefficients",
+          "dephasing_mutation_passes_truth_table_but_fails_coherent_calibration",
+          "exact_input_and_shape_boundaries",
+          "fiducial_projectors_are_a_real_basis",
+          "full_calibration_rejects_twisted_gate_despite_same_classical_truth_table",
+          "maximum_cone_witness_has_positive_product_tests_but_negative_orbit_test",
+          "minimum_cone_excluded_by_one_coherent_gate",
+          "product_statistics_span_full_hermitian_coordinates",
+          "rank_skips_zero_columns_and_dependent_rows"
+        ]
+      },
+      "source_blobs": {
+        "code/rust/Cargo.lock": "b106ecacde90d585e4730f77a9813c5ae69a78c1",
+        "code/rust/Cargo.toml": "8076a37d29fe7c62f698f17454e48eebc2c037f2",
+        "code/rust/src/tfqm_import/engine/engine_finite_probability/src/joint_table.rs": "7935d85a420be34542923ac1f345d4456aed74e7",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/bipartite_operator.rs": "8f426d356317d1dc91b1dda85c3bd95a9c8b7f44",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/density_matrix.rs": "b0511e611a09b8794184ec0f64f7b943cea8815a",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_channel.rs": "2f5eb8d58440b43bc5bbfa73c5bd25904d919288",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_hermitian.rs": "0769d85be2195796eb278911a9c3f03db7ca184d",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_operator.rs": "d6530c73fc5e2bd7e240336bb378e1da408cd3a7",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/hilbert_space.rs": "ba574e7591650b5bb671d03bbbc15adce4d78546",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/kraus_operators.rs": "10d117c54422062ec1a21e896b40938364b807ea",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/pauli.rs": "257e1c2cb3bd791ea2d28a5802a88fe20f413505",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/quantum_channel.rs": "c0ad219fb557149efd355b1d8bf7f584d628b826",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/quantum_state.rs": "67e5f3485a1b2fbfccd8a834b3690e7e31196249",
+        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/trace_norm_certificate.rs": "2fa0f7522b0a423ae8a12751911619c697201327",
+        "code/rust/src/tfqm_import/engine/engine_solvers/src/solver_convex_finite_hull.rs": "cf910942879fc6be99f4dac07095d72d191bbc1d",
+        "code/rust/src/tfqm_tensor_composition/Cargo.toml": "db9f966e9568aec371aaaf068ba121a5bff8a92d",
+        "code/rust/src/tfqm_tensor_composition/lib.rs": "526ab967449d7fcab6b3eaa32c995a617c072822",
+        "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs": "21da74949582040a2209a380ab66962f50de7923",
+        "code/rust/tests/tfqm_tensor_entanglement/Cargo.lock": "8d2f331fb05bfff6eb0b77796baf7a4c569647a3",
+        "code/rust/tests/tfqm_tensor_entanglement/Cargo.toml": "3d7b93bf23d5c30ba79cc195849dfa658a7d19ef",
+        "code/rust/tests/tfqm_tensor_entanglement/product_non_factorization.rs": "0422f6c25662021634ba9912be03ce683760b84c",
+        "code/rust/tests/tfqm_tensor_entanglement/quantum_modules/Cargo.toml": "7ad38f00d1e6bffb3823ab3dfa38865184c15684",
+        "code/rust/tests/tfqm_tensor_entanglement/quantum_modules/lib.rs": "9b1e1d20366ad639c4cd5c8e6b5af3fbd9e9b65b",
+        "code/rust/tests/tfqm_tensor_entanglement/separability_witness.rs": "98cf2f071e1aba941ef5eaaa0e9afd63379edff0"
+      }
+    }
+  }
+}

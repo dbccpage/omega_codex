@@ -1,0 +1,151 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "a698e9b97",
+  "result": "Lean module FermionSignQcdChemicalPotentialDet compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the FermionSignQcdChemicalPotentialDet library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/FermionSignQcdChemicalPotentialDet.lean type-checks and which axioms its #print axioms lines report. It establishes gamma_5-chemical-potential determinant conjugation, real/zero/imaginary chemical-potential specializations, Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with nonreal trace, exact nonreal determinant values at real fugacity z = 2 and z = 1/2, and the diagonal SU(2) reality contrast.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "97d4b182d8318f5a5135da3a8f9a8d2dec15c5bfc0d0a90038021e11af8035d5",
+    "library": "FermionSignQcdChemicalPotentialDet (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build FermionSignQcdChemicalPotentialDet",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "FermionSignQcdChemicalPotentialDet",
+        "dag_node": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
+        "source": "lean4/FermionSignQcdChemicalPotentialDet.lean",
+        "sha256": "019d4ab1b47d30170969daf29ec72bba44cdf575c30b2ffe1e8c83d6776a5255",
+        "sha256_after_build": "019d4ab1b47d30170969daf29ec72bba44cdf575c30b2ffe1e8c83d6776a5255",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
+          "FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
+          "FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
+          "FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
+          "FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
+          "FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
+          "FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
+          "FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
+          "FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
+          "FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
+          "FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
+          "FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
+          "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
+          "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
+          "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
+          "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
+          "FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FermionSignQcdChemicalPotentialDet.det_conj_by_involution": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.diracMu_det_conj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.su3ClockLink_det": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

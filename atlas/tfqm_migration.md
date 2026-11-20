@@ -12,6 +12,7 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
 - [Tensor composition](../dag/derivations/integration/tfqm/tensor_composition.md)
   carries the Rust witness crate and reconstructs the controlled shift on
   finite indices in Lean.
+- [Computation, complexity and quantum circuits](../dag/derivations/integration/tfqm/computation.md) follows the C1–C8 rewriting chain, its finite Rust census and the open complexity and circuit questions.
 - [Authorization proofs](../dag/derivations/integration/tfqm/authorization_formal.md) include the concrete computable halting obstruction and its Omega comparison on report, quotient and reduction terms.
 - [Graph variety](../dag/derivations/integration/tfqm/variety_graph.md) brings
   over the labelled-graph census and registers the small-graph proofs in
@@ -25,6 +26,9 @@ Anomalon owns the Omega Engine runtime and the applications that consume it.
   brings over the exact Rust dossier and registers the rooted rational
   matrix triangle proof in DER-15102.
 - [Authorization replay](../dag/derivations/integration/tfqm/authorization_replay.md) checks the four-configuration packet, its open terminal and the four unselected carrier candidates.
+- [Majorana parity and pairing](../dag/derivations/28_majorana/README.md) connects 46 Stage 28 records to the paper, proof sources and historical replays.
+- [Noisy computation and repair](../dag/derivations/integration/tfqm/computation_viability.md) connects the 14 viability records to their historical proof evidence and executable Rust examples.
+- [Finite fermion-sign checks](../code/rust/src/fsp/README.md) cover the FSP library and its Euler-path, hinge and Jordan–Wigner tests.
 
 ## Source inventory
 

@@ -1,5 +1,6 @@
 use std::fs;
-use std::path::PathBuf;
+use std::path::{Path, PathBuf};
+use std::process::Command;
 
 use omega_codex_kernels::spine::information::learning_swarm_stage9::{
     all_wf_contexts, at_most_n_bound, audit_with_woland, build_signed_receipt, canon_reps,
@@ -234,13 +235,31 @@ fn der14851_general_demand_decidability_and_rep_list_invariance() {
     assert_eq!(class_count(&rep_pair).unwrap(), 2);
 }
 
+fn read_frozen_swarm3_fixture(root: &Path, path: &str) -> Vec<u8> {
+    const SOURCE_REVISION: &str = "13b2038047214bbb70fc225136fd3caa6ead497a";
+    let spec = format!("{SOURCE_REVISION}:{path}");
+    let output = Command::new("git")
+        .current_dir(root)
+        .args(["cat-file", "blob", &spec])
+        .output()
+        .expect("read the local Git object for the relocated Swarm3 fixture");
+    assert!(
+        output.status.success(),
+        "cannot read {spec}: {}",
+        String::from_utf8_lossy(&output.stderr)
+    );
+    output.stdout
+}
+
 #[test]
 fn der14852_frozen_32_manifest_batch_evaluation_and_woland_audit() {
     let root = worktree_root();
-    let family_path = root.join("experiments/swarm3/families/learning_swarm.md");
-    let manifest_path = root.join("experiments/swarm3/problems/learning_swarm_03_heldout_32_manifest.md");
-    let family_bytes = fs::read(&family_path).expect("learning_swarm.md exists");
-    let manifest_bytes = fs::read(&manifest_path).expect("heldout 32 manifest md exists");
+    let family_bytes =
+        read_frozen_swarm3_fixture(&root, "experiments/swarm3/families/learning_swarm.md");
+    let manifest_bytes = read_frozen_swarm3_fixture(
+        &root,
+        "experiments/swarm3/problems/learning_swarm_03_heldout_32_manifest.md",
+    );
     assert_eq!(
         checked_sha256_hex(&family_bytes),
         LEARNING_SWARM_FAMILY_SHA256

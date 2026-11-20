@@ -1,0 +1,148 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-25T18:59:04.928688+00:00",
+  "source_base": "c50dc1b472596d1b5934408b00b9fbb72db91345",
+  "result": "Narrowed; original node status retained. On integer amplitudes indexed by a gauge bit and a matter bit, define W(v)(g,b)=sign(g)*v(g,b) and H(v)(g,b)=sign(g)*v(g,not b). Both square to the identity and commute. The two gauge-sector projectors commute with H and sum to the identity; the restricted hopping blocks are X and -X.",
+  "proof_boundary": "This is one exact gauge-controlled hopping block. No honeycomb lattice, all plaquette operators, physical gauge projection, global flux-sector sum or sign-free sampling theorem is constructed.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": null,
+    "mathlib_note": "Only Std is imported. Lake built an exact source copy in a minimal scratch package with no Mathlib dependency; the full repository Mathlib workspace was not built.",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five/fsp-kitaev-honeycomb-solution/lake",
+    "results": [
+      {
+        "module": "KitaevSectorBlock",
+        "dag_node": "FSP-KITAEV-HONEYCOMB-SOLUTION",
+        "source": "lean4/KitaevSectorBlock.lean",
+        "sha256": "5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf",
+        "sha256_after_build": "5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "KitaevSectorBlock.flux_involution",
+          "KitaevSectorBlock.hopping_involution",
+          "KitaevSectorBlock.project_commutes_hopping",
+          "KitaevSectorBlock.sector_decomposition",
+          "KitaevSectorBlock.State",
+          "KitaevSectorBlock.sign",
+          "KitaevSectorBlock.flux",
+          "KitaevSectorBlock.hopping",
+          "KitaevSectorBlock.project",
+          "KitaevSectorBlock.flux_commutes_hopping",
+          "KitaevSectorBlock.restricted_hopping",
+          "KitaevSectorBlock.sectors_distinct"
+        ],
+        "axioms": {
+          "KitaevSectorBlock.flux_involution": [
+            "Quot.sound",
+            "propext"
+          ],
+          "KitaevSectorBlock.hopping_involution": [
+            "Quot.sound",
+            "propext"
+          ],
+          "KitaevSectorBlock.project_commutes_hopping": [
+            "Quot.sound",
+            "propext"
+          ],
+          "KitaevSectorBlock.sector_decomposition": [
+            "propext"
+          ],
+          "KitaevSectorBlock.State": [],
+          "KitaevSectorBlock.sign": [],
+          "KitaevSectorBlock.flux": [],
+          "KitaevSectorBlock.hopping": [],
+          "KitaevSectorBlock.project": [],
+          "KitaevSectorBlock.flux_commutes_hopping": [],
+          "KitaevSectorBlock.restricted_hopping": [],
+          "KitaevSectorBlock.sectors_distinct": []
+        },
+        "output": "'KitaevSectorBlock.State' does not depend on any axioms\n'KitaevSectorBlock.sign' does not depend on any axioms\n'KitaevSectorBlock.flux' does not depend on any axioms\n'KitaevSectorBlock.hopping' does not depend on any axioms\n'KitaevSectorBlock.project' does not depend on any axioms\n'KitaevSectorBlock.flux_involution' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.hopping_involution' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.flux_commutes_hopping' does not depend on any axioms\n'KitaevSectorBlock.project_commutes_hopping' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.sector_decomposition' depends on axioms: [propext]\n'KitaevSectorBlock.restricted_hopping' does not depend on any axioms\n'KitaevSectorBlock.sectors_distinct' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "standalone_lean": {
+    "command": [
+      "lean",
+      "lean4/KitaevSectorBlock.lean"
+    ],
+    "exit_code": 0,
+    "seconds": 0.34,
+    "output": "'KitaevSectorBlock.flux_involution' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.hopping_involution' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.flux_commutes_hopping' does not depend on any axioms\n'KitaevSectorBlock.project_commutes_hopping' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.sector_decomposition' depends on axioms: [propext]\n'KitaevSectorBlock.restricted_hopping' does not depend on any axioms\n'KitaevSectorBlock.sectors_distinct' does not depend on any axioms\n"
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "build",
+      "KitaevSectorBlock"
+    ],
+    "exit_code": 0,
+    "seconds": 0.441,
+    "output": "ℹ [2/3] Built KitaevSectorBlock (380ms)\ninfo: KitaevSectorBlock.lean:31:0: 'KitaevSectorBlock.flux_involution' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:32:0: 'KitaevSectorBlock.hopping_involution' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:33:0: 'KitaevSectorBlock.flux_commutes_hopping' does not depend on any axioms\ninfo: KitaevSectorBlock.lean:34:0: 'KitaevSectorBlock.project_commutes_hopping' depends on axioms: [propext, Quot.sound]\ninfo: KitaevSectorBlock.lean:35:0: 'KitaevSectorBlock.sector_decomposition' depends on axioms: [propext]\ninfo: KitaevSectorBlock.lean:36:0: 'KitaevSectorBlock.restricted_hopping' does not depend on any axioms\ninfo: KitaevSectorBlock.lean:37:0: 'KitaevSectorBlock.sectors_distinct' does not depend on any axioms\nBuild completed successfully (3 jobs).\ninfo: campaign_replay: no previous manifest, creating one from scratch\ninfo: toolchain not updated; already up-to-date\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-kitaev-honeycomb-solution.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.262,
+    "output": "Exact 4x4 flux/hopping matrices: involutions, commutator, complementary projectors and both sector blocks pass; i*Z*Y=X\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/next-five/fsp-kitaev-honeycomb-solution/lakefile-registered.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 4.117,
+    "output": ""
+  },
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five/fsp-kitaev-honeycomb-solution/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import KitaevSectorBlock\n#print axioms KitaevSectorBlock.State\n#print axioms KitaevSectorBlock.sign\n#print axioms KitaevSectorBlock.flux\n#print axioms KitaevSectorBlock.hopping\n#print axioms KitaevSectorBlock.project\n#print axioms KitaevSectorBlock.flux_involution\n#print axioms KitaevSectorBlock.hopping_involution\n#print axioms KitaevSectorBlock.flux_commutes_hopping\n#print axioms KitaevSectorBlock.project_commutes_hopping\n#print axioms KitaevSectorBlock.sector_decomposition\n#print axioms KitaevSectorBlock.restricted_hopping\n#print axioms KitaevSectorBlock.sectors_distinct\n",
+    "input_sha256": "da3693e765c42fb7ea90ca0a982b1a039af4b38f353bfa5b39a1b5ec08f4b4d9",
+    "module_source_sha256": "d9bd9073f6b684cfddfae8bc545d3002950a50d7bf1165a8e30091ed89503329",
+    "exit_code": 0,
+    "output": "'KitaevSectorBlock.State' does not depend on any axioms\n'KitaevSectorBlock.sign' does not depend on any axioms\n'KitaevSectorBlock.flux' does not depend on any axioms\n'KitaevSectorBlock.hopping' does not depend on any axioms\n'KitaevSectorBlock.project' does not depend on any axioms\n'KitaevSectorBlock.flux_involution' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.hopping_involution' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.flux_commutes_hopping' does not depend on any axioms\n'KitaevSectorBlock.project_commutes_hopping' depends on axioms: [propext, Quot.sound]\n'KitaevSectorBlock.sector_decomposition' depends on axioms: [propext]\n'KitaevSectorBlock.restricted_hopping' does not depend on any axioms\n'KitaevSectorBlock.sectors_distinct' does not depend on any axioms\n",
+    "scratch_package": {
+      "lakefile.toml": "name = \"campaign_replay\"\nversion = \"0.1.0\"\n[[lean_lib]]\nname = \"KitaevSectorBlock\"\n",
+      "lean-toolchain": "leanprover/lean4:v4.35.0\n",
+      "module_copy": {
+        "from": "lean4/KitaevSectorBlock.lean",
+        "to": "KitaevSectorBlock.lean",
+        "sha256": "d9bd9073f6b684cfddfae8bc545d3002950a50d7bf1165a8e30091ed89503329"
+      }
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
