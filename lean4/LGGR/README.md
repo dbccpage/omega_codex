@@ -4,9 +4,9 @@
 >
 > ```console
 > lake -d lean4/LGGR build
-> M=code/rust/lggr/Cargo.toml
-> cargo run -q --locked --manifest-path $M --bin lean_census -- emit > lean4/LGGR/Census.lean && (cd lean4/LGGR && lake env lean Census.lean) | cargo run -q --locked --manifest-path $M --bin lean_census -- check
-> cargo run -q --locked --manifest-path $M --bin lean_census -- emit-types > lean4/LGGR/Types.lean && (cd lean4/LGGR && lake env lean Types.lean) | cargo run -q --locked --manifest-path $M --bin lean_census -- check-types
+> M=code/rust/Cargo.toml
+> cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- emit > lean4/LGGR/Census.lean && (cd lean4/LGGR && lake env lean Census.lean) | cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- check
+> cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- emit-types > lean4/LGGR/Types.lean && (cd lean4/LGGR && lake env lean Types.lean) | cargo run -q --locked --manifest-path $M -p lggr_derivations --bin lean_census -- check-types
 > ```
 >
 > Under 4.33.0, three theorems drop `Classical.choice`. They are listed in [`omega_toolchain_axiom_delta.json`](../../dag/derivations/lggr/omega_toolchain_axiom_delta.json). The text below is the original LGGR README.

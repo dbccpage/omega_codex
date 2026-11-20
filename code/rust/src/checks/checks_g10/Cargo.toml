@@ -1,0 +1,12 @@
+[package]
+name = "checks_g10"
+version = "0.1.0"
+edition = "2021"
+description = "Omega Codex repository checks, group 10: Lean statement-mutation suites, the zero-equivalence and mirror finite models, the Regime4 class-count cases, and the Wave 2 / PO roll-up check"
+
+[dependencies]
+codex_check_common = { path = "../common" }
+omega_codex_kernels = { path = "../../.." }
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"

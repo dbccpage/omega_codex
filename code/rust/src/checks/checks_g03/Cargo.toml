@@ -1,0 +1,23 @@
+[package]
+name = "checks_g03"
+version = "0.1.0"
+edition = "2021"
+description = "Repository checks: DAG validator and builder, CF against negative mass, discretization defect carriers, OWE-12 cost replay, and their tests"
+
+[dependencies]
+codex_check_common = { path = "../common" }
+sha2 = "0.10"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+num-integer = "0.1"
+omega_codex_kernels = { path = "../../.." }
+
+[[bin]]
+name = "lean_receipt_closure"
+path = "../../tools/lean_receipt_closure.rs"
+
+[[bin]]
+name = "verify_source_review"
+path = "../../tools/verify_source_review.rs"
+
