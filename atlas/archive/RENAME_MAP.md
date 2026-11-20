@@ -29,8 +29,9 @@ Inside a programme the same rule fixes the paper order: the paper the others use
 | `atlas/archive/000_finite_obstruction_calculus/000_pregenesis_to_minimal_symbol_systems` | `atlas/archive/020_finite_obstruction_calculus/010_pregenesis_to_minimal_symbol_systems` |
 | `atlas/archive/000_finite_obstruction_calculus/001_symmetric_groups_and_minimal_symbol_systems` | `atlas/archive/020_finite_obstruction_calculus/020_symmetric_groups_and_minimal_symbol_systems` |
 | `atlas/archive/000_finite_obstruction_calculus/002_genesis` | `atlas/archive/020_finite_obstruction_calculus/030_genesis` |
-| `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing` | `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing` |
-| `atlas/archive/000_finite_obstruction_calculus/004_genesis_ongoing_pin_e38945d` | `atlas/archive/020_finite_obstruction_calculus/050_genesis_ongoing_pin_e38945d` |
+| `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing` | `atlas/archive/040_genesis_ongoing` |
+| `atlas/archive/000_finite_obstruction_calculus/004_genesis_ongoing_pin_e38945d` | `atlas/archive/040_genesis_ongoing/pins/e38945d` |
+| `atlas/archive/050_genesis_ongoing_pin_e38945d` | `atlas/archive/040_genesis_ongoing/pins/e38945d` |
 | `atlas/archive/000_finite_obstruction_calculus/005_witnessed_difference_finite_distinction_carriers_and_history_escape` | `atlas/archive/020_finite_obstruction_calculus/060_witnessed_difference_finite_distinction_carriers_and_history_escape` |
 | `atlas/archive/060_witnessed_difference_finite_distinction_carriers_and_history_escape` | `atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wd2_standalone` (standalone evidence); [WD2 manuscript](070_witnessed_difference_programme/docs/01_substantiated/wd2_finite_distinction_carriers.md) |
 | `atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme` | `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme` |
