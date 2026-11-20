@@ -58,9 +58,9 @@ fn canonical_dag_validates() {
     assert_eq!(summary.total_edges, 8217);
     assert_eq!(summary.supplies_terms_edges, 3795);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 937), ("IMAGINED", 10), ("OWED", 2696)]);
-    assert_eq!(summary.lean_modules_verified, 685);
-    assert_eq!(summary.total_lean_theorems, 19350);
+    assert_eq!(counts, vec![("DERIVED", 942), ("IMAGINED", 10), ("OWED", 2691)]);
+    assert_eq!(summary.lean_modules_verified, 690);
+    assert_eq!(summary.total_lean_theorems, 19455);
 }
 
 #[test]

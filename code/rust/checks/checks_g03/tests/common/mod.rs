@@ -61,7 +61,7 @@ pub fn assert_canonical_counts(summary: &Summary) {
     assert_eq!(summary.total_edges, 8217);
     assert_eq!(summary.supplies_terms_edges, 3795);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 937), ("IMAGINED", 10), ("OWED", 2696)]);
+    assert_eq!(counts, vec![("DERIVED", 942), ("IMAGINED", 10), ("OWED", 2691)]);
 }
 
 /// Baseline valid; the mutation is refused with a message that holds `expect` in order; the

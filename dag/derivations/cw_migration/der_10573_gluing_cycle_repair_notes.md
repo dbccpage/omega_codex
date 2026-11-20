@@ -155,8 +155,7 @@ link edit fails even with no digest comparison.
 ## Replay from the repository root
 
 ```powershell
-$env:OMEGA_CODEX_ROOT = "c:\Users\a343o\source\repos\omega_codex"
-.\code\rust\target\debug\check_primitive_difference.exe --module CognitiveWarfare.Source.GluingCycleRepairNotes --receipt dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.GluingCycleRepairNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test m22_gluing_cycle_repair_notes
 ```

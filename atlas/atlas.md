@@ -5493,11 +5493,11 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-10579 · Joint report stopping within the product of two carriers](atlas_claim_ledger.md#der-10579) | DERIVED | Unassigned | Yes |
 | [DER-10580 · Institutional and pooled belief divergence, threshold drift, and the room cascade](atlas_claim_ledger.md#der-10580) | DERIVED | Unassigned | Yes |
 | [DER-10581 · Observer-context replay: 90 pinned copies, report fibers, evidence changes, and authority gates](atlas_claim_ledger.md#der-10581) | DERIVED | Unassigned | Yes |
-| [DER-10582 · Institution replay fixtures copied, no check binds them yet](atlas_claim_ledger.md#der-10582) | OWED | Unassigned | Yes |
-| [DER-10583 · Deception-correction replay fixtures copied, no check binds them yet](atlas_claim_ledger.md#der-10583) | OWED | Unassigned | Yes |
-| [DER-10584 · Situated-practice replay fixtures copied, no check binds them yet](atlas_claim_ledger.md#der-10584) | OWED | Unassigned | Yes |
-| [DER-10585 · Finite-cover replay fixtures copied, no check binds them yet](atlas_claim_ledger.md#der-10585) | OWED | Unassigned | Yes |
-| [DER-10586 · Archive reading and owed-node census copied, no check binds it yet](atlas_claim_ledger.md#der-10586) | OWED | Unassigned | Yes |
+| [DER-10582 · Institution replay: 90 copied files pinned, with selected warrant and recovery checks](atlas_claim_ledger.md#der-10582) | DERIVED | Unassigned | Yes |
+| [DER-10583 · Deception-correction replay: 90 host byte pins and finite checks](atlas_claim_ledger.md#der-10583) | DERIVED | Unassigned | Yes |
+| [DER-10584 · Situated-practice replay: manifest and byte check for 30 copied triplets](atlas_claim_ledger.md#der-10584) | DERIVED | Unassigned | Yes |
+| [DER-10585 · Finite-cover replay: 90 host byte pins and local-overlap models](atlas_claim_ledger.md#der-10585) | DERIVED | Unassigned | Yes |
+| [DER-10586 · Archive reading and owed-node census: five pinned snapshot files](atlas_claim_ledger.md#der-10586) | DERIVED | Unassigned | Yes |
 | [DER-10587 · Cap-bounded elimination search over permutations](atlas_claim_ledger.md#der-10587) | DERIVED | Unassigned | Yes |
 | [DER-10588 · Certified guarded transition planner](atlas_claim_ledger.md#der-10588) | DERIVED | Unassigned | Yes |
 | [DER-10589 · Checked archive append and recall](atlas_claim_ledger.md#der-10589) | DERIVED | Unassigned | Yes |

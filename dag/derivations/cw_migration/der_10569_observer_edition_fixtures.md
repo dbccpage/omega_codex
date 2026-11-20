@@ -77,3 +77,11 @@ SHA-256 digests. The test does not fetch or hash the 208 referenced objects.
 4. **The next test needed:** keep `OWE-8033` open for the Python-to-Rust replay
    ports and run `validate_derivation_dag` with `--run-checks` to exercise
    the registered Rust test target directly from the DAG validator.
+
+## Replay from the repository root
+
+```powershell
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ObserverEditionFixtures --verify-receipt dag/derivations/cw_migration/lean_receipts/observer_edition_fixtures_verification.json
+$env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
+cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test observer_edition_fixtures
+```

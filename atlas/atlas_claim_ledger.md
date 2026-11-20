@@ -42904,53 +42904,58 @@ The M30 manifest comprises N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-
 
 <a id="der-10582"></a>
 
-## DER-10582 · Institution replay fixtures copied, no check binds them yet
+## DER-10582 · Institution replay: 90 copied files pinned, with selected warrant and recovery checks
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The institution replay attempts N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.
+For the observer-context run of 2026-11-15, the binding covers N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 under dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/: 30 directories, each with manuscript.md, positive.json and negative.json. CognitiveWarfare.Source.ReplayInstitution specifies the exact manifest and the finite warrant, dilution, composition, correction-path and event-time results across 20 theorems. code/cognitive_warfare/tests/m31_replay_institution.rs checks directory and leaf sets, destination byte lengths and SHA-256 pins, manuscript markers, JSON roles and mechanisms, selected finite rules, and independent negative controls. The test is separate from replay_observer_context.rs, which reads edition fixtures. This is not a semantic replay of every record pair. Paper 009 to 014 warrant numerals remain at DER-10525.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ReplayInstitution.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/replay_institution_verification.json)
 
 <a id="der-10583"></a>
 
-## DER-10583 · Deception-correction replay fixtures copied, no check binds them yet
+## DER-10583 · Deception-correction replay: 90 host byte pins and finite checks
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The deception-correction replay attempts N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.
+For the 2026-11-15 observer-context run, CognitiveWarfare.Source.ReplayDeceptionCorrection specifies the exact N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 manifest (90 files) and formalizes partial-mask separation, ordered checkpoint retention versus overwrite, fresh-receipt promotion, state-time obligations, rule-indexed validity, and storage without new mandate authority across 24 theorems. code/cognitive_warfare/tests/m32_replay_deception_correction.rs reads the 90 copies, checks directory and leaf sets, byte lengths, SHA-256 digests, manuscript markers, JSON roles and mechanisms, and selected positive and negative witnesses. The edition binary replay_observer_context.rs has a separate target; this test neither runs it nor replaces DER-10525. The paper 009 to 014 warrant numerals stay at DER-10525.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/replay_deception_correction_verification.json)
 
 <a id="der-10584"></a>
 
-## DER-10584 · Situated-practice replay fixtures copied, no check binds them yet
+## DER-10584 · Situated-practice replay: manifest and byte check for 30 copied triplets
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The situated-practice replay attempts N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.
+For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplaySituatedPractice specifies N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15, each with manuscript.md, positive.json, and negative.json: 45 N paths and 45 U paths, across 25 theorems concerning the manifest and the stated cadence, transfer, role, CHSH, and receipt models. code/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact names, lengths, SHA-256 digests and record formats, and tests five selected positive/negative data contrasts. This is not a run of the original attempt scripts or of replay_observer_context.rs, which reads edition fixtures. The paper 009 to 014 warrant numerals stay at DER-10525.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ReplaySituatedPractice.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/replay_situated_practice_verification.json)
 
 <a id="der-10585"></a>
 
-## DER-10585 · Finite-cover replay fixtures copied, no check binds them yet
+## DER-10585 · Finite-cover replay: 90 host byte pins and local-overlap models
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The finite-cover replay attempts N-MAT-01 through N-MAT-15 and U-MAT-01 through U-MAT-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.
+For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplayFiniteCover specifies the 15 N-MAT and 15 U-MAT attempt directories (25 policy and 5 Bell attempts, 90 files total) and checks salience gating, overlap restriction and product laws, finite-mixture 16-atom duality, non-joint PR and Hardy-type finite tables, white-noise correlators, visibility-scaled CHSH bounds, and input separation from DER-10525 across 27 theorems. code/cognitive_warfare/tests/m34_replay_finite_cover.rs checks directory and leaf partitions, exact raw byte lengths and SHA-256 digests, manuscript markers, JSON roles and mechanisms, selected positive/negative semantic contrasts, and structural byte controls. The edition binary replay_observer_context.rs is checked for path separation only and not executed on these fixtures; papers 009-014 warrant numerals remain at DER-10525.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ReplayFiniteCover.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/replay_finite_cover_verification.json)
 
 <a id="der-10586"></a>
 
-## DER-10586 · Archive reading and owed-node census copied, no check binds it yet
+## DER-10586 · Archive reading and owed-node census: five pinned snapshot files
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-The inventory coverage ledger, gaps, and summary, and the open-obligation list and summary of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/, 5 files. They record a reading of the source archive on another machine. No Lean module and no Rust test reads them, and their counts are not checked here. They stay owed. The archive index numerals stay at DER-10531.
+For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ArchiveOwedCensus specifies the 5-file census manifest and checks file-bucket conservation (841 + 121 + 5 + 208 = 1175), 1622 ledger rows with 447 member rows, the 999 &lt;= 1175 distinct-digest bound, empty gap reconciliation, paper-by-paper open-obligation sums (745 + 247 + 665 + 806 = 2463), historical DAG fields (41002 nodes, papers_009_012_in_dag = false), and separation from live DAG counts across 9 theorems. code/cognitive_warfare/tests/m35_archive_owed_census.rs verifies raw byte lengths and SHA-256 digests of the five JSON/JSONL snapshot files, recounts every bucket and subtotal, and tests corruption and subtotal-mutation controls. These checks reconcile the copied snapshot only, do not re-read another machine's archive or discharge listed obligations, and leave archive index numerals at DER-10531.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [Lean source](../lean4/CognitiveWarfare/Source/ArchiveOwedCensus.lean) · [Verification receipt](../dag/derivations/cw_migration/lean_receipts/archive_owed_census_verification.json)
 
 <a id="der-10587"></a>
 
