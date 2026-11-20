@@ -1,5 +1,7 @@
 # Atlas change log
 
+[TFQM source edition](#tfqm-edition)
+
 ## Cognitive Warfare M17-M23 and M30-M35 source checks and replay custody (DER-10568..10574, DER-10581..10586)
 
 [DER-10568](atlas_claim_ledger.md#der-10568), [DER-10569](atlas_claim_ledger.md#der-10569), [DER-10570](atlas_claim_ledger.md#der-10570), [DER-10571](atlas_claim_ledger.md#der-10571), [DER-10572](atlas_claim_ledger.md#der-10572), [DER-10573](atlas_claim_ledger.md#der-10573), [DER-10574](atlas_claim_ledger.md#der-10574), and [DER-10581](atlas_claim_ledger.md#der-10581), [DER-10582](atlas_claim_ledger.md#der-10582), [DER-10583](atlas_claim_ledger.md#der-10583), [DER-10584](atlas_claim_ledger.md#der-10584), [DER-10585](atlas_claim_ledger.md#der-10585), [DER-10586](atlas_claim_ledger.md#der-10586); hold on `S0_lean_core_host` (`OWE-01`). Derivations: [der_10568_unit_catalogue.md](../dag/derivations/cw_migration/der_10568_unit_catalogue.md), [der_10569_observer_edition_fixtures.md](../dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md), [der_10570_report_memory_horizon_notes.md](../dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md), [der_10571_query_intervention_notes.md](../dag/derivations/cw_migration/der_10571_query_intervention_notes.md), [der_10572_deficiency_recovery_notes.md](../dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md), [der_10573_gluing_cycle_repair_notes.md](../dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md), [der_10574_programme_protocols.md](../dag/derivations/cw_migration/der_10574_programme_protocols.md), [der_10581_replay_observer_context.md](../dag/derivations/cw_migration/der_10581_replay_observer_context.md), [der_10582_replay_institution.md](../dag/derivations/cw_migration/der_10582_replay_institution.md), [der_10583_replay_deception_correction.md](../dag/derivations/cw_migration/der_10583_replay_deception_correction.md), [der_10584_replay_situated_practice.md](../dag/derivations/cw_migration/der_10584_replay_situated_practice.md), [der_10585_replay_finite_cover.md](../dag/derivations/cw_migration/der_10585_replay_finite_cover.md), [der_10586_archive_owed_census.md](../dag/derivations/cw_migration/der_10586_archive_owed_census.md).
@@ -1552,3 +1554,119 @@ A real host and mean-value existence theorem remain open. The original fractiona
 [Omega PR #183](https://github.com/dbccpage/omega_codex/pull/183), head `35c41faaa93ea947298339b9cbb4c7cdd275bc7e`, is open and unmerged. DER-9130 links all 37 source code cells, nine figures, two tables and 185 named outputs to the Atlas, DAG, Rust checks and 15 reused Lean declarations. All 35,948 numeric values matched the original capture on the recorded host. Eight scoped tests and 246 repository regression tests passed after retained repairs. The remote commit tree, all 107 changed-file blobs and seven raw artifacts match the tested import. [Verification record](../dag/derivations/11_archive_papers/volume_i/evidence/p2_synthetic_figures.json).
 
 P2 retains its **Computed fixture** evidence type. The published paper/figures are unchanged; PNG replay matches, PDF replay differs and is preserved separately. This verifies the P2 branch import, not main integration or full Volume I retirement. The generic audit records no new general Lean theorem for floating arithmetic/rendering. LGGR deletion eligibility remains false.
+
+<!-- TFQM integrated edition begins -->
+<a id="tfqm-edition"></a>
+# Consolidated Atlas Change Log
+
+AuthorityEffect: None.
+
+Change log and provenance inventory for the consolidated repository atlas comprising [`atlas.md`](atlas.md#tfqm-edition), [`atlas_claim_ledger.md`](atlas_claim_ledger.md#tfqm-edition), and [`atlas_change_log.md`](#tfqm-edition), built deterministically from [`dag/derivation_dag.json`](../dag/derivations/tfqm/derivation_dag.json) and [`atlas/archive/finite_quantum_mechanics/claims/`](archive/finite_quantum_mechanics/claims/claim_ledger.yaml) using [`ops/dag_reports/build_atlas.py`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/ops/dag_reports/build_atlas.py).
+
+---
+
+## 2026-11-15 — Initial Consolidated Atlas Creation (`355806410`)
+
+- **Base commit on `main`:** `355806410` (clean worktree `create_atlas_documentation`; DAG `source_commit`: `b5d79b1990eb122943295d203ccdb16dcbcf6f86`, schema `derivation_dag.v2`).
+- **Artifacts authored and generated under `atlas/`:**
+  1. [`atlas/atlas.md`](atlas.md#tfqm-edition): 14-chapter monograph matching every DAG node across all `36` declared stages to inline prose, LaTeX equations, `pfp_review` scope adjustments, the `9` record-only `FINITE_ELECTROWEAK` obligations (`TFQ-0075`–`TFQ-0083`), the `atlas/archive/finite_quantum_mechanics/claims/` corpus, and the machine-generated Chapter 14 index ([`atlas.md#dag-index`](atlas.md#tfqm-dag-index)).
+  2. [`atlas/atlas_claim_ledger.md`](atlas_claim_ledger.md#tfqm-edition): Two-part ledger generated by [`ops/dag_reports/build_atlas.py`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/ops/dag_reports/build_atlas.py) containing all `1,026` DAG nodes in exact JSON order (Part I, `<a id="tfqm-..."></a>` anchors, `1,034` routes, `1,078` `TFQ-*` records, `12` `coda_atlas_packages` rows, `90` `source_corpus_restatements` rows) and full reconciliation of `atlas/archive/finite_quantum_mechanics/claims/` (Part II: `FQM-CARRIER-CONTRACT-V2`, `FQM-DAG1`, `131` `application_claims`, `834` package `claims` across `61` sources, `42` active/resolved `gaps`, `17` `discharged` gaps, and `13` `ATLAS-REV-*` findings).
+  3. [`atlas/atlas_change_log.md`](#tfqm-edition): This inventory and provenance ledger.
+  4. [`atlas/README.md`](README.md#tfqm-edition): Updated root navigator adding section `Consolidated Atlas, 2026-11-15`.
+- **Untouched upstream artifacts:** [`dag/derivation_dag.json`](../dag/derivations/tfqm/derivation_dag.json), [`dag/derivations/implementation/theory_of_finite_qm.jsonl`](../dag/derivations/tfqm/derivations/implementation/theory_of_finite_qm.jsonl), [`atlas/PROVENANCE.json`](PROVENANCE.json), and all files inside [`atlas/archive/finite_quantum_mechanics/`](archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.tfqm-source.md), [`atlas/archive/everett_mw/`](archive/everett_mw/README.tfqm-source.md), and [`atlas/archive/classical_action_waves/`](archive/classical_action_waves/references.md) remain unmodified.
+
+### Corpus Inventory Summary
+
+| Metric | Count | Authoritative Source |
+| --- | ---: | --- |
+| Declared DAG stages | 36 | [`dag/derivation_dag.json`](../dag/derivations/tfqm/derivation_dag.json) |
+| DAG nodes (`nodes`) | 1,026 | [`dag/derivation_dag.json`](../dag/derivations/tfqm/derivation_dag.json) |
+| DAG derivation routes (`routes`) | 1,034 | [`dag/derivation_dag.json`](../dag/derivations/tfqm/derivation_dag.json) |
+| `TFQ-*` derivation records (`records`) | 1,078 | [`dag/derivation_dag.json`](../dag/derivations/tfqm/derivation_dag.json) & [`dag/derivations/`](../dag/derivations/tfqm/derivations/first_mark_to_quantum_gravity.md) |
+| Cited Coda floor packages (`coda_atlas_packages`) | 12 | [`dag/derivation_dag.json`](../dag/derivations/tfqm/derivation_dag.json) (`index_document`) |
+| Corpus restatement aliases (`source_corpus_restatements`) | 90 | [`dag/derivation_dag.json`](../dag/derivations/tfqm/derivation_dag.json) (`index_document`) |
+| FQM source claims (`claims` across `61` packages) | 834 | [`claim_ledger.yaml`](archive/finite_quantum_mechanics/claims/claim_ledger.yaml) |
+| FQM application claims (`FQM-E*`, `FQM-F*`, `FQM-B*`, `FQM-C*`) | 131 | [`claim_ledger.yaml`](archive/finite_quantum_mechanics/claims/claim_ledger.yaml) |
+| Top-level DAG audit claim (`FQM-DAG1`) | 1 | [`finite_quantum_mechanics_claim_ledger.md`](archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.tfqm-source.md) |
+| Cyclotomic carrier contract (`FQM-CARRIER-CONTRACT-V2`) | 1 | [`carrier_contract.yaml`](archive/finite_quantum_mechanics/claims/carrier_contract.yaml) |
+| Tracked gaps (`gaps`) | 42 | [`gap_register.yaml`](archive/finite_quantum_mechanics/claims/gap_register.yaml) |
+| Discharged gaps (`discharged`) | 17 | [`gap_register.yaml`](archive/finite_quantum_mechanics/claims/gap_register.yaml) |
+| Atlas review findings (`ATLAS-REV-01`–`13`) | 13 | [`gap_register.yaml`](archive/finite_quantum_mechanics/claims/gap_register.yaml) |
+
+### DAG Stage-by-Stage Node and TFQ Record Breakdown
+
+| Stage | Nodes | TFQ Records | Book Location |
+| --- | ---: | ---: | --- |
+| `PREGENESIS` | 32 | 36 | [`atlas.md#ch01-pregenesis-genesis`](atlas.md#tfqm-ch01-pregenesis-genesis) |
+| `GENESIS` | 89 | 92 | [`atlas.md#ch01-pregenesis-genesis`](atlas.md#tfqm-ch01-pregenesis-genesis) |
+| `MSSN_SN` | 28 | 34 | [`atlas.md#ch02-obstruction-presheaves`](atlas.md#tfqm-ch02-obstruction-presheaves) |
+| `WDP` | 58 | 62 | [`atlas.md#ch02-obstruction-presheaves`](atlas.md#tfqm-ch02-obstruction-presheaves) |
+| `L1_EMERGENCE` | 9 | 12 | [`atlas.md#ch03-l1-to-l2-hilbert`](atlas.md#tfqm-ch03-l1-to-l2-hilbert) |
+| `L1_TO_L2` | 48 | 40 | [`atlas.md#ch03-l1-to-l2-hilbert`](atlas.md#tfqm-ch03-l1-to-l2-hilbert) |
+| `FINITE_QM_CORE` | 40 | 27 | [`atlas.md#ch04-finite-qm-core`](atlas.md#tfqm-ch04-finite-qm-core) |
+| `FINITE_QM_DYNAMICS` | 24 | 20 | [`atlas.md#ch05-dynamics-action-waves`](atlas.md#tfqm-ch05-dynamics-action-waves) |
+| `FINITE_QM_STRUCTURE` | 44 | 29 | [`atlas.md#ch06-structure-channels-info`](atlas.md#tfqm-ch06-structure-channels-info) |
+| `IMPLEMENTATION` | 10 | 0 | [`atlas.md#ch12-implementation-custody`](atlas.md#tfqm-ch12-implementation-custody) |
+| `DRESSING_FIELD` | 43 | 43 | [`atlas.md#ch09-dressing-field`](atlas.md#tfqm-ch09-dressing-field) |
+| `MUTUALLY_UNBIASED_BASES` | 68 | 68 | [`atlas.md#ch07-mub-dimension-six`](atlas.md#tfqm-ch07-mub-dimension-six) |
+| `FERMION_SIGN` | 41 | 41 | [`atlas.md#ch08-fermion-sign-majorana`](atlas.md#tfqm-ch08-fermion-sign-majorana) |
+| `TENSOR_COMPOSITION` | 7 | 7 | [`atlas.md#ch06-structure-channels-info`](atlas.md#tfqm-ch06-structure-channels-info) |
+| `FINITE_OBSTRUCTION` | 9 | 9 | [`atlas.md#ch02-obstruction-presheaves`](atlas.md#tfqm-ch02-obstruction-presheaves) |
+| `AUTHORIZATION` | 8 | 11 | [`atlas.md#ch11-computation-auth-ct`](atlas.md#tfqm-ch11-computation-auth-ct) |
+| `FINITE_HILBERT` | 8 | 15 | [`atlas.md#ch03-l1-to-l2-hilbert`](atlas.md#tfqm-ch03-l1-to-l2-hilbert) |
+| `FINITE_QM_INFORMATION` | 4 | 13 | [`atlas.md#ch06-structure-channels-info`](atlas.md#tfqm-ch06-structure-channels-info) |
+| `FINITE_GAUGE` | 2 | 6 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `FINITE_QED` | 1 | 20 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `FINITE_ELECTROWEAK` | 0 | 9 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `FINITE_QCD` | 37 | 37 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `FINITE_TOPOLOGICAL` | 9 | 9 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `FINITE_QG` | 16 | 28 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `CONTINUUM_INTERFACE` | 46 | 51 | [`atlas.md#ch05-dynamics-action-waves`](atlas.md#tfqm-ch05-dynamics-action-waves) & [`Ch. 10`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `IMPLEMENTATION_CORE` | 41 | 47 | [`atlas.md#ch12-implementation-custody`](atlas.md#tfqm-ch12-implementation-custody) |
+| `IMPLEMENTATION_SIBLING` | 26 | 34 | [`atlas.md#ch12-implementation-custody`](atlas.md#tfqm-ch12-implementation-custody) |
+| `ENGINE_CUSTODY` | 34 | 34 | [`atlas.md#ch12-implementation-custody`](atlas.md#tfqm-ch12-implementation-custody) |
+| `MAJORANA` | 46 | 46 | [`atlas.md#ch08-fermion-sign-majorana`](atlas.md#tfqm-ch08-fermion-sign-majorana) |
+| `COMPUTATION` | 95 | 95 | [`atlas.md#ch11-computation-auth-ct`](atlas.md#tfqm-ch11-computation-auth-ct) |
+| `CONSTRUCTOR_THEORY` | 15 | 15 | [`atlas.md#ch11-computation-auth-ct`](atlas.md#tfqm-ch11-computation-auth-ct) |
+| `CAUSAL_QFT` | 14 | 14 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `ADS_CFT` | 13 | 13 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `LOOP_QUANTUM_GRAVITY` | 16 | 16 | [`atlas.md#ch10-gauge-qed-ew-qcd-qg`](atlas.md#tfqm-ch10-gauge-qed-ew-qcd-qg) |
+| `GENESIS_TO_HIGHER` | 12 | 12 | [`atlas.md#ch01-pregenesis-genesis`](atlas.md#tfqm-ch01-pregenesis-genesis) |
+| `OBSERVER_PRESHEAF` | 33 | 33 | [`atlas.md#ch02-obstruction-presheaves`](atlas.md#tfqm-ch02-obstruction-presheaves) |
+
+### DAG Node Status Breakdown
+
+| Status | Count |
+| --- | ---: |
+| `PROVED_LEAN` | 301 |
+| `OPEN` | 196 |
+| `COMPUTATIONALLY_CHECKED` | 190 |
+| `DEFINITION` | 95 |
+| `SOURCE_RECORD` | 87 |
+| `IMPORTED_ASSUMPTION` | 77 |
+| `CONDITIONAL` | 37 |
+| `PROVED_PROSE` | 28 |
+| `REFUTED` | 12 |
+| `ADMITTED_PRIMITIVE` | 3 |
+
+### Corpus Relationship and Boundary Notes
+
+- Per [`atlas/README.md`](README.md#tfqm-edition), imported subtrees in [`atlas/PROVENANCE.json`](PROVENANCE.json) record the earlier corpus imports while four sibling subtrees (`finite_obstruction`, `projection_obstruction`, `finite_to_continuum`, and `computation`) migrated into `dbccpage/omega_codex`, and presheaf/cochain foundations align with `local_green_global_red_lggr` and [`dag/derivations/`](../dag/derivations/tfqm/derivations/first_mark_to_quantum_gravity.md) ([`source_crosswalk.md`](../dag/derivations/tfqm/derivations/maintenance/source_consolidation/source_crosswalk.md)).
+- Under [`atlas/`](README.md#tfqm-edition), [`atlas/archive/finite_quantum_mechanics/`](archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.tfqm-source.md), [`atlas/archive/everett_mw/`](archive/everett_mw/README.tfqm-source.md), and [`atlas/archive/classical_action_waves/`](archive/classical_action_waves/references.md) remain self-contained source deposits; this consolidated triad cross-references them without altering their source bytes or claim ceilings.
+- Per [`dag/derivations/qm_problem_and_proof_atlas.md`](../dag/derivations/tfqm/derivations/qm_problem_and_proof_atlas.md), the 65 textbook/benchmark QM question bindings (`Q01`–`Q65`) operate separately and remain untouched and synchronized.
+
+### Local Paper PDF and Zenodo Provenance Inventory
+
+| Artifact | SHA-256 Digest | Size (bytes) | DOI / Record Metadata |
+| --- | --- | ---: | --- |
+| [`atlas/archive/papers/core/000_meron_sign_problem/paper.pdf`](archive/papers/core/000_meron_sign_problem/paper.pdf) | `697f4606ccf0ae1f623d3160c45ab3d1018635d629afb2ba4f98cb6449c789c7` | 144620 | Local paper PDF (`000_meron_sign_problem`) |
+| [`atlas/archive/papers/core/constraint_closure/constraint_closure_and_the_l1structure_of_physical_law.pdf`](archive/papers/core/constraint_closure/constraint_closure_and_the_l1structure_of_physical_law.pdf) | `f2bc487282a4f3c1dbaf5b25ee53f3f6bf0a3e497605d126e54b800dccb93c6f` | 196909 | Local paper PDF (`constraint_closure`) |
+| [`atlas/archive/papers/core/mub6/mub6.pdf`](archive/papers/core/mub6/mub6.pdf) | `e49fdc864f7478cd61738e755e47b5d1d1297bd86135f0c075a289ce3555863d` | 174699 | Identical copy under [`atlas/archive/papers/core/mub6/zenodo/preprint/mub6.pdf`](archive/papers/core/mub6/zenodo/preprint/mub6.pdf) |
+| [`atlas/archive/papers/core/mub6/mub6_master_derivation.pdf`](archive/papers/core/mub6/mub6_master_derivation.pdf) | `12f5c18356e1b387e5f3fb1b25819172706858a044c58aa4efc907697e79cec8` | 61270 | Local master derivation PDF (`mub6`) |
+| [`dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.pdf`](../dag/derivations/tfqm/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.pdf) | `4ee83db2c9ad1d3f7e6dd5a5016a674e27a4e79b43b51b12d52e13f8d65cb1a4` | 194936 | Core source PDF (`10_finite_qm_core`) |
+| [`dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.pdf`](../dag/derivations/tfqm/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.pdf) | `5e74b9561d1df6f6ecb5a68888f273a2efc3bac2271a773a2acdc78de3e49a15` | 570902 | Source notes PDF (`10_finite_qm_core`) |
+
+Additional metadata records observed:
+- [`atlas/archive/papers/core/majorana/.zenodo.json`](archive/papers/core/majorana/.zenodo.json): pre-release Zenodo metadata (`id: null`, `doi: null`).
+- [`gap_register.yaml`](archive/finite_quantum_mechanics/claims/gap_register.yaml) (`published_sources`): tracks two external Zenodo publications (`020_born_normalization_and_conditional_hilbert_lift` -> `https://zenodo.org/records/20683775`, `080_cptp_trace_norm_geometry_and_quantum_dual_witnesses` -> `https://zenodo.org/records/20550459`), both marked `consolidated: true`, `free_to_rewrite: false`.
+<!-- TFQM integrated edition ends -->
