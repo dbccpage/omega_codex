@@ -7147,6 +7147,86 @@
       ]
     },
     {
+      "module": "CognitiveWarfare.Source.UnitCatalogue",
+      "source": "lean4/CognitiveWarfare/Source/UnitCatalogue.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/unit_catalogue_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ObserverEditionFixtures",
+      "source": "lean4/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/observer_edition_fixtures_verification.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
+      "source": "lean4/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/report_memory_horizon_notes_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.QueryInterventionNotes",
+      "source": "lean4/CognitiveWarfare/Source/QueryInterventionNotes.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.DeficiencyRecoveryNotes",
+      "source": "lean4/CognitiveWarfare/Source/DeficiencyRecoveryNotes.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json",
+      "theorems_checked": 39,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.GluingCycleRepairNotes",
+      "source": "lean4/CognitiveWarfare/Source/GluingCycleRepairNotes.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ProgrammeProtocols",
+      "source": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/programme_protocols_verification.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "CognitiveWarfare.Source.ReplayObserverContext",
+      "source": "lean4/CognitiveWarfare/Source/ReplayObserverContext.lean",
+      "receipt": "dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "CognitiveWarfare.CapabilityAdequacy",
       "source": "lean4/CognitiveWarfare/CapabilityAdequacy.lean",
       "receipt": "dag/derivations/cw_migration/capability_adequacy_verification.json",
@@ -119699,11 +119779,11 @@
     {
       "id": "DER-10568",
       "code": "CW-M17-CATALOGUE",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Derivation-unit catalogue copied, no check binds it yet",
-      "statement": "The derivation-unit catalogue of the cognitive warfare repository is copied byte for byte to dag/derivations/cw_migration/source/derivation_unit_catalogue.json. No Lean module and no Rust test reads it, so none of its entries is checked here. It stays owed until a check binds it. The atlas spine numerals stay at DER-10535.",
+      "title": "Pinned unit catalogue: 8526 groups partition 27073 listed member IDs",
+      "statement": "code/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json and checks its bytes, header marginals, 8526 nonempty groups, 27073 distinct member IDs, prefix counts, standalone ID rule, 259 one-member source groups, and zero graph_links on every row. CognitiveWarfare.Source.UnitCatalogue checks the corresponding numeral identities and conditional row-partition statements; a triage label supplies neither proof nor endorsement. The member count is 36 below the 27109 review numeral in the DER-10535 atlas-spine series (ledger arithmetic at DER-10538). This is a count comparison, not an ID match, and no spine numeral changes.",
       "research_map_refs": [
         "N15"
       ],
@@ -119712,13 +119792,33 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/UnitCatalogue.lean",
+        "lean_module": "CognitiveWarfare.Source.UnitCatalogue",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/unit_catalogue_verification.json",
+        "lean_theorems": [
+          "class_total",
+          "kind_total",
+          "prefix_total",
+          "snapshot_gap",
+          "split_lengths",
+          "split_membership",
+          "kind_partition",
+          "standalone_shape",
+          "singleton_source_ok",
+          "singleton_counterexample",
+          "split_all_left",
+          "graph_partition_iff",
+          "graph_partition_nonempty",
+          "graph_counts_at_pin",
+          "triage_ignores_flags",
+          "triage_not_evidence"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/unit_catalogue.rs"
+        ],
         "doc_refs": [
           "dag/derivations/cw_migration/source/derivation_unit_catalogue.json",
+          "dag/derivations/cw_migration/der_10568_unit_catalogue.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
         ]
@@ -119727,11 +119827,11 @@
     {
       "id": "DER-10569",
       "code": "CW-M18-FIXTURES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Observer editions, Bell replay, and obligation fixtures copied",
-      "statement": "Copied to dag/derivations/cw_migration/source/: the Bell next-20 receipt, the declared-coverage README, the institution and institution-case fixtures, the observer-context change set, README, and four tickets, the presentation fixture, the proof-knowledge fixtures and README, and the research-restoration receipt. The crate test code/cognitive_warfare/tests/finite_decisions.rs, 13 tests, reads institution.json, presentations.json, and the frozen demo.json, and passed on 2026-11-17. It checks only those three files, so it is not listed as this node's Rust check. The crate bin replay_bell_neg_mass_next20 reproduced the Bell next-20 receipt on 2026-11-17. It is a crate bin, not a test file, so it is not a Rust check here. No check reads the other files. The node stays owed. The Rust port of the Bell next-20 replay and of the papers 009 to 011 replay is recorded at OWE-8033. The fibre criterion stays at DER-117.",
+      "title": "M18 fixture custody, count identities, and replay boundaries",
+      "statement": "CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody from rerun evidence. code/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion remains at DER-117.",
       "research_map_refs": [
         "N15"
       ],
@@ -119740,11 +119840,25 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+        "lean_module": "CognitiveWarfare.Source.ObserverEditionFixtures",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/observer_edition_fixtures_verification.json",
+        "lean_theorems": [
+          "bell_partition",
+          "mismatch_append",
+          "omitted_mismatch",
+          "finalist_total",
+          "edition_boundary",
+          "tally_denominators",
+          "tally_scores",
+          "reserve_collision",
+          "reserve_nonempty",
+          "restoration_fields",
+          "custody_does_not_entail_rerun"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/observer_edition_fixtures.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/archived_lean.rs",
           "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
@@ -119764,6 +119878,7 @@
           "code/cognitive_warfare/src/situated_inquiry.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md",
           "dag/derivations/cw_migration/source/institutional_decisions/fixtures/institution.json",
           "dag/derivations/cw_migration/source/presentation_evaluation/fixtures/presentations.json",
           "dag/derivations/cw_migration/source/proof_knowledge_obligations/README.md",
@@ -119775,11 +119890,11 @@
     {
       "id": "DER-10570",
       "code": "CW-M19-READMES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Report memory, admission, and comparison-horizon notes copied",
-      "statement": "The 26 notes for report memory, admission, and comparison horizons are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests), code/cognitive_warfare/tests/checked_archive.rs (4 tests), code/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/cognitive_warfare/tests/future_equivalence_partition.rs (4 tests), code/cognitive_warfare/tests/future_memory.rs (3 tests), code/cognitive_warfare/tests/intervention_planning.rs (19 tests), code/cognitive_warfare/tests/joint_report_stopping.rs (3 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), code/cognitive_warfare/tests/memory_updates.rs (3 tests), code/cognitive_warfare/tests/minimum_rsi.rs (1 test), code/cognitive_warfare/tests/report_fibers.rs (2 tests), code/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests), code/cognitive_warfare/tests/shared_report_ranking.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
+      "title": "M19 report-memory notes: 26 copy bindings and a finite comparison horizon",
+      "statement": "code/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact Lean/Rust/test link bindings (10 distinct Lean modules, 11 Rust source files, and 14 cited Rust test targets), and ported target paths. CognitiveWarfare.Source.ReportMemoryHorizonNotes checks the three row partitions, the strict grounded comparison bound with failure at a source tick k<N for N+1 covered observations, both A,B,A order fixtures, binary closed-walk parity for two and three edges, and the distinction between citing a test and reading a note. The 14 historical targets passed their finite cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
       "research_map_refs": [
         "N15"
       ],
@@ -119788,11 +119903,34 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean",
+        "lean_module": "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/report_memory_horizon_notes_verification.json",
+        "lean_theorems": [
+          "note_count",
+          "lean_partition",
+          "src_partition",
+          "test_partition",
+          "scan",
+          "remove_slot",
+          "pigeonhole",
+          "compose_prefix",
+          "repeat_blocks",
+          "finite_horizon",
+          "first_by_repeat",
+          "first_in_cover",
+          "n_plus_one_steps",
+          "aba_before",
+          "aba_at",
+          "closed_two",
+          "closed_three",
+          "all_mismatch_triangle",
+          "note_reference_not_check",
+          "citation_does_not_entail_read"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m19_report_memory_notes.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/adaptive_queries.rs",
           "code/cognitive_warfare/src/checked_archive.rs",
@@ -119807,6 +119945,7 @@
           "code/cognitive_warfare/src/shared_report_ranking.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md",
           "dag/derivations/cw_migration/source/binary_comparison_parity/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -119816,11 +119955,11 @@
     {
       "id": "DER-10571",
       "code": "CW-M20-READMES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Query and intervention planning notes copied",
-      "statement": "The 18 notes for query and intervention planning are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/adaptive_queries.rs (8 tests), code/cognitive_warfare/tests/certified_guarded_transition_planner.rs (5 tests), code/cognitive_warfare/tests/guarded_updates.rs (3 tests), code/cognitive_warfare/tests/intervention_planning.rs (19 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), and code/cognitive_warfare/tests/prefix_budget.rs (2 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The query budget stays at DER-152.",
+      "title": "M20 query and intervention notes: 18 file bindings and finite planning bounds",
+      "statement": "code/cognitive_warfare/tests/m20_query_intervention_notes.rs reads all 18 copied M20 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across six Lean modules, six Rust source files, and six Rust test targets (11, 2, 2, 1, 1, and 1 note bindings), ported target existence, and the planner results.json sibling, with byte-corruption, truncation, and per-role link controls. CognitiveWarfare.Source.QueryInterventionNotes checks the 18-note partition, separation between citation and note reading, finite-prefix budget bounds, guarded-word safety and transactional rollback, strict open-margin deadlines and enclosure thresholds, query indistinguishability obstruction, and closed-set intervention refusal across every finite horizon. The six cited historical targets passed 65 fixture cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The adaptive query budget stays at DER-152.",
       "research_map_refs": [
         "N15"
       ],
@@ -119829,11 +119968,34 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/QueryInterventionNotes.lean",
+        "lean_module": "CognitiveWarfare.Source.QueryInterventionNotes",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json",
+        "lean_theorems": [
+          "binding_inventory",
+          "every_note_listed",
+          "every_family_listed",
+          "target_partitions",
+          "historical_cases_not_bindings",
+          "finite_prefix_bound",
+          "step_refused",
+          "step_safe",
+          "run_guarded_safe",
+          "preview_append",
+          "transaction_refusal",
+          "refusal_after_successful_prefix",
+          "strict_open_margin_deadline",
+          "enclosure_threshold",
+          "same_prediction",
+          "query_obstruction",
+          "closed_refusal",
+          "lift_feasible",
+          "note_reference_not_check",
+          "note_read_and_matched"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m20_query_intervention_notes.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/adaptive_queries.rs",
           "code/cognitive_warfare/src/certified_guarded_transition_planner.rs",
@@ -119843,6 +120005,7 @@
           "code/cognitive_warfare/src/prefix_budget.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10571_query_intervention_notes.md",
           "dag/derivations/cw_migration/source/action_dependent_query_planning/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -119852,11 +120015,11 @@
     {
       "id": "DER-10572",
       "code": "CW-M21-READMES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Deficiency and recovery certificate notes copied",
-      "statement": "The 35 notes for deficiency and recovery certificates are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/bounded_loss.rs (7 tests), code/cognitive_warfare/tests/deficiency.rs (3 tests), code/cognitive_warfare/tests/deficiency_composition.rs (3 tests), code/cognitive_warfare/tests/deficiency_decision.rs (3 tests), code/cognitive_warfare/tests/deficiency_lp.rs (3 tests), code/cognitive_warfare/tests/deficiency_simplex.rs (4 tests), code/cognitive_warfare/tests/latency_endpoints.rs (28 tests), code/cognitive_warfare/tests/least_favorable.rs (3 tests), code/cognitive_warfare/tests/primal_slacks.rs (3 tests), code/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10576. The core-Rat Lean that some notes name is OWE-8032.",
+      "title": "M21 deficiency and recovery notes: 35 file bindings and finite integer certificates",
+      "statement": "code/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs reads all 35 copied M21 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact link multisets (34 references to BoundedLoss.lean ported at DER-10576, 1 reference to WeightedProfileDefect.lean absent from the port directory and owed at OWE-8032, 36 Rust source link occurrences across 8 files because prior_weighted_deficiency links both deficiency_lp.rs and deficiency_lp/decision.rs, and 35 test links across 11 files), port file presence/absence, and byte-corruption, truncation, and link-tampering controls. CognitiveWarfare.Source.DeficiencyRecoveryNotes checks the manifest partition, note-reading separation, balanced mass, sharp bounded-loss transfer, primal and dual slacks, scaled weak duality and zero-gap optimality, supplied-kernel composition, and weighted indicator positivity across 39 theorems. The 99 historical test cases recorded on 2026-11-17 exercised the modules without reading the notes. BoundedLoss stays at DER-10576 and WeightedProfileDefect stays at OWE-8032.",
       "research_map_refs": [
         "N15"
       ],
@@ -119865,11 +120028,53 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/DeficiencyRecoveryNotes.lean",
+        "lean_module": "CognitiveWarfare.Source.DeficiencyRecoveryNotes",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json",
+        "lean_theorems": [
+          "lean_partition",
+          "source_partition",
+          "test_partition",
+          "note_reference_not_check",
+          "sCongr",
+          "sMono",
+          "sZero",
+          "sNonneg",
+          "sAdd",
+          "sSub",
+          "sR",
+          "sL",
+          "sSwap",
+          "sPos",
+          "sZeroIff",
+          "split_mass",
+          "balanced_mass",
+          "loss_upper",
+          "bounded_loss",
+          "loss_attained",
+          "primal_slack_iff",
+          "adjoint",
+          "dot_scale",
+          "dual_slack_iff",
+          "scaled_gap",
+          "product_nonneg",
+          "scaled_weak_duality",
+          "zero_gap_iff",
+          "cross_trans",
+          "zero_gap_optimal",
+          "mass_lattice",
+          "mass_add_scaled",
+          "push_mass",
+          "push_contract",
+          "push_comp",
+          "residual_comp",
+          "kernel_composition",
+          "common_unit_bound",
+          "weighted_indicator_pos"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/bounded_loss.rs",
           "code/cognitive_warfare/src/deficiency_lp.rs",
@@ -119881,6 +120086,7 @@
           "code/cognitive_warfare/src/latency_endpoints.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md",
           "dag/derivations/cw_migration/source/balanced_erasure_recovery/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -119890,11 +120096,11 @@
     {
       "id": "DER-10573",
       "code": "CW-M22-READMES",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Gluing, cycle, and cochain repair notes copied",
-      "statement": "The 28 notes for gluing, cycles, and cochain repair are copied as README files under dag/derivations/cw_migration/source/, one directory each. Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10577, DER-10578, DER-10587, and DER-10593. The core-Rat Lean that some notes name is OWE-8032.",
+      "title": "M22 gluing, cycle, and cochain repair notes: 28 file bindings and section obstructions",
+      "statement": "code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs reads all 28 copied M22 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across nine Lean names (PairwiseGlobalObstruction at DER-10577, ContextGraphBoundary at DER-10578, CapBoundedElimination at DER-10587, and FiniteSupportGluing at DER-10593 ported across 5 notes, plus 5 core-Rat names absent from lean4/CognitiveWarfare/Source/ and owed at OWE-8032 across 23 notes), 17 Rust source files, and 11 Rust test files, alongside ledger case counts and independent corruption, truncation, heading, and link controls. CognitiveWarfare.Source.GluingCycleRepairNotes checks the manifest partition, note-reading separation, triangle and odd-cycle Boolean obstructions, integer coboundary path telescoping and closed-cycle sums, junction-tree running-intersection gluing, and two-support gluing decomposition across 17 theorems. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. Those 88 historical cases did not read the notes. Existing Lean modules stay at DER-10577, DER-10578, DER-10587, and DER-10593, and missing core-Rat ports stay at OWE-8032.",
       "research_map_refs": [
         "N15"
       ],
@@ -119903,11 +120109,31 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/GluingCycleRepairNotes.lean",
+        "lean_module": "CognitiveWarfare.Source.GluingCycleRepairNotes",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json",
+        "lean_theorems": [
+          "note_partition",
+          "keys_exactly_once",
+          "lean_partition",
+          "ported_owed_partition",
+          "rust_source_partition",
+          "rust_test_partition",
+          "triangle_pairs",
+          "triangle_obstruction",
+          "even_flips",
+          "odd_cycle_no_return",
+          "reverse_edge",
+          "path_telescopes",
+          "closed_cycle_sum",
+          "add_agreeing_bag",
+          "junction_sufficient",
+          "support_gluing_decomposition",
+          "note_reference_not_check"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs"
+        ],
         "rust_modules": [
           "code/cognitive_warfare/src/archived_born_support.rs",
           "code/cognitive_warfare/src/binary_cycle_feasibility.rs",
@@ -119928,6 +120154,7 @@
           "code/cognitive_warfare/src/rational_chsh_gluing.rs"
         ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md",
           "dag/derivations/cw_migration/source/archived_born_support/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -119937,11 +120164,11 @@
     {
       "id": "DER-10574",
       "code": "CW-M23-PROGRAMME",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Programme claim ledger and experiment protocols copied, no check binds them yet",
-      "statement": "Twelve prose documents are copied to dag/derivations/cw_migration/source/documentation/: the economics, longitudinal, and ranking experiment notes and their three protocols, and the programme README, crosswalk, unit taxonomy, institution, perception-divergence, and sources notes. No Lean module or test checks their sentences. The crate sources economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs name the three protocols and the programme README as hashed inputs, and reading bytes is not a check of their prose. They stay owed. The atlas spine numerals stay at DER-10535.",
+      "title": "M23 programme and protocol custody: 12 documents, 4 archive input paths, and semantic boundary",
+      "statement": "code/cognitive_warfare/tests/m23_programme_protocols.rs reads all twelve M23 Markdown documents under dag/derivations/cw_migration/source/documentation/ and checks their byte lengths, SHA-256 digests, first H1 headings, crosswalk and unit-taxonomy row keys, and literal path bindings in economics_benchmark/files.rs, longitudinal/archive.rs, and ranking_campaign/archive.rs (4 distinct native archive inputs vs 8 documents outside those archive lists), with corruption, truncation, heading, and missing-reference controls. CognitiveWarfare.Source.ProgrammeProtocols checks the 3+3+6 document partition, 4-input archive subset, byte-identity vs prose-truth separation, bijective 8-key crosswalk indexing, class-sum conservation under arbitrary supplied labelings, and non-interference with DER-10535 across 18 theorems. These checks establish raw-byte custody and manifest bindings; sentence-level experimental claims stay open, and atlas spine numerals remain at DER-10535.",
       "research_map_refs": [
         "N15"
       ],
@@ -119950,12 +120177,39 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ProgrammeProtocols.lean",
+        "lean_module": "CognitiveWarfare.Source.ProgrammeProtocols",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/programme_protocols_verification.json",
+        "lean_theorems": [
+          "inventory_complete",
+          "exact_partition",
+          "exact_archive_subset",
+          "self_match",
+          "listed_lengths_identify",
+          "byte_identity_within_catalogue",
+          "fixed_reading_of_equal_bytes",
+          "digest_not_prose_truth",
+          "digest_not_semantic_equivalence",
+          "changed_content_control",
+          "keyAt_slot",
+          "slot_keyAt",
+          "crosswalk_bijective",
+          "six_classes",
+          "classification_conservation",
+          "classified_counts",
+          "m23_writes_own_counts",
+          "preserves_DER_10535"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m23_programme_protocols.rs"
+        ],
+        "rust_modules": [
+          "code/cognitive_warfare/src/economics_benchmark/files.rs",
+          "code/cognitive_warfare/src/longitudinal/archive.rs",
+          "code/cognitive_warfare/src/ranking_campaign/archive.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10574_programme_protocols.md",
           "dag/derivations/cw_migration/source/documentation/programme/README.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -120412,11 +120666,11 @@
     {
       "id": "DER-10581",
       "code": "CW-M30-REPLAY-OBS",
-      "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
-      "title": "Observer-context replay fixtures copied, no check binds them yet",
-      "statement": "The observer-context replay attempts N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 of the observer-context run of 2026-11-15 are copied to dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/, each as a manuscript and a positive and a negative record, 90 files. No Lean module and no Rust test reads them. The crate binary replay_observer_context.rs reads other fixtures, not these. They stay owed until a check binds them. The paper 009 to 014 warrant numerals stay at DER-10525.",
+      "title": "Observer-context replay: 90 pinned copies, report fibers, evidence changes, and authority gates",
+      "statement": "The M30 manifest comprises N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 from the 2026-11-15 run, each with manuscript.md, positive.json and negative.json. code/cognitive_warfare/tests/m30_replay_observer_context.rs reads these 90 destination files, checks exact directory membership, byte lengths, SHA-256 pins, manuscript fields and record roles, and singles out the mutation key in N-OBS-07/negative.json. Its semantic checks cover the N-OBS-01 collision and injective control and the U-OBS-01 fixed versus enlarged evidence sets. CognitiveWarfare.Source.ReplayObserverContext specifies the duplicate-free partition, report-fiber obstruction, Case A invariance, conditional Case B shrinkage, refusal of disallowed or retroactive updates, and separation of certification and authorization from decoder existence across 16 theorems. Binding these copies neither runs replay_observer_context.rs on them nor replaces the papers 009-014 warrant numerals at DER-10525.",
       "research_map_refs": [
         "N15"
       ],
@@ -120425,12 +120679,33 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
-        "rust_checks": [],
+        "lean_file": "lean4/CognitiveWarfare/Source/ReplayObserverContext.lean",
+        "lean_module": "CognitiveWarfare.Source.ReplayObserverContext",
+        "receipt_json": "dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json",
+        "lean_theorems": [
+          "manifest_partition",
+          "mem_manifest",
+          "key_partition",
+          "collision_blocks_decoder",
+          "same_reports_distinct_models",
+          "injective_no_split",
+          "caseA",
+          "cell_add",
+          "caseB",
+          "refused_update",
+          "decoder_after_add",
+          "four_world_support",
+          "certified_iff",
+          "gates_independent",
+          "decoder_vs_authority",
+          "scope_exact"
+        ],
+        "rust_checks": [
+          "code/cognitive_warfare/tests/m30_replay_observer_context.rs"
+        ],
         "doc_refs": [
+          "dag/derivations/cw_migration/der_10581_replay_observer_context.md",
+          "dag/derivations/cw_migration/astra_DER-10581_audit.json",
           "dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/N-OBS-01/manuscript.md",
           "dag/derivations/cw_migration/der_10568_bulk_registration.md",
           "atlas/atlas_claim_ledger.md"
@@ -182562,11 +182837,11 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 926,
+      "count": 934,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
-      "count": 2704,
+      "count": 2696,
       "definition": "Priced host substrate and modelling admissions, unfreezing choices, and proof obligations. Historical obligations with a derived discharge retain their IDs and point to the checked result."
     },
     "IMAGINED": {
@@ -182575,9 +182850,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 926 derived results (checked by 19132 constructive Lean 4.33.0 theorems across 674 modules with 100% theorem coverage and Rust check programs), 2704 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2596 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3640-node derivation DAG is explicitly typed as DERIVED (926), OWED (2704), or IMAGINED (10), all 19132 theorems across 674 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 934 derived results (checked by 19289 constructive Lean 4.33.0 theorems across 682 modules with 100% theorem coverage and Rust check programs), 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2588 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3640-node derivation DAG is explicitly typed as DERIVED (934), OWED (2696), or IMAGINED (10), all 19289 theorems across 682 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   }
 }

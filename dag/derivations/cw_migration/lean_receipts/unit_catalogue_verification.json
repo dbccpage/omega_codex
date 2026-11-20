@@ -1,0 +1,47 @@
+{
+  "verified": true,
+  "source": "lean4/CognitiveWarfare/Source/UnitCatalogue.lean",
+  "source_sha256": "4a7b0e0e529d21eec412bebce80424ddd6dab14bef914de9056924ac6b0a751c",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "class_total": [],
+    "kind_total": [],
+    "prefix_total": [],
+    "snapshot_gap": [],
+    "split_lengths": [],
+    "split_membership": [
+      "propext"
+    ],
+    "kind_partition": [
+      "propext"
+    ],
+    "standalone_shape": [],
+    "singleton_source_ok": [],
+    "singleton_counterexample": [
+      "propext"
+    ],
+    "split_all_left": [
+      "propext"
+    ],
+    "graph_partition_iff": [
+      "propext"
+    ],
+    "graph_partition_nonempty": [
+      "propext"
+    ],
+    "graph_counts_at_pin": [
+      "propext"
+    ],
+    "triage_ignores_flags": [],
+    "triage_not_evidence": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
