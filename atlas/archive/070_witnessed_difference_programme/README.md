@@ -1,5 +1,22 @@
 # The Witnessed Difference Programme
 
+Start with the [table of contents](CONTENTS.md) or [YAML map](contents.yaml).
+The contents cover the chapters, appendices, companion paper, claim ledgers,
+and proof and code collections. The [WD2 companion paper](docs/01_substantiated/wd2_finite_distinction_carriers.md)
+develops finite-state refinement and minimal behavioral quotients. Its
+[standalone evidence edition](docs/03_deletion_and_archive/source_archive/wd2_standalone/README.md)
+preserves the earlier claims and checks alongside the later WDP ledger.
+
+With PyYAML installed, run this from the WDP directory to export individual
+Markdown reading files and their index into a new directory.
+
+```sh
+python scripts/export_reading_sections.py --output-dir /tmp/wdp-reading-sections
+```
+
+To update the linked contents after editing the YAML map, run the script with
+`--update-contents`. The full manuscript supplies the text and citation anchors.
+
 [The mechanism inventory](witnessed_difference_programme.md#mechanism-inventory) defines the
 internal papers within this single publication. The current adversarial pass
 corrects confirmed claim and implementation defects; it does not certify every
@@ -20,20 +37,16 @@ and paired reproduction status; corrected the dated evidence inventory; and
 added a bibliography and proof-supplement guide to the PDF. The present
 clearance pass makes the signed-weight, empirical-table and observation-budget
 premises explicit and withdraws an unsupported MUB6 moduli-classification claim.
-It retains the written finite theorems and six internal papers. Source, rendered artifacts and checksum
-inventories are rebuilt together. The current edition remains an unpublished correction candidate,
+It retains the written finite theorems and six internal papers. The current edition remains an unpublished correction candidate,
 not a new full Lean/Rust or whole-suite certification. See the
 [change log](witnessed_difference_programme_change_log.md).
 The Python distribution now has software version 2.4.5.
 
-This revision rebuilds the source and PDF; a new deposit archive has not been
-created. Packaging remains a separate release task. A future validated archive
-for this edition should use
-`dist/v2.4.5/000_witnessed_difference_programme_2026-10-16.zip`.
-The dated ZIPs already in the paper root are preserved earlier editions.
+The archive holds the [manuscript source](witnessed_difference_programme.md).
+The historical checksums describe the earlier deposit and include its
+removed PDF. The deposit checks below expect that release layout.
 
-Read the [manuscript](witnessed_difference_programme.md) or its
-[PDF](witnessed_difference_programme.pdf). The central result concerns an
+The central result concerns an
 explicit report map and protected question: a report preserves the answer
 exactly when the answer is constant on each report fiber. Linear repair
 systems and finite observation problems give concrete instances.
@@ -44,7 +57,7 @@ To ensure that human researchers and automated agents can immediately distinguis
 
 1. **Quadrant 1: Substantiated Assets (`docs/01_substantiated/`)**: Formally proved theorems, core Lean modules (`lean4/WitnessedDifference/`), verified Python modules (`code/witnessed_difference/`), passing tests, and confirmed claim ledgers (`witnessed_difference_programme_claim_ledger.md`, `wd2_finite_distinction_carriers_and_history_escape_claim_ledger.md`).
 2. **Quadrant 2: Requiring Derivation (`docs/02_requiring_derivation/`)**: Open derivations, active conjectures, the [Five Outstanding Derivations](docs/02_requiring_derivation/five_outstanding_derivations.md), Meron field limit derivations (`docs/02_requiring_derivation/meron_field_limit_derivations/`), the [affine thickening conjecture](docs/02_requiring_derivation/affine_thickening_conjecture.md), and [WD2 open general targets](docs/02_requiring_derivation/wd2_open_targets.md).
-3. **Quadrant 3: Deletion and Archive**: the obsolete swarm transcripts, historical code snapshots and transient build files that this quadrant once held were deleted from the tree (git history keeps them); the quadrant has no folder.
+3. **Quadrant 3: Archive**: the [standalone WD2 evidence edition](docs/03_deletion_and_archive/source_archive/wd2_standalone/README.md) and earlier source packages.
 4. **Quadrant 4: Roadmap and Gaps (`docs/04_roadmap_and_gaps/`)**: The [Genesis bridge obligations](docs/04_roadmap_and_gaps/genesis_bridge_register.md) (`GEN-WDP-O01` through `GEN-WDP-O05`), DAG gate alignment (`PG-WDP-GENESIS-BRIDGE-OBLIGATIONS`), and long-term continuum limits.
 
 The [claim ledger](witnessed_difference_programme_claim_ledger.md),

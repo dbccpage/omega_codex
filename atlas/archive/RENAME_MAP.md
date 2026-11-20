@@ -30,6 +30,7 @@ Inside a programme the same rule fixes the paper order: the paper the others use
 | `atlas/archive/000_finite_obstruction_calculus/003_genesis_ongoing` | `atlas/archive/020_finite_obstruction_calculus/040_genesis_ongoing` |
 | `atlas/archive/000_finite_obstruction_calculus/004_genesis_ongoing_pin_e38945d` | `atlas/archive/020_finite_obstruction_calculus/050_genesis_ongoing_pin_e38945d` |
 | `atlas/archive/000_finite_obstruction_calculus/005_witnessed_difference_finite_distinction_carriers_and_history_escape` | `atlas/archive/020_finite_obstruction_calculus/060_witnessed_difference_finite_distinction_carriers_and_history_escape` |
+| `atlas/archive/060_witnessed_difference_finite_distinction_carriers_and_history_escape` | `atlas/archive/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wd2_standalone` (standalone evidence); [WD2 manuscript](070_witnessed_difference_programme/docs/01_substantiated/wd2_finite_distinction_carriers.md) |
 | `atlas/archive/000_finite_obstruction_calculus/006_witnessed_difference_programme` | `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme` |
 | `atlas/archive/000_finite_obstruction_calculus/007_conditional_density_lift_and_dual_witness_xi_functional` | `atlas/archive/020_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional` |
 | `atlas/archive/000_finite_obstruction_calculus/008_lggr_quantum_observer_presheaf` | `atlas/archive/020_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf` |

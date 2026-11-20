@@ -45,9 +45,10 @@ Contains 20 standalone completed derivation writeups:
 - `native_future_retention.md`: Horizon $h=2$ bound for Target 5.
 - Plus 17 additional verified mathematical derivations across obstruction, descent, and composition.
 
-### 5. Absorbed Satellite Package (WD2 Finite Distinction Carriers)
-- `wd2_finite_distinction_carriers.md`: The self-contained classical analysis of finite-state Moore machines, horizon equivalence $R_n$, and distinguishing sequences.
-- `wd2_finite_distinction_carriers.tex`, `wd2_finite_distinction_carriers.pdf`: LaTeX and compiled PDF.
-- `wd2_claim_ledger.md`: Claim ledger for claims `WD2-L1` through `WD2-T6`.
+### 5. Finite Distinction Carriers and History Escape (WD2)
+
+- [Manuscript](wd2_finite_distinction_carriers.md) and [TeX source](wd2_finite_distinction_carriers.tex). Finite-state Moore machines, horizon equivalence $R_n$, and distinguishing sequences.
+- [WDP claim ledger](wd2_claim_ledger.md) for `WD2-L1` through `WD2-T6`.
+- [Standalone evidence edition](../03_deletion_and_archive/source_archive/wd2_standalone/README.md) with the earlier ledger, source code, tests, and reading notebook.
 - `wd2_change_log.md`: Evolution history through v1.1.0.
 - `wd2_quick_start.md`, `wd2_keywords.md`, `wd2_references.md`, `wd2_descriptions.md`: Supplementary documentation.
