@@ -1,0 +1,180 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/ravera_dfm/main.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/ravera_dfm/main.rs",
+      "sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.",
+      "Exact BigRational and Q(i) arithmetic; no floating point.",
+      "Graded L4D against SCORING.md; no higher grade is claimed."
+    ],
+    "contract_id": "tfqm-ravera-dfm-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/ravera_dfm/main.rs",
+        "sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b"
+      },
+      {
+        "path": "evidence/ravera_dfm/dossier.json",
+        "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+      },
+      {
+        "path": "evidence/ravera_dfm/mutation_receipt.json",
+        "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "Prints the Ravera DFM dossier as pretty JSON.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Prints the Ravera DFM dossier as pretty JSON.",
+    "role": "command-line entry point",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b",
+    "subject": "code/rust/src/ravera_dfm/main.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 1828,
+      "original_paths": [
+        "code/rust/src/ravera_dfm/main.contract.score.yaml#ravera-dfm-2026-11-13-main.rs"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/ravera_dfm/main.rs\",\n    \"sha256\": \"de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.\",\n    \"Exact BigRational and Q(i) arithmetic; no floating point.\",\n    \"Graded L4D against SCORING.md; no higher grade is claimed.\"\n  ],\n  \"contract_id\": \"tfqm-ravera-dfm-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/ravera_dfm/main.rs\",\n      \"sha256\": \"de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/dossier.json\",\n      \"sha256\": \"d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/mutation_receipt.json\",\n      \"sha256\": \"d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"Prints the Ravera DFM dossier as pretty JSON.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Prints the Ravera DFM dossier as pretty JSON.\",\n  \"role\": \"command-line entry point\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b\",\n  \"subject\": \"code/rust/src/ravera_dfm/main.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/ravera_dfm/main.rs",
+          "sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Checks on the fixed instances in lib.rs only (the diamond graph, fixed links, gauges, momenta and matrices); no statement for all graphs, groups or connections.",
+          "Exact BigRational and Q(i) arithmetic; no floating point.",
+          "Graded L4D against SCORING.md; no higher grade is claimed."
+        ],
+        "contract_id": "tfqm-ravera-dfm-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/ravera_dfm/main.rs",
+            "sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b"
+          },
+          {
+            "path": "evidence/ravera_dfm/dossier.json",
+            "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+          },
+          {
+            "path": "evidence/ravera_dfm/mutation_receipt.json",
+            "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "Prints the Ravera DFM dossier as pretty JSON.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Prints the Ravera DFM dossier as pretty JSON.",
+        "role": "command-line entry point",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b",
+        "subject": "code/rust/src/ravera_dfm/main.rs"
+      },
+      "sha256": "3bf5f2660cede84d3eba378f018a8b895ed43a02e5164910bacdfe1b32462f1f"
+    }
+  ],
+  "current_contract": "3bf5f2660cede84d3eba378f018a8b895ed43a02e5164910bacdfe1b32462f1f",
+  "current_scoring": "932f69996407ae4724e95e32d9934ac64d86ce98f8270e24ce8b335294293968",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1949,
+      "original_paths": [
+        "code/rust/src/ravera_dfm/main.contract.score.yaml#ravera-dfm-2026-11-13-main.rs"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/ravera_dfm/main.rs\",\n    \"sha256\": \"de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b\"\n  },\n  \"assessment_id\": \"ravera-dfm-2026-11-13-main.rs\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Documented in its header; behaviour is the library's.\",\n    \"G2\": \"No computation of its own.\",\n    \"G3\": \"No error path; prints and exits 0.\",\n    \"G4\": \"Its output is the dossier compared by tests/dossier.rs; no test of the binary itself.\",\n    \"G5\": \"Three lines.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-13T08:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/ravera_dfm/main.rs\",\n      \"sha256\": \"de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/dossier.json\",\n      \"sha256\": \"d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a\"\n    },\n    {\n      \"path\": \"evidence/ravera_dfm/mutation_receipt.json\",\n      \"sha256\": \"d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"grade_ceiling_basis\": \"Every gate held at D for the reasons in basis; none is graded higher.\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"One-line wrapper over a tested library.\",\n  \"open_higher_grade_findings\": [\n    \"Mutants are hand-made; no automated mutation tool was run.\",\n    \"Fixtures are fixed; no property tests over random instances.\"\n  ],\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/ravera_dfm/main.rs",
+          "sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b"
+        },
+        "assessment_id": "ravera-dfm-2026-11-13-main.rs",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Documented in its header; behaviour is the library's.",
+          "G2": "No computation of its own.",
+          "G3": "No error path; prints and exits 0.",
+          "G4": "Its output is the dossier compared by tests/dossier.rs; no test of the binary itself.",
+          "G5": "Three lines."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-13T08:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/ravera_dfm/main.rs",
+            "sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b"
+          },
+          {
+            "path": "evidence/ravera_dfm/dossier.json",
+            "sha256": "d751211bdcc793dd873f9f9d523bd27830bca8743319d3da2599b398cfd5cf0a"
+          },
+          {
+            "path": "evidence/ravera_dfm/mutation_receipt.json",
+            "sha256": "d35ab49b712b99b7ade15dec4585c756f3116c341e1cb6b17705c2fd6780839d"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "grade_ceiling_basis": "Every gate held at D for the reasons in basis; none is graded higher.",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "One-line wrapper over a tested library.",
+        "open_higher_grade_findings": [
+          "Mutants are hand-made; no automated mutation tool was run.",
+          "Fixtures are fixed; no property tests over random instances."
+        ],
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "932f69996407ae4724e95e32d9934ac64d86ce98f8270e24ce8b335294293968"
+    }
+  ]
+}

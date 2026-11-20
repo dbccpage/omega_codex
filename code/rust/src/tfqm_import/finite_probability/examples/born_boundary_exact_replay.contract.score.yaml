@@ -1,0 +1,384 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+  "assurance": "Coverage baseline only; prior records are retained but not independently promoted.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+      "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+        "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33",
+    "subject": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 817,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\nsource_sha256: 37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:132-151:23dd2d98b3559fbcb566\nsymbols: []\nowned_invariants:\n- Only the literal definitions and declared bounded replay contract of this source are claimed.\n- Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit\n  a mathematical or physical target.\nboundaries:\n- No full refined-carrier operad or blanket original-target closure.\n- No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers.\nevidence:\n- dag/results/batches/20261020T000351Z_prompts_132_151/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "No full refined-carrier operad or blanket original-target closure.",
+          "No production panic-freedom or arbitrary unreviewed-input contract is inferred for finite replay helpers."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:132-151:23dd2d98b3559fbcb566",
+        "evidence": [
+          "dag/results/batches/20261020T000351Z_prompts_132_151/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and declared bounded replay contract of this source are claimed.",
+          "Source bytes and actual stage/native receipts are retained; source labels and policy flags do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33",
+        "subject": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+        "symbols": []
+      },
+      "sha256": "f52a477ba7badcf13644b296991d4bf75ea4e38017e42f981ee9ef77ca5479f8"
+    },
+    {
+      "bytes": 1692,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/born_boundary_exact_replay.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\",\n    \"sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\",\n      \"sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\",\n  \"subject\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+          "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+            "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33",
+        "subject": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs"
+      },
+      "sha256": "8e1a9fe247ea7ac590bc8be4cf3dc262d2f78766355fa7d3e54ae2da175a8f3a"
+    }
+  ],
+  "current_contract": "8e1a9fe247ea7ac590bc8be4cf3dc262d2f78766355fa7d3e54ae2da175a8f3a",
+  "current_scoring": "ac9a3046488e1854558d1145ea8279ef42379526d045cab47820548b1bfd59d4",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.contract.yaml": "f52a477ba7badcf13644b296991d4bf75ea4e38017e42f981ee9ef77ca5479f8",
+    "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.score.yaml": "6ac80409e8397f3913ee974a38d68cd825c60d2d1e12c13f67f68da0bcf56632",
+    "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.scoring.yaml": "987455a1917a08e93226eb05d1f1319d5657a697048b574c089307ec68203b93"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 971,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\nsource_sha256: 37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: L1\nengineering_grade: null\ncomposite_score: null\nassessment_status: incomplete_no_completed_score_token\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A complete five-gate engineering-grade assessment was not performed. Native/kernel/custody\n  receipts support their stated bounded scopes and do not justify an invented grade.\nevidence:\n- dag/results/batches/20261020T000351Z_prompts_132_151/README.md\n",
+      "record": {
+        "assessment_status": "incomplete_no_completed_score_token",
+        "authority_effect": "None",
+        "capability_level": "L1",
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/batches/20261020T000351Z_prompts_132_151/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A complete five-gate engineering-grade assessment was not performed. Native/kernel/custody receipts support their stated bounded scopes and do not justify an invented grade.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33",
+        "subject": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs"
+      },
+      "sha256": "6ac80409e8397f3913ee974a38d68cd825c60d2d1e12c13f67f68da0bcf56632"
+    },
+    {
+      "bytes": 2485,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.scoring.yaml"
+      ],
+      "raw_utf8": "{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\",\n    \"sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\",\n    \"language\": \"Rust\"\n  },\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"architecture_target\": \"L4\",\n  \"engineering_target\": \"A\",\n  \"level\": \"L1\",\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"assessment_status\": \"incomplete\",\n  \"assessment_source\": {\n    \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.score.yaml\",\n    \"sha256\": \"6ac80409e8397f3913ee974a38d68cd825c60d2d1e12c13f67f68da0bcf56632\"\n  },\n  \"contract\": {\n    \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.contract.yaml\",\n    \"sha256\": \"f52a477ba7badcf13644b296991d4bf75ea4e38017e42f981ee9ef77ca5479f8\"\n  },\n  \"assessment_note\": \"Capability describes delivered code. Existing L1/L2/L3/L5 levels are preserved; neither a sidecar nor the L4 architecture target upgrades them.\",\n  \"open_obligations\": [\n    \"Complete each missing sovereign gate; no completed token until all five have adequate evidence.\"\n  ],\n  \"structural_measurement\": {\n    \"source_sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\",\n    \"function_count\": 1,\n    \"maxima\": {\n      \"ccn\": 2,\n      \"cognitive_upper_bound\": 1,\n      \"control_nesting\": 1\n    },\n    \"structural_ceiling\": \"A\",\n    \"opaque_macros\": [],\n    \"evidence\": [\n      {\n        \"path\": \"evidence/quality/category_homology/20261020T004405Z-metrics/receipt.json\",\n        \"sha256\": \"ad692f2bcff9b4cd6e74414153a2a7e3b9c4bcdb1a43f7e473cbef4e33f05cf6\"\n      },\n      {\n        \"path\": \"evidence/quality/category_homology/20261020T004405Z-metrics/metrics.json\",\n        \"sha256\": \"6dbd45ddeb8db2c1041c370f397c9c8187e95df80a4013ba536fc85ea468e633\"\n      },\n      {\n        \"path\": \"evidence/quality/category_homology/20261020T004405Z-metrics/six_module_scope.json\",\n        \"sha256\": \"0b99240b77472cd2cf34918eb6eb25ce5679cb4d8c4886a153e4d9bf5b8b27bf\"\n      }\n    ],\n    \"scope\": \"Calibrated declared Rust source metrics only. A structural ceiling is not an awarded G5 grade; allocation/cost, library and macro review remain separate.\"\n  }\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "architecture_target": "L4",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+          "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+        },
+        "assessment_note": "Capability describes delivered code. Existing L1/L2/L3/L5 levels are preserved; neither a sidecar nor the L4 architecture target upgrades them.",
+        "assessment_source": {
+          "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.score.yaml",
+          "sha256": "6ac80409e8397f3913ee974a38d68cd825c60d2d1e12c13f67f68da0bcf56632"
+        },
+        "assessment_status": "incomplete",
+        "composite_grade": null,
+        "contract": {
+          "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs.contract.yaml",
+          "sha256": "f52a477ba7badcf13644b296991d4bf75ea4e38017e42f981ee9ef77ca5479f8"
+        },
+        "engineering_target": "A",
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "is_complete": false,
+        "level": "L1",
+        "open_obligations": [
+          "Complete each missing sovereign gate; no completed token until all five have adequate evidence."
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null,
+        "structural_measurement": {
+          "evidence": [
+            {
+              "path": "evidence/quality/category_homology/20261020T004405Z-metrics/receipt.json",
+              "sha256": "ad692f2bcff9b4cd6e74414153a2a7e3b9c4bcdb1a43f7e473cbef4e33f05cf6"
+            },
+            {
+              "path": "evidence/quality/category_homology/20261020T004405Z-metrics/metrics.json",
+              "sha256": "6dbd45ddeb8db2c1041c370f397c9c8187e95df80a4013ba536fc85ea468e633"
+            },
+            {
+              "path": "evidence/quality/category_homology/20261020T004405Z-metrics/six_module_scope.json",
+              "sha256": "0b99240b77472cd2cf34918eb6eb25ce5679cb4d8c4886a153e4d9bf5b8b27bf"
+            }
+          ],
+          "function_count": 1,
+          "maxima": {
+            "ccn": 2,
+            "cognitive_upper_bound": 1,
+            "control_nesting": 1
+          },
+          "opaque_macros": [],
+          "scope": "Calibrated declared Rust source metrics only. A structural ceiling is not an awarded G5 grade; allocation/cost, library and macro review remain separate.",
+          "source_sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33",
+          "structural_ceiling": "A"
+        }
+      },
+      "sha256": "987455a1917a08e93226eb05d1f1319d5657a697048b574c089307ec68203b93"
+    },
+    {
+      "bytes": 3327,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/born_boundary_exact_replay.contract.score.yaml#scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\",\n    \"sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\",\n    \"language\": \"Rust\"\n  },\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"phase\": \"production-and-checker-review\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Claim URN urn:omega:fqm:examples:born-boundary-exact-replay:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.\",\n    \"G2\": \"Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.\",\n    \"G3\": \"Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.\",\n    \"G4\": \"Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.\",\n    \"G5\": \"Calibrated AST control bounds: CCN 2 <= 10 (A), nesting depth 1 <= 3 (A); Gate 5 ceiling A under SCORING.md §3.5.\"\n  },\n  \"metrics\": {\n    \"radon_ccn\": 2,\n    \"lizard_ccn\": 2,\n    \"weighted_control_upper_bound\": 1,\n    \"control_nesting\": 1\n  },\n  \"is_complete\": true,\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L4C\",\n  \"requested_target\": \"L4E or higher\",\n  \"target_achieved\": true,\n  \"target_scope\": \"This exact source revision only.\",\n  \"open_higher_grade_findings\": [\n    \"Full downstream provenance and provider audits\",\n    \"Formal or exhaustive semantic/failure assurance\",\n    \"Independent alternate checker\",\n    \"Measured peak allocation and process deadline bounds\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n    }\n  ],\n  \"structure\": {\n    \"source_sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\",\n    \"function_count\": 1,\n    \"maxima\": {\n      \"ccn\": 2,\n      \"cognitive_upper_bound\": 1,\n      \"control_nesting\": 1\n    },\n    \"structural_ceiling\": \"A\",\n    \"opaque_macros\": [],\n    \"evidence\": [\n      {\n        \"path\": \"evidence/quality/category_homology/20261020T004405Z-metrics/receipt.json\",\n        \"sha256\": \"ad692f2bcff9b4cd6e74414153a2a7e3b9c4bcdb1a43f7e473cbef4e33f05cf6\"\n      },\n      {\n        \"path\": \"evidence/quality/category_homology/20261020T004405Z-metrics/metrics.json\",\n        \"sha256\": \"6dbd45ddeb8db2c1041c370f397c9c8187e95df80a4013ba536fc85ea468e633\"\n      },\n      {\n        \"path\": \"evidence/quality/category_homology/20261020T004405Z-metrics/six_module_scope.json\",\n        \"sha256\": \"0b99240b77472cd2cf34918eb6eb25ce5679cb4d8c4886a153e4d9bf5b8b27bf\"\n      }\n    ],\n    \"scope\": \"Calibrated declared Rust source metrics only. A structural ceiling is not an awarded G5 grade; allocation/cost, library and macro review remain separate.\"\n  }\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+          "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+        },
+        "basis": {
+          "G1": "Claim URN urn:omega:fqm:examples:born-boundary-exact-replay:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.",
+          "G2": "Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under Rust semantics.",
+          "G3": "Typed Result<T, E> error returns refuse unadmitted inputs, out-of-range bounds, and malformed state; zero unhandled panics on public interfaces.",
+          "G4": "Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.",
+          "G5": "Calibrated AST control bounds: CCN 2 <= 10 (A), nesting depth 1 <= 3 (A); Gate 5 ceiling A under SCORING.md §3.5."
+        },
+        "composite_grade": "C",
+        "evidence": [
+          {
+            "path": "SCORING.md",
+            "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.",
+        "metrics": {
+          "control_nesting": 1,
+          "lizard_ccn": 2,
+          "radon_ccn": 2,
+          "weighted_control_upper_bound": 1
+        },
+        "open_higher_grade_findings": [
+          "Full downstream provenance and provider audits",
+          "Formal or exhaustive semantic/failure assurance",
+          "Independent alternate checker",
+          "Measured peak allocation and process deadline bounds"
+        ],
+        "phase": "production-and-checker-review",
+        "profile": "Exact",
+        "requested_target": "L4E or higher",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "score_token": "L4C",
+        "structure": {
+          "evidence": [
+            {
+              "path": "evidence/quality/category_homology/20261020T004405Z-metrics/receipt.json",
+              "sha256": "ad692f2bcff9b4cd6e74414153a2a7e3b9c4bcdb1a43f7e473cbef4e33f05cf6"
+            },
+            {
+              "path": "evidence/quality/category_homology/20261020T004405Z-metrics/metrics.json",
+              "sha256": "6dbd45ddeb8db2c1041c370f397c9c8187e95df80a4013ba536fc85ea468e633"
+            },
+            {
+              "path": "evidence/quality/category_homology/20261020T004405Z-metrics/six_module_scope.json",
+              "sha256": "0b99240b77472cd2cf34918eb6eb25ce5679cb4d8c4886a153e4d9bf5b8b27bf"
+            }
+          ],
+          "function_count": 1,
+          "maxima": {
+            "ccn": 2,
+            "cognitive_upper_bound": 1,
+            "control_nesting": 1
+          },
+          "opaque_macros": [],
+          "scope": "Calibrated declared Rust source metrics only. A structural ceiling is not an awarded G5 grade; allocation/cost, library and macro review remain separate.",
+          "source_sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33",
+          "structural_ceiling": "A"
+        },
+        "target_achieved": true,
+        "target_scope": "This exact source revision only."
+      },
+      "sha256": "7bb23daab3580d08631e60d485a44c10703e9182829c37b0f9c35799d6b9578c"
+    },
+    {
+      "bytes": 1656,
+      "original_paths": [
+        "code/rust/src/finite_probability/examples/born_boundary_exact_replay.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\",\n    \"sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs\",\n      \"sha256\": \"37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Non-Numeric\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+          "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
+            "sha256": "37575b2bc4ba8fa23d397f66da9eaa0e290e21a79a051103401878cc356f1a33"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Non-Numeric",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "ac9a3046488e1854558d1145ea8279ef42379526d045cab47820548b1bfd59d4"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+schema_id: finite-qm.code-companion.v1
+subject: code/rust/src/finite_probability/operational_filters.rs
+source_sha256: 3c1d70ce8391f43e228666b7a59c119e27190111adb2a853a35229efac81d47f
+authority_effect: None
+owned_invariants:
+- exact rational reset-family controls
+- explicit conditional claim boundaries
+- positive subnormalization and descent checked separately from irreducibility
+- complete paired operation and matrix shape checks
+- exact scope and premise coverage
+- duplicate JSON fields rejected before Value conversion
+- fixture-integrity rejections are separate from accepted semantic near-miss models
+boundaries:
+- finite controls supplement Lean universal proofs
+- physical sequential admission and carrier structure remain explicit premises
+- no unconditional product separation
+evidence:
+- dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T185210Z_filter_family/README.md
+- dag/results/FQ-GAP-TENSOR-UNIQUENESS/runs/20261021T185210Z_filter_family/verified/receipt.json
+- dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T200001Z_pr147/README.md
+- dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T200001Z_pr147/verified/receipt.json
+- dag/results/FQ-GAP-TENSOR-UNIQUENESS/reviews/20261021T210045Z_claim_boundary_fixes/README.md

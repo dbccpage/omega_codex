@@ -1,0 +1,402 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Rust",
+      "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+      "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Identities on a declared list of polynomial instances with rational coefficients (4 amplitudes, 3 phases, 2 potentials, 3 pairs of constants, d = 1, 2, 3), not a proof for all functions; the general ring identities are in lean4/VarietyFisher.lean.",
+      "The partial derivatives of the Fisher term with respect to rho and its gradient are written out by hand; reading the Euler-Lagrange expression as the functional derivative of the integral is an admission, not tested here.",
+      "Nodal amplitudes are not covered because the identities are cleared by powers of a; the large-N limit that produces the Fisher term is not touched."
+    ],
+    "contract_id": "tfqm-variety-fisher-engine-v1",
+    "evidence": [
+      {
+        "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+        "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+      },
+      {
+        "path": "checks/independent/var-fisher-variation-is-bohm-potential.py",
+        "sha256": "9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346"
+      },
+      {
+        "path": "lean4/VarietyFisher.lean",
+        "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+      },
+      {
+        "path": "evidence/least_action/variety_fisher_engine/README.md",
+        "sha256": "51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "owned_invariants": [
+      "Exact rational arithmetic only; each check is an equality of polynomials after clearing denominators.",
+      "Each negative control (coefficient 1/4 in place of 1/8, Q left out, continuity term with the wrong sign) must fail on every instance.",
+      "AuthorityEffect is None."
+    ],
+    "purpose": "Runnable regression test of the Euler-Lagrange derivative of the Fisher term and of the real and imaginary parts of the Schroedinger residual of a exp(iS/hbar), in one, two and three dimensions.",
+    "role": "Integration tests",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c",
+    "subject": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs"
+  },
+  "contract_history": [
+    {
+      "bytes": 2492,
+      "original_paths": [
+        "code/rust/src/variety_fisher/tests/fisher_q_identities.contract.score.yaml#variety-fisher-2026-11-11-fisher-q-identities-r1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n    \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Identities on a declared list of polynomial instances with rational coefficients (4 amplitudes, 3 phases, 2 potentials, 3 pairs of constants, d = 1, 2, 3), not a proof for all functions; the general ring identities are in lean4/VarietyFisher.lean.\",\n    \"The partial derivatives of the Fisher term with respect to rho and its gradient are written out by hand; reading the Euler-Lagrange expression as the functional derivative of the integral is an admission, not tested here.\",\n    \"Nodal amplitudes are not covered because the identities are cleared by powers of a; the large-N limit that produces the Fisher term is not touched.\"\n  ],\n  \"contract_id\": \"tfqm-variety-fisher-engine-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n      \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n    },\n    {\n      \"path\": \"checks/independent/var-fisher-variation-is-bohm-potential.py\",\n      \"sha256\": \"9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346\"\n    },\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"561db4c49794bc7691fb02c60ee2160c4fac3f1d39b098bdc9bdd8d34c8a596f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational arithmetic only; each check is an equality of polynomials after clearing denominators.\",\n    \"Each negative control (coefficient 1/4 in place of 1/8, Q left out, continuity term with the wrong sign) must fail on every instance.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Runnable regression test of the Euler-Lagrange derivative of the Fisher term and of the real and imaginary parts of the Schroedinger residual of a exp(iS/hbar), in one, two and three dimensions.\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\",\n  \"subject\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+          "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Identities on a declared list of polynomial instances with rational coefficients (4 amplitudes, 3 phases, 2 potentials, 3 pairs of constants, d = 1, 2, 3), not a proof for all functions; the general ring identities are in lean4/VarietyFisher.lean.",
+          "The partial derivatives of the Fisher term with respect to rho and its gradient are written out by hand; reading the Euler-Lagrange expression as the functional derivative of the integral is an admission, not tested here.",
+          "Nodal amplitudes are not covered because the identities are cleared by powers of a; the large-N limit that produces the Fisher term is not touched."
+        ],
+        "contract_id": "tfqm-variety-fisher-engine-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+            "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+          },
+          {
+            "path": "checks/independent/var-fisher-variation-is-bohm-potential.py",
+            "sha256": "9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346"
+          },
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "561db4c49794bc7691fb02c60ee2160c4fac3f1d39b098bdc9bdd8d34c8a596f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational arithmetic only; each check is an equality of polynomials after clearing denominators.",
+          "Each negative control (coefficient 1/4 in place of 1/8, Q left out, continuity term with the wrong sign) must fail on every instance.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Runnable regression test of the Euler-Lagrange derivative of the Fisher term and of the real and imaginary parts of the Schroedinger residual of a exp(iS/hbar), in one, two and three dimensions.",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c",
+        "subject": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs"
+      },
+      "sha256": "a484d3c81a811a8048195b1976dc4672d78ad3134849423d78956e8f45b9cef1"
+    },
+    {
+      "bytes": 2492,
+      "original_paths": [
+        "code/rust/src/variety_fisher/tests/fisher_q_identities.contract.score.yaml#variety-fisher-2026-11-11-fisher-q-identities-r2"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n    \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Identities on a declared list of polynomial instances with rational coefficients (4 amplitudes, 3 phases, 2 potentials, 3 pairs of constants, d = 1, 2, 3), not a proof for all functions; the general ring identities are in lean4/VarietyFisher.lean.\",\n    \"The partial derivatives of the Fisher term with respect to rho and its gradient are written out by hand; reading the Euler-Lagrange expression as the functional derivative of the integral is an admission, not tested here.\",\n    \"Nodal amplitudes are not covered because the identities are cleared by powers of a; the large-N limit that produces the Fisher term is not touched.\"\n  ],\n  \"contract_id\": \"tfqm-variety-fisher-engine-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n      \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n    },\n    {\n      \"path\": \"checks/independent/var-fisher-variation-is-bohm-potential.py\",\n      \"sha256\": \"9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346\"\n    },\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"db864ad41013fc67047c3d2a27d96e3c405683b34c9b7e334cc4aa0f41bb6ca2\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational arithmetic only; each check is an equality of polynomials after clearing denominators.\",\n    \"Each negative control (coefficient 1/4 in place of 1/8, Q left out, continuity term with the wrong sign) must fail on every instance.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Runnable regression test of the Euler-Lagrange derivative of the Fisher term and of the real and imaginary parts of the Schroedinger residual of a exp(iS/hbar), in one, two and three dimensions.\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\",\n  \"subject\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+          "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Identities on a declared list of polynomial instances with rational coefficients (4 amplitudes, 3 phases, 2 potentials, 3 pairs of constants, d = 1, 2, 3), not a proof for all functions; the general ring identities are in lean4/VarietyFisher.lean.",
+          "The partial derivatives of the Fisher term with respect to rho and its gradient are written out by hand; reading the Euler-Lagrange expression as the functional derivative of the integral is an admission, not tested here.",
+          "Nodal amplitudes are not covered because the identities are cleared by powers of a; the large-N limit that produces the Fisher term is not touched."
+        ],
+        "contract_id": "tfqm-variety-fisher-engine-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+            "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+          },
+          {
+            "path": "checks/independent/var-fisher-variation-is-bohm-potential.py",
+            "sha256": "9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346"
+          },
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "db864ad41013fc67047c3d2a27d96e3c405683b34c9b7e334cc4aa0f41bb6ca2"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational arithmetic only; each check is an equality of polynomials after clearing denominators.",
+          "Each negative control (coefficient 1/4 in place of 1/8, Q left out, continuity term with the wrong sign) must fail on every instance.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Runnable regression test of the Euler-Lagrange derivative of the Fisher term and of the real and imaginary parts of the Schroedinger residual of a exp(iS/hbar), in one, two and three dimensions.",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c",
+        "subject": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs"
+      },
+      "sha256": "874654630770e7bca4586fd6a9fb4e8c9ecdaf9279ded337c75ccadbf3cb74d5"
+    },
+    {
+      "bytes": 2492,
+      "original_paths": [
+        "code/rust/src/variety_fisher/tests/fisher_q_identities.contract.score.yaml#variety-fisher-2026-11-11-fisher-q-identities-r3"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n    \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Identities on a declared list of polynomial instances with rational coefficients (4 amplitudes, 3 phases, 2 potentials, 3 pairs of constants, d = 1, 2, 3), not a proof for all functions; the general ring identities are in lean4/VarietyFisher.lean.\",\n    \"The partial derivatives of the Fisher term with respect to rho and its gradient are written out by hand; reading the Euler-Lagrange expression as the functional derivative of the integral is an admission, not tested here.\",\n    \"Nodal amplitudes are not covered because the identities are cleared by powers of a; the large-N limit that produces the Fisher term is not touched.\"\n  ],\n  \"contract_id\": \"tfqm-variety-fisher-engine-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n      \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n    },\n    {\n      \"path\": \"checks/independent/var-fisher-variation-is-bohm-potential.py\",\n      \"sha256\": \"9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346\"\n    },\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Exact rational arithmetic only; each check is an equality of polynomials after clearing denominators.\",\n    \"Each negative control (coefficient 1/4 in place of 1/8, Q left out, continuity term with the wrong sign) must fail on every instance.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Runnable regression test of the Euler-Lagrange derivative of the Fisher term and of the real and imaginary parts of the Schroedinger residual of a exp(iS/hbar), in one, two and three dimensions.\",\n  \"role\": \"Integration tests\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\",\n  \"subject\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+          "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Identities on a declared list of polynomial instances with rational coefficients (4 amplitudes, 3 phases, 2 potentials, 3 pairs of constants, d = 1, 2, 3), not a proof for all functions; the general ring identities are in lean4/VarietyFisher.lean.",
+          "The partial derivatives of the Fisher term with respect to rho and its gradient are written out by hand; reading the Euler-Lagrange expression as the functional derivative of the integral is an admission, not tested here.",
+          "Nodal amplitudes are not covered because the identities are cleared by powers of a; the large-N limit that produces the Fisher term is not touched."
+        ],
+        "contract_id": "tfqm-variety-fisher-engine-v1",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+            "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+          },
+          {
+            "path": "checks/independent/var-fisher-variation-is-bohm-potential.py",
+            "sha256": "9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346"
+          },
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Exact rational arithmetic only; each check is an equality of polynomials after clearing denominators.",
+          "Each negative control (coefficient 1/4 in place of 1/8, Q left out, continuity term with the wrong sign) must fail on every instance.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Runnable regression test of the Euler-Lagrange derivative of the Fisher term and of the real and imaginary parts of the Schroedinger residual of a exp(iS/hbar), in one, two and three dimensions.",
+        "role": "Integration tests",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c",
+        "subject": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs"
+      },
+      "sha256": "18f26d8073ecdab656db18a514eab4e5fb9566e3a8d6272f6219d2d882a65236"
+    }
+  ],
+  "current_contract": "18f26d8073ecdab656db18a514eab4e5fb9566e3a8d6272f6219d2d882a65236",
+  "current_scoring": "6459cf452bd516c5be08ce2af566486d3350fbc9832d480f958ef197109236ca",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2649,
+      "original_paths": [
+        "code/rust/src/variety_fisher/tests/fisher_q_identities.contract.score.yaml#variety-fisher-2026-11-11-fisher-q-identities-r1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n    \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-fisher-q-identities-r1\",\n  \"assessment_status\": \"complete\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T16:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n      \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n    },\n    {\n      \"path\": \"checks/independent/var-fisher-variation-is-bohm-potential.py\",\n      \"sha256\": \"9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346\"\n    },\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"561db4c49794bc7691fb02c60ee2160c4fac3f1d39b098bdc9bdd8d34c8a596f\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"limiting_reason\": \"Author's own assessment, L4 grade D, pending independent review. Basis: an integration test file with a small exact polynomial type (BigRational coefficients, no floating point) and six tests; the identities are checked on declared instances in d = 1, 2, 3, with the phase derivative computed from the product rule on (real, imaginary) pairs rather than expanded by hand; three negative controls fail on every instance; ten hand-made mutants of the test file were each applied alone and each killed (recorded in evidence/least_action/variety_fisher_engine/README.md; hand-made, not an automated campaign, so no R beyond that count is claimed). Limits: identities on listed polynomial instances, not a proof for all functions; the hand-written partial derivatives of the Fisher term make the functional-derivative reading an admission; the test file has no public API, so failure behavior is by assertion; the expected sides are written by hand from the same formulas as the SymPy check, so the two are not independent derivations; no coverage tool was run\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+          "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-fisher-q-identities-r1",
+        "assessment_status": "complete",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T16:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+            "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+          },
+          {
+            "path": "checks/independent/var-fisher-variation-is-bohm-potential.py",
+            "sha256": "9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346"
+          },
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "561db4c49794bc7691fb02c60ee2160c4fac3f1d39b098bdc9bdd8d34c8a596f"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "limiting_reason": "Author's own assessment, L4 grade D, pending independent review. Basis: an integration test file with a small exact polynomial type (BigRational coefficients, no floating point) and six tests; the identities are checked on declared instances in d = 1, 2, 3, with the phase derivative computed from the product rule on (real, imaginary) pairs rather than expanded by hand; three negative controls fail on every instance; ten hand-made mutants of the test file were each applied alone and each killed (recorded in evidence/least_action/variety_fisher_engine/README.md; hand-made, not an automated campaign, so no R beyond that count is claimed). Limits: identities on listed polynomial instances, not a proof for all functions; the hand-written partial derivatives of the Fisher term make the functional-derivative reading an admission; the test file has no public API, so failure behavior is by assertion; the expected sides are written by hand from the same formulas as the SymPy check, so the two are not independent derivations; no coverage tool was run",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "27911ef690207a993987a004ac75111ded6ee44af2c20f324de231d8b2f2ecee"
+    },
+    {
+      "bytes": 2649,
+      "original_paths": [
+        "code/rust/src/variety_fisher/tests/fisher_q_identities.contract.score.yaml#variety-fisher-2026-11-11-fisher-q-identities-r2"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n    \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-fisher-q-identities-r2\",\n  \"assessment_status\": \"complete\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T23:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n      \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n    },\n    {\n      \"path\": \"checks/independent/var-fisher-variation-is-bohm-potential.py\",\n      \"sha256\": \"9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346\"\n    },\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"db864ad41013fc67047c3d2a27d96e3c405683b34c9b7e334cc4aa0f41bb6ca2\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"limiting_reason\": \"Author's own assessment, L4 grade D, pending independent review. Basis: an integration test file with a small exact polynomial type (BigRational coefficients, no floating point) and six tests; the identities are checked on declared instances in d = 1, 2, 3, with the phase derivative computed from the product rule on (real, imaginary) pairs rather than expanded by hand; three negative controls fail on every instance; ten hand-made mutants of the test file were each applied alone and each killed (recorded in evidence/least_action/variety_fisher_engine/README.md; hand-made, not an automated campaign, so no R beyond that count is claimed). Limits: identities on listed polynomial instances, not a proof for all functions; the hand-written partial derivatives of the Fisher term make the functional-derivative reading an admission; the test file has no public API, so failure behavior is by assertion; the expected sides are written by hand from the same formulas as the SymPy check, so the two are not independent derivations; no coverage tool was run\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+          "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-fisher-q-identities-r2",
+        "assessment_status": "complete",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T23:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+            "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+          },
+          {
+            "path": "checks/independent/var-fisher-variation-is-bohm-potential.py",
+            "sha256": "9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346"
+          },
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "db864ad41013fc67047c3d2a27d96e3c405683b34c9b7e334cc4aa0f41bb6ca2"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "limiting_reason": "Author's own assessment, L4 grade D, pending independent review. Basis: an integration test file with a small exact polynomial type (BigRational coefficients, no floating point) and six tests; the identities are checked on declared instances in d = 1, 2, 3, with the phase derivative computed from the product rule on (real, imaginary) pairs rather than expanded by hand; three negative controls fail on every instance; ten hand-made mutants of the test file were each applied alone and each killed (recorded in evidence/least_action/variety_fisher_engine/README.md; hand-made, not an automated campaign, so no R beyond that count is claimed). Limits: identities on listed polynomial instances, not a proof for all functions; the hand-written partial derivatives of the Fisher term make the functional-derivative reading an admission; the test file has no public API, so failure behavior is by assertion; the expected sides are written by hand from the same formulas as the SymPy check, so the two are not independent derivations; no coverage tool was run",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "8f55d4106dab3eedaebe7888130035cb1b3a646e9b18357618b7170e93b3f31e"
+    },
+    {
+      "bytes": 2649,
+      "original_paths": [
+        "code/rust/src/variety_fisher/tests/fisher_q_identities.contract.score.yaml#variety-fisher-2026-11-11-fisher-q-identities-r3"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n    \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n  },\n  \"assessment_id\": \"variety-fisher-2026-11-11-fisher-q-identities-r3\",\n  \"assessment_status\": \"complete\",\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T23:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/variety_fisher/tests/fisher_q_identities.rs\",\n      \"sha256\": \"498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c\"\n    },\n    {\n      \"path\": \"checks/independent/var-fisher-variation-is-bohm-potential.py\",\n      \"sha256\": \"9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346\"\n    },\n    {\n      \"path\": \"lean4/VarietyFisher.lean\",\n      \"sha256\": \"61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6\"\n    },\n    {\n      \"path\": \"evidence/least_action/variety_fisher_engine/README.md\",\n      \"sha256\": \"51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"limiting_reason\": \"Author's own assessment, L4 grade D, pending independent review. Basis: an integration test file with a small exact polynomial type (BigRational coefficients, no floating point) and six tests; the identities are checked on declared instances in d = 1, 2, 3, with the phase derivative computed from the product rule on (real, imaginary) pairs rather than expanded by hand; three negative controls fail on every instance; ten hand-made mutants of the test file were each applied alone and each killed (recorded in evidence/least_action/variety_fisher_engine/README.md; hand-made, not an automated campaign, so no R beyond that count is claimed). Limits: identities on listed polynomial instances, not a proof for all functions; the hand-written partial derivatives of the Fisher term make the functional-derivative reading an admission; the test file has no public API, so failure behavior is by assertion; the expected sides are written by hand from the same formulas as the SymPy check, so the two are not independent derivations; no coverage tool was run\",\n  \"profile\": \"Exact\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+          "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+        },
+        "assessment_id": "variety-fisher-2026-11-11-fisher-q-identities-r3",
+        "assessment_status": "complete",
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T23:00:00+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+            "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
+          },
+          {
+            "path": "checks/independent/var-fisher-variation-is-bohm-potential.py",
+            "sha256": "9605c64b0b61c95ad3af60a66c399576b6bbd33490cb9e912473f5dea4b9a346"
+          },
+          {
+            "path": "lean4/VarietyFisher.lean",
+            "sha256": "61bef10822a5ba91973da47fa96abc069a75fa416bcdd77d12e6039d6c1a1bd6"
+          },
+          {
+            "path": "evidence/least_action/variety_fisher_engine/README.md",
+            "sha256": "51cf9942cebf6843383df7c8fd5303df1b50b1b8eeb10d6329e03f544ce9a129"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "limiting_reason": "Author's own assessment, L4 grade D, pending independent review. Basis: an integration test file with a small exact polynomial type (BigRational coefficients, no floating point) and six tests; the identities are checked on declared instances in d = 1, 2, 3, with the phase derivative computed from the product rule on (real, imaginary) pairs rather than expanded by hand; three negative controls fail on every instance; ten hand-made mutants of the test file were each applied alone and each killed (recorded in evidence/least_action/variety_fisher_engine/README.md; hand-made, not an automated campaign, so no R beyond that count is claimed). Limits: identities on listed polynomial instances, not a proof for all functions; the hand-written partial derivatives of the Fisher term make the functional-derivative reading an admission; the test file has no public API, so failure behavior is by assertion; the expected sides are written by hand from the same formulas as the SymPy check, so the two are not independent derivations; no coverage tool was run",
+        "profile": "Exact",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "6459cf452bd516c5be08ce2af566486d3350fbc9832d480f958ef197109236ca"
+    }
+  ]
+}

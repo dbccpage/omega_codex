@@ -1,0 +1,15 @@
+{
+  "schema": "omega_mub.fixture_values.v1",
+  "authority_effect": "None",
+  "module": "mub6_gap_propagation",
+  "description": "Values mub6_gap_propagation.rs reads instead of computing them. None is evidence for any MUB(6) statement.",
+  "values": {
+    "target4_verified": {
+      "value": true,
+      "type": "bool",
+      "kind": "fixed_verdict",
+      "reason": "verified in CollarGridReceipt. It is true whenever verify_partition returns Ok; every cell carries the same margin from the assumed constants in mub6_constants.rs and no gap function is evaluated.",
+      "used_at": "src/native/mub6_gap_propagation.rs"
+    }
+  }
+}
