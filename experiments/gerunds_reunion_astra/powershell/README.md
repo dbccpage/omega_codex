@@ -10,6 +10,10 @@ pwsh -NoProfile -File experiments/gerunds_reunion_astra/powershell/run_lean_gate
 
 The gate defaults to commit `3133ab2abc94473f341c7bdaed04e60379fb6135`. It checks the variants in [lean4](../lean4/README.md) against that commit's exported Lean sources. Use `-PinnedCommit` to replay another revision and `-ReceiptPath` with a new filename to save a receipt. The receipt records the resolved commit and the toolchain used in the export. The verbatim T03 failure at line 59 is an expected control.
 
+For the encounter, add `-IncludeEncounter -PinnedCommit daa9cec2eb58801d859bf38ee8b737960dd1c066`. The gate builds T06 into the temporary project so the payoff proof imports the same checked source. The [encounter receipt](../derivations/encounter_lean_receipt.json) records the individual declarations and their dependencies.
+
+The [Living Decision gate](verify_living_decision.ps1) uses that same mainline revision by default. Run `pwsh -NoProfile -File experiments/gerunds_reunion_astra/powershell/verify_living_decision.ps1` from the repository root. It checks the named Lean declarations, the two compiled T06 tables, and both independent Rust suites. Use `-PinnedCommit` to select the core revision and `-ReceiptPath` to save a new JSON receipt. [Recorded review run](../derivations/living_decision_review_receipt.json)
+
 ## Standalone finite checks
 
 Copy `verify_finite_checks.ps1`, `verify_g04_g07_and_neon.ps1`, and `verify_independent_claims.ps1` to a scratch directory before executing them. They write receipt JSON beside the script. The [verification record](../paper.md#10-verification-record-checker-defects-and-repository-pins) lists their known checker limitations.

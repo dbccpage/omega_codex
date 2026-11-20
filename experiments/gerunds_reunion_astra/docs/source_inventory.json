@@ -275,7 +275,7 @@
     },
     {
       "original": "next_ten_targets/JEREMY_CLARIFICATION_QUESTIONS.md",
-      "path": "next_ten_targets/jeremy_clarification_questions.md",
+      "path": "docs/jeremy_clarification_questions.md",
       "bytes": 11102,
       "sha256": "7e237825f488019622cb3a2ab23d5d96b49f02c6dda05ae95ff20152e8992c7b"
     },
@@ -335,19 +335,19 @@
     },
     {
       "original": "next_ten_targets/NEXT_TEN_TARGETS_ASSESSMENT.md",
-      "path": "next_ten_targets/next_ten_targets_assessment.md",
+      "path": "docs/next_ten_targets_assessment.md",
       "bytes": 24967,
       "sha256": "1e170e418b6e6a48e7bfba981af61792520a8d62a22238d3e260ab3664e39b44"
     },
     {
       "original": "next_ten_targets/next_ten_targets_manifest.json",
-      "path": "next_ten_targets/next_ten_targets_manifest.json",
+      "path": "derivations/next_ten_targets_manifest.json",
       "bytes": 10888,
       "sha256": "8bb24323e0ef343a67491d2dfbe90ebcd9b508f8b0786dd6a013db3a58bfe8fa"
     },
     {
       "original": "next_ten_targets/NEXT_TEN_TARGETS_SUMMARY.md",
-      "path": "next_ten_targets/next_ten_targets_summary.md",
+      "path": "docs/next_ten_targets_summary.md",
       "bytes": 19758,
       "sha256": "a47f4e414b72ada86393f6617e3e0eeeab92323ef34cf84f20dcedf19b863bd9"
     },
@@ -359,181 +359,181 @@
     },
     {
       "original": "next_ten_targets/T01_occurrence_substitution_output.md",
-      "path": "next_ten_targets/t01_occurrence_substitution_output.md",
+      "path": "derivations/t01_occurrence_substitution_output.md",
       "bytes": 21590,
       "sha256": "99017d1507f586a3d5aeae93ada3d65cee72b8e4a105d209890d6937fdc89dfd"
     },
     {
       "original": "next_ten_targets/T01_occurrence_substitution_request.json",
-      "path": "next_ten_targets/t01_occurrence_substitution_request.json",
+      "path": "derivations/t01_occurrence_substitution_request.json",
       "bytes": 144683,
       "sha256": "0e10a466f4f6cdc07bf19b4f7eb94446ab5219a07bcfccbcc0f6cd75084bf3c2"
     },
     {
       "original": "next_ten_targets/T01_occurrence_substitution_response.json",
-      "path": "next_ten_targets/t01_occurrence_substitution_response.json",
+      "path": "derivations/t01_occurrence_substitution_response.json",
       "bytes": 435675,
       "sha256": "c6cf5b583050cb77af60fe9562e8cb1351281538ec5dd835d7f62ca94885e472"
     },
     {
       "original": "next_ten_targets/T02_continuation_preservation_output.md",
-      "path": "next_ten_targets/t02_continuation_preservation_output.md",
+      "path": "derivations/t02_continuation_preservation_output.md",
       "bytes": 16219,
       "sha256": "a285191935622a231acac9eecf48cd98527d2f141965fc6def48cabb9a61e753"
     },
     {
       "original": "next_ten_targets/T02_continuation_preservation_request.json",
-      "path": "next_ten_targets/t02_continuation_preservation_request.json",
+      "path": "derivations/t02_continuation_preservation_request.json",
       "bytes": 141710,
       "sha256": "1f5a10fa609d50ec86ffa67d50bfaf43db9c99f485972b86168e024850483a2b"
     },
     {
       "original": "next_ten_targets/T02_continuation_preservation_response.json",
-      "path": "next_ten_targets/t02_continuation_preservation_response.json",
+      "path": "derivations/t02_continuation_preservation_response.json",
       "bytes": 161699,
       "sha256": "da0013460b220394af5a10116609e55daa19096fb5326b2459a956da36474a04"
     },
     {
       "original": "next_ten_targets/T03_duration_calibration_output.md",
-      "path": "next_ten_targets/t03_duration_calibration_output.md",
+      "path": "derivations/t03_duration_calibration_output.md",
       "bytes": 17920,
       "sha256": "ad1ec21c33976865c5b817d7bfe066b45022eaf435fc2af9884f6e0af53f1d51"
     },
     {
       "original": "next_ten_targets/T03_duration_calibration_request.json",
-      "path": "next_ten_targets/t03_duration_calibration_request.json",
+      "path": "derivations/t03_duration_calibration_request.json",
       "bytes": 116700,
       "sha256": "d1ffb83248d2b0202e6ab3d244b4537a1668b84d7b5566c975e55d15d95d6beb"
     },
     {
       "original": "next_ten_targets/T03_duration_calibration_response.json",
-      "path": "next_ten_targets/t03_duration_calibration_response.json",
+      "path": "derivations/t03_duration_calibration_response.json",
       "bytes": 167240,
       "sha256": "c4a8cc1f95b9478bfe4649b5e5707a1351b4a3a4b5e1d34c9514f57a90b69cae"
     },
     {
       "original": "next_ten_targets/T04_quantum_clock_readout_output.md",
-      "path": "next_ten_targets/t04_quantum_clock_readout_output.md",
+      "path": "derivations/t04_quantum_clock_readout_output.md",
       "bytes": 20284,
       "sha256": "fa9618f7ccd0afb5dc5257c6e2d3c44cd24e8f7ea120dac012b04add8e733ea9"
     },
     {
       "original": "next_ten_targets/T04_quantum_clock_readout_request.json",
-      "path": "next_ten_targets/t04_quantum_clock_readout_request.json",
+      "path": "derivations/t04_quantum_clock_readout_request.json",
       "bytes": 220704,
       "sha256": "41b444485473b0631843c77916cbf495f84b8a802975ecbca1db1183ac5622a4"
     },
     {
       "original": "next_ten_targets/T04_quantum_clock_readout_response.json",
-      "path": "next_ten_targets/t04_quantum_clock_readout_response.json",
+      "path": "derivations/t04_quantum_clock_readout_response.json",
       "bytes": 151206,
       "sha256": "0cc0405bae0faf7970b85ec307899149a1a0c7eb856c43492c8f959c326fcad1"
     },
     {
       "original": "next_ten_targets/T05_bell_scalar_extension_output.md",
-      "path": "next_ten_targets/t05_bell_scalar_extension_output.md",
+      "path": "derivations/t05_bell_scalar_extension_output.md",
       "bytes": 15885,
       "sha256": "d93580a5e8ae2664acb086873afee093e343e70717cf3cecabaf9fee70a4002c"
     },
     {
       "original": "next_ten_targets/T05_bell_scalar_extension_request.json",
-      "path": "next_ten_targets/t05_bell_scalar_extension_request.json",
+      "path": "derivations/t05_bell_scalar_extension_request.json",
       "bytes": 128185,
       "sha256": "937fe1a8143d21d7ae863b4cbe56017fe71aab863d94cc4cfeb65b84f5dd95f0"
     },
     {
       "original": "next_ten_targets/T05_bell_scalar_extension_response.json",
-      "path": "next_ten_targets/t05_bell_scalar_extension_response.json",
+      "path": "derivations/t05_bell_scalar_extension_response.json",
       "bytes": 229960,
       "sha256": "fae196f90e65e61d344bb90000843281d3bcea74b7ea44c9f1236b78b8f83007"
     },
     {
       "original": "next_ten_targets/T06_tsirelson_quantum_repair_costs_output.md",
-      "path": "next_ten_targets/t06_tsirelson_quantum_repair_costs_output.md",
+      "path": "derivations/t06_tsirelson_quantum_repair_costs_output.md",
       "bytes": 19567,
       "sha256": "2b1e2e9868ebba9b2efe8c159c13769a5d0f0c28a98601003fcac72cf7aebbaf"
     },
     {
       "original": "next_ten_targets/T06_tsirelson_quantum_repair_costs_request.json",
-      "path": "next_ten_targets/t06_tsirelson_quantum_repair_costs_request.json",
+      "path": "derivations/t06_tsirelson_quantum_repair_costs_request.json",
       "bytes": 183811,
       "sha256": "0bb9d0c67113c1bf7ccad812136f727175b7e08c16637b9bda7bb0027a769053"
     },
     {
       "original": "next_ten_targets/T06_tsirelson_quantum_repair_costs_response.json",
-      "path": "next_ten_targets/t06_tsirelson_quantum_repair_costs_response.json",
+      "path": "derivations/t06_tsirelson_quantum_repair_costs_response.json",
       "bytes": 151742,
       "sha256": "45a9cab1f80ce67c2ec18ce75afdfc64bb6b0d84c6294285c57593b16dcc11b9"
     },
     {
       "original": "next_ten_targets/T07_complete_bell_coupling_fine_output.md",
-      "path": "next_ten_targets/t07_complete_bell_coupling_fine_output.md",
+      "path": "derivations/t07_complete_bell_coupling_fine_output.md",
       "bytes": 29701,
       "sha256": "61be4e45f1824d9a9db8e3a971ba9f8f96fab656cabecef793c83ef1e7b976ab"
     },
     {
       "original": "next_ten_targets/T07_complete_bell_coupling_fine_request.json",
-      "path": "next_ten_targets/t07_complete_bell_coupling_fine_request.json",
+      "path": "derivations/t07_complete_bell_coupling_fine_request.json",
       "bytes": 221692,
       "sha256": "f4ec1a573a6243cd85875fee145dd9ef66ba8ce8895af845c5aef631170d6f2b"
     },
     {
       "original": "next_ten_targets/T07_complete_bell_coupling_fine_response.json",
-      "path": "next_ten_targets/t07_complete_bell_coupling_fine_response.json",
+      "path": "derivations/t07_complete_bell_coupling_fine_response.json",
       "bytes": 431506,
       "sha256": "9d036cac75923cc3403ae6b17545703e051885a43e3cba36c3f72415b2e99a78"
     },
     {
       "original": "next_ten_targets/T08_loss_channel_efficiency_output.md",
-      "path": "next_ten_targets/t08_loss_channel_efficiency_output.md",
+      "path": "derivations/t08_loss_channel_efficiency_output.md",
       "bytes": 21249,
       "sha256": "61b93be4a03ad064cbd601900145da6c038a2b1906082c717382af251be50dce"
     },
     {
       "original": "next_ten_targets/T08_loss_channel_efficiency_request.json",
-      "path": "next_ten_targets/t08_loss_channel_efficiency_request.json",
+      "path": "derivations/t08_loss_channel_efficiency_request.json",
       "bytes": 168798,
       "sha256": "0ca237d186d36b189f0a7172abcf8bafb5d5c83e19e7534e3c25074e13abcb33"
     },
     {
       "original": "next_ten_targets/T08_loss_channel_efficiency_response.json",
-      "path": "next_ten_targets/t08_loss_channel_efficiency_response.json",
+      "path": "derivations/t08_loss_channel_efficiency_response.json",
       "bytes": 258514,
       "sha256": "5e99d7aa0848d40dc92b571b8b3603345a788c76051aea254dac9a3c6d0311a0"
     },
     {
       "original": "next_ten_targets/T09_curved_spacetime_causal_envelope_output.md",
-      "path": "next_ten_targets/t09_curved_spacetime_causal_envelope_output.md",
+      "path": "derivations/t09_curved_spacetime_causal_envelope_output.md",
       "bytes": 17587,
       "sha256": "3da6f69aacbe7f0eeddf8e71659d9a65f11489a05179d020b2beebb323798aec"
     },
     {
       "original": "next_ten_targets/T09_curved_spacetime_causal_envelope_request.json",
-      "path": "next_ten_targets/t09_curved_spacetime_causal_envelope_request.json",
+      "path": "derivations/t09_curved_spacetime_causal_envelope_request.json",
       "bytes": 140675,
       "sha256": "fbb7d3c26973d8879692ca25160058f9ae2db72fce33278226ed3888d5756c6c"
     },
     {
       "original": "next_ten_targets/T09_curved_spacetime_causal_envelope_response.json",
-      "path": "next_ten_targets/t09_curved_spacetime_causal_envelope_response.json",
+      "path": "derivations/t09_curved_spacetime_causal_envelope_response.json",
       "bytes": 136525,
       "sha256": "2c33d367b9fbce98c930cf07e47bb1ef96f4ddf31df043fb38ffc64a0a2e6a51"
     },
     {
       "original": "next_ten_targets/T10_experiential_manner_bridge_output.md",
-      "path": "next_ten_targets/t10_experiential_manner_bridge_output.md",
+      "path": "derivations/t10_experiential_manner_bridge_output.md",
       "bytes": 20602,
       "sha256": "b76b96a7bbc09932a2f50f9bb3a7f53304e2fff9c65808beaf91d47b3820d88d"
     },
     {
       "original": "next_ten_targets/T10_experiential_manner_bridge_request.json",
-      "path": "next_ten_targets/t10_experiential_manner_bridge_request.json",
+      "path": "derivations/t10_experiential_manner_bridge_request.json",
       "bytes": 199077,
       "sha256": "9d61e4f45ee4350859a501e0004765cac1237e48529a1e29e47c33dcf06b3722"
     },
     {
       "original": "next_ten_targets/T10_experiential_manner_bridge_response.json",
-      "path": "next_ten_targets/t10_experiential_manner_bridge_response.json",
+      "path": "derivations/t10_experiential_manner_bridge_response.json",
       "bytes": 355503,
       "sha256": "3a9abb9a9af02c1bd5f51e9363092d9ddceb5fbbe63c09a871e6858573c85192"
     },

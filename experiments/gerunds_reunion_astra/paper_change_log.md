@@ -44,3 +44,18 @@ All preserved historical files, prompts, outputs, scripts, and JSON receipts in 
 
 - The Lean replay now resolves the requested revision to a commit SHA and records the toolchain version from inside the exported project. The original gate, historical receipt, and relocation receipt retain the bytes from their respective runs.
 - Stated the equal-superposition clock preparation for the T04 cosine visibility and clarified which T06 table is held fixed in the local-repair bound.
+
+## 2026-11-20 — shared encounter and the ten-target handoff
+
+- Made the [consolidated account](next_ten_targets/next_ten_consolidated.md) the entry to the ten targets. Reconciled all 30 original file hashes, ten response IDs and ten exact public texts. The supplied account and index retain their original bytes in `docs`. The ten triplets and their manifest are in `derivations`.
+- Added a stationary case in which A/B and Bob have human-scale decision intervals, C’s calibrated 96-second recording meets a 97-second gate, and the two commands can reach the rescue controller by coordinate second 430. Case V and case H retain their original durations. [Schedule](derivations/encounter_schedule.md)
+- Applied the general uniform-input payoff identity to the actual T06 table and its attaining repair. The independent controls challenge early information, calibration, input settings, signalling and discarded trials. [Policy and payoff](derivations/encounter_payoff.md) · [Independent report](derivations/encounter_falsification.md)
+- Replayed the six historical variants and two encounter modules against Omega commit `daa9cec2eb58801d859bf38ee8b737960dd1c066`. All 44 verified declaration checks passed within the existing axiom limit, and the verbatim T03 failure reproduced at 59:6. Five dedicated Rust tests passed. [Lean receipt](derivations/encounter_lean_receipt.json) · [Evidence index](next_ten_targets/next_ten_evidence_index.json)
+
+## The Living Decision
+
+Added the source-created cue, Bob’s conditional protocol, the curved and flat schedules, and the crew’s optimization over binary qubit measurements. The new derivation also gives the interpretation-error threshold, the ceiling after erasing the cue, and the proper-gap bound for the original forty-year recording. The first-person question now has a specific target in A’s change of understanding. [Derivation](derivations/living_decision_derivation.md) · [Scoped verification](derivations/living_decision_receipt.json)
+
+## 2026-11-20 — Living Decision review
+
+The interlock replay now retains every issued trial and checks the original records and sealed commands at Bob’s receiving gate. The verifier identifies each required declaration and Rust test, checks the two compiled T06 tables, and defaults to the same mainline core revision as case M. The setting-error derivation now samples the crew’s setting from the source cue before drawing outcomes from the corresponding Born row. The handoff asks which Bob branches the crew’s local records can distinguish. The review receipt records the new verification inputs. [Review replay](derivations/living_decision_review_receipt.json) · [Interlock controls](code/rust/tests/living_decision.rs)
