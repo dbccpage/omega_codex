@@ -1,0 +1,145 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23",
+  "source_base": "f0a93c840",
+  "result": "Lean module FermionSignSu2AdjointRealDet compiles under Lean 4.35.0 with pinned Mathlib, built through lake from the FermionSignSu2AdjointRealDet library registered in lean4/lakefile.lean; every printed axiom list is a subset of propext, Classical.choice and Quot.sound.",
+  "proof_boundary": "This receipt records that lean4/FermionSignSu2AdjointRealDet.lean type-checks and which axioms its #print axioms lines report. It establishes the 3x3 real SO(3) adjoint representation of unit quaternions, Z_2 center blindness, antiunitary intertwiner determinant reality, 4D lattice adjoint Wilson-Dirac determinant reality, negative-determinant witnesses, and 2x2/4x4 skew-symmetric Majorana Pfaffian square and sign-flip identities.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "35cd0f8326e32ec5ecebfe296489f01e260e7394d43a1bfad65cdb869ded1d61",
+    "library": "FermionSignSu2AdjointRealDet (lean_lib in lean4/lakefile.lean; not a default target)",
+    "build_directory": "lean4/b",
+    "dependency_packages": "lean4/.lake/packages Mathlib v4.35.0 cache",
+    "command": "cd lean4 && lake build FermionSignSu2AdjointRealDet",
+    "allowed_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "results": [
+      {
+        "module": "FermionSignSu2AdjointRealDet",
+        "dag_node": "FSP-SU2-ADJOINT-REAL-DET",
+        "source": "lean4/FermionSignSu2AdjointRealDet.lean",
+        "sha256": "b1f2169bb234f72a581c893a37b6a968ddaf9e121e955c66d23ac42165cf5ecf",
+        "sha256_after_build": "b1f2169bb234f72a581c893a37b6a968ddaf9e121e955c66d23ac42165cf5ecf",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
+          "FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
+          "FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
+          "FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
+          "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
+          "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
+          "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
+          "FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
+          "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
+          "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
+          "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
+          "FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
+          "FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
+          "FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
+          "FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
+          "FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.reality_not_positivity_witness": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      }
+    ]
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

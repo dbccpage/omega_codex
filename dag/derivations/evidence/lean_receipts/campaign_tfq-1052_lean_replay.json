@@ -1,0 +1,237 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "node_id": "FQCD-STRONG-COUPLING-AREA-LAW",
+  "lean_replay": {
+    "all_passed": true,
+    "results": [
+      {
+        "module": "FQCD.StrongCouplingAreaLaw",
+        "dag_node": "FQCD-STRONG-COUPLING-AREA-LAW",
+        "source": "lean4/FQCD/StrongCouplingAreaLaw.lean",
+        "sha256": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
+        "sha256_after_build": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FQCD.abelian_strong_coupling_area_law",
+          "FQCD.finite_group_2d_character_decimation_area_law",
+          "FQCD.center_protected_3d_strong_coupling_area_law",
+          "FQCD.cubic_invariant_screening_perimeter_receipt",
+          "FQCD.s4_cubic_invariants_exact",
+          "FQCD.a5_cubic_invariants_exact",
+          "FQCD.d4_multi_plaquette_collar_contraction_bound",
+          "FQCD.binary_icosahedral_2i_invariants_and_protection",
+          "FQCD.valentiner_sigma1080_invariants_exact",
+          "FQCD.petcher_weingarten_bhanot_rebbi_freezing_defect_bounds",
+          "FQCD.su2_binary_polyhedral_ade_tower_defects_and_invariants",
+          "FQCD.su3_subgroup_tower_defects_and_freezing_scales",
+          "FQCD.strong_coupling_to_freezing_regime_separation",
+          "FQCD.klein_sigma168_invariants_and_complete_su3_defect_chain",
+          "FQCD.quartic_character_invariants_and_su3_continuum_matching",
+          "FQCD.hessian_subgroups_and_quartic_adjoint_casimir_obstruction",
+          "FQCD.su2_higher_spin_casimir_obstruction_and_hessian_defect_enclosure",
+          "FQCD.complete_blichfeldt_ffk_su3_crystal_hierarchy_and_halving_laws",
+          "FQCD.baryon_vs_gluon_screening_casimir_ratios_and_mednykh_2d_towers",
+          "FQCD.higher_genus_mednykh_abelianization_asymptotics_and_genus3_bounds",
+          "FQCD.finite_coupling_galois_conjugate_suppression_and_heat_kernel_damping",
+          "FQCD.temporal_gauge_perron_frobenius_gap_and_2d_pachner_mednykh_invariance",
+          "FQCD.wilson_dirac_gamma5_hermiticity_and_two_flavor_det_positivity",
+          "FQCD.wilson_dirac_chemical_potential_asymmetry_and_nielsen_ninomiya_doublers",
+          "FQCD.ginsparg_wilson_overlap_relation_and_luscher_index_across_doubler_shells",
+          "FQCD.theta_vacuum_cp_symmetry_and_luscher_sector_partition_sum",
+          "FQCD.finite_lattice_wilson_dirac_operator_gamma5_hermiticity_identity",
+          "FQCD.finite_lattice_assembled_wilson_dirac_gamma5_hermiticity",
+          "FQCD.wilsonDirac2x2Det_unit_r",
+          "FQCD.overlap_modified_chirality_matrix_square",
+          "FQCD.overlap_modified_chirality_involution",
+          "FQCD.assembledWilsonDirac_composes_fermionSignWilsonDiracGamma5_det_positivity",
+          "FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FQCD.abelian_strong_coupling_area_law": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.finite_group_2d_character_decimation_area_law": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.center_protected_3d_strong_coupling_area_law": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.cubic_invariant_screening_perimeter_receipt": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.s4_cubic_invariants_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.a5_cubic_invariants_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.d4_multi_plaquette_collar_contraction_bound": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.binary_icosahedral_2i_invariants_and_protection": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.valentiner_sigma1080_invariants_exact": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.petcher_weingarten_bhanot_rebbi_freezing_defect_bounds": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.su2_binary_polyhedral_ade_tower_defects_and_invariants": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.su3_subgroup_tower_defects_and_freezing_scales": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.strong_coupling_to_freezing_regime_separation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.klein_sigma168_invariants_and_complete_su3_defect_chain": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.quartic_character_invariants_and_su3_continuum_matching": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.hessian_subgroups_and_quartic_adjoint_casimir_obstruction": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.su2_higher_spin_casimir_obstruction_and_hessian_defect_enclosure": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.complete_blichfeldt_ffk_su3_crystal_hierarchy_and_halving_laws": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.baryon_vs_gluon_screening_casimir_ratios_and_mednykh_2d_towers": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.higher_genus_mednykh_abelianization_asymptotics_and_genus3_bounds": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.finite_coupling_galois_conjugate_suppression_and_heat_kernel_damping": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.temporal_gauge_perron_frobenius_gap_and_2d_pachner_mednykh_invariance": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.wilson_dirac_gamma5_hermiticity_and_two_flavor_det_positivity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.wilson_dirac_chemical_potential_asymmetry_and_nielsen_ninomiya_doublers": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.ginsparg_wilson_overlap_relation_and_luscher_index_across_doubler_shells": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.theta_vacuum_cp_symmetry_and_luscher_sector_partition_sum": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.finite_lattice_wilson_dirac_operator_gamma5_hermiticity_identity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.finite_lattice_assembled_wilson_dirac_gamma5_hermiticity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.wilsonDirac2x2Det_unit_r": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.overlap_modified_chirality_matrix_square": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.overlap_modified_chirality_involution": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.assembledWilsonDirac_composes_fermionSignWilsonDiracGamma5_det_positivity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        },
+        "output": "evidence/lean_receipts/campaign_tfq-1052_lean_replay.log",
+        "output_sha256": "8680671082d360e27ad94ade350daac8e496934d4076f976eecc59c339323153"
+      }
+    ]
+  },
+  "toolchain": "Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+  "generated_at": "2026-11-08T22:00:24.641624+00:00",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "source_pins": {
+    "lean4/FQCD/StrongCouplingAreaLaw.lean": "9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b",
+    "lean4/FermionSignWilsonDiracGamma5.lean": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e",
+    "lean4/lakefile.lean": "5bb0e4b1ea5eae29714a2db05447ca6c3911293b919b0136cc6adef0d9f95c74",
+    "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+    "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "lakefile_sha256": "5bb0e4b1ea5eae29714a2db05447ca6c3911293b919b0136cc6adef0d9f95c74",
+  "command": "python -I -X utf8 scripts/replay_fqcd_lean.py"
+}

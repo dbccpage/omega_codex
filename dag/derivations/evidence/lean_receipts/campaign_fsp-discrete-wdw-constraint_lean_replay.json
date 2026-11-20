@@ -1,0 +1,152 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-26T02:39:44.114971+00:00",
+  "source_base": "4fea09ae176aae31115e38bb2b21819237055811",
+  "result": "Narrowed; original status retained. On integer triples, the declared constraint H(x,y,z)=(0,2y,-z) is symmetric for the usual dot product and has kernel exactly the vectors with y=z=0. The map P(x,y,z)=(x,0,0) is idempotent, maps into that kernel, fixes exactly the kernel, and has residual orthogonal to every kernel vector. H has a nonzero kernel but is indefinite and is not idempotent. Thus this finite-dimensional constraint and its kernel projector are distinct operators.",
+  "proof_boundary": "This is a declared finite-dimensional integer model; its set of integer triples is infinite. It constructs no discrete Wheeler-DeWitt operator, triangulation dynamics, diffeomorphism action, physical state space or continuum limit. Its counterexample concerns an inference from symmetry and a nonzero kernel to positivity or idempotence, not a specified gravitational model.",
+  "lean_replay": {
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five-2/fsp-discrete-wdw-constraint/lake",
+    "results": [
+      {
+        "module": "ConstraintKernelProjector",
+        "dag_node": "FSP-DISCRETE-WDW-CONSTRAINT",
+        "source": "lean4/ConstraintKernelProjector.lean",
+        "sha256": "daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f",
+        "sha256_after_build": "daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f",
+        "source_unchanged_during_build": true,
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "built_successfully": true,
+        "anchors": [
+          "ConstraintKernelProjector.constraint_symmetric",
+          "ConstraintKernelProjector.kernel_characterization",
+          "ConstraintKernelProjector.projected_vector_satisfies_constraint",
+          "ConstraintKernelProjector.projector_fixes_exactly_kernel",
+          "ConstraintKernelProjector.projection_residual_orthogonal_to_kernel",
+          "ConstraintKernelProjector.Vec",
+          "ConstraintKernelProjector.zero",
+          "ConstraintKernelProjector.constraint",
+          "ConstraintKernelProjector.project",
+          "ConstraintKernelProjector.dot",
+          "ConstraintKernelProjector.subtract",
+          "ConstraintKernelProjector.projector_idempotent",
+          "ConstraintKernelProjector.nontrivial_kernel",
+          "ConstraintKernelProjector.constraint_is_indefinite",
+          "ConstraintKernelProjector.constraint_is_not_projector"
+        ],
+        "axioms": {
+          "ConstraintKernelProjector.constraint_symmetric": [
+            "Quot.sound",
+            "propext"
+          ],
+          "ConstraintKernelProjector.kernel_characterization": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ConstraintKernelProjector.projected_vector_satisfies_constraint": [
+            "propext"
+          ],
+          "ConstraintKernelProjector.projector_fixes_exactly_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ConstraintKernelProjector.projection_residual_orthogonal_to_kernel": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ],
+          "ConstraintKernelProjector.Vec": [],
+          "ConstraintKernelProjector.zero": [],
+          "ConstraintKernelProjector.constraint": [],
+          "ConstraintKernelProjector.project": [],
+          "ConstraintKernelProjector.dot": [],
+          "ConstraintKernelProjector.subtract": [],
+          "ConstraintKernelProjector.projector_idempotent": [],
+          "ConstraintKernelProjector.nontrivial_kernel": [],
+          "ConstraintKernelProjector.constraint_is_indefinite": [],
+          "ConstraintKernelProjector.constraint_is_not_projector": []
+        },
+        "output": "'ConstraintKernelProjector.Vec' does not depend on any axioms\n'ConstraintKernelProjector.zero' does not depend on any axioms\n'ConstraintKernelProjector.constraint' does not depend on any axioms\n'ConstraintKernelProjector.project' does not depend on any axioms\n'ConstraintKernelProjector.dot' does not depend on any axioms\n'ConstraintKernelProjector.subtract' does not depend on any axioms\n'ConstraintKernelProjector.constraint_symmetric' depends on axioms: [propext, Quot.sound]\n'ConstraintKernelProjector.kernel_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConstraintKernelProjector.projector_idempotent' does not depend on any axioms\n'ConstraintKernelProjector.projected_vector_satisfies_constraint' depends on axioms: [propext]\n'ConstraintKernelProjector.projector_fixes_exactly_kernel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ConstraintKernelProjector.projection_residual_orthogonal_to_kernel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ConstraintKernelProjector.nontrivial_kernel' does not depend on any axioms\n'ConstraintKernelProjector.constraint_is_indefinite' does not depend on any axioms\n'ConstraintKernelProjector.constraint_is_not_projector' does not depend on any axioms\n"
+      }
+    ]
+  },
+  "lake_build": {
+    "command": [
+      "lake",
+      "--no-cache",
+      "build",
+      "ConstraintKernelProjector"
+    ],
+    "exit_code": 0,
+    "seconds": 2.442,
+    "output": "⚠ [764/765] Built ConstraintKernelProjector (1.4s)\nwarning: ConstraintKernelProjector.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file\ninfo: ConstraintKernelProjector.lean:67:0: 'ConstraintKernelProjector.constraint_symmetric' depends on axioms: [propext, Quot.sound]\ninfo: ConstraintKernelProjector.lean:68:0: 'ConstraintKernelProjector.kernel_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: ConstraintKernelProjector.lean:69:0: 'ConstraintKernelProjector.projector_idempotent' does not depend on any axioms\ninfo: ConstraintKernelProjector.lean:70:0: 'ConstraintKernelProjector.projected_vector_satisfies_constraint' depends on axioms: [propext]\ninfo: ConstraintKernelProjector.lean:71:0: 'ConstraintKernelProjector.projector_fixes_exactly_kernel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: ConstraintKernelProjector.lean:72:0: 'ConstraintKernelProjector.projection_residual_orthogonal_to_kernel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\ninfo: ConstraintKernelProjector.lean:73:0: 'ConstraintKernelProjector.nontrivial_kernel' does not depend on any axioms\ninfo: ConstraintKernelProjector.lean:74:0: 'ConstraintKernelProjector.constraint_is_indefinite' does not depend on any axioms\ninfo: ConstraintKernelProjector.lean:75:0: 'ConstraintKernelProjector.constraint_is_not_projector' does not depend on any axioms\nBuild completed successfully (765 jobs).\n"
+  },
+  "independent_check": {
+    "command": [
+      "/workspace/.cloud-setup/venv/bin/python",
+      "-I",
+      "-X",
+      "utf8",
+      "checks/independent/fsp-discrete-wdw-constraint.py"
+    ],
+    "exit_code": 0,
+    "seconds": 0.281,
+    "output": "vectors=125 rank=2 kernel_dimension=1 quadratic_values=(2,-1) nonprojector=True failures=0\n"
+  },
+  "lake_configuration": {
+    "command": [
+      "lake",
+      "translate-config",
+      "toml",
+      "/workspace/next-five-2/fsp-discrete-wdw-constraint/registered-lakefile.toml"
+    ],
+    "exit_code": 0,
+    "seconds": 4.705,
+    "output": ""
+  },
+  "build_scope": "Exact-source minimal package. The full repository Lean workspace was not built.",
+  "axiom_audit": {
+    "command": [
+      "lake",
+      "env",
+      "lean",
+      "Audit.lean"
+    ],
+    "cwd": "/workspace/next-five-2/fsp-discrete-wdw-constraint/lake",
+    "input_path": "Audit.lean",
+    "input_contents": "import ConstraintKernelProjector\n#print axioms ConstraintKernelProjector.Vec\n#print axioms ConstraintKernelProjector.zero\n#print axioms ConstraintKernelProjector.constraint\n#print axioms ConstraintKernelProjector.project\n#print axioms ConstraintKernelProjector.dot\n#print axioms ConstraintKernelProjector.subtract\n#print axioms ConstraintKernelProjector.constraint_symmetric\n#print axioms ConstraintKernelProjector.kernel_characterization\n#print axioms ConstraintKernelProjector.projector_idempotent\n#print axioms ConstraintKernelProjector.projected_vector_satisfies_constraint\n#print axioms ConstraintKernelProjector.projector_fixes_exactly_kernel\n#print axioms ConstraintKernelProjector.projection_residual_orthogonal_to_kernel\n#print axioms ConstraintKernelProjector.nontrivial_kernel\n#print axioms ConstraintKernelProjector.constraint_is_indefinite\n#print axioms ConstraintKernelProjector.constraint_is_not_projector\n",
+    "input_sha256": "50da78b2372ec4d8c658d40385628bf8b8bf0f0a5e9fd2071b69ca0a23d621ac",
+    "module_source_sha256": "4a01928ee24ba7b0f5432ede8b95a1c974f09ba942a596f849a6df520946b0d6",
+    "exit_code": 0,
+    "output": "'ConstraintKernelProjector.Vec' does not depend on any axioms\n'ConstraintKernelProjector.zero' does not depend on any axioms\n'ConstraintKernelProjector.constraint' does not depend on any axioms\n'ConstraintKernelProjector.project' does not depend on any axioms\n'ConstraintKernelProjector.dot' does not depend on any axioms\n'ConstraintKernelProjector.subtract' does not depend on any axioms\n'ConstraintKernelProjector.constraint_symmetric' depends on axioms: [propext, Quot.sound]\n'ConstraintKernelProjector.kernel_characterization' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ConstraintKernelProjector.projector_idempotent' does not depend on any axioms\n'ConstraintKernelProjector.projected_vector_satisfies_constraint' depends on axioms: [propext]\n'ConstraintKernelProjector.projector_fixes_exactly_kernel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ConstraintKernelProjector.projection_residual_orthogonal_to_kernel' depends on axioms: [propext,\n Classical.choice,\n Quot.sound]\n'ConstraintKernelProjector.nontrivial_kernel' does not depend on any axioms\n'ConstraintKernelProjector.constraint_is_indefinite' does not depend on any axioms\n'ConstraintKernelProjector.constraint_is_not_projector' does not depend on any axioms\n",
+    "scratch_package": {
+      "lakefile": "import Lake\nopen Lake DSL\nrequire mathlib from \"/workspace/review-round2/mathlib-replay/.lake/packages/mathlib\"\npackage CampaignReplay\nlean_lib ConstraintKernelProjector where\n  roots := #[`ConstraintKernelProjector]\n",
+      "lean_toolchain": "leanprover/lean4:v4.35.0\n",
+      "source_copy": {
+        "from": "lean4/ConstraintKernelProjector.lean",
+        "to": "ConstraintKernelProjector.lean",
+        "sha256": "4a01928ee24ba7b0f5432ede8b95a1c974f09ba942a596f849a6df520946b0d6"
+      }
+    }
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}

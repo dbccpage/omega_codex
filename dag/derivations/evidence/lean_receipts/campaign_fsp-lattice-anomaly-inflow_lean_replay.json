@@ -1,0 +1,209 @@
+{
+  "schema_version": "campaign_lean_replay.v1",
+  "authority_effect": "None",
+  "checked_at": "2026-10-23T02:27:17.697997+00:00",
+  "source_base": "3924d378ff1de685948bf2b419dc63a5a9560881",
+  "source_commit": "1f89c54283ae0c6b5ee7acd0dc3aebe01a1ec11c",
+  "proof_boundary": "General transport, determinant, Schur and rational cochain identities; concrete width-two CS values; algebraic cyclotomic obstruction. Explicit Wilson matrix determinants and width-three CS value are SymPy evidence. Full chiral inflow remains OPEN.",
+  "lean_replay": {
+    "lean_version": "Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc)",
+    "lake_version": "Lake 5.0.0-src+eb6cafb",
+    "mathlib_source_sha": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+    "lakefile_sha256": "9a32bc61472a63df817c46789272298f7459b051d1bea0a2fc174fd1cb898025",
+    "command": "lake build FermionSignLatticeAnomalyInflow",
+    "cwd": "lean4",
+    "library": "FermionSignLatticeAnomalyInflow (non-default lean_lib)",
+    "allowed_axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "results": [
+      {
+        "module": "FermionSignLatticeAnomalyInflow",
+        "dag_node": "FSP-LATTICE-ANOMALY-INFLOW",
+        "source": "lean4/FermionSignLatticeAnomalyInflow.lean",
+        "source_commit": "1f89c54283ae0c6b5ee7acd0dc3aebe01a1ec11c",
+        "sha256": "cc2e2d8e2b63de8c4fe5f349ba20e6a3bf75a48be27f1f81957668c4f48da1a1",
+        "hash_basis": "git show <source_commit>:<source>, committed LF blob bytes; identical to compiled file",
+        "exit_code": 0,
+        "admission_scan_passed": true,
+        "axiom_audit_passed": true,
+        "anchors": [
+          "FermionSignLatticeAnomalyInflow.transport_mul",
+          "FermionSignLatticeAnomalyInflow.transport_sub",
+          "FermionSignLatticeAnomalyInflow.transport_one",
+          "FermionSignLatticeAnomalyInflow.transport_inverse",
+          "FermionSignLatticeAnomalyInflow.transport_eq_conjugate",
+          "FermionSignLatticeAnomalyInflow.det_transport",
+          "FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
+          "FermionSignLatticeAnomalyInflow.schur_covariant",
+          "FermionSignLatticeAnomalyInflow.hopping_covariant",
+          "FermionSignLatticeAnomalyInflow.curvature_gauge",
+          "FermionSignLatticeAnomalyInflow.bianchi",
+          "FermionSignLatticeAnomalyInflow.cs_cell_variation",
+          "FermionSignLatticeAnomalyInflow.cs_chain_variation",
+          "FermionSignLatticeAnomalyInflow.finite_variation_nonzero",
+          "FermionSignLatticeAnomalyInflow.slab_three_cs",
+          "FermionSignLatticeAnomalyInflow.slab_four_cs",
+          "FermionSignLatticeAnomalyInflow.phase_obstruction",
+          "FermionSignLatticeAnomalyInflow.phase_times_det_ne"
+        ],
+        "anchors_reported": true,
+        "axioms": {
+          "FermionSignLatticeAnomalyInflow.transport_mul": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.transport_sub": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.transport_one": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.transport_inverse": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.transport_eq_conjugate": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.det_transport": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.schur_covariant": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.hopping_covariant": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.curvature_gauge": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.bianchi": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.cs_cell_variation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.cs_chain_variation": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.finite_variation_nonzero": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.slab_three_cs": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.slab_four_cs": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.phase_obstruction": [
+            "propext",
+            "Quot.sound"
+          ],
+          "FermionSignLatticeAnomalyInflow.phase_times_det_ne": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        "output": "warning: mathlib: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\mathlib\nwarning: plausible: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\plausible\nwarning: LeanSearchClient: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\LeanSearchClient\nwarning: importGraph: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\importGraph\nwarning: proofwidgets: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\proofwidgets\nwarning: aesop: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\aesop\nwarning: Qq: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Qq\nwarning: batteries: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\batteries\nwarning: Cli: repository has local changes:\n  C:\\Users\\a343o\\.codex\\worktrees\\8ae8\\theory_of_finite_quantum_mechanics\\lean4\\.lake/packages\\Cli\nℹ [3137/3138] Built FermionSignLatticeAnomalyInflow (72s)\ninfo: FermionSignLatticeAnomalyInflow.lean:203:0: 'FermionSignLatticeAnomalyInflow.transport_mul' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:204:0: 'FermionSignLatticeAnomalyInflow.transport_sub' depends on axioms: [propext, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:205:0: 'FermionSignLatticeAnomalyInflow.transport_one' depends on axioms: [propext, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:206:0: 'FermionSignLatticeAnomalyInflow.transport_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:207:0: 'FermionSignLatticeAnomalyInflow.transport_eq_conjugate' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:208:0: 'FermionSignLatticeAnomalyInflow.det_transport' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:209:0: 'FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:210:0: 'FermionSignLatticeAnomalyInflow.schur_covariant' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:211:0: 'FermionSignLatticeAnomalyInflow.hopping_covariant' depends on axioms: [propext, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:212:0: 'FermionSignLatticeAnomalyInflow.curvature_gauge' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:213:0: 'FermionSignLatticeAnomalyInflow.bianchi' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:214:0: 'FermionSignLatticeAnomalyInflow.cs_cell_variation' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:215:0: 'FermionSignLatticeAnomalyInflow.cs_chain_variation' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:216:0: 'FermionSignLatticeAnomalyInflow.finite_variation_nonzero' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:217:0: 'FermionSignLatticeAnomalyInflow.slab_three_cs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:218:0: 'FermionSignLatticeAnomalyInflow.slab_four_cs' depends on axioms: [propext, Classical.choice, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:219:0: 'FermionSignLatticeAnomalyInflow.phase_obstruction' depends on axioms: [propext, Quot.sound]\ninfo: FermionSignLatticeAnomalyInflow.lean:220:0: 'FermionSignLatticeAnomalyInflow.phase_times_det_ne' depends on axioms: [propext, Quot.sound]\nBuild completed successfully (3138 jobs).\n"
+      }
+    ]
+  },
+  "axiom_audit": {
+    "passed": true,
+    "expected_declarations": [
+      "FermionSignLatticeAnomalyInflow.transport_mul",
+      "FermionSignLatticeAnomalyInflow.transport_sub",
+      "FermionSignLatticeAnomalyInflow.transport_one",
+      "FermionSignLatticeAnomalyInflow.transport_inverse",
+      "FermionSignLatticeAnomalyInflow.transport_eq_conjugate",
+      "FermionSignLatticeAnomalyInflow.det_transport",
+      "FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
+      "FermionSignLatticeAnomalyInflow.schur_covariant",
+      "FermionSignLatticeAnomalyInflow.hopping_covariant",
+      "FermionSignLatticeAnomalyInflow.curvature_gauge",
+      "FermionSignLatticeAnomalyInflow.bianchi",
+      "FermionSignLatticeAnomalyInflow.cs_cell_variation",
+      "FermionSignLatticeAnomalyInflow.cs_chain_variation",
+      "FermionSignLatticeAnomalyInflow.finite_variation_nonzero",
+      "FermionSignLatticeAnomalyInflow.slab_three_cs",
+      "FermionSignLatticeAnomalyInflow.slab_four_cs",
+      "FermionSignLatticeAnomalyInflow.phase_obstruction",
+      "FermionSignLatticeAnomalyInflow.phase_times_det_ne"
+    ],
+    "reported_declarations": [
+      "FermionSignLatticeAnomalyInflow.transport_mul",
+      "FermionSignLatticeAnomalyInflow.transport_sub",
+      "FermionSignLatticeAnomalyInflow.transport_one",
+      "FermionSignLatticeAnomalyInflow.transport_inverse",
+      "FermionSignLatticeAnomalyInflow.transport_eq_conjugate",
+      "FermionSignLatticeAnomalyInflow.det_transport",
+      "FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
+      "FermionSignLatticeAnomalyInflow.schur_covariant",
+      "FermionSignLatticeAnomalyInflow.hopping_covariant",
+      "FermionSignLatticeAnomalyInflow.curvature_gauge",
+      "FermionSignLatticeAnomalyInflow.bianchi",
+      "FermionSignLatticeAnomalyInflow.cs_cell_variation",
+      "FermionSignLatticeAnomalyInflow.cs_chain_variation",
+      "FermionSignLatticeAnomalyInflow.finite_variation_nonzero",
+      "FermionSignLatticeAnomalyInflow.slab_three_cs",
+      "FermionSignLatticeAnomalyInflow.slab_four_cs",
+      "FermionSignLatticeAnomalyInflow.phase_obstruction",
+      "FermionSignLatticeAnomalyInflow.phase_times_det_ne"
+    ],
+    "unexpected_axioms": []
+  },
+  "compilation_scope": {
+    "compiled": [
+      "lean4/FermionSignLatticeAnomalyInflow.lean",
+      "lean4/lakefile.lean"
+    ],
+    "not_rebuilt": [
+      "default FiniteQuantum library",
+      "historical ChiralAnomalyInflow module",
+      "Mathlib and other cached dependencies"
+    ],
+    "cache": "C:/lq/l4/.lake/packages via junction; no dependency build jobs reported; existing package local-change warnings retained in output",
+    "initial_attempts": "Elaboration errors in transport association, coercion, and concrete sum normalization were repaired before this successful replay."
+  },
+  "refreshed_after_rename": {
+    "date": "2026-10-27",
+    "entries_refreshed": 1,
+    "note": "Lean modules renamed on 2026-10-27 (old to new names in lean4/RENAMES.json). The refreshed entries were rebuilt with lake and re-audited with Lean.collectAxioms in a scratch file; sha256, exit code, admission scan and axioms are from that run. Other fields keep their original values.",
+    "lean_version": "Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)",
+    "lake_version": "Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)",
+    "lakefile_sha256": "a386806c2b4adfac3369fb3cd78644bb2659f63c9d51e7b2028b0b5d17863b94"
+  }
+}
