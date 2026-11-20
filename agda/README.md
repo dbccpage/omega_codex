@@ -8,9 +8,7 @@ bundled presentation to itself. Transport of `false` along the carrier
 projection of that path produces `true`. Transport along reflexivity
 produces `false`. The module proves that the two paths are distinct.
 
-The [full comparison](../dag/derivations/08_finite_to_continuum/cubical_agda_track.md)
-still calls for both carrier and readout to vary, the complete observer record,
-the groupoid laws, and the path-to-`PresIso` equivalence.
+[ObserverIdentity.agda](ObserverIdentity.agda) checks the full comparison for presentations with set-valued carrier and readout. Both types may vary. It proves path equivalence to structure-preserving isomorphisms, the groupoid laws, and distinct paths for the XOR automorphisms. The [derivation](../dag/derivations/08_finite_to_continuum/cubical_agda_track.md) records the formal terms and the remaining R7 question.
 
 ## Check
 
@@ -23,6 +21,7 @@ file and check the module from the repository root.
 
 ```text
 agda --no-default-libraries -l cubical-0.9 -i agda agda/XorPresentation.agda
+agda --no-default-libraries -l cubical-0.9 -i agda agda/ObserverIdentity.agda
 ```
 
 The module checked on native Windows with Agda `2.8.0.1-001a4ed` and the

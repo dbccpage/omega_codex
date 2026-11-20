@@ -4,7 +4,7 @@ Module: `lean4/WitnessedDifference/LeibnizianGraph.lean`, DAG node DER-332.
 Receipt: `dag/derivations/integration/lean_receipts/wdp_leibnizian_graph_verification.json` (34 theorems; 22 use no axiom, 5 use
 `propext` only, 7 use `propext` and `Quot.sound`; none uses `Classical.choice`).
 Finite check: `code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs`, label FINITE_COMPUTATION.
-Owed: OWE-111 (source text), OWE-112 (bound n − 1, faster decision), OWE-113 (graphs that
+Original obligations (discharged in [DER-16041](../marked_graph_obligations.md)): OWE-111 (source text), OWE-112 (bound n − 1, faster decision), OWE-113 (graphs that
 are not connected), OWE-114 (behavioural quotient), OWE-115 (large n).
 Registration: `research/leibnizian_graph/leibnizian_register.py`.
 
@@ -17,35 +17,25 @@ to be compared afterwards.
 Nothing here is about a physical system, a continuum equation or an experiment. The module
 states no action and no variation.
 
-## Source, and what is Supplied
+## Source comparison
 
 J. Barbour and L. Smolin, "Extremal variety as the foundation of a cosmological quantum
 theory", arXiv:hep-th/9203041, version 1 (17 March 1992; the only version listed),
 Section 4, and Section 5.1 footnote 7 for the word "Leibnizian".
 
-The paper could not be downloaded by this slice. A reader that had the full text returned a
-paraphrase and three short quoted fragments. All definitions below are therefore Supplied
-and not checked against the text word for word. This is an open item of the slice.
+The original DER-332 used a paraphrase. The comparison below uses the printed pages 13–14 of §4 in Barbour and Smolin v1. Their graph is a connected simple graph. The extension to disconnected graphs is proved separately. [Primary source](https://arxiv.org/pdf/hep-th/9203041)
 
-| Symbol | Paraphrase used | Fragment returned as a quote |
+| Definition | Source text or formula | Meaning in DER-332 |
 | --- | --- | --- |
-| m-step neighbourhood of i | the vertices within m steps of i, with i marked | "the subgraph N_i^m of G that consists of only the vertices within m steps of i" |
-| marked isomorphism | one-to-one, onto, keeps lines, sends mark to mark | none |
-| K_ij, relative indifference | least m at which the m-step neighbourhoods of i and j are not isomorphic | "relative indifference of i and j" |
-| R_i, absolute indifference | largest K_ij over j other than i, defined only when every such K_ij exists | "absolute indifference, R_i, to be the maximum value of K_ij" |
-| V' (eq. 5) | sum over i of 1 / R_i | none |
+| Radius-m neighborhood | §4, “the connections between them” | Retain every edge of the graph between the vertices within m steps of the mark. |
+| Marked isomorphism | §4, “marked point to the marked point” | The adjacency-preserving bijection sends one root to the other. |
+| Relative indifference | §4, “smallest m” | First radius whose two marked graphs differ. |
+| Absolute indifference | §4, “maximum value” | For vertex i, maximize Kᵢⱼ over j distinct from i. The code requires each Kᵢⱼ to exist. |
+| Second variety | §4, equation (5), V′ = ∑ᵢ 1/Rᵢ | Add the reciprocal absolute indifferences. |
 
-Readings chosen here, each a declared assumption:
+Section 5.1, footnote 7 uses “Leibnizian configurations” in the ring example. Applying the term to graphs is the reconstruction's convention. The source leaves infinite indifference to a separate convention. DER-332 represents an undistinguished pair by absence of a finite K.
 
-1. The neighbourhood is the induced table on the vertices within m steps: every line of
-   the graph between two such vertices belongs to it. The other reading, keeping only the
-   lines that lie on a path of at most m steps from i, is not treated.
-2. "Leibnizian" is the paper's word for its ring model. Using it for graphs (every two
-   distinct vertices are told apart at some m) is this slice's extension.
-3. When no m tells i and j apart, K_ij has no value. The paper's alternative for the ring
-   model, a large constant, is not used.
-4. The other variety of the paper (eqs. 1 to 4, a sum of distances between rows of powers
-   of the adjacency table) is not treated.
+A separate finite control retains an edge only if a walk from the root can traverse it within the radius budget. In the triangle with tail 2–3–4, roots 0 and 3 distinguish at radius one under the source reading and at two under the control. Both tables were evaluated by Lean in `two_edge_readings`. The adjacency-power variety and the new graph theorems are documented in [DER-16041](../marked_graph_obligations.md).
 
 ## Statements
 

@@ -7872,6 +7872,48 @@
         "WitnessedDifference.LocatedCellPrices"
       ],
       "receipt": "dag/derivations/08_spine/lean_receipts/der_16120.json"
+    },
+    {
+      "module": "WitnessedDifference.StakeMenuTransport",
+      "namespace": "WitnessedDifference.StakeMenuTransport.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.GenesisIsoTransport",
+        "WitnessedDifference.RungDemandAndClassCount",
+        "WitnessedDifference.WdpBatch12"
+      ],
+      "receipt": "dag/derivations/06_wdp/lean_receipts/stake_menu_transport_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.TraceAndGluing",
+      "namespace": "WitnessedDifference.TraceAndGluing.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.BridgeObligationReductions",
+        "WitnessedDifference.ComponentHolonomy",
+        "WitnessedDifference.RungDemandAndClassCount"
+      ],
+      "receipt": "dag/derivations/06_wdp/lean_receipts/trace_and_gluing_verification.json"
+    },
+    {
+      "module": "WitnessedDifference.MarkedGraphBounds",
+      "namespace": "WitnessedDifference.MarkedGraphBounds.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "WitnessedDifference.LeibnizianGraph",
+        "WitnessedDifference.BehavioralQuotient",
+        "WitnessedDifference.RungIso"
+      ],
+      "receipt": "dag/derivations/06_wdp/lean_receipts/marked_graph_bounds_verification.json"
     }
   ]
 }

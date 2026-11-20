@@ -1,9 +1,14 @@
-# Cubical Agda track (planned, not started)
+# Cubical identity for observer presentations
 
-Status: a plan only. Nothing is installed, built or checked for this track. Agda, GHC and
-Cabal take several gigabytes and the install has not been agreed.
+At OWE-350 the host comparison is complete for set-valued carriers and readouts, including finite presentations. [ObserverIdentity.agda](../../../agda/ObserverIdentity.agda) was checked with Agda 2.8.0.1-001a4ed and Cubical v0.9 at `b150186d2544e7efeddd31e5d14a8b9ecbb100f7`. Its verified source SHA-256 is `72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d`.
 
-## Why
+The record carries a binary difference map, a proposition-valued zero predicate, and reflexivity, symmetry and transitivity of the induced zero relation. The two set conditions make preservation laws propositional and explicit inverses equivalent to equivalence data. `presentationIdentity` identifies paths of the entire record with pairs of equivalences that preserve difference and zero. `explicitIdentity` gives the corresponding formulation with explicit isomorphisms. Varying carrier and readout uses univalence. Extensionality and proof irrelevance for proposition-valued fields give the preservation and groupoid laws. The identity and carrier-negating XOR isomorphisms yield different paths, witnessed by their images of false.
+
+Run the [two Agda checks](../../../agda/README.md#check) against the pinned library. OWE-350 still asks whether the internal R7 syntax and checker supply this identity. The checked theorem lives in the Cubical host.
+
+## Original comparison target
+
+### Why
 
 Rung 6 of the Codex spine asks for a univalence statement for finite presentations.
 `lean4/WitnessedDifference/PresentationIdentity.lean` (DER-701) states it in truncated form:
@@ -17,7 +22,7 @@ That is a limit of the host, not a finding about the Codex. The untruncated form
 OWE-350. Cubical Agda is a host where univalence is a theorem, so the statement can be made
 there without changing what the Codex says.
 
-## What the track would carry
+### Planned comparisons (now checked in Agda)
 
 1. `DiffObs`, `Bij` and `PresIso` restated in Cubical Agda, with the same fields as the Lean
    module, so the two can be compared line by line.
@@ -33,7 +38,7 @@ Whether the Codex's own notion of identification (rung 7, its own syntax and che
 the untruncated form without borrowing a univalent host. This is open and is not assumed by
 the track.
 
-## Constraints when it starts
+## Original verification constraints
 
 - Native Windows only; no Docker and no WSL.
 - Build only the track's own files.

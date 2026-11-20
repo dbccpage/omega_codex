@@ -1,0 +1,155 @@
+{
+  "verified": true,
+  "source": "lean4/WitnessedDifference/MarkedGraphBounds.lean",
+  "source_sha256": "33d8d5772194c18d0c235aca2d2a7a32aef687814e1ff5adb26dd9d2d812390b",
+  "direct_imports": {
+    "lean4/WitnessedDifference/LeibnizianGraph.lean": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/BehavioralQuotient.lean": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+    "lean4/WitnessedDifference/LeibnizianGraph.lean": "5d015a8eb62a022b4c09a2a421c9ba74c4c503319e44fe34eacfe08c1ca22ae8",
+    "lean4/WitnessedDifference/RungIso.lean": "254139fd33426055214bea049b742730af79a719b203b8a00137425cb72534e7",
+    "lean4/WitnessedDifference/WdpBatch10.lean": "afaa656792b069530930e7291fb5f14c0542a48f6c713a6d45b77326c0808659",
+    "lean4/WitnessedDifference/WdpBatch11.lean": "3cef30055b7f54f63336d389ceab4fa429a6504aa7cd5e4fb15883581745be7f",
+    "lean4/WitnessedDifference/WdpBatch9.lean": "0cf9253ebb4396803f9b8ec0227a9d1b1f90eb6ac2603fd47ad4ed7060d1e02e"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 38,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mem_ball": [
+      "propext",
+      "Quot.sound"
+    ],
+    "self_within": [],
+    "stable": [],
+    "ball_growth": [
+      "propext",
+      "Quot.sound"
+    ],
+    "within_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isK_le_cover": [],
+    "isK_le_pred": [
+      "propext",
+      "Quot.sound"
+    ],
+    "assignment_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inverse_unique": [
+      "propext"
+    ],
+    "markedDecision_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "reach_step": [],
+    "reach_trans": [],
+    "reach_symm": [],
+    "side": [
+      "propext",
+      "Quot.sound"
+    ],
+    "component_patch": [
+      "propext",
+      "Quot.sound"
+    ],
+    "component_iso_extends": [
+      "propext",
+      "Quot.sound"
+    ],
+    "asymmetric_iff_told_apart": [
+      "propext",
+      "Quot.sound"
+    ],
+    "aut_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "discrete_reach_readout_implies_told_apart": [
+      "propext",
+      "Quot.sound"
+    ],
+    "isK_le_component": [
+      "propext",
+      "Quot.sound"
+    ],
+    "harm_lower": [
+      "propext",
+      "Quot.sound"
+    ],
+    "variety_envelope": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_edge_readings": [
+      "propext",
+      "Quot.sound"
+    ],
+    "path_first_variety": [
+      "propext"
+    ],
+    "vectors_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_graphs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "best_score": [
+      "propext"
+    ],
+    "maximum_of_inhabited_order": [
+      "propext",
+      "Quot.sound"
+    ],
+    "enlarge_connected": [
+      "propext"
+    ],
+    "enlarge_neighbours": [
+      "propext"
+    ],
+    "fixes_new": [
+      "propext"
+    ],
+    "enlarge_asymmetric": [
+      "propext"
+    ],
+    "count_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "signature_iso": [
+      "propext",
+      "Quot.sound"
+    ],
+    "six_distinguished": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graph_every_large_order": [
+      "propext",
+      "Quot.sound"
+    ],
+    "maximum_every_large_order": [
+      "propext",
+      "Quot.sound"
+    ],
+    "six_maximum": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
