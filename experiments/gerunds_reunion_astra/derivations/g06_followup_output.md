@@ -1,0 +1,27 @@
+**Target.** Jeremy starts with naming as an occurring act of distinguishing, including *how* the distinction is present. G02 proposes one experiential starting term: a figure stands out while another aspect remains given as its foil. G06 asks something further: when the centre looks paler than its foil, must its **paleness itself** be part of what stands out?
+
+**One rule — route P.** The **CHOSEN** task is to pick out the centre \(m\) of an unchanged card against one registered flank and then the other. In a look \(u\), let \(F_u(b)\) mean that the centre stands out with \(b\), not the other flank, still given as its operative foil. Let \(x\prec_u y\) mean that \(x\) looks darker than \(y\) in that look. Entry requires \(F_u(b)\) and a strict apparent order of this pair; it requires no judgement of tonal prominence.
+
+Define the predicted sign \(\widehat a(u,b)\) as \(+\) if \(b\prec_u m\), and \(-\) if \(m\prec_u b\). Separately, let \(M_u(b,+)\) mean that the contrast of the pale fill against \(b\) is itself striking: it is one feature by which the centre comes forward, possibly alongside its contour. This answers *what about the centre is conspicuous*, not *which patch looks lighter*. \(M_u(b,-)\) has the corresponding use for darkness. These experiential meanings are **CHOSEN — ASSUMED | PHENOMENAL STARTING TERM**; their application is not established by a cue or selection.
+
+G06’s proposed rule is **\(M_u(b,\widehat a(u,b))\) for every entered look**. **CONJECTURE | BRIDGE CLAIM:** this is a phenomenological constraint, not the sign definition or an empirical law from displayed shades to experience. A U alternative, prior in order of specification rather than time, could identify a flank whose replacement changes a chosen response. Identifying that sensitivity with a still-given foil remains owed; D would owe a phenomenal identification from nonexperiential terms.
+
+**Worked card: terms and judgements.** Stipulate \(\ell\prec_u m\prec_u r\) in each look, with centre selected both times. Switching the operative foil from \(\ell\) to \(r\) reverses the *prediction* (**PROVED | STRUCTURAL RESULT**, conditional on those terms). This is not a G02 crossing: slot identity does not align the two exercised dyads.
+
+| Term in the left-foil look | Pale contrast is striking | Only the outline is striking | No warranted manner judgement |
+|---|---|---|---|
+| Entry: \(F_u(\ell),\,\ell\prec_u m\) | Granted | Granted | Granted for calculation |
+| Sign: **FORCED_FROM**(foil, apparent order, sign convention) | \(+\) | \(+\) | \(+\) conditional on entry |
+| Identification with actual prominence: **OWED** | Fits here | Countercase | Open; not absence of experience |
+
+The outline-only case retains both entry premises. Excluding it because it lacks tonal prominence would be circular. The bridge is **NOT_DERIVABLE_UNDER_STATED_TERMS**, not empirically refuted. The receipt’s `null` in the open row is not a third polarity; if the entry itself lacks warrant, even a local sign judgement is unavailable.
+
+**Two-look control.** G03’s unchanged two-mark card invites a shift. Its question is whether *the other mark remained given as foil in each look*, distinguishably from choosing the answer words. **CHECKED | STRUCTURAL RESULT** (supplied finite receipt): 4 of 25 pairs were licensed; the four pairs yielding “left, right” included both a crossing and no licensed comparison. Adding each look’s truthful foil-given bit decodes that distinction. The slot alignment is a bijection fixed independently of the figures; chaining comparisons requires the identical intermediate exercise and warrant. Both cards probe the gap between manner and report, but at different steps: G03 tests co-givenness versus choice; G06 grants co-givenness and tests prominence versus rank.
+
+**Comparing.** The original looks \(u,v\) may leave retained notes; a later report quotes them. The present comparing exercise \(c\) has in \(\Gamma_c\) the delivered assertions, purported source references, codebook and alignment—not the original looks. In G06, a flank bit with the stipulated orders settles the predicted sign. Adding a separately articulated manner field lets \(c\) assess *reported* agreement. Given links to actual looks, accurate articulation and unchanged delivery, that assessment can settle the specified source comparison without reproducing either act. If asking about paleness makes it newly salient, that answer concerns a new exercise.
+
+Report recovery reuses `dbccpage/omega_codex` at `40baab7b09c37182eba90b447afddadae48c2daa`, `lean4/Reasoning/ReportDescent.lean`, `descends_iff_fibre_constant` (supplied audit only). Full source, `AGENTS.md` and contribution instructions: unavailable, **NOT_INSPECTED**. Bridge **NOT_IMPLEMENTED** here; no build, rerun or delegation. Spend, elapsed time and configuration: unavailable.
+
+**Decision / executive handoff — HOLD the tonal bridge.** Its only independent content would be a constraint on *which feature is conspicuous in the original look*. That constraint is **NOT_PROVED**. If “by paleness” only restates the shade ranking, retain the ordinal description alone.
+
+**One question for Jeremy:** With the darker mark still given as foil rather than inferred from your answer word, what, if anything, in that same look distinguishes the pale surface bringing the centre forward from only its outline bringing it forward while the surface looks lighter?

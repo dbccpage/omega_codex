@@ -1,0 +1,10 @@
+# Astra derivations and verification records
+
+The eleven packet triplets retain their request, response, and public output. The [run manifest](run_manifest.json) records their IDs, order, and digests. The paper's [packet audit](../paper.md#2-source-lineage-and-astra-packet-audit) gives the claims and review boundaries.
+
+Packet outputs are available for [G01](g01_output.md), [G02](g02_output.md), [G03](g03_output.md), [G04](g04_output.md), [G05](g05_output.md), [G06](g06_output.md), [G07](g07_output.md), [G03 addendum](g03_addendum_output.md), [G06 follow-up](g06_followup_output.md), [G07 pinned Neon](g07_pinned_neon_output.md), and [G09 Bell integration](g09_bell_marginal_integration_output.md).
+
+- [N2–N4 bundle](n2_n4_evidence_bundle.md) records pre-PR exports and their newline-hash caveats.
+- [Finite receipt](finite_verification_receipt.json), [G04–G07/Neon receipt](g04_g07_and_neon_receipt.json), and [independent verification receipt](independent_verification_receipt.json) are historical check outputs. The [paper's verification record](../paper.md#10-verification-record-checker-defects-and-repository-pins) identifies the tests their defects disqualify.
+- The [T01/T03/T06 Lean receipt](t01_t03_t06_lean_gate_receipt.json) binds the six historical source hashes and records the T03 failure.
+- The [relocation replay receipt](t01_t03_t06_relocation_receipt.json) records the same six source variants at the consolidated paths against commit `3133ab2abc94473f341c7bdaed04e60379fb6135`.
