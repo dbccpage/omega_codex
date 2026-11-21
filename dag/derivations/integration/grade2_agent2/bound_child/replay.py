@@ -119,7 +119,12 @@ def run(corrected):
     check(corrected.replay_child_for(parent, second, receipt), False, "same caller, wrong packet receipt")
     batch = terminal(corrected, parent, (), (foreign, second, packet, second, foreign), True, False)
     check(batch.evaluations, (second_receipt, receipt), "mixed family order and duplicate packets")
-    check(label(terminal(corrected, parent, (), (foreign,), True, True)), "NO_ADMISSIBLE_RESPONSE",
+    complete_foreign = (parent, (), (foreign,), True, True)
+    check(label(terminal(b, *complete_foreign)), "ConservativeExtensionProposal",
+          "historical foreign child under complete exhaustion")
+    check(label(terminal(corrected, parent, (), (foreign, foreign), True, True)),
+          "INCOMPLETE_SEARCH_EVIDENCE", "duplicate foreign packets cannot certify exhaustion")
+    check(label(terminal(corrected, *complete_foreign)), "NO_ADMISSIBLE_RESPONSE",
           "foreign-only declared family exhausted")
     check(label(terminal(corrected, parent, (), (foreign,), True, True, ids=())),
           "INCOMPLETE_SEARCH_EVIDENCE", "foreign packet still counts toward exhaustion")
