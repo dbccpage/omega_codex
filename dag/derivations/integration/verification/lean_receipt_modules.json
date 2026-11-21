@@ -8746,6 +8746,19 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/integration/parallel_50_after_3391/BooleanDiagonal.json"
+    },
+    {
+      "module": "DitaTorus",
+      "namespace": "DitaTorus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DitaTorus.Cover",
+        "DitaTorus.Seeds"
+      ],
+      "receipt": "dag/derivations/integration/dita_torus_replay/DitaTorus.json"
     }
   ]
 }

@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3918 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 776 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3123 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3919 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 777 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3123 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 776 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 459 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2328 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 777 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 460 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2327 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3918,
-    "perfected_count": 776,
+    "total_nodes": 3919,
+    "perfected_count": 777,
     "conditionally_perfected_count": 19,
     "non_perfected_count": 3123,
     "bucket_counts": {
-      "DERIVED": 1217,
+      "DERIVED": 1218,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 1118,
+      "lean_verified": 1119,
       "lean_partial": 5,
       "lean_missing": 2795,
-      "checks_present": 1023,
+      "checks_present": 1024,
       "checks_missing": 2895,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 459,
-      "prose_documented": 3918,
+      "rust_mechanized": 460,
+      "prose_documented": 3919,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 1008
+      "nodes_with_ungated_checks": 1009
     },
-    "lean_formalized_total_theorems": 20548,
-    "lean_formalized_total_modules": 782,
-    "unique_rust_checks": 658,
-    "nodes_with_rust_checks_count": 1023,
+    "lean_formalized_total_theorems": 20554,
+    "lean_formalized_total_modules": 783,
+    "unique_rust_checks": 659,
+    "nodes_with_rust_checks_count": 1024,
     "rust_verified": true,
-    "rust_files_present": 4370,
-    "rust_mechanized_nodes_count": 459
+    "rust_files_present": 4372,
+    "rust_mechanized_nodes_count": 460
   },
   "perfected_nodes": [
     "DER-52",
@@ -828,7 +828,8 @@
     "DER-16382",
     "DER-16391",
     "DER-16392",
-    "DER-16393"
+    "DER-16393",
+    "DER-16572"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -109285,14 +109286,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Full gauge-fixed torus covers for six seed triples (1,035,821 certified, 858,895 pruned; delta=1/1000 \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3528). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16572."
       ],
       "facets": {
         "lean_4": {
@@ -109326,9 +109325,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
+            "dag/derivations/integration/dita_torus_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -303145,6 +303145,86 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/integration/parallel_50_after_3391/results.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-16572",
+      "code": "DITA-SIX-TORUS",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Common unbiased vectors excluded for six Di\u0163\u0103 triples and their closed neighborhoods",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "DitaTorus",
+          "source_file": "lean4/DitaTorus.lean",
+          "receipt_file": "dag/derivations/integration/dita_torus_replay/DitaTorus.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "gauge_cover_gap",
+            "six_seed_neighborhood_gap",
+            "six_seed_no_common_vector",
+            "six_seed_centers",
+            "rejects_missing_circle_boundary",
+            "checks_leaf_column"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/mub/test_dita_torus_replay.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/mub/test_dita_torus_replay.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/tfqm_import/mub/dita_torus_replay.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/dita_torus_replay/README.md",
+            "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"

@@ -38,6 +38,7 @@ defaultTargets = [
   "AutoPHiddenChordCensus",
   "AutoPFiniteCore",
   "AtpuC5Circuit",
+  "DitaTorus",
   # Legacy integration wave 3 (19L57G1@217130a, H3V7N5QF@e38945d); core only, no Mathlib.
   "InterpreterVerdict",
   # LGGR/PFP/CW integration wave B (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
@@ -68,6 +69,10 @@ defaultTargets = [
   "ClassicalActionWave",
   "RaveraDfmTree"
 ]
+
+[[lean_lib]]
+name = "DitaTorus"
+srcDir = "lean4"
 
 [[lean_lib]]
 name = "PrimitiveDifference"
