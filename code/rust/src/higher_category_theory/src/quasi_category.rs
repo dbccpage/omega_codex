@@ -104,6 +104,13 @@ impl QuasiCategory {
         }
         let x = f.vertices[0];
         let z = g.vertices[1];
+        let composite = Simplex::new(vec![x, z]);
+
+        // All three boundary 1-simplices ([x, y], [y, z], [x, z]) must be present in X_1
+        // so face-closure holds for any witnessing 2-simplex [x, y, z].
+        if !self.sset.contains(f) || !self.sset.contains(g) || !self.sset.contains(&composite) {
+            return CompositionType::Obstructed;
+        }
 
         // Find 2-simplices [x, y, z]
         let fillers: Vec<&Simplex> = self
@@ -376,6 +383,48 @@ mod tests {
         let g = Simplex::new(vec![1, 2]);
         let comp = qc.classify_composition(&f, &g);
         assert!(matches!(comp, CompositionType::Strict));
+    }
+
+    #[test]
+    fn test_classify_composition_unclosed_nerve_missing_composite_is_obstructed() {
+        // Negative control: 2-simplex [0, 1, 2] present without its d_1 face [0, 2].
+        let mut sset = SimplicialSet::new("UnclosedComposite");
+        sset.add_simplex(Simplex::new(vec![0]));
+        sset.add_simplex(Simplex::new(vec![1]));
+        sset.add_simplex(Simplex::new(vec![2]));
+        sset.add_simplex(Simplex::new(vec![0, 1]));
+        sset.add_simplex(Simplex::new(vec![1, 2]));
+        sset.add_simplex(Simplex::new(vec![0, 1, 2]));
+
+        let qc = QuasiCategory::new(sset);
+        let f = Simplex::new(vec![0, 1]);
+        let g = Simplex::new(vec![1, 2]);
+        assert_eq!(qc.classify_composition(&f, &g), CompositionType::Obstructed);
+
+        // Also via nerve_quasi_category without composite morphism (0, 2):
+        let unclosed_nerve = nerve_quasi_category("MissingComposite", &[0, 1, 2], &[(0, 1), (1, 2)]);
+        assert!(!unclosed_nerve.is_inner_kan_verified());
+        assert_eq!(
+            unclosed_nerve.classify_composition(&f, &g),
+            CompositionType::Obstructed
+        );
+    }
+
+    #[test]
+    fn test_classify_composition_closed_nerve_with_composite_is_strict() {
+        let mut sset = SimplicialSet::new("ClosedComposite");
+        sset.add_simplex(Simplex::new(vec![0]));
+        sset.add_simplex(Simplex::new(vec![1]));
+        sset.add_simplex(Simplex::new(vec![2]));
+        sset.add_simplex(Simplex::new(vec![0, 1]));
+        sset.add_simplex(Simplex::new(vec![1, 2]));
+        sset.add_simplex(Simplex::new(vec![0, 2]));
+        sset.add_simplex(Simplex::new(vec![0, 1, 2]));
+
+        let qc = QuasiCategory::new(sset);
+        let f = Simplex::new(vec![0, 1]);
+        let g = Simplex::new(vec![1, 2]);
+        assert_eq!(qc.classify_composition(&f, &g), CompositionType::Strict);
     }
 
     #[test]

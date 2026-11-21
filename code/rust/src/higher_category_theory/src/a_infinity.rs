@@ -262,7 +262,8 @@ where
 {
     f: F,
     g: G,
-    _phantom: PhantomData<(R, A, B, C)>,
+    intermediate: B,
+    _phantom: PhantomData<(R, A, C)>,
 }
 
 impl<R, A, B, C, F, G> ComposedAInfinityMorphism<R, A, B, C, F, G>
@@ -274,12 +275,99 @@ where
     F: AInfinityMorphism<R, A, B>,
     G: AInfinityMorphism<R, B, C>,
 {
-    pub fn new(f: F, g: G) -> Self {
+    /// Construct a composite morphism `g ∘ f: A -> C` with an explicit intermediate algebra `B`.
+    pub fn with_intermediate(f: F, g: G, intermediate: B) -> Self {
         Self {
             f,
             g,
+            intermediate,
             _phantom: PhantomData,
         }
+    }
+
+    /// Construct a composite morphism `g ∘ f: A -> C` using `B::default()` as the intermediate algebra.
+    pub fn new(f: F, g: G) -> Self
+    where
+        B: Default,
+    {
+        Self::with_intermediate(f, g, B::default())
+    }
+}
+
+fn apply_morphism_component<R, A, B, M>(
+    morphism: &M,
+    source: &A,
+    target: &B,
+    arity: usize,
+    elements: &[A::Element],
+) -> B::Element
+where
+    R: Ring,
+    A: AInfinityAlgebra<R>,
+    B: AInfinityAlgebra<R>,
+    M: AInfinityMorphism<R, A, B>,
+{
+    match arity {
+        1 => morphism.f1(source, target, &elements[0]),
+        2 => morphism.f2(source, target, &elements[0], &elements[1]),
+        _ => morphism.f_n(source, target, arity, elements),
+    }
+}
+
+fn apply_algebra_operation<R: Ring, A: AInfinityAlgebra<R>>(
+    algebra: &A,
+    arity: usize,
+    elements: &[A::Element],
+) -> A::Element {
+    match arity {
+        1 => algebra.m1(&elements[0]),
+        2 => algebra.m2(&elements[0], &elements[1]),
+        3 => algebra.m3(&elements[0], &elements[1], &elements[2]),
+        _ => algebra.m_n(arity, elements),
+    }
+}
+
+fn composition_sign_parity<R: Ring, A: AInfinityAlgebra<R>>(
+    source: &A,
+    elements: &[A::Element],
+    partition: &[usize],
+) -> i32 {
+    let r = partition.len();
+    let mut block_deg_sums = Vec::with_capacity(r);
+    let mut offset = 0usize;
+    for &len in partition {
+        let s_u: i32 = elements[offset..offset + len]
+            .iter()
+            .map(|e| source.degree(e))
+            .sum();
+        block_deg_sums.push(s_u);
+        offset += len;
+    }
+
+    let mut exponent = 0i32;
+    for u in 0..r {
+        let i_u = partition[u] as i32;
+        exponent += (r - 1 - u) as i32 * (1 - i_u);
+        for v in (u + 1)..r {
+            let i_v = partition[v] as i32;
+            exponent += (1 - i_v) * block_deg_sums[u];
+        }
+    }
+    exponent.rem_euclid(2)
+}
+
+fn for_each_composition<F>(remaining: usize, current: &mut Vec<usize>, visit: &mut F)
+where
+    F: FnMut(&[usize]),
+{
+    if remaining == 0 {
+        visit(current);
+        return;
+    }
+    for part in 1..=remaining {
+        current.push(part);
+        for_each_composition(remaining - part, current, visit);
+        current.pop();
     }
 }
 
@@ -287,32 +375,69 @@ impl<R, A, B, C, F, G> AInfinityMorphism<R, A, C> for ComposedAInfinityMorphism<
 where
     R: Ring,
     A: AInfinityAlgebra<R>,
-    B: AInfinityAlgebra<R> + Default,
+    B: AInfinityAlgebra<R>,
     C: AInfinityAlgebra<R>,
     F: AInfinityMorphism<R, A, B>,
     G: AInfinityMorphism<R, B, C>,
 {
     fn f1(&self, source: &A, target: &C, a: &A::Element) -> C::Element {
-        // For composition, we need the intermediate algebra B
-        // This is a simplified version: g_1(f_1(a))
-        // Full formula involves higher f_n and g_m terms
-        // We use Default for B since we don't have access to it
-        let b_alg = B::default();
-        let b_elem = self.f.f1(source, &b_alg, a);
-        self.g.f1(&b_alg, target, &b_elem)
+        let b_elem = self.f.f1(source, &self.intermediate, a);
+        self.g.f1(&self.intermediate, target, &b_elem)
     }
 
     fn f2(&self, source: &A, target: &C, a: &A::Element, b: &A::Element) -> C::Element {
-        // Simplified: g_1(f_2(a,b)) + g_2(f_1(a), f_1(b))
-        let b_alg = B::default();
-        let f2_ab = self.f.f2(source, &b_alg, a, b);
-        let f1_a = self.f.f1(source, &b_alg, a);
-        let f1_b = self.f.f1(source, &b_alg, b);
+        let f2_ab = self.f.f2(source, &self.intermediate, a, b);
+        let f1_a = self.f.f1(source, &self.intermediate, a);
+        let f1_b = self.f.f1(source, &self.intermediate, b);
 
-        let term1 = self.g.f1(&b_alg, target, &f2_ab);
-        let term2 = self.g.f2(&b_alg, target, &f1_a, &f1_b);
+        let term1 = self.g.f1(&self.intermediate, target, &f2_ab);
+        let term2 = self.g.f2(&self.intermediate, target, &f1_a, &f1_b);
 
         target.add(&term1, &term2)
+    }
+
+    fn f_n(&self, source: &A, target: &C, n: usize, elements: &[A::Element]) -> C::Element {
+        if n == 0 || elements.len() != n {
+            return target.zero();
+        }
+        if n == 1 {
+            return self.f1(source, target, &elements[0]);
+        }
+        if n == 2 {
+            return self.f2(source, target, &elements[0], &elements[1]);
+        }
+
+        let mut acc = target.zero();
+        let mut partition = Vec::with_capacity(n);
+        for_each_composition(n, &mut partition, &mut |parts| {
+            let mut y_args = Vec::with_capacity(parts.len());
+            let mut offset = 0usize;
+            for &i_u in parts {
+                let slice = &elements[offset..offset + i_u];
+                y_args.push(apply_morphism_component(
+                    &self.f,
+                    source,
+                    &self.intermediate,
+                    i_u,
+                    slice,
+                ));
+                offset += i_u;
+            }
+            let raw_term = apply_morphism_component(
+                &self.g,
+                &self.intermediate,
+                target,
+                parts.len(),
+                &y_args,
+            );
+            let signed_term = if composition_sign_parity(source, elements, parts) == 1 {
+                target.neg(&raw_term)
+            } else {
+                raw_term
+            };
+            acc = target.add(&acc, &signed_term);
+        });
+        acc
     }
 }
 
@@ -1100,6 +1225,66 @@ impl<R: Ring, A: AInfinityAlgebra<R>> AInfinityRelationChecker<R, A> {
 
         algebra.is_zero(&sum)
     }
+
+    /// Check the n-th A-infinity morphism relation for `morphism: source -> target`
+    /// on `elements = [a_1, ..., a_n]` (returns `false` if `elements` is empty).
+    pub fn check_morphism_relations<B: AInfinityAlgebra<R>, M: AInfinityMorphism<R, A, B>>(
+        source: &A,
+        target: &B,
+        morphism: &M,
+        elements: &[A::Element],
+    ) -> bool {
+        let n = elements.len();
+        if n == 0 {
+            return false;
+        }
+
+        let mut lhs = target.zero();
+        let mut partition = Vec::with_capacity(n);
+        for_each_composition(n, &mut partition, &mut |parts| {
+            let mut b_args = Vec::with_capacity(parts.len());
+            let mut offset = 0usize;
+            for &i_u in parts {
+                let slice = &elements[offset..offset + i_u];
+                b_args.push(apply_morphism_component(morphism, source, target, i_u, slice));
+                offset += i_u;
+            }
+            let raw_term = apply_algebra_operation(target, parts.len(), &b_args);
+            let signed_term = if composition_sign_parity(source, elements, parts) == 1 {
+                target.neg(&raw_term)
+            } else {
+                raw_term
+            };
+            lhs = target.add(&lhs, &signed_term);
+        });
+
+        let mut rhs = target.zero();
+        for s in 1..=n {
+            for r in 0..=(n - s) {
+                let t = n - r - s;
+                let prefix_deg: i32 = elements[..r].iter().map(|e| source.degree(e)).sum();
+                let exp = (r as i32)
+                    + (s as i32) * (t as i32)
+                    + (2 - (s as i32)) * prefix_deg;
+                let inner = apply_algebra_operation(source, s, &elements[r..(r + s)]);
+                let mut f_args = Vec::with_capacity(r + 1 + t);
+                f_args.extend_from_slice(&elements[..r]);
+                f_args.push(inner);
+                f_args.extend_from_slice(&elements[(r + s)..]);
+                let raw_term =
+                    apply_morphism_component(morphism, source, target, r + 1 + t, &f_args);
+                let signed_term = if exp.rem_euclid(2) == 1 {
+                    target.neg(&raw_term)
+                } else {
+                    raw_term
+                };
+                rhs = target.add(&rhs, &signed_term);
+            }
+        }
+
+        let diff = target.add(&lhs, &target.neg(&rhs));
+        target.is_zero(&diff)
+    }
 }
 
 // ============================================================================
@@ -1656,6 +1841,355 @@ mod tests {
 
         // id o id = id
         assert_eq!(result, x);
+    }
+
+    #[derive(Clone)]
+    struct NonDefaultPolyAlg(TruncatedPolynomialAlgebra<i64>);
+
+    impl AInfinityAlgebra<i64> for NonDefaultPolyAlg {
+        type Element = TruncatedPolynomial<i64>;
+
+        fn m1(&self, a: &Self::Element) -> Self::Element {
+            self.0.m1(a)
+        }
+        fn m2(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            self.0.m2(a, b)
+        }
+        fn m3(&self, a: &Self::Element, b: &Self::Element, c: &Self::Element) -> Self::Element {
+            self.0.m3(a, b, c)
+        }
+        fn m_n(&self, n: usize, elements: &[Self::Element]) -> Self::Element {
+            self.0.m_n(n, elements)
+        }
+        fn zero(&self) -> Self::Element {
+            self.0.zero()
+        }
+        fn degree(&self, a: &Self::Element) -> i32 {
+            self.0.degree(a)
+        }
+        fn add(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            self.0.add(a, b)
+        }
+        fn neg(&self, a: &Self::Element) -> Self::Element {
+            self.0.neg(a)
+        }
+        fn scale(&self, r: &i64, a: &Self::Element) -> Self::Element {
+            self.0.scale(r, a)
+        }
+        fn is_zero(&self, a: &Self::Element) -> bool {
+            self.0.is_zero(a)
+        }
+    }
+
+    #[derive(Clone)]
+    struct TargetProductMorphism;
+
+    impl<A: AInfinityAlgebra<i64, Element = TruncatedPolynomial<i64>>, B: AInfinityAlgebra<i64, Element = TruncatedPolynomial<i64>>>
+        AInfinityMorphism<i64, A, B> for TargetProductMorphism
+    {
+        fn f1(
+            &self,
+            _source: &A,
+            target: &B,
+            a: &TruncatedPolynomial<i64>,
+        ) -> TruncatedPolynomial<i64> {
+            // Uses target.m2 with target's truncation/degree parameters (fails if B::default() used).
+            target.add(a, &target.zero())
+        }
+
+        fn f2(
+            &self,
+            _source: &A,
+            target: &B,
+            a: &TruncatedPolynomial<i64>,
+            b: &TruncatedPolynomial<i64>,
+        ) -> TruncatedPolynomial<i64> {
+            target.m2(a, b)
+        }
+    }
+
+    #[test]
+    fn test_composed_morphism_preserves_parameterized_and_non_default_intermediate() {
+        let a_alg: TruncatedPolynomialAlgebra<i64> = TruncatedPolynomialAlgebra::new(4, 2);
+        let b_alg = NonDefaultPolyAlg(TruncatedPolynomialAlgebra::new(4, 2));
+        let c_alg: TruncatedPolynomialAlgebra<i64> = TruncatedPolynomialAlgebra::new(4, 2);
+        let x = TruncatedPolynomial::monomial(1, 1, 4, 2);
+        let x2 = TruncatedPolynomial::monomial(1, 2, 4, 2);
+
+        let composed = ComposedAInfinityMorphism::with_intermediate(
+            TargetProductMorphism,
+            TargetProductMorphism,
+            b_alg,
+        );
+        let f1_x = AInfinityMorphism::f1(&composed, &a_alg, &c_alg, &x);
+        let f2_xx = AInfinityMorphism::f2(&composed, &a_alg, &c_alg, &x, &x);
+
+        assert_eq!(f1_x, x);
+        // (g o f)_2(x, x) = g_1(f_2(x, x)) + g_2(f_1(x), f_1(x)) = x^2 + x^2 = 2 x^2
+        assert_eq!(f2_xx, c_alg.add(&x2, &x2));
+    }
+
+    #[derive(Clone)]
+    struct CubicMorphism;
+
+    impl AInfinityMorphism<i64, CubicObstructionAlg, CubicObstructionAlg> for CubicMorphism {
+        fn f1(&self, _source: &CubicObstructionAlg, _target: &CubicObstructionAlg, a: &i64) -> i64 {
+            2 * a
+        }
+
+        fn f2(
+            &self,
+            _source: &CubicObstructionAlg,
+            _target: &CubicObstructionAlg,
+            a: &i64,
+            b: &i64,
+        ) -> i64 {
+            a * b
+        }
+
+        fn f_n(
+            &self,
+            _source: &CubicObstructionAlg,
+            _target: &CubicObstructionAlg,
+            n: usize,
+            elements: &[i64],
+        ) -> i64 {
+            if n == 3 && elements.len() == 3 {
+                elements[0] * elements[1] * elements[2]
+            } else {
+                0
+            }
+        }
+    }
+
+    #[test]
+    fn test_composed_morphism_fn_arity_3_and_4_non_zero() {
+        let alg = CubicObstructionAlg;
+        let composed = ComposedAInfinityMorphism::with_intermediate(
+            CubicMorphism,
+            CubicMorphism,
+            alg.clone(),
+        );
+
+        assert_eq!(AInfinityMorphism::f1(&composed, &alg, &alg, &3), 12);
+        assert_eq!(AInfinityMorphism::f2(&composed, &alg, &alg, &2, &3), 36);
+        // (g o f)_3(1,1,1) = g_1(f_3(1,1,1)) - g_2(f_2(1,1), f_1(1))
+        //                  + g_2(f_1(1), f_2(1,1)) + g_3(f_1(1), f_1(1), f_1(1))
+        //                  = 2 - 2 + 2 + 8 = 10
+        assert_eq!(
+            AInfinityMorphism::f_n(&composed, &alg, &alg, 3, &[1, 1, 1]),
+            10
+        );
+        // (g o f)_4(1,1,1,1):
+        //   (2,2): -g2(f2,f2) = -1; (3,1): +g2(f3,f1) = +2; (1,3): +g2(f1,f3) = +2;
+        //   (2,1,1): +g3(f2,f1,f1) = +4; (1,2,1): -g3(f1,f2,f1) = -4; (1,1,2): +g3(f1,f1,f2) = +4
+        //   => -1 + 2 + 2 + 4 - 4 + 4 = 7.
+        assert_eq!(
+            AInfinityMorphism::f_n(&composed, &alg, &alg, 4, &[1, 1, 1, 1]),
+            7
+        );
+    }
+
+    #[derive(Clone)]
+    struct ExteriorTwistedMorphism {
+        twist_idx: usize,
+    }
+
+    impl AInfinityMorphism<i64, ExteriorAlgebra<i64>, ExteriorAlgebra<i64>>
+        for ExteriorTwistedMorphism
+    {
+        fn f1(
+            &self,
+            _source: &ExteriorAlgebra<i64>,
+            _target: &ExteriorAlgebra<i64>,
+            a: &ExteriorElement<i64>,
+        ) -> ExteriorElement<i64> {
+            a.clone()
+        }
+
+        fn f2(
+            &self,
+            _source: &ExteriorAlgebra<i64>,
+            _target: &ExteriorAlgebra<i64>,
+            a: &ExteriorElement<i64>,
+            b: &ExteriorElement<i64>,
+        ) -> ExteriorElement<i64> {
+            let u = ExteriorElement::basis(self.twist_idx, 1);
+            u.wedge(a).wedge(b)
+        }
+    }
+
+    #[derive(Clone)]
+    struct DiffStepDga;
+
+    #[derive(Debug, Clone, PartialEq)]
+    struct DiffStepElem {
+        c0: i64, // deg 0
+        c1: i64, // deg 1, d(e0) = e1
+        c2: i64, // deg 2
+    }
+
+    impl AInfinityAlgebra<i64> for DiffStepDga {
+        type Element = DiffStepElem;
+
+        fn m1(&self, a: &Self::Element) -> Self::Element {
+            DiffStepElem {
+                c0: 0,
+                c1: a.c0,
+                c2: 0,
+            }
+        }
+        fn m2(&self, _a: &Self::Element, _b: &Self::Element) -> Self::Element {
+            self.zero()
+        }
+        fn m3(
+            &self,
+            _a: &Self::Element,
+            _b: &Self::Element,
+            _c: &Self::Element,
+        ) -> Self::Element {
+            self.zero()
+        }
+        fn m_n(&self, _n: usize, _elements: &[Self::Element]) -> Self::Element {
+            self.zero()
+        }
+        fn zero(&self) -> Self::Element {
+            DiffStepElem {
+                c0: 0,
+                c1: 0,
+                c2: 0,
+            }
+        }
+        fn degree(&self, a: &Self::Element) -> i32 {
+            if a.c2 != 0 {
+                2
+            } else if a.c1 != 0 {
+                1
+            } else {
+                0
+            }
+        }
+        fn add(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            DiffStepElem {
+                c0: a.c0 + b.c0,
+                c1: a.c1 + b.c1,
+                c2: a.c2 + b.c2,
+            }
+        }
+        fn neg(&self, a: &Self::Element) -> Self::Element {
+            DiffStepElem {
+                c0: -a.c0,
+                c1: -a.c1,
+                c2: -a.c2,
+            }
+        }
+        fn scale(&self, r: &i64, a: &Self::Element) -> Self::Element {
+            DiffStepElem {
+                c0: r * a.c0,
+                c1: r * a.c1,
+                c2: r * a.c2,
+            }
+        }
+        fn is_zero(&self, a: &Self::Element) -> bool {
+            a.c0 == 0 && a.c1 == 0 && a.c2 == 0
+        }
+    }
+
+    #[derive(Clone)]
+    struct DiffStepCubicMorphism {
+        scale_f3: i64,
+        wrong_sign: bool,
+    }
+
+    impl AInfinityMorphism<i64, DiffStepDga, DiffStepDga> for DiffStepCubicMorphism {
+        fn f1(
+            &self,
+            _source: &DiffStepDga,
+            _target: &DiffStepDga,
+            a: &DiffStepElem,
+        ) -> DiffStepElem {
+            a.clone()
+        }
+
+        fn f2(
+            &self,
+            _source: &DiffStepDga,
+            target: &DiffStepDga,
+            _a: &DiffStepElem,
+            _b: &DiffStepElem,
+        ) -> DiffStepElem {
+            target.zero()
+        }
+
+        fn f_n(
+            &self,
+            _source: &DiffStepDga,
+            target: &DiffStepDga,
+            n: usize,
+            elements: &[DiffStepElem],
+        ) -> DiffStepElem {
+            if n == 3 && elements.len() == 3 {
+                // f_3(e1, e0, e0) = k*e2, f_3(e0, e1, e0) = -k*e2 (or +k*e2 when wrong_sign=true)
+                let (a, b, c) = (&elements[0], &elements[1], &elements[2]);
+                let sign = if self.wrong_sign { 1 } else { -1 };
+                let val = self.scale_f3 * (a.c1 * b.c0 * c.c0 + sign * a.c0 * b.c1 * c.c0);
+                DiffStepElem {
+                    c0: 0,
+                    c1: 0,
+                    c2: val,
+                }
+            } else {
+                target.zero()
+            }
+        }
+    }
+
+    #[test]
+    fn test_morphism_relations_n1_n2_n3_and_negative_control() {
+        let alg: ExteriorAlgebra<i64> = ExteriorAlgebra::new(5);
+        let e0 = ExteriorElement::basis(0, 1); // deg 1 (odd)
+        let e1 = ExteriorElement::basis(1, 1); // deg 1 (odd)
+        let e01 = e0.wedge(&e1); // deg 2 (even)
+        let one = ExteriorElement::scalar(1); // deg 0 (even)
+
+        let f = ExteriorTwistedMorphism { twist_idx: 2 };
+        let g = ExteriorTwistedMorphism { twist_idx: 3 };
+        let composed = ComposedAInfinityMorphism::with_intermediate(f.clone(), g.clone(), alg.clone());
+
+        assert!(AInfinityRelationChecker::check_morphism_relations(&alg, &alg, &f, &[e0.clone()]));
+        assert!(AInfinityRelationChecker::check_morphism_relations(&alg, &alg, &f, &[e0.clone(), e1.clone()]));
+        assert!(AInfinityRelationChecker::check_morphism_relations(&alg, &alg, &composed, &[e0.clone(), e1.clone(), e01.clone()]));
+        assert!(AInfinityRelationChecker::check_morphism_relations(&alg, &alg, &composed, &[one.clone(), e0.clone(), e1.clone()]));
+
+        // Non-trivial m1 != 0 DGA n=3 morphism check + composed morphism + broken sign negative control
+        let dga = DiffStepDga;
+        let e0_d = DiffStepElem { c0: 1, c1: 0, c2: 0 };
+        let df1 = DiffStepCubicMorphism { scale_f3: 2, wrong_sign: false };
+        let df2 = DiffStepCubicMorphism { scale_f3: 3, wrong_sign: false };
+        let d_comp = ComposedAInfinityMorphism::with_intermediate(df1.clone(), df2.clone(), dga.clone());
+
+        // f_3(m_1(e0), e0, e0) + f_3(e0, m_1(e0), e0) = 2 e2 - 2 e2 = 0 (and composed gives 5 e2 - 5 e2 = 0)
+        assert!(AInfinityRelationChecker::check_morphism_relations(
+            &dga,
+            &dga,
+            &df1,
+            &[e0_d.clone(), e0_d.clone(), e0_d.clone()]
+        ));
+        assert!(AInfinityRelationChecker::check_morphism_relations(
+            &dga,
+            &dga,
+            &d_comp,
+            &[e0_d.clone(), e0_d.clone(), e0_d.clone()]
+        ));
+
+        // Negative control: wrong sign in f_3 breaks the n=3 morphism relation
+        let broken = DiffStepCubicMorphism { scale_f3: 2, wrong_sign: true };
+        assert!(!AInfinityRelationChecker::check_morphism_relations(
+            &dga,
+            &dga,
+            &broken,
+            &[e0_d.clone(), e0_d.clone(), e0_d]
+        ));
     }
 
     // -------------------------------------------------------------------------
