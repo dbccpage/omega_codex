@@ -1559,3 +1559,8 @@
 {"action": "reused", "blob": "6fab8c4620059b72a092af9ca2a79c7448582ad1", "destination": "lean4/L1MinkowskiSquareExpansion.contract.score.yaml", "mode": "100644", "source": "L1MinkowskiSquareExpansion.contract.score.yaml"}
 {"action": "reused", "blob": "4931f41280cca03b17760df37f2de27b9a7b4dc8", "destination": "lean4/L1MinkowskiSquareExpansion.lean", "mode": "100644", "source": "L1MinkowskiSquareExpansion.lean"}
 {"action": "reused", "blob": "a6176599ec19ca35d279803dba6aaaa3ed437ff4", "destination": "lean4/L1OrthogonalAdditivity.contract.score.yaml", "mode": "100644", "source": "L1OrthogonalAdditivity.contract.score.yaml"}
+{"action": "reused", "blob": "91e0688ccb3bc1985ec79628705efdcd68ec0b72", "destination": "lean4/L1OrthogonalAdditivity.lean", "mode": "100644", "source": "L1OrthogonalAdditivity.lean"}
+{"action": "reused", "blob": "e37a0f8230c617e93a3d29f11a65d647a01411f5", "destination": "lean4/L1ReplicaScale.contract.score.yaml", "mode": "100644", "source": "L1ReplicaScale.contract.score.yaml"}
+{"action": "reused", "blob": "27ac1065245c81ae90e87af78c8c0d2e0a3660d4", "destination": "lean4/L1ReplicaScale.lean", "mode": "100644", "source": "L1ReplicaScale.lean"}
+{"action": "added", "blob": "fc71c9438db547b405ac3061e0563f16ed487b26", "destination": "lean4/tfqm/L1ResidualSectorWeights.contract.score.yaml", "mode": "100644", "source": "L1ResidualSectorWeights.contract.score.yaml"}
+{"action": "added", "blob": "3a12cfff1dced3300505fb97f2528b9e0d39784a", "destination": "lean4/tfqm/L1ResidualSectorWeights.lean", "mode": "100644", "source": "L1ResidualSectorWeights.lean"}
