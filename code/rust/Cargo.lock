@@ -697,15 +697,7 @@ dependencies = [
 name = "engine_finite_probability"
 version = "0.1.0"
 dependencies = [
- "engine_kernel",
- "engine_number_theory",
- "linear_algebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "thiserror",
+ "tfqm_finite_probability",
 ]
 
 [[package]]
@@ -1589,11 +1581,16 @@ dependencies = [
 name = "lggr_derivations"
 version = "0.1.0"
 dependencies = [
+ "engine_functional",
+ "engine_number_theory",
+ "linear_algebra",
  "num-bigint",
  "num-rational",
  "num-traits",
+ "omega_codex_kernels",
  "serde_json",
  "sha2",
+ "tfqm_local_green_global_red_lggr",
 ]
 
 [[package]]
@@ -2866,6 +2863,7 @@ dependencies = [
 name = "tfqm_holonomy"
 version = "0.1.0"
 dependencies = [
+ "engine_functional",
  "engine_homology",
  "engine_kernel",
  "governance",

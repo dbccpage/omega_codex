@@ -5,7 +5,14 @@ use num_traits::{Signed, Zero};
 use serde_json::Value;
 
 pub type Vector = Vec<Q>;
-pub type Matrix = Vec<Vec<Q>>;
+pub use engine_functional::residual_splitting::RowMatrix as Matrix;
+use linear_algebra::backend::basic_matrix::BasicMatrix;
+use linear_algebra::exact_field::{elimination, matrix};
+
+pub(crate) fn exact_matrix(rows: &Matrix) -> Result<BasicMatrix<Q>, String> {
+    shape(rows)?;
+    matrix::from_rows(rows.clone()).map_err(|error| error.to_string())
+}
 
 pub fn vector_from_json(v: &Value) -> Result<Vector, String> {
     v.as_array().ok_or("expected array")?.iter().map(q_from_json).collect()
@@ -46,11 +53,7 @@ pub fn expect_shape(a: &Matrix, rows: usize, cols_: usize, name: &str) -> Result
 
 /// A x. Errors unless A is rectangular and len(x) = cols(A); nothing is truncated.
 pub fn matvec(a: &Matrix, x: &[Q]) -> Result<Vector, String> {
-    let (_, n) = shape(a)?;
-    if x.len() != n {
-        return Err(format!("matvec: {n} columns but vector of length {}", x.len()));
-    }
-    Ok(a.iter().map(|row| row.iter().zip(x).map(|(c, v)| c * v).sum()).collect())
+    exact_matrix(a)?.mul_vec(x).map_err(|error| error.to_string())
 }
 
 pub fn transpose(a: &Matrix) -> Matrix {
@@ -59,13 +62,8 @@ pub fn transpose(a: &Matrix) -> Matrix {
 
 /// A B. Errors unless cols(A) = rows(B).
 pub fn matmul(a: &Matrix, b: &Matrix) -> Result<Matrix, String> {
-    let (_, n) = shape(a)?;
-    let (m, _) = shape(b)?;
-    if n != m {
-        return Err(format!("matmul: {n} columns times {m} rows"));
-    }
-    let bt = transpose(b);
-    Ok(a.iter().map(|r| bt.iter().map(|c| r.iter().zip(c).map(|(x, y)| x * y).sum()).collect()).collect())
+    let product = exact_matrix(a)?.mul(&exact_matrix(b)?).map_err(|error| error.to_string())?;
+    matrix::to_rows(&product).map_err(|error| error.to_string())
 }
 
 pub fn identity(n: usize) -> Matrix {
@@ -74,10 +72,8 @@ pub fn identity(n: usize) -> Matrix {
 
 /// A - B. Errors unless the shapes are equal.
 pub fn sub(a: &Matrix, b: &Matrix) -> Result<Matrix, String> {
-    if shape(a)? != shape(b)? {
-        return Err("sub: shapes differ".into());
-    }
-    Ok(a.iter().zip(b).map(|(r, s)| r.iter().zip(s).map(|(x, y)| x - y).collect()).collect())
+    let difference = exact_matrix(a)?.sub(&exact_matrix(b)?).map_err(|error| error.to_string())?;
+    matrix::to_rows(&difference).map_err(|error| error.to_string())
 }
 
 pub fn is_zero(a: &Matrix) -> bool {
@@ -86,27 +82,7 @@ pub fn is_zero(a: &Matrix) -> bool {
 
 /// Rank over Q by exact elimination.
 pub fn rank(a: &Matrix) -> Result<usize, String> {
-    let (m, n) = shape(a)?;
-    let mut w = a.clone();
-    let mut r = 0;
-    for c in 0..n {
-        let Some(p) = (r..m).find(|&i| !w[i][c].is_zero()) else { continue };
-        w.swap(r, p);
-        for i in (r + 1)..m {
-            if !w[i][c].is_zero() {
-                let f = &w[i][c] / &w[r][c];
-                for k in c..n {
-                    let t = &f * &w[r][k];
-                    w[i][k] = &w[i][k] - t;
-                }
-            }
-        }
-        r += 1;
-        if r == m {
-            break;
-        }
-    }
-    Ok(r)
+    elimination::rank(&exact_matrix(a)?).map_err(|error| error.to_string())
 }
 
 /// Rational Gaussian elimination; free variables set to zero. `None` means the
@@ -114,43 +90,11 @@ pub fn rank(a: &Matrix) -> Result<usize, String> {
 ///
 /// Errors unless A is rectangular and len(b) = rows(A).
 pub fn solve_exact(a: &Matrix, b: &[Q]) -> Result<Option<Vector>, String> {
-    let (m, n) = shape(a)?;
-    if b.len() != m {
-        return Err(format!("solve_exact: {m} rows but right-hand side of length {}", b.len()));
-    }
-    let mut w: Vec<Vec<Q>> = a.iter().zip(b).map(|(r, v)| r.iter().cloned().chain([v.clone()]).collect()).collect();
-    let mut pivots = Vec::new();
-    let mut pr = 0;
-    for c in 0..n {
-        if pr == m {
-            break;
-        }
-        let Some(ch) = (pr..m).find(|&r| !w[r][c].is_zero()) else { continue };
-        w.swap(pr, ch);
-        let p = w[pr][c].clone();
-        for v in w[pr].iter_mut() {
-            *v = &*v / &p;
-        }
-        for r in 0..m {
-            if r != pr && !w[r][c].is_zero() {
-                let f = w[r][c].clone();
-                for k in 0..=n {
-                    let t = &f * &w[pr][k];
-                    w[r][k] = &w[r][k] - t;
-                }
-            }
-        }
-        pivots.push(c);
-        pr += 1;
-    }
-    if w.iter().any(|r| r[..n].iter().all(|v| v.is_zero()) && !r[n].is_zero()) {
-        return Ok(None);
-    }
-    let mut x = vec![q(0); n];
-    for (r, c) in pivots.iter().enumerate() {
-        x[*c] = w[r][n].clone();
-    }
-    Ok(Some(x))
+    let solution = elimination::solve(&exact_matrix(a)?, b).map_err(|error| error.to_string())?;
+    Ok(match solution {
+        elimination::LinearSolution::Consistent { particular, .. } => Some(particular),
+        elimination::LinearSolution::Inconsistent { .. } => None,
+    })
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]

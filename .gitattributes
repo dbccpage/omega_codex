@@ -475,7 +475,6 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /code/rust/src/number_theory/** -text
 /code/rust/src/homotopy_type_theory/** -text
 /code/rust/src/fusion_categories/** -text
-/code/rust/src/finite_probability_foundations/** -text
 /code/rust/src/functional/** -text
 /code/rust/src/lie_theory/** -text
 /code/rust/src/operad_theory/** -text
@@ -485,7 +484,7 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /code/rust/src/sheaf_theory/** -text
 /code/rust/src/genesis_tm/** -text
 /code/rust/src/chsh_norm_admission/** -text
-/code/rust/src/local_green_global_red_lggr/** -text
+/code/rust/src/lggr/evaluation/** -text
 /code/rust/src/tfqm_tensor_composition/** -text
 /code/rust/src/variety_graph/** -text
 /code/rust/src/finite_probability/** -text
@@ -539,3 +538,9 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # The firmware manifest hashes the identity file and image bytes.
 /operations/cicd/receipts/tfqm_workspace/firmware/** -text
+/operations/cicd/receipts/lggr_probability_workspace/firmware/** -text
+
+# Preserve the raw SHA-256 of the superseded workspace receipts.
+/dag/derivations/integration/ready_intake_25/verified_results.tfqm-workspace.json -text
+/dag/derivations/integration/ready_intake_50/rust_replay.tfqm-workspace.json -text
+/dag/derivations/integration/verification/rust_kernels_lggr_probability_workspace/previous_receipt.json -text

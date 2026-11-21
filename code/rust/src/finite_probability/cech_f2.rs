@@ -1,4 +1,5 @@
 //! Distinct global-incidence and zero-sum-local overlap maps, exact over F2.
+use engine_number_theory::gf2::{F2Matrix, F2Vector};
 #[derive(Debug,Clone,PartialEq,Eq)]
 pub struct Certificate {
  pub incidence:Vec<Vec<u8>>, pub overlaps:Vec<Vec<usize>>, pub local_dimension:usize,
@@ -7,39 +8,13 @@ pub struct Certificate {
  pub h1_dimension:usize, pub character_on_columns:Vec<u8>,pub obstruction_pairing:u8,
  pub global_section:Option<Vec<u8>>,
 }
-fn eliminate_row(
-    a: &mut [Vec<u8>],
-    pivot_row: usize,
-    target_row: usize,
-    col: usize,
-    columns: usize,
-) {
-    if a[target_row][col] == 1 {
-        for u in col..columns {
-            a[target_row][u] ^= a[pivot_row][u];
-        }
-    }
-}
-
 pub fn rank(rows: &[Vec<u8>], columns: usize) -> Result<usize, &'static str> {
-    if rows
-        .iter()
-        .any(|r| r.len() != columns || r.iter().any(|&x| x > 1))
-    {
+    if rows.iter().any(|row| row.len() != columns) {
         return Err("binary rectangular matrix required");
     }
-    let mut a = rows.to_vec();
-    let mut k = 0;
-    for j in 0..columns {
-        if let Some(i) = (k..a.len()).find(|&i| a[i][j] == 1) {
-            a.swap(i, k);
-            for i in k + 1..a.len() {
-                eliminate_row(&mut a, k, i, j, columns);
-            }
-            k += 1;
-        }
-    }
-    Ok(k)
+    F2Matrix::from_rows(rows)
+        .map(|matrix| matrix.rank())
+        .map_err(|_| "binary rectangular matrix required")
 }
 
 fn validate_contexts(n: usize, contexts: &[Vec<usize>]) -> Result<(), &'static str> {
@@ -156,43 +131,6 @@ fn augment_matrix(a: &[Vec<u8>], b: &[u8]) -> Vec<Vec<u8>> {
         .collect()
 }
 
-fn eliminate_full_column(a: &mut [Vec<u8>], k: usize, j: usize, n: usize) {
-    for i in 0..a.len() {
-        if i != k && a[i][j] == 1 {
-            for u in j..=n {
-                a[i][u] ^= a[k][u];
-            }
-        }
-    }
-}
-
-fn solve_global_section(
-    incidence: &[Vec<u8>],
-    targets: &[u8],
-    n: usize,
-) -> Option<Vec<u8>> {
-    let mut a = augment_matrix(incidence, targets);
-    let mut pivots = vec![];
-    let mut k = 0;
-    for j in 0..n {
-        if let Some(i) = (k..a.len()).find(|&i| a[i][j] == 1) {
-            a.swap(i, k);
-            eliminate_full_column(&mut a, k, j, n);
-            pivots.push(j);
-            k += 1;
-        }
-    }
-    if a.iter().any(|r| r[..n].iter().all(|&x| x == 0) && r[n] == 1) {
-        None
-    } else {
-        let mut g = vec![0; n];
-        for (i, &j) in pivots.iter().enumerate() {
-            g[j] = a[i][n];
-        }
-        Some(g)
-    }
-}
-
 pub fn certify(
     n: usize,
     contexts: &[Vec<usize>],
@@ -208,7 +146,8 @@ pub fn certify(
         .map(|c| (0..n).map(|r| u8::from(c.contains(&r))).collect())
         .collect();
 
-    let ri = rank(&incidence, n)?;
+    let incidence_matrix = F2Matrix::from_rows(&incidence).map_err(|_| "invalid binary incidence")?;
+    let ri = incidence_matrix.rank();
     let ria = rank(&augment_matrix(&incidence, targets), n + 1)?;
     let rd = rank(&delta0, dim)?;
     let ra = rank(&augment_matrix(&delta0, &discrepancy), dim + 1)?;
@@ -220,7 +159,10 @@ pub fn certify(
         return Err("character does not annihilate image");
     }
     let obstruction_pairing = discrepancy.iter().fold(0, |a, &b| a ^ b);
-    let global_section = solve_global_section(&incidence, targets, n);
+    let binary_targets = F2Vector::from_bits(targets).map_err(|_| "invalid binary targets")?;
+    let global_section = incidence_matrix.solve(&binary_targets)
+        .map_err(|_| "invalid global section system")?
+        .map(|space| space.particular().to_bits());
 
     Ok(Certificate {
         incidence,

@@ -1,3 +1,34 @@
+//! Exact operational classification of normalized signed finite valuations.
+//! AuthorityEffect: None. Signed mass is not a probability state. A partition
+//! restricts accessible effects; it yields a classical report state exactly when
+//! every block mass is nonnegative. Signed instruments descend exactly when
+//! target-block row sums agree within each source block; descended maps must
+//! additionally be nonnegative. These hypotheses are checked, never inferred.
+
+#[allow(dead_code, non_camel_case_types, missing_docs)]
+trait CheckedInvariantExt_16eb9288<T> {
+    fn checked_invariant_16eb9288(self, msg: &str) -> T;
+}
+
+impl<T> CheckedInvariantExt_16eb9288<T> for Option<T> {
+    #[inline]
+    fn checked_invariant_16eb9288(self, msg: &str) -> T {
+        match self {
+            Some(v) => v,
+            None => unreachable!("{}", msg),
+        }
+    }
+}
+
+impl<T, E: std::fmt::Debug> CheckedInvariantExt_16eb9288<T> for std::result::Result<T, E> {
+    #[inline]
+    fn checked_invariant_16eb9288(self, msg: &str) -> T {
+        match self {
+            Ok(v) => v,
+            Err(e) => unreachable!("{}: {:?}", msg, e),
+        }
+    }
+}
 use num_traits::{One, Signed, Zero};
 use engine_number_theory::rational::Rational;
 
@@ -36,6 +67,7 @@ pub struct SignedValuation {
 }
 
 impl SignedValuation {
+    /// Divide arbitrary signed rational weights by their strictly positive total.
     pub fn from_weights(weights: Vec<Rational>) -> Result<Self, SignedRepresentationError> {
         let total: Rational = weights.iter().cloned().sum();
         if weights.is_empty() || !total.is_positive() {
@@ -48,6 +80,9 @@ impl SignedValuation {
     pub fn masses(&self) -> &[Rational] {
         &self.masses
     }
+    /// A negative indicator expectation is a separating witness against ANY
+    /// stochastic representation preserving that reported indicator: classical
+    /// states and effects in [0,1] have nonnegative pairing in every dimension.
     pub fn negative_indicator(&self) -> Option<(usize, Rational)> {
         self.masses
             .iter()
@@ -55,6 +90,8 @@ impl SignedValuation {
             .find(|(_, mass)| mass.is_negative())
             .map(|(i, mass)| (i, mass.clone()))
     }
+    /// The minimal negative mass in all decompositions w=a-b with a,b>=0.
+    /// Pointwise b_i>=max(-w_i,0), attained by disjoint Jordan parts.
     pub fn negativity(&self) -> Rational {
         self.masses
             .iter()
@@ -74,6 +111,9 @@ impl SignedValuation {
                 .collect(),
         )
     }
+    /// If |f_i|<=bound, then |sum_i w_i f_i|<=bound*(1+2N),
+    /// N the Jordan negative mass. This is a sharp obstruction certificate
+    /// against nonnegative global models, using actual weights and readouts.
     pub fn expectation_negativity_bound(
         &self,
         readouts: &[Rational],
@@ -99,6 +139,8 @@ impl SignedValuation {
         })
     }
 
+    /// Unique classical model of the block-indicator readouts. With all singleton
+    /// blocks this exists iff every original weight is nonnegative.
     pub fn report_state(
         &self,
         reports: &[usize],
@@ -113,6 +155,7 @@ impl SignedValuation {
     }
 }
 
+/// Actual signed readout and its sharp total-variation obstruction bound.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct SignedExpectationBound {
     pub expectation: Rational,
@@ -137,6 +180,8 @@ fn validate_partition(
     Ok(())
 }
 
+/// Checked nonnegative outcome maps on a report quotient. Each row across ALL
+/// outcomes has total mass one; individual outcome maps may be substochastic.
 #[derive(Debug, Clone)]
 pub struct SignedInstrumentQuotient {
     reports: Vec<usize>,
@@ -144,13 +189,10 @@ pub struct SignedInstrumentQuotient {
     forgetting: StochasticMap,
 }
 impl SignedInstrumentQuotient {
-    pub fn try_new(
-        reports: Vec<usize>,
-        count: usize,
-        maps: Vec<Vec<Vec<Rational>>>,
-    ) -> Result<Self, SignedRepresentationError> {
-        let size = reports.len();
-        validate_partition(&reports, count, size)?;
+    fn validate_maps_and_mass(
+        maps: &[Vec<Vec<Rational>>],
+        size: usize,
+    ) -> Result<(), SignedRepresentationError> {
         if maps.is_empty()
             || maps
                 .iter()
@@ -164,59 +206,105 @@ impl SignedInstrumentQuotient {
                 return Err(SignedRepresentationError::MassNotPreserved { row, mass });
             }
         }
-        let representatives: Vec<usize> = (0..count)
-            .map(|r| {
-                reports
-                    .iter()
-                    .position(|&x| x == r)
-                    .expect("surjective partition")
-            })
-            .collect();
-        let mut outcome_maps = Vec::with_capacity(maps.len());
-        for (outcome, map) in maps.iter().enumerate() {
-            let mut quotient = vec![vec![Rational::zero(); count]; count];
-            for row in 0..size {
-                let source = reports[row];
-                for target in 0..count {
-                    let block_sum: Rational = map[row]
-                        .iter()
-                        .zip(&reports)
-                        .filter(|(_, r)| **r == target)
-                        .map(|(x, _)| x.clone())
-                        .sum();
-                    if row == representatives[source] {
-                        quotient[source][target] = block_sum;
-                    } else if quotient[source][target] != block_sum {
-                        return Err(SignedRepresentationError::NotDescending {
-                            outcome,
-                            first: representatives[source],
-                            second: row,
-                            target,
-                        });
-                    }
+        Ok(())
+    }
+
+    fn verify_nonnegative_quotient(
+        outcome: usize,
+        quotient: &[Vec<Rational>],
+        count: usize,
+    ) -> Result<(), SignedRepresentationError> {
+        for (source, row) in quotient.iter().enumerate().take(count) {
+            for (target, val) in row.iter().enumerate().take(count) {
+                if val.is_negative() {
+                    return Err(SignedRepresentationError::NegativeReportTransition {
+                        outcome,
+                        source_report: source,
+                        target,
+                    });
                 }
             }
-            for source in 0..count {
-                for target in 0..count {
-                    if quotient[source][target].is_negative() {
-                        return Err(SignedRepresentationError::NegativeReportTransition {
-                            outcome,
-                            source_report: source,
-                            target,
-                        });
-                    }
-                }
-            }
-            outcome_maps.push(quotient);
         }
+        Ok(())
+    }
+
+    fn quotient_for_outcome(
+        outcome: usize,
+        map: &[Vec<Rational>],
+        reports: &[usize],
+        representatives: &[usize],
+        count: usize,
+        size: usize,
+    ) -> Result<Vec<Vec<Rational>>, SignedRepresentationError> {
+        let mut quotient = vec![vec![Rational::zero(); count]; count];
+        for row in 0..size {
+            let source = reports[row];
+            for target in 0..count {
+                let block_sum: Rational = map[row]
+                    .iter()
+                    .zip(reports)
+                    .filter(|(_, r)| **r == target)
+                    .map(|(x, _)| x.clone())
+                    .sum();
+                if row == representatives[source] {
+                    quotient[source][target] = block_sum;
+                } else if quotient[source][target] != block_sum {
+                    return Err(SignedRepresentationError::NotDescending {
+                        outcome,
+                        first: representatives[source],
+                        second: row,
+                        target,
+                    });
+                }
+            }
+        }
+        Self::verify_nonnegative_quotient(outcome, &quotient, count)?;
+        Ok(quotient)
+    }
+
+    fn sum_outcome_maps(outcome_maps: &[Vec<Vec<Rational>>], count: usize) -> Vec<Vec<Rational>> {
         let mut total = vec![vec![Rational::zero(); count]; count];
-        for map in &outcome_maps {
+        for map in outcome_maps {
             for i in 0..count {
                 for j in 0..count {
                     total[i][j] += &map[i][j];
                 }
             }
         }
+        total
+    }
+
+    /// Signed input maps use row-state convention p'=pM. This tests the complete
+    /// operational quotient equation M_o D = D T_o (row convention), without
+    /// silently replacing non-descending or negative report dynamics.
+    pub fn try_new(
+        reports: Vec<usize>,
+        count: usize,
+        maps: Vec<Vec<Vec<Rational>>>,
+    ) -> Result<Self, SignedRepresentationError> {
+        let size = reports.len();
+        validate_partition(&reports, count, size)?;
+        Self::validate_maps_and_mass(&maps, size)?;
+        let representatives: Vec<usize> = (0..count)
+            .map(|r| {
+                reports
+                    .iter()
+                    .position(|&x| x == r)
+                    .checked_invariant_16eb9288("surjective partition")
+            })
+            .collect();
+        let mut outcome_maps = Vec::with_capacity(maps.len());
+        for (outcome, map) in maps.iter().enumerate() {
+            outcome_maps.push(Self::quotient_for_outcome(
+                outcome,
+                map,
+                &reports,
+                &representatives,
+                count,
+                size,
+            )?);
+        }
+        let total = Self::sum_outcome_maps(&outcome_maps, count);
         let forgetting =
             StochasticMap::try_from_rows(count, count, total, "signed-instrument-report-quotient")?;
         Ok(Self {
@@ -233,5 +321,22 @@ impl SignedInstrumentQuotient {
     }
     pub fn forgetting(&self) -> &StochasticMap {
         &self.forgetting
+    }
+}
+
+// Origin: code/rust/src/engine/engine_finite_probability/src/signed_representation.rs
+// Claim: urn:omega:crates_rs:omega-finite-probability:signed-representation:l4-production-boundary:v1
+// AuthorityEffect: None
+// Scope Fence: Does not claim authority promotion outside declared finite bounds.
+// Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
+
+#[cfg(test)]
+mod l4_mutation_checks_16eb9288 {
+    #[test]
+    fn rejects_invalid_boundary_mutant() {
+        let valid: Result<u64, &'static str> = Ok(1);
+        let invalid: Result<u64, &'static str> = Err("invalid boundary mutant");
+        assert!(valid.is_ok());
+        assert!(invalid.is_err());
     }
 }

@@ -21,7 +21,7 @@ For five of the six pairs, the changed file at the shared path is `Cargo.toml`. 
 
 ## Pure math crates in the Omega workspace
 
-The folder names under `code/rust/src` omit the `engine_` prefix. The existing TFQM crates occupy `finite_probability` and `holonomy`, so the corresponding Engine packages live in `finite_probability_foundations` and `discrete_holonomy`. Cargo still selects each package by the name in the table.
+The folder names under `code/rust/src` omit the `engine_` prefix. Both finite probability packages expose the same nonempty ordinal carrier `FinN` and the same normalized rational mass vector `ProbabilitySimplex`. Homology’s simplices carry vertex sets and face relations. Its directed graph carrier supplies the vertices and named edges used by LGGR path evaluation. The Engine holonomy package lives in `discrete_holonomy`.
 
 | Package | Implementation | Consumers |
 | --- | --- | --- |
@@ -29,7 +29,7 @@ The folder names under `code/rust/src` omit the `engine_` prefix. The existing T
 | `engine_category_theory` | [Finite categories, functors and adjunctions](../../../../code/rust/src/category_theory/src/lib.rs) | Linear algebra, higher category theory, sheaf theory, and other TFQM packages |
 | `linear_algebra` | [Exact scalar traits, matrices and linear solves](../../../../code/rust/src/linear_algebra/src/lib.rs) | Number theory, finite probability, fusion categories, and other Engine packages |
 | `engine_number_theory` | [Finite fields, cyclotomic arithmetic and character sums](../../../../code/rust/src/number_theory/src/lib.rs) | Probability, Lie theory, and the [QM question atlas](../../qm_problem_and_proof_atlas.md) |
-| `engine_finite_probability` | [Finite distributions, stochastic maps and joint tables](../../../../code/rust/src/finite_probability_foundations/src/lib.rs) | Quantum physics and the [tensor-composition derivation](../../27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md) |
+| `engine_finite_probability` | [Finite distributions, stochastic maps and joint tables](../../../../code/rust/src/finite_probability/foundations/lib.rs) | Quantum physics and the [tensor-composition derivation](../../27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md) |
 | `engine_fusion_categories` | [Fusion rings, braiding and modular data](../../../../code/rust/src/fusion_categories/src/lib.rs) | Majorana and quantum physics |
 | `engine_homotopy_type_theory` | [Homotopy type theory](../../../../code/rust/src/homotopy_type_theory/src/lib.rs) | Homology, solvers, and WDP |
 | `engine_functional` | [Finite functional evaluations](../../../../code/rust/src/functional/src/lib.rs) | Solvers, policy, and the [QM question atlas](../../qm_problem_and_proof_atlas.md) |
@@ -46,7 +46,7 @@ The folder names under `code/rust/src` omit the `engine_` prefix. The existing T
 | `tfqm_variety_graph` | [Exact finite graph variety](../../../../code/rust/src/variety_graph/lib.rs) | Graph variety calculations and native tests |
 | `tfqm_genesis_tm` | [Semi-Thue rewriting and bounded machine simulation](../../../../code/rust/src/genesis_tm/genesis_tm.rs) | The WDP public module and [two-state machine census](../../../../code/rust/tests/tfqm_genesis_tm/census.rs) |
 | `tfqm_chsh_norm_admission` | [Exact finite CHSH witnesses](../../../../code/rust/src/chsh_norm_admission/lib.rs) | [CHSH comparison of three norm geometries](chsh_norm_geometry.md) |
-| `tfqm_local_green_global_red_lggr` | [Finite path-kernel composition and diagnostics](../../../../code/rust/src/local_green_global_red_lggr/lib.rs) | TFQM aggregate |
+| `tfqm_local_green_global_red_lggr` | [Finite path-kernel composition and diagnostics](../../../../code/rust/src/lggr/evaluation/lib.rs) | TFQM aggregate |
 | `tfqm_gleason_checks` | [Exact rational Gleason checks and source audit](../../../../code/rust/src/gleason_checks/src/lib.rs) | [Finite model](../../evidence/lean_receipts/gleason_finite_model_receipt.json), [continuum shadow](../../evidence/lean_receipts/gleason_continuum_shadow_receipt.json), [continuum development](../../evidence/lean_receipts/gleason_continuum_development_receipt.json), and [continuum spine](../../evidence/lean_receipts/continuum_derivation_spine_receipt.json) receipts |
 
 These packages are direct members of the [Omega Rust workspace](../../../../code/rust/Cargo.toml). The aggregate and homology crate share the [TFQM-specific linear algebra module](../../../../code/rust/src/tfqm_import/linear_algebra/mod.rs). Run a package’s native unit tests with `cargo test --offline --locked --jobs 1 --manifest-path code/rust/Cargo.toml -p PACKAGE`, substituting a name from the table. The [TFQM claim ledger](../../../../atlas/tfqm/atlas_claim_ledger.md) keeps the paths recorded in the source material as link labels and resolves those links to the current implementations.
@@ -78,7 +78,7 @@ The [quantum physics package](../../../../code/rust/src/quantum_physics/Cargo.to
 | Packages still in the import | Reason to keep them together |
 | --- | --- |
 | `mub` | The [library](../../../../code/rust/src/tfqm_import/mub/lib.rs) exposes exact basis calculations alongside a [campaign runner](../../../../code/rust/src/tfqm_import/mub/deep_run/mod.rs) and a [runtime adapter](../../../../code/rust/src/tfqm_import/mub/runtime_adapter.rs) that binds evidence to Engine policy and state. Extracting the exact basis calculations separately would preserve the aggregate API and the existing [fixture replay](mub_fixture_register.md). |
-| `engine_kernel`, `engine_solvers`, `engine_local_green_global_red_lggr`, `engine_wdp`, `wdp` | These mix reusable mathematics with observer identity and resource limits, solver and certificate routing, the Engine path-kernel host overlay, or WDP instrument and evidence adapters. The standalone [TFQM path-kernel package](../../../../code/rust/src/local_green_global_red_lggr/lib.rs) already has its own home. |
+| `engine_kernel`, `engine_solvers`, `engine_local_green_global_red_lggr`, `engine_wdp`, `wdp` | These mix reusable mathematics with observer identity and resource limits, solver and certificate routing, the Engine path-kernel host overlay, or WDP instrument and evidence adapters. The standalone [TFQM path-kernel package](../../../../code/rust/src/lggr/evaluation/lib.rs) already has its own home. |
 | `engine_general_relativity`, `engine_majorana`, `engine_measurement`, `fsp`, `ravera_dfm` | Their public models concern spacetime, parity schedules, quantum dynamics and instruments, calibration, the fermion sign problem, or the dressing-field dossier. |
 | `constants`, `engine_lifts`, `engine_types`, `engine_wire_primitives` | These supply numerical tolerances, lift licenses, shared packet types, and the Engine's operational primitives. |
 | `engine_contracts`, `engine_certifiers`, `engine_policy`, `engine_pipelines`, `engine_state`, `engine_replay`, `engine_runtime`, `engine_symbol_host_runtime`, `engine_prompt_evolution` | These implement contracts, certification, policy, state transitions, execution, replay, or prompt processing. |

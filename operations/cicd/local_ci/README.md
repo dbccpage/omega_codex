@@ -26,7 +26,7 @@ also watch their own Lean sources and current receipts.
 S4 runs a real Lean netlist comparison and synthetic host/firmware-state tests;
 the separate firmware gate links the actual Arm binary. Neither flashes a
 device. The S4 setup installs the Arm target and fills the pinned Cargo cache
-once. The [workspace replay receipts](../receipts/tfqm_workspace/) record the S3 and S4
+once. The [workspace replay receipts](../receipts/lggr_probability_workspace/) record the S3 and S4
 proof checks and firmware build on the relocated sources.
 Other execution of mutation suites, receipt replays, and Rust check suites is opt-in.
 

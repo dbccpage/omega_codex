@@ -1,105 +1,15 @@
-
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
 use serde::{Deserialize, Serialize};
 
-use tfqm_holonomy::matrix::ExactMatrix;
-use engine_homology::finite_directed_graph::{DirectedGraphBuilder, TheoremProvenance};
-
-#[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
-pub enum MatrixPathError {
-    #[error("Invalid input: {detail}")]
-    InvalidInput { detail: String },
-    #[error("Graph carrier refusal: {0}")]
-    GraphCarrier(#[from] engine_homology::finite_directed_graph::NamedEdgeResolutionError),
-    #[error("Holonomy refusal: {0}")]
-    Holonomy(#[from] tfqm_holonomy::HolonomyError),
-}
+pub use tfqm_holonomy::matrix2::{MatrixPathError, RationalMatrix2x2};
+use engine_homology::finite_directed_graph::{DirectedGraphBuilder, FiniteDirectedGraph, TheoremProvenance};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum EvaluationColor {
     Green,
     Red,
-}
-
-#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
-pub struct RationalMatrix2x2 {
-    pub m00: BigRational,
-    pub m01: BigRational,
-    pub m10: BigRational,
-    pub m11: BigRational,
-}
-
-impl RationalMatrix2x2 {
-    pub fn identity() -> Self {
-        Self {
-            m00: BigRational::one(),
-            m01: BigRational::zero(),
-            m10: BigRational::zero(),
-            m11: BigRational::one(),
-        }
-    }
-
-    pub fn new(m00: BigRational, m01: BigRational, m10: BigRational, m11: BigRational) -> Self {
-        Self { m00, m01, m10, m11 }
-    }
-
-    fn to_native(&self) -> Result<ExactMatrix<BigRational>, MatrixPathError> {
-        let values = [&self.m00, &self.m01, &self.m10, &self.m11];
-        if values.iter().any(|q| q.denom().is_zero()) {
-            return Err(MatrixPathError::InvalidInput {
-                detail: "matrix entry has zero rational denominator".into(),
-            });
-        }
-        Ok(ExactMatrix::try_new(
-            2,
-            2,
-            values.iter().map(|q| q.reduced()).collect(),
-        )?)
-    }
-
-    fn from_native(matrix: &ExactMatrix<BigRational>) -> Result<Self, MatrixPathError> {
-        Ok(Self {
-            m00: matrix.get(0, 0)?.clone(),
-            m01: matrix.get(0, 1)?.clone(),
-            m10: matrix.get(1, 0)?.clone(),
-            m11: matrix.get(1, 1)?.clone(),
-        })
-    }
-
-    pub fn multiply(&self, other: &Self) -> Result<Self, MatrixPathError> {
-        Self::from_native(&self.to_native()?.matmul(&other.to_native()?)?)
-    }
-
-    pub fn determinant(&self) -> Result<BigRational, MatrixPathError> {
-        Ok(self.to_native()?.determinant()?)
-    }
-
-    pub fn l1_norm(&self) -> Result<BigRational, MatrixPathError> {
-        let native = self.to_native()?;
-        let rows = (0..2)
-            .map(|i| (0..2).map(|j| native.get(i, j).cloned()).collect::<Result<Vec<_>, _>>())
-            .collect::<Result<Vec<_>, _>>()?;
-        engine_functional::residual_splitting::weighted_l1_operator_norm(
-            &rows,
-            &[BigRational::one(), BigRational::one()],
-        )
-        .map_err(|error| MatrixPathError::InvalidInput {
-            detail: error.to_string(),
-        })
-    }
-
-    pub fn deviation_from_identity(&self) -> Result<BigRational, MatrixPathError> {
-        let native = self.to_native()?;
-        let diff = Self {
-            m00: native.get(0, 0)? - BigRational::one(),
-            m01: native.get(0, 1)?.clone(),
-            m10: native.get(1, 0)?.clone(),
-            m11: native.get(1, 1)? - BigRational::one(),
-        };
-        diff.l1_norm()
-    }
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -120,17 +30,17 @@ impl EvaluatedPathKernelGraph {
             edges,
             transition_matrices: transitions,
         };
-        graph.validate()?;
+        graph.validated_graph()?;
         Ok(graph)
     }
 
-    fn validate(&self) -> Result<(), MatrixPathError> {
+    fn validated_graph(&self) -> Result<FiniteDirectedGraph, MatrixPathError> {
         if self.edges.len() != self.transition_matrices.len() {
             return Err(MatrixPathError::InvalidInput {
                 detail: "each declared edge needs exactly one transition matrix".into(),
             });
         }
-        DirectedGraphBuilder::from_named(
+        let graph = DirectedGraphBuilder::from_named(
             self.vertices.clone(),
             &self.edges,
             TheoremProvenance {
@@ -138,9 +48,9 @@ impl EvaluatedPathKernelGraph {
             },
         )?;
         for matrix in &self.transition_matrices {
-            matrix.to_native()?;
+            matrix.canonicalized()?;
         }
-        Ok(())
+        Ok(graph)
     }
 
     fn check_threshold(value: BigRational, name: &str) -> Result<BigRational, MatrixPathError> {
@@ -162,14 +72,23 @@ impl EvaluatedPathKernelGraph {
         &self,
         edge_indices: &[usize],
     ) -> Result<RationalMatrix2x2, MatrixPathError> {
-        self.validate()?;
-        if edge_indices.iter().any(|&i| i >= self.edges.len()) {
+        let graph = self.validated_graph()?;
+        self.evaluate_on_graph(&graph, edge_indices)
+    }
+
+    fn evaluate_on_graph(
+        &self,
+        graph: &FiniteDirectedGraph,
+        edge_indices: &[usize],
+    ) -> Result<RationalMatrix2x2, MatrixPathError> {
+        let edges = graph.edges();
+        if edge_indices.iter().any(|&i| i >= edges.len()) {
             return Err(MatrixPathError::InvalidInput {
                 detail: "path edge index outside declared graph".into(),
             });
         }
         for pair in edge_indices.windows(2) {
-            if self.edges[pair[0]].1 != self.edges[pair[1]].0 {
+            if edges[pair[0]].1 != edges[pair[1]].0 {
                 return Err(MatrixPathError::InvalidInput {
                     detail: "path edges are not composable".into(),
                 });
@@ -186,7 +105,7 @@ impl EvaluatedPathKernelGraph {
         &self,
         edge_threshold: BigRational,
     ) -> Result<(bool, Vec<EvaluationColor>), MatrixPathError> {
-        self.validate()?;
+        self.validated_graph()?;
         let threshold = Self::check_threshold(edge_threshold, "edge threshold")?;
         let mut colors = Vec::with_capacity(self.edges.len());
         for transition in &self.transition_matrices {
@@ -209,13 +128,14 @@ impl EvaluatedPathKernelGraph {
         cycle_threshold: BigRational,
     ) -> Result<(bool, RationalMatrix2x2), MatrixPathError> {
         let threshold = Self::check_threshold(cycle_threshold, "cycle threshold")?;
-        let product = self.evaluate_path(cycle_edges)?;
+        let graph = self.validated_graph()?;
+        let product = self.evaluate_on_graph(&graph, cycle_edges)?;
         let (Some(&first), Some(&last)) = (cycle_edges.first(), cycle_edges.last()) else {
             return Err(MatrixPathError::InvalidInput {
                 detail: "a cycle needs a declared nonempty closed edge walk".into(),
             });
         };
-        if self.edges[first].0 != self.edges[last].1 {
+        if graph.edges()[first].0 != graph.edges()[last].1 {
             return Err(MatrixPathError::InvalidInput {
                 detail: "declared cycle edge walk is open".into(),
             });
@@ -228,12 +148,10 @@ impl EvaluatedPathKernelGraph {
         patch_evaluations: &[RationalMatrix2x2],
         overlaps: &[(usize, usize)],
     ) -> Result<(BigRational, bool), MatrixPathError> {
-        self.validate()?;
+        self.validated_graph()?;
         let canonical_patches: Vec<_> = patch_evaluations
             .iter()
-            .map(|patch| {
-                RationalMatrix2x2::from_native(&patch.to_native()?)
-            })
+            .map(RationalMatrix2x2::canonicalized)
             .collect::<Result<_, _>>()?;
         if overlaps
             .iter()
@@ -247,13 +165,7 @@ impl EvaluatedPathKernelGraph {
         for &(i, j) in overlaps {
             let left = &canonical_patches[i];
             let right = &canonical_patches[j];
-            let difference = RationalMatrix2x2::new(
-                &left.m00 - &right.m00,
-                &left.m01 - &right.m01,
-                &left.m10 - &right.m10,
-                &left.m11 - &right.m11,
-            );
-            total += difference.l1_norm()?;
+            total += left.l1_distance(right)?;
         }
         let vanishes = total.is_zero();
         Ok((total, vanishes))
