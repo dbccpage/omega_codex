@@ -2194,3 +2194,8 @@
 {"action": "added", "blob": "759254708634e5b14a522d9ef20f35cee3035744", "destination": "lean4/tfqm/SzollosiGaugedExecutable.contract.score.yaml", "mode": "100644", "source": "SzollosiGaugedExecutable.contract.score.yaml"}
 {"action": "added", "blob": "fb4954f4dafbf47685fe33301f978c3be7cae4d1", "destination": "lean4/tfqm/SzollosiGaugedExecutable.lean", "mode": "100644", "source": "SzollosiGaugedExecutable.lean"}
 {"action": "added", "blob": "91c866f2142b9c6e08480196e64c81f1e1881738", "destination": "lean4/tfqm/SzollosiGaugedReflection.contract.score.yaml", "mode": "100644", "source": "SzollosiGaugedReflection.contract.score.yaml"}
+{"action": "added", "blob": "739fb7145e57f2aaf41de0578ff8e998e91f9b35", "destination": "lean4/tfqm/SzollosiGaugedReflection.lean", "mode": "100644", "source": "SzollosiGaugedReflection.lean"}
+{"action": "added", "blob": "30438446798da2e6c5886bcf1974336efe81640f", "destination": "lean4/tfqm/SzollosiIntervalExclusion.contract.score.yaml", "mode": "100644", "source": "SzollosiIntervalExclusion.contract.score.yaml"}
+{"action": "added", "blob": "8d73d302cb98d71a278b0bd1e2a0a1e502907eb5", "destination": "lean4/tfqm/SzollosiIntervalExclusion.lean", "mode": "100644", "source": "SzollosiIntervalExclusion.lean"}
+{"action": "added", "blob": "56c1937805da18fcfb813314ead110faf6d46322", "destination": "lean4/tfqm/SzollosiLaurentPairing.contract.score.yaml", "mode": "100644", "source": "SzollosiLaurentPairing.contract.score.yaml"}
+{"action": "added", "blob": "576f7835ce0fb88de275091f9305cd8622b838d5", "destination": "lean4/tfqm/SzollosiLaurentPairing.lean", "mode": "100644", "source": "SzollosiLaurentPairing.lean"}
