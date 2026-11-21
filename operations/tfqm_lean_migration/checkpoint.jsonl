@@ -224,3 +224,8 @@
 {"action": "added", "blob": "753ad372b64315dbffb97ac0d2845595a32f9e00", "destination": "lean4/tfqm/ColorTwinCoverage.lean", "mode": "100644", "source": "ColorTwinCoverage.lean"}
 {"action": "added", "blob": "27a53cdae178cbf97330684a7c8271a2ddc01cdb", "destination": "lean4/tfqm/CommutativeFlatMoments.contract.score.yaml", "mode": "100644", "source": "CommutativeFlatMoments.contract.score.yaml"}
 {"action": "added", "blob": "3946b714361f2ec2425c83e97eed064c1662bd59", "destination": "lean4/tfqm/CommutativeFlatMoments.lean", "mode": "100644", "source": "CommutativeFlatMoments.lean"}
+{"action": "added", "blob": "ebc83db5249cce93cd29bc0dc4977e00637652a9", "destination": "lean4/tfqm/CommutingObservables.contract.score.yaml", "mode": "100644", "source": "CommutingObservables.contract.score.yaml"}
+{"action": "reused", "blob": "afd38654b212229d5951b8c7f1a9f19d644b5200", "destination": "lean4/CommutingObservables.lean", "mode": "100644", "source": "CommutingObservables.lean"}
+{"action": "added", "blob": "c2b8b23770977fd4050706f1438ef905b0b210b7", "destination": "lean4/tfqm/ComplexCoefficientScalars.contract.score.yaml", "mode": "100644", "source": "ComplexCoefficientScalars.contract.score.yaml"}
+{"action": "added", "blob": "d0cb82123d0d0d1a3cf85b7cca286bef8666f8fb", "destination": "lean4/tfqm/ComplexCoefficientScalars.lean", "mode": "100644", "source": "ComplexCoefficientScalars.lean"}
+{"action": "reused", "blob": "81e0a1a31c557f256b63bea18e6e5fd05106f6ba", "destination": "lean4/ComplexFieldImport.contract.score.yaml", "mode": "100644", "source": "ComplexFieldImport.contract.score.yaml"}
