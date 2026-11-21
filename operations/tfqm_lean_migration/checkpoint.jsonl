@@ -2084,3 +2084,8 @@
 {"action": "reused", "blob": "1a40686f3780db898cb6dbc574534ab1349f1afc", "destination": "lean4/RationalSector.lean", "mode": "100644", "source": "RationalSector.lean"}
 {"action": "added", "blob": "5129c9e384313d76def8c02559593ab94780a577", "destination": "lean4/tfqm/RaveraDfmFiniteToContinuum.contract.score.yaml", "mode": "100644", "source": "RaveraDfmFiniteToContinuum.contract.score.yaml"}
 {"action": "reused", "blob": "4d711dfd1fae8ce2288c2543351e17800b6d2e4b", "destination": "lean4/RaveraDfmFiniteToContinuum.lean", "mode": "100644", "source": "RaveraDfmFiniteToContinuum.lean"}
+{"action": "added", "blob": "7a63d740ec67acdcd7c015047c34046da65a7a79", "destination": "lean4/tfqm/RealificationJ.contract.score.yaml", "mode": "100644", "source": "RealificationJ.contract.score.yaml"}
+{"action": "added", "blob": "bedb35cbec23f613ec593811635321ce70df8f8f", "destination": "lean4/tfqm/RealificationJ.lean", "mode": "100644", "source": "RealificationJ.lean"}
+{"action": "added", "blob": "9b8cb714f16c246a6047d500a6fad9bd85428256", "destination": "lean4/tfqm/RealificationJ.lean.doc.yaml", "mode": "100644", "source": "RealificationJ.lean.doc.yaml"}
+{"action": "added", "blob": "75834208b4e8fadc0f69eec9f602e94c422bb91d", "destination": "lean4/tfqm/RectangularQuadraticExclusion.contract.score.yaml", "mode": "100644", "source": "RectangularQuadraticExclusion.contract.score.yaml"}
+{"action": "added", "blob": "f9a88c2d71c06844f5f7b413bb68784334bd0409", "destination": "lean4/tfqm/RectangularQuadraticExclusion.lean", "mode": "100644", "source": "RectangularQuadraticExclusion.lean"}
