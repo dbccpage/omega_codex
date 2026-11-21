@@ -412,6 +412,15 @@ pub fn solve_in_image<T: CheckedExactField>(
     d0: &BasicMatrix<T>,
     target: &[T],
 ) -> Result<ImageMembership<T>, ExactLinearAlgebraError> {
+    solve_in_image_with_rank(d0, target).map(|(_, membership)| membership)
+}
+
+/// Return the coefficient rank alongside the image decision and its particular witness.
+/// The same reductions establish independence or uniqueness for callers that need it.
+pub fn solve_in_image_with_rank<T: CheckedExactField>(
+    d0: &BasicMatrix<T>,
+    target: &[T],
+) -> Result<(usize, ImageMembership<T>), ExactLinearAlgebraError> {
     let rows = d0.rows();
     let cols = d0.cols();
     if target.len() != rows {
@@ -427,10 +436,7 @@ pub fn solve_in_image<T: CheckedExactField>(
     let rank_augmented = aug_red.rank();
 
     if rank_augmented > rank_a {
-        return Ok(ImageMembership::NotInImage {
-            rank_a,
-            rank_augmented,
-        });
+        return Ok((rank_a, ImageMembership::NotInImage { rank_a, rank_augmented }));
     }
 
     // Consistent system: read a particular solution (free variables = 0) from the augmented RREF —
@@ -453,10 +459,7 @@ pub fn solve_in_image<T: CheckedExactField>(
         });
     }
 
-    Ok(ImageMembership::InImage(ImageMembershipWitness {
-        potential,
-        image,
-    }))
+    Ok((rank_a, ImageMembership::InImage(ImageMembershipWitness { potential, image })))
 }
 
 fn build_augmented_matrix<T: CheckedExactField>(

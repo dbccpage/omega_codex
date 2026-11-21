@@ -20,7 +20,7 @@ engine_homology = { path = "../homology" }
 engine_functional = { path = "../functional" }
 engine_solvers = { path = "../tfqm_import/engine/engine_solvers" }
 engine_number_theory = { path = "../number_theory" }
-engine_finite_probability = { path = "../finite_probability_foundations" }
+engine_finite_probability = { path = "../finite_probability/foundations" }
 engine_fusion_categories = { path = "../fusion_categories" }
 engine_kernel = { path = "../tfqm_import/engine/engine_kernel" }
 engine_combinatorics = { path = "../combinatorics" }

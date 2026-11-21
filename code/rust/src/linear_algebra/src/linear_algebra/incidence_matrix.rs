@@ -33,6 +33,22 @@ pub fn incidence_matrix(
     num_nodes: usize,
     edges: &[(usize, usize)],
 ) -> Result<BasicMatrix<i64>, IncidenceMatrixError> {
+    build_incidence(num_nodes, edges, false)
+}
+
+/// Oriented edge-node incidence retaining parallel edges and a zero row for each self-loop.
+pub fn multigraph_incidence_matrix(
+    num_nodes: usize,
+    edges: &[(usize, usize)],
+) -> Result<BasicMatrix<i64>, IncidenceMatrixError> {
+    build_incidence(num_nodes, edges, true)
+}
+
+fn build_incidence(
+    num_nodes: usize,
+    edges: &[(usize, usize)],
+    allow_loops: bool,
+) -> Result<BasicMatrix<i64>, IncidenceMatrixError> {
     let mut matrix =
         BasicMatrix::zero(edges.len(), num_nodes).map_err(IncidenceMatrixError::Matrix)?;
 
@@ -47,6 +63,9 @@ pub fn incidence_matrix(
         }
 
         if source == target {
+            if allow_loops {
+                continue;
+            }
             return Err(IncidenceMatrixError::SelfLoop {
                 edge_index: row,
                 node: source,
@@ -130,6 +149,18 @@ mod tests {
     fn self_loop_rejected_if_forbidden() {
         let err = incidence_matrix(2, &[(1, 1)]).unwrap_err();
         assert!(matches!(err, IncidenceMatrixError::SelfLoop { .. }));
+    }
+
+    #[test]
+    fn multigraph_incidence_preserves_each_edge_and_isolated_vertices() {
+        let edges = [(0, 1), (0, 1), (1, 0), (1, 1)];
+        let matrix = multigraph_incidence_matrix(3, &edges).unwrap();
+        assert_eq!(matrix.shape(), (4, 3));
+        assert_eq!(matrix.as_slice(), &[-1, 1, 0, -1, 1, 0, 1, -1, 0, 0, 0, 0]);
+        assert!(matches!(
+            multigraph_incidence_matrix(3, &[(3, 3)]),
+            Err(IncidenceMatrixError::EdgeIndexOutOfBounds { .. })
+        ));
     }
 
     #[test]

@@ -37,6 +37,16 @@ fn boundary_cochain_rejects_length_mismatch() {
     assert!(linear::verify_l1(&m(&[&[1]]), &z, &z, &[q(0)], &z).is_err());
 }
 
+#[test]
+fn wide_system_uses_zero_for_free_coordinates() {
+    let mut row = vec![q(0); 768];
+    row[1] = q(2);
+    let point = linear::solve_exact(&vec![row], &[q(6)]).unwrap().unwrap();
+    let mut expected = vec![q(0); 768];
+    expected[1] = q(3);
+    assert_eq!(point, expected);
+}
+
 // Review finding 2 (related): a left inverse exists iff the map is injective, not iff it is nonzero.
 #[test]
 fn boundary_left_inverse_requires_injectivity() {

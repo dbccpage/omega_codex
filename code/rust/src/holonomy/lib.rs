@@ -9,6 +9,7 @@ pub mod graph;
 pub mod holonomy;
 pub mod laplacian;
 pub mod matrix;
+pub mod matrix2;
 
 pub use connection::{Connection, DiscreteConnection};
 pub use curvature::{

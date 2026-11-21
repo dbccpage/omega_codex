@@ -12,6 +12,7 @@ pub mod carrier_contract;
 pub mod classical_instrument;
 pub mod error;
 pub mod finite_set;
+pub mod finite_mass;
 pub mod joint_table;
 pub mod log_form;
 pub mod majorization;

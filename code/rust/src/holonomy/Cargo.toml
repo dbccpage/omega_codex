@@ -12,6 +12,7 @@ path = "lib.rs"
 default = []
 
 [dependencies]
+engine_functional = { path = "../functional" }
 engine_kernel = { path = "../tfqm_import/engine/engine_kernel" }
 engine_homology = { path = "../homology" }
 linear_algebra = { path = "../linear_algebra" }
