@@ -1253,7 +1253,7 @@ roots = [
 [[lean_lib]]
 name = "LggrQuotientSource"
 srcDir = "lean4"
-roots = ["LGGR.PrimitiveDifference"]
+roots = ["LGGR.PrimitiveDifference", "LGGR.LggrVIII"]
 
 [[lean_lib]]
 name = "RecoveredFiniteProjectors"
