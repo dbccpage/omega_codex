@@ -13,7 +13,7 @@ test = false
 doctest = false
 
 [dependencies]
-engine_kernel = { path = "../engine_kernel" }
+engine_kernel = { path = "../../../core/kernel" }
 # Numerical types
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }

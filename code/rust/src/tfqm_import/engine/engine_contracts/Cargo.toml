@@ -47,7 +47,7 @@ num-bigint = "0.4"
 linear_algebra = { path = "../../../linear_algebra" }
 engine_solvers = { path = "../engine_solvers" }
 engine_policy = { path = "../engine_policy" }
-engine_kernel = { path = "../engine_kernel" }
+engine_kernel = { path = "../../../core/kernel" }
 engine_functional = { path = "../../../functional" }
 # Parse declared module items; comments/strings are not Rust bindings.
 # This already-locked parser is used offline, not installed as a tool.

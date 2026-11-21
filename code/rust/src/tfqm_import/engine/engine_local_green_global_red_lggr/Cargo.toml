@@ -32,5 +32,5 @@ engine_replay = { path = "../engine_replay" }
 linear_algebra = { package = "linear_algebra", path = "../../../linear_algebra" }
 
 [dev-dependencies]
-engine_kernel = { path = "../engine_kernel" }
+engine_kernel = { path = "../../../core/kernel" }
 

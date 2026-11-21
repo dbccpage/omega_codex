@@ -21,7 +21,7 @@ engine_types = { path = "../engine_types" }
 linear_algebra = { path = "../../../linear_algebra" }
 engine_homology = { path = "../../../homology" }
 engine_functional = { path = "../../../functional" }
-engine_kernel = { path = "../engine_kernel" }
+engine_kernel = { path = "../../../core/kernel" }
 engine_combinatorics = { path = "../../../combinatorics" }
 engine_holonomy = { path = "../../../discrete_holonomy" }
 engine_number_theory = { path = "../../../number_theory" }

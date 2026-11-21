@@ -32,7 +32,7 @@ engine_homotopy_type_theory = { path = "../../homotopy_type_theory" }
 engine_homology = { path = "../../homology" }
 linear_algebra = { path = "../../linear_algebra" }
 tfqm_holonomy = { path = "../../holonomy" }
-engine_kernel = { path = "../engine/engine_kernel" }
+engine_kernel = { path = "../../core/kernel" }
 engine_functional = { path = "../../functional" }
 engine_epk = { path = "../engine/engine_local_green_global_red_lggr" }
 engine_number_theory = { path = "../../number_theory" }

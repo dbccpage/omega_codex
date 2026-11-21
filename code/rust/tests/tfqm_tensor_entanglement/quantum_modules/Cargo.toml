@@ -13,7 +13,7 @@ doctest = false
 [dependencies]
 engine_finite_probability = { path = "../../../src/finite_probability/foundations" }
 engine_functional = { path = "../../../src/functional" }
-engine_kernel = { path = "../../../src/tfqm_import/engine/engine_kernel" }
+engine_kernel = { path = "../../../src/core/kernel" }
 engine_lie_theory = { path = "../../../src/lie_theory" }
 engine_number_theory = { path = "../../../src/number_theory" }
 linear_algebra = { path = "../../../src/linear_algebra" }

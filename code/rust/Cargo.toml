@@ -39,6 +39,8 @@ members = [
     "src/classical_action_wave",
     "src/lggr",
     "src/governance",
+    "src/core/constants",
+    "src/core/kernel",
 ]
 # These imported crates were path dependencies of the standalone TFQM package.
 # Keep their independent test and binary targets outside workspace-wide commands.
@@ -85,7 +87,8 @@ engine_homology = { path = "src/homology" }
 engine_policy = { path = "src/tfqm_import/engine/engine_policy" }
 engine_functional = { path = "src/functional" }
 engine_solvers = { path = "src/tfqm_import/engine/engine_solvers" }
-engine_kernel = { path = "src/tfqm_import/engine/engine_kernel" }
+constants = { path = "src/core/constants" }
+engine_kernel = { path = "src/core/kernel" }
 engine_combinatorics = { path = "src/combinatorics" }
 engine_lie_theory = { path = "src/lie_theory" }
 engine_general_relativity = { path = "src/tfqm_import/engine/engine_general_relativity" }

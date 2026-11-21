@@ -25,7 +25,7 @@ sha2 = "0.10"
 thiserror = "2"
 uuid = { version = "1", features = ["v4"] }
 engine_functional = { path = "../../../functional" }
-engine_kernel = { path = "../engine_kernel" }
+engine_kernel = { path = "../../../core/kernel" }
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 
 [features]

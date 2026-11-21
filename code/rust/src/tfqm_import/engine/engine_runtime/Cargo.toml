@@ -25,7 +25,7 @@ doctest = false
 
 [dependencies]
 engine_functional = { path = "../../../functional" }
-constants = { path = "../constants" }
+constants = { path = "../../../core/constants" }
 linear_algebra = { path = "../../../linear_algebra" }
 engine_types = { path = "../engine_types", features = ["linalg"] }
 engine_homology = { path = "../../../homology" }

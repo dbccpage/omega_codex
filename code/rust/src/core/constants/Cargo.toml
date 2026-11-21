@@ -9,7 +9,6 @@ edition = "2021"
 
 # Upstream unit tests and examples are not built here; code/rust only links the library.
 [lib]
-test = false
 doctest = false
 
 [dependencies]

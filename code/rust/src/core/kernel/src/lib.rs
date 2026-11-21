@@ -9,6 +9,7 @@ pub mod interval;
 pub mod obligation;
 pub mod observation_partition;
 pub mod observer;
+pub mod parity;
 
 pub use digest::{Digest, DigestError};
 pub use exact::{
@@ -19,6 +20,7 @@ pub use obligation::{
     ObligationError, ObligationId, ObligationIdError, ObligationLedger, Obligations,
 };
 pub use observer::{Observed, ObserverId, ObserverIdError};
+pub use parity::Parity;
 
 pub mod resource_limits;
 pub mod square_root_enclosure;
