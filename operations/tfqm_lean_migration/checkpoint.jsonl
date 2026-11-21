@@ -714,3 +714,8 @@
 {"action": "added", "blob": "834f346ab938ffceb06216668190853236643315", "destination": "lean4/tfqm/GrandUnifiedMasterSynthesis.contract.score.yaml", "mode": "100644", "source": "GrandUnifiedMasterSynthesis.contract.score.yaml"}
 {"action": "reused", "blob": "389fc54568e886089d223130ee94f5bef6f35aa7", "destination": "lean4/GrandUnifiedMasterSynthesis.lean", "mode": "100644", "source": "GrandUnifiedMasterSynthesis.lean"}
 {"action": "added", "blob": "0edbb6ebd64e245c33817194257ff58a7bde3809", "destination": "lean4/tfqm/GravityProxyVsReggeSum.contract.score.yaml", "mode": "100644", "source": "GravityProxyVsReggeSum.contract.score.yaml"}
+{"action": "added", "blob": "58b0ab61b40e0d9870e271a8321e98dc81c143f9", "destination": "lean4/tfqm/GravityProxyVsReggeSum.lean", "mode": "100644", "source": "GravityProxyVsReggeSum.lean"}
+{"action": "added", "blob": "0a17f2d0199a3430be903aef7c50520a6ccf11c3", "destination": "lean4/tfqm/GroebnerBranch.contract.score.yaml", "mode": "100644", "source": "GroebnerBranch.contract.score.yaml"}
+{"action": "added", "blob": "ea827b17ec7aca7ce033620c7e008721f1da51fa", "destination": "lean4/tfqm/GroebnerBranch.lean", "mode": "100644", "source": "GroebnerBranch.lean"}
+{"action": "added", "blob": "2d7a1c1fb9b3bbf8e1479ae061369728a8fb5a32", "destination": "lean4/tfqm/GroupParameter.contract.score.yaml", "mode": "100644", "source": "GroupParameter.contract.score.yaml"}
+{"action": "added", "blob": "c05719976a6008511fa984bf1fc9fe6bd98a1540", "destination": "lean4/tfqm/GroupParameter.lean", "mode": "100644", "source": "GroupParameter.lean"}
