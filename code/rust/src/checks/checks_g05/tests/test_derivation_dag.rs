@@ -54,13 +54,13 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 4656);
-    assert_eq!(summary.total_edges, 10836);
-    assert_eq!(summary.supplies_terms_edges, 4830);
+    assert_eq!(summary.total_nodes, 4680);
+    assert_eq!(summary.total_edges, 10888);
+    assert_eq!(summary.supplies_terms_edges, 4854);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 1955), ("IMAGINED", 10), ("OWED", 2691)]);
-    assert_eq!(summary.lean_modules_verified, 910);
-    assert_eq!(summary.total_lean_theorems, 21893);
+    assert_eq!(counts, vec![("DERIVED", 1979), ("IMAGINED", 10), ("OWED", 2691)]);
+    assert_eq!(summary.lean_modules_verified, 913);
+    assert_eq!(summary.total_lean_theorems, 21938);
 }
 
 #[test]
@@ -459,7 +459,7 @@ fn source_readout_table_matches_each_discharge() {
                 && e.g("kind").as_str() == Some("extends_to")
         }), "missing discharge from {owner} to {target}");
     }
-    let expected = [4853, 4855, 4856, 4912, 4913, 4920, 4924, 4929, 4930, 4931,
+    let expected = [4854, 4855, 4856, 4912, 4913, 4920, 4924, 4929, 4930, 4931,
         4932, 4933, 4939, 4940, 4941, 4942, 4945, 4947, 4962, 4973].map(|n| format!("OWE-{n}"));
     assert_eq!(seen, expected.iter().map(String::as_str).collect());
 }

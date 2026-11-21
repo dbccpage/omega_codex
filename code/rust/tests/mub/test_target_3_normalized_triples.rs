@@ -173,3 +173,7 @@ fn test_ast_zero_float_discipline() {
     );
 }
 
+
+// Run the two archived cross-ratio spectra through the manifest's existing MUB target.
+#[path = "../../src/tfqm_import/tests/grade2_cross_ratios.rs"]
+mod grade2_cross_ratios;
