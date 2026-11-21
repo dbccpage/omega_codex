@@ -536,3 +536,6 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # Keep the imported TFQM DAG edition byte-identical on every checkout.
 /dag/derivations/tfqm/** -text -whitespace
+
+# The firmware manifest hashes the identity file and image bytes.
+/operations/cicd/receipts/tfqm_workspace/firmware/** -text
