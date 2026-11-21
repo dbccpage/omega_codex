@@ -26,6 +26,16 @@ pub fn lean_module_source(module: &str) -> String {
         "AtpuC5Circuit" => Some("lean4/atpu"),
         "RationalForest" => Some("dag/derivations/06_wdp/lggr_cochain_recovery"),
         "MinimaxRecovery" => Some("dag/derivations/09_information/lggr_minimax_recovery"),
+        "l1c_t03_weak_duality" | "l1c_general_certificate" | "l1c_t01_attainment" | "l1c_t02_quotient_norm" | "l1c_lp_cochains" | "l1c_lp_strict_uniqueness" =>
+            Some("dag/derivations/integration/recovered_sources/l1_native_cohomology"),
+        "FiniteAuthority" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"),
+        "DegreeSeparation" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"),
+        "Proposal" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"),
+        "ResidualNonCreation" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"),
         "Diagonalization" => Some("dag/derivations/integration/recovered_sources/19L57G1"),
         "ObserverHierarchy" | "SeparationCapacity" => Some("dag/derivations/integration/shortlist_44/observer"),
         _ => None,

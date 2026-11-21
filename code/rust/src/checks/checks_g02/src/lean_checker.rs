@@ -185,46 +185,14 @@ fn is_word(c: char) -> bool {
     c.is_alphanumeric() || c == '_'
 }
 
-fn skip_blanks(s: &str) -> (&str, usize) {
-    let rest = s.trim_start_matches([' ', '\t']);
-    (rest, s.len() - rest.len())
-}
-
-/// A keyword followed by at least one space or tab; returns what follows the blanks.
-fn keyword<'a>(s: &'a str, word: &str) -> Option<&'a str> {
-    let rest = s.strip_prefix(word)?;
-    let (after, n) = skip_blanks(rest);
-    (n > 0).then_some(after)
-}
-
 /// Module names named by the import commands of a Lean source, in order. Follows the
 /// module-system modifiers: `import X`, `public import X`, `meta import X`,
 /// `public meta import X`, `import all X`; several names per line; `--` comments cut.
 pub fn lean_imported_modules(text: &str) -> Vec<String> {
-    let mut names = Vec::new();
-    for line in text.split('\n') {
-        let (mut rest, _) = skip_blanks(line);
-        if let Some(r) = keyword(rest, "public") {
-            rest = r;
-        }
-        if let Some(r) = keyword(rest, "meta") {
-            rest = r;
-        }
-        let Some(mut rest) = keyword(rest, "import") else { continue };
-        if let Some(r) = keyword(rest, "all") {
-            rest = r;
-        }
-        let rest = rest.split('\r').next().unwrap_or("");
-        let rest = rest.split("--").next().unwrap_or("");
-        for name in rest.split_whitespace() {
-            let mut chars = name.chars();
-            let head_ok = chars.next().is_some_and(|c| c.is_ascii_alphabetic() || c == '_');
-            if head_ok && chars.all(|c| is_word(c) || c == '.' || c == '\'') && name != "all" {
-                names.push(name.to_string());
-            }
-        }
-    }
-    names
+    checks_g03::textscan::lean_imported_names(text)
+        .into_iter()
+        .filter(|name| name != "all")
+        .collect()
 }
 
 /// SHA-256 of every repository Lean source in the transitive import closure of `module`

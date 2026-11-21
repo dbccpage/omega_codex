@@ -313,6 +313,7 @@ fn test_closure_parser_follows_every_import_form() {
         let closure: Vec<String> = import_closure(tmp.path(), "ScratchRoot").into_keys().collect();
         assert_eq!(closure, ["lean4/ScratchLeaf.lean", "lean4/ScratchMiddle.lean"], "{form}");
     }
+    assert_eq!(lean_imported_modules("import «l1c_lp_cochains»"), ["l1c_lp_cochains"]);
     assert_eq!(lean_imported_modules("import A B.C -- D\nimport all\n-- import E\nimporting F\n"), ["A", "B.C"]);
 }
 
