@@ -2,6 +2,19 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.GradeTwoAgentSix",
+      "namespace": "Reasoning.GradeTwoAgentSix",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeOne.FiniteGraphs"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+      "scoped_project": true
+    },
+    {
       "module": "WitnessedDifference.ClockComparison",
       "namespace": "WitnessedDifference.ClockComparison",
       "allowed_axioms": [
@@ -10294,6 +10307,47 @@
       ],
       "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
       "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.AgentTwo",
+      "namespace": "GradeTwo.AgentTwo.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "PrimitiveSpineSummary",
+        "Imported.LegacyTopLevel.FiniteConsequences",
+        "GradeTwo.NativeModelBridge"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+      "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.RecoveredContracts",
+      "namespace": "GradeTwo.RecoveredContracts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+      "standalone": true
+    },
+    {
+      "module": "GradeTwo.FiniteLedgers",
+      "namespace": "GradeTwo.FiniteLedgers.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
+      "standalone": true
     },
     {
       "module": "Reasoning.AgentFour.Aliases",

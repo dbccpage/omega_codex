@@ -640,6 +640,7 @@ lean4/Reasoning/GradeOne/OriginalTopology.lean text eol=lf
 lean4/Reasoning/GradeOne/ProductRelations.lean text eol=lf
 lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
 /dag/derivations/integration/grade_two_agent_5/lakefile.toml text eol=lf
+/dag/derivations/integration/grade2_agent2/lakefile.toml text eol=lf
 /lean4/Reasoning/AgentFour/*.lean text eol=lf
 /dag/derivations/integration/agent4_final_grade_one/* text eol=lf
 # Preserve the pinned module text through platform checkouts.

@@ -1,0 +1,13 @@
+{
+  "packet_sha256": "88237ae4bc29bec35f81e0ba6a15434e9fcff036115c0fe6514eb254ede5553d",
+  "helper_sha256": "6c400c415317e2f6013f3d8be6f5723b5013b7a86d75835663c356b27c2dc850",
+  "endpoint": "https://api.sakana.ai/v1/responses",
+  "requested_model": "fugu-ultra-v2.0",
+  "effort": "xhigh",
+  "turn": 8,
+  "history_messages": 15,
+  "history_sha256": "1067df54cea740dcd3abbb01cdf2fdd8d5b55bba293ecfe1ebc14afde5d52493",
+  "prompt_sha256": "344e0287fb06519156fa0982eba39e1eeef92e4760f86021a9fe356c2197d439",
+  "started_utc": "2026-11-21T10:04:30.149308+00:00",
+  "transport": "streaming"
+}

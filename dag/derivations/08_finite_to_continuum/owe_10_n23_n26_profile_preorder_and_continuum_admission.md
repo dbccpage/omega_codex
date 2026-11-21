@@ -32,6 +32,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # OWE-10: Profile Preorder, Unconditional Closure, and Continuum Completeness Bridge (N23, N25, N26)
 
+The [OWE-08 dependency check](owe_10_finite_terms.md) tests the split lift and overlapping probes separately. It proves the set-level inverse-limit property for the specified dyadic tower in Lean's thread type and identifies the remaining carrier and continuum questions.
+
+The [CODA paper discussion](owe_10_paper_zoom_conversation.md) records the conversation about Pontryagin, finite marks and calculus, and traces the shrinking answer gap to the original CS, CS-Q and Q terms. The [ten-turn Fugu Ultra V2 review](evidence/owe_10_fugu_ultra_v2/README.md) checks when fine-stage characters factor through a coarse reading and audits the remaining topology, realization and carrier questions.
+
 ## §1. Mathematical Statement
 
 **Reading for presentations.** A finite truncation `x mod N` presents a number at stage `N`, and a finite vertex carrier presents a simplicial picture up to the dimension it can hold. The derived neighbours of this node state how far such finite presentations decide sameness: `x` and `x + k N` have one presentation at stage `N`, so nothing that factors through that stage separates them, and passing to modulus `2 N` separates `a` from `a + N` at the cost of one branch bit. What is owed is the object in which all stages are held at once, the infinite projective or continuum completion, and with it carrier multiplicity beyond the two- and three-point carriers. Until that is paid, sameness of two things is decided stage by stage only, and the completed object is an admission (`infinite_completion_terms`), not a result.

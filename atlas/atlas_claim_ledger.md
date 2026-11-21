@@ -27003,10 +27003,11 @@ Recovered claim (low value): Missing cut or segment data forces status factoriza
 
 ## OWE-4295 · A fully licensed lift coexists with the LGGR witness (local product 1, global 0, deltaEval = -1) and does …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): A fully licensed lift coexists with the LGGR witness (local product 1, global 0, deltaEval = -1) and does not force LocalGreenImpliesGlobalGreen Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), licensed_epk_lift_compatible_with_lggr, licensed_epk_lift_does_not_force_global_green. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:licensed_epk_lift_does_not_force_global_green) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4295](../dag/derivations/integration/grade2_agent2/README.md#owe-4295)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-365](#der-365)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
@@ -27015,10 +27016,11 @@ Recovered claim (low value): A fully licensed lift coexists with the LGGR witnes
 
 ## OWE-4296 · A licensed EPK lift candidate has all five fields true (source obstruction, new carrier, replay, residual …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): A licensed EPK lift candidate has all five fields true (source obstruction, new carrier, replay, residual reduction, closure preservation) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), licensed_epk_lift_requires_all_lift_fields. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:licensed_epk_lift_requires_all_lift_fields) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4296](../dag/derivations/integration/grade2_agent2/README.md#owe-4296)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
@@ -27027,10 +27029,11 @@ Recovered claim (low value): A licensed EPK lift candidate has all five fields t
 
 ## OWE-4297 · Missing source obstruction, new carrier, or replay each refuses the lift; a carrier-only change is not …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Missing source obstruction, new carrier, or replay each refuses the lift; a carrier-only change is not licensed Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), missing_source_obstruction_refuses_epk_lift, missing_replay_refuses_epk_lift, carrier_change_alone_does_not_license_epk_lift. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:carrier_change_alone_does_not_license_epk_lift) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4297](../dag/derivations/integration/grade2_agent2/README.md#owe-4297)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
@@ -27039,10 +27042,11 @@ Recovered claim (low value): Missing source obstruction, new carrier, or replay 
 
 ## OWE-4298 · Spine summary terminal packet status equals classifier terminalize q …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Spine summary terminal packet status equals classifier terminalize q (epk_spine_summary_terminal_status_matches_classifier) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 104-113. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4298](../dag/derivations/integration/grade2_agent2/README.md#owe-4298)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
@@ -27051,10 +27055,11 @@ Recovered claim (low value): Spine summary terminal packet status equals classif
 
 ## OWE-4299 · Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair (epk_spine_certificate_implies_exact, _admissible_witnessed_exact) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 115-135. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4299](../dag/derivations/integration/grade2_agent2/README.md#owe-4299)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
@@ -27063,10 +27068,11 @@ Recovered claim (low value): Spine summary with certificate implies C.IsExactRep
 
 ## OWE-4300 · Terminal packet not ready iff boundary=repaired and hasCertificate=false …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Terminal packet not ready iff boundary=repaired and hasCertificate=false (epk_spine_not_ready_iff_repaired_without_certificate) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 137-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4300](../dag/derivations/integration/grade2_agent2/README.md#owe-4300)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
@@ -27075,10 +27081,11 @@ Recovered claim (low value): Terminal packet not ready iff boundary=repaired and
 
 ## OWE-4301 · EPK spine ready implies packet blocked-or-repaired and lift candidate has replay, reduces Phi, preserves …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): EPK spine ready implies packet blocked-or-repaired and lift candidate has replay, reduces Phi, preserves closure (epk_spine_ready_decomposes) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 152-172. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4301](../dag/derivations/integration/grade2_agent2/README.md#owe-4301)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
@@ -27087,10 +27094,11 @@ Recovered claim (low value): EPK spine ready implies packet blocked-or-repaired 
 
 ## OWE-4302 · Lift candidate lacking a source obstruction, or lacking a new carrier, blocks EPK spine readiness …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Lift candidate lacking a source obstruction, or lacking a new carrier, blocks EPK spine readiness (missing_source_obstruction_blocks_epk_spine_ready, missing_new_carrier_blocks_epk_spine_ready) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 174-202. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4302](../dag/derivations/integration/grade2_agent2/README.md#owe-4302)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
@@ -27099,10 +27107,11 @@ Recovered claim (low value): Lift candidate lacking a source obstruction, or lac
 
 ## OWE-4303 · A raw Nat-valued phi that is not invariant-congruent cannot be the Phi of any ObstructionClassifier on the …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): A raw Nat-valued phi that is not invariant-congruent cannot be the Phi of any ObstructionClassifier on the pointed residual quotient (epk_spine_raw_phi_noncongruent_blocks_classifier) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 80-92. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4303](../dag/derivations/integration/grade2_agent2/README.md#owe-4303)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-05](#der-05)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
@@ -27111,10 +27120,11 @@ Recovered claim (low value): A raw Nat-valued phi that is not invariant-congruen
 
 ## OWE-4304 · repairBoundaryDecision = repaired iff policyAllowed, hasRule, withinBudget and hasAdmissibleWitness all …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): repairBoundaryDecision = repaired iff policyAllowed, hasRule, withinBudget and hasAdmissibleWitness all true (epk_spine_repair_boundary_repaired_iff) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 94-102. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4304](../dag/derivations/integration/grade2_agent2/README.md#owe-4304)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean](../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
@@ -27759,10 +27769,11 @@ Recovered claim (low value): Executable replay of each of the 8 fidelity clauses
 
 ## OWE-4358 · Compiled packets have authorityEffect none; no operation tree outputs authority; undeclared sheaf-EPK maps …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Compiled packets have authorityEffect none; no operation tree outputs authority; undeclared sheaf-EPK maps are not epkComparisonReady (wrapper conjuncts 4-6) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean (sha256 43a7b1cbdbc4), theorem conjuncts 4-6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4358](../dag/derivations/integration/grade2_agent2/README.md#owe-4358)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean](../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean)
@@ -30185,10 +30196,11 @@ Recovered claim (low value): Identities survive projection when not rejected (id
 
 ## OWE-4560 · Controls: empty fuel, unknown profile, stale boundary, extra port field, ill-typed child, …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Controls: empty fuel, unknown profile, stale boundary, extra port field, ill-typed child, duplicate/out-of-range/boolean permutations are refused; identity, repeated, nullary and colour-swap decode. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), Controls namespace. A check exists (woland/NativeModelBridge.lean:Controls.stale_boundary_refuses) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4560](../dag/derivations/integration/grade2_agent2/README.md#owe-4560)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean](../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
@@ -30197,10 +30209,11 @@ Recovered claim (low value): Controls: empty fuel, unknown profile, stale bounda
 
 ## OWE-4561 · Gate 14: a byte mismatch, dropped coordinate or coordinate-set change refuses, and under the named …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Gate 14: a byte mismatch, dropped coordinate or coordinate-set change refuses, and under the named TrustBoundary premises a byte mismatch projects to bottom (byte_mismatch_projects_to_bottom). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), Gate14.byte_mismatch_projects_to_bottom. A check exists (woland/NativeModelBridge.lean:Gate14.byte_mismatch_projects_to_bottom) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4561](../dag/derivations/integration/grade2_agent2/README.md#owe-4561)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean](../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
@@ -30209,10 +30222,11 @@ Recovered claim (low value): Gate 14: a byte mismatch, dropped coordinate or coo
 
 ## OWE-4562 · A finite vector checked by PermutationValid gives a Permutation and back without choice …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): A finite vector checked by PermutationValid gives a Permutation and back without choice (checkedPermutation_roundtrip, checkedPermutation_vector). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), checkedPermutation_roundtrip, checkedPermutation_vector. A check exists (woland/NativeModelBridge.lean:checkedPermutation_roundtrip) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4562](../dag/derivations/integration/grade2_agent2/README.md#owe-4562)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean](../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
@@ -30221,10 +30235,11 @@ Recovered claim (low value): A finite vector checked by PermutationValid gives a
 
 ## OWE-4563 · A decoded model's external boundary colours equal its typed profile and its postorder ordinals are 0..n-1 …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): A decoded model's external boundary colours equal its typed profile and its postorder ordinals are 0..n-1 (decoded_external_boundary, decoded_postorder_ordinals). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), decoded_external_boundary, decoded_postorder_ordinals. A check exists (woland/NativeModelBridge.lean:decoded_external_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4563](../dag/derivations/integration/grade2_agent2/README.md#owe-4563)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9108](#der-9108)
 - Document references: [dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean](../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
@@ -34057,10 +34072,11 @@ Recovered claim (low value): 19L57G1 legacy result not carried: observer exchang
 
 ## OWE-4876 · 19L57G1 legacy result not carried: ladder census 9375/400/3125/1528.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): 19L57G1 legacy result not carried: ladder census 9375/400/3125/1528. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4876](../dag/derivations/integration/grade2_agent2/README.md#owe-4876)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [OWE-07](#owe-07)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md](../dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md)
@@ -34069,10 +34085,11 @@ Recovered claim (low value): 19L57G1 legacy result not carried: ladder census 93
 
 ## OWE-4877 · 19L57G1 legacy result not carried: stage5 cost ledger 12 vs 4.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): 19L57G1 legacy result not carried: stage5 cost ledger 12 vs 4. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-4877](../dag/derivations/integration/grade2_agent2/README.md#owe-4877)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [OWE-07](#owe-07)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md](../dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md)
@@ -36641,10 +36658,11 @@ Recovered claim (low value): registry.json pins 101 stage checkers (levels 0..10
 
 ## OWE-6099 · Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal (NO_ACTIVE_OBSTRUCTION, INCOMPLETE_SEARCH_EVIDENCE, NO_ADMISSIBLE_RESPONSE) or a replayed ConservativeExtensionProposal. Legacy source: pfp/infrastructure/adapters/retained_profile_cec_bridge.py:_terminalize_declared_search_impl,evaluate_cec_child_packet. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/cec-terminal-trichotomy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-6099](../dag/derivations/integration/grade2_agent2/README.md#owe-6099)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
 <a id="owe-6100"></a>
@@ -36816,10 +36834,11 @@ Recovered claim (low value): Fibres over a finite base with contravariant reinde
 
 ## OWE-6115 · Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal to the digest of the result rerun here; guessed results refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/rerun_calls/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/rerun-calls; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-6115](../dag/derivations/integration/grade2_agent2/README.md#owe-6115)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
 <a id="owe-6116"></a>
@@ -36890,20 +36909,22 @@ Recovered claim (low value): A release manifest links every in-scope claim to a 
 
 ## OWE-6122 · A reported failure must regenerate from its seed via a pinned 32-bit LCG and fail; the shrink trace takes …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): A reported failure must regenerate from its seed via a pinned 32-bit LCG and fail; the shrink trace takes single failing steps and ends at a local minimum; seedless reports quarantined. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/seeded_shrinks/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/seeded-shrinks; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-6122](../dag/derivations/integration/grade2_agent2/README.md#owe-6122)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
 <a id="owe-6123"></a>
 
 ## OWE-6123 · Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts in a conflict-respecting order binding before/after state digests. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/serial_receipts/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/serial-receipts; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/serial_receipts/spec.py; pfp/infrastructure/tower_research/level_engine/payload/serial_receipts/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-6123](../dag/derivations/integration/grade2_agent2/README.md#owe-6123)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
 <a id="owe-6124"></a>
@@ -36921,10 +36942,11 @@ Recovered claim (low value): The near-side reduction R[i][j]=sum_k s[i,k] conj s
 
 ## OWE-6125 · A body digest must match and its signing chain must start at the pinned root (never a supplied root), with …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): A body digest must match and its signing chain must start at the pinned root (never a supplied root), with vouch and act rights and verifying signatures; a bare checksum is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/signed_chains/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/signed-chains; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-6125](../dag/derivations/integration/grade2_agent2/README.md#owe-6125)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
 <a id="owe-6126"></a>
@@ -36986,10 +37008,11 @@ Recovered claim (low value): A root claimed with no table is refused: root 2 of 
 
 ## OWE-6131 · Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `PRICED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants typed, outputs range-restricted) and answers equal the recomputed set-semantics join. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/typed_queries/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/typed-queries; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/typed_queries/spec.py; pfp/infrastructure/tower_research/level_engine/payload/typed_queries/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Grade-two result and evidence for OWE-6131](../dag/derivations/integration/grade2_agent2/README.md#owe-6131)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
 <a id="owe-6132"></a>
