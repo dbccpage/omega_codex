@@ -89,3 +89,8 @@
 {"action": "reused", "blob": "1c95eeec4cf566284099313987c02a072858134b", "destination": "lean4/BfCocycleObstruction.contract.score.yaml", "mode": "100644", "source": "BfCocycleObstruction.contract.score.yaml"}
 {"action": "reused", "blob": "df9adce834ef87a0529d95b4cf1eb7a3298765fe", "destination": "lean4/BfCocycleObstruction.lean", "mode": "100644", "source": "BfCocycleObstruction.lean"}
 {"action": "added", "blob": "ed58cbfee9b784dd9fc234d83c455af6031a946c", "destination": "lean4/tfqm/BfLinkedFluxBraiding.contract.score.yaml", "mode": "100644", "source": "BfLinkedFluxBraiding.contract.score.yaml"}
+{"action": "reused", "blob": "6347859d4544b62427c4f0b2b9e3e5442088d65f", "destination": "lean4/BfLinkedFluxBraiding.lean", "mode": "100644", "source": "BfLinkedFluxBraiding.lean"}
+{"action": "added", "blob": "e38d910c8d4822deeeecd373ab0d941a6e5775fe", "destination": "lean4/tfqm/BilinearProduct.contract.score.yaml", "mode": "100644", "source": "BilinearProduct.contract.score.yaml"}
+{"action": "added", "blob": "ce7319ff12206a1116f19c428255443878e74528", "destination": "lean4/tfqm/BilinearProduct.lean", "mode": "100644", "source": "BilinearProduct.lean"}
+{"action": "added", "blob": "87fee541ffac45b9e5517702cdff3889a8b9d175", "destination": "lean4/tfqm/BooleanValuationVsSimplex.contract.score.yaml", "mode": "100644", "source": "BooleanValuationVsSimplex.contract.score.yaml"}
+{"action": "added", "blob": "3db3404e47851d4dbf173991762432ae9ec5855b", "destination": "lean4/tfqm/BooleanValuationVsSimplex.lean", "mode": "100644", "source": "BooleanValuationVsSimplex.lean"}
