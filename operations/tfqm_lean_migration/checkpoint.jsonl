@@ -1784,3 +1784,8 @@
 {"action": "added", "blob": "e7486a182fcd52d2922ac964a3314003e7809c50", "destination": "lean4/tfqm/OperationalBoundaryWitnesses.lean", "mode": "100644", "source": "OperationalBoundaryWitnesses.lean"}
 {"action": "added", "blob": "a8fa827981f17df6612daf668fe67575744d272f", "destination": "lean4/tfqm/OperationalCoherence.contract.score.yaml", "mode": "100644", "source": "OperationalCoherence.contract.score.yaml"}
 {"action": "added", "blob": "0132fd64437129b243167f39fdf0cfc8d54ef068", "destination": "lean4/tfqm/OperationalCoherence.lean", "mode": "100644", "source": "OperationalCoherence.lean"}
+{"action": "added", "blob": "ba27bb0663adfafee19d7b3639b31399c3b0f3d3", "destination": "lean4/tfqm/OperationalFieldSelection.contract.score.yaml", "mode": "100644", "source": "OperationalFieldSelection.contract.score.yaml"}
+{"action": "added", "blob": "6359e5fa87cc49f732fa3af6ec2158400a637621", "destination": "lean4/tfqm/OperationalFieldSelection.lean", "mode": "100644", "source": "OperationalFieldSelection.lean"}
+{"action": "added", "blob": "54bb51fe644140dd729d08f917a7fc3af60e1205", "destination": "lean4/tfqm/OperationalFilterFamily.contract.score.yaml", "mode": "100644", "source": "OperationalFilterFamily.contract.score.yaml"}
+{"action": "added", "blob": "57e52091c99de7e8bfe01ee02779e1fc223c3cb1", "destination": "lean4/tfqm/OperationalFilterFamily.lean", "mode": "100644", "source": "OperationalFilterFamily.lean"}
+{"action": "added", "blob": "343f9115ed536acd5a8225eaddb991826068f46c", "destination": "lean4/tfqm/OperationalIndependence.contract.score.yaml", "mode": "100644", "source": "OperationalIndependence.contract.score.yaml"}
