@@ -2259,3 +2259,8 @@
 {"action": "added", "blob": "407f3e006532e479265dea0d41418bda04cbc58b", "destination": "lean4/tfqm/TargetA13GrandSynthesis.lean", "mode": "100644", "source": "TargetA13GrandSynthesis.lean"}
 {"action": "added", "blob": "47d8e30c09b3b03a128c643036c99f14a82f56d5", "destination": "lean4/tfqm/TargetA1CollarCover.contract.score.yaml", "mode": "100644", "source": "TargetA1CollarCover.contract.score.yaml"}
 {"action": "added", "blob": "9b7b1aa3b53da1bd77bcb0672c6621140a7a603a", "destination": "lean4/tfqm/TargetA1CollarCover.lean", "mode": "100644", "source": "TargetA1CollarCover.lean"}
+{"action": "added", "blob": "1570ae91f28e4610f27d48a40c30a1fa93282e2c", "destination": "lean4/tfqm/TargetA2DeltoidCusp.contract.score.yaml", "mode": "100644", "source": "TargetA2DeltoidCusp.contract.score.yaml"}
+{"action": "added", "blob": "dc414b6935cd02736c9a9380cb5c237e3e4a220f", "destination": "lean4/tfqm/TargetA2DeltoidCusp.lean", "mode": "100644", "source": "TargetA2DeltoidCusp.lean"}
+{"action": "added", "blob": "d321db4b16cc0552abb04d120d7d80779f619f7b", "destination": "lean4/tfqm/TargetA4Gramian.contract.score.yaml", "mode": "100644", "source": "TargetA4Gramian.contract.score.yaml"}
+{"action": "added", "blob": "620e3b45060707ddc2d8658c7d585895aec4669c", "destination": "lean4/tfqm/TargetA4Gramian.lean", "mode": "100644", "source": "TargetA4Gramian.lean"}
+{"action": "added", "blob": "f335a27e8194033af3aad867e648464b0931ba58", "destination": "lean4/tfqm/TargetA5FiniteCover.contract.score.yaml", "mode": "100644", "source": "TargetA5FiniteCover.contract.score.yaml"}
