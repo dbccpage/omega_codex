@@ -8665,6 +8665,19 @@
         "WitnessedDifference.ResidueRefinement"
       ],
       "receipt": "dag/derivations/integration/encounter_and_replay/EncounterTestimony.json"
+    },
+    {
+      "module": "DitaTorus",
+      "namespace": "DitaTorus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DitaTorus.Cover",
+        "DitaTorus.Seeds"
+      ],
+      "receipt": "dag/derivations/integration/dita_torus_replay/DitaTorus.json"
     }
   ]
 }
