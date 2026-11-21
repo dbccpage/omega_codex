@@ -41,6 +41,7 @@ def verify(queue_file=None, tfqm=None):
         assert queue[start:start + len(rows)] == headings
         assert queue[start + len(rows)] == ledger["next_target"]
 
+    receipt_paths = json.loads((ROOT / "dag/derivations/lean_receipt_relocations.json").read_bytes())
     hashes = ledger["source_sha256"]
     for path, expected in hashes.items():
         if path.startswith(TF_PREFIX):
@@ -49,13 +50,16 @@ def verify(queue_file=None, tfqm=None):
             _, relative = path[len(TF_PREFIX):].split("/", 1)
             source = tfqm / unquote(relative)
         else:
-            source = ROOT / path
+            source = ROOT / receipt_paths.get(path, path)
         assert digest(source) == expected, source
 
     inputs = defaultdict(set)
+    discharges = defaultdict(set)
     for edge in dag["edges"]:
         if edge["kind"] == "motivates_bridge":
             inputs[edge["to"]].add(edge["from"])
+        elif edge["kind"] == "extends_to" and nodes[edge["from"]]["bucket"] == "DERIVED":
+            discharges[edge["to"]].add(edge["from"])
 
     docs = (HERE / "README.md").relative_to(ROOT).as_posix()
     for row in rows:
@@ -70,10 +74,11 @@ def verify(queue_file=None, tfqm=None):
             owner = row["owner"]
             assert nodes[owner]["status_detail"] == "LEAN4_VERIFIED"
             assert node["status_detail"] == "DISCHARGED_PROOF_OBLIGATION"
-            assert any(e["from"] == owner and e["to"] == node["id"]
-                       and e["kind"] == "extends_to" for e in dag["edges"])
-        else:
-            assert node["status_detail"] == "OPEN_PROOF_OBLIGATION", node["id"]
+            assert owner in discharges[node["id"]]
+        elif node["status_detail"] != "OPEN_PROOF_OBLIGATION":
+            # A later batch may close a target that the historical ledger left open.
+            assert node["status_detail"] == "DISCHARGED_PROOF_OBLIGATION", node["id"]
+            assert discharges[node["id"]], node["id"]
     assert sum("owner" in row for row in rows) == 4
     for path in re.findall(r"\]\(([^)]+)\)", report):
         if not path.startswith("https://"):

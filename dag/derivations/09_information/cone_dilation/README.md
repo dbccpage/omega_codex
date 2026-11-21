@@ -35,7 +35,7 @@ supplied interval; no walk or step relation produces it here.
 ## Checks
 
 - Lean: [ConeDilation.lean](../../../../lean4/WitnessedDifference/ConeDilation.lean), receipt
-  [lean.json](lean.json): 12 theorems, axioms `propext` and `Quot.sound` only.
+  [lean.json](evidence/lean.json): 12 theorems, axioms `propext` and `Quot.sound` only.
 - Rust: [cone_dilation.rs](../../../../code/rust/checks/checks_g02/src/cone_dilation.rs) and
   [test_cone_dilation.rs](../../../../code/rust/checks/checks_g02/tests/test_cone_dilation.rs)
   (5 tests), exact rationals in one and two spatial dimensions: the OWE-6393 fixture

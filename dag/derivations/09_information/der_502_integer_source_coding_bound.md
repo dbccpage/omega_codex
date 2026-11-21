@@ -7,7 +7,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.SourceCoding"
 lean_file: "lean4/Computation/SourceCoding.lean"
-receipt: "dag/derivations/09_information/lean_receipts/computation_source_coding_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json"
 parents:
   - "OWE-01"
   - "DER-501"
@@ -112,7 +112,7 @@ Code: DER-501 `kraft_converse` turns the Shannon lengths into a prefix-free code
 
 ## §3. Lean Correspondence
 
-Module `Computation.SourceCoding` in `lean4/Computation/SourceCoding.lean`, receipt `dag/derivations/09_information/lean_receipts/computation_source_coding_verification.json` (62 theorems for the module; 38 bound to this node, the other 24 to DER-501). Axiom tally for the 38: Quot.sound, propext: 21; propext: 5; none: 12. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.SourceCoding` in `lean4/Computation/SourceCoding.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json` (62 theorems for the module; 38 bound to this node, the other 24 to DER-501). Axiom tally for the 38: Quot.sound, propext: 21; propext: 5; none: 12. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED), as written in Lean, with `total src = Σ n_i`, `cost src = Σ n_i l_i`, `selfProd src = Π n_i^n_i` for a list `src` of (count, length) pairs, and `lens cs` the (count, length) pairs of a list `cs` of (count, codeword) pairs:
 

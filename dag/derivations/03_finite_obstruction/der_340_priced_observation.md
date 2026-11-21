@@ -75,7 +75,7 @@ separates every such pair.
    infeasibility on the submitted negative example.
 
 The [Lean source](../../../lean4/PricedObservation.lean) and its
-[source-bound receipt](../../../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json)
+[source-bound receipt](lean_receipts/priced_observation_verification.json)
 cover 99 theorems. The receipt records 17 with no axioms, 29 using only
 `propext`, and 53 using `propext` and `Quot.sound`. DER-339 uses this
 generic decision-tree model via its repair-correctness equivalence.

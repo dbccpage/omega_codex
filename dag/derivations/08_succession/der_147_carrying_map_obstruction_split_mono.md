@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "1_MINIMAL_CHAIN_CORE"
 lean_module: "WitnessedDifference.CarryingMapObstruction"
 lean_file: "lean4/WitnessedDifference/CarryingMapObstruction.lean"
-receipt: "dag/derivations/08_succession/lean_receipts/wdp_carrying_map_obstruction_verification.json"
+receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_carrying_map_obstruction_verification.json"
 parents:
   - "DER-87"
   - "TFQ-0537"
@@ -85,7 +85,7 @@ the removal outcome is reached). `fixture_instance` shows the hypotheses are sat
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.CarryingMapObstruction` in `lean4/WitnessedDifference/CarryingMapObstruction.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_carrying_map_obstruction_verification.json`: 25 theorems, axiom tally Quot.sound, propext: 21; none: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.CarryingMapObstruction` in `lean4/WitnessedDifference/CarryingMapObstruction.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_carrying_map_obstruction_verification.json`: 25 theorems, axiom tally Quot.sound, propext: 21; none: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 25 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

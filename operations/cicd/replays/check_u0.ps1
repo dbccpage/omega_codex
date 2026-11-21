@@ -264,7 +264,7 @@ try {
     if ($ChoiceComparison) {
         $source = Join-Path $repo 'lean4/Owe200/ChoiceComparison.lean'
         $result = Invoke-Lean @("--root=$repo", $source)
-        $expected = Get-Content -LiteralPath (Join-Path $repo 'dag/derivations/01_pregenesis/owe_200/ChoiceComparison.axioms.txt') -Encoding UTF8
+        $expected = Get-Content -LiteralPath (Join-Path $repo 'dag/derivations/01_pregenesis/owe_200/evidence/ChoiceComparison.axioms.txt') -Encoding UTF8
         if ($result.Exit -ne 0 -or ($result.Lines -join "`n") -cne ($expected -join "`n")) {
             throw "OWE-200 Lean check or axiom census failed:`n$($result.Lines -join "`n")"
         }

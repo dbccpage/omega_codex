@@ -13,7 +13,7 @@ Keep the last recheck, task binding, and host custody fixed. The pinned fixture 
 
 This slice extends the finite manifest model from [DER-367](../woland_final_candidate/README.md). It ends before a new recheck under the successor. Live continuation admission and run replay remain outside the fixture. AuthorityEffect: None.
 
-Replay the [Lean receipt](lean_receipts/woland_acceptance_successor_verification.json) and the [Rust run](rust_verification.json) from the repository root.
+Replay the [Lean receipt](evidence/lean_receipts/woland_acceptance_successor_verification.json) and the [Rust run](evidence/rust_verification.json) from the repository root.
 
     cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.WolandAcceptanceSuccessor --verify-receipt
     cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_woland_acceptance_successor

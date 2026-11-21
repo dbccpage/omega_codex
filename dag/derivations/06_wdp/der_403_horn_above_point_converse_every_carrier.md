@@ -16,7 +16,7 @@ ledger_rows:
   - "N03"
 lean_module: "WitnessedDifference.HornAbovePointConverse"
 lean_file: "lean4/WitnessedDifference/HornAbovePointConverse.lean"
-receipt: "dag/derivations/06_wdp/lean_receipts/wdp_horn_above_point_converse_verification.json"
+receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_horn_above_point_converse_verification.json"
 lean_theorems:
   - "bool_pair_search"
   - "clause_search"
@@ -107,7 +107,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.HornAbovePointConverse`, file `lean4/WitnessedDifference/HornAbovePointConverse.lean`.
 - **Imports**: `HornSoundnessTransfer`. No Mathlib.
-- **Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_horn_above_point_converse_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
+- **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_horn_above_point_converse_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
 - **Source hash in the receipt**: `d00042bdb982f89ce76a894aecce027b638b397dbd4a4828cde24404260f0e45` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 14 theorems of the module; all 14 are listed in the front matter.
 

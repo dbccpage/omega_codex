@@ -17,7 +17,7 @@ ledger_rows:
   - "N05"
 lean_module: "WitnessedDifference.MorphismClasses"
 lean_file: "lean4/WitnessedDifference/MorphismClasses.lean"
-receipt: "dag/derivations/01_pregenesis/lean_receipts/wdp_morphism_classes_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json"
 lean_theorems:
   - "not_both"
   - "injective_of_ne"
@@ -136,7 +136,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.MorphismClasses`, file `lean4/WitnessedDifference/MorphismClasses.lean`.
 - **Imports**: `WitnessedDifference.PointedInitiality`. No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/wdp_morphism_classes_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `5d3f6b92065efb8885b492b1577dced8fb21f9b1a31201e39877510fba4e41fa` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 34 theorems of the module; 34 are bound to this node in the DAG.
 

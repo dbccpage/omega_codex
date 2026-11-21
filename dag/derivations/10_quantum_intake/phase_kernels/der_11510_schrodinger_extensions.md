@@ -3,11 +3,11 @@
 ## Source and Scope
 
 - Lean modules and receipts:
-  - `lean4/PhaseKernels/RootOrderAllModuli.lean` (`dag/derivations/10_quantum_intake/phase_kernels/root_order_all_moduli/lean.json`)
-  - `lean4/PhaseKernels/PlaceQuadraticCalculus.lean` (`dag/derivations/10_quantum_intake/phase_kernels/place_quadratic_calculus/lean.json`)
-  - `lean4/PhaseKernels/DestinationCost.lean` (`dag/derivations/10_quantum_intake/phase_kernels/destination_cost/lean.json`)
-  - `lean4/PhaseKernels/QiMatrixCayley.lean` (`dag/derivations/10_quantum_intake/phase_kernels/qi_matrix_cayley/lean.json`)
-  - `lean4/PhaseKernels/ClassicalBranchResidual.lean` (`dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json`)
+  - `lean4/PhaseKernels/RootOrderAllModuli.lean` (`dag/derivations/10_quantum_intake/phase_kernels/root_order_all_moduli/evidence/lean.json`)
+  - `lean4/PhaseKernels/PlaceQuadraticCalculus.lean` (`dag/derivations/10_quantum_intake/phase_kernels/place_quadratic_calculus/evidence/lean.json`)
+  - `lean4/PhaseKernels/DestinationCost.lean` (`dag/derivations/10_quantum_intake/phase_kernels/destination_cost/evidence/lean.json`)
+  - `lean4/PhaseKernels/QiMatrixCayley.lean` (`dag/derivations/10_quantum_intake/phase_kernels/qi_matrix_cayley/evidence/lean.json`)
+  - `lean4/PhaseKernels/ClassicalBranchResidual.lean` (`dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/evidence/lean.json`)
 - Rust kernels and check: `code/rust/src/spine/information/phase_kernels/{root_order_all_moduli,place_quadratic_calculus,destination_cost,qi_matrix_cayley,classical_branch_residual}.rs`, `code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs`.
 
 ## Results Checked on Terms

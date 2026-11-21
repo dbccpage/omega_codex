@@ -25,7 +25,7 @@ test_tiers:
 
 ## §2. Formal Proof Correspondence
 
-The [Lean source](../../../lean4/WitnessedDifference/ReconstructionCertificate.lean) derives its realization from finite symmetry, inverse, transport, basis and receipt checks. Its general nonsymmetric rejection theorem covers every candidate witness. Positive A and indefinite I3 are accepted explicit examples. The [source-bound receipt](reconstruction_certificate/lean.json) records every named theorem and actual axiom dependencies. No completeness, rank-stabilization, uniqueness, positivity or physical continuation result is asserted here.
+The [Lean source](../../../lean4/WitnessedDifference/ReconstructionCertificate.lean) derives its realization from finite symmetry, inverse, transport, basis and receipt checks. Its general nonsymmetric rejection theorem covers every candidate witness. Positive A and indefinite I3 are accepted explicit examples. The [source-bound receipt](reconstruction_certificate/evidence/lean.json) records every named theorem and actual axiom dependencies. No completeness, rank-stabilization, uniqueness, positivity or physical continuation result is asserted here.
 
 ## §3. Computational Complexity / Mechanics
 
@@ -33,4 +33,4 @@ The Rust kernel validates dynamic array shape and canonical rational scalars bef
 
 ## §4. Falsification Criteria / Negative Controls
 
-The nonsymmetric table [[1,1,-1],[-1,1,1],[-1,-1,1]] satisfies the old arithmetic checks but fails the new independent symmetry guard. Singular metrics, invalid transport, mismatched receipts and invalid raw rationals are refused. A nonlinear continuation of A gives +2 where the modeled next comparison is -2. Original supplied bytes are retained in the [source manifest](reconstruction_certificate/sources/manifest.json), distinct from the native results in [validation](reconstruction_certificate/validation.json).
+The nonsymmetric table [[1,1,-1],[-1,1,1],[-1,-1,1]] satisfies the old arithmetic checks but fails the new independent symmetry guard. Singular metrics, invalid transport, mismatched receipts and invalid raw rationals are refused. A nonlinear continuation of A gives +2 where the modeled next comparison is -2. Original supplied bytes are retained in the [source manifest](reconstruction_certificate/sources/manifest.json), distinct from the native results in [validation](reconstruction_certificate/evidence/validation.json).

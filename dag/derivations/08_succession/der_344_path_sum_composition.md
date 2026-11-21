@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PathSum"
 lean_file: "lean4/WitnessedDifference/PathSum.lean"
-receipt: "dag/derivations/08_succession/lean_receipts/wdp_path_sum_verification.json"
+receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_path_sum_verification.json"
 parents:
   - "OWE-01"
   - "OWE-03"
@@ -71,7 +71,7 @@ Step 5 (fixtures). Decided by evaluation.
 | Integer carrier, cost, sign kernel | `intAmps`, `sq`, `signK` |
 | Sign fixtures | `sign_two_step`, `sign_single_sum_zero`, `sign_linear_cancels` |
 
-All 15 theorems are in namespace `WitnessedDifference.PathSum`; their axioms are within `propext` and `Quot.sound` (receipt `dag/derivations/08_succession/lean_receipts/wdp_path_sum_verification.json`).
+All 15 theorems are in namespace `WitnessedDifference.PathSum`; their axioms are within `propext` and `Quot.sound` (receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_path_sum_verification.json`).
 
 ## §4. Admissions and Neighbours
 

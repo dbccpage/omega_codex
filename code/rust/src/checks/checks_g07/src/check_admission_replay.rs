@@ -34,7 +34,7 @@ use std::path::Path;
 use std::process::{Command, Stdio};
 use std::time::{Duration, Instant};
 
-pub const CUSTODY: &str = "dag/derivations/06_wdp/route/2026-11-06-admission-replay-source-custody.json";
+pub const CUSTODY: &str = "dag/derivations/06_wdp/route/evidence/2026-11-06-admission-replay-source-custody.json";
 pub const ADAPTER: &str = "lean4/AdmissionReplay.lean";
 
 /// A recognized boundary frame in the DER-33 presentation vocabulary.

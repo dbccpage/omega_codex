@@ -47,7 +47,7 @@ and distance above are chosen, not derived.
 ## Checks
 
 - Lean: [ScalarWalkNoMixing.lean](../../../../lean4/WitnessedDifference/ScalarWalkNoMixing.lean),
-  receipt [lean.json](lean.json): 22 theorems, axioms `propext` and `Quot.sound` only.
+  receipt [lean.json](evidence/lean.json): 22 theorems, axioms `propext` and `Quot.sound` only.
 - Rust: [scalar_walk_no_mixing.rs](../../../../code/rust/checks/checks_g02/src/scalar_walk_no_mixing.rs)
   and [test_scalar_walk_no_mixing.rs](../../../../code/rust/checks/checks_g02/tests/test_scalar_walk_no_mixing.rs)
   (6 tests, exact arithmetic): the `p = 5, 7` census, the `p = 3` and `p = 4` mixers, single-term

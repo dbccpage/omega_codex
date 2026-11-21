@@ -72,7 +72,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: An arbitrary `R : Type` with `Scalars R`; integer frequencies `k : Int`; finite Laurent polynomials as lists `List (Int × R)`; the fixture carrier `Int` (`intScalars`).
 
 ### 1.4 Governing Obligation
-Keep the 27 theorems of `FiniteToContinuum.DyadicCharacterStabilization` (`lean4/FiniteToContinuum/DyadicCharacterStabilization.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 27 theorems of `FiniteToContinuum.DyadicCharacterStabilization` (`lean4/FiniteToContinuum/DyadicCharacterStabilization.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: The node record and the Lean header do not name one of the four kinds (formal distinction, structural obstruction, operational specification, performed witnessing). Read by content, and this is a reading of this manuscript and not a recorded label: formal distinction (identities for character sums along a tower of supplied roots), with a structural obstruction in the fixture `no_integer_dyadic_root`: the integers carry no primitive `2^n`-th root for `n ≥ 2`. It is not an operational specification and not a performed witnessing. The DAG gives it `evidence_class` `FORMALLY_CORRESPONDENT`.
@@ -89,7 +89,7 @@ Keep the 27 theorems of `FiniteToContinuum.DyadicCharacterStabilization` (`lean4
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.DyadicCharacterStabilization`
 - **Source File**: `lean4/FiniteToContinuum/DyadicCharacterStabilization.lean`
-- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json` (`verified`: true; `theorems_checked`: 27; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699`)
+- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json` (`verified`: true; `theorems_checked`: 27; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699`)
 - **Direct imports recorded in the receipt**: `lean4/FiniteToContinuum/CharacterOrthogonality.lean`
 - **Legacy source and differences**: Per the node statement and the Lean header, a port with new statements of the finite part of `atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean` (`circleCharacter_trivial_iff`, `finiteCircleAverage_eq`, `finiteCircleAverage_eq_haar`, `dyadic_character_haar_limit`, `polynomial_haar_limit`) and of sections 1 and 2 of `code/continuous_haar_limit.py`, whose `discrete_sum_at_level` returns the indicator by definition and evaluates no character. Here a character sum is computed. The legacy Lean file is present in this checkout and uses Mathlib; it is not built here. `continuous_haar_limit.py` is not present in this checkout.
 
@@ -150,7 +150,7 @@ All 27 theorems bound to this node, with the axiom dependencies the receipt reco
 - `int_level_one_sums`: `Quot.sound`, `propext`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 27 theorems: Quot.sound, propext: 15; none: 3; propext: 9. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`.
+The receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 27 theorems: Quot.sound, propext: 15; none: 3; propext: 9. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`.
 
 ---
 

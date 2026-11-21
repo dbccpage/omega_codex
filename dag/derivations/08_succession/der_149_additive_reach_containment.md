@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "5_INTERNAL_METATHEORY"
 lean_module: "WitnessedDifference.AdditiveReachContainment"
 lean_file: "lean4/WitnessedDifference/AdditiveReachContainment.lean"
-receipt: "dag/derivations/08_succession/lean_receipts/wdp_additive_reach_containment_verification.json"
+receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_additive_reach_containment_verification.json"
 parents:
   - "DER-18"
   - "OWE-01"
@@ -104,7 +104,7 @@ present terms, rises by two in one step on a state with off-term mass).
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.AdditiveReachContainment` in `lean4/WitnessedDifference/AdditiveReachContainment.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_additive_reach_containment_verification.json`: 84 theorems, axiom tally Quot.sound, propext: 57; none: 25; propext: 2. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.AdditiveReachContainment` in `lean4/WitnessedDifference/AdditiveReachContainment.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_additive_reach_containment_verification.json`: 84 theorems, axiom tally Quot.sound, propext: 57; none: 25; propext: 2. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 84 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

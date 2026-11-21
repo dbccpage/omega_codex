@@ -26,7 +26,7 @@ QM_020's algebraic normalization redundancy is the matched statement. The Lean t
 
 [TFQ-0006 at `5938a7b57`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/5938a7b57/dag/derivations/08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md) · [QM_020 source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/5938a7b57/dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md).
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9154) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/ConditionalCoordinateLift.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs) · [DER-9153](../return_pairing_bridge/README.md).
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9154) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/ConditionalCoordinateLift.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g07/tests/test_conditional_coordinate_lift.rs) · [DER-9153](../return_pairing_bridge/README.md).
 
 [The complete 25-slot route and its retained branches](route.md).
 

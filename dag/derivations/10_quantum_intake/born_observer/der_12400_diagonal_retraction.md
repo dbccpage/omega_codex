@@ -7,7 +7,7 @@ retraction law; reuse DER-263's finite phase-average identities with normalizati
 
 - Lean: [`lean4/BornObserver/DiagonalRetraction.lean`](../../../../lean4/BornObserver/DiagonalRetraction.lean),
   27 theorems, imports `WitnessedDifference.ShadowPhaseBlindDescent` (DER-263), axioms within
-  `propext` and `Quot.sound`. Receipt: [`lean.json`](lean.json).
+  `propext` and `Quot.sound`. Receipt: [`evidence/lean.json`](evidence/lean.json).
 - Rust: [`diagonal_retraction.rs`](../../../../code/rust/src/spine/information/diagonal_retraction.rs),
   test [`test_diagonal_retraction.rs`](../../../../code/rust/checks/checks_g07/tests/test_diagonal_retraction.rs)
   (7 tests), mutations

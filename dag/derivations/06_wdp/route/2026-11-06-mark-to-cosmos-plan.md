@@ -27,7 +27,7 @@ The WDP sources below are pinned to TFQM `1a7263e924accae0e114ab258b1747a84f6930
 | 7. Genesis language | `AdmitCore` and its quotation/import boundary as a comparison model. | This fragment allows zero-arity forms and repeated admissions and has no executable impose rule. It is not identical to Omega's positive-arity `Item4` model. |
 | 8. WDP | Existing execution adapters, repair and report obstructions, quantum composition, finite duality and query completion. | Connect to the mathematical owner already implementing each operation. |
 
-Reading coverage: primary guidance and selected foundational sections across all eight directories, plus the current H3 seed, feedback reachability theorem, and raising implementation. The [source record](2026-11-06-mark-to-cosmos-sources.json) gives file paths, hashes and reading scopes. This is a construction plan, not a claim to have audited every lesson or the entire 5,000-line Genesis Ongoing declaration census.
+Reading coverage: primary guidance and selected foundational sections across all eight directories, plus the current H3 seed, feedback reachability theorem, and raising implementation. The [source record](evidence/2026-11-06-mark-to-cosmos-sources.json) gives file paths, hashes and reading scopes. This is a construction plan, not a claim to have audited every lesson or the entire 5,000-line Genesis Ongoing declaration census.
 
 ## Build order and concrete exits
 
@@ -95,7 +95,7 @@ For every working slice, hold its protected tasks fixed and remove or weaken one
 
 Report costs separately: admitted data, forms, instances, persistent requirements, history storage and execution budget. A minimum names its comparison class and cost. Prefer the smaller successful package within that comparison; do not call an unsearched package globally minimal.
 
-Each completed slice should leave one runnable example, its explicit inputs, exact output, theorem/axiom report, targeted adversarial controls and the next unresolved interface. New files stay in Omega. Historical evidence and the older [finite route snapshot](2026-11-06-finite-route.json) remain unchanged.
+Each completed slice should leave one runnable example, its explicit inputs, exact output, theorem/axiom report, targeted adversarial controls and the next unresolved interface. New files stay in Omega. Historical evidence and the older [finite route snapshot](evidence/2026-11-06-finite-route.json) remain unchanged.
 
 [construction]: https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/1a7263e924accae0e114ab258b1747a84f693080/atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/derivations/genesis_construction.md
 [construction-lean]: https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/1a7263e924accae0e114ab258b1747a84f693080/atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/GenesisConstruction.lean

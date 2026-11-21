@@ -33,7 +33,7 @@ and integration contract; its reported 544 Rust / 72 Python test results and
 ## Campaign correspondence
 
 The complete machine-readable path inventory is
-[`campaign_manifest.json`](campaign_manifest.json). Original module receipts
+[`evidence/campaign_manifest.json`](evidence/campaign_manifest.json). Original module receipts
 and historical execution records are retained.
 
 | Original nodes | Lean module | Rust kernel under `code/rust/src/spine/information/` | Scope retained |
@@ -123,7 +123,7 @@ actual Lean/Rust comparisons over every binary report/readout table of lengths
 positive/negative certificate acceptance and a smaller Lean capacity of 2.
 The production 4,096-record limit is exercised by explicit Rust refusal tests.
 
-See [`verification.json`](verification.json) for commands, actual outcomes and
+See [`evidence/verification.json`](evidence/verification.json) for commands, actual outcomes and
 source bindings. A normal workspace test run can skip environment-gated Lean
 execution; only the explicit enabled runs establish that those tests executed.
 The receipt generator reports every theorem's actual dependency set. No
@@ -152,7 +152,7 @@ The subsequent full offline workspace rerun passed at the review base
 `daa9cec2eb58801d859bf38ee8b737960dd1c066`: 5,266 passed, zero failed and 67
 ignored across 755 test targets. Concurrency was limited to one build job and
 two test threads. Separate required gates and enabled LGGR replays are recorded
-in [`workspace_completion.json`](workspace_completion.json), with compressed
+in [`evidence/workspace_completion.json`](evidence/workspace_completion.json), with compressed
 logs, exact source/artifact hashes and the disposable-output cleanup record.
 The earlier disk-limited record remains unchanged. The archive relocation in
 main PR #350 is a later integration step; this checkpoint does not certify that
@@ -171,7 +171,7 @@ audit policy, with a matching Git source binding. That policy label is scoped
 to the stated certificate contracts and recorded checks. The H execution
 receipt binds its Rust check, Lean module/receipt and imports; the broader Rust
 kernel, DAG and workspace belong to the separate
-[`publication_verification.json`](publication_verification.json) record.
+[`evidence/publication_verification.json`](evidence/publication_verification.json) record.
 The integrated verification results and preservation checks are recorded
 there. Main continued changing in parallel; later commits are outside this
 pinned verification snapshot. No OWE is closed and no term is retired.

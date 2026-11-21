@@ -1,0 +1,86 @@
+"""Bind the later native and TFQM graphs to the Atlas without moving its claim references.
+
+Run with --root pointing to a Git clone containing --revision. The source
+tree stays read-only. The claim map and its source line numbers keep their
+original revision. Changes to the spine, terms, or linked IDs require review.
+"""
+import argparse
+import base64
+import gzip
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+
+
+PAGE = Path(__file__).resolve().parents[2] / "atlas/reconstruction_map.html"
+
+
+def embedded(html, key):
+    match = re.search(r'<script type="application/octet-stream" id="' + key + r'">([^<]+)</script>', html)
+    if not match:
+        raise ValueError(f"Missing {key} in Atlas page")
+    return json.loads(gzip.decompress(base64.b64decode(match[1], validate=True)))
+
+
+def read_edition(html):
+    data = embedded(html, "snapshot")
+    edition = embedded(html, "edition")
+    if edition["claim_revision"] != data["revision"]:
+        raise ValueError("Edition was built for a different claim map")
+    data["nodes"].update(edition["nodes"])
+    data["edges"].extend(edition["edges"])
+    data["dag_revision"] = edition["revision"]
+    data["tfqm"] = edition["tfqm"]
+    return data
+
+
+def git_read(root, *args):
+    return subprocess.check_output(["git", "-C", str(root), *args])
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--root", type=Path, default=Path.cwd())
+    parser.add_argument("--revision", help="Git commit to publish; defaults to the current map edition")
+    args = parser.parse_args()
+    html = PAGE.read_text(encoding="utf-8")
+    base = embedded(html, "snapshot")
+    ref = args.revision or embedded(html, "edition")["revision"]
+    rev = git_read(args.root, "rev-parse", "--verify", ref+"^{commit}").decode().strip()
+    raw = git_read(args.root, "show", rev+":dag/derivation_dag.json")
+    dag = json.loads(raw)
+    spine = json.loads(git_read(args.root, "show", rev+":dag/codex_spine.json"))
+    nodes = {n["id"]: n for n in dag["nodes"]}
+    if len(nodes) != len(dag["nodes"]) or not base["nodes"].keys() <= nodes.keys():
+        raise ValueError("Review removed or duplicate native nodes")
+    if spine != base["spine"] or dag["terms_catalog"] != base["terms"]:
+        raise ValueError("Review the spine and term suppliers before refreshing")
+    for key, old in base["nodes"].items():
+        if any(old[k] != nodes[key][k] for k in ("title", "code")):
+            raise ValueError(f"Review the historical claim mapping at {key}")
+    edges = base["edges"]
+    if dag["edges"][:len(edges)] != edges:
+        raise ValueError("Review changed historical edges before refreshing")
+    if any(e[k] not in nodes for e in dag["edges"] for k in ("from", "to")):
+        raise ValueError("Unknown native edge endpoint")
+    source = dag["source_graphs"]["tfqm"]
+    graph = source["graph"]
+    ids = {n["id"] for n in graph["nodes"]}
+    if len(ids) != len(graph["nodes"]) or any((set(r["inputs"]) | {r["output"]}) - ids for r in graph["routes"]):
+        raise ValueError("Invalid TFQM route or repeated node")
+    changed = {k: n for k,n in nodes.items() if n != base["nodes"].get(k)}
+    edition = dict(revision=rev, claim_revision=base["revision"], dag_sha256=hashlib.sha256(raw).hexdigest(),
+                   nodes=changed, edges=dag["edges"][len(edges):], tfqm=source)
+    payload = json.dumps(edition, ensure_ascii=False, separators=(",", ":")).encode()
+    encoded = base64.b64encode(gzip.compress(payload, mtime=0)).decode()
+    html, count = re.subn(r'(?<=id="edition">)[^<]*(?=</script>)', encoded, html)
+    if count != 1:
+        raise ValueError("Expected one edition payload")
+    PAGE.write_text(html, encoding="utf-8")
+    print(f"{rev[:12]} · {len(nodes)} native nodes · {len(ids)} TFQM nodes · {len(graph['routes'])} TFQM routes")
+
+
+if __name__ == "__main__":
+    main()

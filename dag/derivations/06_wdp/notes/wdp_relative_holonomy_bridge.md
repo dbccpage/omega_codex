@@ -1,7 +1,7 @@
 # Relative holonomy bridge (second slice of the three-principles study)
 
 Module: `lean4/WitnessedDifference/RelativeHolonomyBridge.lean`, DAG node DER-195.
-Receipt: `dag/derivations/integration/lean_receipts/wdp_relative_holonomy_bridge_verification.json` (43 theorems; axioms used
+Receipt: `dag/derivations/integration/evidence/lean_receipts/wdp_relative_holonomy_bridge_verification.json` (43 theorems; axioms used
 are `propext` and `Quot.sound` only).
 Finite check: `code/rust/checks/checks_g05/src/bin/check_relative_holonomy_bridge.rs`, label FINITE_COMPUTATION.
 

@@ -21,7 +21,7 @@ ledger_rows:
   - "N05"
 lean_module: "WitnessedDifference.PointingExtraction"
 lean_file: "lean4/WitnessedDifference/PointingExtraction.lean"
-receipt: "dag/derivations/06_wdp/lean_receipts/wdp_pointing_extraction_verification.json"
+receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_pointing_extraction_verification.json"
 lean_theorems:
   - "singleEdge_irrefl"
   - "singleEdge_pair_unique"
@@ -114,7 +114,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.PointingExtraction`, file `lean4/WitnessedDifference/PointingExtraction.lean`.
 - **Imports**: `WitnessedDifference.LocatedCellPrices`. No Mathlib.
-- **Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_pointing_extraction_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
+- **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_pointing_extraction_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
 - **Source hash in the receipt**: `9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 14 theorems of the module; all 14 are listed in the front matter.
 

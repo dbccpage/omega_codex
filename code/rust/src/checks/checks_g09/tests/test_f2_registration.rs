@@ -34,8 +34,8 @@ fn names() -> Vec<String> {
 
 #[test]
 fn registration_custody_and_graph_binding() {
-    let r = data(&format!("{DIR}/lean.json"));
-    let m = data(&format!("{DIR}/registration.json"));
+    let r = data(&format!("{DIR}/evidence/lean.json"));
+    let m = data(&format!("{DIR}/evidence/registration.json"));
     assert_eq!(m["registered_der_node"], "DER-9127");
     assert_eq!(m["module"], MODULE);
     for flag in ["complete_f2_import", "lggr_deletion_eligible"] {
@@ -55,9 +55,9 @@ fn registration_custody_and_graph_binding() {
         .unwrap();
     assert!(historical.status.success(), "historical manifest blob must be available");
     assert_eq!(sha256_hex(&historical.stdout), m["historical_manifest_sha256"]);
-    assert_eq!(hash(&format!("{DIR}/lean.json")), m["receipt_sha256"]);
+    assert_eq!(hash(&format!("{DIR}/evidence/lean.json")), m["receipt_sha256"]);
     assert_eq!(
-        hash(&format!("{DIR}/theorem_types.txt")),
+        hash(&format!("{DIR}/evidence/theorem_types.txt")),
         m["theorem_types_sha256"]
     );
     assert_eq!(r["source"], SOURCE);
@@ -94,7 +94,7 @@ fn registration_custody_and_graph_binding() {
         .unwrap();
     assert_eq!(n["artifacts"]["lean_file"], SOURCE);
     assert_eq!(n["artifacts"]["lean_module"], MODULE);
-    assert_eq!(n["artifacts"]["receipt_json"], format!("{DIR}/lean.json"));
+    assert_eq!(n["artifacts"]["receipt_json"], format!("{DIR}/evidence/lean.json"));
     assert_eq!(n["artifacts"]["lean_theorems"], json!(ns));
     for (from, kind) in [
         ("OWE-01", "supplies_terms"),
@@ -122,7 +122,7 @@ fn registered_types_and_axioms_replay() {
     assert!(types.ok(), "{}", types.out);
     assert_eq!(
         types.out.replace("\r\n", "\n"),
-        read(&format!("{DIR}/theorem_types.txt"))
+        read(&format!("{DIR}/evidence/theorem_types.txt"))
     );
     let mut text = H.original();
     for n in &ns {
@@ -130,7 +130,7 @@ fn registered_types_and_axioms_replay() {
     }
     let ax = H.compile(&text);
     assert!(ax.ok(), "{}", ax.out);
-    let receipt = data(&format!("{DIR}/lean.json"));
+    let receipt = data(&format!("{DIR}/evidence/lean.json"));
     let mut expected = String::new();
     for n in &ns {
         let deps: Vec<_> = receipt["dependencies"][n]

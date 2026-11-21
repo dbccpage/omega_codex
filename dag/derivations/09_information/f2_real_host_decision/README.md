@@ -17,7 +17,7 @@ Scoped Lean 4.33.0 development for **Milestone C** (and partial **Milestone D** 
 
 - Append Part 3b of `RealHostReductions.lean` (`RealHostPackage` conditional specialization, `rat_f2_end_to_end`, retained boundary/bowl/cusp/jump counterexamples).
 - Add `OracleSuffix.lean`, `sources.json`, `axioms.txt`, `theorem_types.txt`, `comparison.tsv`, and the independent Rust checker `code/rust/checks/checks_g09/tests/test_f2_real_host_decision.rs`.
-- Complete **Milestone E** (`gemini/f2-dag-registration` — DAG/spine/atlas registration, `lean.json` receipts, census updates, full workspace check, and final 8-part decision packet).
+- Complete **Milestone E** (`gemini/f2-dag-registration` — DAG/spine/atlas registration, `evidence/lean.json` receipts, census updates, full workspace check, and final 8-part decision packet).
 - Partial-closure status preserved: no Cauchy-complete real host is constructed; `OWE-46` and `OWE-204` remain `OWED`.
 
 ## Verification

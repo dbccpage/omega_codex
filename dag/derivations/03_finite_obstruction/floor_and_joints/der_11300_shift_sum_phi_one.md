@@ -6,7 +6,7 @@ In lean4/WitnessedDifference/ShiftSumPhiOne.lean (new core-only derivation on Wi
 
 ## Axiom dependencies
 
-From the receipt `dag/derivations/03_finite_obstruction/floor_and_joints/shift_sum_phi_one_lean.json`, toolchain leanprover/lean4:v4.33.0. `rowSum_mono`, `upper_congr`, `upper_mono`, `upper_add`, `gridSum_succ`, `gridSum_split`, `shiftSum_doubled`, `loopSum_antisymmetric`, `shiftSum_antisymmetric`, `cost3_antisymmetric_iff`, `minimisers_agree`, `shiftSum_ge_twoWay`, `pair_floor_attained`, `phi1_K3_unfold`, `phi1_K3_least`, `path_vs_complete`, `tri_cost`, `swapState_least_gap` use `propext` and `Quot.sound`; `triState_table_fin`, `triState_table`, `triState_antisymmetric_fin` use no axioms.
+From the receipt `dag/derivations/03_finite_obstruction/floor_and_joints/evidence/shift_sum_phi_one_lean.json`, toolchain leanprover/lean4:v4.33.0. `rowSum_mono`, `upper_congr`, `upper_mono`, `upper_add`, `gridSum_succ`, `gridSum_split`, `shiftSum_doubled`, `loopSum_antisymmetric`, `shiftSum_antisymmetric`, `cost3_antisymmetric_iff`, `minimisers_agree`, `shiftSum_ge_twoWay`, `pair_floor_attained`, `phi1_K3_unfold`, `phi1_K3_least`, `path_vs_complete`, `tri_cost`, `swapState_least_gap` use `propext` and `Quot.sound`; `triState_table_fin`, `triState_table`, `triState_antisymmetric_fin` use no axioms.
 
 ## Finite check
 

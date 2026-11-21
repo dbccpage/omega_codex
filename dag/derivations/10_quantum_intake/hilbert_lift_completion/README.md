@@ -8,7 +8,7 @@ Bessel-type truncation, the norm chain sup² ≤ ℓ²² ≤ ℓ¹², and a harm
 constructive rationals that is ℓ²-Cauchy and not ℓ¹-Cauchy. The continuum completion is out
 of scope and IMG-03 stays open.
 
-- Receipt: [lean.json](lean.json) (53 theorems, `propext` and `Quot.sound`).
+- Receipt: [lean.json](evidence/lean.json) (53 theorems, `propext` and `Quot.sound`).
 - Rust: `code/rust/checks/checks_g07/tests/test_hilbert_lift_completion.rs` and the statement
   mutations `code/rust/checks/checks_g09/tests/test_hilbert_lift_completion_mutations.rs`
   (run with `OMEGA_TEST_LEAN_MUTATIONS=1`).

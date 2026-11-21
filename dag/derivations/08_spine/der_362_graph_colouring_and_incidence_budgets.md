@@ -40,7 +40,7 @@ large budgets on unlinked incidences in DER-346.
 ## §3. Evidence
 
 [IncidenceGraphBudgets.lean](../../../lean4/IncidenceGraphBudgets.lean) and
-its [source-bound receipt](../../../dag/derivations/08_spine/lean_receipts/incidence_graph_budgets_verification.json)
+its [source-bound receipt](evidence/lean_receipts/incidence_graph_budgets_verification.json)
 record two constructive Lean theorems. The
 [Rust distinction suite](../../../code/rust/tests/spine/distinction.rs)
 compares direct graph-colouring search with independent colouring of the

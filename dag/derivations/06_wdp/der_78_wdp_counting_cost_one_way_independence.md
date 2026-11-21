@@ -57,7 +57,7 @@ Establish and check the invariant declarations in `WitnessedDifference.CountingF
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.CountingFailure`
 - **Source File**: `lean4/WitnessedDifference/CountingFailure.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_counting_failure_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `independent_of_probe`
@@ -85,7 +85,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.CountingFailure` for which the target invariant fails in `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_counting_failure_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.CountingFailure` for which the target invariant fails in `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

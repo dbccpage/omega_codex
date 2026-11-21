@@ -37,7 +37,7 @@ In lean4/WitnessedDifference/UnorderedPointing.lean (section E of lean4/Handoffs
 
 ## §2. Formal Proof Correspondence
 
-From the receipt `dag/derivations/01_pregenesis/lean_receipts/wdp_unordered_pointing_verification.json`, toolchain leanprover/lean4:v4.33.0. `uhom_ext`, `not_ne_self` and `uhom_ordered_of_oneway` use no axioms. `no_initial_unordered`, `s2_id_ne_swap` and `d2_swap_not_uhom` use `propext`. `d2_initial_unordered_oneway` uses `Quot.sound`.
+From the receipt `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_unordered_pointing_verification.json`, toolchain leanprover/lean4:v4.33.0. `uhom_ext`, `not_ne_self` and `uhom_ordered_of_oneway` use no axioms. `no_initial_unordered`, `s2_id_ne_swap` and `d2_swap_not_uhom` use `propext`. `d2_initial_unordered_oneway` uses `Quot.sound`.
 
 ## §3. Computational Complexity / Mechanics
 

@@ -30,4 +30,4 @@ lake env lean lean4/WitnessedDifference/FirstThings.lean
 cargo run --offline --locked --manifest-path code/rust/src/tools/first_things_review/Cargo.toml --bin check_floor
 ```
 
-[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9143) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/FirstThings.lean) · [Lean receipt](../lean_receipts/first_things_verification.json) · [Rust](../../../../code/rust/src/tools/first_things_review/bin/check_floor.rs) · [Finite census](evidence/floor_census.json) · [Scenario reviews](review.md).
+[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9143) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/FirstThings.lean) · [Lean receipt](../evidence/lean_receipts/first_things_verification.json) · [Rust](../../../../code/rust/src/tools/first_things_review/bin/check_floor.rs) · [Finite census](evidence/floor_census.json) · [Scenario reviews](review.md).

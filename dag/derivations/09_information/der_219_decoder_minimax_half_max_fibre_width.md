@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.DecoderMinimax"
 lean_file: "lean4/WitnessedDifference/DecoderMinimax.lean"
-receipt: "dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_decoder_minimax_verification.json"
 parents:
   - "OWE-01"
   - "DER-153"
@@ -75,7 +75,7 @@ Step 8 (negative fixtures). `reportOnly_needed`: the evaluator `2 * legF x`, whi
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.DecoderMinimax` in `lean4/WitnessedDifference/DecoderMinimax.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json`: the receipt records 37 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 19; none: 9; propext: 9. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.DecoderMinimax` in `lean4/WitnessedDifference/DecoderMinimax.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_decoder_minimax_verification.json`: the receipt records 37 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 19; none: 9; propext: 9. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 37 theorems of the receipt are bound to this node.
 

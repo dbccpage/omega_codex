@@ -537,7 +537,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                     .map(|r| format!("{} ({})", text(r.at("check")), text(r.at("status"))))
                     .collect();
                 reasons.push(format!(
-                    "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/gated_execution_receipts/: {}. An ungated run skips them and exits 0, so presence is not execution evidence.",
+                    "Gated check(s) without a current, clean execution receipt in dag/derivations/integration/verification/evidence/gated_execution_receipts/: {}. An ungated run skips them and exits 0, so presence is not execution evidence.",
                     unverified.join(", ")
                 ));
             }

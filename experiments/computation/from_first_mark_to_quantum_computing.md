@@ -26,7 +26,7 @@ Binary coding of marks also does not automatically preserve every operational
 or time-cost property of a rewriting implementation.
 
 Sources: [the detailed proofs](computation_proofs.md#1-rewriting-over-marks-and-turing-machines),
-[DER-187 machine-to-rewriting simulation](../../dag/derivations/07_computation/der_187_turing_rewriting.md),
+[DER-187 machine-to-rewriting simulation](../../dag/derivations/29_computation/der_187_turing_rewriting.md),
 and [Mathlib's evaluator construction](https://leanprover-community.github.io/mathlib4_docs/Mathlib/Computability/TuringMachine/ToPartrec.html).
 
 ## 2. The extra step from computability to complexity
@@ -114,7 +114,7 @@ workspace overhead must be bounded relative to that circuit.
 
 DER-183 checks that the Boolean embedding is self-inverse, injective, and
 reads f in the second slot when that slot starts at false.
-[DER-183 reversible embedding](../../dag/derivations/07_computation/der_183_boole_from_difference.md)
+[DER-183 reversible embedding](../../dag/derivations/29_computation/der_183_boole_from_difference.md)
 
 To represent the resulting permutation as a unitary map, supply a complex
 inner-product space with an orthonormal basis indexed by the classical states.

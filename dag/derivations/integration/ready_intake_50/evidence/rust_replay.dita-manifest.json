@@ -1,0 +1,50 @@
+{
+  "command": "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p theory_of_finite_qm --test ready_intake --test ready_followup",
+  "toolchain": "1.99.0",
+  "exit_code": 0,
+  "passed": [
+    "inertia::tests::arbitrary_precision_fixture_arithmetic",
+    "inertia::tests::outside_the_four_depths_is_refused",
+    "inertia::tests::sylvester_sign_counts_on_small_matrices",
+    "helstrom_transport",
+    "rational_sphere_colouring",
+    "rotation_half_step",
+    "spectrum::tests::negative_non_real_roots_are_refused",
+    "spectrum::tests::unit_charpoly_and_roots_of_heisenberg_bond",
+    "peres_and_cabello",
+    "spectrum::tests::unit_partial_trace_inverts_kron",
+    "stabilizer_distance",
+    "spectrum::tests::unit_irrational_root_is_enclosed_by_sturm",
+    "gradient_descent_criterion",
+    "inertia::tests::four_finite_inertias_are_the_selected_observations"
+  ],
+  "ignored": 0,
+  "filtered": 0,
+  "sources": {
+    "code/rust/src/quantum_physics/src/difference_transport_channel.rs": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
+    "code/rust/src/quantum_physics/src/kochen_specker.rs": "cc0a7449605c147cff37569a3dfbe847d5b782270e07bf5c5ed4a524248dfbaf",
+    "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
+    "code/rust/src/linear_algebra/src/gauge_pair_transport.rs": "dc97426a64fd18de652a9e08da27ff5b95357d94792da44df387712d87681d68",
+    "code/rust/src/tfqm_import/qm/born_effect_valuation.rs": "e6f6219dd100f45e078de5084ae3215e655ea8127c31d59270e290d985237d7d",
+    "code/rust/src/tfqm_import/qm/campaigns/gleason.rs": "83de9c4539f75b8769d5dc5f4c40ff7ea7f0c8c8a470544c60d3c5aa994bd779",
+    "code/rust/src/tfqm_import/qm/discrete_time_stone.rs": "ef82e159783288894401f0be81f20f5a5ffc7ba95c9eac538984303126e3f210",
+    "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_all_m_inertia.rs": "5140c3b3b54c3ff0fd9402fbe61e5547dc8c10dbc4043215c87836508116f762",
+    "code/rust/src/tfqm_import/wdp/po000_exact.rs": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685",
+    "code/rust/Cargo.lock": "57b364a0d622b75cba587ff532767324cfe040b358f2610a4479c0d0b99bd9d6",
+    "code/rust/src/tfqm_import/Cargo.toml": "e3de2a424bf28c82d97ff1b709e1b2ccf6fd160e82515435a3d6694a72bb7ecf",
+    "code/rust/tests/ready_intake.rs": "bbe9bcabb56f37849ec89a492ec9e63f43aa024d32120dbddd471b06a1c088d8",
+    "code/rust/Cargo.toml": "35f74cf7724667febcb0998291be03b1fa1591fc7630879c1c3b992aa7575ca5"
+  },
+  "supersedes": {
+    "revision": "eb04c7646508da833c8f98108514dc6e9bb1c7c6",
+    "path": "dag/derivations/integration/ready_intake_50/rust_replay.lggr-probability.json",
+    "sha256": "d3102a70a1ccefc21e4fce5ab568564a81cf653faad7cae1ee1440ea2c37d7c1"
+  },
+  "companion_target": {
+    "name": "ready_followup",
+    "passed": 66,
+    "failed": 0,
+    "ignored": 0
+  },
+  "recorded_revision": "4346a44544936a24fc4ccf9e9e653ea309f8007a"
+}

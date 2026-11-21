@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.AccountabilityInstances"
 lean_file: "lean4/WitnessedDifference/AccountabilityInstances.lean"
-receipt: "dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json"
+receipt: "dag/derivations/integration/evidence/lean_receipts/wdp_accountability_instances_verification.json"
 parents:
   - "OWE-01"
   - "TFQ-0626"
@@ -115,7 +115,7 @@ RULE (Rust only, no Lean statement): an empty report class is reported as incons
 | No promotion | `CertRule`, `Reaches`, `no_promotion`, `waiver_blocks_certification` |
 | Handoff | `handoff_no_decoder` |
 
-All 27 theorems are in namespace `WitnessedDifference.AccountabilityInstances`: 18 use no axiom, 5 use `propext`, 4 use `Quot.sound` (through `funext`); none uses `Classical.choice` (receipt `dag/derivations/integration/lean_receipts/wdp_accountability_instances_verification.json`).
+All 27 theorems are in namespace `WitnessedDifference.AccountabilityInstances`: 18 use no axiom, 5 use `propext`, 4 use `Quot.sound` (through `funext`); none uses `Classical.choice` (receipt `dag/derivations/integration/evidence/lean_receipts/wdp_accountability_instances_verification.json`).
 
 ## §4. Admissions and Neighbours
 

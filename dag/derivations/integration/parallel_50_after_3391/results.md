@@ -48,16 +48,16 @@ For OWE-3425 and OWE-3426 the native calculation uses exact rational arithmetic 
 | OWE-3449 | DER-16501 | The word consisting of the single translation distinguishes this equal-readout pair under the source continuation relation. | [FiniteReadoutLaws](FiniteReadoutLaws.json) |
 | OWE-3450 | DER-16502 | For the specified coboundary test, a truthful delta guard turns a passing delta bit into a coboundary witness. A non-coboundary therefore cannot pass all seven guards. | [FiniteReadoutLaws](FiniteReadoutLaws.json) |
 | OWE-3451 | DER-16503 | If every S-related output pair is T-related, delta congruence modulo S implies delta congruence modulo T. | [SetoidTransfers](SetoidTransfers.json) |
-| OWE-3452 | DER-16400 | The difference map descends from two residual classes to the output quotient exactly when it respects the output setoid. | [QuotientFactors](../shortlist_44/QuotientFactors.json) |
+| OWE-3452 | DER-16400 | The difference map descends from two residual classes to the output quotient exactly when it respects the output setoid. | [QuotientFactors](../shortlist_44/evidence/QuotientFactors.json) |
 | OWE-3453 | DER-16504 | If the output relation S implies T, existence of a delta factor into the S quotient implies existence of a factor into the T quotient. | [SetoidTransfers](SetoidTransfers.json) |
-| OWE-3454 | DER-16401 | A reading descends from residual classes to its output quotient exactly when it respects the output setoid. | [QuotientFactors](../shortlist_44/QuotientFactors.json) |
-| OWE-3455 | DER-16401 | A pair of readings descends to the quotient by the product setoid exactly when each reading respects its own output setoid. | [QuotientFactors](../shortlist_44/QuotientFactors.json) |
-| OWE-3456 | DER-16402 | A pair of readings factors through the residual quotient exactly when each reading factors through it. | [QuotientFactors](../shortlist_44/QuotientFactors.json) |
+| OWE-3454 | DER-16401 | A reading descends from residual classes to its output quotient exactly when it respects the output setoid. | [QuotientFactors](../shortlist_44/evidence/QuotientFactors.json) |
+| OWE-3455 | DER-16401 | A pair of readings descends to the quotient by the product setoid exactly when each reading respects its own output setoid. | [QuotientFactors](../shortlist_44/evidence/QuotientFactors.json) |
+| OWE-3456 | DER-16402 | A pair of readings factors through the residual quotient exactly when each reading factors through it. | [QuotientFactors](../shortlist_44/evidence/QuotientFactors.json) |
 | OWE-3457 | DER-16505 | If the local reading is congruent modulo S and the second reading fails congruence modulo T, the first factors and the pair has no factor modulo the product setoid. | [SetoidTransfers](SetoidTransfers.json) |
-| OWE-3458 | DER-16401 | A locally congruent reading descends to its quotient. A pair of residual-equivalent inputs whose second readings differ modulo their setoid prevents the joint descent. | [QuotientFactors](../shortlist_44/QuotientFactors.json) |
+| OWE-3458 | DER-16401 | A locally congruent reading descends to its quotient. A pair of residual-equivalent inputs whose second readings differ modulo their setoid prevents the joint descent. | [QuotientFactors](../shortlist_44/evidence/QuotientFactors.json) |
 | OWE-3459 | DER-16506 | For every binary natural-number evaluator with Boolean outputs, no row agrees at all inputs with the negated diagonal. Substitution of the row index yields the disagreement. | [BooleanDiagonal](BooleanDiagonal.json) |
-| OWE-3460 | DER-16400 | The legacy edition gives the same criterion for the difference map to descend from two residual classes as OWE-3452. | [QuotientFactors](../shortlist_44/QuotientFactors.json) |
-| OWE-3461 | DER-16401 | The legacy edition gives the same criterion for a reading to descend from residual classes as OWE-3454. | [QuotientFactors](../shortlist_44/QuotientFactors.json) |
+| OWE-3460 | DER-16400 | The legacy edition gives the same criterion for the difference map to descend from two residual classes as OWE-3452. | [QuotientFactors](../shortlist_44/evidence/QuotientFactors.json) |
+| OWE-3461 | DER-16401 | The legacy edition gives the same criterion for a reading to descend from residual classes as OWE-3454. | [QuotientFactors](../shortlist_44/evidence/QuotientFactors.json) |
 
 ## Replay
 

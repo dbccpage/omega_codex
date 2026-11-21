@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.ProbeAcquisition"
 lean_file: "lean4/WitnessedDifference/ProbeAcquisition.lean"
-receipt: "dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_probe_acquisition_verification.json"
 parents:
   - "DER-101"
   - "DER-08"
@@ -65,7 +65,7 @@ Step 7 (fixtures and the necessity half). `fixed_family_cheap`: for the family `
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.ProbeAcquisition` in `lean4/WitnessedDifference/ProbeAcquisition.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json`: the receipt records 32 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 18; none: 4; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.ProbeAcquisition` in `lean4/WitnessedDifference/ProbeAcquisition.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_probe_acquisition_verification.json`: the receipt records 32 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 18; none: 4; propext: 10. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 32 theorems of the receipt are bound to this node.
 

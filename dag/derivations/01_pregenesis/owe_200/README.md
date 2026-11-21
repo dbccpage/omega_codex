@@ -95,7 +95,7 @@ those declarations, 65 use no axioms, 10 use only `propext`, six use only
 `Quot.sound`, and four use both. The remaining theorem is the classical
 control above and uses only `Classical.choice`. The supplement identifies
 the checked sources and earlier receipts by SHA-256.
-[Corrected replay record](replay_4_33_1.json)
+[Corrected replay record](evidence/replay_4_33_1.json)
 
 `lean4export`, built with 4.33.1, exported the named theorems and their
 dependencies. Both streams contained every requested theorem by name.
@@ -118,7 +118,7 @@ For each export, pass the target names in record order to
 `lean4export HostReplay --`. The classical control is the one target with
 `Classical.choice` in its recorded axioms. Check the stream's SHA-256
 and run ConLeche at the recorded revision with the listed `checker_args`.
-[Revisions, commands and SHA-256 digests](replay_4_33_1.json)
+[Revisions, commands and SHA-256 digests](evidence/replay_4_33_1.json)
 
 ## What would settle the open question
 
@@ -163,7 +163,7 @@ pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 -ChoiceComparison
 ```
 
 The [Lean source](../../../../lean4/Owe200/ChoiceComparison.lean) imports the registered C2 definitions.
-The [axiom census](ChoiceComparison.axioms.txt) is checked after the U0 proof
+The [axiom census](evidence/ChoiceComparison.axioms.txt) is checked after the U0 proof
 and mutation replay.
 
 DER-16120 adds finite-domain selection, a propositional fork for EM and WLEM, and the diagonal obstruction to a Boolean selector with computably tracked data and classical predicates. The precise fragments and their relation to the full host are in the [derivation report](../../08_spine/ready_obligations_2026_11_20.md#owe-200--logic-of-finite-observations-and-the-host-model-question).
@@ -183,3 +183,19 @@ Let $P$ be the subdiagram of the terminal singleton that is inhabited only at th
 | Classical predicate fragment with computably tracked data maps | Holds | Holds | Fails on Nat | Fails on Nat to Bool | Fails on Nat to Bool |
 
 Lean4Lean revision `67f63b0c818920dfaed2ad07ccff187a6a8fe1e3` pins Lean `v4.33.0-rc2`. Its theorem `checkType.WF` translates successful type checking to the project's syntactic typing judgment under its well-formedness premises. Applying the fork or symmetric model would require an interpretation of that judgment in the chosen model and an account of how the intended Omega fragment maps to it. [Toolchain at the inspected revision](https://github.com/digama0/lean4lean/blob/67f63b0c818920dfaed2ad07ccff187a6a8fe1e3/lean-toolchain) · [Statement of checkType.WF](https://github.com/digama0/lean4lean/blob/67f63b0c818920dfaed2ad07ccff187a6a8fe1e3/Lean4Lean/Verify/TypeChecker.lean#L215-L216)
+
+### Soundness target for full closure
+
+The target must specify the choice-free object language, its version, the declaration
+environment, universe parameters, local context, and conversion rules. For each derivable
+typing judgment in that fragment and each valuation of its context, the interpretation
+of the term must inhabit the interpreted type. This transfer is owed for each proposed
+model. A claim about the corrected 4.33.1 replay must target that version. The repository
+toolchain records the separate 4.33.0 run.
+
+The inspected Lean4Lean theorem concludes `∃ e' ty', c.TrTyping e ty e' ty'` inside
+`M.WF` for a successful type check on its 4.33.0-rc2 formalization. Using that judgment
+requires a versioned correspondence for the chosen fragment. ConLeche checks a
+declaration stream and supplies a theorem about its accepted environment. The packet
+contains no equivalence between these judgments. It records no full soundness theorem
+for the choice-free host, so OWE-200 stays open. [Lean4Lean theorem](https://github.com/digama0/lean4lean/blob/67f63b0c818920dfaed2ad07ccff187a6a8fe1e3/Lean4Lean/Verify/TypeChecker.lean#L215-L216) · [ConLeche theorem](https://github.com/leanprover/con-leche/blob/cd2eceab2e9b10404c663b468639c8aa99d0d1f2/ConLeche/MainTheorem.lean#L102-L107)

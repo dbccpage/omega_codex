@@ -10,4 +10,4 @@ The Rust check exhausts 1,715 complete assignments in each of three supplied tri
 
 The source-bound Lean receipt checks both declarations with `propext` and `Quot.sound`. The scalar host here is the existing rational field. Roots and unit pairs are inputs for all indices. Multiple phases can yield the same coordinate masses. The carrier, its edge claims, and the provenance of their binding to any received report are supplied. OWE-05 remains open at that binding. IMG-03 remains open at the scalar and phase bridge.
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9157) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs)
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9157) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/AttainedCarrierCoordinateLift.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g07/tests/test_attained_carrier_coordinate_lift.rs)

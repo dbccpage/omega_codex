@@ -22,7 +22,7 @@ ledger_rows:
   - "RT-04"
 lean_module: "WitnessedDifference.SignedGraphBalance"
 lean_file: "lean4/WitnessedDifference/SignedGraphBalance.lean"
-receipt: "dag/derivations/06_wdp/lean_receipts/wdp_signed_graph_balance_verification.json"
+receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_signed_graph_balance_verification.json"
 lean_theorems:
   - "odd_closed_walk_no_gauge"
   - "even_of_gauge"
@@ -112,7 +112,7 @@ No physical reading is attached: the census is about sign tables of a declared f
 
 - **Module**: `WitnessedDifference.SignedGraphBalance`, file `lean4/WitnessedDifference/SignedGraphBalance.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
-- **Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_signed_graph_balance_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_signed_graph_balance_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 43 theorems of the module; 2 are bound to this node in the DAG.
   The module and the receipt are shared with DER-155, which carries the other statements; this node binds only the two statements its certificates instantiate.

@@ -6,19 +6,19 @@ This slice registers the 24 theorems reviewed in PR #180 at
 [proof, assumptions and controls](../f2_interval_domain/README.md) remain
 byte-for-byte unchanged. Its historical manifest correctly records that the
 original slice did not register a DER node. The separate
-[registration record](registration.json) describes the current registration.
+[registration record](evidence/registration.json) describes the current registration.
 No legacy source is imported in this slice.
 
-The initial integrated replay is preserved in [validation.json](validation.json)
+The initial integrated replay is preserved in [validation.json](evidence/validation.json)
 at branch commit `7ada79dd067fb8f10bd0e0ea472cf24ee9446535`. The subsequent
 integration with main `cd70d38d21a186f01206cd780baf7a773c29bcf8` preserves
 DER-383's crash-window result and has its own
-[validation record](integration_cd70.json). The combined registry has 592 nodes,
+[validation record](evidence/integration_cd70.json). The combined registry has 592 nodes,
 375 modules and 10,087 theorems; the F2 source and its 24 declarations are unchanged.
 
 The [PR #184 review](review.md) records the Atlas and pending-catalog repairs,
 fresh checks and the interrupted first graph attempt. Earlier execution records
-remain historical; [review.json](review.json) binds the repaired inputs.
+remain historical; [review.json](evidence/review.json) binds the repaired inputs.
 
 ## Assumptions and result
 
@@ -34,8 +34,8 @@ DER-9127 depends on DER-9126's calculus result and DER-9124's rational host for
 the examples, with the supplied-host admission OWE-01. The definition of a
 domain derivative does not supply differentiability. Endpoint, cusp and
 stationary-minimum counterexamples keep the hypothesis boundaries explicit.
-The [type census](theorem_types.txt) records all 24 complete elaborated types.
-The [receipt](lean.json) binds source bytes and the seven-source repository
+The [type census](evidence/theorem_types.txt) records all 24 complete elaborated types.
+The [receipt](evidence/lean.json) binds source bytes and the seven-source repository
 import closure. Seven theorems use `propext`, one uses no axioms, and sixteen
 use `propext` and `Quot.sound`. No choice axiom is introduced.
 
@@ -64,7 +64,7 @@ The generated correspondence audit marks DER-9127 `NON_PERFECTED`: both
 registered Rust suites lack a standard schema-2 gated-execution receipt. The
 shared recorder invokes Cargo without `--include-ignored`, so its current command
 cannot certify these suites' Lean tests. This is separate from the successful
-explicit replay recorded in [validation.json](validation.json). The source-bound
+explicit replay recorded in [validation.json](evidence/validation.json). The source-bound
 Lean receipt is registered and validated; no standard execution receipt is
 fabricated, and no shared recorder or historical receipt is changed here.
 

@@ -27,7 +27,7 @@ Source: section 9 of `dag/derivations/01_pregenesis/owe_05/evidence/der_9150/rou
 
 ## §2. Formal Proof Correspondence
 
-From the receipt `dag/derivations/01_pregenesis/lean_receipts/link_census_verification.json`, toolchain leanprover/lean4:v4.33.0. `edges_k3` uses no axioms. `census_k1` and `census_k2` use `propext`. `censusFrom_total` and `census_k3_total` use `propext` and `Quot.sound`.
+From the receipt `dag/derivations/01_pregenesis/evidence/lean_receipts/link_census_verification.json`, toolchain leanprover/lean4:v4.33.0. `edges_k3` uses no axioms. `census_k1` and `census_k2` use `propext`. `censusFrom_total` and `census_k3_total` use `propext` and `Quot.sound`.
 
 ## §3. Computational Complexity / Mechanics
 

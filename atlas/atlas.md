@@ -1246,7 +1246,7 @@ Four nodes are finite combinatorics with decided fixtures and no running-time cl
 
 ### Fixed-basis tensor fit and the cost of a presentation
 
-For an admitted basis, a tensor fit quadratic in the weights becomes linear in the Gram matrix $G = ww^T$. Its squared residual is convex on the positive semidefinite cone; the rank bound is nonconvex when $1 \le C < B$. Exact Rust checks cover two rational instances and their refusal controls [DER-363]. The [worked example](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md) gives written general identities, separate from the finite checks. No Lean proof is recorded. Reported local fits give upper bounds on the minimum residual, and no hardness reduction for the structured free-basis family is supplied.
+For an admitted basis, a tensor fit quadratic in the weights becomes linear in the Gram matrix $G = ww^T$. Its squared residual is convex on the positive semidefinite cone; the rank bound is nonconvex when $1 \le C < B$. Exact Rust checks cover two rational instances and their refusal controls [DER-363]. The [worked example](../dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md) gives written general identities, separate from the finite checks. No Lean proof is recorded. Reported local fits give upper bounds on the minimum residual, and no hardness reduction for the structured free-basis family is supplied.
 
 The price of finding the admitted basis is unmeasured. Whether searching a specified family of presentations can reduce a specified task's complexity remains an open question requiring a problem, family, cost model and comparison class [OWE-119]. Neither node supplies evidence about P versus NP or changes OWE-51.
 

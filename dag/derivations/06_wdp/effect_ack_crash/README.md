@@ -21,8 +21,8 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_effect_ack_crash
 ```
 
-The three Lean theorems are axiom-free. The Rust test enumerates both deterministic decisions, then checks the decision when the prior effect count is known. [Lean receipt](lean_receipts/effect_ack_crash.json) · [Rust receipt](rust_verification.json)
+The three Lean theorems are axiom-free. The Rust test enumerates both deterministic decisions, then checks the decision when the prior effect count is known. [Lean receipt](evidence/lean_receipts/effect_ack_crash.json) · [Rust receipt](evidence/rust_verification.json)
 
 ## Reproduce the process replay
 
-Copy [the harness](replay_harness.rs) to `src/main.rs` of an isolated directory. Copy [the manifest](replay_cargo.toml) and [the lockfile](replay_cargo.lock) there as `Cargo.toml` and `Cargo.lock`. Use `git archive` at the pinned Anomalon revision to extract only the three paths listed in [the replay record](replay.json), preserving their relative paths. Create `src/execution_record.rs` using the four wire declarations above, including their derive and serde attributes. Add `use serde::{Deserialize, Serialize}; use serde_json::Value;` to that file. Run `cargo run --offline --locked --manifest-path Cargo.toml -- PATH` with a fresh destination outside either checkout.
+Copy [the harness](replay_harness.rs) to `src/main.rs` of an isolated directory. Copy [the manifest](replay_cargo.toml) and [the lockfile](replay_cargo.lock) there as `Cargo.toml` and `Cargo.lock`. Use `git archive` at the pinned Anomalon revision to extract only the three paths listed in [the replay record](evidence/replay.json), preserving their relative paths. Create `src/execution_record.rs` using the four wire declarations above, including their derive and serde attributes. Add `use serde::{Deserialize, Serialize}; use serde_json::Value;` to that file. Run `cargo run --offline --locked --manifest-path Cargo.toml -- PATH` with a fresh destination outside either checkout.

@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.AdaptiveQueryBudget"
 lean_file: "lean4/WitnessedDifference/AdaptiveQueryBudget.lean"
-receipt: "dag/derivations/09_information/lean_receipts/wdp_adaptive_query_budget_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_adaptive_query_budget_verification.json"
 parents:
   - "OWE-01"
   - "DER-117"
@@ -59,7 +59,7 @@ Step 5 (negative fixtures). `fixture_empty_allowed_refuses`: `possible fixtureOb
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.AdaptiveQueryBudget` in `lean4/WitnessedDifference/AdaptiveQueryBudget.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_adaptive_query_budget_verification.json`: the receipt records 17 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 7; none: 7; propext: 3. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.AdaptiveQueryBudget` in `lean4/WitnessedDifference/AdaptiveQueryBudget.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_adaptive_query_budget_verification.json`: the receipt records 17 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 7; none: 7; propext: 3. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 17 theorems of the receipt are bound to this node.
 

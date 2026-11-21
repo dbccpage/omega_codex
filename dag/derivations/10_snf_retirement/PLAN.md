@@ -2,7 +2,7 @@
 
 Read on 2026-11-16. Branch `claude/project-thread-fbz47s`, base `2d0b4ca302e5de4a207d7a393d41955a83eb9a82`. The source repo is read-only. This file assigns inventory rows. It adds no DAG node, Lean module, Rust check, or ledger claim row.
 
-Inventory rows: 511. Recount of the eight TSV files: atlas 16, code 10, dag 22, lean4 8, normal_forms 432, root 7, scripts 3, tests 13. Scope is the files tracked at source HEAD 17a9adf; paths deleted earlier in source history are not inventoried. `baseline_counts.json` records 3220 nodes, 526 Lean modules, and 13370 theorems at base 2d0b4ca3. Those figures stay as the baseline.
+Inventory rows: 511. Recount of the eight TSV files: atlas 16, code 10, dag 22, lean4 8, normal_forms 432, root 7, scripts 3, tests 13. Scope is the files tracked at source HEAD 17a9adf; paths deleted earlier in source history are not inventoried. `evidence/baseline_counts.json` records 3220 nodes, 526 Lean modules, and 13370 theorems at base 2d0b4ca3. Those figures stay as the baseline.
 
 Preexisting notes, all read before this plan:
 

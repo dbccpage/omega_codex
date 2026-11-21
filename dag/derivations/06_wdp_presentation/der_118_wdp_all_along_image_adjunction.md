@@ -61,7 +61,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: Arbitrary types `X : Type u`, `Y : Type v`, `Z : Type w`. Fixtures: `onePoint : Unit → Bool` and `collapse : Bool → Unit`.
 
 ### 1.4 Governing Obligation
-Keep the 12 theorems of `WitnessedDifference.UniversalImageDescent` (`lean4/WitnessedDifference/UniversalImageDescent.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 12 theorems of `WitnessedDifference.UniversalImageDescent` (`lean4/WitnessedDifference/UniversalImageDescent.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Formal distinction, as named in the Lean header and the node statement. The mixed-fibre obstruction in general form is cited from `ZeroEquivalence.unary_no_factor_of_witness` and is not restated here; what is carried is its effect on `allAlong` in one fixture. Not an operational specification and not a performed witnessing.
@@ -78,7 +78,7 @@ Keep the 12 theorems of `WitnessedDifference.UniversalImageDescent` (`lean4/Witn
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.UniversalImageDescent`
 - **Source File**: `lean4/WitnessedDifference/UniversalImageDescent.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json` (`verified`: true; `theorems_checked`: 12; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d`)
+- **Verification Receipt**: `dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json` (`verified`: true; `theorems_checked`: 12; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `412a99deb93275f73d6a7533e0003c796b9c7372b27c7aba8f91b498bfa45e6d`)
 - **Direct imports recorded in the receipt**: `lean4/WitnessedDifference/Descent.lean`
 - **Legacy source and differences**: LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, `papers/100_role_non_impersonation_and_authority_preservation/lean4/AuthorityDescent.lean`; the Lean header records that the PFP file at revision `8050c66900899771766f33e8f5fdd200b7dd9120` is a byte-identical mirror. Differences recorded there: renamed definitions (`all_q` to `allAlong`, `FiberConstant` to `PropFiberConstant`), universe-polymorphic types, own proofs, the composition law stated in the opposite direction, and no authority reading kept.
 
@@ -119,7 +119,7 @@ All 12 theorems bound to this node, with the axiom dependencies the receipt reco
 - `disjunction_not_distributed`: no axioms
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 12 theorems: none: 12. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. Per the Lean header, the `Iff`-form theorems use no `simp` and no `rw` with propositional equalities.
+The receipt `dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 12 theorems: none: 12. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. Per the Lean header, the `Iff`-form theorems use no `simp` and no `rw` with propositional equalities.
 
 ---
 

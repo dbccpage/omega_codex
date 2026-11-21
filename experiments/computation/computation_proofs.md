@@ -327,7 +327,7 @@ exclude this program from `PolyProg`. The bound is on an implementation
 with a specified cost. The open output theorem for the specific compiled
 interpreter is [OWE-57](../../atlas/atlas_claim_ledger.md#owe-57), and the general cost-model bridge
 is still tracked under [OWE-54](../../atlas/atlas_claim_ledger.md#owe-54).
-[DER-191 abstract transport](../../dag/derivations/07_computation/der_191_poly_time_classes.md) · [Multi-tape Lean definitions](../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8324) · [Clock theorem](../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8642) · [Rust check](../../code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs#L1830)
+[DER-191 abstract transport](../../dag/derivations/29_computation/der_191_poly_time_classes.md) · [Multi-tape Lean definitions](../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8324) · [Clock theorem](../../lean4/OmegaCodex/WitnessedPackageComposition.lean#L8642) · [Rust check](../../code/rust/checks/checks_g08/tests/test_tm0_cost_model.rs#L1830)
 
 ### 1.12 Restricting a finite machine to a closed carrier
 

@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "4_LOCAL_GLOBAL_AND_L1_GEOMETRY"
 lean_module: "WitnessedDifference.PrefixEndpointAdmissibility"
 lean_file: "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean"
-receipt: "dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json"
+receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json"
 parents:
   - "OWE-01"
   - "TFQ-0660"
@@ -96,7 +96,7 @@ the same chord-drop. `chord_drop_exactness_collision`, `chord_drop_no_left_inver
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.PrefixEndpointAdmissibility` in `lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json`: 31 theorems, axiom tally Quot.sound, propext: 9; none: 22. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.PrefixEndpointAdmissibility` in `lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json`: 31 theorems, axiom tally Quot.sound, propext: 9; none: 22. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 31 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

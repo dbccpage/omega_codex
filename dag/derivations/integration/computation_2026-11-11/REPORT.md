@@ -50,7 +50,7 @@ main (see section 6); the placeholders C00..C13 and O01..O11 stay fixed.
 | O13 | OWE-63 | the allowed class is the computable predicates, premises discharged for the interpreter | - | OWED |
 
 670 new theorems; the checks port `scripts/check_complexity_small_instances.py` (six atlas checks with fixed seeds and
-three refusal controls) is a python check of DER-192 and DER-193. Derivation papers: `dag/derivations/07_computation/`,
+three refusal controls) is a python check of DER-192 and DER-193. Derivation papers: `dag/derivations/29_computation/`,
 one per DERIVED node, each claim labelled DERIVED, CONDITIONAL, IMPORTED, OPEN or READING.
 
 ## 2. Route

@@ -47,8 +47,8 @@ The LGGR archive was also searched for real constructions/imports. This is a
 bounded audit result, not a proof that no differently named or external
 construction can exist. No external dependency was fetched or legacy project built.
 
-The [source hashes](sources.json) bind the inspected primary files and fixtures;
-the [validation record](validation.json) records actual checks.
+The [source hashes](evidence/sources.json) bind the inspected primary files and fixtures;
+the [validation record](evidence/validation.json) records actual checks.
 
 Provenance clarification from [PR #171 review](pr171_review.md): the original
 validation record's phrase "all other inputs match the initial audit base"
@@ -149,7 +149,7 @@ On restricted Windows hosts use writable `TEMP`/`TMP` under `.lake/`, and reuse
 the shared warm Cargo target. F2's Lean gate must be enabled: an ordinary Rust
 test exit alone is insufficient. Historical receipts are verified, not
 regenerated. The scoped probes are not run by `lake build` alone. See
-`validation.json` for counts, mutation controls and omitted checks.
+`evidence/validation.json` for counts, mutation controls and omitted checks.
 
 ## Remaining decision and stop boundary
 

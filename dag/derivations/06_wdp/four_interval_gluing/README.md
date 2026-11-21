@@ -16,4 +16,4 @@ The preserved [Opus review](evidence/model_reviews/route-interval-opus.answer.md
 
 Lean's checked declarations include `median_mem`, `triple_helly`, `pairwise_joint_attainment_gives_three`, `four_closed_helly`, `each_cross_inequality_is_needed`, and `three_binary_links_can_conflict`. The binary link counterexample is axiom-free. The receipt records the exact dependencies of every declaration. The inputs do not settle OWE-05 or the scalar and phase requirements of IMG-03.
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9155) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/FourIntervalGluing.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs) · [DER-9152](../repair_mass_bridge/README.md).
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9155) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/FourIntervalGluing.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_four_interval_gluing.rs) · [DER-9152](../repair_mass_bridge/README.md).

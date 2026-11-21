@@ -74,7 +74,7 @@ Establish and check the invariant declarations in `WitnessedDifference.ContextRe
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ContextReflection`
 - **Source File**: `lean4/WitnessedDifference/ContextReflection.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_context_reflection_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_context_reflection_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `hom_ext`
@@ -114,7 +114,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.ContextReflection` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/context_reflection.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_context_reflection_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.ContextReflection` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/context_reflection.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/evidence/lean_receipts/wdp_context_reflection_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

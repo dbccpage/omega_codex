@@ -21,11 +21,11 @@ fn test_stdlib_checks_pass() {
 #[test]
 fn test_five_receipts_exist_and_restrict_axioms() {
     let receipt_files = [
-        "dag/derivations/06_wdp/lean_receipts/wdp_counting_cost_verification.json",
-        "dag/derivations/06_wdp/lean_receipts/wdp_counting_failure_verification.json",
-        "dag/derivations/06_wdp/lean_receipts/wdp_readout_plurality_verification.json",
-        "dag/derivations/06_wdp/lean_receipts/wdp_bookkeeping_obstruction_verification.json",
-        "dag/derivations/06_wdp/lean_receipts/wdp_two_moves_verification.json",
+        "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",
+        "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
+        "dag/derivations/06_wdp/evidence/lean_receipts/wdp_readout_plurality_verification.json",
+        "dag/derivations/06_wdp/evidence/lean_receipts/wdp_bookkeeping_obstruction_verification.json",
+        "dag/derivations/06_wdp/evidence/lean_receipts/wdp_two_moves_verification.json",
     ];
     let allowed = ["Quot.sound", "propext"];
     let mut total_theorems = 0;

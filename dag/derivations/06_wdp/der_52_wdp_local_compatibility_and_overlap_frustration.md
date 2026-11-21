@@ -76,7 +76,7 @@ The overlap concerns the single three-window Boolean example shared with [L035-B
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.LocalCompatibility`
 - **Source File**: `lean4/WitnessedDifference/LocalCompatibility.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_local_compatibility_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `decoder_iff`

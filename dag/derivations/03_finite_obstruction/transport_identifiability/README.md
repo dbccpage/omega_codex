@@ -40,7 +40,7 @@ For the supplied plus branch, the total-2 and total-3 first columns are (-7/25,2
 
 ## Exact Lean and Rust correspondence
 
-The namespace is `WitnessedDifference.TransportIdentifiability`. The [source-bound receipt](lean.json) covers all 38 named theorems, including algebraic helpers. The statement census is recorded in [execution/lean_census.txt](execution/lean_census.txt). The allowed axiom set is `propext` and `Quot.sound`; no `Classical.choice`, `sorryAx`, new axiom or unproved proposition is used to discharge a theorem.
+The namespace is `WitnessedDifference.TransportIdentifiability`. The [source-bound receipt](evidence/lean.json) covers all 38 named theorems, including algebraic helpers. The statement census is recorded in [execution/lean_census.txt](evidence/execution/lean_census.txt). The allowed axiom set is `propext` and `Quot.sound`; no `Classical.choice`, `sorryAx`, new axiom or unproved proposition is used to discharge a theorem.
 
 | Claim | Lean theorem(s) | Rust test(s) |
 |---|---|---|
@@ -76,4 +76,4 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --bin audit_wdp_derivation_papers
 ```
 
-[Validation](validation.json) records the actual run results and source hashes. The [audit entry](../der_9162_transport_identifiability.md) places this nested package in the full derivation-paper audit. Historical DAG receipts and source bytes remain unchanged. Adding the Lake target changes the Lakefile digest; only the two active operational U0 receipt bindings are refreshed, followed by their required S3/S4 replays.
+[Validation](evidence/validation.json) records the actual run results and source hashes. The [audit entry](../der_9162_transport_identifiability.md) places this nested package in the full derivation-paper audit. Historical DAG receipts and source bytes remain unchanged. Adding the Lake target changes the Lakefile digest; only the two active operational U0 receipt bindings are refreshed, followed by their required S3/S4 replays.

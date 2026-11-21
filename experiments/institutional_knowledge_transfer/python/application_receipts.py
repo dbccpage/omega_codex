@@ -25,7 +25,7 @@ def main():
             else:
                 candidates=list((ROOT/"dag/derivations/cw_migration").glob("*verification.json"))
                 candidates+=list((ROOT/"dag/derivations/09_information").rglob("*side_record*json"))
-                candidates+=list((ROOT/"dag/derivations/cw_migration/lean_receipts").glob("*observer*json"))
+                candidates+=list((ROOT/"dag/derivations/cw_migration/evidence/lean_receipts").glob("*observer*json"))
                 for p in candidates:
                     j=json.loads(p.read_text("utf-8-sig"))
                     if not isinstance(j,dict) or j.get("source")!=d["path"]:continue

@@ -6,7 +6,7 @@ The source scans observations in reverse chronological order and replays the req
 
 The selector supplies the replay pair used in the [successor verdict model](../woland_successor_recheck/README.md). [Pinned source](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L59)
 
-Two Lean theorems are axiom-free and the other five use only propext. Replay the [Lean receipt](lean_receipts/woland_newest_recheck_verification.json) and the [Rust run](rust_verification.json) from the repository root.
+Two Lean theorems are axiom-free and the other five use only propext. Replay the [Lean receipt](evidence/lean_receipts/woland_newest_recheck_verification.json) and the [Rust run](evidence/rust_verification.json) from the repository root.
 
     cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.WolandNewestRecheck --verify-receipt
     cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_woland_newest_recheck

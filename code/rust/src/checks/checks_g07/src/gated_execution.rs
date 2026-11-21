@@ -57,7 +57,7 @@ use std::path::{Path, PathBuf};
 use std::process::{Command, Stdio};
 use std::time::{Duration, Instant, SystemTime, UNIX_EPOCH};
 
-pub const RECEIPT_DIR: &str = "dag/derivations/integration/verification/gated_execution_receipts";
+pub const RECEIPT_DIR: &str = "dag/derivations/integration/verification/evidence/gated_execution_receipts";
 pub const RECEIPT_SCHEMA: &str = "omega_codex.gated_execution_receipt/2";
 /// Key of a node's `artifacts` that lists its checks.
 pub const CHECKS_KEY: &str = "rust_checks";

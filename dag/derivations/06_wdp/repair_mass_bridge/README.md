@@ -104,7 +104,7 @@ the tied, disjoint, and zero-price controls, a quotient/relabel example,
 and 252 exact rational profiles over three indices with numerators
 0 through 3 and denominators 1 through 4, omitting zero total.
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9152) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/RepairMassBridge.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs).
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9152) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/RepairMassBridge.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_repair_mass_bridge.rs).
 
 
 ## Model review

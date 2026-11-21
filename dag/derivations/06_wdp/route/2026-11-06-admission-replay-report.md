@@ -33,9 +33,9 @@ The successful response costs two items and one unit of new-form arity under the
 - Concrete statements check both readings, both marked responses, malformed admissions, different occurrence costs at an equal endpoint, and successful duplicate versus refusal.
 - `fresh_response_has_history` reuses the existing fresh-unary execution theorem to obtain its typed history.
 
-The census reports only `propext` and `Quot.sound`, with one of the 25 declarations axiom-free. No `Classical.choice`, added axiom or proof placeholder appears in the adapter's dependency reports. The [verification record](2026-11-06-admission-replay-verification.json) records each theorem separately and hashes the complete local import closure used by the check.
+The census reports only `propext` and `Quot.sound`, with one of the 25 declarations axiom-free. No `Classical.choice`, added axiom or proof placeholder appears in the adapter's dependency reports. The [verification record](evidence/2026-11-06-admission-replay-verification.json) records each theorem separately and hashes the complete local import closure used by the check.
 
-Two small WDP core modules were reused without byte changes, with their original namespaces: `GenerativeHistoryCompression` and `GenesisConstruction`. The [custody record](2026-11-06-admission-replay-source-custody.json) binds them to TFQM commit `1a7263e924accae0e114ab258b1747a84f693080` and their Git blobs. They compile under Omega's pinned Lean 4.33.0.
+Two small WDP core modules were reused without byte changes, with their original namespaces: `GenerativeHistoryCompression` and `GenesisConstruction`. The [custody record](evidence/2026-11-06-admission-replay-source-custody.json) binds them to TFQM commit `1a7263e924accae0e114ab258b1747a84f693080` and their Git blobs. They compile under Omega's pinned Lean 4.33.0.
 
 ## Executed checks
 
@@ -52,7 +52,7 @@ Two small WDP core modules were reused without byte changes, with their original
 | Existing OQ-05 refinement tests | Five tests passed |
 | Independent finite checks under Python `-O` | Same cases and mutation controls passed |
 
-The [raw walk](2026-11-06-admission-replay-run.json) comes from executing the Lean functions. The Python oracle separately enumerates accepting contexts and verifies exact states, refusals, ordered attempts, prices and separation reports. Failed attempts stop that trace at the first refusal; proposed-list prices are explicitly labeled and are not charged as performed successful work.
+The [raw walk](evidence/2026-11-06-admission-replay-run.json) comes from executing the Lean functions. The Python oracle separately enumerates accepting contexts and verifies exact states, refusals, ordered attempts, prices and separation reports. Failed attempts stop that trace at the first refusal; proposed-list prices are explicitly labeled and are not charged as performed successful work.
 
 The old-form re-collapse remains observable: on the three-datum example, adding an instance of the existing form at datum 2 loses separation of `(0,2)`. The fresh-form response keeps the old separations and adds `(1,2)`. Duplicate assertion also remains observable in history and price despite leaving the stored instance set unchanged.
 

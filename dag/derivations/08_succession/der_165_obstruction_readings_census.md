@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "3_POST_SEAL_SEPARATION_AND_RETENTION"
 lean_module: "WitnessedDifference.ObstructionReadings"
 lean_file: "lean4/WitnessedDifference/ObstructionReadings.lean"
-receipt: "dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json"
+receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json"
 parents:
   - "DER-95"
   - "OWE-01"
@@ -80,7 +80,7 @@ corrupted depth table is refused.
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.ObstructionReadings` in `lean4/WitnessedDifference/ObstructionReadings.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json`: 83 theorems, axiom tally Quot.sound, propext: 73; none: 6; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.ObstructionReadings` in `lean4/WitnessedDifference/ObstructionReadings.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json`: 83 theorems, axiom tally Quot.sound, propext: 73; none: 6; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 This node binds 9 of the 83 theorems of that receipt (the module belongs to another node; see the edges). Every name below was checked against a `theorem` declaration in the source file:
 

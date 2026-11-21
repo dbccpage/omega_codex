@@ -63,7 +63,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: An arbitrary `R : Type` with a `Scalars R` structure; fixtures on `Int` (`intScalars`), on Gaussian-integer pairs `Int × Int` with `gmul` (a direct computation, not an instance of `Scalars`), and on the group ring Z[C2] as `Int × Int` with `grmul` (`groupRing`).
 
 ### 1.4 Governing Obligation
-Keep the 17 theorems of `FiniteToContinuum.CharacterOrthogonality` (`lean4/FiniteToContinuum/CharacterOrthogonality.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 17 theorems of `FiniteToContinuum.CharacterOrthogonality` (`lean4/FiniteToContinuum/CharacterOrthogonality.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: The node record and the Lean header do not name one of the four kinds (formal distinction, structural obstruction, operational specification, performed witnessing). Read by content, and this is a reading of this manuscript and not a recorded label: formal distinction (an exact identity for character sums over declared scalars), with a negative control showing that the no-zero-divisor premise is needed. It is not an operational specification and not a performed witnessing. The DAG gives it `evidence_class` `FORMALLY_CORRESPONDENT`.
@@ -80,7 +80,7 @@ Keep the 17 theorems of `FiniteToContinuum.CharacterOrthogonality` (`lean4/Finit
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.CharacterOrthogonality`
 - **Source File**: `lean4/FiniteToContinuum/CharacterOrthogonality.lean`
-- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json` (`verified`: true; `theorems_checked`: 17; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c`)
+- **Verification Receipt**: `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json` (`verified`: true; `theorems_checked`: 17; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: Per the node statement and the Lean header, a core-only port, for Z/N, of the three lemmas of `atlas/finite_to_continuum/lean4/CharacterOrthogonality.lean`, which state them for any finite abelian group with Mathlib and `Classical.propDecidable`. The field there is replaced by `Scalars`, and the legacy single statement with an `if` is split in two. That legacy file is not present at this path in this checkout, so the comparison is taken from the node statement and the Lean header.
 
@@ -126,7 +126,7 @@ All 17 theorems bound to this node, with the axiom dependencies the receipt reco
 - `group_ring_cancellation_fails`: `Quot.sound`, `propext`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 17 theorems: Quot.sound: 5; Quot.sound, propext: 2; none: 9; propext: 1. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. `nontrivial_sum_zero` is the step that uses `NoZeroDivisors` (Lean header).
+The receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 17 theorems: Quot.sound: 5; Quot.sound, propext: 2; none: 9; propext: 1. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. `nontrivial_sum_zero` is the step that uses `NoZeroDivisors` (Lean header).
 
 ---
 

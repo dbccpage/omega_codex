@@ -551,7 +551,7 @@ fn receipt_rejects_empty_and_unsigned_payloads() {
 #[test]
 fn real_source_bound_receipt_is_integrity_only() {
     let root = repo_root();
-    let rep = verify_lean_receipt_json(&root.join("dag/derivations/03_finite_obstruction/lean_receipts/po_dual_witness_zero_gap_verification.json"), Some(&root), None)
+    let rep = verify_lean_receipt_json(&root.join("dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json"), Some(&root), None)
         .unwrap();
     assert!(rep.valid && rep.digest_verified);
     assert_eq!(rep.evidence, Evidence::SourceIntegrity);

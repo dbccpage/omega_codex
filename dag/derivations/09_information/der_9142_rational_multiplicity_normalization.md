@@ -12,4 +12,4 @@ lake env lean lean4/WitnessedDifference/MultiplicityNormalization.lean
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --lib normalised_multiplicities
 ```
 
-[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-9142) · [Legacy proof scope](../06_wdp/tfq_0552_wdp_finite_valuations.md) · [Lean](../../../lean4/WitnessedDifference/MultiplicityNormalization.lean) · [Lean receipt](lean_receipts/rational_multiplicity_normalization_verification.json) · [Rust check and implementation](../../../code/rust/src/spine/information/local_observation.rs).
+[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-9142) · [Legacy proof scope](../06_wdp/tfq_0552_wdp_finite_valuations.md) · [Lean](../../../lean4/WitnessedDifference/MultiplicityNormalization.lean) · [Lean receipt](evidence/lean_receipts/rational_multiplicity_normalization_verification.json) · [Rust check and implementation](../../../code/rust/src/spine/information/local_observation.rs).

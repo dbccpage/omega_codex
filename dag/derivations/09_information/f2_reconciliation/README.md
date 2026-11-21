@@ -1,6 +1,6 @@
 # LGGR I F2: current remote correspondence
 
-At main `e544387c25cf564fef1b05a44a2f4941bca15b88`, PR #165 supplies the canonical local-calculus development: DER-9125 is `LocalCalculus` (44 theorems) and DER-9126 is `ActivationScore` (15). The [record](remote_reconciliation.json) binds all 46 changed remote blobs, six raw source files, the source manifest, and fresh replay logs. Both receipts and all five enabled F2 Rust/Lean tests passed, including ten rejected mutants, 48 comparison rows and sixteen rejected tables. This is review by the implementation author; no independent review is asserted.
+At main `e544387c25cf564fef1b05a44a2f4941bca15b88`, PR #165 supplies the canonical local-calculus development: DER-9125 is `LocalCalculus` (44 theorems) and DER-9126 is `ActivationScore` (15). The [record](evidence/remote_reconciliation.json) binds all 46 changed remote blobs, six raw source files, the source manifest, and fresh replay logs. Both receipts and all five enabled F2 Rust/Lean tests passed, including ten rejected mutants, 48 comparison rows and sixteen rejected tables. This is review by the implementation author; no independent review is asserted.
 
 The product derivative and necessary strict-interior maximum condition are present. The archived integer definitions and proofs remain an algebraic baseline, with names and formatting adapted in the active module. The original archive is unchanged. Reuse these existing remote proofs for subsequent work.
 

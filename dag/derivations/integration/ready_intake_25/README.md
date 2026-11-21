@@ -4,7 +4,7 @@ The attachment’s ready queue starts this batch at `OWE-3069`. Of 26 rows throu
 
 The native Lean 4.33.0 receipt covers nine declarations, including four proof helpers. Their only reported dependencies are `propext` and `Quot.sound`. The four declarations used from the two original-host Lean builds each report `Classical.choice`, `Quot.sound` and `propext`. The local Rust run executed 66 tests. The finite canonical-key comparisons were rerun from pinned Python sources.
 
-[Machine-readable ledger](verified_results.rust-workspace.json) · [Native Lean receipt](ReadyFollowup.json) · [Canonical-key census](iso_replay.json)
+[Machine-readable ledger](verified_results.rust-workspace.json) · [Native Lean receipt](evidence/ReadyFollowup.json) · [Canonical-key census](iso_replay.json)
 
 ## OWE-3069 · Majorana braid action
 
@@ -62,7 +62,7 @@ DAG owner `DER-16358`. Queue inputs `DER-201`. Original-host Lean build, audited
 
 Each scheduled move applies a function to one component of a pair and leaves the other fixed. Induction on the schedule gives the shared-coordinate property at every consecutive pair of trace entries. Starting from (false,false), flip the first and second bits in opposite orders. Both endpoints are (true,true), while the two middle entries differ. Thus the endpoint alone cannot determine the tape.
 
-DAG owner `DER-16359`. Queue inputs `DER-128`. Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) · [ReadyFollowup.json](ReadyFollowup.json).
+DAG owner `DER-16359`. Queue inputs `DER-128`. Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) · [ReadyFollowup.json](evidence/ReadyFollowup.json).
 
 ## OWE-3079 · Canonical keys on 56,020 regimes
 
@@ -116,13 +116,13 @@ DAG owner `DER-16367`. Queue inputs `DER-809`. Exact Rust checks. [model.rs](../
 
 On two states let both the transition and the relabeling swap the states. Every conserved charge takes the same value on them, including the constant-zero charge. The verdict that the first token is true distinguishes [true] from its relabeling [false]. This refutes invariance for arbitrary verdicts that can inspect internal token records.
 
-DAG owner `DER-16368`. Queue inputs `DER-348`. Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) · [ReadyFollowup.json](ReadyFollowup.json).
+DAG owner `DER-16368`. Queue inputs `DER-348`. Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) · [ReadyFollowup.json](evidence/ReadyFollowup.json).
 
 ## OWE-3088 · A divisibility obstruction to valuations
 
 Double-count the weighted incidence of a finite context family. A natural valuation summing to one in each context would give N = Σᵣ deg(r)v(r). Every common divisor d of the degrees divides this sum. Thus d ∤ N rules out the valuation, including binary valuations. The native theorem allows any common divisor, so it applies to their gcd.
 
-DAG owner `DER-16369`. Queue inputs `DER-116`. Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) · [ReadyFollowup.json](ReadyFollowup.json).
+DAG owner `DER-16369`. Queue inputs `DER-116`. Native Lean. [ReadyFollowup.lean](../../../../lean4/Reasoning/ReadyFollowup.lean) · [ReadyFollowup.json](evidence/ReadyFollowup.json).
 
 ## OWE-3089 · All Cabello frame-polytope vertices
 

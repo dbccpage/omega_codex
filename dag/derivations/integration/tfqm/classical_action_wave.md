@@ -29,7 +29,7 @@ single-branch identities, which also use `grind` upstream, are outside this
 Lean port. DER-11514 carries the independent Gaussian-rational development.
 
 The input Lean Git blob is `631f575bd8ab71ebe74f14577fce6c1ef52b3f1e`.
-The [Lean receipt](classical_action_wave_verification.json) records the
+The [Lean receipt](evidence/classical_action_wave_verification.json) records the
 checked Omega source and theorem dependencies. All four theorems replayed
 under Lean 4.33.0 with dependencies limited to `propext` and `Quot.sound`.
 

@@ -1,8 +1,15 @@
 """Refresh the embedded snapshot in atlas/reconstruction_map.html from the working tree.
 Run from the repository root with Python 3 and PyYAML:
     python ops/atlas/build_reconstruction_map.py
-Then open the page and save Seven-rung SVG, Pictured steps TSV and
-R1 steps and prices TSV alongside it. These exports use the same snapshot.
+The historical claim-map revision supplies the claim links and line numbers.
+To rebuild that snapshot using the source checkout from PR 426 (6dab29ed3),
+pass that checkout as --root and the edited reconstruction_map.html as --page.
+To reproduce the later native and TFQM graph edition, use
+build_reconstruction_edition.py --root PATH with its pinned Git revision.
+
+After editing the map, run python ops/atlas/export_reconstruction.py to save
+the SVG and TSV downloads. Pass --check to compare without writing. Then run
+python ops/atlas/build_wall_map.py (requires Inkscape) to rebuild the 36 × 24 inch posters (SVG and PDF).
 """
 import argparse
 import base64
@@ -12,6 +19,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import zlib
 
 import yaml
 
@@ -92,9 +100,17 @@ def main():
     page = args.page or root / 'atlas/reconstruction_map.html'
     data = read_sources(root)
     raw = json.dumps(data, ensure_ascii=False, separators=(',', ':')).encode()
-    encoded = base64.b64encode(gzip.compress(raw, compresslevel=9, mtime=0)).decode()
+    def refresh_snapshot(match):
+        # Preserve a matching snapshot across gzip implementations and OS headers.
+        try:
+            if gzip.decompress(base64.b64decode(match[0], validate=True)) == raw:
+                return match[0]
+        except (ValueError, OSError, EOFError, zlib.error):
+            pass
+        return base64.b64encode(gzip.compress(raw, compresslevel=9, mtime=0)).decode()
+
     html, count = re.subn(r'(?<=<script type="application/octet-stream" id="snapshot">)[^<]*(?=</script>)',
-                          encoded, page.read_text(encoding='utf-8'))
+                          refresh_snapshot, page.read_text(encoding='utf-8'))
     if count != 1:
         raise ValueError('Expected one embedded snapshot in ' + str(page))
     page.write_text(html, encoding='utf-8', newline='\n')

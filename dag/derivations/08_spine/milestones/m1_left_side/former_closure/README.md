@@ -10,7 +10,7 @@ Milestone 1 (the left side), sub-derivation 2 of
 | Kind | Entry |
 |---|---|
 | Claim | Over a supplied sort with at most one point, every carrier of the grammar `Formed` has at most one point (`formed_atMostOne`). |
-| Evidence | Lean module above; receipt [`lean.json`](lean.json); Rust replay `test_former_closure.rs` on explicit finite carriers; 12 statement mutations in `test_former_closure_mutations.rs`, all refused. |
+| Evidence | Lean module above; receipt [`evidence/lean.json`](evidence/lean.json); Rust replay `test_former_closure.rs` on explicit finite carriers; 12 statement mutations in `test_former_closure_mutations.rs`, all refused. |
 | Run | `lake build WitnessedDifference.FormerClosure`; `cargo test --offline -p checks_g09 --test test_former_closure`; with `OMEGA_TEST_LEAN_MUTATIONS=1`, `--test test_former_closure_mutations`. |
 | Authority | None beyond these checks. The comparison class is declared here; nothing outside it is claimed. |
 

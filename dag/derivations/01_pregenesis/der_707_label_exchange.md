@@ -31,7 +31,7 @@ An end exchange assigns to each incidence an involution of `Bool`. Renaming both
 
 ## §2. Formal Proof Correspondence
 
-From the receipt `dag/derivations/01_pregenesis/lean_receipts/incidence_label_exchange_verification.json`, toolchain leanprover/lean4:v4.33.0. `push_involutive`, `push_separates`, `renamed_involutive`, `identified_rel`, `identified_push` and `identified_iff_push` use no axioms. `no_collapse_of_renamed` and `no_local_collapse_iff_renamed` use `propext`. `completion_invariant` uses `propext` and `Quot.sound`.
+From the receipt `dag/derivations/01_pregenesis/evidence/lean_receipts/incidence_label_exchange_verification.json`, toolchain leanprover/lean4:v4.33.0. `push_involutive`, `push_separates`, `renamed_involutive`, `identified_rel`, `identified_push` and `identified_iff_push` use no axioms. `no_collapse_of_renamed` and `no_local_collapse_iff_renamed` use `propext`. `completion_invariant` uses `propext` and `Quot.sound`.
 
 ## §3. Computational Complexity / Mechanics
 

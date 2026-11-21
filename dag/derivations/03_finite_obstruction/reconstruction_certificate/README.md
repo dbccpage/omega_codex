@@ -32,7 +32,7 @@ The Lean result `certificate_sound` quantifies over every m,r,G,K,p accepted by 
 
 ## Exact correspondence
 
-All names below are in `WitnessedDifference.ReconstructionCertificate`. The [Lean receipt](lean.json) enumerates every named theorem, including finite sum and matrix helpers, with its actual axiom dependencies.
+All names below are in `WitnessedDifference.ReconstructionCertificate`. The [Lean receipt](evidence/lean.json) enumerates every named theorem, including finite sum and matrix helpers, with its actual axiom dependencies.
 
 | Result | Lean theorem | Rust evidence |
 |---|---|---|
@@ -67,6 +67,6 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --bin audit_wdp_derivation_papers
 ```
 
-[Validation](validation.json) binds the actual source files and execution logs. [The audit entry](../der_9163_reconstruction_certificate.md) registers this package with the full derivation-paper audit. Historical receipts and source bytes are retained; active operational build-input bindings are refreshed only where the added build targets require it, followed by their execution gates.
+[Validation](evidence/validation.json) binds the actual source files and execution logs. [The audit entry](../der_9163_reconstruction_certificate.md) registers this package with the full derivation-paper audit. Historical receipts and source bytes are retained; active operational build-input bindings are refreshed only where the added build targets require it, followed by their execution gates.
 
 The previous active Rust kernel receipt and two operational U0 receipts are preserved byte for byte under `sources/active_receipts_before/`, bound to the base Git commit in the source manifest. The active kernel receipt is replaced only after its original four-tier tests pass in both debug and release. The two operational receipts change only their Lake input digests and are then checked by the required S3/S4 runs. These refreshed active bindings are distinct from the retained historical evidence. An initial explicit Cargo target registration was replaced by automatic test discovery after the S4 gate exposed a coupling to the pinned firmware manifest; that failed gate output is retained.

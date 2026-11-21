@@ -71,7 +71,7 @@ lake env lean lean4/WitnessedDifference/PairedPartnerReturn.lean
 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_paired_partner_return
 ```
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9151) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/PairedPartnerReturn.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_paired_partner_return.rs).
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9151) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/PairedPartnerReturn.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_paired_partner_return.rs).
 
 ## Model review
 

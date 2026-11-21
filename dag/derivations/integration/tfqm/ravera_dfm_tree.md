@@ -21,7 +21,7 @@ because the pinned Lean toolchain's standard `Rat` algebra lemmas use
 `Classical.choice`. Coordinate expansion proves the two matrix algebra lemmas
 using the Codex rational laws.
 DER-15102 registers the three theorems and their
-[source-bound receipt](ravera_dfm_tree_verification.json).
+[source-bound receipt](evidence/ravera_dfm_tree_verification.json).
 Lean 4.33.0 replayed all three with dependencies limited to
 `propext` and `Quot.sound`. TFQ-0617 provides the rational arithmetic laws.
 The general coordinate bijection for arbitrary graphs and groups is outside

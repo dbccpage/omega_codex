@@ -13,12 +13,12 @@ files named below live in `lean4/Handoffs/InvolutionPrimitive/`.
 | `WIR_PRIMITIVE_PROMPT.md` | The question: what is primitive in the pointed witnessed irreflexive relation. Defines K1 to K6 and cites E1 to E12. |
 | `WIR_PRIMITIVE_ANSWER_fable.md` | The referee answer of 2026-11-11, written against omega_codex `f74d69d`. |
 | `WirPrimitiveChecks.lean` | Lean check file for that answer. Imports `WitnessedDifference.NineReadings` (DER-103) and `WitnessedDifference.PointedInitiality` (DER-102). |
-| `WirPrimitiveChecks.axioms.txt` | The axiom report recorded with the answer. |
+| `evidence/WirPrimitiveChecks.axioms.txt` | The axiom report recorded with the answer. |
 | `FINDINGS.md` | Earlier findings: the involution is derived, not primitive. |
 | `EXISTING_WORK_AUDIT.md` | What the repositories already held on the involution. |
 | `InvolutionPrimitiveTrial.lean` | Trial Lean file for the findings. No imports. |
 | `GEMINI_PROMPT_round3.md` | A review prompt used in that discussion. |
-| `InvolutionPrimitiveTrial.axioms.txt` | Added in the post-merge review: the axiom report for all 26 theorems of the trial file. |
+| `evidence/InvolutionPrimitiveTrial.axioms.txt` | Added in the post-merge review: the axiom report for all 26 theorems of the trial file. |
 | `PostMergeReviewChecks.lean` | Added in the post-merge review: one counterexample to a sentence of `FINDINGS.md` (see the review section below). |
 | `sign_slice/sign_register.py` | An early draft of the registration script for DER-330, the exchange sign character. DER-330 and its module `WitnessedDifference.ExchangeSignCharacter` are on main since PR #52. The draft differs from what was registered (it names 15 theorems and omits `scripts/check_exchange_sign_character.py`; the registered module has more theorems, including the three-point statements). The record of DER-330 is its DAG node and receipt, not this script, and the script should not be run. |
 
@@ -43,11 +43,11 @@ from the Library are left as they were. Corrections are recorded here.
 What was checked and holds:
 
 - `WirPrimitiveChecks.lean` compiles with exit 0. Its 85 theorems all have a `#print axioms`
-  line, and the output is identical to `WirPrimitiveChecks.axioms.txt`: 49 with no axioms,
+  line, and the output is identical to `evidence/WirPrimitiveChecks.axioms.txt`: 49 with no axioms,
   35 with `propext`, 1 with `Quot.sound`.
 - `InvolutionPrimitiveTrial.lean` compiles with exit 0. All 26 theorems were checked, not
   only the 9 the file prints: 17 with no axioms, 5 with `propext`, 3 with `propext` and
-  `Quot.sound`, 1 with `Quot.sound` (`InvolutionPrimitiveTrial.axioms.txt`).
+  `Quot.sound`, 1 with `Quot.sound` (`evidence/InvolutionPrimitiveTrial.axioms.txt`).
 - Neither file contains `sorry`, `Classical`, `native_decide` or a declared axiom.
 - Every Lean name cited in `WIR_PRIMITIVE_ANSWER_fable.md` exists with the statement the
   table gives, and the Axioms column of its N-table matches the compiler for N1 to N38.

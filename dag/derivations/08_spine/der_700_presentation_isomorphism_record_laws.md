@@ -7,7 +7,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PresentationIdentity"
 lean_file: "lean4/WitnessedDifference/PresentationIdentity.lean"
-receipt: "dag/derivations/08_spine/lean_receipts/wdp_presentation_identity_verification.json"
+receipt: "dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json"
 parents:
   - "OWE-01"
   - "DER-130"
@@ -56,7 +56,7 @@ readout bijection is free off the image of `delta`, and `mapPair` does not see i
 ## §2. Lean Correspondence
 
 Module `WitnessedDifference.PresentationIdentity`, receipt
-`dag/derivations/08_spine/lean_receipts/wdp_presentation_identity_verification.json`. This node's 12 theorems:
+`dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json`. This node's 12 theorems:
 `Bij.bwd_eq_of_fwd_eq`, `Bij.ext`, `PresIso.ext`, `PresIso.trans_assoc`,
 `PresIso.refl_trans`, `PresIso.trans_refl`, `PresIso.trans_symm`, `PresIso.symm_trans`,
 `PresIso.symm_symm` (each depends on `Quot.sound` only, through `funext`);

@@ -362,7 +362,7 @@ fn tfq_0609_conditional_short_time_bound_binding() {
 fn interval_registration_binds_transitive_imports() {
     let data = canonical();
     let src = Source::repo();
-    let receipt_path = "dag/derivations/09_information/f2_interval_registration/lean.json";
+    let receipt_path = "dag/derivations/09_information/f2_interval_registration/evidence/lean.json";
     let transitive = "lean4/WitnessedDifference/ConstructiveOrderedField.lean";
     assert!(validate_dag_data(&data, &src, Options::default()).unwrap().valid);
     let mut receipt = J::parse(&src.read_text(receipt_path).unwrap()).unwrap();
@@ -381,5 +381,5 @@ fn interval_registration_binds_transitive_imports() {
     let index = inventory.iter().position(|e| e.g("receipt").as_str() == Some(receipt_path)).unwrap();
     inventory.swap(0, index);
     let err = validate_dag_data(&registration_first, &edited, Options::default()).unwrap_err();
-    assert!(err.contains("f2_interval_registration/lean.json") && err.contains("SHA-256 mismatch"), "{err}");
+    assert!(err.contains(receipt_path) && err.contains("SHA-256 mismatch"), "{err}");
 }

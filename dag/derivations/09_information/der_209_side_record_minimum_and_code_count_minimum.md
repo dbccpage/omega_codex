@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "SideRecordMinimum"
 lean_file: "lean4/SideRecordMinimum.lean"
-receipt: "dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/side_record_minimum_verification.json"
 parents:
   - "OWE-01"
   - "DER-26"
@@ -72,7 +72,7 @@ Step 8 (negative fixtures on hypotheses). `cube_unbounded_side_recovers`: with s
 
 ## §3. Lean Correspondence
 
-Module `SideRecordMinimum` in `lean4/SideRecordMinimum.lean`, receipt `dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json`: the receipt records 38 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 26; propext: 12. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `SideRecordMinimum` in `lean4/SideRecordMinimum.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/side_record_minimum_verification.json`: the receipt records 38 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 26; propext: 12. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 38 theorems of the receipt are bound to this node.
 

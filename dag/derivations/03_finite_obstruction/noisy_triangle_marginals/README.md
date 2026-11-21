@@ -8,4 +8,4 @@ At `p=q=r=3` and `d=4`, all four cells of every edge table are positive. The two
 
 The Rust test checks 783 bounded probability triples against direct enumeration of complementary assignment masses. It reconstructs and checks the total, single marginals and disagreement counts whenever the criterion accepts. It also checks the full-support control. The Lean statements concern the specified binary triangle with uniform singles. General noisy cycles, arbitrary marginal scenarios and physical realizability require additional arguments.
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9160) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/NoisyTriangleMarginals.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs)
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9160) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/NoisyTriangleMarginals.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_noisy_triangle_marginals.rs)

@@ -14,4 +14,4 @@ The Rust oracle reads actual vertex differences, searches overlap labels in `[-2
 
 The receipt checks seven declarations. They use only `propext` and `Quot.sound`. The prescribed vertex identifications are input to this construction. OWE-05 still requires a trusted binding from the receipt to a supplied carrier and report. IMG-03 still requires the scalar and phase structure.
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9156) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/SharedCarrierGluing.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs)
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9156) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/SharedCarrierGluing.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_shared_carrier_gluing.rs)

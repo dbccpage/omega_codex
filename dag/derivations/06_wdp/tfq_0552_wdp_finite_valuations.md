@@ -32,7 +32,7 @@ The Lean module uses Int quotients. Under the supplied Core.Fintype class it est
 
 ## §2. Formal Proof Correspondence
 
-`normalizedMultiplicity_nonnegative` uses `count_div_nonneg`. `sum_normalizedMultiplicity` rewrites by `sumUniv_div`, which projects the `sum_div` field, then uses integer `div_self` under a nonzero total. The source receipt binds those two declarations. The corrected rational theorem is `normalize_total` in DER-9142. [Lean source](../../../lean4/WitnessedDifference/Probability.lean) · [Verification receipt](../../../dag/derivations/06_wdp/lean_receipts/wdp_probability_verification.json).
+`normalizedMultiplicity_nonnegative` uses `count_div_nonneg`. `sum_normalizedMultiplicity` rewrites by `sumUniv_div`, which projects the `sum_div` field, then uses integer `div_self` under a nonzero total. The source receipt binds those two declarations. The corrected rational theorem is `normalize_total` in DER-9142. [Lean source](../../../lean4/WitnessedDifference/Probability.lean) · [Verification receipt](evidence/lean_receipts/wdp_probability_verification.json).
 
 ## §3. Computational Complexity / Mechanics
 

@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PathDependentCost"
 lean_file: "lean4/WitnessedDifference/PathDependentCost.lean"
-receipt: "dag/derivations/09_information/lean_receipts/wdp_path_dependent_cost_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_path_dependent_cost_verification.json"
 parents:
   - "TFQ-0699"
   - "OWE-01"
@@ -62,7 +62,7 @@ Step 6 (truncation). `natDiff_not_additive`: a decided countermodel. `natDiff_ad
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.PathDependentCost` in `lean4/WitnessedDifference/PathDependentCost.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_path_dependent_cost_verification.json`: the receipt records 35 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 12; none: 17; propext: 6. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.PathDependentCost` in `lean4/WitnessedDifference/PathDependentCost.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_path_dependent_cost_verification.json`: the receipt records 35 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 12; none: 17; propext: 6. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 35 theorems of the receipt are bound to this node.
 

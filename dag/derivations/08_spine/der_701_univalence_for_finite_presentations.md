@@ -7,7 +7,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PresentationIdentity"
 lean_file: "lean4/WitnessedDifference/PresentationIdentity.lean"
-receipt: "dag/derivations/08_spine/lean_receipts/wdp_presentation_identity_verification.json"
+receipt: "dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json"
 parents:
   - "OWE-01"
   - "DER-700"
@@ -56,7 +56,7 @@ isomorphism as well needs identity types with more than one proof, which Lean do
 ## §2. Lean Correspondence
 
 Module `WitnessedDifference.PresentationIdentity`, receipt
-`dag/derivations/08_spine/lean_receipts/wdp_presentation_identity_verification.json`. This node's 12 theorems:
+`dag/derivations/08_spine/evidence/lean_receipts/wdp_presentation_identity_verification.json`. This node's 12 theorems:
 `PresIso.ofEq_rfl`, `ofEq_injective`, `univalent_at_iff_rigid`, `negIso_ne_refl`,
 `xorObs_aut_not_from_host_eq`, `iso_refl`, `iso_symm`, `iso_trans`, `reading_factors`,
 `truncation_forgets_choice` (no axioms); `reading_factor_unique` (`Quot.sound`);

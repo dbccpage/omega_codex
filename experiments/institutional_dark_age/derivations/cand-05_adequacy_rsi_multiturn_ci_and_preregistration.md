@@ -1,6 +1,6 @@
 # CAND-05 · Benchmark adequacy and conditional preservation
 
-DER-10609 registers three general theorems in [BenchmarkWarrant.lean](../../../lean4/CognitiveWarfare/BenchmarkWarrant.lean). The module has no project imports. The [axiom receipt](../../../dag/derivations/cw_migration/lean_receipts/benchmark_warrant_verification.json) reports an empty dependency set for each theorem.
+DER-10609 registers three general theorems in [BenchmarkWarrant.lean](../../../lean4/CognitiveWarfare/BenchmarkWarrant.lean). The module has no project imports. The [axiom receipt](../../../dag/derivations/cw_migration/evidence/lean_receipts/benchmark_warrant_verification.json) reports an empty dependency set for each theorem.
 
 - **IDA-C10.** `benchmark_adequate_for_all_reports_iff` quantifies over every `r : α → Option α`. Benchmark warrant implies external warrant for every such report iff every external target-distinct pair lies in benchmark scope and has different benchmark answers. The declaration requires decidable equality for α and both target types, and decidable benchmark membership. It permits infinite carriers. The necessity proof can merge an arbitrary pair and can fail for a restricted report family.
 - **IDA-C11.** `rsi_anchored_chain_preserves_adequacy` transfers warrant to every member of a supplied list when every member warrants the anchor and `PairSubsumed` holds.

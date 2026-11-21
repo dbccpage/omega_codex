@@ -1,4 +1,7 @@
 //! Source custody for the follow-up queue. Mathematical computations run in their own targets.
+#[path = "support/recorded_inputs.rs"]
+mod recorded_inputs;
+
 use codex_check_common::{repo_root, sha256_hex};
 use serde_json::Value;
 use std::collections::BTreeSet;
@@ -135,6 +138,7 @@ fn both_censuses_preserve_bounds_class_partitions_and_sampling_scope() {
 
 #[test]
 fn followup_rows_bind_queue_order_owners_and_test_sources() {
+    let locations = recorded_inputs::locations();
     let ledger = json(LEDGER);
     let dag = json("dag/derivation_dag.json");
     let nodes = dag["nodes"].as_array().unwrap();
@@ -170,7 +174,8 @@ fn followup_rows_bind_queue_order_owners_and_test_sources() {
                 ledger["tfqm_test_file"]
             );
         } else if r["method"] == "native_lean" {
-            let receipt = json(s(&r["receipt"]));
+            let recorded = s(&r["receipt"]);
+            let receipt = json(recorded_inputs::current(&locations, recorded));
             assert_eq!(receipt["verified"], true);
             assert_eq!(
                 sha256_hex(&read(s(&receipt["source"]))),
