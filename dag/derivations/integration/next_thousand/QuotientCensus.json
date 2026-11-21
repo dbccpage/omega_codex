@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/QuotientCensus.lean",
+  "source_sha256": "7bbadf7eee3ae9ca7defa5840c436d8a92dc2910a93f7f78511182ddd6bf3868",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "triples_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tables_represent_all_maps": [
+      "Quot.sound"
+    ],
+    "points_complete": [
+      "propext"
+    ],
+    "bits_complete": [
+      "propext"
+    ],
+    "cases_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cases_without_duplicates": [],
+    "exhaustive_counts": [],
+    "all_closure_criteria": [],
+    "reconstruction_commutation_counts": [],
+    "permutation_can_fail_closure": [],
+    "idempotence_without_section": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

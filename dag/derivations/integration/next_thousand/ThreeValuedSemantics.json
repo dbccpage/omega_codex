@@ -1,0 +1,73 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/ThreeValuedSemantics.lean",
+  "source_sha256": "374ccf5c4071203cd947584930b999ed0dd8f1275fea25783360a149d07f0083",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 31,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "truth_val_le_refl": [
+      "propext"
+    ],
+    "truth_val_le_trans": [
+      "propext"
+    ],
+    "truth_val_le_antisymm": [
+      "propext"
+    ],
+    "truth_val_meet_comm": [],
+    "truth_val_meet_assoc": [],
+    "truth_val_join_comm": [],
+    "truth_val_join_assoc": [],
+    "heyting_imp_self": [],
+    "heyting_modus_ponens": [
+      "propext"
+    ],
+    "heyting_neg_refusal": [],
+    "constructive_non_contradiction": [],
+    "constructive_lem_fails": [],
+    "meet_eq_one_iff": [],
+    "join_eq_one_of_left": [],
+    "join_eq_one_of_right": [],
+    "neg_eq_one_iff": [],
+    "satisfaction_compositional_conj": [],
+    "satisfaction_compositional_disj": [],
+    "satisfaction_compositional_neg": [],
+    "satisfaction_modus_ponens": [],
+    "satisfaction_refuses_contradiction": [
+      "propext"
+    ],
+    "iso_data_inj": [],
+    "translation_commutes_term": [],
+    "extendAssign_comm_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldMeetDom_comm_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "foldJoinDom_comm_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "translation_commutes_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "translation_commutes_satisfaction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "intervention_apply_empty": [],
+    "intervention_discriminates_reference": [],
+    "empty_intervention_cannot_discriminate": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
