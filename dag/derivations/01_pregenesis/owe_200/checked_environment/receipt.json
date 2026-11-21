@@ -1,0 +1,530 @@
+{
+  "obligation": "OWE-200",
+  "status": "OPEN_PROOF_OBLIGATION",
+  "local_base": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "corrected_kernel_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "release": "v4.33.1",
+  "linux_release_asset_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "lean4lean_revision": "67f63b0c818920dfaed2ad07ccff187a6a8fe1e3",
+  "lean4lean_source_toolchain": "4.33.0-rc2",
+  "batteries_revision": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+  "native_seed": "Lean.mkEmptyEnvironment 0",
+  "native_step": "Lean.Kernel.Environment.addDeclCore 0 0 d none",
+  "native_positive_judgment": "Both endpoints check at the stated type in the checked telescope, their native comparison succeeds, and all declarations in the trace passed the object policy.",
+  "virtual_environment": "Six type formers and their constructors supplied typed headers. Not and the five published definitions supplied six certified ordinary bodies. The formula environment is Ordered. General inductive declaration soundness is open.",
+  "object_primitives": [
+    "propext",
+    "Quot.sound"
+  ],
+  "fork_truth": {
+    "EM": false,
+    "WLEM": false,
+    "BoolComp": false,
+    "UniqueChoiceBool": true,
+    "UniqueChoice": true
+  },
+  "interpretation_terms": "All small set diagrams on the two-leaf fork with subdiagram predicates and natural functions. The unconditional positive proofs use ambient Classical.choice. Each unique-choice forcing schema is equivalent without axioms to its ordinary component schema. The three negative forcing cases use no axioms.",
+  "open_premise": "Soundness of arbitrary successful corrected-kernel leaves in the specified separating model, including the actual declaration and eliminator rules. CountermodelTransfer is conditional on this premise and on recognizing the original statement.",
+  "upstream_git_blobs": {
+    "Batteries.CodeAction.Attr": "886fe20ef9cc7e7ee8a5f9084b5d436adb1c8f48",
+    "Batteries.CodeAction.Basic": "05fc1bf89f36776a75e61313ceafef493f4b1f75",
+    "Batteries.Lean.Position": "1d19c58b841a8b5ee9399a99a7dc7195c93bbe6f",
+    "Batteries.CodeAction.Misc": "62050408732ce4dbc7901666dd94ccca99bb38cd",
+    "Batteries.CodeAction.Deprecated": "1cb2ba4a49dd27890007a520eb2437b75bbbb2de",
+    "Batteries.Tactic.Alias": "2ef7bd902bc7035ae4805293ea5485c7aa581ebb",
+    "Batteries.Data.List.Basic": "bcf49991f263cdec635073a6120ff920b3f2b1a4",
+    "Batteries.CodeAction.Match": "b770f13b7f60384df0a47bde130a20e41980cce6",
+    "Batteries.CodeAction": "254bddf344ea69ae3321db7ea6d3e1f28dbabf76",
+    "Batteries.Control.ForInStep.Basic": "777dc5a8a6d9e6d01f432b33d1a4116e257e9a6a",
+    "Batteries.Control.ForInStep.Lemmas": "84f1958d2e8958dddfa976fcf15d011f9b9e3b21",
+    "Batteries.Data.List.Lemmas": "095f4906a19ccab8440e92f7035a4843cf6ca575",
+    "Batteries.Data.Array.Lemmas": "9ebdefe74464f6955350c029e1fa1355103f727d",
+    "Batteries.Lean.HashMap": "d38c0f5f2fbe6d6c8c34940a4491aa39d71bc908",
+    "Batteries.Data.HashMap.Basic": "c447b70b792dea6ccbdd801246758cf04e4c6bc1",
+    "Batteries.Tactic.Lint.Basic": "55161bb7c9e8baa6df56846d550874f709c6aeb0",
+    "Batteries.Tactic.Lint.Misc": "a8b8cdf74133573238fce78d946a841b32b45bd9",
+    "Batteries.Tactic.SeqFocus": "a425a8ad7cb9a8280c0e797090b2a7b347dd8bee",
+    "Batteries.Util.Panic": "de7ed79930046e39d16b6097e89a0d94dcb16601",
+    "Batteries.Data.UnionFind.Basic": "6ce66e19159f0a0c0ddeb9e979fe04e4a3df291e",
+    "Lean4Lean.Std.Basic": "2a057dbb1b9c33de192b601e1943872b1db0328d",
+    "Lean4Lean.Theory.VLevel": "e0b36f24839d5201ce475a06d9c896ccb82ca6b9",
+    "Lean4Lean.Theory.VExpr": "373a9fb97925005106897dcf54610bdaaf747db5",
+    "Lean4Lean.Theory.VEnv": "b0780ee9dbcfaff536498093cb4189b4bb262f9f",
+    "Lean4Lean.Theory.Typing.Basic": "c7ae89a909b77f0e53453ca129fb9238f8ec8ee9",
+    "Lean4Lean.Theory.VDecl": "f6825406e52883829fcded404b88b7a9e18ffbb4",
+    "Batteries.Lean.Expr": "554be997081805e4428e1598711e62c0894c75a9",
+    "Lean4Lean.Std.Control": "d4c9e9d7391f558783a8485737bc67042b460f2e",
+    "Lean4Lean.Std.ToExpr": "7a96073131309ab1ac407394168e5eccfad70671",
+    "Lean4Lean.Expr": "e9bf4da3459904763544469108fd8885aaa37d4d",
+    "Batteries.Tactic.OpenPrivate": "cae8e3d2256195c7441271608174bcb5b76d3c41",
+    "Lean4Lean.Environment.Basic": "afc942b34f7b2dfe2edd2f8688eba623fb679f1a",
+    "Lean4Lean.Inductive.Reduce": "cdac9f9e371750f60922a5ecee19612d158fc76a",
+    "Lean4Lean.Theory.Meta": "42ec4a3a00c3cefb1326935591bf4c0ed5d50b71",
+    "Lean4Lean.Theory.Quot": "e52a57609c3ee143c9609dfd03ef474316873aeb",
+    "Lean4Lean.Theory.Inductive": "624985fd7eb91855ff615df6b2017442cf5f4384",
+    "Lean4Lean.Theory.Typing.Env": "e0eb8db59294f537876ae8c20be76b992e40e93e",
+    "Lean4Lean.Std.VariableBang": "b2280e8a1f7965c21b34cc1df8ec14aeed0cae50",
+    "Lean4Lean.Theory.Typing.Lemmas": "dd76144794424c7d43933ae65387ac7ec9e563f2"
+  },
+  "project_modules": [
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices",
+      "source": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+      "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+    },
+    {
+      "name": "WitnessedDifference.NineReadings",
+      "source": "lean4/WitnessedDifference/NineReadings.lean",
+      "sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f"
+    },
+    {
+      "name": "WitnessedDifference.PointedInitiality",
+      "source": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+    },
+    {
+      "name": "WitnessedDifference.PointingFloor",
+      "source": "lean4/WitnessedDifference/PointingFloor.lean",
+      "sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices",
+      "source": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+      "sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48"
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction",
+      "source": "lean4/WitnessedDifference/PointingExtraction.lean",
+      "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples",
+      "source": "lean4/WitnessedDifference/FiniteHostPrinciples.lean",
+      "sha256": "c61551b4c70742dc11cb622f13a7e5dd055776c0a76e3f5654dcd1dc54c58c9f"
+    },
+    {
+      "name": "Owe200.ForkDependentProduct",
+      "source": "lean4/Owe200/ForkDependentProduct.lean",
+      "sha256": "297c25bc3c4cead5db56b27b4eb8d30424b4a908799d0d5341eaf14f469efa82"
+    },
+    {
+      "name": "KernelObservations",
+      "source": "dag/derivations/01_pregenesis/owe_200/corrected_host/KernelObservations.lean",
+      "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d"
+    },
+    {
+      "name": "TargetEnvironment",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/TargetEnvironment.lean",
+      "sha256": "ceb92519321b86568ab0769bcb0850b34a69e852d4502844d56a97899bb34ee6",
+      "queries": {
+        "Owe200.TargetEnvironment.Trace.excludes_choice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.TargetEnvironment.Judgment.axioms_allowed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Lean.Kernel.Environment.addDeclCore": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.TargetEnvironment.replay_iff_trace": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.TargetEnvironment.step_checked": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.TargetEnvironment.Trace.all_allowed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.TargetEnvironment.axiom_policy": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.TargetEnvironment.judgment_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "OrdinaryDeclarations",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/OrdinaryDeclarations.lean",
+      "sha256": "7f53f2a4c2624fb5ce38d51f0cd3c8f16e88ffd030f93a3a51ff08726ea1ae33",
+      "queries": {
+        "Owe200.DeclarationBridge.Stream.body_typed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.Stream.unfolds": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.install_extends": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.install_ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.definition_delta": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.sealed_equations": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.Stream.extends": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.Stream.ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.Stream.preserves": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "BodyCertificates",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/BodyCertificates.lean",
+      "sha256": "af891898fa58878140c32527fe55e1289866ee4bb10d5e4bb2adbef6fc6fae40",
+      "queries": {
+        "Owe200.DeclarationBridge.inferred_hasType": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.checked_of_checks": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "CertifiedStream",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/CertifiedStream.lean",
+      "sha256": "dfc55a525238d7120ec22ed96a7bdc1a5a355d91f711847535468f3fe1e5be37",
+      "queries": {
+        "Owe200.DeclarationBridge.certified_stream": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.addHeader_ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.addHeaders_ordered": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "DeclarationJudgment",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/DeclarationJudgment.lean",
+      "sha256": "a3fc7b55c29d38250951fcca1c4c21f913b7025d7356f91d82f4a11518a888d6",
+      "queries": {
+        "Lean4Lean.VInductDecl.WF": [
+          "sorryAx"
+        ],
+        "Lean4Lean.VEnv.addInduct": [
+          "sorryAx"
+        ],
+        "Lean4Lean.VDecl.WF": [
+          "propext",
+          "sorryAx",
+          "Quot.sound"
+        ],
+        "Lean4Lean.VDecl.WF.def": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.install_step": [
+          "propext",
+          "sorryAx",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.Stream.to_declarations": [
+          "propext",
+          "sorryAx",
+          "Quot.sound"
+        ],
+        "Owe200.DeclarationBridge.certified_environment": [
+          "propext",
+          "sorryAx",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ConversionClosure",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/ConversionClosure.lean",
+      "sha256": "61fe6d6cd4661830178c30529b91632afd600a677ed26d708f3c6705f706bea7",
+      "queries": {
+        "Owe200.TargetEnvironment.core_lower_sort": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.TargetEnvironment.conversion_forward": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.TargetEnvironment.conversion_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "FivePrinciples",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/FivePrinciples.lean",
+      "sha256": "6ed525bc6c7907b5c25428a21b14f94e02f20543ec63a74f09466102074f95b6",
+      "queries": {
+        "Owe200.PublishedPrinciples.headers_built": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.bodies_built": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.environment_ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.five_typed_unfoldings": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ForkSchemas",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/ForkSchemas.lean",
+      "sha256": "b337477ce681a5f05d8b79809ff0a0a16ab9a639c2fe96288da5ad82fe97d5a5",
+      "queries": {
+        "Owe200.PublishedPrinciples.Fork.section_from_components": [],
+        "Owe200.PublishedPrinciples.Fork.unique_iff_base": [],
+        "Owe200.PublishedPrinciples.Fork.uniqueBool_iff_base": [],
+        "Owe200.PublishedPrinciples.Fork.negative_cases": [],
+        "Owe200.PublishedPrinciples.Fork.leaf_section": [
+          "Classical.choice"
+        ],
+        "Owe200.PublishedPrinciples.Fork.root_section": [
+          "Classical.choice"
+        ],
+        "Owe200.PublishedPrinciples.Fork.no_root_characteristic": [],
+        "Owe200.PublishedPrinciples.Fork.verdict": [
+          "propext",
+          "Classical.choice"
+        ],
+        "Owe200.PublishedPrinciples.Fork.source_meaning": [
+          "propext"
+        ],
+        "Owe200.PublishedPrinciples.Fork.published_verdict": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "NativeReplay",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/NativeReplay.lean",
+      "sha256": "8a8a7aa1fc7904f72231d97e74e6fed30c989956e98a5d24ced0e7ef5a73a0df",
+      "queries": {
+        "Owe200.PublishedPrinciples.three_kinds_checked": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.three_kinds_ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "WitnessedDifference.LocatedCellPrices.EM": [],
+        "WitnessedDifference.ApartnessSchemaPrices.WLEM": [],
+        "WitnessedDifference.LocatedCellPrices.BoolComp": [],
+        "WitnessedDifference.LocatedCellPrices.UniqueChoiceBool": [],
+        "WitnessedDifference.PointingExtraction.UniqueChoice": []
+      },
+      "observations": [
+        "18 declarations replayed from a trust-zero empty environment",
+        "WitnessedDifference.LocatedCellPrices.EM unfolds at Prop",
+        "WitnessedDifference.ApartnessSchemaPrices.WLEM unfolds at Prop",
+        "WitnessedDifference.LocatedCellPrices.BoolComp unfolds at Prop",
+        "WitnessedDifference.LocatedCellPrices.UniqueChoiceBool unfolds at Prop",
+        "WitnessedDifference.PointingExtraction.UniqueChoice unfolds at Prop",
+        "Both primitive signatures checked; both changed signatures rejected",
+        "Classical.choice excluded; a safe opaque body depending on it cannot replay"
+      ]
+    },
+    {
+      "name": "CountermodelTransfer",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/CountermodelTransfer.lean",
+      "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf",
+      "queries": {
+        "Owe200.PublishedPrinciples.Fork.no_proof_at_refuted_schema": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    }
+  ],
+  "audit_query_counts": {
+    "total": 54,
+    "by_dependencies": [
+      {
+        "axioms": [],
+        "count": 10
+      },
+      {
+        "axioms": [
+          "Classical.choice"
+        ],
+        "count": 2
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "count": 1
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice"
+        ],
+        "count": 1
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "count": 11
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "count": 23
+      },
+      {
+        "axioms": [
+          "propext",
+          "sorryAx",
+          "Quot.sound"
+        ],
+        "count": 4
+      },
+      {
+        "axioms": [
+          "sorryAx"
+        ],
+        "count": 2
+      }
+    ]
+  },
+  "driver_source": "import NativeReplay\nimport CountermodelTransfer\n",
+  "negative_controls": [
+    {
+      "module": "ChangedBooleanFormula",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/ForkSchemas.lean",
+      "original": "| .boolComp => vexpr(∀ (A : Type) (p : A → Prop), ∃ f : A → Bool, ∀ x, p x ↔ f x = true)",
+      "mutation": "| .boolComp => vexpr(∀ (A : Type) (p : A → Prop), ∃ f : A → Bool, ∀ x, p x ↔ f x = false)",
+      "proof_start": "theorem source_meaning",
+      "proof_end": "theorem published_verdict"
+    },
+    {
+      "module": "ChangedOpaqueConversion",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/OrdinaryDeclarations.lean",
+      "original": "  | .theoremBody | .opaqueBody => E",
+      "mutation": "  | .theoremBody => E\n  | .opaqueBody => E.addDefEq e.val.toDefEq",
+      "proof_start": "theorem sealed_equations",
+      "proof_end": "inductive Stream"
+    }
+  ],
+  "review_file_sha256": {
+    "replay.py": "1c7b192a7a0cb5f050c608b95ed4052f1201b9038219ca40a8b366af7378b008",
+    "README.md": "99b08b443138d0cde7967c1173267360a6749581d6b62c4590d8f13a5f834ba4"
+  },
+  "verified_replay": {
+    "command": "python3 replay.py /path/to/lean-4.33.1/bin /path/to/lean4lean /path/to/batteries",
+    "working_directory": "dag/derivations/01_pregenesis/owe_200/checked_environment",
+    "upstream_sources_rebuilt": 39,
+    "project_sources_rebuilt": 19,
+    "source_flags": [
+      "-DwarningAsError=true"
+    ],
+    "fresh_kernel_command": [
+      "leanchecker",
+      "--fresh",
+      "-v",
+      "EnvironmentReview"
+    ],
+    "fresh_kernel_exit_code": 0,
+    "completed": true,
+    "stdout": [
+      "replaying EnvironmentReview with --fresh",
+      "Verified 54 dependency lists, the native observations and 2 negative controls with Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    ],
+    "negative_controls_rejected": [
+      "ChangedBooleanFormula in source_meaning",
+      "ChangedOpaqueConversion in sealed_equations"
+    ],
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 3671,
+      "bucket_counts": {
+        "DERIVED": 970,
+        "OWED": 2691,
+        "IMAGINED": 10
+      },
+      "total_edges": 8341,
+      "supplies_terms_edges": 3841,
+      "lean_modules_verified": 718,
+      "total_lean_theorems": 19748,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    }
+  },
+  "matched_native_sources": {
+    "src/Lean/Environment.lean": "ee364e4788ce0560c87f621eeb3c4c3dfec62e8db4e15e099fd80e6adc533b86",
+    "src/Lean/Declaration.lean": "fcb928c1686f0655279a790f92bd61f8c0d6df3be51a5eccaa2880de058e5e24",
+    "src/Init/Prelude.lean": "56de5780adc4358372fa9cfac270a70f2d03fd4f213a373aea4365483b31a544",
+    "src/Init/Core.lean": "8537e234659a281a8f49cc91e2f48c17b6faeacb852d1c4ba3a09b6b5e45ab20",
+    "src/kernel/declaration.h": "eb9c497bb19dab26550cbb5196a13e0a925896c6d357a8faa2f3794c1e798a51"
+  }
+}

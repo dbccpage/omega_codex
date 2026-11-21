@@ -1,0 +1,230 @@
+{
+  "obligation": "OWE-200",
+  "obligation_status": "OPEN_PROOF_OBLIGATION",
+  "local_base": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "corrected_kernel_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "corrected_release": "v4.33.1",
+  "lean4lean_revision": "67f63b0c818920dfaed2ad07ccff187a6a8fe1e3",
+  "lean4lean_original_toolchain": "leanprover/lean4:v4.33.0-rc2",
+  "batteries_revision": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+  "conleche_revision": "cd2eceab2e9b10404c663b468639c8aa99d0d1f2",
+  "conleche_original_toolchain": "leanprover/lean4:v4.36.0",
+  "judgment": "Lean4Lean.VEnv.IsDefEq E U Γ t s A, with HasType as its reflexive case.",
+  "terms": {
+    "target": "The four named ChoiceAsSections theorems, with their original types, proof bodies and universe parameters, at corrected 4.33.1. Each theorem is a reduction or equivalence involving the published choice schemata.",
+    "native_judgment": "Start with mkEmptyEnvironment 0. Check each declaration with TargetEnvironment.step, which calls addDeclCore. In the resulting environment check typed equality of each theorem constant and its original proof at its original type. The kernel installed 43 declaration inputs yielding 64 constants. No object axiom declaration is present.",
+    "dependencies": "The four native axiom queries are empty. The host-side review infrastructure reads standard declarations and runs native kernel operations.",
+    "scope": "These positive theorems establish the stated equivalences and one conditional implication. The truth or independence of the unrestricted choice schemata and transport of arbitrary corrected judgments remain open."
+  },
+  "upstream_git_blobs": {
+    "Batteries.CodeAction.Attr": "886fe20ef9cc7e7ee8a5f9084b5d436adb1c8f48",
+    "Batteries.CodeAction.Basic": "05fc1bf89f36776a75e61313ceafef493f4b1f75",
+    "Batteries.Lean.Position": "1d19c58b841a8b5ee9399a99a7dc7195c93bbe6f",
+    "Batteries.CodeAction.Misc": "62050408732ce4dbc7901666dd94ccca99bb38cd",
+    "Batteries.CodeAction.Deprecated": "1cb2ba4a49dd27890007a520eb2437b75bbbb2de",
+    "Batteries.Tactic.Alias": "2ef7bd902bc7035ae4805293ea5485c7aa581ebb",
+    "Batteries.Data.List.Basic": "bcf49991f263cdec635073a6120ff920b3f2b1a4",
+    "Batteries.CodeAction.Match": "b770f13b7f60384df0a47bde130a20e41980cce6",
+    "Batteries.CodeAction": "254bddf344ea69ae3321db7ea6d3e1f28dbabf76",
+    "Batteries.Control.ForInStep.Basic": "777dc5a8a6d9e6d01f432b33d1a4116e257e9a6a",
+    "Batteries.Control.ForInStep.Lemmas": "84f1958d2e8958dddfa976fcf15d011f9b9e3b21",
+    "Batteries.Data.List.Lemmas": "095f4906a19ccab8440e92f7035a4843cf6ca575",
+    "Batteries.Data.Array.Lemmas": "9ebdefe74464f6955350c029e1fa1355103f727d",
+    "Batteries.Lean.HashMap": "d38c0f5f2fbe6d6c8c34940a4491aa39d71bc908",
+    "Batteries.Data.HashMap.Basic": "c447b70b792dea6ccbdd801246758cf04e4c6bc1",
+    "Batteries.Tactic.Lint.Basic": "55161bb7c9e8baa6df56846d550874f709c6aeb0",
+    "Batteries.Tactic.Lint.Misc": "a8b8cdf74133573238fce78d946a841b32b45bd9",
+    "Batteries.Tactic.SeqFocus": "a425a8ad7cb9a8280c0e797090b2a7b347dd8bee",
+    "Batteries.Util.Panic": "de7ed79930046e39d16b6097e89a0d94dcb16601",
+    "Batteries.Data.UnionFind.Basic": "6ce66e19159f0a0c0ddeb9e979fe04e4a3df291e",
+    "Lean4Lean.Std.Basic": "2a057dbb1b9c33de192b601e1943872b1db0328d",
+    "Lean4Lean.Theory.VLevel": "e0b36f24839d5201ce475a06d9c896ccb82ca6b9",
+    "Lean4Lean.Theory.VExpr": "373a9fb97925005106897dcf54610bdaaf747db5",
+    "Lean4Lean.Theory.VEnv": "b0780ee9dbcfaff536498093cb4189b4bb262f9f",
+    "Lean4Lean.Theory.VDecl": "f6825406e52883829fcded404b88b7a9e18ffbb4",
+    "Lean4Lean.Theory.Typing.Basic": "c7ae89a909b77f0e53453ca129fb9238f8ec8ee9",
+    "Lean4Lean.Std.VariableBang": "b2280e8a1f7965c21b34cc1df8ec14aeed0cae50",
+    "Lean4Lean.Theory.Typing.Lemmas": "dd76144794424c7d43933ae65387ac7ec9e563f2",
+    "Lean4Lean.Std.ToExpr": "7a96073131309ab1ac407394168e5eccfad70671"
+  },
+  "conleche_compiled_sha256": {},
+  "conleche_lemma_renames": {
+    "ite_eq_left": "if_pos",
+    "ite_eq_right": "if_neg",
+    "dite_eq_left": "dif_pos",
+    "dite_eq_right": "dif_neg"
+  },
+  "conleche_rename_counts": {},
+  "project_modules": [
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices",
+      "source": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+      "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+    },
+    {
+      "name": "WitnessedDifference.NineReadings",
+      "source": "lean4/WitnessedDifference/NineReadings.lean",
+      "sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f"
+    },
+    {
+      "name": "WitnessedDifference.PointedInitiality",
+      "source": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+    },
+    {
+      "name": "WitnessedDifference.PointingFloor",
+      "source": "lean4/WitnessedDifference/PointingFloor.lean",
+      "sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices",
+      "source": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+      "sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48"
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction",
+      "source": "lean4/WitnessedDifference/PointingExtraction.lean",
+      "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+    },
+    {
+      "name": "ChoiceAsSections",
+      "source": "dag/derivations/01_pregenesis/owe_200/internal_selection/ChoiceAsSections.lean",
+      "sha256": "d53182acf2e44a863eb45501a8f8764803ad4da185312d255c90d3f83cf62616",
+      "queries": {
+        "Owe200.ChoiceAsSections.uniqueBool_iff_descriptions": [],
+        "Owe200.ChoiceAsSections.unique_iff_descriptions": [],
+        "Owe200.ChoiceAsSections.unique_iff_subsingleton_sections": [],
+        "Owe200.ChoiceAsSections.unique_of_subsingleton_elimination": []
+      },
+      "observations": []
+    },
+    {
+      "name": "KernelObservations",
+      "source": "dag/derivations/01_pregenesis/owe_200/corrected_host/KernelObservations.lean",
+      "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d"
+    },
+    {
+      "name": "TargetEnvironment",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/TargetEnvironment.lean",
+      "sha256": "ceb92519321b86568ab0769bcb0850b34a69e852d4502844d56a97899bb34ee6"
+    },
+    {
+      "name": "OrdinaryDeclarations",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/OrdinaryDeclarations.lean",
+      "sha256": "7f53f2a4c2624fb5ce38d51f0cd3c8f16e88ffd030f93a3a51ff08726ea1ae33"
+    },
+    {
+      "name": "BodyCertificates",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/BodyCertificates.lean",
+      "sha256": "af891898fa58878140c32527fe55e1289866ee4bb10d5e4bb2adbef6fc6fae40"
+    },
+    {
+      "name": "CertifiedStream",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/CertifiedStream.lean",
+      "sha256": "dfc55a525238d7120ec22ed96a7bdc1a5a355d91f711847535468f3fe1e5be37"
+    },
+    {
+      "name": "FivePrinciples",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/FivePrinciples.lean",
+      "sha256": "6ed525bc6c7907b5c25428a21b14f94e02f20543ec63a74f09466102074f95b6"
+    },
+    {
+      "name": "NativeChoiceReplay",
+      "source": "dag/derivations/01_pregenesis/owe_200/internal_selection/NativeChoiceReplay.lean",
+      "sha256": "5c328c0e6bda448e348ef2ba0ed6768724d062256a2cca4ecbb35a7832ca2afd",
+      "queries": {},
+      "observations": [
+        "Owe200.ChoiceAsSections.uniqueBool_iff_descriptions: the original type and proof checked in the axiom-free native environment",
+        "Owe200.ChoiceAsSections.unique_iff_descriptions: the original type and proof checked in the axiom-free native environment",
+        "Owe200.ChoiceAsSections.unique_iff_subsingleton_sections: the original type and proof checked in the axiom-free native environment",
+        "Owe200.ChoiceAsSections.unique_of_subsingleton_elimination: the original type and proof checked in the axiom-free native environment",
+        "Installed 43 declaration inputs in the trust-zero kernel, producing 64 constants and zero object axioms"
+      ]
+    }
+  ],
+  "audit_query_counts": {
+    "total": 4,
+    "by_dependencies": [
+      {
+        "axioms": [],
+        "count": 4
+      }
+    ]
+  },
+  "driver_source": "import NativeChoiceReplay\n",
+  "negative_controls": [
+    {
+      "module": "MissingNonempty",
+      "source": "dag/derivations/01_pregenesis/owe_200/internal_selection/NativeChoiceReplay.lean",
+      "original": "sourceDecl% Nonempty, ",
+      "mutation": "",
+      "proof_start": "run_cmd do",
+      "proof_end": "end Owe200.ChoiceAsSections.Native"
+    },
+    {
+      "module": "AddedObjectChoice",
+      "source": "dag/derivations/01_pregenesis/owe_200/internal_selection/NativeChoiceReplay.lean",
+      "original": "let finalDecls := [sourceDecl% Subtype.ext",
+      "mutation": "let finalDecls := [sourceDecl% Classical.choice, sourceDecl% Subtype.ext",
+      "proof_start": "run_cmd do",
+      "proof_end": "end Owe200.ChoiceAsSections.Native"
+    },
+    {
+      "module": "WrongNativeStatement",
+      "source": "dag/derivations/01_pregenesis/owe_200/internal_selection/NativeChoiceReplay.lean",
+      "original": "h.type == checked.type",
+      "mutation": "h.type == mkSort 0",
+      "proof_start": "run_cmd do",
+      "proof_end": "end Owe200.ChoiceAsSections.Native"
+    }
+  ],
+  "review_file_sha256": {
+    "NATIVE_REPLAY.md": "6deb8836814a389b8d501a94125d2394e70b6ec36878412e9c1cfb730d7f14cc",
+    "replay.py": "59466cd0c4fac892520512722b1d719eae2776d6e8b30b25e7f845bcadc529bf",
+    "../core_soundness/replay.py": "5f3ea0d2f8f42b93199c9d3b24846ddfaeb3db8003798936b57fa12d22287af0"
+  },
+  "verified_replay": {
+    "working_directory": "dag/derivations/01_pregenesis/owe_200/internal_selection",
+    "command": "python3 replay.py /path/to/lean-4.33.1/bin /path/to/lean4lean /path/to/batteries /path/to/con-leche",
+    "upstream_sources_rebuilt": 29,
+    "project_sources_rebuilt": 14,
+    "project_flags": [
+      "-DwarningAsError=true"
+    ],
+    "negative_controls_rejected": [
+      "MissingNonempty",
+      "AddedObjectChoice",
+      "WrongNativeStatement"
+    ],
+    "axiom_queries_matched": 4,
+    "native_observation_lines_matched": 5,
+    "fresh_kernel_command": [
+      "leanchecker",
+      "--fresh",
+      "-v",
+      "SoundnessReview"
+    ],
+    "fresh_kernel_exit_code": 0,
+    "stdout": [
+      "replaying SoundnessReview with --fresh",
+      "Verified 4 dependency lists, the corrected native observations and 3 negative controls with Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    ],
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 3671,
+      "bucket_counts": {
+        "DERIVED": 970,
+        "OWED": 2691,
+        "IMAGINED": 10
+      },
+      "total_edges": 8341,
+      "supplies_terms_edges": 3841,
+      "lean_modules_verified": 718,
+      "total_lean_theorems": 19748,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    }
+  }
+}

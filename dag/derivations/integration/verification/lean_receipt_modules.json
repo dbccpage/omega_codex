@@ -9051,6 +9051,19 @@
       "imports": [],
       "receipt": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
       "scoped_project": true
+    },
+    {
+      "module": "Owe3095.IndexedIntervals",
+      "namespace": "ClockCore",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Owe3095.ClockCore"
+      ],
+      "receipt": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json",
+      "scoped_project": true
     }
   ]
 }

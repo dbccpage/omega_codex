@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 4146 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 780 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3347 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 4147 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 781 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3347 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 780 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 460 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2044 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 781 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2043 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 4146,
-    "perfected_count": 780,
+    "total_nodes": 4147,
+    "perfected_count": 781,
     "conditionally_perfected_count": 19,
     "non_perfected_count": 3347,
     "bucket_counts": {
-      "DERIVED": 1445,
+      "DERIVED": 1446,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 1337,
+      "lean_verified": 1338,
       "lean_partial": 5,
       "lean_missing": 2804,
-      "checks_present": 1036,
+      "checks_present": 1037,
       "checks_missing": 3110,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 460,
-      "prose_documented": 4146,
+      "rust_mechanized": 461,
+      "prose_documented": 4147,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 1021
+      "nodes_with_ungated_checks": 1022
     },
-    "lean_formalized_total_theorems": 20977,
-    "lean_formalized_total_modules": 807,
-    "unique_rust_checks": 660,
-    "nodes_with_rust_checks_count": 1036,
+    "lean_formalized_total_theorems": 20988,
+    "lean_formalized_total_modules": 808,
+    "unique_rust_checks": 661,
+    "nodes_with_rust_checks_count": 1037,
     "rust_verified": true,
-    "rust_files_present": 4374,
-    "rust_mechanized_nodes_count": 460
+    "rust_files_present": 4376,
+    "rust_mechanized_nodes_count": 461
   },
   "perfected_nodes": [
     "DER-52",
@@ -832,7 +832,8 @@
     "DER-16572",
     "DER-24248",
     "DER-24255",
-    "DER-16812"
+    "DER-16812",
+    "DER-16813"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -56920,12 +56921,28 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 20,
           "doc_files": [
             "dag/derivations/08_spine/codex_spine.md",
             "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
             "dag/derivations/01_pregenesis/owe_200/README.md",
-            "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+            "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+            "dag/derivations/01_pregenesis/owe_200/fork_conversion_review.md",
+            "dag/derivations/01_pregenesis/owe_200/product_and_image_review.md",
+            "dag/derivations/01_pregenesis/owe_200/corrected_host/README.md",
+            "dag/derivations/01_pregenesis/owe_200/record_projection/README.md",
+            "dag/derivations/01_pregenesis/owe_200/checked_environment/README.md",
+            "dag/derivations/01_pregenesis/owe_200/indexed_w/README.md",
+            "dag/derivations/01_pregenesis/owe_200/tracked_quotient/README.md",
+            "dag/derivations/01_pregenesis/owe_200/core_soundness/README.md",
+            "dag/derivations/01_pregenesis/owe_200/fork_soundness/README.md",
+            "dag/derivations/01_pregenesis/owe_200/fork_primitives/README.md",
+            "dag/derivations/01_pregenesis/owe_200/fork_quotients/README.md",
+            "dag/derivations/01_pregenesis/owe_200/fork_lists/README.md",
+            "dag/derivations/01_pregenesis/owe_200/internal_selection/README.md",
+            "dag/derivations/01_pregenesis/owe_200/internal_selection/NATIVE_REPLAY.md",
+            "dag/derivations/01_pregenesis/owe_200/constructor_rules/README.md",
+            "dag/derivations/01_pregenesis/owe_200/nested_recursors/README.md"
           ],
           "research_map_refs": [
             "N03",
@@ -80441,14 +80458,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3095). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16813."
       ],
       "facets": {
         "lean_4": {
@@ -80482,11 +80497,12 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 3,
+          "doc_files_count": 4,
           "doc_files": [
             "dag/derivations/FILE_RECEIPTS.tsv",
             "dag/derivations/integration/ready_intake_100/README.md",
-            "dag/derivations/integration/ready_intake_100/results.json"
+            "dag/derivations/integration/ready_intake_100/results.json",
+            "dag/derivations/08_succession/owe_3095/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -319100,6 +319116,91 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/integration/grade_one_receipts/README.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-16813",
+      "code": "CALIBRATED-CHAIN-INTERVALS",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Calibrated clock bounds and signed discrepancy at retained endpoints",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Owe3095.IndexedIntervals",
+          "source_file": "lean4/Owe3095/IndexedIntervals.lean",
+          "receipt_file": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "Trace.segment",
+            "Trace.between",
+            "Trace.every_interval",
+            "duration_positive",
+            "Trace.retained_block",
+            "Partition.monotone",
+            "spanSum_append",
+            "sumBetween_add",
+            "Partition.sum_blocks",
+            "spanSum_mono",
+            "Trace.refinement_intervals"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g03/tests/finite_chain_clock.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g03/tests/finite_chain_clock.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/tfqm_import/engine/engine_measurement/src/finite_chain_clock.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/08_succession/owe_3095/README.md",
+            "dag/derivations/08_succession/owe_3095/review_receipt.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
