@@ -1,0 +1,648 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ClassicalActionCounterexamples.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/ClassicalActionCounterexamples.lean",
+      "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+    },
+    "boundaries": [
+      "Commutative ring, two derivations and the derivation laws of the Gaussian, of 1/(1 + c x t^2) and of the phase factor are supplied hypotheses; no concrete ring is constructed in Lean, so the theorems are conditional on admissions G-MODEL and G-MODEL2 (OPEN). exp, real functions and limits are not constructed. The moving Gaussian and the two-dimensional radial case are out of scope."
+    ],
+    "contract_urn": "urn:tfqm:classical-action-counterexamples:lean4",
+    "evidence": [
+      {
+        "path": "lean4/ClassicalActionCounterexamples.lean",
+        "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+      },
+      {
+        "path": "evidence/least_action/classical_action_counterexamples/axioms.out",
+        "sha256": "0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607"
+      },
+      {
+        "path": "evidence/least_action/classical_action_counterexamples/admissions.json",
+        "sha256": "6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f"
+      },
+      {
+        "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+        "sha256": "1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c"
+      },
+      {
+        "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+        "sha256": "b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b"
+      },
+      {
+        "path": "dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md",
+        "sha256": "9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      },
+      {
+        "path": "evidence/least_action/classical_action_counterexamples/mutations/m1.out",
+        "sha256": "92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a"
+      },
+      {
+        "path": "evidence/least_action/classical_action_counterexamples/mutations/m2.out",
+        "sha256": "41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214"
+      },
+      {
+        "path": "evidence/least_action/classical_action_counterexamples/mutations/m3.out",
+        "sha256": "b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599"
+      },
+      {
+        "path": "evidence/least_action/classical_action_counterexamples/mutations/m4.out",
+        "sha256": "731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0"
+      },
+      {
+        "path": "evidence/least_action/classical_action_counterexamples/mutations/m5.out",
+        "sha256": "618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac"
+      },
+      {
+        "path": "evidence/least_action/classical_action_counterexamples/mutations/control.out",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "owned_invariants": [
+      "Proves, under the stated derivation laws, that the Gaussian at rest and the constant-start evolution satisfy the Hamilton-Jacobi and continuity residual equations, and gives their doubled Schrodinger residuals in cleared closed form.",
+      "Proves the Gaussian residual is nonzero when h, m, sigma, G are invertible, Dx sigma^-1 = 0, Dx x = 1, the G law holds and 2 is nonzero; and the constant-start residual is nonzero when h, m, u, E are invertible and 48 c^2 is nonzero (plus the stated derivation laws).",
+      "Compiles with Lean core only, no sorry, no warnings; every declaration depends only on propext, Classical.choice and Quot.sound.",
+      "AuthorityEffect is None."
+    ],
+    "purpose": "Port to Lean core the two counterexamples to Lemma 3.1 of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413) checked in the SymPy script classical_action_wave_check.py, in any commutative ring with derivations.",
+    "role": "Kernel-checked Lean 4 counterexample module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70",
+    "subject": "lean4/ClassicalActionCounterexamples.lean",
+    "symbols": [
+      "ClassicalActionCounterexamples.der_zero",
+      "ClassicalActionCounterexamples.der_one",
+      "ClassicalActionCounterexamples.der_neg",
+      "ClassicalActionCounterexamples.der_inv",
+      "ClassicalActionCounterexamples.gaussian_classical_equations",
+      "ClassicalActionCounterexamples.gaussian_residual",
+      "ClassicalActionCounterexamples.gaussian_residual_ne_zero",
+      "ClassicalActionCounterexamples.cs_derivatives",
+      "ClassicalActionCounterexamples.cs_classical_equations",
+      "ClassicalActionCounterexamples.cs_residual",
+      "ClassicalActionCounterexamples.cs_residual_ne_zero"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3416,
+      "original_paths": [
+        "lean4/classical_action_counterexamples.contract.score.yaml#classical-action-counterexamples-2026-11-11-lean-11-declarations"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/classical_action_counterexamples.lean\",\n    \"sha256\": \"9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, two derivations and the derivation laws of the Gaussian, of 1/(1 + c x t^2) and of the phase factor are supplied hypotheses; no concrete ring is constructed in Lean, so the theorems are conditional on admissions G-MODEL and G-MODEL2 (OPEN). exp, real functions and limits are not constructed. The moving Gaussian and the two-dimensional radial case are out of scope.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:classical-action-counterexamples:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/classical_action_counterexamples.lean\",\n      \"sha256\": \"9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/axioms.out\",\n      \"sha256\": \"0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/admissions.json\",\n      \"sha256\": \"6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves, under the stated derivation laws, that the Gaussian at rest and the constant-start evolution satisfy the Hamilton-Jacobi and continuity residual equations, and gives their doubled Schrodinger residuals in cleared closed form.\",\n    \"Proves the Gaussian residual is nonzero when 2 is nonzero and the constant-start residual is nonzero when 48 c^2 is nonzero.\",\n    \"Compiles with Lean core only, no sorry, no warnings; every declaration depends only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Port to Lean core the two counterexamples to Lemma 3.1 of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413) checked in the SymPy script classical_action_wave_check.py, in any commutative ring with derivations.\",\n  \"role\": \"Kernel-checked Lean 4 counterexample module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb\",\n  \"subject\": \"lean4/classical_action_counterexamples.lean\",\n  \"symbols\": [\n    \"ClassicalActionCounterexamples.der_zero\",\n    \"ClassicalActionCounterexamples.der_one\",\n    \"ClassicalActionCounterexamples.der_neg\",\n    \"ClassicalActionCounterexamples.der_inv\",\n    \"ClassicalActionCounterexamples.gaussian_classical_equations\",\n    \"ClassicalActionCounterexamples.gaussian_residual\",\n    \"ClassicalActionCounterexamples.gaussian_residual_ne_zero\",\n    \"ClassicalActionCounterexamples.cs_derivatives\",\n    \"ClassicalActionCounterexamples.cs_classical_equations\",\n    \"ClassicalActionCounterexamples.cs_residual\",\n    \"ClassicalActionCounterexamples.cs_residual_ne_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/classical_action_counterexamples.lean",
+          "sha256": "9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb"
+        },
+        "boundaries": [
+          "Commutative ring, two derivations and the derivation laws of the Gaussian, of 1/(1 + c x t^2) and of the phase factor are supplied hypotheses; no concrete ring is constructed in Lean, so the theorems are conditional on admissions G-MODEL and G-MODEL2 (OPEN). exp, real functions and limits are not constructed. The moving Gaussian and the two-dimensional radial case are out of scope."
+        ],
+        "contract_urn": "urn:tfqm:classical-action-counterexamples:lean4",
+        "evidence": [
+          {
+            "path": "lean4/classical_action_counterexamples.lean",
+            "sha256": "9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/axioms.out",
+            "sha256": "0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/admissions.json",
+            "sha256": "6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Proves, under the stated derivation laws, that the Gaussian at rest and the constant-start evolution satisfy the Hamilton-Jacobi and continuity residual equations, and gives their doubled Schrodinger residuals in cleared closed form.",
+          "Proves the Gaussian residual is nonzero when 2 is nonzero and the constant-start residual is nonzero when 48 c^2 is nonzero.",
+          "Compiles with Lean core only, no sorry, no warnings; every declaration depends only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Port to Lean core the two counterexamples to Lemma 3.1 of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413) checked in the SymPy script classical_action_wave_check.py, in any commutative ring with derivations.",
+        "role": "Kernel-checked Lean 4 counterexample module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb",
+        "subject": "lean4/classical_action_counterexamples.lean",
+        "symbols": [
+          "ClassicalActionCounterexamples.der_zero",
+          "ClassicalActionCounterexamples.der_one",
+          "ClassicalActionCounterexamples.der_neg",
+          "ClassicalActionCounterexamples.der_inv",
+          "ClassicalActionCounterexamples.gaussian_classical_equations",
+          "ClassicalActionCounterexamples.gaussian_residual",
+          "ClassicalActionCounterexamples.gaussian_residual_ne_zero",
+          "ClassicalActionCounterexamples.cs_derivatives",
+          "ClassicalActionCounterexamples.cs_classical_equations",
+          "ClassicalActionCounterexamples.cs_residual",
+          "ClassicalActionCounterexamples.cs_residual_ne_zero"
+        ]
+      },
+      "sha256": "253f9a377b40c8fcb19509cc44245b0dbae71f0d5909d57afb29189c3fcacdb3"
+    },
+    {
+      "bytes": 4862,
+      "original_paths": [
+        "lean4/classical_action_counterexamples.contract.score.yaml#classical-action-counterexamples-2026-11-11-lean-11-declarations"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/classical_action_counterexamples.lean\",\n    \"sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, two derivations and the derivation laws of the Gaussian, of 1/(1 + c x t^2) and of the phase factor are supplied hypotheses; no concrete ring is constructed in Lean, so the theorems are conditional on admissions G-MODEL and G-MODEL2 (OPEN). exp, real functions and limits are not constructed. The moving Gaussian and the two-dimensional radial case are out of scope.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:classical-action-counterexamples:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/classical_action_counterexamples.lean\",\n      \"sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/axioms.out\",\n      \"sha256\": \"0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/admissions.json\",\n      \"sha256\": \"6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md\",\n      \"sha256\": \"9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m1.out\",\n      \"sha256\": \"92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m2.out\",\n      \"sha256\": \"41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m3.out\",\n      \"sha256\": \"b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m4.out\",\n      \"sha256\": \"731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m5.out\",\n      \"sha256\": \"618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/control.out\",\n      \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves, under the stated derivation laws, that the Gaussian at rest and the constant-start evolution satisfy the Hamilton-Jacobi and continuity residual equations, and gives their doubled Schrodinger residuals in cleared closed form.\",\n    \"Proves the Gaussian residual is nonzero when h, m, sigma, G are invertible, Dx sigma^-1 = 0, Dx x = 1, the G law holds and 2 is nonzero; and the constant-start residual is nonzero when h, m, u, E are invertible and 48 c^2 is nonzero (plus the stated derivation laws).\",\n    \"Compiles with Lean core only, no sorry, no warnings; every declaration depends only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Port to Lean core the two counterexamples to Lemma 3.1 of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413) checked in the SymPy script classical_action_wave_check.py, in any commutative ring with derivations.\",\n  \"role\": \"Kernel-checked Lean 4 counterexample module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\",\n  \"subject\": \"lean4/classical_action_counterexamples.lean\",\n  \"symbols\": [\n    \"ClassicalActionCounterexamples.der_zero\",\n    \"ClassicalActionCounterexamples.der_one\",\n    \"ClassicalActionCounterexamples.der_neg\",\n    \"ClassicalActionCounterexamples.der_inv\",\n    \"ClassicalActionCounterexamples.gaussian_classical_equations\",\n    \"ClassicalActionCounterexamples.gaussian_residual\",\n    \"ClassicalActionCounterexamples.gaussian_residual_ne_zero\",\n    \"ClassicalActionCounterexamples.cs_derivatives\",\n    \"ClassicalActionCounterexamples.cs_classical_equations\",\n    \"ClassicalActionCounterexamples.cs_residual\",\n    \"ClassicalActionCounterexamples.cs_residual_ne_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/classical_action_counterexamples.lean",
+          "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+        },
+        "boundaries": [
+          "Commutative ring, two derivations and the derivation laws of the Gaussian, of 1/(1 + c x t^2) and of the phase factor are supplied hypotheses; no concrete ring is constructed in Lean, so the theorems are conditional on admissions G-MODEL and G-MODEL2 (OPEN). exp, real functions and limits are not constructed. The moving Gaussian and the two-dimensional radial case are out of scope."
+        ],
+        "contract_urn": "urn:tfqm:classical-action-counterexamples:lean4",
+        "evidence": [
+          {
+            "path": "lean4/classical_action_counterexamples.lean",
+            "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/axioms.out",
+            "sha256": "0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/admissions.json",
+            "sha256": "6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md",
+            "sha256": "9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m1.out",
+            "sha256": "92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m2.out",
+            "sha256": "41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m3.out",
+            "sha256": "b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m4.out",
+            "sha256": "731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m5.out",
+            "sha256": "618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/control.out",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "owned_invariants": [
+          "Proves, under the stated derivation laws, that the Gaussian at rest and the constant-start evolution satisfy the Hamilton-Jacobi and continuity residual equations, and gives their doubled Schrodinger residuals in cleared closed form.",
+          "Proves the Gaussian residual is nonzero when h, m, sigma, G are invertible, Dx sigma^-1 = 0, Dx x = 1, the G law holds and 2 is nonzero; and the constant-start residual is nonzero when h, m, u, E are invertible and 48 c^2 is nonzero (plus the stated derivation laws).",
+          "Compiles with Lean core only, no sorry, no warnings; every declaration depends only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Port to Lean core the two counterexamples to Lemma 3.1 of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413) checked in the SymPy script classical_action_wave_check.py, in any commutative ring with derivations.",
+        "role": "Kernel-checked Lean 4 counterexample module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70",
+        "subject": "lean4/classical_action_counterexamples.lean",
+        "symbols": [
+          "ClassicalActionCounterexamples.der_zero",
+          "ClassicalActionCounterexamples.der_one",
+          "ClassicalActionCounterexamples.der_neg",
+          "ClassicalActionCounterexamples.der_inv",
+          "ClassicalActionCounterexamples.gaussian_classical_equations",
+          "ClassicalActionCounterexamples.gaussian_residual",
+          "ClassicalActionCounterexamples.gaussian_residual_ne_zero",
+          "ClassicalActionCounterexamples.cs_derivatives",
+          "ClassicalActionCounterexamples.cs_classical_equations",
+          "ClassicalActionCounterexamples.cs_residual",
+          "ClassicalActionCounterexamples.cs_residual_ne_zero"
+        ]
+      },
+      "sha256": "c8aab9c17d591b05bb43b1fd1098b41ac996b6557e6d0bbde98ffb343c5a07d1"
+    },
+    {
+      "bytes": 4856,
+      "original_paths": [
+        "lean4/ClassicalActionCounterexamples.contract.score.yaml#classical-action-counterexamples-2026-11-11-lean-11-declarations-renamed-pascalcase"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ClassicalActionCounterexamples.lean\",\n    \"sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, two derivations and the derivation laws of the Gaussian, of 1/(1 + c x t^2) and of the phase factor are supplied hypotheses; no concrete ring is constructed in Lean, so the theorems are conditional on admissions G-MODEL and G-MODEL2 (OPEN). exp, real functions and limits are not constructed. The moving Gaussian and the two-dimensional radial case are out of scope.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:classical-action-counterexamples:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ClassicalActionCounterexamples.lean\",\n      \"sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/axioms.out\",\n      \"sha256\": \"0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/admissions.json\",\n      \"sha256\": \"6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md\",\n      \"sha256\": \"9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m1.out\",\n      \"sha256\": \"92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m2.out\",\n      \"sha256\": \"41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m3.out\",\n      \"sha256\": \"b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m4.out\",\n      \"sha256\": \"731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m5.out\",\n      \"sha256\": \"618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/control.out\",\n      \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves, under the stated derivation laws, that the Gaussian at rest and the constant-start evolution satisfy the Hamilton-Jacobi and continuity residual equations, and gives their doubled Schrodinger residuals in cleared closed form.\",\n    \"Proves the Gaussian residual is nonzero when h, m, sigma, G are invertible, Dx sigma^-1 = 0, Dx x = 1, the G law holds and 2 is nonzero; and the constant-start residual is nonzero when h, m, u, E are invertible and 48 c^2 is nonzero (plus the stated derivation laws).\",\n    \"Compiles with Lean core only, no sorry, no warnings; every declaration depends only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Port to Lean core the two counterexamples to Lemma 3.1 of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413) checked in the SymPy script classical_action_wave_check.py, in any commutative ring with derivations.\",\n  \"role\": \"Kernel-checked Lean 4 counterexample module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\",\n  \"subject\": \"lean4/ClassicalActionCounterexamples.lean\",\n  \"symbols\": [\n    \"ClassicalActionCounterexamples.der_zero\",\n    \"ClassicalActionCounterexamples.der_one\",\n    \"ClassicalActionCounterexamples.der_neg\",\n    \"ClassicalActionCounterexamples.der_inv\",\n    \"ClassicalActionCounterexamples.gaussian_classical_equations\",\n    \"ClassicalActionCounterexamples.gaussian_residual\",\n    \"ClassicalActionCounterexamples.gaussian_residual_ne_zero\",\n    \"ClassicalActionCounterexamples.cs_derivatives\",\n    \"ClassicalActionCounterexamples.cs_classical_equations\",\n    \"ClassicalActionCounterexamples.cs_residual\",\n    \"ClassicalActionCounterexamples.cs_residual_ne_zero\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ClassicalActionCounterexamples.lean",
+          "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+        },
+        "boundaries": [
+          "Commutative ring, two derivations and the derivation laws of the Gaussian, of 1/(1 + c x t^2) and of the phase factor are supplied hypotheses; no concrete ring is constructed in Lean, so the theorems are conditional on admissions G-MODEL and G-MODEL2 (OPEN). exp, real functions and limits are not constructed. The moving Gaussian and the two-dimensional radial case are out of scope."
+        ],
+        "contract_urn": "urn:tfqm:classical-action-counterexamples:lean4",
+        "evidence": [
+          {
+            "path": "lean4/ClassicalActionCounterexamples.lean",
+            "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/axioms.out",
+            "sha256": "0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/admissions.json",
+            "sha256": "6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md",
+            "sha256": "9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m1.out",
+            "sha256": "92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m2.out",
+            "sha256": "41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m3.out",
+            "sha256": "b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m4.out",
+            "sha256": "731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m5.out",
+            "sha256": "618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/control.out",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "owned_invariants": [
+          "Proves, under the stated derivation laws, that the Gaussian at rest and the constant-start evolution satisfy the Hamilton-Jacobi and continuity residual equations, and gives their doubled Schrodinger residuals in cleared closed form.",
+          "Proves the Gaussian residual is nonzero when h, m, sigma, G are invertible, Dx sigma^-1 = 0, Dx x = 1, the G law holds and 2 is nonzero; and the constant-start residual is nonzero when h, m, u, E are invertible and 48 c^2 is nonzero (plus the stated derivation laws).",
+          "Compiles with Lean core only, no sorry, no warnings; every declaration depends only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Port to Lean core the two counterexamples to Lemma 3.1 of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413) checked in the SymPy script classical_action_wave_check.py, in any commutative ring with derivations.",
+        "role": "Kernel-checked Lean 4 counterexample module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70",
+        "subject": "lean4/ClassicalActionCounterexamples.lean",
+        "symbols": [
+          "ClassicalActionCounterexamples.der_zero",
+          "ClassicalActionCounterexamples.der_one",
+          "ClassicalActionCounterexamples.der_neg",
+          "ClassicalActionCounterexamples.der_inv",
+          "ClassicalActionCounterexamples.gaussian_classical_equations",
+          "ClassicalActionCounterexamples.gaussian_residual",
+          "ClassicalActionCounterexamples.gaussian_residual_ne_zero",
+          "ClassicalActionCounterexamples.cs_derivatives",
+          "ClassicalActionCounterexamples.cs_classical_equations",
+          "ClassicalActionCounterexamples.cs_residual",
+          "ClassicalActionCounterexamples.cs_residual_ne_zero"
+        ]
+      },
+      "sha256": "9c65753524d6f5a69a267a92b645f699b6828bf46d3c18551d716328acfc4092"
+    }
+  ],
+  "current_contract": "9c65753524d6f5a69a267a92b645f699b6828bf46d3c18551d716328acfc4092",
+  "current_scoring": "d644331828ffc07951e5508a988ff8d2dd35ed87fe75dde2189db6ca0b522bef",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 3273,
+      "original_paths": [
+        "lean4/classical_action_counterexamples.contract.score.yaml#classical-action-counterexamples-2026-11-11-lean-11-declarations"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/classical_action_counterexamples.lean\",\n    \"sha256\": \"9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb\"\n  },\n  \"assessment_id\": \"classical-action-counterexamples-2026-11-11-lean-11-declarations\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Source identity bound to the SymPy checks gaussian_ensemble_at_rest, constant_start_classical_evolution and constant_start_residual_closed_form and to the Lean exactness criterion in ClassicalActionWave; AuthorityEffect None.\",\n    \"G2\": \"Exact ring-identity proofs (Lean core grind) plus five mutants (sigma^4 to sigma^2, 2 sigma^2 to sigma^2, dropped 2 nonzero hypothesis, c^2 to c, t^4 to t^2) that fail to compile and a control that compiles, in evidence/least_action/classical_action_counterexamples/mutations.\",\n    \"G3\": \"Direct lean compilation with no warnings and a per-declaration #print axioms audit of 11 declarations (propext, Classical.choice, Quot.sound only) in evidence/least_action/classical_action_counterexamples/axioms.out.\",\n    \"G4\": \"Axiom output and mutation errors recorded under evidence/least_action/classical_action_counterexamples; no independent re-run by another party.\",\n    \"G5\": \"About 270-line formalization; every supplied law is a named hypothesis and the module docstring states that no concrete ring is constructed.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T08:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/classical_action_counterexamples.lean\",\n      \"sha256\": \"9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/axioms.out\",\n      \"sha256\": \"0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/admissions.json\",\n      \"sha256\": \"6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with 11 per-declaration axiom audits and mutation tests; conditional on the supplied derivation laws.\",\n  \"open_higher_grade_findings\": [\n    \"No concrete ring is constructed in Lean: admissions G-MODEL and G-MODEL2 are OPEN, finite replacement is the Rust exact engine case of WP4.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/classical_action_counterexamples.lean",
+          "sha256": "9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb"
+        },
+        "assessment_id": "classical-action-counterexamples-2026-11-11-lean-11-declarations",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Source identity bound to the SymPy checks gaussian_ensemble_at_rest, constant_start_classical_evolution and constant_start_residual_closed_form and to the Lean exactness criterion in ClassicalActionWave; AuthorityEffect None.",
+          "G2": "Exact ring-identity proofs (Lean core grind) plus five mutants (sigma^4 to sigma^2, 2 sigma^2 to sigma^2, dropped 2 nonzero hypothesis, c^2 to c, t^4 to t^2) that fail to compile and a control that compiles, in evidence/least_action/classical_action_counterexamples/mutations.",
+          "G3": "Direct lean compilation with no warnings and a per-declaration #print axioms audit of 11 declarations (propext, Classical.choice, Quot.sound only) in evidence/least_action/classical_action_counterexamples/axioms.out.",
+          "G4": "Axiom output and mutation errors recorded under evidence/least_action/classical_action_counterexamples; no independent re-run by another party.",
+          "G5": "About 270-line formalization; every supplied law is a named hypothesis and the module docstring states that no concrete ring is constructed."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T08:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/classical_action_counterexamples.lean",
+            "sha256": "9ba8a5ea2b744dea8a29ca184888014135c486d84b5f72fd2c437d1bd78718fb"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/axioms.out",
+            "sha256": "0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/admissions.json",
+            "sha256": "6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with 11 per-declaration axiom audits and mutation tests; conditional on the supplied derivation laws.",
+        "open_higher_grade_findings": [
+          "No concrete ring is constructed in Lean: admissions G-MODEL and G-MODEL2 are OPEN, finite replacement is the Rust exact engine case of WP4."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "9a2d1414302a34a94c02df28e2b5463bb7e43162e0a039aab851f9989c3fba03"
+    },
+    {
+      "bytes": 4576,
+      "original_paths": [
+        "lean4/classical_action_counterexamples.contract.score.yaml#classical-action-counterexamples-2026-11-11-lean-11-declarations"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/classical_action_counterexamples.lean\",\n    \"sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\"\n  },\n  \"assessment_id\": \"classical-action-counterexamples-2026-11-11-lean-11-declarations\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Source identity bound to the SymPy checks gaussian_ensemble_at_rest, constant_start_classical_evolution and constant_start_residual_closed_form and to the Lean exactness criterion in ClassicalActionWave; AuthorityEffect None.\",\n    \"G2\": \"Exact ring-identity proofs (Lean core grind) plus five mutants (sigma^4 to sigma^2, 2 sigma^2 to sigma^2, dropped 2 nonzero hypothesis, c^2 to c, t^4 to t^2) that fail to compile and a control that compiles, in evidence/least_action/classical_action_counterexamples/mutations.\",\n    \"G3\": \"Direct lean compilation with no warnings and a per-declaration #print axioms audit of 11 declarations (propext, Classical.choice, Quot.sound only) in evidence/least_action/classical_action_counterexamples/axioms.out.\",\n    \"G4\": \"Axiom output and mutation errors recorded under evidence/least_action/classical_action_counterexamples; no independent re-run by another party.\",\n    \"G5\": \"About 270-line formalization; every supplied law is a named hypothesis and the module docstring states that no concrete ring is constructed.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T08:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/classical_action_counterexamples.lean\",\n      \"sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/axioms.out\",\n      \"sha256\": \"0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/admissions.json\",\n      \"sha256\": \"6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md\",\n      \"sha256\": \"9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m1.out\",\n      \"sha256\": \"92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m2.out\",\n      \"sha256\": \"41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m3.out\",\n      \"sha256\": \"b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m4.out\",\n      \"sha256\": \"731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m5.out\",\n      \"sha256\": \"618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/control.out\",\n      \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with 11 per-declaration axiom audits and mutation tests; conditional on the supplied derivation laws.\",\n  \"open_higher_grade_findings\": [\n    \"No concrete ring is constructed in Lean: admissions G-MODEL and G-MODEL2 are OPEN, finite replacement is the Rust exact engine case of WP4.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/classical_action_counterexamples.lean",
+          "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+        },
+        "assessment_id": "classical-action-counterexamples-2026-11-11-lean-11-declarations",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Source identity bound to the SymPy checks gaussian_ensemble_at_rest, constant_start_classical_evolution and constant_start_residual_closed_form and to the Lean exactness criterion in ClassicalActionWave; AuthorityEffect None.",
+          "G2": "Exact ring-identity proofs (Lean core grind) plus five mutants (sigma^4 to sigma^2, 2 sigma^2 to sigma^2, dropped 2 nonzero hypothesis, c^2 to c, t^4 to t^2) that fail to compile and a control that compiles, in evidence/least_action/classical_action_counterexamples/mutations.",
+          "G3": "Direct lean compilation with no warnings and a per-declaration #print axioms audit of 11 declarations (propext, Classical.choice, Quot.sound only) in evidence/least_action/classical_action_counterexamples/axioms.out.",
+          "G4": "Axiom output and mutation errors recorded under evidence/least_action/classical_action_counterexamples; no independent re-run by another party.",
+          "G5": "About 270-line formalization; every supplied law is a named hypothesis and the module docstring states that no concrete ring is constructed."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T08:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/classical_action_counterexamples.lean",
+            "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/axioms.out",
+            "sha256": "0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/admissions.json",
+            "sha256": "6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md",
+            "sha256": "9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m1.out",
+            "sha256": "92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m2.out",
+            "sha256": "41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m3.out",
+            "sha256": "b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m4.out",
+            "sha256": "731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m5.out",
+            "sha256": "618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/control.out",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with 11 per-declaration axiom audits and mutation tests; conditional on the supplied derivation laws.",
+        "open_higher_grade_findings": [
+          "No concrete ring is constructed in Lean: admissions G-MODEL and G-MODEL2 are OPEN, finite replacement is the Rust exact engine case of WP4."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "399cde106f792e94660674b7af93815a0e948c9a0b753bd25a5c78b14cf480c7"
+    },
+    {
+      "bytes": 4591,
+      "original_paths": [
+        "lean4/ClassicalActionCounterexamples.contract.score.yaml#classical-action-counterexamples-2026-11-11-lean-11-declarations-renamed-pascalcase"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ClassicalActionCounterexamples.lean\",\n    \"sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\"\n  },\n  \"assessment_id\": \"classical-action-counterexamples-2026-11-11-lean-11-declarations-renamed-pascalcase\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Source identity bound to the SymPy checks gaussian_ensemble_at_rest, constant_start_classical_evolution and constant_start_residual_closed_form and to the Lean exactness criterion in ClassicalActionWave; AuthorityEffect None.\",\n    \"G2\": \"Exact ring-identity proofs (Lean core grind) plus five mutants (sigma^4 to sigma^2, 2 sigma^2 to sigma^2, dropped 2 nonzero hypothesis, c^2 to c, t^4 to t^2) that fail to compile and a control that compiles, in evidence/least_action/classical_action_counterexamples/mutations.\",\n    \"G3\": \"Direct lean compilation with no warnings and a per-declaration #print axioms audit of 11 declarations (propext, Classical.choice, Quot.sound only) in evidence/least_action/classical_action_counterexamples/axioms.out.\",\n    \"G4\": \"Axiom output and mutation errors recorded under evidence/least_action/classical_action_counterexamples; no independent re-run by another party.\",\n    \"G5\": \"About 270-line formalization; every supplied law is a named hypothesis and the module docstring states that no concrete ring is constructed.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T13:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ClassicalActionCounterexamples.lean\",\n      \"sha256\": \"633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/axioms.out\",\n      \"sha256\": \"0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/admissions.json\",\n      \"sha256\": \"6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md\",\n      \"sha256\": \"9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m1.out\",\n      \"sha256\": \"92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m2.out\",\n      \"sha256\": \"41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m3.out\",\n      \"sha256\": \"b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m4.out\",\n      \"sha256\": \"731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/m5.out\",\n      \"sha256\": \"618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac\"\n    },\n    {\n      \"path\": \"evidence/least_action/classical_action_counterexamples/mutations/control.out\",\n      \"sha256\": \"e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with 11 per-declaration axiom audits and mutation tests; conditional on the supplied derivation laws.\",\n  \"open_higher_grade_findings\": [\n    \"No concrete ring is constructed in Lean: admissions G-MODEL and G-MODEL2 are OPEN, finite replacement is the Rust exact engine case of WP4.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ClassicalActionCounterexamples.lean",
+          "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+        },
+        "assessment_id": "classical-action-counterexamples-2026-11-11-lean-11-declarations-renamed-pascalcase",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Source identity bound to the SymPy checks gaussian_ensemble_at_rest, constant_start_classical_evolution and constant_start_residual_closed_form and to the Lean exactness criterion in ClassicalActionWave; AuthorityEffect None.",
+          "G2": "Exact ring-identity proofs (Lean core grind) plus five mutants (sigma^4 to sigma^2, 2 sigma^2 to sigma^2, dropped 2 nonzero hypothesis, c^2 to c, t^4 to t^2) that fail to compile and a control that compiles, in evidence/least_action/classical_action_counterexamples/mutations.",
+          "G3": "Direct lean compilation with no warnings and a per-declaration #print axioms audit of 11 declarations (propext, Classical.choice, Quot.sound only) in evidence/least_action/classical_action_counterexamples/axioms.out.",
+          "G4": "Axiom output and mutation errors recorded under evidence/least_action/classical_action_counterexamples; no independent re-run by another party.",
+          "G5": "About 270-line formalization; every supplied law is a named hypothesis and the module docstring states that no concrete ring is constructed."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T13:30:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/ClassicalActionCounterexamples.lean",
+            "sha256": "633c75311241f8618e59a3b8beb1095aaab7ad7d3d50b707d357d67330e3fe70"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/axioms.out",
+            "sha256": "0afd63e57b178b174765ae7150460ec4f05741339ec544182e769cb5933cd607"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/admissions.json",
+            "sha256": "6136feb2b6630289b090fb6495fd327b0b0d866582599da61eda38a0c1fe7e0f"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "1a0c9b4351707966f8f73fc30378e6a5f84657af7b40d65ba1738dd4c4ccf63c"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "b24cb09de592b893f5d276a81455159c0a4eb45708bdb15583d46d0935a4564b"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2625_caw_lemma_3_1_as_stated.md",
+            "sha256": "9905b204d42ddf408b161d1f95842b806586e7e480cbffb25280e70338b0e13b"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m1.out",
+            "sha256": "92d73a9f35846f7a9908ee9427348bf4bbaf3e658a0645f2583c9654cf27b91a"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m2.out",
+            "sha256": "41534413f71f4f51c8044a13ae71b3e8a81e993bb9275857eda715fbb475c214"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m3.out",
+            "sha256": "b14ab87be2393e00c746a6114fb23ff4fde424eced8801318e09bc17d21ff599"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m4.out",
+            "sha256": "731b2f7f7a0c2a28f3449f2fa5d00443f1447525901ff62bb5eb0b5d76627be0"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/m5.out",
+            "sha256": "618da7a76f4fca3cd1da2f23ce1d7e380ca75a086c5755f5de89fa8fc49fb2ac"
+          },
+          {
+            "path": "evidence/least_action/classical_action_counterexamples/mutations/control.out",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with 11 per-declaration axiom audits and mutation tests; conditional on the supplied derivation laws.",
+        "open_higher_grade_findings": [
+          "No concrete ring is constructed in Lean: admissions G-MODEL and G-MODEL2 are OPEN, finite replacement is the Rust exact engine case of WP4."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "d644331828ffc07951e5508a988ff8d2dd35ed87fe75dde2189db6ca0b522bef"
+    }
+  ]
+}

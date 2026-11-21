@@ -1,0 +1,285 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/GaugeGroupGravityChecks.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/GaugeGroupGravityChecks.lean",
+      "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+      "Full engineering assessment remains incomplete.",
+      "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+    ],
+    "contract_id": "gauge_group_gravity_checks_lean_4",
+    "evidence": [
+      {
+        "path": "lean4/GaugeGroupGravityChecks.lean",
+        "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/group_gravity_lean_receipt.json",
+        "sha256": "30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+        "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+      }
+    ],
+    "operations": {
+      "GaugeGroupGravityChecks.centralLine": "Kernel-checked declaration GaugeGroupGravityChecks.centralLine",
+      "GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket": "Kernel-checked declaration GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket",
+      "GaugeGroupGravityChecks.equivariance_restricts_to_subgroup": "Kernel-checked declaration GaugeGroupGravityChecks.equivariance_restricts_to_subgroup",
+      "GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero": "Kernel-checked declaration GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero",
+      "GaugeGroupGravityChecks.quarter_turn_not_involution": "Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_not_involution",
+      "GaugeGroupGravityChecks.quarter_turn_squared": "Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_squared",
+      "GaugeGroupGravityChecks.scalar_i_not_in_standard_su2": "Kernel-checked declaration GaugeGroupGravityChecks.scalar_i_not_in_standard_su2",
+      "GaugeGroupGravityChecks.scalar_phase_determinant": "Kernel-checked declaration GaugeGroupGravityChecks.scalar_phase_determinant"
+    },
+    "owned_invariants": [
+      "Scope is limited to the declarations or computations actually checked.",
+      "Measurements and physical identifications remain supplied.",
+      "No whole-manuscript or repository acceptance."
+    ],
+    "purpose": "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+    "subject": "lean4/GaugeGroupGravityChecks.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 3099,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeGroupGravityChecks.lean\",\n    \"sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.\",\n    \"Full engineering assessment remains incomplete.\"\n  ],\n  \"contract_id\": \"gauge_group_gravity_checks_lean_4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeGroupGravityChecks.lean\",\n      \"sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/group_gravity_lean_receipt.json\",\n      \"sha256\": \"30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145\"\n    }\n  ],\n  \"operations\": {\n    \"GaugeGroupGravityChecks.centralLine\": \"Kernel-checked declaration GaugeGroupGravityChecks.centralLine\",\n    \"GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket\": \"Kernel-checked declaration GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket\",\n    \"GaugeGroupGravityChecks.equivariance_restricts_to_subgroup\": \"Kernel-checked declaration GaugeGroupGravityChecks.equivariance_restricts_to_subgroup\",\n    \"GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero\": \"Kernel-checked declaration GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero\",\n    \"GaugeGroupGravityChecks.quarter_turn_not_involution\": \"Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_not_involution\",\n    \"GaugeGroupGravityChecks.quarter_turn_squared\": \"Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_squared\",\n    \"GaugeGroupGravityChecks.scalar_i_not_in_standard_su2\": \"Kernel-checked declaration GaugeGroupGravityChecks.scalar_i_not_in_standard_su2\",\n    \"GaugeGroupGravityChecks.scalar_phase_determinant\": \"Kernel-checked declaration GaugeGroupGravityChecks.scalar_phase_determinant\"\n  },\n  \"owned_invariants\": [\n    \"Scope is limited to the declarations or computations actually checked.\",\n    \"Measurements and physical identifications remain supplied.\",\n    \"No whole-manuscript or repository acceptance.\"\n  ],\n  \"purpose\": \"Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\",\n  \"subject\": \"lean4/GaugeGroupGravityChecks.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeGroupGravityChecks.lean",
+          "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+          "Full engineering assessment remains incomplete."
+        ],
+        "contract_id": "gauge_group_gravity_checks_lean_4",
+        "evidence": [
+          {
+            "path": "lean4/GaugeGroupGravityChecks.lean",
+            "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/group_gravity_lean_receipt.json",
+            "sha256": "30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145"
+          }
+        ],
+        "operations": {
+          "GaugeGroupGravityChecks.centralLine": "Kernel-checked declaration GaugeGroupGravityChecks.centralLine",
+          "GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket": "Kernel-checked declaration GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket",
+          "GaugeGroupGravityChecks.equivariance_restricts_to_subgroup": "Kernel-checked declaration GaugeGroupGravityChecks.equivariance_restricts_to_subgroup",
+          "GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero": "Kernel-checked declaration GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero",
+          "GaugeGroupGravityChecks.quarter_turn_not_involution": "Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_not_involution",
+          "GaugeGroupGravityChecks.quarter_turn_squared": "Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_squared",
+          "GaugeGroupGravityChecks.scalar_i_not_in_standard_su2": "Kernel-checked declaration GaugeGroupGravityChecks.scalar_i_not_in_standard_su2",
+          "GaugeGroupGravityChecks.scalar_phase_determinant": "Kernel-checked declaration GaugeGroupGravityChecks.scalar_phase_determinant"
+        },
+        "owned_invariants": [
+          "Scope is limited to the declarations or computations actually checked.",
+          "Measurements and physical identifications remain supplied.",
+          "No whole-manuscript or repository acceptance."
+        ],
+        "purpose": "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+        "subject": "lean4/GaugeGroupGravityChecks.lean"
+      },
+      "sha256": "f9fc527fd73c427171f5650dfac4259adb4d04ee557846692d7407db02c6e3e3"
+    },
+    {
+      "bytes": 3469,
+      "original_paths": [
+        "lean4/GaugeGroupGravityChecks.contract.score.yaml#nielsen-checkpoint-20261114-GaugeGroupGravityChecks"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeGroupGravityChecks.lean\",\n    \"sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.\",\n    \"Full engineering assessment remains incomplete.\",\n    \"Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open.\"\n  ],\n  \"contract_id\": \"gauge_group_gravity_checks_lean_4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeGroupGravityChecks.lean\",\n      \"sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/group_gravity_lean_receipt.json\",\n      \"sha256\": \"30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    }\n  ],\n  \"operations\": {\n    \"GaugeGroupGravityChecks.centralLine\": \"Kernel-checked declaration GaugeGroupGravityChecks.centralLine\",\n    \"GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket\": \"Kernel-checked declaration GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket\",\n    \"GaugeGroupGravityChecks.equivariance_restricts_to_subgroup\": \"Kernel-checked declaration GaugeGroupGravityChecks.equivariance_restricts_to_subgroup\",\n    \"GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero\": \"Kernel-checked declaration GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero\",\n    \"GaugeGroupGravityChecks.quarter_turn_not_involution\": \"Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_not_involution\",\n    \"GaugeGroupGravityChecks.quarter_turn_squared\": \"Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_squared\",\n    \"GaugeGroupGravityChecks.scalar_i_not_in_standard_su2\": \"Kernel-checked declaration GaugeGroupGravityChecks.scalar_i_not_in_standard_su2\",\n    \"GaugeGroupGravityChecks.scalar_phase_determinant\": \"Kernel-checked declaration GaugeGroupGravityChecks.scalar_phase_determinant\"\n  },\n  \"owned_invariants\": [\n    \"Scope is limited to the declarations or computations actually checked.\",\n    \"Measurements and physical identifications remain supplied.\",\n    \"No whole-manuscript or repository acceptance.\"\n  ],\n  \"purpose\": \"Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\",\n  \"subject\": \"lean4/GaugeGroupGravityChecks.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeGroupGravityChecks.lean",
+          "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+          "Full engineering assessment remains incomplete.",
+          "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+        ],
+        "contract_id": "gauge_group_gravity_checks_lean_4",
+        "evidence": [
+          {
+            "path": "lean4/GaugeGroupGravityChecks.lean",
+            "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/group_gravity_lean_receipt.json",
+            "sha256": "30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          }
+        ],
+        "operations": {
+          "GaugeGroupGravityChecks.centralLine": "Kernel-checked declaration GaugeGroupGravityChecks.centralLine",
+          "GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket": "Kernel-checked declaration GaugeGroupGravityChecks.central_overlap_without_nonzero_bracket",
+          "GaugeGroupGravityChecks.equivariance_restricts_to_subgroup": "Kernel-checked declaration GaugeGroupGravityChecks.equivariance_restricts_to_subgroup",
+          "GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero": "Kernel-checked declaration GaugeGroupGravityChecks.horizontal_vertical_eigenvector_zero",
+          "GaugeGroupGravityChecks.quarter_turn_not_involution": "Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_not_involution",
+          "GaugeGroupGravityChecks.quarter_turn_squared": "Kernel-checked declaration GaugeGroupGravityChecks.quarter_turn_squared",
+          "GaugeGroupGravityChecks.scalar_i_not_in_standard_su2": "Kernel-checked declaration GaugeGroupGravityChecks.scalar_i_not_in_standard_su2",
+          "GaugeGroupGravityChecks.scalar_phase_determinant": "Kernel-checked declaration GaugeGroupGravityChecks.scalar_phase_determinant"
+        },
+        "owned_invariants": [
+          "Scope is limited to the declarations or computations actually checked.",
+          "Measurements and physical identifications remain supplied.",
+          "No whole-manuscript or repository acceptance."
+        ],
+        "purpose": "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7",
+        "subject": "lean4/GaugeGroupGravityChecks.lean"
+      },
+      "sha256": "ffd85e5b4e90b38fb0869093baead4294aabae288d8e1c132ab52c30db1ec3ef"
+    }
+  ],
+  "current_contract": "ffd85e5b4e90b38fb0869093baead4294aabae288d8e1c132ab52c30db1ec3ef",
+  "current_scoring": "67b930726163d39c8d96cb0d69df4b67457dfe9f5fe4d17c6a28559c06162de1",
+  "history_order": "Append order; earlier records preserved.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2088,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeGroupGravityChecks.lean\",\n    \"sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\"\n  },\n  \"assessment_id\": \"gauge_group_gravity_checks_lean_4_incomplete\",\n  \"assessment_status\": \"incomplete_bounded_checks_recorded\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-13T21:52:59.566094+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeGroupGravityChecks.lean\",\n      \"sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/group_gravity_lean_receipt.json\",\n      \"sha256\": \"30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeGroupGravityChecks.lean",
+          "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+        },
+        "assessment_id": "gauge_group_gravity_checks_lean_4_incomplete",
+        "assessment_status": "incomplete_bounded_checks_recorded",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-13T21:52:59.566094+00:00",
+        "evidence": [
+          {
+            "path": "lean4/GaugeGroupGravityChecks.lean",
+            "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/group_gravity_lean_receipt.json",
+            "sha256": "30659c74e0024745630d9a00f0971aec97dff02e4a20c2f3f453420845545145"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "46a12d906141918439c12d35e08c3dc6992ffed605b8e5df3b2d6209a8223c6a"
+    },
+    {
+      "bytes": 3454,
+      "original_paths": [
+        "lean4/GaugeGroupGravityChecks.contract.score.yaml#nielsen-checkpoint-20261114-GaugeGroupGravityChecks"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeGroupGravityChecks.lean\",\n    \"sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\"\n  },\n  \"assessment_id\": \"nielsen-checkpoint-20261114-GaugeGroupGravityChecks\",\n  \"basis\": {\n    \"G1\": \"Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.\",\n    \"G2\": \"Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.\",\n    \"G3\": \"Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.\",\n    \"G4\": \"All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.\",\n    \"G5\": \"Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-14T05:27:10.886381+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeGroupGravityChecks.lean\",\n      \"sha256\": \"11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_lean_validation.json\",\n      \"sha256\": \"2c1325a1b3f6f5d899d259cd14749ce4758c6529b55ec36f3de145842a2bda04\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved. Bounded review support, not production architecture.\",\n  \"open_higher_grade_findings\": [\n    \"Levels describe bounded utility/research scope; no L4 production qualification is asserted.\",\n    \"These are engineering assessments of helper sources, not ratings of the paper or author.\",\n    \"A completed assessment means each gate was assessed; it does not mean the scientific review is complete.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeGroupGravityChecks.lean",
+          "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+        },
+        "assessment_id": "nielsen-checkpoint-20261114-GaugeGroupGravityChecks",
+        "basis": {
+          "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+          "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+          "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+          "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+          "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-14T05:27:10.886381+00:00",
+        "evidence": [
+          {
+            "path": "lean4/GaugeGroupGravityChecks.lean",
+            "sha256": "11386b1db3fd21c7c8659da7e9ccf49d1991403383b0ca6e6ff1812eff1665c7"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_lean_validation.json",
+            "sha256": "2c1325a1b3f6f5d899d259cd14749ce4758c6529b55ec36f3de145842a2bda04"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Subgroup equivariance, scalar-matrix determinant and standard SU(2) exclusion, complex quarter-turn failure of involutivity, actual central matrix Lie subalgebra and shared nonzero central generator, and a pointwise horizontal/vertical eigenvector obstruction. No transitive-action classification, Cartan connection, full Hopf differential geometry or Einstein dynamics is proved. Bounded review support, not production architecture.",
+        "open_higher_grade_findings": [
+          "Levels describe bounded utility/research scope; no L4 production qualification is asserted.",
+          "These are engineering assessments of helper sources, not ratings of the paper or author.",
+          "A completed assessment means each gate was assessed; it does not mean the scientific review is complete."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "67b930726163d39c8d96cb0d69df4b67457dfe9f5fe4d17c6a28559c06162de1"
+    }
+  ]
+}
