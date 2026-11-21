@@ -1,13 +1,13 @@
 //! Exact computations for the ready queue after OWE-3068.
 pub use engine_majorana::{gf2_terminalizer, majorana_fock_algebra, repair_limit, tetron};
 #[allow(dead_code)]
-#[path = "../src/tfqm_import/engine/engine_majorana/src/braid_action.rs"]
+#[path = "../src/majorana/src/braid_action.rs"]
 mod braid;
 #[allow(dead_code)]
-#[path = "../src/tfqm_import/engine/engine_majorana/src/harmonic.rs"]
+#[path = "../src/majorana/src/harmonic.rs"]
 mod harmonic;
 #[allow(dead_code)]
-#[path = "../src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs"]
+#[path = "../src/majorana/src/sparse_kitaev.rs"]
 mod kitaev;
 
 use num_rational::BigRational as Q;
