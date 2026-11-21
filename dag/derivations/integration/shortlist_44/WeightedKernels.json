@@ -1,0 +1,38 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/WeightedKernels.lean",
+  "source_sha256": "3c5c476d3680e715daa5629345bfc520c9a5afa3f87779bf40b57f8f369d6cb3",
+  "direct_imports": {
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+    "lean4/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+    "lean4/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
+    "lean4/WitnessedDifference/PathAction.lean": "d3ad10104b7fd291e82ede0f2494351109a897ca4670f3c7f24a7a3332a3ded3",
+    "lean4/WitnessedDifference/PathSum.lean": "c80830766d961ae8c359c66d253ea14b676213d6d5fd9e8538269120fcf7719b",
+    "lean4/WitnessedDifference/Succession.lean": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 3,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "recover_H2c": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recover_P5_source": [
+      "propext"
+    ],
+    "recover_P5_independent_corpus": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/ExactFixtures.lean",
+  "source_sha256": "12f8062fd77f38e81a519b0f338e1749f19ac28043724f03961b71f299d246b4",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "polynomial_grid_enclosures": [],
+    "wrong_integral_refused": [],
+    "triangle_floor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "triangle_floor_attained": [
+      "propext",
+      "Quot.sound"
+    ],
+    "worldline_duration": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

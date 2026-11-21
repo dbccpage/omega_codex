@@ -8449,6 +8449,94 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/integration/ready_intake_100/QueueTerms.json"
+    },
+    {
+      "module": "Reasoning.ForestObstructions",
+      "namespace": "Reasoning.ForestObstructions.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Handoffs.LggrForest.ForestAcyclicity"
+      ],
+      "receipt": "dag/derivations/integration/shortlist_44/ForestObstructions.json"
+    },
+    {
+      "module": "Reasoning.WeightedKernels",
+      "namespace": "Reasoning.WeightedKernels.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.EvaluatorGluingDefect",
+        "WitnessedDifference.LggrIKernelComposition"
+      ],
+      "receipt": "dag/derivations/integration/shortlist_44/WeightedKernels.json"
+    },
+    {
+      "module": "Reasoning.FiniteCheckers",
+      "namespace": "Reasoning.FiniteCheckers.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "AtpuC5Circuit",
+        "AutoPFinite.Core",
+        "Diagonalization"
+      ],
+      "receipt": "dag/derivations/integration/shortlist_44/FiniteCheckers.json"
+    },
+    {
+      "module": "Reasoning.QuotientFactors",
+      "namespace": "Reasoning.QuotientFactors.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "LGGR.PrimitiveDifference"
+      ],
+      "receipt": "dag/derivations/integration/shortlist_44/QuotientFactors.json"
+    },
+    {
+      "module": "Reasoning.PresentationObligations",
+      "namespace": "Reasoning.PresentationObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Derivation.Breaking",
+        "Derivation.Completion",
+        "Derivation.ControllerCategory",
+        "Derivation.Ext",
+        "Derivation.FidelityClosure",
+        "Derivation.GraphGenesis",
+        "Derivation.PresentationDescent",
+        "Derivation.PresentationRelativity",
+        "Derivation.PrimitiveCats",
+        "Derivation.Represented",
+        "Derivation.ResidualClosure",
+        "Derivation.Rounds",
+        "Derivation.RuleBridge",
+        "Derivation.StableContent",
+        "Derivation.TransitionAlphabet",
+        "Derivation.TransitionTransport"
+      ],
+      "receipt": "dag/derivations/integration/shortlist_44/PresentationObligations.json"
+    },
+    {
+      "module": "Reasoning.ExactFixtures",
+      "namespace": "Reasoning.ExactFixtures.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/shortlist_44/ExactFixtures.json"
     }
   ]
 }
