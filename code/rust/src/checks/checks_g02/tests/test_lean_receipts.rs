@@ -232,6 +232,50 @@ mod with_dag_validator {
         assert!(err.contains(&format!("import_closure SHA-256 mismatch for {rel}")), "{err}");
     }
 
+    #[test]
+    fn scoped_project_receipt_binds_its_lake_configuration() {
+        let module = module_config("Reasoning.RecoveredStructures").unwrap();
+        let lakefile = module.scoped_lakefile.as_deref().unwrap();
+        let bytes = std::fs::read(repo_path(lakefile)).unwrap();
+        assert_eq!(reviewed(&module)["scoped_lakefile_sha256"], sha256_hex(&bytes));
+        let changed = Source::repo().with_override(lakefile, [bytes.as_slice(), b"\n"].concat());
+        let error = validate(&J::parse(&dag_text()).unwrap(), &changed).unwrap_err();
+        assert!(error.contains("scoped Lake configuration mismatch"), "{error}");
+    }
+
+    #[test]
+    fn recovered_structures_discharge_the_assigned_claims() {
+        let dag = read_json("dag/derivation_dag.json").unwrap();
+        let nodes: BTreeMap<_, _> = dag["nodes"].as_array().unwrap().iter()
+            .map(|node| (node["id"].as_str().unwrap(), node)).collect();
+        let edges = dag["edges"].as_array().unwrap();
+        let statements = std::fs::read_to_string(repo_path(
+            "dag/derivations/integration/parallel_50_4305_4354/Statements.lean"
+        )).unwrap();
+        let groups: Vec<_> = statements.split("\n-- OWE-").skip(1).collect();
+        assert_eq!(groups.len(), 50);
+        for (number, group) in (4305..=4354).zip(groups) {
+            let target = format!("OWE-{number}");
+            let owner_number = if number == 4314 { 16400 } else { 16520 + number - 4305 };
+            let owner = format!("DER-{owner_number}");
+            assert!(group.starts_with(&format!("{number} · {owner} · ")));
+            let obligation = nodes[target.as_str()];
+            assert_eq!(obligation["status_detail"], "DISCHARGED_PROOF_OBLIGATION");
+            let links: Vec<_> = edges.iter().filter(|e| e["to"] == target && e["kind"] == "extends_to").collect();
+            assert_eq!(links.len(), 1, "{target}");
+            assert_eq!(links[0]["from"], owner);
+            let result = nodes[owner.as_str()];
+            assert_eq!(result["status_detail"], "LEAN4_VERIFIED");
+            let artifacts = &result["artifacts"];
+            let prefix = format!("@{}.", artifacts["lean_module"].as_str().unwrap());
+            let checked: Vec<_> = group.lines().filter_map(|line| line.trim().strip_prefix(&prefix)).collect();
+            assert_eq!(json!(checked), artifacts["lean_theorems"], "{owner}");
+            let source = obligation["artifacts"]["doc_refs"][0].as_str().unwrap();
+            let digest = sha256_hex(&std::fs::read(repo_path(source)).unwrap());
+            assert!(obligation["statement"].as_str().unwrap().contains(&format!("(sha256 {})", &digest[..12])));
+        }
+    }
+
     /// Validate the repository DAG with one receipt presented in an edited form.
     fn validate_with_receipt(mutate: impl Fn(&mut Value)) -> Result<(), String> {
         let config = module_config(MODULE).unwrap();

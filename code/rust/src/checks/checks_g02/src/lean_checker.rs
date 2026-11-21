@@ -37,6 +37,8 @@ pub struct ModuleConfig {
     pub receipt: String,
     /// A self-contained proof with only Lean toolchain imports.
     pub standalone: bool,
+    /// Optional Lake configuration next to the receipt, for proofs with archived imports.
+    pub scoped_lakefile: Option<String>,
 }
 
 /// Parse a module table (the JSON text of `docs/lean_receipt_modules.json`).
@@ -69,13 +71,22 @@ pub fn parse_modules(table: &Value) -> Result<Vec<ModuleConfig>, String> {
             Some(Value::Bool(standalone)) => *standalone,
             Some(_) => return Err(format!("module table: {module} standalone flag must be Boolean")),
         };
+        let receipt = text("receipt")?;
+        let scoped_lakefile = match e.get("scoped_project") {
+            None | Some(Value::Bool(false)) => None,
+            Some(Value::Bool(true)) if !standalone => {
+                Some(Path::new(&receipt).with_file_name("lakefile.toml").to_string_lossy().replace('\\', "/"))
+            }
+            _ => return Err(format!("module table: {module} expects a Boolean scoped_project on a Lake module")),
+        };
         out.push(ModuleConfig {
             module,
             namespace: text("namespace")?,
             allowed_axioms,
             imports: strings(&e["imports"], "imports")?,
-            receipt: text("receipt")?,
+            receipt,
             standalone,
+            scoped_lakefile,
         });
     }
     Ok(out)
@@ -146,6 +157,11 @@ pub fn verify_receipt(actual: &Value, expected: &Value, config: &ModuleConfig) -
         {
             return Err("Receipt module identity or verification status mismatch".into());
         }
+        match (config.scoped_lakefile.is_some(), item.get("scoped_lakefile_sha256")) {
+            (false, None) => {}
+            (true, Some(Value::String(hash))) if hash.len() == 64 && hash.bytes().all(|b| b.is_ascii_hexdigit()) => {}
+            _ => return Err("Receipt scoped Lake configuration binding mismatch".into()),
+        }
         let version = item.get("lean_version").and_then(Value::as_str).unwrap_or("");
         if lean_version_number(version) != Some(PINNED_VERSION) {
             return Err("Receipt Lean version mismatch".into());
@@ -162,7 +178,7 @@ pub fn verify_receipt(actual: &Value, expected: &Value, config: &ModuleConfig) -
             return Err(policy());
         }
     }
-    for field in ["source_sha256", "toolchain", "theorems_checked"] {
+    for field in ["source_sha256", "toolchain", "theorems_checked", "scoped_lakefile_sha256"] {
         if actual.get(field) != expected.get(field) {
             return Err(format!("Stored receipt mismatch: {field}"));
         }
@@ -590,6 +606,13 @@ pub fn parse_census(stdout: &str, nonce: &str) -> Result<Census, String> {
     }
 }
 
+fn run_lake(root: &Path, config: &ModuleConfig, args: &[&str]) -> Result<(bool, String, String), String> {
+    if let Some(path) = config.scoped_lakefile.as_deref() {
+        return run(root, "lake", &[&["-f", path][..], args].concat());
+    }
+    run(root, "lake", args)
+}
+
 /// Run the census for one module. A Lake module is imported from the Lake build; a
 /// standalone module (toolchain imports only) is first compiled to an .olean in a
 /// temporary directory under `.lake/`.
@@ -630,7 +653,7 @@ pub fn environment_census(root: &Path, config: &ModuleConfig) -> Result<Census, 
             .map_err(|e| format!("cannot run lean: {e}"))?;
         (out.status.success(), String::from_utf8_lossy(&out.stdout).into_owned(), String::from_utf8_lossy(&out.stderr).into_owned())
     } else {
-        run(root, "lake", &["env", "lean", &path.to_string_lossy()])?
+        run_lake(root, config, &["env", "lean", &path.to_string_lossy()])?
     };
     if !ok {
         return Err(stdout + &stderr);
@@ -665,13 +688,19 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     // Snapshot the module and its whole import closure before the build, so a source changed
     // during the build or the census cannot be certified with the hashes of other bytes.
     let source_before = sha256_hex(&read_source()?);
+    let lakefile_digest = || {
+        config.scoped_lakefile.as_ref().map(|rel| {
+            std::fs::read(root.join(rel)).map(|bytes| sha256_hex(&bytes)).map_err(|e| format!("{rel}: {e}"))
+        }).transpose()
+    };
+    let lakefile_before = lakefile_digest()?;
     let closure_before = import_closure(root, module);
     if config.standalone {
         if !closure_before.is_empty() {
             return Err("A standalone proof must use only Lean toolchain imports".into());
         }
     } else {
-        let (ok, stdout, stderr) = run(root, "lake", &["build", module])?;
+        let (ok, stdout, stderr) = run_lake(root, config, &["build", module])?;
         if !ok {
             return Err(stdout + &stderr);
         }
@@ -726,6 +755,7 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     if sha256_hex(&read_source()?) != source_before
         || sha256_hex(&raw) != source_before
         || import_closure(root, module) != closure_before
+        || lakefile_digest()? != lakefile_before
     {
         return Err("Lean source or import closure changed during verification".into());
     }
@@ -752,7 +782,7 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
         direct.push((rel, J::Str(sha256_hex(&bytes))));
     }
     let closure = closure_before.iter().map(|(k, v)| (k.clone(), J::str(v))).collect();
-    let ordered = J::Obj(vec![
+    let mut fields = vec![
         ("verified".into(), J::Bool(true)),
         ("source".into(), J::Str(source_rel)),
         ("source_sha256".into(), J::Str(sha256_hex(&raw))),
@@ -764,8 +794,11 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
         ("allowed_axioms".into(), J::Arr(config.allowed_axioms.iter().map(|a| J::str(a)).collect())),
         ("dependencies".into(), J::Obj(dependencies)),
         ("scope".into(), J::str(SCOPE)),
-    ]);
-    Ok(Receipt { ordered })
+    ];
+    if let Some(digest) = lakefile_before {
+        fields.push(("scoped_lakefile_sha256".into(), J::Str(digest)));
+    }
+    Ok(Receipt { ordered: J::Obj(fields) })
 }
 
 #[cfg(test)]

@@ -556,3 +556,6 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /dag/derivations/integration/ready_intake_100/QueueTerms.json -text
 /dag/derivations/integration/ready_intake_100/replay.py -text
 /dag/derivations/integration/tfqm_pfprust_2026-11-11/units/pfp_quantum-1.map.json -text
+
+# The scoped Lean receipt hashes this Lake configuration byte for byte.
+/dag/derivations/integration/parallel_50_4305_4354/lakefile.toml text eol=lf
