@@ -3074,3 +3074,8 @@
 {"action": "added", "blob": "9441bc2a38f7c959668452aead1decf8c3a06cb9", "destination": "lean4/tfqm/contract/solution/tensor_controlled_shift_reconstruction.lean", "mode": "100644", "source": "contract/solution/tensor_controlled_shift_reconstruction.lean"}
 {"action": "added", "blob": "6bc021d6a03928a4aa87de560d2aaa72f4ece70d", "destination": "lean4/tfqm/contract/solution/tensor_finite_povm_availability.lean", "mode": "100644", "source": "contract/solution/tensor_finite_povm_availability.lean"}
 {"action": "added", "blob": "b86735ba62366b68ce2139bf138099934cc43d9d", "destination": "lean4/tfqm/contract/solution/tensor_generated_effect_cone.lean", "mode": "100644", "source": "contract/solution/tensor_generated_effect_cone.lean"}
+{"action": "added", "blob": "01e210886121c9c69a83dfcdf9901481e8fb2a77", "destination": "lean4/tfqm/contract/solution/tensor_tomographic_coordinates.lean", "mode": "100644", "source": "contract/solution/tensor_tomographic_coordinates.lean"}
+{"action": "added", "blob": "47dd0d00a4d6b5dde3d50115f9e3afe8b2ecd4da", "destination": "lean4/tfqm/contract/solution/tfq_0007.lean", "mode": "100644", "source": "contract/solution/tfq_0007.lean"}
+{"action": "added", "blob": "9b0d84efa29013a38304440dada9ece3690b76cc", "destination": "lean4/tfqm/contract/solution/tfq_0008.lean", "mode": "100644", "source": "contract/solution/tfq_0008.lean"}
+{"action": "added", "blob": "38b111291351edebcdbdb768d013f5258c03fe74", "destination": "lean4/tfqm/contract/solution/tfq_0016.lean", "mode": "100644", "source": "contract/solution/tfq_0016.lean"}
+{"action": "added", "blob": "473e8b9b1d9d7aa0e5e77a146edc141c8571816f", "destination": "lean4/tfqm/contract/solution/tfq_0385.lean", "mode": "100644", "source": "contract/solution/tfq_0385.lean"}
