@@ -484,3 +484,8 @@
 {"action": "added", "blob": "69c6d9da2588498fc4ef4fb6ab3ff118b94ce330", "destination": "lean4/tfqm/FiniteFunctionHilbertBasisTransport.contract.score.yaml", "mode": "100644", "source": "FiniteFunctionHilbertBasisTransport.contract.score.yaml"}
 {"action": "added", "blob": "548ef19ae98ea7047a34e97f73502a2fb5fd7fd5", "destination": "lean4/tfqm/FiniteFunctionHilbertBasisTransport.lean", "mode": "100644", "source": "FiniteFunctionHilbertBasisTransport.lean"}
 {"action": "added", "blob": "877578b3528472e6471ff9ef22191f5d03074ff3", "destination": "lean4/tfqm/FiniteFunctionTerminalizer.contract.score.yaml", "mode": "100644", "source": "FiniteFunctionTerminalizer.contract.score.yaml"}
+{"action": "added", "blob": "b262fa9449a9ddab69916543b134d3e7e4a1fb73", "destination": "lean4/tfqm/FiniteFunctionTerminalizer.lean", "mode": "100644", "source": "FiniteFunctionTerminalizer.lean"}
+{"action": "added", "blob": "77f9a926bf94d83e3adaa64c8a6d7826d3fb0a01", "destination": "lean4/tfqm/FiniteGaugeCochainHolonomy.contract.score.yaml", "mode": "100644", "source": "FiniteGaugeCochainHolonomy.contract.score.yaml"}
+{"action": "added", "blob": "36ebe953ad1bccee185d5310ba7ffcbf66534048", "destination": "lean4/tfqm/FiniteGaugeCochainHolonomy.lean", "mode": "100644", "source": "FiniteGaugeCochainHolonomy.lean"}
+{"action": "added", "blob": "86491d09ee762b81cffbff18da6da5af1ac57e9c", "destination": "lean4/tfqm/FiniteGraphDressing.contract.score.yaml", "mode": "100644", "source": "FiniteGraphDressing.contract.score.yaml"}
+{"action": "added", "blob": "f93ac42bf4697ea47209b3f12a3ae91f218ab9fa", "destination": "lean4/tfqm/FiniteGraphDressing.lean", "mode": "100644", "source": "FiniteGraphDressing.lean"}
