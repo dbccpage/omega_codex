@@ -38,7 +38,7 @@ $$U \times_X V := \bigl\{(u, v) \in U \times V : r(u) = s(v)\bigr\}.$$
 
 In `projection_obstruction.md`, this is the zero-coboundary gluing condition $d_0 s = 0$ on the two-branch poset $P = \{x, u_1, u_2\}$ ($x < u_1, x < u_2$), where two upper branches must agree on their shared lower stalk $F(x) = X$ (§7.3.3, Proposition 7.4.7-B).
 
-* **Chalmers' minimal requirement:** $\exists v_0 \in V_0$ such that $s(v_0) = r(u)$. (Notice that Chalmers implicitly treats $X$ as the one-point terminal object $\mathbf{1}$, turning $U \times_X V$ into the unconstrained Cartesian product $U \times V$ where $r(u) = * = s(v_0)$ is automatic.)
+* **Chalmers' minimal requirement:** $\exists v_0 \in V_0$ such that $s(v_0) = r(u)$. The earlier claim that this requires $X$ to be a singleton is superseded. One compatible null lift over this particular $u$ suffices even when $X$ has many elements.
 * **Your pointwise no-go target:**
 
 $$r(u) \notin s(V_0) \qquad \Longleftrightarrow \qquad s^{-1}\bigl(r(u)\bigr) \cap V_0 = \varnothing.$$

@@ -111,3 +111,5 @@ arbitrary histories, or saying what this correction felt like, requires a
 further argument. Run the exact integer-amplitude and rational-probability
 calculation with `python code/correction_carriers.py` from the paper directory.
 [Runnable calculation](../code/correction_carriers.py)
+
+An independent two-bit-per-site classical trajectory reproduces all 3,584 tested probe distributions across both cue signs, seven pulse boundaries, eight reset masks, eight port subsets, two bases and two fresh probe inputs. Run `python code/classical_control.py`. This is equivalence for the specified probe family. [Classical control](../code/classical_control.py)

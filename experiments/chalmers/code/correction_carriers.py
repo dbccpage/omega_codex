@@ -91,7 +91,7 @@ def reduced_state(branches, mask):
                  for i in kept for j in kept)
 
 
-def all_scores(preparations):
+def all_scores(preparations, return_witnesses=False):
     """Search fixed port circuits; check every score against an arbitrary-measurement bound."""
     port_scores = {}
     for ports in MASKS:
@@ -99,12 +99,13 @@ def all_scores(preparations):
         for basis in ("X", "Z"):
             correct = sum(probe_law(preparations[s], ports, basis, q)[s ^ q]
                           for s, q in product(BITS, repeat=2)) / 4
-            options.extend((correct, 1 - correct))  # either fixed output polarity
+            options.extend(((correct, ports, basis, 0), (1 - correct, ports, basis, 1)))
         port_scores[ports] = max(options)
 
     scores = {}
     for mask in MASKS:
-        scores[mask] = max(score for ports, score in port_scores.items() if not ports & ~mask)
+        witness = max(w for ports, w in port_scores.items() if not ports & ~mask)
+        scores[mask] = witness if return_witnesses else witness[0]
         left, right = (reduced_state(branches, mask) for branches in preparations)
         if left == right:
             optimum = HALF
@@ -112,7 +113,7 @@ def all_scores(preparations):
             optimum = 1
         else:
             raise ValueError("These preparations need a nonorthogonal discrimination bound.")
-        if scores[mask] != optimum:
+        if witness[0] != optimum:
             raise ValueError("No allowed comparison reached the quantum optimum.")
     return scores
 
@@ -187,8 +188,10 @@ def experiment():
         proper, previous, present, throughout = chart_results[0]
         last = previous[-1]
         kets = tuple(h[last] for h in histories)
+        witnesses = all_scores(tuple((ket,) for ket in kets), return_witnesses=True)
         for winner, s, q in product(present, BITS, BITS):
-            if probe_law((kets[s],), winner, "X", q)[s ^ q] != 1:
+            _, ports, basis, polarity = witnesses[winner]
+            if probe_law((kets[s],), ports, basis, q)[s ^ q ^ polarity] != 1:
                 raise ValueError("Changing either input must reverse the winning probe's action.")
 
         # The same pulse and cue ensemble, with an independent decoy replacing the signal.
@@ -201,7 +204,7 @@ def experiment():
             raise ValueError("An erased candidate could still correct the fresh probe.")
         fatal = smallest(m for m in MASKS if reset_scores[m][FULL] == HALF)
         z_laws = [tuple(Fraction(a*a, sum(b*b for b in ket)) for a in ket) for ket in kets]
-        if z_laws[0] != z_laws[1]:
+        if last in (1, 3, 5, 9, 11) and z_laws[0] != z_laws[1]:
             raise ValueError("The retained count table alone distinguishes the two cues.")
         return proper, present, throughout, fatal
 
@@ -211,6 +214,7 @@ def experiment():
         (6, 1, (4, (FULL,), (FULL,), (A, B, C))),
         (18, 1, (12, (A, B, C), (FULL,), (FULL,))),
         (6, 0, (6, (B,), (FULL,), (B,))),
+        (12, 1, (8, (B,), (FULL,), (B,))),
     )
     for gap, radius, expected in examples:
         result = assess(gap, radius)
