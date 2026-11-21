@@ -1774,3 +1774,8 @@
 {"action": "added", "blob": "e98de89d0ef543105d1f43871e6771de179552a1", "destination": "lean4/tfqm/OldImageInjective.contract.score.yaml", "mode": "100644", "source": "OldImageInjective.contract.score.yaml"}
 {"action": "added", "blob": "cca92c7de96dd305f744a249b96f67efcb0e0e2e", "destination": "lean4/tfqm/OldImageInjective.lean", "mode": "100644", "source": "OldImageInjective.lean"}
 {"action": "added", "blob": "4f549a4024faeebca80db1e08475e4e0512cd3a0", "destination": "lean4/tfqm/OldImageInjective.lean.doc.yaml", "mode": "100644", "source": "OldImageInjective.lean.doc.yaml"}
+{"action": "added", "blob": "04bdb95ad9b67074a0a75c05896b162955073a53", "destination": "lean4/tfqm/OntologyBasic.contract.score.yaml", "mode": "100644", "source": "OntologyBasic.contract.score.yaml"}
+{"action": "added", "blob": "c58a80389318e3a1dfe54055d8f3816d66be06af", "destination": "lean4/tfqm/OntologyBasic.lean", "mode": "100644", "source": "OntologyBasic.lean"}
+{"action": "added", "blob": "d667902ea54a7ee4fec9b150e15e9f5502424f40", "destination": "lean4/tfqm/OntologyPrimitiveBridge.contract.score.yaml", "mode": "100644", "source": "OntologyPrimitiveBridge.contract.score.yaml"}
+{"action": "added", "blob": "d1f35928b3db5f228ceda6560756172c505ef1cb", "destination": "lean4/tfqm/OntologyPrimitiveBridge.lean", "mode": "100644", "source": "OntologyPrimitiveBridge.lean"}
+{"action": "added", "blob": "f545c6893d900076c851ed3c9f54cfa10fb72cb3", "destination": "lean4/tfqm/OperationalAxiomSelection.contract.score.yaml", "mode": "100644", "source": "OperationalAxiomSelection.contract.score.yaml"}
