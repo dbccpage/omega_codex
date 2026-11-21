@@ -534,3 +534,8 @@
 {"action": "added", "blob": "e9cae8d50044eea6da00cb567b46ae0e26e68b61", "destination": "lean4/tfqm/FourQubitCssSurfaceCode.lean", "mode": "100644", "source": "FourQubitCssSurfaceCode.lean"}
 {"action": "added", "blob": "0e0c34043e3044d3949193f198c5c90f41078de9", "destination": "lean4/tfqm/FourSimplexSpinfoamS4.contract.score.yaml", "mode": "100644", "source": "FourSimplexSpinfoamS4.contract.score.yaml"}
 {"action": "added", "blob": "1aa0b051bc9c820919f4eb642ee7772d5ea80a55", "destination": "lean4/tfqm/FourSimplexSpinfoamS4.lean", "mode": "100644", "source": "FourSimplexSpinfoamS4.lean"}
+{"action": "added", "blob": "4ab68ada639461ea518a29cad84391b13c3909dc", "destination": "lean4/tfqm/FourierLandingBypass.contract.score.yaml", "mode": "100644", "source": "FourierLandingBypass.contract.score.yaml"}
+{"action": "reused", "blob": "c099a9a2441fe0a7e6d3d60213680d25134fa767", "destination": "lean4/FourierLandingBypass.lean", "mode": "100644", "source": "FourierLandingBypass.lean"}
+{"action": "added", "blob": "a3830fca2a15d6a18e8f3d141d28e8a3bbdba3b3", "destination": "lean4/tfqm/FqhLaughlinBraiding.contract.score.yaml", "mode": "100644", "source": "FqhLaughlinBraiding.contract.score.yaml"}
+{"action": "added", "blob": "9275fe76e0e780c4e254f07dcf4e07f426eb8336", "destination": "lean4/tfqm/FqhLaughlinBraiding.lean", "mode": "100644", "source": "FqhLaughlinBraiding.lean"}
+{"action": "added", "blob": "b0a635a48a6bb7569d8d47ce4b8edde279b24bf8", "destination": "lean4/tfqm/FrameAdditivity.contract.score.yaml", "mode": "100644", "source": "FrameAdditivity.contract.score.yaml"}
