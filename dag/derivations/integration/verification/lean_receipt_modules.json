@@ -10180,7 +10180,6 @@
       "module": "GradeTwo.AgentTwo",
       "namespace": "GradeTwo.AgentTwo.",
       "allowed_axioms": [
-        "Classical.choice",
         "Quot.sound",
         "propext"
       ],
@@ -10196,7 +10195,6 @@
       "module": "GradeTwo.RecoveredContracts",
       "namespace": "GradeTwo.RecoveredContracts.",
       "allowed_axioms": [
-        "Classical.choice",
         "Quot.sound",
         "propext"
       ],
@@ -10210,7 +10208,6 @@
       "module": "GradeTwo.FiniteLedgers",
       "namespace": "GradeTwo.FiniteLedgers.",
       "allowed_axioms": [
-        "Classical.choice",
         "Quot.sound",
         "propext"
       ],
