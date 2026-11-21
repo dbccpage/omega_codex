@@ -1794,3 +1794,8 @@
 {"action": "added", "blob": "573e5fdbb72b7728d30d2f4f18f9a69dca410125", "destination": "lean4/tfqm/OperationalSymmetry.lean", "mode": "100644", "source": "OperationalSymmetry.lean"}
 {"action": "added", "blob": "45df8ab07a186311f5b5e2ccd5f8df074ec967a5", "destination": "lean4/tfqm/OperationalTomography.contract.score.yaml", "mode": "100644", "source": "OperationalTomography.contract.score.yaml"}
 {"action": "added", "blob": "f01163efac7eaeded5b4d7b1ab9fecde8efc3e29", "destination": "lean4/tfqm/OperationalTomography.lean", "mode": "100644", "source": "OperationalTomography.lean"}
+{"action": "added", "blob": "1ac427604245ee9e9a165be8abb8a673cdd4877d", "destination": "lean4/tfqm/OperatorAlgebraShadow.contract.score.yaml", "mode": "100644", "source": "OperatorAlgebraShadow.contract.score.yaml"}
+{"action": "added", "blob": "bf77571460421d6c4872e7fa067f0dc510b801d0", "destination": "lean4/tfqm/OperatorAlgebraShadow.lean", "mode": "100644", "source": "OperatorAlgebraShadow.lean"}
+{"action": "added", "blob": "3882917a622b799419afc2628ae89ddce25accaf", "destination": "lean4/tfqm/OriginalTargetNumerals.contract.score.yaml", "mode": "100644", "source": "OriginalTargetNumerals.contract.score.yaml"}
+{"action": "added", "blob": "b17cad1bc52e098f82e92212c98c6ea20734d9ab", "destination": "lean4/tfqm/OriginalTargetNumerals.lean", "mode": "100644", "source": "OriginalTargetNumerals.lean"}
+{"action": "added", "blob": "357151e55e1720a8ed5f9e5b1674dd2761b2bf97", "destination": "lean4/tfqm/PachnerMasterConstraintFiniteness.contract.score.yaml", "mode": "100644", "source": "PachnerMasterConstraintFiniteness.contract.score.yaml"}
