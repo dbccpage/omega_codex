@@ -10483,6 +10483,17 @@
       "imports": [],
       "receipt": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeThree.Identification",
+      "namespace": "Reasoning.GradeThree.Identification.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "scoped_project": true
     }
   ]
 }
