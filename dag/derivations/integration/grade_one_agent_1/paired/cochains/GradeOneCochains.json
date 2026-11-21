@@ -1,0 +1,56 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOneCochains.lean",
+  "source_sha256": "4ae2e4d3b97641f5e878b9cfc7fdb753276f65554e54320fe42fa30df4518799",
+  "direct_imports": {
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
+  },
+  "import_closure": {
+    "lean4/WitnessedDifference/Obstruction.lean": "1e2b2df682d685ee84914b75707c4931be1b823368900a02f5c2372a86f07346"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "scaled_pairing": [
+      "propext"
+    ],
+    "certificate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_denominator": [
+      "propext"
+    ],
+    "k9_circulation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "k9_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "k9_optimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus6_circulation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus6_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "torus6_optimum": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "dbbe37a6615f837eb00427a5afa96094e767872ec8a64eaab417b5eb63ee2da1"
+}

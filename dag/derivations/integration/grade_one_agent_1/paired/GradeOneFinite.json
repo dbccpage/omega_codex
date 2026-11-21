@@ -1,0 +1,57 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOneFinite.lean",
+  "source_sha256": "2cce6b6f46785e84ee068e0adb72fbf5a69d3eecd87d6f590b50009d8aef0325",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "excluded_outcome_allows_goal": [],
+    "swap_involution": [
+      "propext"
+    ],
+    "symmetric_strict_order_empty": [
+      "propext"
+    ],
+    "spanning_zero_set": [
+      "propext",
+      "Quot.sound"
+    ],
+    "spanning_fixed_set": [
+      "propext",
+      "Quot.sound"
+    ],
+    "even_disjoint_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "square_cost_breaks_homogeneity": [
+      "propext"
+    ],
+    "expected_switch_saving": [
+      "propext",
+      "Quot.sound"
+    ],
+    "faithful_fair_bit": [],
+    "power_and_commutant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extension_ratio": [
+      "propext",
+      "Quot.sound"
+    ],
+    "new_profile_can_lower_ratio": [],
+    "three_swap_commutator": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

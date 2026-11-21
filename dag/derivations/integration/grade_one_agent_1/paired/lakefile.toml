@@ -1,0 +1,18 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade_one_paired"
+
+[[lean_lib]]
+name = "PairedResults"
+srcDir = "lean4"
+roots = ["BornRedundancy", "CognitiveWarfare.Source.Institution", "DerivationDagQMClosure", "MirrorNonIdentification", "OmegaCodex.Core", "OmegaCodex.Recovery", "PrimitiveDifference", "RaveraDfmFiniteToContinuum", "Reasoning.GradeOneCensus", "Reasoning.GradeOneCompletion", "Reasoning.GradeOneFinite", "Reasoning.GradeOneQuantum", "Reasoning.GradeOneRetained", "TorsorAndOperations", "WitnessedDifference.AdditiveTensorCompletion", "WitnessedDifference.AmplitudeBridge", "WitnessedDifference.BinaryReturnLift", "WitnessedDifference.BornNormalizationLaws", "WitnessedDifference.CancellationCertificate", "WitnessedDifference.ChordSquareRepairPrice", "WitnessedDifference.ClassicalCorner", "WitnessedDifference.CompletionRelativeObstruction", "WitnessedDifference.ConditionalCoordinateLift", "WitnessedDifference.ConstructiveRationalHost", "WitnessedDifference.Core", "WitnessedDifference.CycleL1Minimum", "WitnessedDifference.CycleRepairWeightBlocks", "WitnessedDifference.DaggerObserverPairing", "WitnessedDifference.EditableChordSquare", "WitnessedDifference.FamilyClosureNaturality", "WitnessedDifference.FiniteHermitianization", "WitnessedDifference.FourReturnRepair", "WitnessedDifference.GaussianIntQuantumReadout", "WitnessedDifference.GaussianWeightWidth", "WitnessedDifference.HiddenChordSquare", "WitnessedDifference.NaturalSectionHolonomy", "WitnessedDifference.ObserverResolution", "WitnessedDifference.Obstruction", "WitnessedDifference.PairedCycleRepair", "WitnessedDifference.PairedPartnerReturn", "WitnessedDifference.RationalWeightBlocks", "WitnessedDifference.ResolvedRepairCapacity", "WitnessedDifference.ReturnOrbit", "WitnessedDifference.ReturnPairingBridge", "WitnessedDifference.SectorCapacity", "WitnessedDifference.ShadowPhaseBlindDescent", "WitnessedDifference.SignedCycleWeightBlocks", "tfqm.GleasonCyclotomicObstruction", "tfqm.Imported.LegacyTopLevel.Level21DiscreteRegge"]
+
+[[lean_lib]]
+name = "FiniteQueries"
+srcDir = "lean4/autop"
+roots = ["AutoPFinite.Boundary", "AutoPFinite.Core", "AutoPFinite.Relations", "AutoPFinite.Semantics", "AutoPFinite.Values"]
+
+[[lean_lib]]
+name = "RegimeSources"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+roots = ["Derivation.Basic", "Derivation.Bridge", "Derivation.Completion", "Derivation.Constitution", "Derivation.Erasure", "Derivation.HigherStructure", "Derivation.Inertia", "Derivation.InterpreterBoundary", "Derivation.PrimDiff", "Derivation.PrimitiveCore", "Derivation.PrimitivePassage", "Derivation.Refusal", "Derivation.RefusalFrontier", "Derivation.Represented"]
