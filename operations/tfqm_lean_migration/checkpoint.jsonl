@@ -2334,3 +2334,8 @@
 {"action": "added", "blob": "f05824bc1776e6093854f96f4e1b025912fa2b63", "destination": "lean4/tfqm/TotalUnimodularity.contract.score.yaml", "mode": "100644", "source": "TotalUnimodularity.contract.score.yaml"}
 {"action": "added", "blob": "77ee20433ce08f96868cb667bf22c21b8ae6d527", "destination": "lean4/tfqm/TotalUnimodularity.lean", "mode": "100644", "source": "TotalUnimodularity.lean"}
 {"action": "added", "blob": "c9009f0bedb1a784310cc777a686ece102ac5dcc", "destination": "lean4/tfqm/TowerTopologicalCompletion.contract.score.yaml", "mode": "100644", "source": "TowerTopologicalCompletion.contract.score.yaml"}
+{"action": "added", "blob": "6cab38c34eff29744fe0688104ae211bc1539d2e", "destination": "lean4/tfqm/TowerTopologicalCompletion.lean", "mode": "100644", "source": "TowerTopologicalCompletion.lean"}
+{"action": "added", "blob": "aad0957de777d90d1c4ff0a30ac58d0f1da5c94b", "destination": "lean4/tfqm/TraceNormCptpMonotone.contract.score.yaml", "mode": "100644", "source": "TraceNormCptpMonotone.contract.score.yaml"}
+{"action": "added", "blob": "ac3c9f4d558b43e9430fd4a7116c357f7c0ec206", "destination": "lean4/tfqm/TraceNormCptpMonotone.lean", "mode": "100644", "source": "TraceNormCptpMonotone.lean"}
+{"action": "added", "blob": "04ad37e32a3998973798d4dcd136103d3b924179", "destination": "lean4/tfqm/TraceZeroDuality.contract.score.yaml", "mode": "100644", "source": "TraceZeroDuality.contract.score.yaml"}
+{"action": "added", "blob": "89c505c6a20312b9411c0594b394d35b202fd004", "destination": "lean4/tfqm/TraceZeroDuality.lean", "mode": "100644", "source": "TraceZeroDuality.lean"}
