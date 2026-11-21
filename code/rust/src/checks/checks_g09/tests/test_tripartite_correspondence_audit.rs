@@ -531,6 +531,8 @@ fn non_perfected_derived_baseline() {
             "DER-16467",
             "DER-16468",
             "DER-16469",
+            "DER-16570",
+            "DER-16571",
             "DER-16520",
             "DER-16521",
             "DER-16522",
@@ -580,8 +582,6 @@ fn non_perfected_derived_baseline() {
             "DER-16567",
             "DER-16568",
             "DER-16569",
-            "DER-16570",
-            "DER-16571",
         ]
     );
 }
