@@ -444,3 +444,8 @@
 {"action": "reused", "blob": "63dc802065d35fd466308d91a122e2b54b8a3272", "destination": "lean4/FermionSignImaginaryMuRealDet.contract.score.yaml", "mode": "100644", "source": "FermionSignImaginaryMuRealDet.contract.score.yaml"}
 {"action": "reused", "blob": "b8612b693f8795b7b8d653e07a7e5aa2b777c2b7", "destination": "lean4/FermionSignImaginaryMuRealDet.lean", "mode": "100644", "source": "FermionSignImaginaryMuRealDet.lean"}
 {"action": "reused", "blob": "8fabbd0070a25be955dfd90815f45a9d3b77df46", "destination": "lean4/FermionSignLatticeAnomalyInflow.contract.score.yaml", "mode": "100644", "source": "FermionSignLatticeAnomalyInflow.contract.score.yaml"}
+{"action": "reused", "blob": "cf244d80f0bba31d44de85ca2916e7a3645a0f2b", "destination": "lean4/FermionSignLatticeAnomalyInflow.lean", "mode": "100644", "source": "FermionSignLatticeAnomalyInflow.lean"}
+{"action": "reused", "blob": "161565ef09313bfbcbeb175396022d0df46ae1a7", "destination": "lean4/FermionSignLatticeWessZuminoSusy.contract.score.yaml", "mode": "100644", "source": "FermionSignLatticeWessZuminoSusy.contract.score.yaml"}
+{"action": "reused", "blob": "c79aaa4c85672fced5e098b3b62c25aec00f268f", "destination": "lean4/FermionSignLatticeWessZuminoSusy.lean", "mode": "100644", "source": "FermionSignLatticeWessZuminoSusy.lean"}
+{"action": "reused", "blob": "ebecc565a2a673a99c258d5f9fa35b8425190e61", "destination": "lean4/FermionSignQcdChemicalPotentialDet.contract.score.yaml", "mode": "100644", "source": "FermionSignQcdChemicalPotentialDet.contract.score.yaml"}
+{"action": "reused", "blob": "827a5ff988e17d4da8ad7bd016cb1b71f854093c", "destination": "lean4/FermionSignQcdChemicalPotentialDet.lean", "mode": "100644", "source": "FermionSignQcdChemicalPotentialDet.lean"}
