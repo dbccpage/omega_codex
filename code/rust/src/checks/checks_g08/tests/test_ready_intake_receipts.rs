@@ -285,11 +285,11 @@ fn all_fifty_have_scoped_owners() {
                     sha256_hex(&file(string(&row["source"]))),
                     string(&row["source_sha256"])
                 );
-                let receipt = json("dag/derivations/integration/ready_intake_50/rust_replay.lggr-probability.json");
+                let receipt = json("dag/derivations/integration/ready_intake_50/evidence/rust_replay.dita-manifest.json");
                 assert_eq!(receipt["exit_code"], 0);
                 assert!(entries(&receipt["passed"]).contains(&row["test"]));
                 for (path, digest) in receipt["sources"].as_object().unwrap() {
-                    assert_eq!(sha256_hex(&file(path)), string(digest));
+                    assert_eq!(sha256_hex(&file(path)), string(digest), "{path}");
                 }
             }
             "recorded_lean" => assert!(ledger["profiles"][string(&row["profile"])].is_object()),
