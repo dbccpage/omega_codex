@@ -429,3 +429,8 @@
 {"action": "added", "blob": "efb3bec2586208b4195f9635fc97570af6c525f0", "destination": "lean4/tfqm/ExportSzollosiSystem.lean", "mode": "100644", "source": "ExportSzollosiSystem.lean"}
 {"action": "added", "blob": "774d50677955977b7a48375738f81796a71f5cf6", "destination": "lean4/tfqm/Expressivity.contract.score.yaml", "mode": "100644", "source": "Expressivity.contract.score.yaml"}
 {"action": "added", "blob": "873038a25a32f752b662a28274221e59e5140153", "destination": "lean4/tfqm/Expressivity.lean", "mode": "100644", "source": "Expressivity.lean"}
+{"action": "added", "blob": "c3cd4f2471266249b2f397d11f656e86aea125a4", "destination": "lean4/tfqm/ExtensionCurvatureObstruction.contract.score.yaml", "mode": "100644", "source": "ExtensionCurvatureObstruction.contract.score.yaml"}
+{"action": "added", "blob": "b0d634f90bad4cbf34d3c963ba430d9f5dc78a88", "destination": "lean4/tfqm/ExtensionCurvatureObstruction.lean", "mode": "100644", "source": "ExtensionCurvatureObstruction.lean"}
+{"action": "reused", "blob": "5c17b9982b294e98eff0c4905a7bcc493e730765", "destination": "lean4/FQCD/StrongCouplingAreaLaw.contract.score.yaml", "mode": "100644", "source": "FQCD/StrongCouplingAreaLaw.contract.score.yaml"}
+{"action": "reused", "blob": "19ea99bbd2081e5b2eb8aef01973fc7668a78b1b", "destination": "lean4/FQCD/StrongCouplingAreaLaw.lean", "mode": "100644", "source": "FQCD/StrongCouplingAreaLaw.lean"}
+{"action": "added", "blob": "320eac833d700c6ba6ee378facc2cef91005e78e", "destination": "lean4/tfqm/FermionGinCore.contract.score.yaml", "mode": "100644", "source": "FermionGinCore.contract.score.yaml"}
