@@ -1844,3 +1844,8 @@
 {"action": "added", "blob": "e831d1207d66f5a2fd3ad697421ab39f4d211f6d", "destination": "lean4/tfqm/PregenesisWdpBridgeObligations.lean", "mode": "100644", "source": "PregenesisWdpBridgeObligations.lean"}
 {"action": "added", "blob": "e9a6f956df0fa0790d28a5679f972ac20659cfb9", "destination": "lean4/tfqm/PregenesisWdpBridgeOngoing.contract.score.yaml", "mode": "100644", "source": "PregenesisWdpBridgeOngoing.contract.score.yaml"}
 {"action": "added", "blob": "5ee603e356329f0f687c628b609d9f92d198cc56", "destination": "lean4/tfqm/PregenesisWdpBridgeOngoing.lean", "mode": "100644", "source": "PregenesisWdpBridgeOngoing.lean"}
+{"action": "added", "blob": "17ef26a44ac379a7686edfa41652f1212cc13587", "destination": "lean4/tfqm/PregenesisWdpHandoffToL1.contract.score.yaml", "mode": "100644", "source": "PregenesisWdpHandoffToL1.contract.score.yaml"}
+{"action": "added", "blob": "c245f932540f13d4ccbbd68683501c3a43cfbdeb", "destination": "lean4/tfqm/PregenesisWdpHandoffToL1.lean", "mode": "100644", "source": "PregenesisWdpHandoffToL1.lean"}
+{"action": "added", "blob": "32a3d8bfa20e0bc1098fabd40fc5452d40ba4058", "destination": "lean4/tfqm/PregenesisWdpIncidenceTransport.contract.score.yaml", "mode": "100644", "source": "PregenesisWdpIncidenceTransport.contract.score.yaml"}
+{"action": "added", "blob": "15bdc74bbac026cc2844c523ec7810f625e1b55d", "destination": "lean4/tfqm/PregenesisWdpIncidenceTransport.lean", "mode": "100644", "source": "PregenesisWdpIncidenceTransport.lean"}
+{"action": "added", "blob": "6448a0340d0f9f7b76b823ddfb23c9638fff670a", "destination": "lean4/tfqm/PregenesisWdpPhiWellDefinedL1Duality.contract.score.yaml", "mode": "100644", "source": "PregenesisWdpPhiWellDefinedL1Duality.contract.score.yaml"}
