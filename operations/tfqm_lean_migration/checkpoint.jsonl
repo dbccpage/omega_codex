@@ -194,3 +194,8 @@
 {"action": "added", "blob": "8ad98de7c9822c9cfce3009605528e34b533f6ff", "destination": "lean4/tfqm/ChiralSuperconductorCore.contract.score.yaml", "mode": "100644", "source": "ChiralSuperconductorCore.contract.score.yaml"}
 {"action": "added", "blob": "c342d0fbae4e3b1aa50ba4bf7f69e76ed237e983", "destination": "lean4/tfqm/ChiralSuperconductorCore.lean", "mode": "100644", "source": "ChiralSuperconductorCore.lean"}
 {"action": "reused", "blob": "dd5dbf3942bfabdab233d922cdc5fb2e093a4798", "destination": "lean4/CircleU1Import.contract.score.yaml", "mode": "100644", "source": "CircleU1Import.contract.score.yaml"}
+{"action": "reused", "blob": "807f7a69371e0425f2752b182a29b7dd401c9108", "destination": "lean4/CircleU1Import.lean", "mode": "100644", "source": "CircleU1Import.lean"}
+{"action": "added", "blob": "b0ecd43c3841ec4d548a30c0531447142ee8de52", "destination": "lean4/tfqm/ClassicalActionCounterexamples.contract.score.yaml", "mode": "100644", "source": "ClassicalActionCounterexamples.contract.score.yaml"}
+{"action": "reused", "blob": "80d2ee371f3319095dd25d5664514ed7521f5bcf", "destination": "dag/derivations/tfqm/derivations/evidence/least_action/classical_action_counterexamples/mutations/control.lean", "mode": "100644", "source": "ClassicalActionCounterexamples.lean"}
+{"action": "added", "blob": "be97ff1b8fd9120b4ed55bd3c6186ca35730482d", "destination": "lean4/tfqm/ClassicalActionWave.contract.score.yaml", "mode": "100644", "source": "ClassicalActionWave.contract.score.yaml"}
+{"action": "added", "blob": "631f575bd8ab71ebe74f14577fce6c1ef52b3f1e", "destination": "lean4/tfqm/ClassicalActionWave.lean", "mode": "100644", "source": "ClassicalActionWave.lean"}
