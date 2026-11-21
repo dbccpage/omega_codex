@@ -24027,9 +24027,9 @@ Recovered claim (low value): Legacy 19L57G1 source: conditional_mixing_separatio
 
 ## OWE-4048 · Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its own axiom C0 (forall x exists y D(x,y)) of sections 1.9 and 2.2 Read in dag/derivations/06_wdp/notes/wdp_external_witness.md (sha256 b8ce39de8a5f), Open item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-34048. The only point in the supplied singleton with empty distinction has no successor, so C0 fails on the stated Model A. Volume I v2.1 specifies the model on PDF page 11 and states the axiom on PDF pages 26 and 38. The side branch’s separate licensor obligation remains open. Historical intake: Recovered claim (low value): Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its own axiom C0 (forall x exists y D(x,y)) of sections 1.9 and 2.2 Read in dag/derivations/06_wdp/notes/wdp_external_witness.md (sha256 b8ce39de8a5f), Open item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [OWE-117](#owe-117)
@@ -34269,9 +34269,9 @@ Recovered claim (low value): 19L57G1 legacy result not carried: fresh-rep balanc
 
 ## OWE-4892 · 19L57G1 legacy result not carried: M(n)^2/n peaks at 4/5 at n=5 for n <= 10^6.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): 19L57G1 legacy result not carried: M(n)^2/n peaks at 4/5 at n=5 for n &lt;= 10^6. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-34892. For the ordinary Möbius summatory function the exact maximum of M(n)²/n over 2 through 1,000,000 is 4/5, attained only at 5. Including 1 gives maximum 1 only at 1. The result is a bounded integer computation. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: M(n)^2/n peaks at 4/5 at n=5 for n &lt;= 10^6. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [OWE-07](#owe-07)
@@ -34353,9 +34353,9 @@ Recovered claim (low value): 19L57G1 legacy result not carried: panel_agreement_
 
 ## OWE-4899 · 19L57G1 legacy result not carried: zero-scale hypothesis redundant.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): 19L57G1 legacy result not carried: zero-scale hypothesis redundant. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-34899. The zero weight profile satisfies the source cross-product relation to every profile on every finite presentation and has total zero without a positivity term. The relation permits a duplicated entry and fails transitivity through a zero-total middle. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: zero-scale hypothesis redundant. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [OWE-07](#owe-07)
@@ -34389,9 +34389,9 @@ Recovered claim (low value): 19L57G1 legacy result not carried: stable-content c
 
 ## OWE-4902 · 19L57G1 legacy result not carried: axiom report is not a lower bound (beq trap).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): 19L57G1 legacy result not carried: axiom report is not a lower bound (beq trap). Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-34902. For every natural n, the direct proof of (n == n) = true has empty axiom dependencies. The generic reflexivity proof of the identical proposition reports propext, Classical.choice and Quot.sound on Lean 4.33.0. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: axiom report is not a lower bound (beq trap). Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [OWE-07](#owe-07)
@@ -34425,9 +34425,9 @@ Recovered claim (low value): 19L57G1 legacy result not carried: Horizon worldAt_
 
 ## OWE-4905 · 19L57G1 legacy result not carried: TT-07o capacity exactness for all (k,d) by de Bruijn sequences; …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): 19L57G1 legacy result not carried: TT-07o capacity exactness for all (k,d) by de Bruijn sequences; external theorem, not carried. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-16115. For k positive and every natural radius d, a de Bruijn colouring separates all deep centres at n = k^(2d+1)+2d+1. DER-100 forces a collision for every bounded colouring at n ≥ k^(2d+1)+2d+2. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: TT-07o capacity exactness for all (k,d) by de Bruijn sequences; external theorem, not carried. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [OWE-07](#owe-07)
@@ -38871,9 +38871,9 @@ Recovered claim (low value): The frozen general question (fresh datum ever in a 
 
 ## OWE-6300 · That the CHANGING count is a function of the iso class of a regime is OPEN, blocked by Z-1 (element count …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): That the CHANGING count is a function of the iso class of a regime is OPEN, blocked by Z-1 (element count across the sealed isomorphism). Legacy source: research/second_succession/CLAIM_LEDGER.md:SUC-13. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/succ-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-134. From one fixed base, isomorphic endpoints of two successful replays have equal CHANGING, GROWTH and REST counts. Across different bases the endpoint alone does not determine the count (DER-139, changing_not_of_regime). Historical intake: Recovered claim (low value): That the CHANGING count is a function of the iso class of a regime is OPEN, blocked by Z-1 (element count across the sealed isomorphism). Legacy source: research/second_succession/CLAIM_LEDGER.md:SUC-13. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/succ-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-139](#der-139)
@@ -38882,9 +38882,9 @@ Recovered claim (low value): That the CHANGING count is a function of the iso cl
 
 ## OWE-6301 · That isomorphic regimes have equal element count (Z-1), hence class-level no-return, is OPEN; the numeric …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): That isomorphic regimes have equal element count (Z-1), hence class-level no-return, is OPEN; the numeric size/images law is not shown. Legacy source: research/second_symmetry/CLAIM_LEDGER.md:SYM-14,CENSUS-irreversibility. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/sym-count-across-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-106. Clean isomorphic regimes have equal element counts. The isomorphic regimes instOutside and instOnce have unequal counts despite both passing the Boolean cleanliness test. DER-134 supplies no_return_noclean for a changed first step followed by a successful replay. Historical intake: Recovered claim (low value): That isomorphic regimes have equal element count (Z-1), hence class-level no-return, is OPEN; the numeric size/images law is not shown. Legacy source: research/second_symmetry/CLAIM_LEDGER.md:SYM-14,CENSUS-irreversibility. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/sym-count-across-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-141](#der-141)
@@ -39667,9 +39667,9 @@ Recovered claim (low value): Independent C049 checker checks shape and status on
 
 ## OWE-6374 · m(x,x)=x does not entail m(a,b)=m(b,a): the 2-element left projection m(i,j)=i satisfies the axiom and …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): m(x,x)=x does not entail m(a,b)=m(b,a): the 2-element left projection m(i,j)=i satisfies the axiom and m(0,1)=0!=1=m(1,0). Legacy source: workflows/tasks/certified_challenges/c050_equational_theorem_proving/CHALLENGE.md:31-32 (eq_ex_02). Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c050-idempotent-not-commutative; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-36374. Left projection on Bool satisfies m(x,x)=x for every x. The two off-diagonal products differ, refuting commutativity. Historical intake: Recovered claim (low value): m(x,x)=x does not entail m(a,b)=m(b,a): the 2-element left projection m(i,j)=i satisfies the axiom and m(0,1)=0!=1=m(1,0). Legacy source: workflows/tasks/certified_challenges/c050_equational_theorem_proving/CHALLENGE.md:31-32 (eq_ex_02). Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c050-idempotent-not-commutative; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
@@ -39687,9 +39687,9 @@ Recovered claim (low value): Spec lets steps cite shown lemmas and requires reje
 
 ## OWE-6376 · c055 CHALLENGE.md is headed 'C053: Assignment Problems with Dual Potentials' (planned number).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): c055 CHALLENGE.md is headed 'C053: Assignment Problems with Dual Potentials' (planned number). Legacy source: workflows/tasks/certified_challenges/c055_assignment_with_potentials/CHALLENGE.md:1. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c055-stale-header; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-36376. The first heading of the pinned C055 assignment challenge says C053. Its next paragraph records that C053 was the planned number and C055 the built package. Historical intake: Recovered claim (low value): c055 CHALLENGE.md is headed 'C053: Assignment Problems with Dual Potentials' (planned number). Legacy source: workflows/tasks/certified_challenges/c055_assignment_with_potentials/CHALLENGE.md:1. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c055-stale-header; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
@@ -39780,9 +39780,9 @@ Recovered claim (low value): PFP quarantines its G01-G25 genesis run on 19L57G1:
 
 ## OWE-6385 · Adding dc->e and ae->e gives abc the unique normal form e, which is also the normal form of e
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Adding dc-&gt;e and ae-&gt;e gives abc the unique normal form e, which is also the normal form of e. But #a(abc)=1 and #a(e)=0, so the 'count of a' query does not descend through the normal-form map. Legacy source: workflows/tasks/rewrite_normal_form_loss/run.py:exercise_report (quiz18.2-18.3), encode/decode. Listed in the legacy claim map legacy_2026-11-10/PFP-51.map.json as PFP-51/normal-form-erases-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-36385. Under the four contextual rules the only successors of abc are dc and ae. Both reduce to e, which has no successor. Counts of a at abc and e are 1 and 0, so counting a cannot factor through the shared normal form. Historical intake: Recovered claim (low value): Adding dc-&gt;e and ae-&gt;e gives abc the unique normal form e, which is also the normal form of e. But #a(abc)=1 and #a(e)=0, so the 'count of a' query does not descend through the normal-form map. Legacy source: workflows/tasks/rewrite_normal_form_loss/run.py:exercise_report (quiz18.2-18.3), encode/decode. Listed in the legacy claim map legacy_2026-11-10/PFP-51.map.json as PFP-51/normal-form-erases-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
@@ -39800,9 +39800,9 @@ Recovered claim (low value): Mode-trial 02 (no model calls): a problem digest de
 
 ## OWE-6387 · In pilot 51 the defect d_0 s is an exact coboundary, so its H^1 class is zero; the local-green/global-red …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): In pilot 51 the defect d_0 s is an exact coboundary, so its H^1 class is zero; the local-green/global-red gap is projection blindness of the observers, not a nonzero cohomology class. Legacy source: workflows/wf10_local_to_global_obstruction_certificate/pilots/pilot_0000051/README.md:1.1-1.3. Listed in the legacy claim map legacy_2026-11-10/PFP-52.map.json as PFP-52/pilot51-not-cohomological; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-36387. The six-arrow defect of pilot 51 has the displayed section as a preimage and represents zero modulo coboundaries. On each arrow its designated coordinate is one, and both coordinates retained by its observer vanish. Historical intake: Recovered claim (low value): In pilot 51 the defect d_0 s is an exact coboundary, so its H^1 class is zero; the local-green/global-red gap is projection blindness of the observers, not a nonzero cohomology class. Legacy source: workflows/wf10_local_to_global_obstruction_certificate/pilots/pilot_0000051/README.md:1.1-1.3. Listed in the legacy claim map legacy_2026-11-10/PFP-52.map.json as PFP-52/pilot51-not-cohomological; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
@@ -39934,9 +39934,9 @@ Recovered claim (low value): Finite DPO rewrite L&lt;-K-&gt;R on attributed grap
 
 ## OWE-6399 · run_self_test feeds hard-coded numbers (e.g
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): run_self_test feeds hard-coded numbers (e.g. acc 0.40 vs 0.65, stage {1:.45,...,8:.72}) to H1-H13; its report checks evaluator plumbing, not the hypotheses. Legacy source: workflows/wf22_certified_cost_ladder/pilots/certified_ladder/hypothesis_evaluator.py:CertifiedLadderEvaluator.run_self_test. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/evaluator-self-test-placeholders; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-36399. The pinned run_self_test supplies literal arguments to H1 through H13 and packs their verdicts into the report. Its first two controls include accuracies 0.40 and 0.65 and stages 1, 3, 5 and 8. The separate H0 path consumes a gate receipt. The H1–H13 self-test establishes evaluator plumbing only. Historical intake: Recovered claim (low value): run_self_test feeds hard-coded numbers (e.g. acc 0.40 vs 0.65, stage {1:.45,...,8:.72}) to H1-H13; its report checks evaluator plumbing, not the hypotheses. Legacy source: workflows/wf22_certified_cost_ladder/pilots/certified_ladder/hypothesis_evaluator.py:CertifiedLadderEvaluator.run_self_test. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/evaluator-self-test-placeholders; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
@@ -41701,9 +41701,9 @@ The contract nf.derivation.apnf declares this proof obligation, whitespace colla
 
 ## OWE-7107 · Open OBNF obligation on identification as a collision
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module in this repo states it.
+The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. Identifying the endpoints of an asserted pair gives a diagonal pair in the pushed relation. Discharged by DER-37107.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
 
@@ -41711,9 +41711,9 @@ The contract nf.derivation.obnf declares this proof obligation, whitespace colla
 
 ## OWE-7108 · Open OBNF obligation on a collision under irreflexivity
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module in this repo states it.
+The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. An identifying map sends the asserted pair to a diagonal pair, contradicting irreflexivity of the pushed relation. Discharged by DER-143.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
 
@@ -41733,9 +41733,9 @@ The contract nf.derivation.pdnf declares this proof obligation, whitespace colla
 
 ## OWE-7110 · Open PDNF obligation on a subsingleton with no witness
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.
+The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. An irreflexive relation on a subsingleton has no witnessed pair. Discharged by DER-103.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
 
@@ -42091,9 +42091,9 @@ The contract nf.experimental.7nf declares this proof obligation, whitespace coll
 
 ## OWE-7322 · Open WDNF obligation on a support-size floor
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. A support list containing both endpoints of a witnessed irreflexive relation has length at least two. Discharged by DER-37322.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
 
@@ -42175,9 +42175,9 @@ The tower grammar module states parsing law 5: siblings require no commas becaus
 
 ## OWE-7603 · Open tower obligation on maximal prefix recognition
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op&lt;. The declaration does not discharge the obligation. No Lean module in this repo states it.
+The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op&lt;. The declaration does not discharge the obligation. At packet start the reserved prefix op&lt; consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch. Discharged by DER-37603.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
 
@@ -42196,9 +42196,9 @@ The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == ev
 
 ## OWE-7605 · Open wiring obligation on severity-join commutativity
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module in this repo states it.
+The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses. Discharged by DER-37605.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
 - Belongs next to: [DER-10055](#der-10055)
