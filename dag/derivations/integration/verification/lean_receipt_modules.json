@@ -10485,6 +10485,17 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.GradeThree.Identification",
+      "namespace": "Reasoning.GradeThree.Identification.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
       "namespace": "Reasoning.GradeOne.Remaining.ArchiveFacts.",
       "allowed_axioms": [

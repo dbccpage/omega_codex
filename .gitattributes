@@ -646,5 +646,6 @@ lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
 # Preserve the pinned module text through platform checkouts.
 /lean4/Reasoning/AgentFour/Legacy/** text eol=lf -whitespace
 /dag/derivations/integration/agent4_grade_one_remainder/* text eol=lf
+/dag/derivations/integration/grade_three_identification/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one_final/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one_final/*.tsv text eol=lf
