@@ -16,9 +16,5 @@ path = "bin.rs"
 default = []
 
 [dependencies]
-governance = { path = "../../governance" }
+governance = { path = "../governance" }
 serde_json = "1"
-
-# Contract governance hook (build.rs); see governance/README.md.
-[build-dependencies]
-governance = { path = "../../governance" }

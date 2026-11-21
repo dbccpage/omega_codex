@@ -54,6 +54,7 @@ members = [
     "src/three_role_gate",
     "src/tools/energy_slope_harness",
     "src/tools/first_things_review",
+    "src/least_action_replay",
 ]
 # These imported crates were path dependencies of the standalone TFQM package.
 # Keep their independent test and binary targets outside workspace-wide commands.

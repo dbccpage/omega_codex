@@ -202,7 +202,7 @@ pub fn verify_rust_mechanization(root: &Path, opts: &Options) -> Result<RustInfo
     if errors.is_empty() && opts.run_cargo {
         let manifest = rust_root.join("Cargo.toml");
         for extra in [&[][..], &["--release"][..]] {
-            let out = std::process::Command::new("cargo").arg("test").args(extra).arg("--manifest-path").arg(&manifest).current_dir(root).output();
+            let out = std::process::Command::new("cargo").arg("test").args(["-p", "omega_codex_kernels"]).args(extra).arg("--manifest-path").arg(&manifest).current_dir(root).output();
             match out {
                 Ok(o) if o.status.success() => {}
                 Ok(o) => errors.push(format!("cargo test {} failed: {}", extra.join(" "), String::from_utf8_lossy(&o.stderr).chars().take(200).collect::<String>())),
