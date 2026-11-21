@@ -281,3 +281,7 @@ path = "../../tests/toric_regression.rs"
 [[test]]
 name = "tower_walk_registry"
 path = "../../tests/tower_walk_registry.rs"
+
+[[test]]
+name = "grade_one_quadratic_encoding"
+path = "../../tests/grade_one_quadratic_encoding.rs"

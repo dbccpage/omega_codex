@@ -812,10 +812,14 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     }
     let mut direct = Vec::new();
     for name in &config.imports {
-        if name.starts_with("Init") {
+        let rel = module_source_rel(name);
+        // Lake resolves these namespaces from the pinned toolchain unless a
+        // repository source supplies the module. Always hash a local source.
+        if matches!(name.split('.').next(), Some("Init" | "Std" | "Lean"))
+            && !root.join(&rel).is_file()
+        {
             continue;
         }
-        let rel = module_source_rel(name);
         let bytes = std::fs::read(root.join(&rel)).map_err(|e| format!("{rel}: {e}"))?;
         direct.push((rel, J::Str(sha256_hex(&bytes))));
     }

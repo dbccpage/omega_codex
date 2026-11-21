@@ -61,14 +61,14 @@ fn replay(
 }
 
 fn check_netlist(root: &Path, generated: &str) -> Result<(), String> {
-    let project = "dag/derivations/integration/agent3_grade_one/lakefile.toml";
+    let project = "dag/derivations/integration/agent3_grade_one_fixtures/lakefile.toml";
     let build = Command::new("lake")
         .current_dir(root)
         .args([
             "-f",
             project,
             "build",
-            "+Reasoning.FiniteProductObligations:olean",
+            "+Reasoning.GradeOne.CircuitCensus:olean",
         ])
         .output()
         .map_err(|err| err.to_string())?;
@@ -79,7 +79,22 @@ fn check_netlist(root: &Path, generated: &str) -> Result<(), String> {
             String::from_utf8_lossy(&build.stderr)
         ));
     }
-    let probe = format!("import Reasoning.FiniteProductObligations\nopen AtpuC5Circuit WitnessedDifference.EditableChordSquare\nnamespace FixtureReplay\n{generated}\nexample : generated = Reasoning.FiniteProductObligations.generated := rfl\nexample (h : EdgeBits) (u : Labels) : generated h.e01 h.e13 h.e32 h.e20 h.e03 u.u0 u.u1 u.u2 u.u3 = bits (network h u) := Reasoning.FiniteProductObligations.netlist_matches h u\nend FixtureReplay\n");
+    let mut probe = format!("import Reasoning.GradeOne.CircuitCensus\nopen AtpuC5Circuit WitnessedDifference.EditableChordSquare\nnamespace FixtureReplay\n{generated}\nexample : generated = Reasoning.FiniteProductObligations.generated := rfl\nexample (h : EdgeBits) (u : Labels) : generated h.e01 h.e13 h.e32 h.e20 h.e03 u.u0 u.u1 u.u2 u.u3 = bits (network h u) := Reasoning.FiniteProductObligations.netlist_matches h u\nend FixtureReplay\n");
+    for (index, (variant, old, new)) in [
+        ("dropLeft", "9\tr01\t10\tr13", "9\tr01\t10\tr01"),
+        ("dropRight", "12\tr32\t13\tr20", "12\tr32\t13\tr32"),
+        ("changeEdge", "4\th01\t5\tg01", "4\th13\t5\tg01"),
+    ].into_iter().enumerate() {
+        if circuit::NETLIST.matches(old).count() != 1 {
+            return Err(format!("Expected one netlist location for {variant}"));
+        }
+        let program = circuit::lean_network(&circuit::NETLIST.replacen(old, new, 1))?;
+        probe.push_str(&format!(
+            "namespace Mutation{index}\n{program}\nexample (h : EdgeBits) (u : Labels) : \
+             generated h.e01 h.e13 h.e32 h.e20 h.e03 u.u0 u.u1 u.u2 u.u3 = \
+             Reasoning.GradeOne.CircuitCensus.mutated .{variant} h u := rfl\nend Mutation{index}\n"
+        ));
+    }
     let mut child = Command::new("lake")
         .current_dir(root)
         .args(["-f", project, "env", "lean", "--stdin"])
