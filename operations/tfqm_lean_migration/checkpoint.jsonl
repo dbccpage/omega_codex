@@ -604,3 +604,8 @@
 {"action": "added", "blob": "726542bbae2fb89fba16b4f6ef3cf4542e7e0753", "destination": "lean4/tfqm/GaugeFiveSphereObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeFiveSphereObstructions.contract.score.yaml"}
 {"action": "added", "blob": "f27a9422990f789fcb3fde2c83eaf39f472a001b", "destination": "lean4/tfqm/GaugeFiveSphereObstructions.lean", "mode": "100644", "source": "GaugeFiveSphereObstructions.lean"}
 {"action": "added", "blob": "55875ad1b7b7a2efb537fff68c2710ff22c3d8a7", "destination": "lean4/tfqm/GaugeFlavorPhaseObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeFlavorPhaseObstructions.contract.score.yaml"}
+{"action": "added", "blob": "0dc825023781954c4847a9806093d99b26aad4e5", "destination": "lean4/tfqm/GaugeFlavorPhaseObstructions.lean", "mode": "100644", "source": "GaugeFlavorPhaseObstructions.lean"}
+{"action": "added", "blob": "43a50104deacbc8cfbf426b8db16b1dd0e37cfe9", "destination": "lean4/tfqm/GaugeFormalBayesChecks.contract.score.yaml", "mode": "100644", "source": "GaugeFormalBayesChecks.contract.score.yaml"}
+{"action": "added", "blob": "4282b2b5f7f926bc749eddcfec33bb0784d275e7", "destination": "lean4/tfqm/GaugeFormalBayesChecks.lean", "mode": "100644", "source": "GaugeFormalBayesChecks.lean"}
+{"action": "added", "blob": "fe3f4b6e6b0a489f0b30287f2af3aa759413fccd", "destination": "lean4/tfqm/GaugeFoundationChecks.contract.score.yaml", "mode": "100644", "source": "GaugeFoundationChecks.contract.score.yaml"}
+{"action": "added", "blob": "e18dd9952cf7f01159d4f442dbe76c2f9160e559", "destination": "lean4/tfqm/GaugeFoundationChecks.lean", "mode": "100644", "source": "GaugeFoundationChecks.lean"}
