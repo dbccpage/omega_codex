@@ -2464,3 +2464,8 @@
 {"action": "reused", "blob": "e582386560d7da2cd33211f5faa541096e25b219", "destination": "lean4/Z4ModuleOperatorAlgebra.lean", "mode": "100644", "source": "Z4ModuleOperatorAlgebra.lean"}
 {"action": "added", "blob": "95a062fe7d3e26e52d94887eddca0ce7871b5d58", "destination": "lean4/tfqm/ZeroRelInvariance.contract.score.yaml", "mode": "100644", "source": "ZeroRelInvariance.contract.score.yaml"}
 {"action": "added", "blob": "68bd34b54443310febe167262cb95cd680dc1f14", "destination": "lean4/tfqm/ZeroRelInvariance.lean", "mode": "100644", "source": "ZeroRelInvariance.lean"}
+{"action": "added", "blob": "b5a547357d49d43b09de31dd4539d47d7cb58134", "destination": "lean4/tfqm/ZeroRelVariety.contract.score.yaml", "mode": "100644", "source": "ZeroRelVariety.contract.score.yaml"}
+{"action": "added", "blob": "18fcb00d0ee5d16082bfd5fa898749b4a3ae85ed", "destination": "lean4/tfqm/ZeroRelVariety.lean", "mode": "100644", "source": "ZeroRelVariety.lean"}
+{"action": "added", "blob": "fb7c3b24b984a1d391c82042572a80dc5551698e", "destination": "lean4/tfqm/contract.lean", "mode": "100644", "source": "contract.lean"}
+{"action": "added", "blob": "f232fd72b4798b5e5278fc75998ff9a8e16d3bf4", "destination": "lean4/tfqm/contract/challenge/ads_five_qubit_perfect_tensor_target.lean", "mode": "100644", "source": "contract/challenge/ads_five_qubit_perfect_tensor_target.lean"}
+{"action": "added", "blob": "3aa8b56d33b3b7ab41be3e3a3b64c0903e0dabe3", "destination": "lean4/tfqm/contract/challenge/ads_happy_entropy_mincut_target.lean", "mode": "100644", "source": "contract/challenge/ads_happy_entropy_mincut_target.lean"}
