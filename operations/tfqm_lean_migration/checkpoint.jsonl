@@ -2424,3 +2424,8 @@
 {"action": "added", "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b", "destination": "lean4/tfqm/WeightedL1Duality.lean", "mode": "100644", "source": "WeightedL1Duality.lean"}
 {"action": "added", "blob": "8fe75a4eda93986f05cb40ad821e8aff726bc4c4", "destination": "lean4/tfqm/WeylCcrResidual.contract.score.yaml", "mode": "100644", "source": "WeylCcrResidual.contract.score.yaml"}
 {"action": "added", "blob": "9413b8e393643b72e2218dc0d34627e6bc0609cf", "destination": "lean4/tfqm/WeylCcrResidual.lean", "mode": "100644", "source": "WeylCcrResidual.lean"}
+{"action": "added", "blob": "7b14c55bb0a4f4ac01c526466e8b94bda3bea9f8", "destination": "lean4/tfqm/WeylCommutant.contract.score.yaml", "mode": "100644", "source": "WeylCommutant.contract.score.yaml"}
+{"action": "reused", "blob": "dfb7c929e66abf79ad330f3a37875585e83b7e25", "destination": "lean4/WeylCommutant.lean", "mode": "100644", "source": "WeylCommutant.lean"}
+{"action": "added", "blob": "dc4cf7752bee59d1910239dbfb33cc86b60e4a54", "destination": "lean4/tfqm/WilsonSpeciesCount.contract.score.yaml", "mode": "100644", "source": "WilsonSpeciesCount.contract.score.yaml"}
+{"action": "added", "blob": "678774825fdc3a5ed4cfe6c24c42b5d3c89ccb86", "destination": "lean4/tfqm/WilsonSpeciesCount.lean", "mode": "100644", "source": "WilsonSpeciesCount.lean"}
+{"action": "reused", "blob": "f120e419783a5bcc7be5df3d2f22a84a620965de", "destination": "lean4/WittenPairing.contract.score.yaml", "mode": "100644", "source": "WittenPairing.contract.score.yaml"}
