@@ -77,8 +77,14 @@ theorem beq_dependency_comparison : type_of% @Reasoning.AgentFour.FiniteReaders.
   @Reasoning.AgentFour.FiniteReaders.beq_dependency_comparison
 
 -- OWE-6326
-theorem flag_decision : type_of% @Reasoning.AgentFour.FiniteReaders.flag_decision :=
-  @Reasoning.AgentFour.FiniteReaders.flag_decision
+def decideFlag (P : Prop) (d : Decidable (FiniteReaders.zeroRel P false true)) : Decidable P :=
+  match d with
+  | isTrue yes => isTrue ((FiniteReaders.flag_decision P).1.mp yes)
+  | isFalse no => isFalse (fun p => no ((FiniteReaders.flag_decision P).1.mpr p))
+
+theorem flag_decision (P : Prop) : (FiniteReaders.zeroRel P false true ↔ P) ∧
+    Nonempty (Decidable (FiniteReaders.zeroRel P false true) → Decidable P) :=
+  ⟨(FiniteReaders.flag_decision P).1,⟨decideFlag P⟩⟩
 
 -- OWE-6316
 theorem root_collapse : type_of% @Reasoning.AgentFour.EmptyContexts.root_collapse :=

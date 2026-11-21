@@ -136,11 +136,15 @@ theorem cycle_witness :
   exact fun h => (by decide +kernel : (cut 0 1 0).1*1+(cut 0 1 0).2.1*0+(cut 0 1 0).2.2*0 ≠ 0) (h 0 1 0)
 
 -- OWE-6014
-theorem deletion_at_one :
+theorem deletion_at_positive_cap (cap : Q) (pos : 0 < cap) :
     let guard := fun (geom cand curv cap : Q) =>
       decide (cand ≤ geom) && !(decide (cand < 0) || decide (curv < 0) || decide (cap ≤ 0)) &&
       (if cand = 0 then decide (curv=0) else decide (curv ≤ cap*cand))
-    guard 3 0 0 1 = true ∧ guard 0 0 0 1 = true := by decide +kernel
+    guard 3 0 0 cap = true ∧ guard 0 0 0 cap = true := by
+  have refused : ¬ cap ≤ 0 := Std.not_le.mpr pos
+  dsimp only
+  simp only [decide_eq_false refused, if_true]
+  decide +kernel
 
 -- OWE-6024
 theorem epsilon_ceiling :

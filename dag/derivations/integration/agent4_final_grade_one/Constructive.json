@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/AgentFour/Constructive.lean",
-  "source_sha256": "49cf1237da12250e515320f92d438bcdd935cd725c301c87ee5debfe86247edb",
+  "source_sha256": "ee7f408bfe99fef76466cef10d0d76522faf7955f0f874b02ea21e6374c38026",
   "direct_imports": {
     "lean4/Reasoning/AgentFour/Order.lean": "e0dbac71ec4fd02638c11d17c5535efb820a050d7a6594b33eccbc80bd4be380",
     "lean4/Reasoning/AgentFour/ReportCalculus.lean": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54"
@@ -67,7 +67,7 @@
       "propext",
       "Quot.sound"
     ],
-    "deletion_at_one": [
+    "deletion_at_positive_cap": [
       "propext",
       "Quot.sound"
     ],
