@@ -2,8 +2,8 @@
 
 | Record | Checked result |
 |---|---|
-| [Observer completion](../../../../dag/derivations/cw_migration/lean_receipts/observer_completion_verification.json) | DER-10608. Lean checked 14 public theorems and four private helpers. The panel equivalence uses `propext` and `Quot.sound`. Each declaration's actual dependencies are recorded. |
-| [Benchmark warrant](../../../../dag/derivations/cw_migration/lean_receipts/benchmark_warrant_verification.json) | DER-10609. All three general theorems have empty axiom lists. |
+| [Observer completion](../../../../dag/derivations/cw_migration/evidence/lean_receipts/observer_completion_verification.json) | DER-10608. Lean checked 14 public theorems and four private helpers. The panel equivalence uses `propext` and `Quot.sound`. Each declaration's actual dependencies are recorded. |
+| [Benchmark warrant](../../../../dag/derivations/cw_migration/evidence/lean_receipts/benchmark_warrant_verification.json) | DER-10609. All three general theorems have empty axiom lists. |
 | [Finite scoring witnesses](../../derivations/cand-05_scoring_examples.md) | The experiment imports both promoted modules. Its three-case scoring and grading fixtures compile in the experiment namespace. |
 | [Single-turn fixture run](single_turn.json) | 27 synthetic cases. Wrong decisions for the checklist, source-checking competitor and warrant-audited evaluator were 21, 3 and 0. The record includes every case, split and verdict. |
 | [Three-turn fixture run](multi_turn.json) | Eight synthetic CI trajectories. Wrong decisions were 5, 2 and 0. The audited evaluator matched eight outcomes and granted authority zero times. |

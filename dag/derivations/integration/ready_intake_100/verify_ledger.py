@@ -41,6 +41,7 @@ def verify(queue_file=None, tfqm=None):
         assert queue[start:start + len(rows)] == headings
         assert queue[start + len(rows)] == ledger["next_target"]
 
+    receipt_paths = json.loads((ROOT / "dag/derivations/lean_receipt_relocations.json").read_bytes())
     hashes = ledger["source_sha256"]
     for path, expected in hashes.items():
         if path.startswith(TF_PREFIX):
@@ -49,7 +50,7 @@ def verify(queue_file=None, tfqm=None):
             _, relative = path[len(TF_PREFIX):].split("/", 1)
             source = tfqm / unquote(relative)
         else:
-            source = ROOT / path
+            source = ROOT / receipt_paths.get(path, path)
         assert digest(source) == expected, source
 
     inputs = defaultdict(set)

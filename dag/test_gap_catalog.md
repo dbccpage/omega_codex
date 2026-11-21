@@ -60036,7 +60036,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 mark pairs and DER-02 directional asymmetry to DER-86 L0-L6 occurrence ladder.
 - [Adversary 2 - Mechanization] Upstream integration tests verifying DER-01 and DER-02 feed into DER-86.
-- [Adversary 2 - Mechanization] Receipt integration tests checking dag/derivations/01_pregenesis/evidence/lean_receipts/occurrence_ladder_verification.json SHA-256 and theorem coverage.
+- [Adversary 2 - Mechanization] Receipt integration tests checking dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json SHA-256 and theorem coverage.
 - [Adversary 2 - Mechanization] Admission integration tests verifying S0_lean_core_host and S4_constructor_Ind_Dis_Ref edges.
 
 **Missing End-to-End Tests**:

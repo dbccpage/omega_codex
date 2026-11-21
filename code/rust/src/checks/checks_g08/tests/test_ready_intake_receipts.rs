@@ -1,4 +1,7 @@
 //! Bind the November queue to the theorem names, source bytes and runs that support it.
+#[path = "support/recorded_inputs.rs"]
+mod recorded_inputs;
+
 use codex_check_common::{repo_root, sha256_hex};
 use serde_json::Value;
 use std::collections::{BTreeMap, BTreeSet};
@@ -202,6 +205,7 @@ fn archived_proofs_bind_source_declarations_and_build() {
 
 #[test]
 fn all_fifty_have_scoped_owners() {
+    let locations = recorded_inputs::locations();
     let ledger = json(LEDGER);
     let dag = json("dag/derivation_dag.json");
     let nodes: BTreeMap<_, _> = entries(&dag["nodes"])
@@ -232,7 +236,8 @@ fn all_fifty_have_scoped_owners() {
             "native_lean" => {
                 let a = &nodes[owners[0]]["artifacts"];
                 assert_eq!(a["lean_theorems"], row["declarations"]);
-                let receipt = json(string(&row["receipt"]));
+                let recorded = string(&row["receipt"]);
+                let receipt = json(recorded_inputs::current(&locations, recorded));
                 assert_eq!(receipt["verified"], true);
                 assert_eq!(
                     sha256_hex(&file(string(&receipt["source"]))),
@@ -243,7 +248,7 @@ fn all_fifty_have_scoped_owners() {
                 }
             }
             "registered_lean" => {
-                let accounting = json(string(&row["accounting"]));
+                let accounting = json(recorded_inputs::current(&locations, string(&row["accounting"])));
                 let mut proved = BTreeSet::new();
                 for owner in owners {
                     let a = &nodes[owner]["artifacts"];

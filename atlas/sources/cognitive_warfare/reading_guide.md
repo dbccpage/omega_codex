@@ -25,7 +25,7 @@ The suppression, same-assertion and authorization checkers each reproduced its s
 
 ## Replay the reading editions
 
-Use Python 3.12 from the Omega repository root. The verifier runs each archived Python suite, compares its JSON stdout with the stored bytes after converting stdout line endings to LF, and checks the hashes in the reading-edition receipt. Paper 010 also enumerates all 256 eight-step schedules. Both editions also replay the institutional encounter suite for the AND and teaching examples. They check their archived Lean source, printed declaration names and axiom transcripts. The historical kernel runs used Lean 4.35.0. Omega's selected formal reconstruction has its own Lean 4.33.0 receipt. [Reading-edition verifier](../../../ops/research_papers/check_reading_edition.py) · [Omega formal receipt](../../../dag/derivations/cw_migration/papers009to014_verification.json)
+Use Python 3.12 from the Omega repository root. The verifier runs each archived Python suite, compares its JSON stdout with the stored bytes after converting stdout line endings to LF, and checks the hashes in the reading-edition receipt. Paper 010 also enumerates all 256 eight-step schedules. Both editions also replay the institutional encounter suite for the AND and teaching examples. They check their archived Lean source, printed declaration names and axiom transcripts. The historical kernel runs used Lean 4.35.0. Omega's selected formal reconstruction has its own Lean 4.33.0 receipt. [Reading-edition verifier](../../../ops/research_papers/check_reading_edition.py) · [Omega formal receipt](../../../dag/derivations/cw_migration/evidence/papers009to014_verification.json)
 
 ```sh
 python -B ops/research_papers/check_reading_edition.py 010

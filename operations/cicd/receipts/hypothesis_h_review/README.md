@@ -46,7 +46,7 @@ locus, path details and refusal prefix; the trailing native OS error text may
 differ between Windows and Unix.
 
 The review's initial failed disk-limited attempt remains recorded in
-[`verification.json`](../../../../dag/derivations/08_spine/hypothesis_h_review/verification.json).
+[`verification.json`](../../../../dag/derivations/08_spine/hypothesis_h_review/evidence/verification.json).
 The completion record and final check results belong beside that review, rather
 than replacing its earlier evidence. Passing these checks establishes only their
 declared finite/software terms, without closing an OWE or authenticating a

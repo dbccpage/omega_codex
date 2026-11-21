@@ -4806,7 +4806,7 @@
           "status": "VERIFIED",
           "module": "PrimitiveDifference",
           "source_file": "lean4/PrimitiveDifference.lean",
-          "receipt_file": "dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
           "receipt_verified": true,
           "theorems_count": 26,
           "theorems": [
@@ -5122,7 +5122,7 @@
           "status": "VERIFIED",
           "module": "MirrorNonIdentification",
           "source_file": "lean4/MirrorNonIdentification.lean",
-          "receipt_file": "dag/derivations/01_pregenesis/evidence/lean_receipts/mirror_non_identification_verification.json",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
           "receipt_verified": true,
           "theorems_count": 19,
           "theorems": [
@@ -5229,7 +5229,7 @@
           "status": "VERIFIED",
           "module": "ZeroEquivalence",
           "source_file": "lean4/ZeroEquivalence.lean",
-          "receipt_file": "dag/derivations/01_pregenesis/evidence/lean_receipts/zero_equivalence_verification.json",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
           "receipt_verified": true,
           "theorems_count": 62,
           "theorems": [
@@ -30743,7 +30743,7 @@
           "status": "VERIFIED",
           "module": "OccurrenceLadder",
           "source_file": "lean4/OccurrenceLadder.lean",
-          "receipt_file": "dag/derivations/01_pregenesis/evidence/lean_receipts/occurrence_ladder_verification.json",
+          "receipt_file": "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json",
           "receipt_verified": true,
           "theorems_count": 54,
           "theorems": [
@@ -57498,7 +57498,7 @@
           "status": "VERIFIED",
           "module": "PricedObservation",
           "source_file": "lean4/PricedObservation.lean",
-          "receipt_file": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/priced_observation_verification.json",
+          "receipt_file": "dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json",
           "receipt_verified": true,
           "theorems_count": 99,
           "theorems": [
@@ -70806,7 +70806,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.LggrRecovery.Batch01.Cochains",
           "source_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean",
-          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/cochains/execution/evidence/lean_receipt.json",
+          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/cochains/evidence/execution/lean_receipt.json",
           "receipt_verified": true,
           "theorems_count": 12,
           "theorems": [
@@ -70902,7 +70902,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
           "source_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
-          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/execution/evidence/lean_receipt.json",
+          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/evidence/execution/lean_receipt.json",
           "receipt_verified": true,
           "theorems_count": 13,
           "theorems": [
@@ -70999,7 +70999,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
           "source_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
-          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/contextual/execution/evidence/lean_receipt.json",
+          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/contextual/evidence/execution/lean_receipt.json",
           "receipt_verified": true,
           "theorems_count": 1,
           "theorems": [
@@ -71084,7 +71084,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
           "source_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
-          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/execution/evidence/lean_receipt.json",
+          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/evidence/execution/lean_receipt.json",
           "receipt_verified": true,
           "theorems_count": 25,
           "theorems": [
@@ -71193,7 +71193,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
           "source_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean",
-          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/histories/execution/evidence/lean_receipt.json",
+          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/histories/evidence/execution/lean_receipt.json",
           "receipt_verified": true,
           "theorems_count": 15,
           "theorems": [
@@ -71292,7 +71292,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
           "source_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
-          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/evidence/lean_receipt.json",
+          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/evidence/execution/lean_receipt.json",
           "receipt_verified": true,
           "theorems_count": 12,
           "theorems": [
@@ -71388,7 +71388,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
           "source_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
-          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/evidence/lean_receipt.json",
+          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/evidence/execution/lean_receipt.json",
           "receipt_verified": true,
           "theorems_count": 5,
           "theorems": [
@@ -71477,7 +71477,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.LggrRecovery.Batch01.Reports",
           "source_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Reports.lean",
-          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/evidence/lean_receipt.json",
+          "receipt_file": "dag/derivations/integration/lggr_recovery_batch_01/reports/evidence/execution/lean_receipt.json",
           "receipt_verified": true,
           "theorems_count": 30,
           "theorems": [

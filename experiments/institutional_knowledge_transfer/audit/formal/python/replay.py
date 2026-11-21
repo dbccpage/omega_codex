@@ -25,7 +25,7 @@ BELL = ARCHIVE / "040_bell_positive_extensions_and_projection_residuals"
 DAG = Path("dag/derivations")
 CW = DAG / "cw_migration"
 CENSUS = {
-    "PrimitiveDifference": DAG / "01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json",
+    "PrimitiveDifference": DAG / "01_pregenesis/lean_receipts/primitive_difference_verification.json",
     "RetentionAndRefusal": DAG / "integration/evidence/lean_receipts/retention_and_refusal_verification.json",
     "Reasoning.ReportDescent": DAG / "12_reasoning/evidence/lean_receipts/reasoning_report_descent_verification.json",
     "Reasoning.ReportClosure": DAG / "12_reasoning/evidence/lean_receipts/reasoning_report_closure_verification.json",

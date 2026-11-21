@@ -3,19 +3,19 @@
   "receipts": [
     [
       "OccurrenceLadder",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/occurrence_ladder_verification.json"
+      "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json"
     ],
     [
       "PrimitiveDifference",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json"
+      "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json"
     ],
     [
       "MirrorNonIdentification",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/mirror_non_identification_verification.json"
+      "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json"
     ],
     [
       "ZeroEquivalence",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/zero_equivalence_verification.json"
+      "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json"
     ],
     [
       "TorsorAndOperations",
@@ -767,7 +767,7 @@
     ],
     [
       "PricedObservation",
-      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/priced_observation_verification.json"
+      "dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json"
     ],
     [
       "WitnessedDifference.ProbeAcquisition",

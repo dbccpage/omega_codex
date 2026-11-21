@@ -564,7 +564,7 @@ fn real_source_bound_receipt_is_integrity_only() {
 #[test]
 fn real_receipt_with_execute_authority_is_refused() {
     let root = repo_root();
-    let text = std::fs::read_to_string(root.join("dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json")).unwrap();
+    let text = std::fs::read_to_string(root.join("dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json")).unwrap();
     let Json::Object(fields) = parse(&text).unwrap() else { panic!() };
     let d = tmp_dir("exec_real");
     let p = d.join("exec_source_bound.json");

@@ -49,7 +49,7 @@
         "PrimitiveDifference",
         "TorsorAndOperations"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/occurrence_ladder_verification.json"
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json"
     },
     {
       "module": "PrimitiveDifference",
@@ -58,7 +58,7 @@
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json"
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json"
     },
     {
       "module": "MirrorNonIdentification",
@@ -69,7 +69,7 @@
       "imports": [
         "PrimitiveDifference"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/mirror_non_identification_verification.json"
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json"
     },
     {
       "module": "IncidenceIdentity",
@@ -91,7 +91,7 @@
       "imports": [
         "PrimitiveDifference"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/zero_equivalence_verification.json"
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json"
     },
     {
       "module": "TorsorAndOperations",
@@ -2240,7 +2240,7 @@
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/priced_observation_verification.json"
+      "receipt": "dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json"
     },
     {
       "module": "WitnessedDifference.ProbeAcquisition",
@@ -4377,7 +4377,7 @@
       "imports": [
         "WitnessedDifference.PrefixEndpointAdmissibility"
       ],
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/histories/execution/evidence/lean_receipt.json"
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/histories/evidence/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Cochains",
@@ -4387,7 +4387,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/cochains/execution/evidence/lean_receipt.json"
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/cochains/evidence/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
@@ -4397,7 +4397,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/execution/evidence/lean_receipt.json"
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/evidence/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Reports",
@@ -4409,7 +4409,7 @@
       "imports": [
         "WitnessedDifference.FiberMinimaxAcceptor"
       ],
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/evidence/lean_receipt.json"
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/reports/evidence/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
@@ -4421,7 +4421,7 @@
       "imports": [
         "WitnessedDifference.CfNegativeMassFixtures"
       ],
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/contextual/execution/evidence/lean_receipt.json"
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/contextual/evidence/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
@@ -4431,7 +4431,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/execution/evidence/lean_receipt.json"
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/evidence/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
@@ -4441,7 +4441,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/evidence/lean_receipt.json"
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/evidence/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
@@ -4451,7 +4451,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/evidence/lean_receipt.json"
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/evidence/execution/lean_receipt.json"
     },
     {
       "module": "WitnessedDifference.HilbertLiftCompletion",

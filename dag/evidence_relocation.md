@@ -17,7 +17,7 @@ distinct physical names even when they have the same Git blob. Expand a file in 
 Derivation Markdown lives in its topic or named dossier. Native receipts and run outputs are grouped in
 the owning topic's or dossier's `evidence/` folder. Five interdependent F2 replay packages retain their
 bound paths. These are `f2_interval_domain`, `f2_fundamental_calculus`, `f2_dyadic_schedules`,
-`f2_minimum_polynomial`, and `f2_score_bounds`. Source archives and recorded package structures keep
+`f2_minimum_polynomial`, and `f2_score_bounds`. Six targets of links inside byte-pinned research documents also retain their original paths, so their links open in a checkout. Source archives and recorded package structures keep
 their original relative paths. The file index includes the contents of all of these folders.
 
 The [live receipt table](derivations/FILE_RECEIPTS.tsv) checks paths and LF-normalized SHA-256.

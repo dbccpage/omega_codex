@@ -440,7 +440,7 @@
     {
       "module": "OccurrenceLadder",
       "source": "lean4/OccurrenceLadder.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/occurrence_ladder_verification.json",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json",
       "theorems_checked": 54,
       "allowed_axioms": [
         "Quot.sound",
@@ -450,7 +450,7 @@
     {
       "module": "PrimitiveDifference",
       "source": "lean4/PrimitiveDifference.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
       "theorems_checked": 26,
       "allowed_axioms": [
         "propext"
@@ -459,7 +459,7 @@
     {
       "module": "MirrorNonIdentification",
       "source": "lean4/MirrorNonIdentification.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/mirror_non_identification_verification.json",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
       "theorems_checked": 19,
       "allowed_axioms": [
         "propext"
@@ -468,7 +468,7 @@
     {
       "module": "ZeroEquivalence",
       "source": "lean4/ZeroEquivalence.lean",
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/zero_equivalence_verification.json",
+      "receipt": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
       "theorems_checked": 62,
       "allowed_axioms": [
         "Quot.sound",
@@ -3624,7 +3624,7 @@
     {
       "module": "PricedObservation",
       "source": "lean4/PricedObservation.lean",
-      "receipt": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/priced_observation_verification.json",
+      "receipt": "dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json",
       "theorems_checked": 99,
       "allowed_axioms": [
         "Quot.sound",
@@ -4789,7 +4789,7 @@
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Cochains",
       "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean",
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/cochains/execution/evidence/lean_receipt.json",
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/cochains/evidence/execution/lean_receipt.json",
       "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
@@ -4799,7 +4799,7 @@
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
       "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/execution/evidence/lean_receipt.json",
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/evidence/execution/lean_receipt.json",
       "theorems_checked": 13,
       "allowed_axioms": [
         "Quot.sound",
@@ -4809,7 +4809,7 @@
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
       "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/contextual/execution/evidence/lean_receipt.json",
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/contextual/evidence/execution/lean_receipt.json",
       "theorems_checked": 1,
       "allowed_axioms": [
         "Quot.sound",
@@ -4819,7 +4819,7 @@
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
       "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/execution/evidence/lean_receipt.json",
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/evidence/execution/lean_receipt.json",
       "theorems_checked": 25,
       "allowed_axioms": [
         "Quot.sound",
@@ -4829,7 +4829,7 @@
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
       "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean",
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/histories/execution/evidence/lean_receipt.json",
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/histories/evidence/execution/lean_receipt.json",
       "theorems_checked": 15,
       "allowed_axioms": [
         "Quot.sound",
@@ -4839,7 +4839,7 @@
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
       "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/evidence/lean_receipt.json",
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/evidence/execution/lean_receipt.json",
       "theorems_checked": 12,
       "allowed_axioms": [
         "Quot.sound",
@@ -4849,7 +4849,7 @@
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
       "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/evidence/lean_receipt.json",
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/evidence/execution/lean_receipt.json",
       "theorems_checked": 5,
       "allowed_axioms": [
         "Quot.sound",
@@ -4859,7 +4859,7 @@
     {
       "module": "WitnessedDifference.LggrRecovery.Batch01.Reports",
       "source": "lean4/WitnessedDifference/LggrRecovery/Batch01/Reports.lean",
-      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/evidence/lean_receipt.json",
+      "receipt": "dag/derivations/integration/lggr_recovery_batch_01/reports/evidence/execution/lean_receipt.json",
       "theorems_checked": 30,
       "allowed_axioms": [
         "Quot.sound",
@@ -8706,7 +8706,7 @@
           "registered_acceptance_on_identity",
           "static_relation_does_not_force_refusal"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
         "rust_checks": [
           "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs"
         ],
@@ -8892,7 +8892,7 @@
           "target_bit_extra_suffices",
           "target_answer_has_no_preferred_presentation"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/mirror_non_identification_verification.json",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
         "rust_checks": [
           "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/tests/spine/distinction.rs"
@@ -9004,7 +9004,7 @@
           "nonzero_collision_violates_irrefl",
           "static_kernel_does_not_determine_terminal"
         ],
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/zero_equivalence_verification.json",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
         "rust_checks": [
           "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
           "code/rust/tests/spine/distinction.rs",
@@ -27982,7 +27982,7 @@
       "artifacts": {
         "lean_file": "lean4/OccurrenceLadder.lean",
         "lean_module": "OccurrenceLadder",
-        "receipt_json": "dag/derivations/01_pregenesis/evidence/lean_receipts/occurrence_ladder_verification.json",
+        "receipt_json": "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json",
         "lean_theorems": [
           "irrefl_iff_witnessed_by_id",
           "witnessed_implies_irrefl",
@@ -42356,7 +42356,7 @@
       "artifacts": {
         "lean_file": "lean4/PricedObservation.lean",
         "lean_module": "PricedObservation",
-        "receipt_json": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/priced_observation_verification.json",
+        "receipt_json": "dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json",
         "lean_theorems": [
           "fin_le_fin",
           "le_inf",
@@ -49436,7 +49436,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean",
         "lean_module": "WitnessedDifference.LggrRecovery.Batch01.Cochains",
-        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/cochains/execution/evidence/lean_receipt.json",
+        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/cochains/evidence/execution/lean_receipt.json",
         "lean_theorems": [
           "absInt_nonneg",
           "absInt_eq_zero",
@@ -49479,7 +49479,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean",
         "lean_module": "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
-        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/execution/evidence/lean_receipt.json",
+        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/evidence/execution/lean_receipt.json",
         "lean_theorems": [
           "buildList_ne_nil",
           "build_getLast",
@@ -49523,7 +49523,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean",
         "lean_module": "WitnessedDifference.LggrRecovery.Batch01.Contextual",
-        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/contextual/execution/evidence/lean_receipt.json",
+        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/contextual/evidence/execution/lean_receipt.json",
         "lean_theorems": [
           "pvii_c14"
         ],
@@ -49555,7 +49555,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean",
         "lean_module": "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
-        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/execution/evidence/lean_receipt.json",
+        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/evidence/execution/lean_receipt.json",
         "lean_theorems": [
           "l1_dual_witness_subgradient_weight_sensitivity",
           "cycle_bottleneck_weight_pivot_threshold",
@@ -49611,7 +49611,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Histories.lean",
         "lean_module": "WitnessedDifference.LggrRecovery.Batch01.Histories",
-        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/histories/execution/evidence/lean_receipt.json",
+        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/histories/evidence/execution/lean_receipt.json",
         "lean_theorems": [
           "absInt_eq_qabs",
           "two_step_telescope",
@@ -49657,7 +49657,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean",
         "lean_module": "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
-        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/evidence/lean_receipt.json",
+        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/evidence/execution/lean_receipt.json",
         "lean_theorems": [
           "sumInt_replicate_zero",
           "sum_coboundary",
@@ -49700,7 +49700,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
         "lean_module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
-        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/evidence/lean_receipt.json",
+        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/evidence/execution/lean_receipt.json",
         "lean_theorems": [
           "filter_false_of_nil",
           "filter_nil_of_false",
@@ -49737,7 +49737,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/LggrRecovery/Batch01/Reports.lean",
         "lean_module": "WitnessedDifference.LggrRecovery.Batch01.Reports",
-        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/evidence/lean_receipt.json",
+        "receipt_json": "dag/derivations/integration/lggr_recovery_batch_01/reports/evidence/execution/lean_receipt.json",
         "lean_theorems": [
           "collision_refutes_decoder",
           "postprocessing_preserves_collision",

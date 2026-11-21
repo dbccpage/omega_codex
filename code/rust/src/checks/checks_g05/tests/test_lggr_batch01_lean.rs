@@ -7,35 +7,35 @@ use std::process::Command;
 const MODULES: &[(&str, &str)] = &[
     (
         "WitnessedDifference.LggrRecovery.Batch01.Histories",
-        "dag/derivations/integration/lggr_recovery_batch_01/histories/execution/evidence/lean_receipt.json",
+        "dag/derivations/integration/lggr_recovery_batch_01/histories/evidence/execution/lean_receipt.json",
     ),
     (
         "WitnessedDifference.LggrRecovery.Batch01.Cochains",
-        "dag/derivations/integration/lggr_recovery_batch_01/cochains/execution/evidence/lean_receipt.json",
+        "dag/derivations/integration/lggr_recovery_batch_01/cochains/evidence/execution/lean_receipt.json",
     ),
     (
         "WitnessedDifference.LggrRecovery.Batch01.FiniteStructures",
-        "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/execution/evidence/lean_receipt.json",
+        "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/evidence/execution/lean_receipt.json",
     ),
     (
         "WitnessedDifference.LggrRecovery.Batch01.Reports",
-        "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/evidence/lean_receipt.json",
+        "dag/derivations/integration/lggr_recovery_batch_01/reports/evidence/execution/lean_receipt.json",
     ),
     (
         "WitnessedDifference.LggrRecovery.Batch01.Contextual",
-        "dag/derivations/integration/lggr_recovery_batch_01/contextual/execution/evidence/lean_receipt.json",
+        "dag/derivations/integration/lggr_recovery_batch_01/contextual/evidence/execution/lean_receipt.json",
     ),
     (
         "WitnessedDifference.LggrRecovery.Batch01.CompletionFinite",
-        "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/execution/evidence/lean_receipt.json",
+        "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/evidence/execution/lean_receipt.json",
     ),
     (
         "WitnessedDifference.LggrRecovery.Batch01.Holonomy",
-        "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/evidence/lean_receipt.json",
+        "dag/derivations/integration/lggr_recovery_batch_01/holonomy/evidence/execution/lean_receipt.json",
     ),
     (
         "WitnessedDifference.LggrRecovery.Batch01.HostRule",
-        "dag/derivations/integration/lggr_recovery_batch_01/host_rule/execution/evidence/lean_receipt.json",
+        "dag/derivations/integration/lggr_recovery_batch_01/host_rule/evidence/execution/lean_receipt.json",
     ),
 ];
 

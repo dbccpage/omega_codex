@@ -38,7 +38,7 @@ The [LP test](../../../../code/rust/checks/checks_g03/tests/test_bell_fragment_b
 
 ## Replay and remaining boundaries
 
-The [validation record](evidence/validation.json) binds the checked sources and records the successful full Lake build, required Rust workspace build and path-scoped gates, all three new Rust tests, and 169 catalogue regressions. [Rust output](evidence/execution/rust.txt), [catalogue output](evidence/execution/catalogue_checks.txt), and the [283-paper audit](evidence/execution/derivation_audit.txt) are retained. The latter still lists its 28 pre-existing missing-oracle gaps. No full Rust workspace test run or TFQM build is claimed. Historical receipts remain unchanged; only the two active U0 relocation receipts received the new Lakefile digest and passed their associated gates.
+The [validation record](validation.json) binds the checked sources and records the successful full Lake build, required Rust workspace build and path-scoped gates, all three new Rust tests, and 169 catalogue regressions. [Rust output](evidence/execution/rust.txt), [catalogue output](evidence/execution/catalogue_checks.txt), and the [283-paper audit](evidence/execution/derivation_audit.txt) are retained. The latter still lists its 28 pre-existing missing-oracle gaps. No full Rust workspace test run or TFQM build is claimed. Historical receipts remain unchanged; only the two active U0 relocation receipts received the new Lakefile digest and passed their associated gates.
 
 Run from the repo root:
 
