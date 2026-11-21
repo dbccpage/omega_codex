@@ -9545,6 +9545,16 @@
       ]
     },
     {
+      "module": "GradeTwo.TypedQuery",
+      "source": "lean4/GradeTwo/TypedQuery.lean",
+      "receipt": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "Reasoning.AgentFour.Aliases",
       "scoped_project": true,
       "source": "lean4/Reasoning/AgentFour/Aliases.lean",
@@ -166394,6 +166404,39 @@
       }
     },
     {
+      "id": "DER-36131",
+      "code": "TYPED-QUERY-COLUMN-TOTALITY",
+      "title": "A type for every column bound by the query",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The corrected verifier checks that every column bound by a variable or constant has a type. With the original functionality and compatibility clauses, every bound variable has exactly one type across its occurrences, and every bound constant belongs to its unique column type. A missing type on a bound column fails translation. The original verifier still accepts the untyped join recorded in DER-26131.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/TypedQuery.lean",
+        "lean_module": "GradeTwo.TypedQuery",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
+        "lean_theorems": [
+          "column_typing_total_iff",
+          "bound_variable_has_one_type",
+          "bound_constant_has_member_type",
+          "missing_bound_column_refused"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/typed_query/README.md",
+          "dag/derivations/integration/grade2_agent2/typed_query/spec.py",
+          "dag/derivations/integration/grade2_agent2/typed_query/replay.py"
+        ]
+      }
+    },
+    {
       "id": "DER-34977",
       "code": "A4-FINAL-4977",
       "title": "Coarsening preserves a factorization obstruction",
@@ -232141,6 +232184,24 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-36131",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26131",
+      "to": "DER-36131",
+      "kind": "derives",
+      "note": "The empty typing relation identifies the missing existential requirement."
+    },
+    {
+      "from": "DER-36131",
+      "to": "OWE-6131",
+      "kind": "extends_to",
+      "note": "Establishes the corrected contract with checked totality on bound columns; the original source claim remains priced."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-34977",
       "kind": "supplies_terms",
       "note": "Supplies the repository host terms. The source, replay method and result scope are recorded per obligation."
@@ -233448,7 +233509,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1940,
+      "count": 1941,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {

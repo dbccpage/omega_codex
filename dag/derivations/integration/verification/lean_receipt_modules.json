@@ -10350,6 +10350,19 @@
       "standalone": true
     },
     {
+      "module": "GradeTwo.TypedQuery",
+      "namespace": "GradeTwo.TypedQuery.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
+      "standalone": true
+    },
+    {
       "module": "Reasoning.AgentFour.Aliases",
       "namespace": "Reasoning.AgentFour.Aliases.",
       "allowed_axioms": [

@@ -37013,6 +37013,7 @@ Recovered claim (low value): A root claimed with no table is refused: root 2 of 
 Recovered claim (low value): Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants typed, outputs range-restricted) and answers equal the recomputed set-semantics join. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/typed_queries/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/typed-queries; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/typed_queries/spec.py; pfp/infrastructure/tower_research/level_engine/payload/typed_queries/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - [Grade-two result and evidence for OWE-6131](../dag/derivations/integration/grade2_agent2/README.md#owe-6131)
+- [Corrected claim on total column typing (DER-36131)](../dag/derivations/integration/grade2_agent2/typed_query/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
 <a id="owe-6132"></a>

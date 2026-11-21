@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 4641 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 853 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3769 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 4642 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 853 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3770 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 853 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1480 remaining open bridge obligations."
@@ -21,31 +21,31 @@
     ]
   },
   "summary": {
-    "total_nodes": 4641,
+    "total_nodes": 4642,
     "perfected_count": 853,
     "conditionally_perfected_count": 19,
-    "non_perfected_count": 3769,
+    "non_perfected_count": 3770,
     "bucket_counts": {
-      "DERIVED": 1940,
+      "DERIVED": 1941,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 1820,
+      "lean_verified": 1821,
       "lean_partial": 5,
       "lean_missing": 2816,
       "checks_present": 1121,
-      "checks_missing": 3520,
+      "checks_missing": 3521,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
       "rust_mechanized": 461,
-      "prose_documented": 4641,
+      "prose_documented": 4642,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 1106
     },
-    "lean_formalized_total_theorems": 21867,
-    "lean_formalized_total_modules": 907,
+    "lean_formalized_total_theorems": 21871,
+    "lean_formalized_total_modules": 908,
     "unique_rust_checks": 672,
     "nodes_with_rust_checks_count": 1121,
     "rust_verified": true,
@@ -4632,6 +4632,7 @@
     "DER-36121",
     "DER-36137",
     "DER-34883",
+    "DER-36131",
     "DER-34977",
     "DER-34978",
     "DER-34981",
@@ -349429,6 +349430,79 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/integration/grade_two_agent_6/README.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-36131",
+      "code": "TYPED-QUERY-COLUMN-TOTALITY",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "A type for every column bound by the query",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "GradeTwo.TypedQuery",
+          "source_file": "lean4/GradeTwo/TypedQuery.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "column_typing_total_iff",
+            "bound_variable_has_one_type",
+            "bound_constant_has_member_type",
+            "missing_bound_column_refused"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent2/typed_query/README.md",
+            "dag/derivations/integration/grade2_agent2/typed_query/spec.py",
+            "dag/derivations/integration/grade2_agent2/typed_query/replay.py"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
