@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DAG files · Omega Codex</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#20362d;background:#faf8ef}*{box-sizing:border-box}body{margin:0}header{background:#193d32;color:#faf8ef;padding:1.1rem max(5vw,1rem)}header a{color:#dbecd6}main{max-width:1000px;margin:auto;padding:2.5rem 1rem}h1{font:3rem Georgia,serif;margin:.1rem 0 .6rem}a{color:#125440}form,nav,footer{display:flex;align-items:end;gap:1rem;flex-wrap:wrap}label{display:grid;gap:.3rem;font-size:.9rem}input,select,button{font:inherit;padding:.45rem;border:1px solid #8d9d91;border-radius:3px;background:white;color:inherit}input{width:min(24rem,100%)}button:enabled,summary{cursor:pointer}button:disabled{opacity:.5}ul{list-style:none;padding:0}li{padding:.7rem 0;border-top:1px solid #cfd4c5;overflow-wrap:anywhere}summary{font-family:ui-monospace,monospace}small{color:#4b5f52}details p{margin:.35rem 0 .35rem 1rem}footer{border-top:1px solid #bbc8ba;padding-top:1rem}
+</style></head>
+<body><header><a href="reconstruction_map.html">Omega Codex · Reconstruction map</a></header>
+<main><h1>DAG files</h1><p>Look up a file by its current or earlier name, its Git blob, or a native DAG ID. Expand a result to see every location with the same bytes.</p>
+<form id="filters"><label>Search<input id="query" type="search" placeholder="Filename, path or DAG ID"></label><label>Folder<select id="topic"><option value="">All folders</option></select></label><label>File kind<select id="kind"><option value="">All files</option><option>Markdown</option><option>Evidence and data</option><option>Source and other files</option></select></label><label><span>Locations</span><select id="copies"><option value="">Any</option><option value="copies">Multiple current paths</option><option value="moved">Earlier names</option></select></label></form>
+<p id="count" role="status">Opening the file inventory…</p><ul id="results"></ul><nav><button id="prev" disabled>Previous</button><span id="page"></span><button id="next" disabled>Next</button></nav>
+<footer><a href="derivation_files.tsv">File inventory (TSV)</a><a href="../dag/derivation_layout.tsv">Earlier paths (TSV)</a><small>Git edition <code>{{REVISION}}</code></small></footer></main>
+<script type="application/octet-stream" id="files">{{PAYLOAD}}</script>
+<script>
+'use strict';
+const id = name => document.getElementById(name);
+const revision = '{{REVISION}}';
+const limit = 50;
+const groups = new Map();
+let matches = [], page = 0, totalPaths = 0;
+function el(tag, value) { const node = document.createElement(tag); node.textContent = value; return node; }
+function link(label, href) { const a = el('a', label); a.href = href; return a; }
+function detail(item) {
+  const [path, mode, hash, size, , , , , owners, earlier] = item;
+  const encoded = path.split('/').map(encodeURIComponent).join('/');
+  const p = el('p', '');
+  p.append(link(path, '../'+encoded), ' · ', link('GitHub', 'https://github.com/dbccpage/omega_codex/blob/'+revision+'/'+encoded));
+  if (owners) { p.append(' · '); for (const name of owners.split(' ')) p.append(link(name,'reconstruction_map.html#'+name),' '); }
+  for (const name of JSON.parse(earlier)) p.append(el('br',''),el('small','Earlier path · '+name));
+  return p;
+}
+function render() {
+  const pages = Math.max(1,Math.ceil(matches.length/limit));
+  page = Math.max(0,Math.min(page,pages-1));
+  id('prev').disabled = page === 0; id('next').disabled = page+1 >= pages;
+  id('page').textContent = (page+1)+' / '+pages;
+  id('count').textContent = matches.length.toLocaleString()+' matching file contents · '+totalPaths.toLocaleString()+' tracked paths in this edition';
+  const list = document.createDocumentFragment();
+  for (const items of matches.slice(page*limit,(page+1)*limit)) {
+    const current = items[0], box = el('details','');
+    box.append(el('summary',current[6]+(items.length>1?' · '+items.length+' locations':'')));
+    box.append(el('small',current[3].toLocaleString()+' bytes · Git blob '+current[2]));
+    for (const row of items) box.append(detail(row));
+    const li=el('li',''); li.append(box); list.append(li);
+  }
+  id('results').replaceChildren(list);
+}
+function filter() {
+  const term=id('query').value.trim().toLowerCase(), topic=id('topic').value, kind=id('kind').value, copies=id('copies').value;
+  matches=Array.from(groups.values()).filter(items => items.some(r =>
+    (!topic||r[4]===topic) && (!kind||r[5]===kind) && (!copies||(copies==='copies'?r[7]>1:r[9]!=='[]')) &&
+    (!term||[r[0],r[2],r[8],r[9]].some(value=>value.toLowerCase().includes(term)))));
+  page=0; render();
+}
+async function openIndex() {
+  const bytes=Uint8Array.from(atob(id('files').textContent),c=>c.charCodeAt(0));
+  const stream=new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'));
+  const rows=JSON.parse(await new Response(stream).text());
+  totalPaths=rows.length;
+  for (const r of rows) { if (!groups.has(r[2])) groups.set(r[2],[]); groups.get(r[2]).push(r); }
+  for (const name of [...new Set(rows.map(r=>r[4]))].sort()) id('topic').append(new Option(name,name));
+  id('query').value=new URLSearchParams(location.search).get('q') || '';
+  id('filters').oninput=filter; id('filters').onsubmit=e=>{e.preventDefault();filter()};
+  id('prev').onclick=()=>{page--;render()}; id('next').onclick=()=>{page++;render()};
+  filter();
+}
+openIndex().catch(error=>{id('count').textContent='Could not open the file inventory. The TSV below contains every path. '+error.message;});
+</script></body></html>

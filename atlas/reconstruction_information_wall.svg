@@ -1,0 +1,106 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="36in" height="24in" viewBox="0 0 1800 1200" role="img" aria-labelledby="wall-title wall-desc">
+  <title id="wall-title">What can the report tell you? · Information</title>
+  <desc id="wall-desc">Two states have one report and different targets. Read the price of an exact answer, a bounded error, and a partition learned by asking questions.</desc>
+  <style>@media screen { svg:root { width:100vw; height:100vh } }</style>
+  <rect x="0" y="0" width="1800" height="1200" fill="#fbf8ef" />
+  <rect x="0" y="0" width="1800" height="157" fill="#173a37" />
+  <text x="59" y="40" fill="#a7cbbc" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" letter-spacing="1.5">OMEGA CODEX   /   R4   /   INFORMATION</text>
+  <text x="56" y="111" fill="#fff9e8" font-size="64" font-family="Baskervville, Noto Serif, serif">What can the report tell you?</text>
+  <text x="60" y="141" fill="#d9e6d9" font-size="20" font-family="DM Sans, Liberation Sans, sans-serif">Two listed states. One shared report. Three ways to ask what survives.</text>
+  <text x="1738" y="94" fill="#fff9e8" font-size="25" font-family="Baskervville, Noto Serif, serif" text-anchor="end">102 records  ·  110 priced steps</text>
+  <text x="1738" y="125" fill="#b9d6ca" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="end">COMPANION TO THE SEVEN-RUNG MAP</text>
+  <text x="60" y="215" fill="#173a37" font-size="35" font-family="Baskervville, Noto Serif, serif">What the observer receives</text>
+  <text x="60" y="252" fill="#173a37" font-size="22" font-family="DM Sans, Liberation Sans, sans-serif">A and B give the same report r. A report-only decoder must give them the same answer.</text>
+  <text x="90" y="310" fill="#465e56" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">LISTED STATE</text>
+  <text x="370" y="310" fill="#465e56" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">REPORT</text>
+  <text x="650" y="310" fill="#465e56" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">TARGET</text>
+  <rect x="62" y="333" width="735" height="60" fill="#e5ece3" rx="6" />
+  <text x="90" y="373" fill="#173a37" font-size="32" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">A</text>
+  <text x="370" y="373" fill="#173a37" font-size="32" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">r</text>
+  <text x="650" y="373" fill="#173a37" font-size="32" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">2</text>
+  <rect x="62" y="406" width="735" height="60" fill="#e5ece3" rx="6" />
+  <text x="90" y="446" fill="#173a37" font-size="32" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">B</text>
+  <text x="370" y="446" fill="#173a37" font-size="32" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">r</text>
+  <text x="650" y="446" fill="#173a37" font-size="32" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">6</text>
+  <path d="M866 290 V474" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <text x="940" y="312" fill="#173a37" font-size="27" font-family="Baskervville, Noto Serif, serif">The range hidden in r</text>
+  <text x="985" y="389" fill="#173a37" font-size="34" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">2</text>
+  <path d="M985 404 v16" fill="none" stroke="#173a37" stroke-width="2" />
+  <text x="1296" y="389" fill="#26745d" font-size="34" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">4</text>
+  <path d="M1296 404 v16" fill="none" stroke="#173a37" stroke-width="2" />
+  <text x="1607" y="389" fill="#173a37" font-size="34" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">6</text>
+  <path d="M1607 404 v16" fill="none" stroke="#173a37" stroke-width="2" />
+  <path d="M985 412 H1607" fill="none" stroke="#173a37" stroke-width="2" />
+  <text x="1141" y="450" fill="#465e56" font-size="20" font-family="DM Sans, Liberation Sans, sans-serif" text-anchor="middle">2 units</text>
+  <text x="1452" y="450" fill="#465e56" font-size="20" font-family="DM Sans, Liberation Sans, sans-serif" text-anchor="middle">2 units</text>
+  <rect x="0" y="515" width="1800" height="273" fill="#e5ece3" />
+  <a href="reconstruction_map.html#DER-11" xlink:href="reconstruction_map.html#DER-11">
+    <title>DER-11 · Choice-Free Finite Report Decoding, Image Invariance, and Global-vs-Finite Congruence (OQ-06 / RT-05 / RT-10)</title>
+    <rect x="50" y="539" width="517" height="228" fill="transparent" pointer-events="all" />
+    <text x="60" y="559" fill="#26745d" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">DER-11</text>
+    <text x="60" y="607" fill="#173a37" font-size="29" font-family="Baskervville, Noto Serif, serif">Exact answer from r</text>
+    <text x="60" y="671" fill="#173a37" font-size="43" font-family="Baskervville, Noto Serif, serif">Impossible</text>
+    <text x="60" y="721" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">The decoder has one output for r.</text>
+    <text x="60" y="746" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">It would have to equal both 2 and 6.</text>
+  </a>
+  <a href="reconstruction_map.html#DER-219" xlink:href="reconstruction_map.html#DER-219">
+    <title>DER-219 · Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder</title>
+    <rect x="642" y="539" width="517" height="228" fill="transparent" pointer-events="all" />
+    <text x="652" y="559" fill="#26745d" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">DER-219</text>
+    <text x="652" y="607" fill="#173a37" font-size="29" font-family="Baskervville, Noto Serif, serif">Smallest worst-case error</text>
+    <text x="652" y="671" fill="#173a37" font-size="43" font-family="Baskervville, Noto Serif, serif">2 units</text>
+    <text x="652" y="721" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">Guess 4. Both errors are 2. Any guess</text>
+    <text x="652" y="746" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">closer to one end is farther from the other.</text>
+  </a>
+  <a href="reconstruction_map.html#DER-209" xlink:href="reconstruction_map.html#DER-209">
+    <title>DER-209 · Side-Record Minimum: b Side Bits Recover the Profile iff Every Fibre Holds at Most 2^b Profiles; Task-Sufficient Code-Count Minimum (Codebook Cost Excluded)</title>
+    <rect x="1210" y="539" width="517" height="228" fill="transparent" pointer-events="all" />
+    <text x="1220" y="559" fill="#26745d" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">DER-209</text>
+    <text x="1220" y="607" fill="#173a37" font-size="29" font-family="Baskervville, Noto Serif, serif">Extra record for exact recovery</text>
+    <text x="1220" y="671" fill="#173a37" font-size="43" font-family="Baskervville, Noto Serif, serif">1 bit</text>
+    <text x="1220" y="721" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">Send 0 for A and 1 for B. The two possible</text>
+    <text x="1220" y="746" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">targets need two distinguishable messages.</text>
+  </a>
+  <path d="M614 550 V757" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <path d="M1182 550 V757" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <text x="60" y="850" fill="#173a37" font-size="35" font-family="Baskervville, Noto Serif, serif">How many questions recover a partition?</text>
+  <text x="60" y="890" fill="#173a37" font-size="20" font-family="DM Sans, Liberation Sans, sans-serif">Given three labelled items, ask whether a pair is equal. Count the most questions needed to identify the whole partition.</text>
+  <a href="reconstruction_map.html#DER-122" xlink:href="reconstruction_map.html#DER-122">
+    <title>DER-122 · Probe Acquisition: Exact n(n-1)/2 Worst-Case Cost, Lower Bound and Complete-Table Sufficiency</title>
+    <rect x="50" y="913" width="517" height="204" fill="transparent" pointer-events="all" />
+    <text x="60" y="946" fill="#173a37" font-size="25" font-family="Baskervville, Noto Serif, serif">Any partition</text>
+    <text x="60" y="1002" fill="#26745d" font-size="36" font-family="Baskervville, Noto Serif, serif">3 questions</text>
+    <text x="60" y="1042" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">Five partitions are possible. Two yes/no</text>
+    <text x="60" y="1067" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">answers cover at most four. Test all three pairs.</text>
+    <text x="60" y="1104" fill="#465e56" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">DER-122</text>
+  </a>
+  <a href="reconstruction_map.html#DER-14850" xlink:href="reconstruction_map.html#DER-14850">
+    <title>DER-14850 · Constructive at-most-N probe acquisition protocol, Chartrand-Geller lower bound, and 18-cell census discharging OWE-19 on R4</title>
+    <rect x="642" y="913" width="517" height="204" fill="transparent" pointer-events="all" />
+    <text x="652" y="946" fill="#173a37" font-size="25" font-family="Baskervville, Noto Serif, serif">At most two classes</text>
+    <text x="652" y="1002" fill="#26745d" font-size="36" font-family="Baskervville, Noto Serif, serif">2 questions</text>
+    <text x="652" y="1042" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">Four partitions remain. Ask about AB and AC.</text>
+    <text x="652" y="1067" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">If both differ, B and C must be equal.</text>
+    <text x="652" y="1104" fill="#465e56" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">DER-14850</text>
+  </a>
+  <a href="reconstruction_map.html#DER-171" xlink:href="reconstruction_map.html#DER-171">
+    <title>DER-171 · Bounded census (n &lt;= 6): exact equality-probe game values for all, exactly-N and at-most-N class families</title>
+    <rect x="1210" y="913" width="517" height="204" fill="transparent" pointer-events="all" />
+    <text x="1220" y="946" fill="#173a37" font-size="25" font-family="Baskervville, Noto Serif, serif">Exactly three classes</text>
+    <text x="1220" y="1002" fill="#26745d" font-size="36" font-family="Baskervville, Noto Serif, serif">0 questions</text>
+    <text x="1220" y="1042" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">Each of the three items must stand alone.</text>
+    <text x="1220" y="1067" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">The promise already fixes the partition.</text>
+    <text x="1220" y="1104" fill="#465e56" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">DER-171</text>
+  </a>
+  <path d="M60 1140 H1740" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <a href="reconstruction_wall.svg" xlink:href="reconstruction_wall.svg">
+    <title>Return to the seven-rung wall map</title>
+    <text x="60" y="1176" fill="#26745d" font-size="17" font-family="DM Sans, Liberation Sans, sans-serif">←  Seven-rung wall map</text>
+  </a>
+  <a href="reconstruction_map.html#OWE-16" xlink:href="reconstruction_map.html#OWE-16">
+    <title>OWE-16 · Quadratic-Surd Scalar Action and Fixed Real Embedding Admission Bridge</title>
+    <text x="855" y="1176" fill="#a54427" font-size="17" font-family="DM Sans, Liberation Sans, sans-serif" text-anchor="middle">Open in R4 · What fixes the scalar embedding? · OWE-16</text>
+  </a>
+  <text x="1740" y="1176" fill="#465e56" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="end">36 × 24 in   ·   DAG 974164ccd6fa   /   claims 3a3156419a79</text>
+</svg>

@@ -1,0 +1,136 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="36in" height="24in" viewBox="0 0 1800 1200" role="img" aria-labelledby="wall-title wall-desc">
+  <title id="wall-title">When does a step count? · Succession</title>
+  <desc id="wall-desc">Counting with three explicit clauses, a counterexample to each, and the separate terms for acquiring a fresh event.</desc>
+  <style>@media screen { svg:root { width:100vw; height:100vh } }</style>
+  <rect x="0" y="0" width="1800" height="1200" fill="#fbf8ef" />
+  <defs>
+    <marker id="step-arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" viewBox="0 0 6 6">
+      <path d="M0 0 L6 3 L0 6 Z" fill="#26745d" />
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1800" height="157" fill="#173a37" />
+  <text x="59" y="39" fill="#a7cbbc" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" letter-spacing="1.5">OMEGA CODEX   /   R3   /   SUCCESSION</text>
+  <text x="55" y="111" fill="#fff9e8" font-size="69" font-family="Baskervville, Noto Serif, serif">When does a step count?</text>
+  <text x="60" y="141" fill="#d9e6d9" font-size="20" font-family="DM Sans, Liberation Sans, sans-serif">Start with the two ends of U0. Follow one supplied step.</text>
+  <text x="1738" y="94" fill="#fff9e8" font-size="25" font-family="Baskervville, Noto Serif, serif" text-anchor="end">91 records  ·  100 priced steps</text>
+  <text x="1738" y="125" fill="#b9d6ca" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="end">COMPANION TO THE SEVEN-RUNG MAP</text>
+  <path d="M615 193 V510" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <path d="M1181 193 V510" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <a href="reconstruction_map.html#OWE-203" xlink:href="reconstruction_map.html#OWE-203">
+    <title>OWE-203 · Supplied U0 Carrier and Free Single Orbit</title>
+    <text x="60" y="212" fill="#26745d" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">OWE-203</text>
+    <text x="60" y="259" fill="#173a37" font-size="34" font-family="Baskervville, Noto Serif, serif">Start with the swap</text>
+    <circle cx="180" cy="342" r="20" fill="#fbf8ef" stroke="#173a37" stroke-width="2" />
+    <text x="180" y="348" fill="#173a37" font-size="17" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">a</text>
+    <circle cx="364" cy="342" r="20" fill="#fbf8ef" stroke="#173a37" stroke-width="2" />
+    <text x="364" y="348" fill="#173a37" font-size="17" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">b</text>
+    <path d="M199 333 Q271 284 345 332" fill="none" stroke="#26745d" stroke-width="2.5" marker-end="url(#step-arrow)" />
+    <path d="M346 352 Q271 401 199 352" fill="none" stroke="#26745d" stroke-width="2.5" marker-end="url(#step-arrow)" />
+    <text x="60" y="425" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">The partner exchanges the two ends.</text>
+    <text x="60" y="452" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">After two swaps the same site returns.</text>
+    <text x="60" y="479" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">A third visit can be counted as a visit.</text>
+  </a>
+  <a href="reconstruction_map.html#DER-500" xlink:href="reconstruction_map.html#DER-500">
+    <title>DER-500 · Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences</title>
+    <text x="647" y="212" fill="#26745d" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">DER-500</text>
+    <text x="647" y="259" fill="#173a37" font-size="34" font-family="Baskervville, Noto Serif, serif">Count a supplied step</text>
+    <circle cx="715" cy="342" r="20" fill="#fbf8ef" stroke="#173a37" stroke-width="2" />
+    <text x="715" y="348" fill="#173a37" font-size="17" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">o</text>
+    <path d="M738 342 L810 342" fill="none" stroke="#26745d" stroke-width="2.5" marker-end="url(#step-arrow)" />
+    <circle cx="838" cy="342" r="20" fill="#fbf8ef" stroke="#173a37" stroke-width="2" />
+    <text x="838" y="348" fill="#173a37" font-size="17" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">s o</text>
+    <path d="M861 342 L933 342" fill="none" stroke="#26745d" stroke-width="2.5" marker-end="url(#step-arrow)" />
+    <circle cx="961" cy="342" r="20" fill="#fbf8ef" stroke="#173a37" stroke-width="2" />
+    <text x="961" y="348" fill="#173a37" font-size="17" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">s²o</text>
+    <path d="M984 342 L1056 342" fill="none" stroke="#26745d" stroke-width="2.5" marker-end="url(#step-arrow)" />
+    <text x="1085" y="350" fill="#465e56" font-size="30" font-family="DM Sans, Liberation Sans, sans-serif">…</text>
+    <text x="647" y="425" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">Supply an origin and a step. Iteration</text>
+    <text x="647" y="452" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">gives the unique origin- and step-preserving</text>
+    <text x="647" y="479" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">map from the host naturals.</text>
+  </a>
+  <a href="reconstruction_map.html#DER-500" xlink:href="reconstruction_map.html#DER-500">
+    <title>DER-500 · Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences</title>
+    <text x="1213" y="212" fill="#26745d" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">DER-500</text>
+    <text x="1213" y="259" fill="#173a37" font-size="34" font-family="Baskervville, Noto Serif, serif">Recover the naturals</text>
+    <circle cx="1281" cy="342" r="20" fill="#fbf8ef" stroke="#173a37" stroke-width="2" />
+    <text x="1281" y="348" fill="#173a37" font-size="17" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">0</text>
+    <path d="M1304 342 L1376 342" fill="none" stroke="#26745d" stroke-width="2.5" marker-end="url(#step-arrow)" />
+    <circle cx="1404" cy="342" r="20" fill="#fbf8ef" stroke="#173a37" stroke-width="2" />
+    <text x="1404" y="348" fill="#173a37" font-size="17" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">1</text>
+    <path d="M1427 342 L1499 342" fill="none" stroke="#26745d" stroke-width="2.5" marker-end="url(#step-arrow)" />
+    <circle cx="1527" cy="342" r="20" fill="#fbf8ef" stroke="#173a37" stroke-width="2" />
+    <text x="1527" y="348" fill="#173a37" font-size="17" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="middle">2</text>
+    <path d="M1550 342 L1622 342" fill="none" stroke="#26745d" stroke-width="2.5" marker-end="url(#step-arrow)" />
+    <text x="1651" y="350" fill="#465e56" font-size="30" font-family="DM Sans, Liberation Sans, sans-serif">…</text>
+    <text x="1213" y="425" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">Injectivity and a fresh origin separate counts.</text>
+    <text x="1213" y="452" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">Induction reaches the whole carrier.</text>
+    <text x="1213" y="479" fill="#173a37" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">Together they make iteration bijective.</text>
+  </a>
+  <rect x="0" y="537" width="1800" height="350" fill="#e5ece3" />
+  <text x="59" y="583" fill="#173a37" font-size="34" font-family="Baskervville, Noto Serif, serif">Drop one clause. What goes wrong?</text>
+  <text x="1738" y="581" fill="#465e56" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif" text-anchor="end">Each fixture keeps the other two clauses of DER-500.</text>
+  <a href="reconstruction_map.html#DER-500" xlink:href="reconstruction_map.html#DER-500">
+    <title>DER-500 · Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences</title>
+    <text x="60" y="634" fill="#a54427" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">INJECTIVE STEP</text>
+    <text x="60" y="676" fill="#173a37" font-size="29" font-family="Baskervville, Noto Serif, serif">Two counts merge</text>
+    <text x="60" y="735" fill="#26745d" font-size="27" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">0 → 1 ↺</text>
+    <text x="60" y="786" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">On the Boolean tail, 0 steps to 1 and 1 stays there.</text>
+    <text x="60" y="813" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">The origin is fresh and both states are reached.</text>
+    <text x="60" y="840" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">Counts one and two now name the same state.</text>
+  </a>
+  <a href="reconstruction_map.html#DER-500" xlink:href="reconstruction_map.html#DER-500">
+    <title>DER-500 · Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences</title>
+    <text x="647" y="634" fill="#a54427" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">FRESH ORIGIN</text>
+    <text x="647" y="676" fill="#173a37" font-size="29" font-family="Baskervville, Noto Serif, serif">The orbit closes</text>
+    <text x="647" y="735" fill="#26745d" font-size="27" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">0 → 1 → 0</text>
+    <text x="647" y="786" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">The swap is injective and the origin reaches both</text>
+    <text x="647" y="813" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">ends. A positive count returns to zero.</text>
+    <text x="647" y="840" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">A counted step can undo an earlier one.</text>
+  </a>
+  <a href="reconstruction_map.html#DER-500" xlink:href="reconstruction_map.html#DER-500">
+    <title>DER-500 · Naturals Recovered from Succession: Three Priced Clauses, the Forced Composition Law, and Counting as the Count of Occurrences</title>
+    <text x="1213" y="634" fill="#a54427" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">INDUCTION</text>
+    <text x="1213" y="676" fill="#173a37" font-size="29" font-family="Baskervville, Noto Serif, serif">A second chain is missed</text>
+    <text x="1213" y="735" fill="#26745d" font-size="27" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">0 → 1 → …       0′ → 1′ → …</text>
+    <text x="1213" y="786" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">Two disjoint successor chains have an injective</text>
+    <text x="1213" y="813" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">step and a fresh origin on the first chain.</text>
+    <text x="1213" y="840" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">No iterate from that origin reaches the other.</text>
+  </a>
+  <path d="M615 616 V856" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <path d="M1181 616 V856" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <a href="reconstruction_map.html#OWE-07" xlink:href="reconstruction_map.html#OWE-07">
+    <title>OWE-07 · Operational Internal Witness Acquisition and Endogenous Rule Invocation (N21)</title>
+    <text x="60" y="942" fill="#26745d" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">OWE-07   /   PRICED</text>
+    <text x="60" y="988" fill="#173a37" font-size="27" font-family="Baskervville, Noto Serif, serif">What produces the next event?</text>
+    <text x="60" y="1032" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">An order, allocator or active dynamics supplies motion.</text>
+    <text x="60" y="1059" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">A symmetric unary update fixes each anonymous site</text>
+    <text x="60" y="1086" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">when a third site is available for every distinct pair.</text>
+  </a>
+  <a href="reconstruction_map.html#OWE-250" xlink:href="reconstruction_map.html#OWE-250">
+    <title>OWE-250 · Naturals Recovered without the Host's Nat as Iteration Index or the Host's List as Histories</title>
+    <text x="647" y="942" fill="#26745d" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">OWE-250   /   DISCHARGED</text>
+    <text x="647" y="988" fill="#173a37" font-size="27" font-family="Baskervville, Noto Serif, serif">What carries the history?</text>
+    <text x="647" y="1032" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">Reflected W-codes construct the counter and histories</text>
+    <text x="647" y="1059" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">without host Nat or List as construction inputs.</text>
+    <text x="647" y="1086" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">The Lean host and the reflected floor are supplied.</text>
+  </a>
+  <a href="reconstruction_map.html#OWE-251" xlink:href="reconstruction_map.html#OWE-251">
+    <title>OWE-251 · Recursion and the Sum on an Abstract Succession Structure as Functions rather than Relations</title>
+    <text x="1213" y="942" fill="#26745d" font-size="15" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" font-weight="bold">OWE-251   /   DISCHARGED</text>
+    <text x="1213" y="988" fill="#173a37" font-size="27" font-family="Baskervville, Noto Serif, serif">What makes it executable?</text>
+    <text x="1213" y="1032" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">On a minimal abstract carrier, a computable inverse</text>
+    <text x="1213" y="1059" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">on the right of iteration costs decidable equality.</text>
+    <text x="1213" y="1086" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">Injectivity and freshness then support recursion.</text>
+  </a>
+  <path d="M60 1141 H1740" fill="none" stroke="#b7c6b9" stroke-width="1" />
+  <a href="reconstruction_wall.svg" xlink:href="reconstruction_wall.svg">
+    <title>Return to the seven-rung wall map</title>
+    <text x="60" y="1176" fill="#26745d" font-size="17" font-family="DM Sans, Liberation Sans, sans-serif">←  Seven-rung wall map</text>
+  </a>
+  <a href="reconstruction_map.html#OWE-3095" xlink:href="reconstruction_map.html#OWE-3095">
+    <title>OWE-3095 · For a calibrated chain with positive durations d_i, readings r_i, calibration kappa &gt; 0 and edge budgets …</title>
+    <text x="900" y="1176" fill="#26745d" font-size="17" font-family="DM Sans, Liberation Sans, sans-serif" text-anchor="middle">A worked interval · OWE-3095</text>
+  </a>
+  <text x="1740" y="1176" fill="#465e56" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" text-anchor="end">36 × 24 in   ·   DAG 974164ccd6fa   /   claims 3a3156419a79</text>
+</svg>
