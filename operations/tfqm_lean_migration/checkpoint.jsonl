@@ -694,3 +694,8 @@
 {"action": "added", "blob": "f9fb43335e65caf5dcb490944aedcadb12371efa", "destination": "lean4/tfqm/GleasonContinuumDevelopment.contract.score.yaml", "mode": "100644", "source": "GleasonContinuumDevelopment.contract.score.yaml"}
 {"action": "reused", "blob": "a368334b3129fa9eb989d7c8cbc9b48dc78437e8", "destination": "lean4/GleasonContinuumDevelopment.lean", "mode": "100644", "source": "GleasonContinuumDevelopment.lean"}
 {"action": "added", "blob": "17e00862c92a96b1ac6449ef97df82419bf36b4e", "destination": "lean4/tfqm/GleasonContinuumShadow.contract.score.yaml", "mode": "100644", "source": "GleasonContinuumShadow.contract.score.yaml"}
+{"action": "reused", "blob": "7409e421c88f32f9550dbace8382adaae9e1507e", "destination": "lean4/GleasonContinuumShadow.lean", "mode": "100644", "source": "GleasonContinuumShadow.lean"}
+{"action": "added", "blob": "2bd249c75d4c318e8cebb0c54154c18d1dc1ea41", "destination": "lean4/tfqm/GleasonCyclotomicObstruction.contract.score.yaml", "mode": "100644", "source": "GleasonCyclotomicObstruction.contract.score.yaml"}
+{"action": "added", "blob": "ef06fbb5d8c7b9b4da13fde5a0f7a6cc0bd635cf", "destination": "lean4/tfqm/GleasonCyclotomicObstruction.lean", "mode": "100644", "source": "GleasonCyclotomicObstruction.lean"}
+{"action": "reused", "blob": "42c104547da44ed845e7a017550e3d0a7a18c849", "destination": "lean4/GleasonGaussianBridge.contract.score.yaml", "mode": "100644", "source": "GleasonGaussianBridge.contract.score.yaml"}
+{"action": "reused", "blob": "1959113744949d7d3d8b194cf1955a6b0b9b1617", "destination": "lean4/GleasonGaussianBridge.lean", "mode": "100644", "source": "GleasonGaussianBridge.lean"}
