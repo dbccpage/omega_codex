@@ -399,3 +399,8 @@
 {"action": "added", "blob": "e6255027c7d8b468a967957a9c912661b507a1b7", "destination": "lean4/tfqm/EmbeddingRelativity.lean", "mode": "100644", "source": "EmbeddingRelativity.lean"}
 {"action": "added", "blob": "447197f6bd76889fdc5ea2b9bb877c35663b6033", "destination": "lean4/tfqm/Entanglement.contract.score.yaml", "mode": "100644", "source": "Entanglement.contract.score.yaml"}
 {"action": "reused", "blob": "387fd1eee985d7084c831d346f41830de84b0c0f", "destination": "lean4/Entanglement.lean", "mode": "100644", "source": "Entanglement.lean"}
+{"action": "added", "blob": "c9c26f39d439dde54e28b170d21c806bebb6e5e9", "destination": "lean4/tfqm/EntropyAxioms.contract.score.yaml", "mode": "100644", "source": "EntropyAxioms.contract.score.yaml"}
+{"action": "added", "blob": "075d364141115c6d6fb246c059705902a27ba964", "destination": "lean4/tfqm/EntropyAxioms.lean", "mode": "100644", "source": "EntropyAxioms.lean"}
+{"action": "added", "blob": "15ecc84a5c47c5a2f599a1bca5efe95c4c71d6a0", "destination": "lean4/tfqm/EntropyDefs.contract.score.yaml", "mode": "100644", "source": "EntropyDefs.contract.score.yaml"}
+{"action": "added", "blob": "9a593bde9bbc019c20f41e28b111142c5d5c34e5", "destination": "lean4/tfqm/EntropyDefs.lean", "mode": "100644", "source": "EntropyDefs.lean"}
+{"action": "added", "blob": "806b652d5c85db62ae8749ee7d64b3b443dd5f2e", "destination": "lean4/tfqm/EntropyDichotomy.contract.score.yaml", "mode": "100644", "source": "EntropyDichotomy.contract.score.yaml"}
