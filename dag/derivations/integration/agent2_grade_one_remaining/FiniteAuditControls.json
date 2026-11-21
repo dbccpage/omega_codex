@@ -1,12 +1,12 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/FiniteAuditControls.lean",
-  "source_sha256": "1d9bccfda215a3aff39c0a32a8e32ec301560e29bd6b2504e2eac562351efb86",
+  "source_sha256": "59935dce5fc639c2726b550e59aba09db79d4a766cca8f27672e20040a5e7321",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 9,
+  "theorems_checked": 10,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -29,6 +29,10 @@
     ],
     "odd_triangle": [],
     "incompatible_diagonals": [],
+    "no_affine_section": [
+      "propext",
+      "Quot.sound"
+    ],
     "permutation_starts": [],
     "terminal_mean": []
   },

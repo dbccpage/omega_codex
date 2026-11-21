@@ -66,7 +66,7 @@ const SUITES: &[Suite] = &[
     },
     Suite {
         package: "theory_of_finite_qm",
-        target: &["--test", "grade_one_quadratic_encoding"],
+        target: &["--example", "grade_one_quadratic_encoding"],
         cases: &[
             "quadratic_encoding_checks_all_declared_pairs",
         ],

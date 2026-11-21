@@ -56,5 +56,5 @@
     "audited_triangle_rejected": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "eb22f72dea0077a9ada61d789be5c206785fc08422d178032e74db35f6488404"
+  "scoped_lakefile_sha256": "396a58822d1268ffed3264b560d7e4563663506b555b1a1d3c5f2588aa4bcaee"
 }

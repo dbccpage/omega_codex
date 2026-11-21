@@ -74,6 +74,16 @@ theorem incompatible_diagonals :
     plusMass true true + plusMass false false ≠ plusMass true false + plusMass false true ∧
     ((1:Int)+(-1) = 1+(-1)) ∧ ((1:Int)+(-1) = -1+1) := by decide
 
+/-- With probabilities measured in common denominator units D, both opposite
+corner decompositions of the midpoint would give the same doubled mass. -/
+theorem no_affine_section (D : Nat) (positive : 0 < D)
+    (corner : Bool → Bool → Nat) (pp : corner true true = D)
+    (pm : corner true false = 0) (mp : corner false true = 0) (mm : corner false false = 0) :
+    ¬ ∃ doubled, doubled = corner true true + corner false false ∧
+      doubled = corner true false + corner false true := by
+  rintro ⟨v,h1,h2⟩
+  omega
+
 def permCount : Nat → Nat | 0 => 1 | n+1 => (n+1)*permCount n
 
 theorem permutation_starts :
