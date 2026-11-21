@@ -1819,3 +1819,8 @@
 {"action": "added", "blob": "f58af0f9ffa0427140b3b90f63fc67a4cd683ecc", "destination": "lean4/tfqm/PositivePairMass.lean", "mode": "100644", "source": "PositivePairMass.lean"}
 {"action": "added", "blob": "9b07bec8f4d0b8cbe0ac49107744d7019443c033", "destination": "lean4/tfqm/PregenConstructive.contract.score.yaml", "mode": "100644", "source": "PregenConstructive.contract.score.yaml"}
 {"action": "added", "blob": "c7c15680735e20f265c12aaa4fefa973b5232e75", "destination": "lean4/tfqm/PregenConstructive.lean", "mode": "100644", "source": "PregenConstructive.lean"}
+{"action": "added", "blob": "f10c84c6c6ef2af9abb9244043b1d5019d90996b", "destination": "lean4/tfqm/PregenConstructive.lean.doc.yaml", "mode": "100644", "source": "PregenConstructive.lean.doc.yaml"}
+{"action": "added", "blob": "7bd007910aa04262ceb8e657a9096fe13f70a8cc", "destination": "lean4/tfqm/PregenesisContextFidelity.contract.score.yaml", "mode": "100644", "source": "PregenesisContextFidelity.contract.score.yaml"}
+{"action": "added", "blob": "bbb315f93efb0424df5661dcaf374f35648fba83", "destination": "lean4/tfqm/PregenesisContextFidelity.lean", "mode": "100644", "source": "PregenesisContextFidelity.lean"}
+{"action": "added", "blob": "37b8d6fed744cfe8c8d3622dafeb2b059220c66e", "destination": "lean4/tfqm/PregenesisDeclaredInputFloor.contract.score.yaml", "mode": "100644", "source": "PregenesisDeclaredInputFloor.contract.score.yaml"}
+{"action": "added", "blob": "821ac80963bde13c9bc3408b6352c1f4616cfb9b", "destination": "lean4/tfqm/PregenesisDeclaredInputFloor.lean", "mode": "100644", "source": "PregenesisDeclaredInputFloor.lean"}
