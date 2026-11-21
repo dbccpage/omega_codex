@@ -104,3 +104,8 @@
 {"action": "reused", "blob": "46835ced49920bad6551fa6994ecf5fb60618317", "destination": "lean4/BornGaussRat.lean.doc.yaml", "mode": "100644", "source": "BornGaussRat.lean.doc.yaml"}
 {"action": "reused", "blob": "2758ade0f9af6ffaa59750cfa0759e12d00e559e", "destination": "lean4/BornGaussianFiniteModel.contract.score.yaml", "mode": "100644", "source": "BornGaussianFiniteModel.contract.score.yaml"}
 {"action": "reused", "blob": "b44d7f8fd17b295713107eaebd6aacac496bee1d", "destination": "lean4/BornGaussianFiniteModel.lean", "mode": "100644", "source": "BornGaussianFiniteModel.lean"}
+{"action": "reused", "blob": "4e905a1654c56bd323287500e7c7f50e953bfa35", "destination": "lean4/BornGaussianFrameRays.contract.score.yaml", "mode": "100644", "source": "BornGaussianFrameRays.contract.score.yaml"}
+{"action": "reused", "blob": "6f30f44670f5c867d58e0acba1fc30f0ba448dd2", "destination": "lean4/BornGaussianFrameRays.lean", "mode": "100644", "source": "BornGaussianFrameRays.lean"}
+{"action": "added", "blob": "9f300aa5a96c50d475c0474d6429158ef60a2975", "destination": "lean4/tfqm/BornGaussianMod2ClassRigidity.contract.score.yaml", "mode": "100644", "source": "BornGaussianMod2ClassRigidity.contract.score.yaml"}
+{"action": "added", "blob": "e8af34543b486e5b09332ae577fd6cd26c3a22e7", "destination": "lean4/tfqm/BornGaussianMod2ClassRigidity.lean", "mode": "100644", "source": "BornGaussianMod2ClassRigidity.lean"}
+{"action": "reused", "blob": "d23d10cd95de456d36e60d4eadbcd8e0704c8181", "destination": "lean4/BornGaussianParallelogramRigidity.contract.score.yaml", "mode": "100644", "source": "BornGaussianParallelogramRigidity.contract.score.yaml"}
