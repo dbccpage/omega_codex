@@ -29,11 +29,11 @@ mod linear;
 mod source;
 use linear::Matrix;
 const DIR: &str = "dag/derivations/06_wdp/lggr_transport_recovery";
-const INPUTS_SHA: &str = "38a15226ca47a2e9b0c2daec2954f1fbd1e896fe13801d36574e8c2193fe080c";
+const INPUTS_SHA: &str = "f24e18ea2a4fe15ac0b64ca98893ef9b41b98600bc178ea51621ce4906a99b91";
 
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/streaming_recovery/lggr_transport_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("operations/cicd/receipts/owe08_probe_registration/lggr_transport_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");
