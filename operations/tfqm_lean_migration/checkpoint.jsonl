@@ -1764,3 +1764,8 @@
 {"action": "added", "blob": "bb6b8439164975c5f1f821cf548b2ca68c0e5858", "destination": "lean4/tfqm/ObserverPresheafAxis3Relabeling.contract.score.yaml", "mode": "100644", "source": "ObserverPresheafAxis3Relabeling.contract.score.yaml"}
 {"action": "added", "blob": "9a2155047fc519ccf370e6b21b05de5dc16b0c77", "destination": "lean4/tfqm/ObserverPresheafAxis3Relabeling.lean", "mode": "100644", "source": "ObserverPresheafAxis3Relabeling.lean"}
 {"action": "added", "blob": "13a3125cec60e97f1a01246976322bfc7aef1268", "destination": "lean4/tfqm/ObserverPresheafLeanGap.contract.score.yaml", "mode": "100644", "source": "ObserverPresheafLeanGap.contract.score.yaml"}
+{"action": "added", "blob": "c25c8b1047962f1c99f921680a9ce404689e2f78", "destination": "lean4/tfqm/ObserverPresheafLeanGap.lean", "mode": "100644", "source": "ObserverPresheafLeanGap.lean"}
+{"action": "added", "blob": "a736e4c6a242236b8fdb21c9959d166e686f3fcd", "destination": "lean4/tfqm/ObserverPresheafReceiptLimits.contract.score.yaml", "mode": "100644", "source": "ObserverPresheafReceiptLimits.contract.score.yaml"}
+{"action": "added", "blob": "831fbd0669a924466b745f6a3edcd6ab8e013f6d", "destination": "lean4/tfqm/ObserverPresheafReceiptLimits.lean", "mode": "100644", "source": "ObserverPresheafReceiptLimits.lean"}
+{"action": "added", "blob": "51e757724733aaf100b552241625226fe58fbef6", "destination": "lean4/tfqm/OctahedralDepolarizingThreshold.contract.score.yaml", "mode": "100644", "source": "OctahedralDepolarizingThreshold.contract.score.yaml"}
+{"action": "added", "blob": "964891c3da308596c3e6e479d49f0bb2bfc3426b", "destination": "lean4/tfqm/OctahedralDepolarizingThreshold.lean", "mode": "100644", "source": "OctahedralDepolarizingThreshold.lean"}
