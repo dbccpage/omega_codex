@@ -323,7 +323,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; checks exact kind normal forms, enum transport and actual quotient factors"]
     fn e15_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let text = comparison_text();
         assert_eq!(text.lines().count(), 4177);
         assert_eq!(

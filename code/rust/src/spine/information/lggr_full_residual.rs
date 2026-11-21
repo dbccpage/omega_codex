@@ -335,7 +335,11 @@ mod tests {
         bad.global[0].weight = ExactRat::from_int(-i128::MAX);
         bad.boundaries[0].rights[0].weight = ExactRat::from_int(2);
         assert_eq!(fully_corrected_signed(&bad), Err(Refusal::Arithmetic));
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         assert_eq!(
             std::fs::read_to_string(
                 root.join("dag/derivations/09_information/der_9103/evidence/signed_comparison.tsv")
@@ -348,7 +352,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; signed rational D3 comparison"]
     fn d3_actual_signed_lean_rust_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let b = std::process::Command::new("lake")
             .args(["build", "WitnessedDifference.LggrIFullResidual"])
             .current_dir(&root)
@@ -402,7 +410,11 @@ mod tests {
                 }
             }
         }
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         assert_eq!(
             std::fs::read_to_string(
                 root.join("dag/derivations/09_information/der_9103/evidence/comparison.tsv")
@@ -553,7 +565,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; independent four-term residual comparison"]
     fn d3_actual_lean_rust_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let b = std::process::Command::new("lake")
             .args(["build", "WitnessedDifference.LggrIFullResidual"])
             .current_dir(&root)

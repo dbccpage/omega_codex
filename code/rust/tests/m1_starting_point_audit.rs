@@ -28,7 +28,11 @@ use omega_codex_kernels::{
 };
 
 fn repo_root() -> PathBuf {
-    Path::new(env!("CARGO_MANIFEST_DIR")).join("..").join("..")
+    Path::new(env!("CARGO_MANIFEST_DIR"))
+        .ancestors()
+        .find(|p| p.join("lakefile.toml").is_file())
+        .expect("repository root containing lakefile.toml")
+        .to_path_buf()
 }
 
 fn inv_err(msg: impl Into<String>) -> Refused {

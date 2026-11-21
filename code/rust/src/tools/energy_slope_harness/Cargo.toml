@@ -6,7 +6,7 @@ edition = "2021"
 [workspace]
 
 [dependencies]
-omega_codex_kernels = { path = "../../.." }
+omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
 num-traits = "0.2"
 serde_json = "1.0"
 

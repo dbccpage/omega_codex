@@ -180,7 +180,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; checks the exact witness, full packets and both verdict obstructions"]
     fn e13_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let text = comparison_text();
         assert_eq!(text.lines().count(), 81);
         assert_eq!(

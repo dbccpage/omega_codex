@@ -24,7 +24,11 @@ use omega_codex_kernels::po::relational_spacetime::*;
 use omega_codex_kernels::po::simplicial::SimplicialComplex;
 
 pub fn repo_root() -> PathBuf {
-    PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("..").join("..")
+    std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .ancestors()
+        .find(|p| p.join("lakefile.toml").is_file())
+        .expect("repository root containing lakefile.toml")
+        .to_path_buf()
 }
 
 fn m(rows: &[&[i64]]) -> RationalMatrix {
