@@ -214,3 +214,8 @@
 {"action": "added", "blob": "f56fe8a83df62907c76a906a50965c30a831cfc2", "destination": "lean4/tfqm/CofiberBanachQuotient.contract.score.yaml", "mode": "100644", "source": "CofiberBanachQuotient.contract.score.yaml"}
 {"action": "added", "blob": "81beda3282fd92d4908521b5506b58f9a590c2e7", "destination": "lean4/tfqm/CofiberBanachQuotient.lean", "mode": "100644", "source": "CofiberBanachQuotient.lean"}
 {"action": "added", "blob": "f4142f206bbdcacef162018e9002d1fd6f89e982", "destination": "lean4/tfqm/CollapseBarrier.contract.score.yaml", "mode": "100644", "source": "CollapseBarrier.contract.score.yaml"}
+{"action": "added", "blob": "3a461ddf14b1557d6f7c9a3c2a2d36983e9d0710", "destination": "lean4/tfqm/CollapseBarrier.lean", "mode": "100644", "source": "CollapseBarrier.lean"}
+{"action": "added", "blob": "5d333a0fc6c5adce2a6ef08fc96fa11690e40813", "destination": "lean4/tfqm/CollapseBarrier.lean.doc.yaml", "mode": "100644", "source": "CollapseBarrier.lean.doc.yaml"}
+{"action": "added", "blob": "adb9716e76033541214dec139afd5381334f19fb", "destination": "lean4/tfqm/CollapseDilations.contract.score.yaml", "mode": "100644", "source": "CollapseDilations.contract.score.yaml"}
+{"action": "added", "blob": "8fb61918e42a278efbb9b2b3f8fdefefd220eaa1", "destination": "lean4/tfqm/CollapseDilations.lean", "mode": "100644", "source": "CollapseDilations.lean"}
+{"action": "added", "blob": "1fcde74c3f5e8969a191ad46ef9514e229de76be", "destination": "lean4/tfqm/CollarGluing.contract.score.yaml", "mode": "100644", "source": "CollarGluing.contract.score.yaml"}
