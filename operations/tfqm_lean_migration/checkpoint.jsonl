@@ -1809,3 +1809,8 @@
 {"action": "reused", "blob": "1c7031a285c220b0974061e0c3de75c1af27e7d9", "destination": "lean4/PhaseBlindFiber.lean.doc.yaml", "mode": "100644", "source": "PhaseBlindFiber.lean.doc.yaml"}
 {"action": "reused", "blob": "d8fb296a9eb9620b958eb45683eb9ecd40452322", "destination": "lean4/PhaseBlindPresentation.contract.score.yaml", "mode": "100644", "source": "PhaseBlindPresentation.contract.score.yaml"}
 {"action": "reused", "blob": "fc8a74294b15a04e795698fef5002bbe68f35651", "destination": "lean4/PhaseBlindPresentation.lean", "mode": "100644", "source": "PhaseBlindPresentation.lean"}
+{"action": "reused", "blob": "6ea92bf434b68b4fcce5fee78698d81d26ea56ff", "destination": "lean4/PhaseFiber.contract.score.yaml", "mode": "100644", "source": "PhaseFiber.contract.score.yaml"}
+{"action": "reused", "blob": "06dd9817d7c455cb6dad47294ca2b9fdb4b6df29", "destination": "lean4/PhaseFiber.lean", "mode": "100644", "source": "PhaseFiber.lean"}
+{"action": "added", "blob": "a0d13b61642a93cd84b8a1791374a54b00af3300", "destination": "lean4/tfqm/PointedObstructionClassifier.contract.score.yaml", "mode": "100644", "source": "PointedObstructionClassifier.contract.score.yaml"}
+{"action": "added", "blob": "041ec125646c831303f83427745c35b1542ad41c", "destination": "lean4/tfqm/PointedObstructionClassifier.lean", "mode": "100644", "source": "PointedObstructionClassifier.lean"}
+{"action": "added", "blob": "2bd115fe8769f94a436a777f1497f04360bd8d69", "destination": "lean4/tfqm/PolynomialEncoding.contract.score.yaml", "mode": "100644", "source": "PolynomialEncoding.contract.score.yaml"}
