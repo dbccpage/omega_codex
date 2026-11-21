@@ -2229,3 +2229,8 @@
 {"action": "added", "blob": "e97572fe67d315e3acf5a7569ae927ebdc832268", "destination": "lean4/tfqm/SzollosiRectangularJacobianCore.lean", "mode": "100644", "source": "SzollosiRectangularJacobianCore.lean"}
 {"action": "added", "blob": "fc5143d2ae549f1f7e0a161c2ca38c1f93c8f609", "destination": "lean4/tfqm/SzollosiRectangularReflection.contract.score.yaml", "mode": "100644", "source": "SzollosiRectangularReflection.contract.score.yaml"}
 {"action": "reused", "blob": "7adb799beb59b79bec6caed71fb66526c5a710ab", "destination": "lean4/SzollosiRectangularReflection.lean", "mode": "100644", "source": "SzollosiRectangularReflection.lean"}
+{"action": "added", "blob": "61b33ed6441f35091b912ed6848b490788ff9617", "destination": "lean4/tfqm/SzollosiTermExpansion.contract.score.yaml", "mode": "100644", "source": "SzollosiTermExpansion.contract.score.yaml"}
+{"action": "added", "blob": "6fcc06a06106a4a4b13d62fe7fa542d6314e922b", "destination": "lean4/tfqm/SzollosiTermExpansion.lean", "mode": "100644", "source": "SzollosiTermExpansion.lean"}
+{"action": "added", "blob": "9a23755ea11bc2f46e1c3a690878c1c289ceec05", "destination": "lean4/tfqm/SzollosiTwoCirculant.contract.score.yaml", "mode": "100644", "source": "SzollosiTwoCirculant.contract.score.yaml"}
+{"action": "added", "blob": "48a1997bcdb80e8c35c13cee81d17aa5370cc946", "destination": "lean4/tfqm/SzollosiTwoCirculant.lean", "mode": "100644", "source": "SzollosiTwoCirculant.lean"}
+{"action": "added", "blob": "853948443e7f36c8396cb4e5878ff217deeb055b", "destination": "lean4/tfqm/T1ScalarPeriod.contract.score.yaml", "mode": "100644", "source": "T1ScalarPeriod.contract.score.yaml"}
