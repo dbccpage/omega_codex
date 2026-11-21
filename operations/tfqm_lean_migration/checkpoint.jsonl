@@ -704,3 +704,8 @@
 {"action": "added", "blob": "6dc561a96f52d64cd512923e11fcc3b212253ccd", "destination": "lean4/tfqm/GleasonRationalPlane.contract.score.yaml", "mode": "100644", "source": "GleasonRationalPlane.contract.score.yaml"}
 {"action": "added", "blob": "769ea11fae06179a61fc1d5925697e268d1b9362", "destination": "lean4/tfqm/GleasonRationalPlane.lean", "mode": "100644", "source": "GleasonRationalPlane.lean"}
 {"action": "reused", "blob": "41b289415cb2d7a109eada462be1bec524d1739c", "destination": "lean4/GleasonRealSphere.contract.score.yaml", "mode": "100644", "source": "GleasonRealSphere.contract.score.yaml"}
+{"action": "reused", "blob": "25f812ee09fa5de8afd76137726166b37c813b7f", "destination": "lean4/GleasonRealSphere.lean", "mode": "100644", "source": "GleasonRealSphere.lean"}
+{"action": "added", "blob": "4da96931f0b77d872b8cb8cb2c11fc753eff2791", "destination": "lean4/tfqm/GleasonTheorem.contract.score.yaml", "mode": "100644", "source": "GleasonTheorem.contract.score.yaml"}
+{"action": "added", "blob": "9efd1da2117f29886c22862fd3a6ce57101c40bc", "destination": "lean4/tfqm/GleasonTheorem.lean", "mode": "100644", "source": "GleasonTheorem.lean"}
+{"action": "added", "blob": "c605114de6a83b6c3e26b63b1581d50dee16954a", "destination": "lean4/tfqm/GlobalGaugeChaining.contract.score.yaml", "mode": "100644", "source": "GlobalGaugeChaining.contract.score.yaml"}
+{"action": "added", "blob": "6c4e0da252d591fa4ca02613447d97521320349d", "destination": "lean4/tfqm/GlobalGaugeChaining.lean", "mode": "100644", "source": "GlobalGaugeChaining.lean"}
