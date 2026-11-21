@@ -38,7 +38,7 @@
         "DER-261"
       ],
       "sources": [
-        "code/rust/tfqm/tests/ready_followup.rs",
+        "code/rust/tests/ready_followup.rs",
         "code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs"
       ],
       "derivation": "Conjugate each generator by (1+A)/√2. A generator commuting with A stays fixed. For γⱼ and γⱼ₊₁ the conjugates are Aγⱼ=γⱼ₊₁ and Aγⱼ₊₁=−γⱼ. Inverting reverses the signed swap. Both adjacent three-letter products send the ordered triple to (γⱼ₊₂,−γⱼ₊₁,γⱼ), while disjoint swaps commute. This computes the Fock action on every generator for each requested size.",
@@ -124,7 +124,7 @@
         "DER-260"
       ],
       "sources": [
-        "code/rust/src/engine_lie_theory/src/pauli_symplectic.rs"
+        "code/rust/src/lie_theory/src/pauli_symplectic.rs"
       ],
       "derivation": "Counting ordered symplectic bases gives 3·2 in dimension two. In dimension four the first nonzero vector has 15 choices, its partner has 8, and their symplectic complement supplies 6 bases. An automorphism is determined by its basis images. Exact breadth-first closure from the declared generators checks MᵀJM=J for each matrix and reaches both upper bounds, 6 and 720.",
       "verification": "written derivation and Clifford regression"
@@ -136,8 +136,8 @@
         "DER-260"
       ],
       "sources": [
-        "code/rust/src/engine_lie_theory/tests/clifford_regression.rs",
-        "code/rust/src/engine_lie_theory/src/pauli_symplectic.rs"
+        "code/rust/src/lie_theory/tests/clifford_regression.rs",
+        "code/rust/src/lie_theory/src/pauli_symplectic.rs"
       ],
       "derivation": "On Pauli labels H interchanges X,Z and S fixes Z and sends X to XZ modulo phase. These generate all six permutations of the three nonzero labels. Starting at the identity and multiplying exact cyclotomic matrices by H and S closes at 192 distinct elements. Each fibre is a coset of the kernel and has 192/6=32 elements.",
       "verification": "written derivation and Clifford regression"
@@ -149,7 +149,7 @@
         "DER-197"
       ],
       "sources": [
-        "code/rust/src/engine_lie_theory/src/su2.rs"
+        "code/rust/src/lie_theory/src/su2.rs"
       ],
       "derivation": "Conjugating pure quaternions determines the conjugator up to a central rational scalar. Such a representative scales to norm one exactly when its norm is a rational square, with two choices of sign. Quaternion norm is multiplicative. Among the orientation-preserving signed coordinate permutations, diagonal sign changes and cyclic permutations have unit lifts (coordinate units and (1±i±j±k)/2). They form the order-12 even subgroup. A quarter turn has representative 1+k of norm 2, so its other coset has class 2. The example 2+i has norm 5.",
       "verification": "written derivation"
@@ -173,7 +173,7 @@
         "DER-261"
       ],
       "sources": [
-        "code/rust/tfqm/tests/ready_followup.rs",
+        "code/rust/tests/ready_followup.rs",
         "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs",
         "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs"
       ],
@@ -187,7 +187,7 @@
         "DER-261"
       ],
       "sources": [
-        "code/rust/tfqm/tests/ready_followup.rs",
+        "code/rust/tests/ready_followup.rs",
         "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs",
         "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs",
         "code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs"
@@ -202,7 +202,7 @@
         "DER-113"
       ],
       "sources": [
-        "code/rust/src/engine_lie_theory/src/heisenberg.rs"
+        "code/rust/src/lie_theory/src/heisenberg.rs"
       ],
       "derivation": "Order the monomial basis by degree. DX has diagonal (1,2,…,p−1,0) and XD has diagonal (0,1,…,p−1). Their difference is all ones modulo p, including the last entry. Off-diagonal entries vanish. The identity thus has zero trace in this representation.",
       "verification": "written derivation"
@@ -240,7 +240,7 @@
       ],
       "sources": [
         "dag/derivations/tfqm/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md",
-        "code/rust/tfqm/tests/fqcd_strong_coupling_area_law_test.rs"
+        "code/rust/tests/fqcd_strong_coupling_area_law_test.rs"
       ],
       "derivation": "In an irreducible representation of dimension d, averaging conjugates gives Σₐρ(aba⁻¹)=|G|χ(b)I/d. Character orthogonality then gives Σₐ,ᵦρ([a,b])=|G|²I/d². In the regular representation the identity coefficient is trace divided by |G|, and each irreducible occurs d times. Raising the central commutator sum to power g gives the stated formula. At g=1 the class counts 5,3,17 give 40,18,18360. At g=2 use degrees (1,1,1,1,2), (1,1,2), and (1,2,2,3,3,4,4,5,6) to obtain 2176,486,3309120.",
       "verification": "written derivation"
@@ -252,7 +252,7 @@
         "DER-175"
       ],
       "sources": [
-        "code/rust/src/engine_number_theory/src/character_sums.rs"
+        "code/rust/src/number_theory/src/character_sums.rs"
       ],
       "derivation": "Translation by t multiplies a linear character sum by ψ(ct); choose t with ψ(ct)≠1 to get zero. Complete the square in G and discard the unit phase. In its absolute square the invertible change (x,y)↦(x−y,x+y) gives Σᵤ,ᵥψ(auv)=q. For a prime, write g=Σχ(t)ζᵗ using the quadratic character. Complex conjugation gives ḡ=χ(−1)g, hence g²=χ(−1)p. Between distinct chirp slopes the normalized inner product has modulus √q/q; at one slope ordinary character orthogonality gives an orthonormal basis.",
       "verification": "written derivation"
@@ -301,7 +301,7 @@
         "DER-263"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/density_matrix.rs"
+        "code/rust/src/quantum_physics/src/density_matrix.rs"
       ],
       "derivation": "Write positive matrices as positive weighted sums of rational outer products by LDL*. Tensoring two such sums multiplies their weights. Partial trace sums outer products of the component vectors in the traced basis. Mixture, conjugation and a weighted Kraus channel preserve this form, and the usual normalization conditions preserve trace one. Expanding Tr(ρ²) gives Σρᵢᵢ²+Σᵢ≠ⱼ|ρᵢⱼ|². The plus state has two off-diagonal entries of magnitude 1/2, while I/2 has zero.",
       "verification": "written derivation"
@@ -313,7 +313,7 @@
         "DER-259"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_hermitian.rs"
+        "code/rust/src/quantum_physics/src/exact_hermitian.rs"
       ],
       "derivation": "Permute a positive diagonal pivot to the first position and complete the Hermitian square. Recurse on the Schur complement and pull witnesses back by the inverse change of basis. A negative diagonal supplies a coordinate witness. With a zero diagonal and nonzero cross entry rotate its phase by its rational conjugate and choose a rational coefficient small enough that the negative linear term dominates the quadratic term. An all-zero pivot row splits off. For distinct split eigenvalues λ the polynomial ∏_{μ≠λ}(A−μI)/(λ−μ) is one on its eigenspace and zero on the others.",
       "verification": "written derivation"
@@ -325,7 +325,7 @@
         "DER-258"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/difference_transport_channel.rs"
+        "code/rust/src/quantum_physics/src/difference_transport_channel.rs"
       ],
       "derivation": "Let t=Tr X₊ and s=Tr Y₊≤t. For t>0 choose any state D and put A=(Y₊+(t−s)D)/t and B=(Y₋+(t−s)D)/t. For P=supp X₊ the two measurement outcomes on X have weights t and −t, giving Y. Both preparation states are positive of trace one, so the displayed sum of positive product Choi matrices has identity output trace. If t=0 both inputs vanish. Equal-norm traceless differences therefore convert both ways, forcing any monotone to be constant on each norm sphere. Positive homogeneity gives c‖X‖₁.",
       "verification": "written derivation"
@@ -337,9 +337,9 @@
         "DER-116"
       ],
       "sources": [
-        "code/rust/tfqm/tests/queue_contextuality.rs",
-        "code/rust/tfqm/tests/ready_followup.rs",
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/contextuality_obstruction.rs"
+        "code/rust/tests/queue_contextuality.rs",
+        "code/rust/tests/ready_followup.rs",
+        "code/rust/src/quantum_physics/src/contextuality_obstruction.rs"
       ],
       "derivation": "Use the specified parity presheaf: differences of the chosen local base sections give a closed overlap cochain. Changing local sections adds a δ⁰ coboundary. Thus solving δ⁰x=discrepancy tests the named class. For X1, summing the nine odd parity constraints counts each ray twice, an inconsistency. For X2 the checker reconstructs and directly verifies (1,1,0,0). The new Rust regression computes both classes. For binary empirical tables the incidence matrix M of deterministic assignments gives the maximum noncontextual mass by maximizing Σλ subject to Mλ≤e, λ≥0. A matched dual bound y≥0, Mᵀy≥1 certifies the optimum; the contextual fraction is one minus that mass.",
       "verification": "written derivation and exact discrepancy regression and LP packing"
@@ -351,7 +351,7 @@
         "DER-200"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/finite_bell_extension.rs"
+        "code/rust/src/quantum_physics/src/finite_bell_extension.rs"
       ],
       "derivation": "Make one column of M per complete deterministic assignment, one row per observed setting and outcome, and enter 1 when they agree. A distribution on assignments gives Mλ=e; summing a normalized context forces Σλ=1. Conversely stochastic local responses can be pre-sampled for all settings conditionally on the hidden variable to produce such λ. Infeasibility of Mλ=e, λ≥0 gives y with Mᵀy≥0 and y·e<0, which a checker can replay by dot products alone.",
       "verification": "written derivation"
@@ -363,7 +363,7 @@
         "TFQ-0579"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/pairing_audit.rs"
+        "code/rust/src/quantum_physics/src/pairing_audit.rs"
       ],
       "derivation": "The three Kraus squares sum to (1+4+4)I/9, so N preserves trace and positivity. Linearity gives frame additivity for each effect sum, and conjugating by H interchanges the equally weighted X,Z terms. On input and effect |0⟩⟨0|, the pairing is (1+4)/9=5/9 while the unmodified pairing is 1. This gives an explicit separating observation alongside the common checks.",
       "verification": "written derivation"
@@ -375,7 +375,7 @@
         "TFQ-0625"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/ancilla_capacity.rs"
+        "code/rust/src/quantum_physics/src/ancilla_capacity.rs"
       ],
       "derivation": "Let b be the largest simple ancilla dimension. The system support of the first k joint eigenvectors has dimension at most kb in a simple system sector by Schmidt decomposition. Projecting onto it captures their total mass, bounded by the first kb marginal eigenvalues by Ky Fan. Thus grouping decreasing marginal eigenvalues into blocks of b majorizes the joint spectrum. Purify each block in the same b-dimensional ancilla on disjoint system supports. The orthogonal subnormalized vectors attain those block masses and purity Σ(block mass)². For a pure joint the marginal has rank at most b in one sector. Measuring its support gives trace distance at least 1 minus the best top-b mass; normalizing that truncation attains the bound. Apply grouping within each central sector before sorting.",
       "verification": "written derivation"
@@ -387,7 +387,7 @@
         "DER-259"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_channel.rs"
+        "code/rust/src/quantum_physics/src/exact_channel.rs"
       ],
       "derivation": "Vectorizing each K gives J=Σw vec(K)vec(K)*, hence PSD. Its output partial trace is the transpose of Σw K*K and must equal I exactly, including for rectangular maps. Conversely rational Hermitian elimination writes J as a sum of rank(J) positive weighted outer products. Reshape these vectors into Kraus matrices. Equality on all input matrix units determines the channel. Zero padding and orthogonal mixing of unweighted columns preserve J. In the literal square-root construction each active nonzero rational K needs √w in ℚ(i), equivalent to w a rational square; discard zero columns. Trace and isometric inclusion give J=I₂ and a rank-one Choi matrix respectively.",
       "verification": "written derivation"
@@ -399,7 +399,7 @@
         "DER-262"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_channel.rs"
+        "code/rust/src/quantum_physics/src/exact_channel.rs"
       ],
       "derivation": "Multiplication gives H*H=3I. The Choi range is the line spanned by vec(H), so any single unweighted Kraus matrix would equal cH and require 3|c|²=1. In a rational sum of two squares the 3-adic valuation is even since divisibility of a²+b² by 3 implies divisibility of both a,b by 3. This excludes 1/3. The coefficients (1+i)/3 and 1/3 instead have squared norms 2/9 and 1/9, implementing the channel jointly.",
       "verification": "written derivation"
@@ -411,7 +411,7 @@
         "DER-263"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/density_matrix.rs"
+        "code/rust/src/quantum_physics/src/density_matrix.rs"
       ],
       "derivation": "Index the joint matrix by (i,a),(j,b). Summing entries on a=b or i=j implements the two partial traces. Exchanging a and b alone defines partial transpose over ℚ(i), which preserves trace and Hermiticity and can lose positivity. Tensor, channel and purity formulas follow by the exact outer-product argument in OWE-3130. In particular the two states with populations (1/2,1/2) have purities 1 and 1/2.",
       "verification": "written derivation"
@@ -423,8 +423,8 @@
         "DER-260"
       ],
       "sources": [
-        "code/rust/tfqm/tests/ready_intake.rs",
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs"
+        "code/rust/tests/ready_intake.rs",
+        "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
       ],
       "derivation": "Use binary symplectic Pauli labels modulo phase. Commuting with every generator is membership in S⊥, and logical triviality is membership in their binary span S. Enumerate strings by increasing support size, testing those two conditions; k=n−rank(S) tolerates redundant generators. The five generator lists in ready_intake give (n,k,d)=(9,1,3),(4,2,2),(7,1,3),(5,1,3),(3,1,1). For correction the differences E*F of candidate errors must also be tested: X and Y on one site have product proportional to Z, omitted by the restricted {X,Y} alphabet of the bit-flip code.",
       "verification": "written derivation and existing stabilizer integration"
@@ -436,7 +436,7 @@
         "DER-260"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs"
+        "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
       ],
       "derivation": "The four cyclic five-qubit stabilizers span 16 binary labels, 15 of weight four. Their 64-element symplectic orthogonal has B_w equal to the coefficient of tʷ in ((1+3t)⁵+15(1+3t)(1−t)⁴)/16 by the character sum for membership in S⊥. Expansion yields (1,0,0,30,15,18). Here 1+3·5=16=2⁵⁻¹ and 5−1=2(3−1), saturating Hamming and Singleton. With the zero stabilizer the transform is (1+3t)⁶⁴, hence the full counts.",
       "verification": "written derivation"
@@ -449,7 +449,7 @@
       ],
       "sources": [
         "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py",
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/quantum_import_finite_maps.rs"
+        "code/rust/src/quantum_physics/src/quantum_import_finite_maps.rs"
       ],
       "derivation": "Construct A from basis membership and B from the independent symmetric coordinates of each normalized projector. Frame laws solve Af=1. Trace-one forms map into that affine space with dimension rank(B)−1. Rational elimination gives dimensions 7,9,9 on the Cabello prefixes and 9 on Peres, equal to the corresponding projection dimensions. Binary elimination on the full tables has ranks 8 and 14 and produces an inconsistent augmented row. For the displayed ρ₂, trace=1, its first 2×2 minor is −1/16 and its form on (2,1,0,0) is −1/2. The frame-function replay evaluates every ray on both lists.",
       "verification": "written derivation and finite frame tables"
@@ -461,7 +461,7 @@
         "DER-62"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/tomography.rs"
+        "code/rust/src/quantum_physics/src/tomography.rs"
       ],
       "derivation": "At each declared complete MUB family the projector Gram matrix has the within-basis δ and cross-basis 1/d entries. The spanning argument of OWE-3129 works over the specified cyclotomic field at its chosen complex embedding and gives the exact inverse ΣpΠ−I for d=2,3,4. For supplied tables test per-basis normalization and Hermiticity, then PSD at the designated real place; inversion alone only returns a trace-one operator.",
       "verification": "written derivation"
@@ -474,7 +474,7 @@
       ],
       "sources": [
         "dag/derivations/integration/tfqm_pfprust_2026-11-11/units/pfp_quantum-1.map.json",
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/bell_state.rs"
+        "code/rust/src/quantum_physics/src/bell_state.rs"
       ],
       "derivation": "Partial transpose of the maximally entangled projector is swap/d. The isotropic mixture has antisymmetric eigenvalue (1−dF)/(d(d−1)); the symmetric eigenvalue is nonnegative. This gives equality at F=1/d and strict negativity at the rational increment. In the two-qubit p parametrization the minimum eigenvalue is (1−3p)/4. The Bell-diagonal spin-flip formula gives concurrence max(0,2λmax−1)=max(0,(3p−1)/2), yielding 0,0,1/4,1 at the stated points.",
       "verification": "written derivation"
@@ -486,7 +486,7 @@
         "DER-85"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/power_rule_outcomes.rs"
+        "code/rust/src/quantum_physics/src/power_rule_outcomes.rs"
       ],
       "derivation": "Use ψ=(1,1,0) and rotate the last two basis axes by the rational 3–4–5 rotation. At the shared first ray the denominators become 2 and 1+(3/5)ᵖ+(4/5)ᵖ. For positive p the latter decreases strictly through 2 at p=2. Parseval gives basis independence there. In dimension two the perpendicular ray is unique. For ψ=e₁ the diagonal is forced to (1,0). On r=(3,4)/5 the first-power value 3/7 forces Re ρ₁₂=1/14. On s=(4,3)/5 the quadratic prediction is 124/175 against 4/7, independent of the invisible imaginary entry. The real representative has determinant −1/196.",
       "verification": "written derivation"
@@ -586,7 +586,7 @@
       ],
       "sources": [
         "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/weyl_ccr_residual.py",
-        "code/rust/src/engine_lie_theory/src/heisenberg.rs"
+        "code/rust/src/lie_theory/src/heisenberg.rs"
       ],
       "derivation": "The product rule gives D(xf)−xDf=f before reduction and differentiation preserves the ideal (xᵖ). Therefore [D,X] acts identically on the p-dimensional quotient. This is compatible with cyclicity of the trace because p=0 in the field. Taking c=1 in this representation exhibits the necessity of a nonzero dimension scalar in the obstruction.",
       "verification": "written derivation"
@@ -678,7 +678,7 @@
         "DER-116"
       ],
       "sources": [
-        "code/rust/tfqm/tests/ready_intake.rs",
+        "code/rust/tests/ready_intake.rs",
         "code/rust/src/tfqm_import/qm/campaigns/context_thresholds.rs"
       ],
       "derivation": "Make a Boolean variable per ray. Orthogonal pairs forbid simultaneous ones; every orthogonal triad additionally requires at least one. Branch on unset variables, propagating each forbidden pair and each singleton remaining in a triad. A contradiction at every leaf proves infeasibility by exhaustive binary case splitting. The exact Peres and conductor-12 tests exercise the specified finite searches. The conductor result concerns only the generated bounded configurations.",
@@ -782,7 +782,7 @@
         "DER-255"
       ],
       "sources": [
-        "code/rust/src/engine_functional/src/gamma_reconciliation.rs"
+        "code/rust/src/functional/src/gamma_reconciliation.rs"
       ],
       "derivation": "The raw norm is the support function of DᵀK_w. Applying the cochain LP dual to minimize over u imposes Aᵀy=0, giving the support function of DᵀB_w. Compact rational polytopes agree exactly when all their support values agree. Inclusion one way is automatic; the other is tested on projections of the box vertices. A separating functional x for a missing vertex gives a strict gap and an optimal repair u exists by finite LP. Raw zero means Dx=0 and quotient zero means Dx∈im A, so equivalence is im D∩im A={0}. Descent along d₀ requires Dd₀=0 before quotienting and columns of Dd₀ in im A afterwards, equivalently Dd₀=AG.",
       "verification": "written derivation"
@@ -1275,7 +1275,7 @@
         "DER-113"
       ],
       "sources": [
-        "code/rust/src/engine_lie_theory/src/heisenberg.rs"
+        "code/rust/src/lie_theory/src/heisenberg.rs"
       ],
       "reason": "For k<p−1, (DX−XD)xᵏ=((k+1)−k)xᵏ. At k=p−1 the first term vanishes and −(p−1)=1 in the field. Differentiation is well defined since D(xᵖ)=0. Thus the commutator is I and its trace is p·1=0. In general the trace obstruction is n c≠0 in the coefficient field for a proposed scalar commutator on n coordinates. In particular the proposed alternative that c alone be nonzero modulo p fails in this very example with c=1. OWE-3114 and OWE-3158 give the valid versions."
     },
@@ -1286,8 +1286,8 @@
         "DER-197"
       ],
       "sources": [
-        "code/rust/src/engine_lie_theory/src/su2.rs",
-        "code/rust/src/engine_lie_theory/src/su2_matrix.rs"
+        "code/rust/src/lie_theory/src/su2.rs",
+        "code/rust/src/lie_theory/src/su2_matrix.rs"
       ],
       "reason": "At q=2, N(q)=4 and U=2I. The specified Pauli trace gives 4δⱼₖ whereas scalar quaternion conjugation induces the identity rotation. The trace formula requires division by N(q)."
     },
@@ -1298,7 +1298,7 @@
         "TFQ-1026"
       ],
       "sources": [
-        "code/rust/src/engine_lie_theory/src/finite_order.rs"
+        "code/rust/src/lie_theory/src/finite_order.rs"
       ],
       "reason": "The identity plane rotation has finite order and trace 2, outside the proposed five values. Those values describe possible rational cosines. In SO(2,ℚ) both cosine and sine must be rational, also excluding primitive third and sixth roots."
     },
@@ -1321,7 +1321,7 @@
         "DER-251"
       ],
       "sources": [
-        "code/rust/src/engine_category_theory/src/finite_history_context.rs"
+        "code/rust/src/category_theory/src/finite_history_context.rs"
       ],
       "reason": "Descent to Q requires agreement for all words with the same q, including words ending in different transducer states. For example let memory track length parity over a unary alphabet and let a sequential transducer emit one letter per completed pair and track the length modulo four. Lengths 0 and 2 have the same q and opposite output parity; the terminal transducer state already determines that parity. Testing agreement only within each joint (q,t) misses this collision. The construction class and the treatment of terminal outputs need to be specified for the stated criterion."
     },
@@ -1356,7 +1356,7 @@
         "TFQ-0605"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/trace_norm_certificate.rs"
+        "code/rust/src/quantum_physics/src/trace_norm_certificate.rs"
       ],
       "reason": "On the trace-zero trace-norm unit ball, X=diag(−1/2,1/2) maximizes Tr(diag(0,1)X) at 1/2. In general the dual value is half the spectral diameter by subtracting the midpoint scalar. The full diameter is the dual of half the trace norm. The target mixes the two conventions without specifying the change of unit."
     },
@@ -1456,50 +1456,50 @@
     "code/rust/src/tfqm_import/engine/engine_measurement/src/finite_chain_clock.rs": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271",
     "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs": "c13f4150f2337b1d2b62dd38a271bcfa1b8021df6cd04c556759533b3d6f0fb7",
     "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs": "9717b9272ca002c9fb5f56676eafc08356cc0816a22c8dbce73c827aa747a9ec",
-    "code/rust/tfqm/tests/ready_followup.rs": "7cfe8f9fccc53755517844c98e7d55146796ab22c4c8c5d4484ffcba0d6c37a2",
+    "code/rust/tests/ready_followup.rs": "0a9f7ef65b97cd16182196a64371e6c9cd42ece1f6b889b92075979b4db8142c",
     "code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs": "eabe7438dcbeb45cfbb4e9e9de7d463a320fbf1cf98364c1d654eae78054b3ef",
-    "code/rust/src/engine_lie_theory/src/heisenberg.rs": "81718c55c7efee1040f5badd8313b22e2c5b88340f742efc54e3cc85101dfa8b",
-    "code/rust/src/engine_lie_theory/src/pauli_symplectic.rs": "e36ceb8b37bc0d9ff65b62655820360fb0d6037f36b3f5b74a1b95f89286d65f",
-    "code/rust/src/engine_lie_theory/tests/clifford_regression.rs": "2341cdb7fdc8951e3ad2427ee7f6192ffb98e8a77225f16b8822b717957038f0",
-    "code/rust/src/engine_lie_theory/src/su2.rs": "6d1ebc0e9d30210ee5d6f0ef6b823ed99d489c56cce9269feb0936b705beae48",
-    "code/rust/src/engine_lie_theory/src/su2_matrix.rs": "56e4a9a414034719f04ba514d421b02c27f07a87a5bafdd298509135d76c4fec",
-    "code/rust/src/engine_lie_theory/src/finite_order.rs": "7693796701d11e4fd0922629af25e6711fb4361a39c48aa62f0b48fa19e95d8f",
+    "code/rust/src/lie_theory/src/heisenberg.rs": "81718c55c7efee1040f5badd8313b22e2c5b88340f742efc54e3cc85101dfa8b",
+    "code/rust/src/lie_theory/src/pauli_symplectic.rs": "e36ceb8b37bc0d9ff65b62655820360fb0d6037f36b3f5b74a1b95f89286d65f",
+    "code/rust/src/lie_theory/tests/clifford_regression.rs": "2341cdb7fdc8951e3ad2427ee7f6192ffb98e8a77225f16b8822b717957038f0",
+    "code/rust/src/lie_theory/src/su2.rs": "6d1ebc0e9d30210ee5d6f0ef6b823ed99d489c56cce9269feb0936b705beae48",
+    "code/rust/src/lie_theory/src/su2_matrix.rs": "56e4a9a414034719f04ba514d421b02c27f07a87a5bafdd298509135d76c4fec",
+    "code/rust/src/lie_theory/src/finite_order.rs": "7693796701d11e4fd0922629af25e6711fb4361a39c48aa62f0b48fa19e95d8f",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/majorana/test_mermin_peres_observer.py": "8e3c1c3ca383e1d2c9fd84cca8cb43c5a9a6af9e5e151477d12065bf535723bf",
     "code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs": "09b2264e593440f4a3afc9216f9dce239c4a51b76a00d7bf2b76df090498b6ba",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/majorana/test_phase_fiber_cocycle.py": "f06841d8426e23e35b60558cfe884488de3100fdc61807f9c85f395d377a88a3",
     "dag/derivations/tfqm/derivations/independent/fsp-bf-2group-sign-claim.md": "a9965286126ad0ebb367fd9fa5cfad0ffdeca345c810c1ed38f4341b98caf880",
-    "code/rust/src/engine_category_theory/src/finite_history_context.rs": "193ca9dd69cde535f256daac5d9dc6be93d36ebec495341aadf4faad882f37de",
+    "code/rust/src/category_theory/src/finite_history_context.rs": "193ca9dd69cde535f256daac5d9dc6be93d36ebec495341aadf4faad882f37de",
     "lean4/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
     "code/rust/src/tfqm_import/wdp/genesis_guarded_history.rs": "f99defea9e5fdde43c90e79c6b8105ed533cf145ee482812145ccd135a2617e4",
     "code/rust/src/tfqm_import/engine/engine_general_relativity/src/simplicial_dynamics.rs": "5b7438a6da37fad737298e8bf695962a8e97793ecd05ddfb6f131790b10ffb49",
     "dag/derivations/tfqm/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md": "7ee52ea77869297f0e50a78bc584c9246e1f7c71d3c348d47c74b6144701b845",
-    "code/rust/tfqm/tests/fqcd_strong_coupling_area_law_test.rs": "462a47aacb971dfadc22bd88ea7f3ef2742dde78079d3ecca7338839db197f06",
+    "code/rust/tests/fqcd_strong_coupling_area_law_test.rs": "462a47aacb971dfadc22bd88ea7f3ef2742dde78079d3ecca7338839db197f06",
     "dag/derivations/tfqm/derivations/24_dressing_field/sources/dressing_field_proofs.md": "38b2bbca62950f2ccb2704e4aba736fd0b1f7aeb37764db445277f581f997bd2",
     "dag/derivations/tfqm/derivations/24_dressing_field/hierarchical_nonabelian_dfm_finite_map.md": "91082c6bbe1df302b72be629945e0bde9a93bda33d84f0ad308f4f2c6889c445",
     "dag/derivations/02_genesis/tfq_0459_canonical_key_classification.md": "595b24483c0e0880c5e04ff2c5520c9fc1ed8c2a39dad0bdccebc5c16b4a4c5f",
     "dag/derivations/02_genesis/genesis_proofs.md": "8f0b1ed8cc65cfbbb712f261410494c5d6a116ce30503444f392c1d178429913",
-    "code/rust/src/engine_number_theory/src/character_sums.rs": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48",
+    "code/rust/src/number_theory/src/character_sums.rs": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/lean4/NativeHistoryGuard.lean": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/lean4/Mub4GaloisFieldContextuality.lean": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
     "dag/derivations/tfqm/derivations/25_mub/tfq_0404_mub_tomography_inversion.md": "0f01e1dc80ca68163d02e1598871e97bd4176350ec8c65fd693d3a14b4d929e6",
     "dag/derivations/tfqm/derivations/21_implementation_core/tfq_0159_mub_tomography_and_composition.md": "8776317382b54fcdc4c6aac46d9a932cd52014f1ddccd1e7337d022236b91c13",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/density_matrix.rs": "6642491c5e929a777c4a1fc583f1d4d0c882ba0c59fbf539dac6896e72af17e3",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_hermitian.rs": "05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/difference_transport_channel.rs": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
-    "code/rust/tfqm/tests/queue_contextuality.rs": "7162b971c720b7c4017874e368621c459b63a353c3f73f0e81ca2b4efa2cfbc2",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/contextuality_obstruction.rs": "9b3c4cea678b137b77c9e0c0d97ef1489a008fcd63feef492c253c1ed1022284",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/finite_bell_extension.rs": "b926a1dba056b63f7bb60a515c6717d2978e6ad967518f7d0a6fab085d546520",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/pairing_audit.rs": "c64b71f3ba7d35993f362c2b7e4f4949f72cd172346b7f22fc7906faec36ac37",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/ancilla_capacity.rs": "b3335e9ae2c575380e9dd001a3932a701ab4fdb03fcc36a973594a78d0e08d14",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_channel.rs": "1de319b16ff9e167ee2ec35ae1b8fef65f663ba4a6cdf074906dd9f14dbdef3a",
-    "code/rust/tfqm/tests/ready_intake.rs": "f5999e93eef3104c609df22254c8717914e1e2d97d6e3132c0f964527b6f017b",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
+    "code/rust/src/quantum_physics/src/density_matrix.rs": "6642491c5e929a777c4a1fc583f1d4d0c882ba0c59fbf539dac6896e72af17e3",
+    "code/rust/src/quantum_physics/src/exact_hermitian.rs": "05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680",
+    "code/rust/src/quantum_physics/src/difference_transport_channel.rs": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
+    "code/rust/tests/queue_contextuality.rs": "7162b971c720b7c4017874e368621c459b63a353c3f73f0e81ca2b4efa2cfbc2",
+    "code/rust/src/quantum_physics/src/contextuality_obstruction.rs": "9b3c4cea678b137b77c9e0c0d97ef1489a008fcd63feef492c253c1ed1022284",
+    "code/rust/src/quantum_physics/src/finite_bell_extension.rs": "b926a1dba056b63f7bb60a515c6717d2978e6ad967518f7d0a6fab085d546520",
+    "code/rust/src/quantum_physics/src/pairing_audit.rs": "c64b71f3ba7d35993f362c2b7e4f4949f72cd172346b7f22fc7906faec36ac37",
+    "code/rust/src/quantum_physics/src/ancilla_capacity.rs": "b3335e9ae2c575380e9dd001a3932a701ab4fdb03fcc36a973594a78d0e08d14",
+    "code/rust/src/quantum_physics/src/exact_channel.rs": "1de319b16ff9e167ee2ec35ae1b8fef65f663ba4a6cdf074906dd9f14dbdef3a",
+    "code/rust/tests/ready_intake.rs": "bbe9bcabb56f37849ec89a492ec9e63f43aa024d32120dbddd471b06a1c088d8",
+    "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py": "e712eb91bda39f76419bbe59b0966053da965df828c974bda3885a68a9bbfa39",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/quantum_import_finite_maps.rs": "4082cd71ef0e4e28efbbab8aa51b67a675a3d633be277f6979ea2b4c105a0dd0",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/tomography.rs": "bd02394a08b963d222a801717f9483c5c8ef38c38e4e658a65cd92085b641e72",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/trace_norm_certificate.rs": "8c91bc77ebbde7bdf0dc558e08f6c22fc06f03fe0aa9e61b5e0aad3d641e0e84",
+    "code/rust/src/quantum_physics/src/quantum_import_finite_maps.rs": "4082cd71ef0e4e28efbbab8aa51b67a675a3d633be277f6979ea2b4c105a0dd0",
+    "code/rust/src/quantum_physics/src/tomography.rs": "bd02394a08b963d222a801717f9483c5c8ef38c38e4e658a65cd92085b641e72",
+    "code/rust/src/quantum_physics/src/trace_norm_certificate.rs": "8c91bc77ebbde7bdf0dc558e08f6c22fc06f03fe0aa9e61b5e0aad3d641e0e84",
     "dag/derivations/integration/tfqm_pfprust_2026-11-11/units/pfp_quantum-1.map.json": "41f87cc6922bf2f49dbb98d625417f7445fdb757c108eb52d095c9873b7c57a6",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/power_rule_outcomes.rs": "f84796948d75030568e634f1c8680c16447c4755c992ad02f1fe710fc066c784",
+    "code/rust/src/quantum_physics/src/power_rule_outcomes.rs": "f84796948d75030568e634f1c8680c16447c4755c992ad02f1fe710fc066c784",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/born_effect_valuation.py": "b4ef3afa02e1dbc7423ecb445ee2718d01e143bf31232d031e5792dd8edf4b35",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/inner_product_uniqueness.py": "deae64d0a7e48045791aff0a505223e3dc22653606f49c87c4e9d5fa7591536d",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/bell_separator_extension.py": "c9fb01de9c4cc0ce5cff62f539ef6727b5ad7c603dc37d697721ca990c1ffb3d",
@@ -1511,7 +1511,7 @@
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/weyl_ccr_residual.py": "99203827b07d830bb6e85831c4b53743697df3750aba6c7f03a9cf5a3d6bbde4",
     "code/rust/src/tfqm_import/qm/born_effect_valuation.rs": "e6f6219dd100f45e078de5084ae3215e655ea8127c31d59270e290d985237d7d",
     "code/rust/src/tfqm_import/qm/born_hermitian_valuation.rs": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f",
-    "dag/derivations/integration/ready_intake_100/replay.py": "b6439d907be0ce2e0dd7b5e62749f80494206edf05babd058b992eb494b19667",
+    "dag/derivations/integration/ready_intake_100/replay.py": "9713ec787ce70fd74e319ce3c7ab6971b2bc4d33175bf8f7d8ddbea7187b139f",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md": "2205ed430915b0f634c8931a33cbb51e945183f205db37690a6922e06aa2facc",
     "lean4/BornGaussianTomographyReduction.lean": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/sources/frame_function_finite_map.md": "aba29805fade27a9c23450b7d2eb0954c3dc807f617e95ee1b3003f19bba3d4e",
@@ -1529,7 +1529,7 @@
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/lean4/BornRationalRayObstruction.lean": "db82ac8f931e9f0d1c6870a141f3dac4e55f17d4feb437d0109df3ef51649ff0",
     "dag/derivations/tfqm/derivations/independent/fq-gleason-qi3-frame-functions.md": "56abd089475a6186dda579ec371f3626785fe54d102d7e87cf7e35d4cfe1e50b",
     "lean4/BornGaussianRationalNoColouring.lean": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
-    "code/rust/src/engine_functional/src/gamma_reconciliation.rs": "e52729d0bc68890d020567e7a39f3dcceacb1e890372c43caaab9ec28a10407a",
+    "code/rust/src/functional/src/gamma_reconciliation.rs": "e52729d0bc68890d020567e7a39f3dcceacb1e890372c43caaab9ec28a10407a",
     "lean4/Reasoning/QueueTerms.lean": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825",
     "dag/derivations/integration/ready_intake_100/QueueTerms.json": "1ef827c572ef86933dc381d01492464fb052adfa20fa94a2912b7190ec7b0f50",
     "dag/derivations/integration/legacy_2026-11-10/units/CW-05.map.json": "106a981b61105ec78a2ff448d484493aed00681134c2c28e6c1406f67d6562d5",
@@ -1552,7 +1552,7 @@
     "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md": "1f9a0c2621eb8dbe279d6a21ba4e6cc92e4df3868b0b1d424279dc56f849cc6b",
     "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md": "481501b8585b59b95303edc8d9263d12b5fc1c8632310456a17c3a2415bfa148",
     "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md": "990b7a822be8d7503590434e2a5560d8a1da5eeb5d6119e1e548505327257396",
-    "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/bell_state.rs": "7be93c139931671b0545c2890226812ed9f6faa5a3043bed8c0fb3558fa8a35f",
+    "code/rust/src/quantum_physics/src/bell_state.rs": "7be93c139931671b0545c2890226812ed9f6faa5a3043bed8c0fb3558fa8a35f",
     "dag/derivations/16_finite_qm_structure/sources/qm_060_superposition_as_the_quotient_fiber.md": "9cb46b7afa25cd442094e7dd2f31ef1e2efbe740ece9c5b814e38eeaef3ec018",
     "dag/derivations/integration/ready_intake_25/qi3_lean_replay.json": "1405ac5deb39a9733df9e2a2b2950a985f6e9b2943b47ac670c46ff689c07bff"
   }

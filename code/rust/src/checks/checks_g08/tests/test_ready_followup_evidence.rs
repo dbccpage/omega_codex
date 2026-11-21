@@ -4,7 +4,7 @@ use serde_json::Value;
 use std::collections::BTreeSet;
 use std::fs;
 
-const LEDGER: &str = "dag/derivations/integration/ready_intake_25/verified_results.json";
+const LEDGER: &str = "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json";
 
 fn read(path: &str) -> Vec<u8> {
     fs::read(repo_root().join(path)).unwrap_or_else(|e| panic!("{path}: {e}"))
@@ -146,7 +146,7 @@ fn followup_rows_bind_queue_order_owners_and_test_sources() {
         s(&ledger["tfqm_test_sha256"])
     );
     assert_eq!(
-        sha256_hex(&read("code/rust/tfqm/Cargo.lock")),
+        sha256_hex(&read("code/rust/Cargo.lock")),
         s(&ledger["tfqm_lock_sha256"])
     );
     for ((i, id), r) in (3069..=3094).filter(|i| *i != 3076).enumerate().zip(rows) {

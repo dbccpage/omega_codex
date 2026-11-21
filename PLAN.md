@@ -3237,16 +3237,16 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 - Expected Lean module: `lean4/CognitiveWarfare/CodeArena.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.CodeArena`.
 - Expected Rust check: `code/rust/tests/cw_code_arena.rs`.
-- Done test: `cargo test --offline --manifest-path code/code_manipulation/Cargo.toml && lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_code_arena`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+- Done test: `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p code_manipulation && lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_code_arena`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
 
-- code/code_manipulation/Cargo.toml
-- code/code_manipulation/src/bin/code_manipulation_arena.rs
-- code/code_manipulation/src/council_mirror.rs
-- code/code_manipulation/src/fast_honeypot.rs
-- code/code_manipulation/src/lib.rs
-- code/code_manipulation/src/matrix.rs
-- code/code_manipulation/src/test_suite.rs
-- code/code_manipulation/tests/arena_integration.rs
+- code/rust/src/code_manipulation/Cargo.toml
+- code/rust/src/code_manipulation/src/bin/code_manipulation_arena.rs
+- code/rust/src/code_manipulation/src/council_mirror.rs
+- code/rust/src/code_manipulation/src/fast_honeypot.rs
+- code/rust/src/code_manipulation/src/lib.rs
+- code/rust/src/code_manipulation/src/matrix.rs
+- code/rust/src/code_manipulation/src/test_suite.rs
+- code/rust/src/code_manipulation/tests/arena_integration.rs
 
 ### M10 perception divergence cascades
 
@@ -3255,15 +3255,15 @@ Deleted at owner request 2026-11-17 in cognitive_warfare PR #153, merged c5e2750
 - Expected Lean module: `lean4/CognitiveWarfare/PerceptionDivergence.lean`.
 - Expected library name: `CognitiveWarfare`, root `CognitiveWarfare.PerceptionDivergence`.
 - Expected Rust check: `code/rust/tests/cw_divergence.rs`.
-- Done test: `cargo test --offline --manifest-path code/divergence/Cargo.toml && lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_divergence`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
+- Done test: `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p perception-divergence && lake build CognitiveWarfare && cargo test --offline --manifest-path code/rust/Cargo.toml --test cw_divergence`. The test must fail if a new theorem uses an axiom other than propext or Quot.sound, and it must fail if a new node id lies outside the allowed ranges.
 
-- code/divergence/Cargo.toml
-- code/divergence/src/bhw.rs
-- code/divergence/src/bin/divergence.rs
-- code/divergence/src/challenger.rs
-- code/divergence/src/kuran.rs
-- code/divergence/src/lib.rs
-- code/divergence/tests/challenger.rs
+- code/rust/src/divergence/Cargo.toml
+- code/rust/src/divergence/src/bhw.rs
+- code/rust/src/divergence/src/bin/divergence.rs
+- code/rust/src/divergence/src/challenger.rs
+- code/rust/src/divergence/src/kuran.rs
+- code/rust/src/divergence/src/lib.rs
+- code/rust/src/divergence/tests/challenger.rs
 
 ### M11 deficiency LP and bounded loss
 

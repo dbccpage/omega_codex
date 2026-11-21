@@ -14,10 +14,10 @@ path = "majorana_parity_algebra.rs"
 
 [dev-dependencies]
 engine_majorana = { path = "../../src/tfqm_import/engine/engine_majorana" }
-engine_fusion_categories = { path = "../../src/engine_fusion_categories" }
-engine_homology = { path = "../../src/engine_homology" }
-engine_lie_theory = { path = "../../src/engine_lie_theory" }
-engine_number_theory = { path = "../../src/engine_number_theory" }
+engine_fusion_categories = { path = "../../src/fusion_categories" }
+engine_homology = { path = "../../src/homology" }
+engine_lie_theory = { path = "../../src/lie_theory" }
+engine_number_theory = { path = "../../src/number_theory" }
 linear_algebra = { path = "../../src/linear_algebra" }
 
 [workspace]

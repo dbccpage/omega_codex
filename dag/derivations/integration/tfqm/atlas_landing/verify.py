@@ -14,10 +14,13 @@ ROOT = HERE.parents[4]
 ATLAS = ROOT / "atlas"
 DAG = ROOT / "dag/derivations/tfqm"
 PIN = "be848a5c3858ec1babe9201464bfc3cb66a2413a"
+# Git blob of atlas/tfqm/source_map.rust-workspace.json from the reviewed migration.
+REVIEWED_MAP_BLOB = "64a37a2f97c8045b04cb56b0f9517d4249482ca9"
 SOURCE = "dbccpage/theory_of_finite_quantum_mechanics"
 TREE_IDS = {"atlas": "b2202c5d16c48752ef61abed2a719f0251581c08",
             "dag": "ef0d1ebdc89e7e82b899b518edfa77a00e067cfe"}
 DOCS = ("README.md", "atlas.md", "atlas_claim_ledger.md", "atlas_change_log.md")
+BORN_COMPANION = "archive/finite_carriers_to_born/references.md"
 EDITIONS = json.loads((HERE / "archive_editions.json").read_bytes())
 START = '<!-- TFQM integrated edition begins -->\n<a id="tfqm-edition"></a>\n'
 END = '<!-- TFQM integrated edition ends -->'
@@ -106,6 +109,10 @@ def destination(name, original, adapted):
             return ("" if dest == name else dest) + "#" + anchor
         if path.startswith("dag/"):
             candidate = DAG / path[4:]
+        elif path == "atlas/" + BORN_COMPANION:
+            # The Omega companion links to local records. EDITIONS locates the original bytes.
+            candidate = ROOT / path
+            require(candidate.is_file(), f"missing Born-readout companion: {path}")
         else:
             candidate = ROOT / EDITIONS.get(path, path)
         if (path.startswith(("atlas/archive/", "dag/")) or path in ("atlas/archive", "atlas/PROVENANCE.json")) and candidate.exists():
@@ -159,8 +166,32 @@ def verify_graph():
     return {k: len(original[k]) for k in ("nodes", "routes", "records")}
 
 
+def verify_born_claim_links(navigator):
+    _, heading, rest = navigator.partition("## Finite carriers to Born readout,")
+    section = rest.partition("\n## ")[0]
+    hrefs = re.findall(r"\[companion page\]\(([^)]+)\)", section)
+    require(heading and hrefs == [BORN_COMPANION], "Born-readout navigator must link to the Omega companion")
+
+    companion = ATLAS / BORN_COMPANION
+    original = ROOT / EDITIONS["atlas/" + BORN_COMPANION]
+    records = ROOT / "dag/derivations/integration/tfqm/readout_and_dynamics_records.md"
+    headings = set(re.findall(r"^### (\S+)$", records.read_text(encoding="utf-8"), re.MULTILINE))
+    row_link = re.compile(r"^\| [^|\n]+ \| \[`([^`]+)`\]\(([^)#]+)#([^)]*)\)", re.MULTILINE)
+    expected = [claim for claim, _, _ in row_link.findall(original.read_text(encoding="utf-8"))]
+    rows = row_link.findall(companion.read_text(encoding="utf-8"))
+    require(len(expected) == len(set(expected)) == 105, "expected 105 distinct Born-readout source claims")
+    require(sorted(claim for claim, _, _ in rows) == sorted(expected),
+            "Born-readout companion claim inventory differs from its source")
+    for claim, target, fragment in rows:
+        require((companion.parent / target).resolve() == records, f"wrong record file for {claim}: {target}")
+        require(claim in headings, f"missing Born-readout record heading: {claim}")
+        require(fragment == claim.lower(), f"wrong Born-readout fragment for {claim}: #{fragment}")
+
+
 def verify_atlas():
-    source_map = json.loads((ATLAS / "tfqm/source_map.json").read_bytes())
+    map_bytes = (ATLAS / "tfqm/source_map.rust-workspace.json").read_bytes()
+    require(blob(map_bytes) == REVIEWED_MAP_BLOB, "reviewed Atlas source map differs from its pinned blob")
+    source_map = json.loads(map_bytes)
     require(source_map["source_repository"] == SOURCE and source_map["source_revision"] == PIN,
             "wrong source revision in reviewed Atlas map")
     digests = {doc["destination"]: doc["destination_sha256"] for doc in source_map["documents"]}
@@ -175,6 +206,8 @@ def verify_atlas():
         require(text.count(START) == text.count(END) == 1, f"missing or duplicate edition: {name}")
         actual = text.split(START, 1)[1].split(END, 1)[0]
         require(actual == integrated_text(name, digests["atlas/tfqm/" + name]), f"line or link drift in {name}")
+        if name == "README.md":
+            verify_born_claim_links(actual)
         ids = ID.findall(actual)
         require(len(ids) == len(set(ids)) and "tfqm-edition" not in ids, f"duplicate TFQM anchor: {name}")
         anchors[name] = set(ids) | {"tfqm-edition"}

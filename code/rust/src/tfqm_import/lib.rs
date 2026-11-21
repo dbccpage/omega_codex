@@ -1,6 +1,6 @@
 
-pub mod linear_algebra;
-pub mod homology;
+pub use tfqm_linear_algebra::linear_algebra;
+pub use engine_homology::tfqm as homology;
 pub mod qm;
 pub mod dag_witnesses;
 pub mod fqcd;
@@ -31,4 +31,20 @@ pub use qm::group_param as group_parameter;
 pub fn crate_root_inventory_holds() -> Result<(), &'static str> {
     tfqm_fsp::fsp_crate_invariants_hold()?;
     crate::qm::domain::domain_invariants_hold()
+}
+
+#[cfg(test)]
+mod integration_tests {
+    use super::{homology, linear_algebra};
+
+    #[test]
+    fn engine_homology_accepts_tfqm_matrices_and_preserves_carrier_serialization() {
+        let zero = linear_algebra::ExactMatrix::from_rows(vec![vec![linear_algebra::q(0)]]).unwrap();
+        let carrier: homology::Carrier = engine_homology::tfqm::Carrier::new(
+            1, 1, 1, zero.clone(), zero, vec![linear_algebra::q(1)],
+        ).unwrap();
+        let wire = serde_json::to_vec(&carrier).unwrap();
+        let decoded: engine_homology::tfqm::Carrier = serde_json::from_slice(&wire).unwrap();
+        assert_eq!(decoded, carrier);
+    }
 }

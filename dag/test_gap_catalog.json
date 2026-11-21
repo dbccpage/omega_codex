@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 3831 Derivation DAG Nodes",
-  "generated_at": "2026-11-21T00:11:39.203468+00:00",
+  "generated_at": "2026-11-21T00:43:19.632334+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -506,7 +506,7 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Has dedicated Rust checks, but requires assertion hardening and boundary testing.",
-        "integration_seams": "Incoming edges: 0, Outgoing edges: 1218.",
+        "integration_seams": "Incoming edges: 0, Outgoing edges: 1260.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
@@ -162455,7 +162455,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162495,7 +162495,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162535,7 +162535,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162575,7 +162575,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162615,7 +162615,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162655,7 +162655,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162695,7 +162695,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162735,7 +162735,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162775,7 +162775,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_intake.rs"
+          "code/rust/tests/ready_intake.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162815,7 +162815,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162855,7 +162855,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162895,7 +162895,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -162935,7 +162935,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163016,7 +163016,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163056,7 +163056,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163258,7 +163258,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163298,7 +163298,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163338,7 +163338,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163378,7 +163378,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163418,7 +163418,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163458,7 +163458,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163576,7 +163576,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163616,7 +163616,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163656,7 +163656,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163696,7 +163696,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163736,7 +163736,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -163776,7 +163776,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/tfqm/tests/ready_followup.rs"
+          "code/rust/tests/ready_followup.rs"
         ],
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
@@ -164422,7 +164422,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -164463,7 +164462,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],
@@ -164504,7 +164502,6 @@
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
         "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
       ],
       "missing_unit_tests": [],

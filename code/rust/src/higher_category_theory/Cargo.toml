@@ -1,0 +1,28 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_higher_category_theory"
+version = "0.1.0"
+edition = "2021"
+description = "Strict 2-categories, bicategories, exchange laws, and Mac Lane coherence for the Omega Engine"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[lib]
+doctest = false
+path = "src/lib.rs"
+
+[dependencies]
+constants = { path = "../tfqm_import/engine/constants" }
+engine_category_theory = { path = "../category_theory" }
+engine_kernel = { path = "../tfqm_import/engine/engine_kernel" }
+serde = { version = "1.0", features = ["derive"] }
+thiserror = "2"
+sha2 = "0.10"
+proptest = "1.5"
+
+[dev-dependencies]
+tempfile = "3"
+linear_algebra = { path = "../linear_algebra" }
+engine_number_theory = { path = "../number_theory" }
+

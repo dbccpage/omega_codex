@@ -181,11 +181,13 @@ dependencies = [
  "linear_algebra",
  "nalgebra",
  "num-bigint",
+ "num-integer",
  "num-rational",
  "num-traits",
  "serde",
  "serde_json",
  "sha2",
+ "tfqm_linear_algebra",
  "thiserror",
 ]
 
@@ -533,6 +535,23 @@ dependencies = [
  "proc-macro2",
  "quote",
  "unicode-ident",
+]
+
+[[package]]
+name = "tfqm_linear_algebra"
+version = "0.1.0"
+dependencies = [
+ "blake3",
+ "engine_number_theory",
+ "linear_algebra",
+ "nalgebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "serde_json",
+ "thiserror",
 ]
 
 [[package]]

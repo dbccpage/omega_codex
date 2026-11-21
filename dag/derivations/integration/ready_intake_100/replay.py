@@ -3,6 +3,9 @@ from collections import Counter
 from itertools import combinations, combinations_with_replacement, product
 from math import gcd
 
+if not __debug__:
+    raise RuntimeError("Verification requires Python assertions. Run without -O or PYTHONOPTIMIZE.")
+
 from sympy import Matrix, Rational, eye, symbols
 
 

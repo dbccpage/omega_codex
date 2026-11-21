@@ -12,8 +12,8 @@ path = "lib.rs"
 default = []
 
 [dependencies]
-engine_combinatorics = { path = "../engine_combinatorics" }
-engine_number_theory = { path = "../engine_number_theory" }
+engine_combinatorics = { path = "../combinatorics" }
+engine_number_theory = { path = "../number_theory" }
 linear_algebra = { path = "../linear_algebra" }
 engine_kernel = { path = "../tfqm_import/engine/engine_kernel" }
 num-rational = "0.4"

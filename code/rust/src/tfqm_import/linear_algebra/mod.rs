@@ -186,7 +186,8 @@ pub enum ExactFieldError {
     LawViolated { law: &'static str },
 }
 
-pub(crate) fn reserve<T>(len: usize) -> Result<Vec<T>, MatrixError> {
+/// Allocate a vector for an exact computation and report allocation failure as a matrix error.
+pub fn reserve<T>(len: usize) -> Result<Vec<T>, MatrixError> {
     let mut data = Vec::new();
     data.try_reserve_exact(len)
         .map_err(|_| MatrixError::AllocationFailed { requested: len })?;

@@ -2,108 +2,12 @@
 //! Local arithmetic always uses the checked scalar protocol. Provider records
 //! retain their existing nominal types. Receiving-provider algorithms are not
 //! upgraded or certified by this adapter. AuthorityEffect: None.
-use crate::linear_algebra::scalars::{ExactRing, Field, Involution, Operation, ScalarError};
+use crate::linear_algebra::scalars::{ExactRing, Field, Involution};
 use crate::linear_algebra::{BasicMatrix as Local, ExactFieldError as LocalError};
 use ::linear_algebra::backend::basic_matrix::BasicMatrix as Provider;
 pub(crate) use ::linear_algebra::exact_field::ExactFieldError;
-fn scalar_refusal(error: ScalarError) -> ExactFieldError {
-    let (operation, violation) = match error {
-        ScalarError::ZeroDenominator => ("coefficient admission", "zero rational denominator"),
-        ScalarError::NegativeDenominator => {
-            ("coefficient admission", "negative rational denominator")
-        }
-        ScalarError::NonReduced => ("coefficient admission", "non-reduced rational"),
-        ScalarError::DivisionByZero => ("scalar division", "division by zero"),
-        ScalarError::InvalidDomain { domain, reason } => (domain, reason),
-        ScalarError::InversionRefused { domain } => (
-            domain,
-            "provider refused inverse of an admitted nonzero value",
-        ),
-        ScalarError::OutOfRange { operation } => (
-            operation_name(operation),
-            "exact result is not representable in the bounded scalar",
-        ),
-    };
-    // The receiving API has ScalarContract rather than the newer Scalar variant.
-    // Keep explicit operation/refusal classifications; no refusal becomes success.
-    ExactFieldError::ScalarContract {
-        operation,
-        violation,
-    }
-}
-fn operation_name(operation: Operation) -> &'static str {
-    match operation {
-        Operation::Add => "checked addition",
-        Operation::Subtract => "checked subtraction",
-        Operation::Multiply => "checked multiplication",
-        Operation::Negate => "checked negation",
-        Operation::Invert => "checked inversion",
-        Operation::Divide => "checked division",
-    }
-}
-fn provider_domain_error(error: LocalError) -> ExactFieldError {
-    match error {
-        LocalError::Singular { rank, size } => ExactFieldError::Singular { rank, size },
-        LocalError::NotSymmetric { row, col } => ExactFieldError::NotSymmetric { row, col },
-        LocalError::NotHermitian { row, col } => ExactFieldError::NotHermitian { row, col },
-        LocalError::CharacteristicTwo { operation } => {
-            ExactFieldError::CharacteristicTwo { operation }
-        }
-        LocalError::NotRepresentable { row, col } => ExactFieldError::NotRepresentable { row, col },
-        LocalError::ScalarContract {
-            operation,
-            violation,
-        } => ExactFieldError::ScalarContract {
-            operation,
-            violation,
-        },
-        LocalError::ReplayFailed { operation } => ExactFieldError::ReplayFailed { operation },
-        LocalError::CertificateRejected { reason } => {
-            ExactFieldError::CertificateRejected { reason }
-        }
-        LocalError::LawViolated { law } => ExactFieldError::LawViolated { law },
-        _ => ExactFieldError::LawViolated {
-            law: "unexpected local error variant",
-        },
-    }
-}
-pub(crate) fn provider_error(error: LocalError) -> ExactFieldError {
-    match error {
-        LocalError::Scalar(error) => scalar_refusal(error),
-        LocalError::Matrix(value) => ExactFieldError::Matrix(value),
-        LocalError::ShapeMismatch {
-            operation,
-            left,
-            right,
-        } => ExactFieldError::ShapeMismatch {
-            operation,
-            left,
-            right,
-        },
-        LocalError::NotSquare {
-            operation,
-            rows,
-            cols,
-        } => ExactFieldError::NotSquare {
-            operation,
-            rows,
-            cols,
-        },
-        LocalError::RaggedRows { row, len, expected } => {
-            ExactFieldError::RaggedRows { row, len, expected }
-        }
-        LocalError::VectorLength {
-            operation,
-            expected,
-            got,
-        } => ExactFieldError::VectorLength {
-            operation,
-            expected,
-            got,
-        },
-        other => provider_domain_error(other),
-    }
-}
+pub(crate) use tfqm_linear_algebra::provider::provider_error;
+use tfqm_linear_algebra::provider::ProviderTransport;
 
 fn unary<F: Field + ExactRing, R>(
     a: &Provider<F>,
@@ -122,16 +26,6 @@ fn binary<F: Field + ExactRing>(
     f(&a, &b)
         .and_then(Local::into_provider)
         .map_err(provider_error)
-}
-impl From<LocalError> for engine_lie_theory::lorentz::LorentzError {
-    fn from(error: LocalError) -> Self {
-        Self::Matrix(provider_error(error))
-    }
-}
-impl From<LocalError> for engine_general_relativity::simplicial_dynamics::SimplicialDynamicsError {
-    fn from(error: LocalError) -> Self {
-        Self::Matrix(provider_error(error))
-    }
 }
 pub(crate) mod matrix {
     pub(crate) fn from_fn<F: Field + ExactRing, G: FnMut(usize, usize) -> F>(
@@ -378,7 +272,7 @@ pub(crate) mod basic_matrix {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::linear_algebra::scalars::{q, Q};
+    use crate::linear_algebra::scalars::{q, Q, ScalarError};
     #[test]
     fn checked_transport_keeps_values_and_refuses_raw_domains_without_mutation() {
         let a = Provider::from_row_major(2, 2, vec![q(1), q(2), q(3), q(4)]).unwrap();
@@ -411,6 +305,7 @@ mod tests {
     }
     #[test]
     fn error_translation_retains_shape_and_expected_scalar_refusal_classifications() {
+        let scalar_refusal = |error| provider_error(LocalError::Scalar(error));
         let shape = LocalError::ShapeMismatch {
             operation: "multiply",
             left: (2, 3),

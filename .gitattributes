@@ -469,19 +469,20 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # Preserve the imported TFQM source bytes.
 /code/rust/src/tfqm_import/** -text
-/code/rust/src/engine_combinatorics/** -text
-/code/rust/src/engine_category_theory/** -text
+/code/rust/src/combinatorics/** -text
+/code/rust/src/category_theory/** -text
 /code/rust/src/linear_algebra/** -text
-/code/rust/src/engine_number_theory/** -text
-/code/rust/src/engine_homotopy_type_theory/** -text
-/code/rust/src/engine_fusion_categories/** -text
-/code/rust/src/engine_finite_probability/** -text
-/code/rust/src/engine_functional/** -text
-/code/rust/src/engine_lie_theory/** -text
-/code/rust/src/engine_operad_theory/** -text
-/code/rust/src/engine_homology/** -text
-/code/rust/src/engine_holonomy/** -text
-/code/rust/src/engine_sheaf_theory/** -text
+/code/rust/src/number_theory/** -text
+/code/rust/src/homotopy_type_theory/** -text
+/code/rust/src/fusion_categories/** -text
+/code/rust/src/finite_probability_foundations/** -text
+/code/rust/src/functional/** -text
+/code/rust/src/lie_theory/** -text
+/code/rust/src/operad_theory/** -text
+/code/rust/src/homology/** -text
+/code/rust/src/quantum_physics/** -text
+/code/rust/src/discrete_holonomy/** -text
+/code/rust/src/sheaf_theory/** -text
 /code/rust/src/genesis_tm/** -text
 /code/rust/src/chsh_norm_admission/** -text
 /code/rust/src/local_green_global_red_lggr/** -text
@@ -490,7 +491,7 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /code/rust/src/finite_probability/** -text
 /code/rust/src/holonomy/** -text
 /code/rust/src/variety_fisher/** -text
-/code/rust/src/engine_higher_category_theory/** -text
+/code/rust/src/higher_category_theory/** -text
 
 # Preserve the imported Anomalon files and kit evidence at their recorded hashes.
 /.agents/** -text -whitespace
@@ -535,3 +536,6 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # Keep the imported TFQM DAG edition byte-identical on every checkout.
 /dag/derivations/tfqm/** -text -whitespace
+
+# The firmware manifest hashes the identity file and image bytes.
+/operations/cicd/receipts/tfqm_workspace/firmware/** -text

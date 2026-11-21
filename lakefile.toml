@@ -798,6 +798,7 @@ roots = [
   "ProjectionObstruction.DualWitness.CombinatorialCertificates"
 ]
 
+
 # One Way of Seeing seam, OmegaCodex carrier (DER-83..DER-85); core only, no Mathlib.
 [[lean_lib]]
 name = "OmegaCodex"

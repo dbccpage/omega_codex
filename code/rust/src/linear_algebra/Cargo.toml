@@ -12,8 +12,8 @@ doctest = false
 
 [dependencies]
 
-engine_category_theory = { path = "../engine_category_theory" }
-engine_combinatorics = { path = "../engine_combinatorics" }
+engine_category_theory = { path = "../category_theory" }
+engine_combinatorics = { path = "../combinatorics" }
 
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
 num-rational = { version = "0.4.2", features = ["serde"] }

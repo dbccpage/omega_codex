@@ -3,8 +3,12 @@ import argparse
 import hashlib
 import json
 import re
+from collections import defaultdict
 from pathlib import Path
 from urllib.parse import unquote
+
+if not __debug__:
+    raise RuntimeError("Verification requires Python assertions. Run without -O or PYTHONOPTIMIZE.")
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[3]
@@ -25,6 +29,8 @@ def verify(queue_file=None, tfqm=None):
     assert len(ledger["results"]) == 100 and len(ledger["passed_over"]) == 17
     assert len(headings) == len(set(headings)) == ledger["attempted"] == len(rows)
     assert set(headings) == {row["target"] for row in rows}
+    reported_skips = re.findall(r"^## (OWE-\d+) · Passed over · ", report, re.MULTILINE)
+    assert reported_skips == [row["target"] for row in ledger["passed_over"]]
     assert headings[-1] == ledger["last_attempted"]
     if queue_file:
         assert digest(queue_file) == ledger["queue_attachment_sha256"]
@@ -45,9 +51,15 @@ def verify(queue_file=None, tfqm=None):
             source = ROOT / path
         assert digest(source) == expected, source
 
+    inputs = defaultdict(set)
+    for edge in dag["edges"]:
+        if edge["kind"] == "motivates_bridge":
+            inputs[edge["to"]].add(edge["from"])
+
     docs = str((HERE / "README.md").relative_to(ROOT))
     for row in rows:
         node = nodes[row["target"]]
+        assert set(row["queue_inputs"]) == inputs[row["target"]], row["target"]
         assert docs in node["artifacts"]["doc_refs"]
         for source in row["sources"]:
             assert source in hashes or source == "dag/derivation_dag.json", source
