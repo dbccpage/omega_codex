@@ -36,7 +36,7 @@ The [encounter and replay results](derivations/integration/encounter_and_replay/
 
 The [44 shortlisted targets](derivations/integration/shortlist_44/README.md) yielded 41 discharges and three scoped results.
 
-The [Agent 1 grade-one packet](derivations/integration/grade_one_agent_1/README.md) records 29 discharges and six further obligations with finite Rust checks. Its [queue](derivations/integration/grade_one_agent_1/queue.tsv) lists all 62 assigned ready rows.
+The [first Agent 1 pass](derivations/integration/grade_one_agent_1/README.md) discharged 29 obligations and supplied finite Rust checks for six more. The [completed queue](derivations/integration/grade_one_agent_1/queue.tsv) gives the paired evidence for all 62.
 
 The [OWE-4305 through OWE-4354 results](derivations/integration/parallel_50_4305_4354/RESULTS.md) record the exact Lean statements and owners of these 50 discharged obligations.
 

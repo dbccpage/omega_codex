@@ -14,7 +14,7 @@ The [TSV index](../queue.tsv) gives exact theorem and test names, file paths, sc
 - OWE-3293 and OWE-3294 minimize the weighted sum of absolute edge residuals over rational vertex potentials on the named K9 and torus graphs. A common denominator covers the full finite rational domain. The submitted potentials attain 61/12 and 29/20. Rust compares every edge, weight, defect and signed flow in Lean with the exact solver fixture.
 - OWE-3292, OWE-3619 and OWE-8000 use eight equally weighted contexts and sum absolute deviations over all outcome cells. A joint packing satisfying the PR upper bounds has zero total mass. Every normalized rational joint marginal costs at least 4 and the 64-assignment distribution attains 4. Its contextual fraction is 1.
 - OWE-3181 assumes equality of the two raw weight functions, nonnegative entries and positive total. OWE-3188 uses reversal by an actual permutation for each distinct pair, and constructs the transposition when equality is decidable. OWE-3264 uses sector costs that vanish at zero. OWE-3631 and OWE-3644 require a positive denominator and preservation of the profile set.
-- OWE-200 is outside these 62 rows. This packet supplies no equivalence between the kernel typing judgment and an exported-declaration check.
+- OWE-200 remains open. Its soundness target in corrected Lean 4.33.1 is the native judgment `Owe200.TargetEnvironment.Judgment seed ds U Γ t u A`. Full closure still needs a proof interpreting every permitted proof term in the fork. The packet supplies no equivalence with ConLeche’s exported-declaration check. [Checked environment and remaining theorem](../../../01_pregenesis/owe_200/checked_environment/README.md)
 
 ## Checked rows
 
