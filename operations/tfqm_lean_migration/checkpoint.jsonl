@@ -2159,3 +2159,8 @@
 {"action": "added", "blob": "21b9b2d7537ced6c402d569d6214452a0522aec6", "destination": "lean4/tfqm/SolverFrontier.lean", "mode": "100644", "source": "SolverFrontier.lean"}
 {"action": "added", "blob": "e2d6f56cf125b4b9ef2add9da30244b61190bef9", "destination": "lean4/tfqm/SparseLanding.contract.score.yaml", "mode": "100644", "source": "SparseLanding.contract.score.yaml"}
 {"action": "added", "blob": "51617a35ae22dc81d32c0735b0470be937d26319", "destination": "lean4/tfqm/SparseLanding.lean", "mode": "100644", "source": "SparseLanding.lean"}
+{"action": "added", "blob": "7c09a5024a1af3326f3baccce8c3d36c6f7457cc", "destination": "lean4/tfqm/SparseLandingGeneral.contract.score.yaml", "mode": "100644", "source": "SparseLandingGeneral.contract.score.yaml"}
+{"action": "added", "blob": "7837ae8d586677c88a35cd9c9f0a2c56e597edf1", "destination": "lean4/tfqm/SparseLandingGeneral.lean", "mode": "100644", "source": "SparseLandingGeneral.lean"}
+{"action": "added", "blob": "10e31cade952c3a7eb4e81b37c92f72911e1654b", "destination": "lean4/tfqm/SparseRectangularExclusion.contract.score.yaml", "mode": "100644", "source": "SparseRectangularExclusion.contract.score.yaml"}
+{"action": "added", "blob": "94326d2d14b9c400a7df26b1525a240393f60d2f", "destination": "lean4/tfqm/SparseRectangularExclusion.lean", "mode": "100644", "source": "SparseRectangularExclusion.lean"}
+{"action": "added", "blob": "6dbf26a3c1e012b86abe53accc9315a23a1240a7", "destination": "lean4/tfqm/SpinfoamBoundaryUnitarity.contract.score.yaml", "mode": "100644", "source": "SpinfoamBoundaryUnitarity.contract.score.yaml"}
