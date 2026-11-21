@@ -48,7 +48,7 @@ fn agreement_length_six_matches_computed_split() {
     let res = ccr::agreement_census(6);
     assert_eq!(res.lists, 15625);
     assert_eq!(res.disagreements, 0);
-    assert_eq!(res.certified + res.refused, 15625);
+    assert_eq!((res.certified, res.refused), (11301, 4324));
 }
 
 #[test]

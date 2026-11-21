@@ -2040,7 +2040,7 @@ In lean4/WitnessedDifference/FaithfulRepresentation.lean, soundness transports a
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Identity of presentations
 
-In lean4/WitnessedDifference/GuardedHistoryCoherence.lean, establishes guarded history coherence across parallel path comparisons, exact boundary annihilation on coherent history 2-cells, quotient descent of coherent history evaluations, and positive defect lower bounds whenever parallel guarded histories disagree on a declared cochain functional.
+A helper swap that preserves a successful two-event run also preserves its final state under arbitrary prefixes and suffixes. On cochains antisymmetric under reversal and closed on the declared faces, a supplied sequence of backtracks and face moves preserves the total. Simple connectivity of the whole history space is argued in the written account.
 
 - Terms: `S0_lean_core_host`, `S5_additive_cost_target`, `M3_step_history_dynamics`
 - Derivation: [dag/derivations/06_wdp/der_42_wdp_guarded_history_coherence_exact_boundaries.md](../dag/derivations/06_wdp/der_42_wdp_guarded_history_coherence_exact_boundaries.md)
@@ -13100,12 +13100,15 @@ Recovered claim (medium value): A Gaussian-rational unit z has finite order only
 
 ## OWE-3111 · Nine two-qubit Pauli operators (with phases i^p) placed in the square have row products +I, +I, +I and …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-12410. The nine Gaussian-integer Pauli operators commute within each context. Row signs are +++, column signs are ++−, and all 512 global sign assignments fail.
 
 Recovered claim (medium value): Nine two-qubit Pauli operators (with phases i^p) placed in the square have row products +I, +I, +I and column products +I, +I, -I, matching the target signs that no Boolean assignment realises. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/mermin-peres-pauli-realization; main carries only a special case or weaker form (DER-116). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-116](#der-116)
+- [DER-12410](#der-12410) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3112"></a>
 
@@ -13166,12 +13169,15 @@ Recovered claim (medium value): Let M be a finite memory machine with state map 
 
 ## OWE-3117 · The DER-42 statement ('establishes guarded history coherence across parallel path comparisons...') claims …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-42. The Lean lemmas transport a run across a local swap and preserve a cochain total along a supplied move sequence. Global simple connectivity remains a written argument.
 
 Recovered claim (medium value): The DER-42 statement ('establishes guarded history coherence across parallel path comparisons...') claims more than lean4/GuardedHistoryCoherence.lean carries. The Lean has local lemmas only, and its own header says the simple-connectivity argument is a written proof. Listed in the legacy claim map tfqm_pfprust_2026-11-11/finite_automata-0.map.json as finite_automata-0/der42-statement-overstates; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-42](#der-42)
+- [DER-42](#der-42) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3118"></a>
 
@@ -13287,12 +13293,15 @@ Recovered claim (medium value): For q = p^k odd (q in {3,5,7,9,11,13,25,27}), GF
 
 ## OWE-3128 · In F_2^4 with symplectic form <(x1,z1,x2,z2),(x1',z1',x2',z2')> = x1 z1' + z1 x1' + x2 z2' + z2 x2' mod 2, …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16800. In the binary symplectic space on four coordinates the five listed triples exhaust the fifteen nonzero labels without repetition. Each triple is pairwise isotropic and closed under adding distinct members.
 
 Recovered claim (medium value): In F_2^4 with symplectic form &lt;(x1,z1,x2,z2),(x1',z1',x2',z2')&gt; = x1 z1' + z1 x1' + x2 z2' + z2 x2' mod 2, the 15 nonzero labels split into 5 lines of 3 elements. Each line is totally isotropic and pairwise disjoint from the others, and the union is all 15. This is the commuting-Pauli (stabiliser) skeleton of the 5 = d+1 MUBs in d = 4. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json as mub_numbertheory-2/char2-d4-isotropic-line-partition; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-260](#der-260)
+- [DER-16800](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3129"></a>
 
@@ -13925,25 +13934,31 @@ Recovered claim (medium value): Reference SNF homology on 51 solved cases matche
 
 ## OWE-3186 · Odd triangle (parities 1,1,1): all 8 vertex relabelings keep holonomy 1, while 32/64 half-edge slot …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16801. On the triangle with three odd edges all eight vertex relabelings keep holonomy one. Of the 64 independent half-edge relabelings, 32 give zero holonomy.
 
 Recovered claim (medium value): Odd triangle (parities 1,1,1): all 8 vertex relabelings keep holonomy 1, while 32/64 half-edge slot relabelings give holonomy 0 (slot gauge cures parity) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py (sha256 0313bc57a09e), check_5.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-15](#der-15)
 - Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py)
+- [DER-16801](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3187"></a>
 
 ## OWE-3187 · convention_price: on odd triangle 8/8 vertex relabelings preserve holonomy 1 (pointwise_parity_blind) …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16801. On the triangle with three odd edges all eight vertex relabelings keep holonomy one. Of the 64 independent half-edge relabelings, 32 give zero holonomy.
 
 Recovered claim (medium value): convention_price: on odd triangle 8/8 vertex relabelings preserve holonomy 1 (pointwise_parity_blind) while 32/64 half-edge slot relabelings flip parity (slot_toggles_parity) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.5 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-15](#der-15)
 - Document references: [dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md](../dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md)
+- [DER-16801](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3188"></a>
 
@@ -14321,25 +14336,31 @@ Recovered claim (medium value): Link quotient: parallel vs crossed pairing is an
 
 ## OWE-3219 · Local faithfulness does not give a global two-point quotient.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16802. Gluing the first poles of two two-pole sites gives three classes. Each site keeps its poles distinct, and no two classes cover the quotient.
 
 Recovered claim (medium value): Local faithfulness does not give a global two-point quotient. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9150](#der-9150)
 - Document references: [dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md](../dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md)
+- [DER-16802](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3220"></a>
 
 ## OWE-3220 · Triangle A1~B0, B1~C0, C1~A0 passes no-collapse but has no complementary Boolean colouring of the quotient …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16803. A1~B0, B1~C0 and C1~A0 yield three disjoint quotient classes. Each site keeps its two poles distinct and no Boolean colouring is complementary on all three sites.
 
 Recovered claim (medium value): Triangle A1~B0, B1~C0, C1~A0 passes no-collapse but has no complementary Boolean colouring of the quotient (no global orientation). Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-9150](#der-9150)
 - Document references: [dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md](../dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md)
+- [DER-16803](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3221"></a>
 
@@ -15175,23 +15196,29 @@ Recovered claim (medium value): Rust: incremental quotient matches oracle on all
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
+Finite Rust check at DER-16807. Among all length-six lists over −2 through 2, the constructive criterion and exhaustive search agree on all 15,625 lists. They certify 11,301 and refuse 4,324. Native Lean discharge remains open.
+
 Recovered claim (medium value): Length-6 census: 15625 lists, 11301 certified, 4324 refused, 0 disagreements Read in dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md (sha256 cca0f6377c03), S39 / DER-129. A check exists (code/rust/src/checks/checks_g07/src/bin/check_certificate_refusal.rs (tests/test_check_certificate_refusal.rs)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-129](#der-129)
 - Document references: [dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md](../dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md)
+- [DER-16807](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3291"></a>
 
 ## OWE-3291 · Five-setting values 227/925, 698/925, 167/925 so CF-4N_min = 6/185
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-201. On the table normalized by 136900, packing 33596 and negative mass 24716 are both attained and bounded at every positive integer scale. Dividing gives 227/925 and 167/925. The complementary fraction is 698/925 and the fourfold gap is 6/185.
 
 Recovered claim (medium value): Five-setting values 227/925, 698/925, 167/925 so CF-4N_min = 6/185 Read in dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md (sha256 f276d4911f21), A09. A check exists (code/rust/src/checks/checks_g03/src/cf_negative_mass.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-164](#der-164)
 - Document references: [dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md)
+- [DER-201](#der-201) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3292"></a>
 
@@ -15199,11 +15226,14 @@ Recovered claim (medium value): Five-setting values 227/925, 698/925, 167/925 so
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
+Finite Rust check at DER-16808. On the pair of disjoint PR boxes with eight contexts, contextual fraction is 1. The minimum unweighted L1 distance from the probability table to noncontextual marginals is 4, so half the distance is 2. The separate cochain repair LP optimizes over potentials. Native Lean discharge remains open.
+
 Recovered claim (medium value): 'CF = Phi_w/2' is false: two disjoint PR boxes give L1 4 and CF 1 Read in dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md (sha256 f276d4911f21), A09. The reader could not decide whether a node carries it (DER-200). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-200](#der-200)
 - Document references: [dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md)
+- [DER-16808](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3293"></a>
 
@@ -15211,11 +15241,14 @@ Recovered claim (medium value): 'CF = Phi_w/2' is false: two disjoint PR boxes g
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
+Finite Rust check at DER-16810. Over rational vertex potentials, minimizing weighted L1 cochain residual costs 61/12 on the specified K9 with tied weights. The feasible potential and a conserved, box-feasible dual attain the same value. Native Lean discharge remains open.
+
 Recovered claim (medium value): K9 L1 cochain optimum 61/12 Read in dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md (sha256 649ccd4638a9), B14. A check exists (code/rust/src/checks/checks_g05/src/l1_cochain_classifier.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [TFQ-0544](#tfq-0544)
 - Document references: [dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md)
+- [DER-16810](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3294"></a>
 
@@ -15223,11 +15256,14 @@ Recovered claim (medium value): K9 L1 cochain optimum 61/12 Read in dag/derivati
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
+Finite Rust check at DER-16811. Over rational vertex potentials, minimizing weighted L1 cochain residual costs 29/20 on the specified 6 by 6 torus. The feasible potential and a conserved, box-feasible dual attain the same value. Native Lean discharge remains open.
+
 Recovered claim (medium value): 6x6 torus L1 cochain optimum 29/20 Read in dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md (sha256 649ccd4638a9), B14. A check exists (code/rust/src/checks/checks_g05/src/l1_cochain_classifier.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [TFQ-0544](#tfq-0544)
 - Document references: [dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md](../dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md)
+- [DER-16811](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3295"></a>
 
@@ -15725,37 +15761,46 @@ Recovered claim (medium value): Freshness authorization is monotone in the obser
 
 ## OWE-3336 · Any successful augmentation must separate the colliding pair; an extra coordinate computed from the shadow …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16804. Whenever a predictor on the augmented report recovers the target, its extra coordinate separates each colliding pair with different targets. No extra coordinate computed from the original report can do this on that pair.
 
 Recovered claim (medium value): Any successful augmentation must separate the colliding pair; an extra coordinate computed from the shadow cannot repair a collision, and a successful extra is not shadow-derived (augmentation_must_separate_target_collision, shadow_derived_augmentation_cannot_repair_collision, successful_augmentatio Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowBoundary.lean (sha256 ac6584549fd5), lines 1039-1120. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [TFQ-0626](#tfq-0626)
 - Document references: [dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowBoundary.lean](../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowBoundary.lean)
+- [DER-16804](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3337"></a>
 
 ## OWE-3337 · Augmented shadow (shadow, extra): value descends iff extra separates every shadow collision with different …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16805. For a target with decidable equality, a readout on the quotient by equality of report pairs exists exactly when the extra coordinate separates every original-report collision with distinct targets.
 
 Recovered claim (medium value): Augmented shadow (shadow, extra): value descends iff extra separates every shadow collision with different targets (augmented_quotient_descent_iff_separates_target_collisions) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowBoundary.lean (sha256 ac6584549fd5), lines 900-966. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [TFQ-0626](#tfq-0626)
 - Document references: [dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowBoundary.lean](../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowBoundary.lean)
+- [DER-16805](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3338"></a>
 
 ## OWE-3338 · Aliases: successful augmentation must separate the collision; shadow-derived augmentation cannot repair …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16804. Whenever a predictor on the augmented report recovers the target, its extra coordinate separates each colliding pair with different targets. No extra coordinate computed from the original report can do this on that pair.
 
 Recovered claim (medium value): Aliases: successful augmentation must separate the collision; shadow-derived augmentation cannot repair (shadow_augmentation_must_separate_collision, shadow_derived_augmentation_cannot_repair_collision) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowFactorization.lean (sha256 4e81ebd53f41), lines 102-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [TFQ-0626](#tfq-0626)
 - Document references: [dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowFactorization.lean](../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ShadowFactorization.lean)
+- [DER-16804](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3339"></a>
 
@@ -18281,13 +18326,16 @@ Recovered claim (medium value): SnOffImage exact image/refusal characterization.
 
 ## OWE-3549 · Legacy ControllerCategory refutes initiality of the full controller; cited in DER-16 text but no Omega …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16412. Every putative initial controller has two distinct simulations into the full controller. This excludes the full controller itself as an initial object.
 
 Recovered claim (medium value): Legacy ControllerCategory refutes initiality of the full controller; cited in DER-16 text but no Omega theorem carries it. Read in dag/derivations/integration/source_reviews/2026-11-09-dag-node-text-corrections.md (sha256 0b5aef1c9c8f), DER-16 section. The reader could not decide whether a node carries it (cited in DER-16 statement only). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-16](#der-16)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-09-dag-node-text-corrections.md](../dag/derivations/integration/source_reviews/2026-11-09-dag-node-text-corrections.md)
+- [DER-16412](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3550"></a>
 
@@ -18353,13 +18401,16 @@ Recovered claim (medium value): 19L57G1 legacy result not carried: unit-not-sele
 
 ## OWE-3555 · 19L57G1 legacy result not carried: endogenous-termination-bound from duplicate-free well-formed …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16419. For a closed run with duplicate-free ordered initial pairs inside the carrier, 2(initial pairs + rounds) ≤ n(n−1), hence rounds ≤ binom(n,2).
 
 Recovered claim (medium value): 19L57G1 legacy result not carried: endogenous-termination-bound from duplicate-free well-formed requirements, k &lt;= binom(N,2); DER-08 is weaker. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-08](#der-08)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md](../dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md)
+- [DER-16419](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3556"></a>
 
@@ -18809,12 +18860,15 @@ Recovered claim (medium value): Classical 6j: 1207 Biedenharn-Elliott tuples wit
 
 ## OWE-3593 · Claimed scope: Phi_1 = |circulation| holds for any single unit-weight cycle (any length); on multi-cycle …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-114. For any length k, the minimum over integer vertex potentials on a unit cycle is the absolute circulation. The registered rational-cycle account records a shared-edge counterexample to adding minima over overlapping cycles.
 
 Recovered claim (medium value): Claimed scope: Phi_1 = |circulation| holds for any single unit-weight cycle (any length); on multi-cycle or weighted graphs Phi_1 is an LP optimum, not a cycle sum. Legacy source: education/004_oepfp/curriculum/000_beginners/concepts/lesson_000_14_the_mismatched_loop_phi_1.md:56. Listed in the legacy claim map legacy_2026-11-10/PFP-00.map.json as PFP-00/unit-cycle-phi1-scope; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-114](#der-114)
+- [DER-114](#der-114) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3594"></a>
 
@@ -18853,12 +18907,15 @@ Recovered claim (medium value): Claim: P_S(c) = c - d0 f* (f* an L1-optimal pote
 
 ## OWE-3597 · Directed 3-cycle a->b->c->a with weights (1,2,2) and claims (1,1,1): Phi1 = 3 = min weight x …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16812. On the directed triangle with weights (1,2,2) and claims (1,1,1), the least weighted residual costs 3 over integer vertex potentials. Every minimizer moves only edge a→b. The cut (1,1,−2) costs 6 as an edit, has circulation zero and has minimum residual zero on its own terms.
 
 Recovered claim (medium value): Directed 3-cycle a-&gt;b-&gt;c-&gt;a with weights (1,2,2) and claims (1,1,1): Phi1 = 3 = min weight x |circulation|; changing c(c-&gt;a) to -2 gives circulation 0 and Phi1 = 0. Legacy source: education/004_oepfp/curriculum/700_math/concepts/lesson_700_09_directed_3_cycle_play_demo.md:Track A. Listed in the legacy claim map legacy_2026-11-10/PFP-02.map.json as PFP-02/weighted-3cycle-phi1; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-114](#der-114)
+- [DER-16812](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3598"></a>
 
@@ -18875,23 +18932,29 @@ Recovered claim (medium value): On a unit-weight k-cycle, p_{k-1} := -sum_{i&lt;
 
 ## OWE-3599 · Under weights (1,2,2), repairing claims (1,1,1) by c(c->a):=-2 costs 2*3=6 > Phi1=3; the weighted-L1 …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16812. On the directed triangle with weights (1,2,2) and claims (1,1,1), the least weighted residual costs 3 over integer vertex potentials. Every minimizer moves only edge a→b. The cut (1,1,−2) costs 6 as an edit, has circulation zero and has minimum residual zero on its own terms.
 
 Recovered claim (medium value): Under weights (1,2,2), repairing claims (1,1,1) by c(c-&gt;a):=-2 costs 2*3=6 &gt; Phi1=3; the weighted-L1 nearest coboundary moves a-&gt;b (weight 1) instead. Scene 1 labels the CUT 'nearest coboundary'. Legacy source: education/004_oepfp/curriculum/scenes/scene1_symbol_game_state_machine.py:269; education/004_oepfp/curriculum/scenes/narration/scene1_narration.md. Listed in the legacy claim map legacy_2026-11-10/PFP-03.map.json as PFP-03/cut-is-not-l1-projection; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-114](#der-114)
+- [DER-16812](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3600"></a>
 
 ## OWE-3600 · With O empty, <a>,<ab>,<aa> are equivalent; g='contains b' and f='length>1' both separate <a>/<ab> but …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16806. The empty report identifies a, ab and aa. Both contains-b and length-greater-than-one distinguish a from ab, and their readings differ on aa.
 
 Recovered claim (medium value): With O empty, &lt;a&gt;,&lt;ab&gt;,&lt;aa&gt; are equivalent; g='contains b' and f='length&gt;1' both separate &lt;a&gt;/&lt;ab&gt; but disagree on &lt;aa&gt;: the resolving extension is not unique. Legacy source: education/004_oepfp/docs/03_context_extension_calculus_and_foundations.md:3.1a. Listed in the legacy claim map legacy_2026-11-10/PFP-04.map.json as PFP-04/cec-separation-nonunique; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-153](#der-153)
+- [DER-16806](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3601"></a>
 
@@ -19097,10 +19160,13 @@ Recovered claim (medium value): 4 states, readout (0,0,1,1): with identity actio
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
+Finite Rust check at DER-16808. On the pair of disjoint PR boxes with eight contexts, contextual fraction is 1. The minimum unweighted L1 distance from the probability table to noncontextual marginals is 4, so half the distance is 2. The separate cochain repair LP optimizes over potentials. Native Lean discharge remains open.
+
 Recovered claim (medium value): Cochain L1 repair LP (unrestricted potentials) differs from the probability-marginal LP; two disjoint PR boxes have contextual fraction 1 but unweighted L1 distance 4, so CF != distance/2 in general. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/docs/review_response_2026_10_23.md:R09. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/cf-not-half-l1-distance; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-201](#der-201)
+- [DER-16808](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3620"></a>
 
@@ -19161,12 +19227,15 @@ Recovered claim (medium value): If budget(k+1)+cost k &lt;= budget k for k&lt;L 
 
 ## OWE-3625 · Hypotheses forall k, budget(k+1) < budget k (and the pairs analogue) are contradictory, so lemma2b/lemma2c …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-10501. A Nat-valued budget cannot decrease strictly at every index. The pairs result uses the original finite initial bound and a unit drop at every step. The legacy total-descent hypotheses thus give False.
 
 Recovered claim (medium value): Hypotheses forall k, budget(k+1) &lt; budget k (and the pairs analogue) are contradictory, so lemma2b/lemma2c and unbounded_budgeted_lifting_impossible conclude bounds from false premises. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean:no_total_budget_satisfies_drop, no_total_refinement_satisfies_drop. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/total-descent-hypotheses-inconsistent; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-154](#der-154)
+- [DER-10501](#der-10501) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3626"></a>
 
@@ -19293,12 +19362,15 @@ Recovered claim (medium value): Successive coordinate minimization over the comp
 
 ## OWE-3637 · If c ∉ im d0 (C1/im d0 obstruction) and deltaZero=true → c ∈ im d0 (truthful guard), then the seven guards …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16502. If the cochain is outside the coboundary image and a true delta bit implies image membership, passing all seven guards gives a contradiction.
 
 Recovered claim (medium value): If c ∉ im d0 (C1/im d0 obstruction) and deltaZero=true → c ∈ im d0 (truthful guard), then the seven guards cannot all pass. Legacy source: papers/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:obstruction_cannot_pass_truthful_guards. Listed in the legacy claim map legacy_2026-11-10/LGGR-01.map.json as LGGR-01/af-obstruction-refuses-truthful-guards; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-150](#der-150)
+- [DER-16502](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3638"></a>
 
@@ -19337,12 +19409,15 @@ Recovered claim (medium value): For a finite-dimensional realizable defect space
 
 ## OWE-3641 · On C3: dist_l1((1,0,0), im d0)=1, attained at f=0, identical with or without the 2-cell, while Gamma2 is …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
+
+Discharged by DER-16498. The integral C3 cochain (1,0,0) has minimum L1 residual one, attained at zero potential. Adding the specified face preserves every degree-one cost and changes the degree-two readout from none to some 1.
 
 Recovered claim (medium value): On C3: dist_l1((1,0,0), im d0)=1, attained at f=0, identical with or without the 2-cell, while Gamma2 is none without the 2-cell and some 1 with it. Legacy source: papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:c3_degree_separation_instance. Listed in the legacy claim map legacy_2026-11-10/PFP-13.map.json as PFP-13/dsl-degree-separation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-51](#der-51)
+- [DER-16498](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-3642"></a>
 
@@ -33690,10 +33765,11 @@ Recovered claim (low value): Level17HodgeDecomposition does not establish the ge
 
 ## OWE-4861 · May closed formula 9+floor(3(n-4)/2) gives 10 at n=5 against the table value 9.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): May closed formula 9+floor(3(n-4)/2) gives 10 at n=5 against the table value 9. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17040. Recovered claim (low value): May closed formula 9+floor(3(n-4)/2) gives 10 at n=5 against the table value 9. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17040](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md](../dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md)
@@ -33702,10 +33778,11 @@ Recovered claim (low value): May closed formula 9+floor(3(n-4)/2) gives 10 at n=
 
 ## OWE-4862 · Fixed points are not ker(T): for T=id every vector is fixed while ker T = 0.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Fixed points are not ker(T): for T=id every vector is fixed while ker T = 0. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17040. Recovered claim (low value): Fixed points are not ker(T): for T=id every vector is fixed while ker T = 0. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17040](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md](../dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md)
@@ -33714,10 +33791,11 @@ Recovered claim (low value): Fixed points are not ker(T): for T=id every vector 
 
 ## OWE-4863 · The prefix has five blocks and four alternations.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): The prefix has five blocks and four alternations. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17040. Recovered claim (low value): The prefix has five blocks and four alternations. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17040](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md](../dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md)
@@ -33726,10 +33804,11 @@ Recovered claim (low value): The prefix has five blocks and four alternations. R
 
 ## OWE-4864 · E10: three collapsed marks with all pair demands need three tag values or two binary coordinates.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): E10: three collapsed marks with all pair demands need three tag values or two binary coordinates. Read in dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md (sha256 301bef40673c), recovery target. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17040. Recovered claim (low value): E10: three collapsed marks with all pair demands need three tag values or two binary coordinates. Read in dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md (sha256 301bef40673c), recovery target. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17040](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-186](#der-186)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md](../dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md)
@@ -33738,10 +33817,11 @@ Recovered claim (low value): E10: three collapsed marks with all pair demands ne
 
 ## OWE-4865 · Early increments 1,1,1,2,1,2,1,2,1,2 give 2,3,4,5,7,8,10,11,13,14,16, against the printed 2,3,4,5,7,9,...
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Early increments 1,1,1,2,1,2,1,2,1,2 give 2,3,4,5,7,8,10,11,13,14,16, against the printed 2,3,4,5,7,9,... Read in dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md (sha256 393bc566fab6), recovery note. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17040. Recovered claim (low value): Early increments 1,1,1,2,1,2,1,2,1,2 give 2,3,4,5,7,8,10,11,13,14,16, against the printed 2,3,4,5,7,9,... Read in dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md (sha256 393bc566fab6), recovery note. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17040](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
 - Document references: [dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md](../dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md)
@@ -34278,10 +34358,11 @@ Recovered claim (low value): Two-value toy context grammar: under sound transfer
 
 ## OWE-4910 · No positive square is twice a positive square (natural numbers), as shown in PregenesisWdpBridgeObligations.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): No positive square is twice a positive square (natural numbers), as shown in PregenesisWdpBridgeObligations. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpBridgeObligations. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17041. Recovered claim (low value): No positive square is twice a positive square (natural numbers), as shown in PregenesisWdpBridgeObligations. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpBridgeObligations. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17041](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
 - Document references: [dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md](../dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md)
@@ -34290,10 +34371,11 @@ Recovered claim (low value): No positive square is twice a positive square (natu
 
 ## OWE-4911 · On directed Boolean graphs symmetrized adjacency loses edge orientation while identity adjacency preserves …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): On directed Boolean graphs symmetrized adjacency loses edge orientation while identity adjacency preserves the directed step. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpBridgeObligations. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17041. Recovered claim (low value): On directed Boolean graphs symmetrized adjacency loses edge orientation while identity adjacency preserves the directed step. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpBridgeObligations. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17041](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
 - Document references: [dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md](../dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md)
@@ -34767,10 +34849,11 @@ Recovered claim (low value): Grammar 000: packet = &lt;&gt; | &lt;word&gt; | op&
 
 ## OWE-4951 · Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) summing to 1; singleton support conditions to 1. Legacy source: education/004_oepfp/curriculum/100_novices/system_integration/02_token_frontier.ipynb. Listed in the legacy claim map legacy_2026-11-10/PFP-00.map.json as PFP-00/retained-mass-conditioning; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17042. Recovered claim (low value): Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) summing to 1; singleton support conditions to 1. Legacy source: education/004_oepfp/curriculum/100_novices/system_integration/02_token_frontier.ipynb. Listed in the legacy claim map legacy_2026-11-10/PFP-00.map.json as PFP-00/retained-mass-conditioning; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17042](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-10](#der-10)
 
@@ -34855,10 +34938,11 @@ Recovered claim (low value): On the same 3-cycle the normalised optimal dual (1,
 
 ## OWE-4959 · U={a,b,c}, {a,b} and {c} resolve, {a},{b} do not: {a,b} is inclusion-minimal with size 2 while the minimum …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): U={a,b,c}, {a,b} and {c} resolve, {a},{b} do not: {a,b} is inclusion-minimal with size 2 while the minimum is 1; reporting a minimum needs a lower-bound certificate. Legacy source: education/004_oepfp/math/06_math_extension_descent_and_lift_contracts.md:6.1. Listed in the legacy claim map legacy_2026-11-10/PFP-05.map.json as PFP-05/inclusion-minimal-not-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17042. Recovered claim (low value): U={a,b,c}, {a,b} and {c} resolve, {a},{b} do not: {a,b} is inclusion-minimal with size 2 while the minimum is 1; reporting a minimum needs a lower-bound certificate. Legacy source: education/004_oepfp/math/06_math_extension_descent_and_lift_contracts.md:6.1. Listed in the legacy claim map legacy_2026-11-10/PFP-05.map.json as PFP-05/inclusion-minimal-not-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17042](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-171](#der-171)
 
@@ -35106,10 +35190,11 @@ Recovered claim (low value): For 1/2-c*theta: 1/4 at theta*, 1/8 at 3theta*/2, 0
 
 ## OWE-4982 · Success rate must be solved/assigned allowed tasks: 1 solved + 99 refusals gives S/(S+F)=100% but S/N=1%.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Success rate must be solved/assigned allowed tasks: 1 solved + 99 refusals gives S/(S+F)=100% but S/N=1%. Legacy source: operads/catalog/contracts/v1/lessons/adversary-assigned-outcome-rule.json. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/assigned-outcome-denominator; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17042. Recovered claim (low value): Success rate must be solved/assigned allowed tasks: 1 solved + 99 refusals gives S/(S+F)=100% but S/N=1%. Legacy source: operads/catalog/contracts/v1/lessons/adversary-assigned-outcome-rule.json. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/assigned-outcome-denominator; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17042](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-340](#der-340)
 
@@ -35469,10 +35554,11 @@ Recovered claim (low value): Ratio ceiling plus non-increase admits deletion-sha
 
 ## OWE-6015 · phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not continuation-stable. Legacy source: papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel. Listed in the legacy claim map legacy_2026-11-10/LGGR-00.map.json as LGGR-00/prop-translation-splits; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-16501. Recovered claim (low value): phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not continuation-stable. Legacy source: papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel. Listed in the legacy claim map legacy_2026-11-10/LGGR-00.map.json as LGGR-00/prop-translation-splits; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-16501](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-217](#der-217)
 
@@ -35557,10 +35643,11 @@ Recovered claim (low value): Models (1,0,0) without/with 2-cell are zero-related
 
 ## OWE-6023 · Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2. Legacy source: papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:squaredAggregate_sign_collision. Listed in the legacy claim map legacy_2026-11-10/PFP-13.map.json as PFP-13/dsl-sign-collision; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-16499. Recovered claim (low value): Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2. Legacy source: papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:squaredAggregate_sign_collision. Listed in the legacy claim map legacy_2026-11-10/PFP-13.map.json as PFP-13/dsl-sign-collision; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-16499](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-199](#der-199)
 
@@ -38661,10 +38748,11 @@ Recovered claim (low value): OPEN: price of one start asymmetry vs dropping sing
 
 ## OWE-6308 · Under the same equivariance, act g s = s implies act g (iter f n s) = iter f n s for all n.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Under the same equivariance, act g s = s implies act g (iter f n s) = iter f n s for all n. Legacy source: research/symmetry_floor/lean/SymmetryFloor.lean:floor_iterated. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-floor-iterated; main carries only a special case or weaker form (DER-03). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17043. Recovered claim (low value): Under the same equivariance, act g s = s implies act g (iter f n s) = iter f n s for all n. Legacy source: research/symmetry_floor/lean/SymmetryFloor.lean:floor_iterated. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-floor-iterated; main carries only a special case or weaker form (DER-03). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17043](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-03](#der-03)
 
@@ -38694,10 +38782,11 @@ Recovered claim (low value): CONJECTURE: at a demand-free total_apart state at m
 
 ## OWE-6311 · constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level countermodel. Legacy source: research/x301_formal_semantics/lean/FormalSemantics.lean:constructive_lem_fails. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/lem-fails-at-half; main carries only a special case or weaker form (DER-90). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-16615. Recovered claim (low value): constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level countermodel. Legacy source: research/x301_formal_semantics/lean/FormalSemantics.lean:constructive_lem_fails. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/lem-fails-at-half; main carries only a special case or weaker form (DER-90). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-16615](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-90](#der-90)
 
@@ -38793,10 +38882,11 @@ Recovered claim (low value): PrimDiff.obstruction_under_irrefl holds for any r w
 
 ## OWE-6320 · In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : Bool x Bool, decided. Legacy source: textbook/audit/probes/B/p2.lean; textbook/audit/modules/Bridge.md:§11.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/swap-offdiag-hyp-unused; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-17043. Recovered claim (low value): In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : Bool x Bool, decided. Legacy source: textbook/audit/probes/B/p2.lean; textbook/audit/modules/Bridge.md:§11.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/swap-offdiag-hyp-unused; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-17043](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-03](#der-03)
 
@@ -38980,10 +39070,11 @@ Recovered claim (low value): StableContent: protected separation is sufficient f
 
 ## OWE-6337 · GraphGenesis: declared internal response fragment leaves graph stores fixed; only the supplied attachment …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): GraphGenesis: declared internal response fragment leaves graph stores fixed; only the supplied attachment block grows them (no endogenous occurrence creation). Legacy source: textbook/units/63_where_new_occurrences_come_from.md:GraphGenesis. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-04.map.json as L57-textbook-04/graph-genesis; main carries only a special case or weaker form (TFQ-0451). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-16414. Recovered claim (low value): GraphGenesis: declared internal response fragment leaves graph stores fixed; only the supplied attachment block grows them (no endogenous occurrence creation). Legacy source: textbook/units/63_where_new_occurrences_come_from.md:GraphGenesis. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-04.map.json as L57-textbook-04/graph-genesis; main carries only a special case or weaker form (TFQ-0451). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-16414](../dag/derivations/integration/grade_one_agent_4/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-86](#der-86)
 
@@ -39772,7 +39863,7 @@ On the tenth pin carrier, the clearable tagged result is reached in three change
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Unassigned
 
-On the eleventh pin carrier, the collision writing determines r and does not determine s, and the two writings of the pair canonicalize to one writing. Task: separate the r collision from s. Comparison class: the two writings of one pair and their canonical images. Cost: the size, which the relation swap and the name swap both preserve.
+On the eleventh pin carrier, the collision writing does not determine r and determines s, and the two writings of the pair canonicalize to one writing. Task: separate the r collision from s. Comparison class: the two writings of one pair and their canonical images. Cost: the size, which the relation swap and the name swap both preserve.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md) · [Lean](../lean4/WitnessedDifference/H3DischargeEleventh.lean) · [Lean receipt](../dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eleventh.json) · [Rust checks](../code/rust/src/checks/checks_g10/tests/h3_discharge_eleventh.rs)
 
@@ -40310,91 +40401,118 @@ Historical helper declarations of the tenth seed are not restated one by one. Th
 
 ## OWE-5010 · Unrestated helpers of the eleventh seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9313. On twoBetween, the collision fails to determine r and determines s. The relation swap and name swap preserve size 3. The two apart writings have one canonical form.
 
 Historical helper declarations of the eleventh seed are not restated one by one. The blocking sentences are on DER-9313. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9313](#der-9313) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5011"></a>
 
 ## OWE-5011 · Unrestated helpers of the twelfth seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9314. A tag survives every finite run of the four changes on both fixtures. Neither returns to its untagged counterpart.
 
 Historical helper declarations of the twelfth seed are not restated one by one. The blocking sentences are on DER-9314. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9314](#der-9314) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5012"></a>
 
 ## OWE-5012 · Unrestated helpers of the thirteenth seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9315. The r and s sides are distinct pairs with the same coarser sum and the same canonical ninth cell.
 
 Historical helper declarations of the thirteenth seed are not restated one by one. The blocking sentences are on DER-9315. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9315](#der-9315) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5013"></a>
 
 ## OWE-5013 · Unrestated helpers of the fourteenth seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9316. Exactly three changes reach the size-one leftover from the named origin.
 
 Historical helper declarations of the fourteenth seed are not restated one by one. The blocking sentences are on DER-9316. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9316](#der-9316) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5014"></a>
 
 ## OWE-5014 · Unrestated helpers of the fifteenth seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9317. The plain one-term result takes one act. Reaching the tagged result takes two acts with the separate record operation.
 
 Historical helper declarations of the fifteenth seed are not restated one by one. The blocking sentences are on DER-9317. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9317](#der-9317) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5015"></a>
 
 ## OWE-5015 · Unrestated helpers of the eighteenth seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9319. An injective letter supply exceeds every bound, the two-letter orbit and stabilizer give 2!, and the named removal round equals its anchored cost.
 
 Historical helper declarations of the eighteenth seed are not restated one by one. The blocking sentences are on DER-9319. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9319](#der-9319) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5016"></a>
 
 ## OWE-5016 · Unrestated helpers of the nineteenth seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9320. The named side rewrite keeps three terms. The seed account identifies the shipped bounded census at three terms and twelve rounds.
 
 Historical helper declarations of the nineteenth seed are not restated one by one. The blocking sentences are on DER-9320. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9320](#der-9320) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5017"></a>
 
 ## OWE-5017 · Unrestated helpers of the twentieth seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9321. The two specified addition orders reach the same state with added count three. The removal and identification path has a different count.
 
 Historical helper declarations of the twentieth seed are not restated one by one. The blocking sentences are on DER-9321. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9321](#der-9321) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5018"></a>
 
 ## OWE-5018 · Unrestated helpers of the twentyfirst seed
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Unassigned
+
+Discharged by DER-9322. The given legal changes keep the identification image outside reach. The separate marked carrier also keeps its own image outside reach.
 
 Historical helper declarations of the twentyfirst seed are not restated one by one. The blocking sentences are on DER-9322. This node adds no further blocking claim.
 
 - [DAG](../dag/derivation_dag.json) · [Account](../dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md)
+- [DER-9322](#der-9322) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-5019"></a>
 
@@ -40609,9 +40727,12 @@ The comparison class 16 readouts by 256 actions by 16 pairs has size 65536. On a
 
 **OWED** · `OPEN_PROOF_OBLIGATION` · Unassigned
 
+Finite Rust check at DER-16808. On the pair of disjoint PR boxes with eight contexts, contextual fraction is 1. The minimum unweighted L1 distance from the probability table to noncontextual marginals is 4, so half the distance is 2. The separate cochain repair LP optimizes over potentials. Native Lean discharge remains open.
+
 The archive compares a contextual fraction with half an unweighted L1 distance, including two disjoint box rows said to have contextual fraction 1 and L1 distance 4. That finite equality is not reconstructed in this module, so the comparison stays owed. The cochain obstruction already recorded at DER-51 is a separate claim and is left unchanged.
 
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))
+- [DER-16808](../dag/derivations/integration/grade_one_agent_1/README.md) · [Grade-one verification](../dag/derivations/integration/grade_one_agent_1/README.md)
 
 <a id="owe-8001"></a>
 

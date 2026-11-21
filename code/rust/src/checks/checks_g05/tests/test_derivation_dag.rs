@@ -54,13 +54,13 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 4130);
-    assert_eq!(summary.total_edges, 9481);
-    assert_eq!(summary.supplies_terms_edges, 4304);
+    assert_eq!(summary.total_nodes, 4146);
+    assert_eq!(summary.total_edges, 9546);
+    assert_eq!(summary.supplies_terms_edges, 4320);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 1429), ("IMAGINED", 10), ("OWED", 2691)]);
-    assert_eq!(summary.lean_modules_verified, 802);
-    assert_eq!(summary.total_lean_theorems, 20952);
+    assert_eq!(counts, vec![("DERIVED", 1445), ("IMAGINED", 10), ("OWED", 2691)]);
+    assert_eq!(summary.lean_modules_verified, 807);
+    assert_eq!(summary.total_lean_theorems, 20977);
 }
 
 #[test]
@@ -382,4 +382,50 @@ fn interval_registration_binds_transitive_imports() {
     inventory.swap(0, index);
     let err = validate_dag_data(&registration_first, &edited, Options::default()).unwrap_err();
     assert!(err.contains(receipt_path) && err.contains("SHA-256 mismatch"), "{err}");
+}
+
+#[test]
+fn agent4_grade_one_rows_link_to_their_registered_proofs() {
+    use std::collections::{BTreeMap, BTreeSet};
+
+    let source = Source::repo();
+    let folder = "dag/derivations/integration/grade_one_agent_4";
+    let table = source.read_text(&format!("{folder}/results.tsv")).unwrap();
+    let matches = source.read_text(&format!("{folder}/Matches.lean")).unwrap();
+    let data = canonical();
+    let nodes: BTreeMap<_, _> = data.g("nodes").items().iter()
+        .map(|n| (n.g("id").as_str().unwrap(), n)).collect();
+    let mut seen = BTreeSet::new();
+    for line in table.lines().skip(1) {
+        let fields: Vec<_> = line.split('\t').collect();
+        let [target, owner, module, theorems, statement, receipt] = fields[..] else {
+            panic!("malformed proof row {line}");
+        };
+        assert!(seen.insert(target), "duplicate {target}");
+        let obligation = nodes[target];
+        assert_eq!(obligation.g("status_detail").as_str(), Some("DISCHARGED_PROOF_OBLIGATION"), "{target}");
+        assert!(obligation.g("statement").as_str().unwrap().starts_with(&format!("Discharged by {owner}. ")));
+        assert!(data.g("edges").items().iter().any(|e| is_edge(e, owner, target)
+            && e.g("kind").as_str() == Some("extends_to")), "{target} lacks its discharge");
+        let proof = nodes[owner];
+        assert_eq!(proof.g("bucket").as_str(), Some("DERIVED"), "{owner}");
+        let art = proof.g("artifacts");
+        assert_eq!(art.g("lean_module").as_str(), Some(module), "{owner}");
+        assert_eq!(art.g("receipt_json").as_str(), Some(receipt), "{owner}");
+        let registered = art.g("lean_theorems").items();
+        assert!(!theorems.is_empty(), "{target} has no named proof");
+        for name in theorems.split_whitespace() {
+            assert!(registered.iter().any(|v| v.as_str() == Some(name)), "{owner} lacks {name}");
+        }
+        if module == "Reasoning.FiniteRecoveryChecks" {
+            assert_eq!(statement, theorems, "{target}");
+        } else {
+            let prefix = format!("theorem {statement}");
+            assert!(matches.lines().any(|l| l.strip_prefix(&prefix).is_some_and(|s| s.starts_with(' '))),
+                "missing statement {statement}");
+        }
+    }
+    let expected = [4861, 4862, 4863, 4864, 4865, 4910, 4911, 4951, 4959, 4982, 6015, 6023, 6308, 6311, 6320, 6337]
+        .map(|i| format!("OWE-{i}"));
+    assert_eq!(seen, expected.iter().map(String::as_str).collect());
 }
