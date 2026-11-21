@@ -664,3 +664,8 @@
 {"action": "added", "blob": "a3567febeb484110e924ce35f7ac89791e625366", "destination": "lean4/tfqm/GenesisFspBridge.contract.score.yaml", "mode": "100644", "source": "GenesisFspBridge.contract.score.yaml"}
 {"action": "added", "blob": "20a2f5d5be769142d4ace2c93c2697584954e7bc", "destination": "lean4/tfqm/GenesisFspBridge.lean", "mode": "100644", "source": "GenesisFspBridge.lean"}
 {"action": "added", "blob": "6465516d02f1255fa4fdf703500e7c0534cd626d", "destination": "lean4/tfqm/GenesisHottHorns.contract.score.yaml", "mode": "100644", "source": "GenesisHottHorns.contract.score.yaml"}
+{"action": "added", "blob": "3d66c693ae0c4f76017ea45b808cba06fa2edfe4", "destination": "lean4/tfqm/GenesisHottHorns.lean", "mode": "100644", "source": "GenesisHottHorns.lean"}
+{"action": "added", "blob": "bb499fe3818667d0ed19f6a1f3359ab0bfe48fb5", "destination": "lean4/tfqm/GenesisHottModel.contract.score.yaml", "mode": "100644", "source": "GenesisHottModel.contract.score.yaml"}
+{"action": "added", "blob": "a7ab87e779ca2bc5e2d274dbc870a3dd68f7da7f", "destination": "lean4/tfqm/GenesisHottModel.lean", "mode": "100644", "source": "GenesisHottModel.lean"}
+{"action": "added", "blob": "889bdd4bc985b38c4871fbd36212d0654938d01f", "destination": "lean4/tfqm/GenesisHottShadow.contract.score.yaml", "mode": "100644", "source": "GenesisHottShadow.contract.score.yaml"}
+{"action": "added", "blob": "63dac44b8d497189009375d1d5651d87ef761517", "destination": "lean4/tfqm/GenesisHottShadow.lean", "mode": "100644", "source": "GenesisHottShadow.lean"}
