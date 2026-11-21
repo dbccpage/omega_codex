@@ -1,0 +1,63 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/AgentFour/Remainder.lean",
+  "source_sha256": "84243f2e1d93f63aaeba86f59ac64c09bfe89edb5bafc0cbb7c64548e54ee47d",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 18,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "singleton_fails_c0": [],
+    "total_matches_source": [
+      "propext"
+    ],
+    "zero_scale_unconditional": [
+      "propext",
+      "Quot.sound"
+    ],
+    "duplicate_presentation": [
+      "propext"
+    ],
+    "zero_middle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nat_beq_without_choice": [],
+    "left_projection_counterexample": [],
+    "normal_count_lost": [
+      "propext"
+    ],
+    "pilot_exact_and_hidden": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identifying_collision": [],
+    "support_size_floor": [
+      "propext"
+    ],
+    "maximal_op_prefix": [
+      "propext"
+    ],
+    "severity_join": [
+      "propext"
+    ],
+    "stable_key_tie": [],
+    "scanned_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mertens_endpoints": [],
+    "assignment_heading": [
+      "propext"
+    ],
+    "literal_scorer_calls": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
