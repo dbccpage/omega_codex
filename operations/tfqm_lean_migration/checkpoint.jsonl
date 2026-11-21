@@ -1864,3 +1864,8 @@
 {"action": "added", "blob": "bec47b4721f881e156fa6cb4b60545f7e6dd50f8", "destination": "lean4/tfqm/PrimitiveDifferenceBridge.contract.score.yaml", "mode": "100644", "source": "PrimitiveDifferenceBridge.contract.score.yaml"}
 {"action": "added", "blob": "567c612cf65f6b6fe42e19b0a053a6c63a7f80ba", "destination": "lean4/tfqm/PrimitiveDifferenceBridge.lean", "mode": "100644", "source": "PrimitiveDifferenceBridge.lean"}
 {"action": "added", "blob": "9f714a6716b3f9d802822d47ad1cd921e4c1226c", "destination": "lean4/tfqm/PrimitiveLiftCandidate.contract.score.yaml", "mode": "100644", "source": "PrimitiveLiftCandidate.contract.score.yaml"}
+{"action": "added", "blob": "d3ea4ed96e8ba6698b15b7aaa18962cc852372f2", "destination": "lean4/tfqm/PrimitiveLiftCandidate.lean", "mode": "100644", "source": "PrimitiveLiftCandidate.lean"}
+{"action": "added", "blob": "a40b3fba22215c7da1d38d861a4ba4a4d582a36e", "destination": "lean4/tfqm/PrimitiveLiftCertificate.contract.score.yaml", "mode": "100644", "source": "PrimitiveLiftCertificate.contract.score.yaml"}
+{"action": "added", "blob": "4eac1df6954e54c9678d629de66e23ff1859e0d4", "destination": "lean4/tfqm/PrimitiveLiftCertificate.lean", "mode": "100644", "source": "PrimitiveLiftCertificate.lean"}
+{"action": "added", "blob": "37e5066e00c4b56cccbb2b9dbfdda5868e82a93b", "destination": "lean4/tfqm/PrimitiveObstructionPipeline.contract.score.yaml", "mode": "100644", "source": "PrimitiveObstructionPipeline.contract.score.yaml"}
+{"action": "added", "blob": "238352351aa4ca5cd0aa65ed0600130f43d86f2c", "destination": "lean4/tfqm/PrimitiveObstructionPipeline.lean", "mode": "100644", "source": "PrimitiveObstructionPipeline.lean"}
