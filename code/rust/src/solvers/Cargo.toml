@@ -1,0 +1,50 @@
+[package]
+autoexamples = false
+autobins = false
+autotests = false
+name = "engine_solvers"
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+edition = "2021"
+description = "Canonical solver/certifier set for the engine"
+
+# Upstream doctests are not built here; unit tests are enabled.
+[lib]
+doctest = false
+
+[dependencies]
+engine_category_theory = { path = "../category_theory" }
+engine_policy = { path = "../core/policy" }
+
+engine_types = { path = "../core/types" }
+linear_algebra = { path = "../linear_algebra" }
+engine_homology = { path = "../homology" }
+engine_functional = { path = "../functional" }
+engine_kernel = { path = "../core/kernel" }
+engine_combinatorics = { path = "../combinatorics" }
+engine_holonomy = { path = "../holonomy" }
+engine_number_theory = { path = "../number_theory" }
+engine_homotopy_type_theory = { path = "../homotopy_type_theory" }
+# hodge_global_evaluator implements lggr_evaluation::v2::GlobalEvaluatorReplay in the lib
+# target. lggr_evaluation must never depend on engine_solvers (that WOULD cycle).
+lggr_evaluation = { path = "../lggr/evaluation" }
+nalgebra = "0.33"
+num-bigint = "0.4"
+num-rational = "0.4"
+num-traits = "0.2"
+thiserror = "2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+rand = "0.8"
+blake3 = "1.5"
+num-complex = { version = "0.4.6", features = ["serde"] }
+sprs = "0.11"
+rand_distr = "0.4"
+hex = "0.4"
+
+[dev-dependencies]
+engine_replay = { path = "../core/replay" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+

@@ -31,7 +31,7 @@ pub use crate::cert_channel_capacity::{
     hidden_mass_l2_on_subspace, DetectorCapacityError, DETECTOR_CAPACITY_COMPARISON_TOLERANCE,
 };
 
-pub use engine_epk::lggr_v::{
+pub use lggr_evaluation::lggr_v::{
     check_soundness, verify_unsoundness_witness, LggrSoundnessError, LggrSoundnessReport,
     LGGR_SOUNDNESS_SCHEMA, MAX_LGGR_CELLS,
 };
