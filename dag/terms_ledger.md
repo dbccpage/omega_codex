@@ -22,7 +22,7 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 - Catalog terms: 116 (`OPEN`: 90, retired: 26)
 - `S0_lean_core_host` holders: 1507
 - `recovered_claim_intake_2026_11_16` holders: 2401
-- Open obligations (`next_owed`): 2141 open, 1784 ready
+- Open obligations (`next_owed`): 2136 open, 1779 ready
 
 ## Catalog
 
