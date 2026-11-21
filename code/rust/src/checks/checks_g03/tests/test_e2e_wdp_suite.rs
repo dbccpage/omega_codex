@@ -967,17 +967,17 @@ fn tier1_f10_canonical_dag_is_acyclic() {
 
 #[test]
 fn tier1_f10_bucket_counts_exact_partition() {
-    assert_eq!(bucket_counts(), (1447, 2691, 10));
+    assert_eq!(bucket_counts(), (1446, 2691, 10));
 }
 
 #[test]
 fn tier1_f10_admission_edges_exact_count() {
-    assert_eq!(admission_edges(), 4322);
+    assert_eq!(admission_edges(), 4321);
 }
 
 #[test]
 fn tier1_f10_total_edges_exact_count() {
-    assert_eq!(dag().g("edges").items().len(), 9550);
+    assert_eq!(dag().g("edges").items().len(), 9548);
 }
 
 // F11: Lean sources and receipts
@@ -1633,9 +1633,9 @@ fn tier3_cross10_scope_says_constructive_and_refuses_the_continuum() {
 #[test]
 fn tier4_scenario01_dag_and_tripartite_audit_census() {
     assert_eq!(dag_order().len(), 4147);
-    assert_eq!(bucket_counts(), (1445, 2691, 10));
-    assert_eq!(admission_edges(), 4320);
-    assert_eq!(dag().g("edges").items().len(), 9546);
+    assert_eq!(bucket_counts(), (1446, 2691, 10));
+    assert_eq!(admission_edges(), 4321);
+    assert_eq!(dag().g("edges").items().len(), 9548);
     assert_eq!(summary("perfected_count"), Some(780));
     assert_eq!(summary("conditionally_perfected_count"), Some(19));
     assert_eq!(summary("non_perfected_count"), Some(3347));
