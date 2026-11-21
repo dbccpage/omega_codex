@@ -14,6 +14,20 @@ theorem swap_involution {M : Type} [DecidableEq M] (a b x : M) :
   by_cases h : a = b <;> by_cases ha : x = a <;> by_cases hb : x = b <;>
     simp_all [swap]
 
+/-- The abstract version only uses reversal of a distinct ordered pair by an
+actual permutation. This is the off-diagonal transitivity term on the worksheet. -/
+theorem empty_on_exchangeable_pairs {M : Type} (r : M → M → Prop)
+    (strict : ∀ x, ¬ r x x) (trans : ∀ x y z, r x y → r y z → r x z)
+    (exchange : ∀ a b : M, a ≠ b → ∃ f g : M → M,
+      (∀ x, g (f x) = x) ∧ (∀ x, f (g x) = x) ∧ f a = b ∧ f b = a)
+    (inv : ∀ f g : M → M, (∀ x, g (f x) = x) → (∀ x, f (g x) = x) →
+      ∀ x y, r x y → r (f x) (f y)) (a b : M) : ¬ r a b := by
+  intro ab
+  obtain ⟨f,g,left,right,ha,hb⟩ := exchange a b (fun e => strict b (e ▸ ab))
+  have ba := inv f g left right a b ab
+  rw [ha,hb] at ba
+  exact strict a (trans a b a ab ba)
+
 /-- Invariance under every permutation includes each transposition. -/
 theorem symmetric_strict_order_empty {M : Type} [DecidableEq M] (r : M → M → Prop)
     (strict : ∀ x, ¬ r x x) (trans : ∀ x y z, r x y → r y z → r x z)
@@ -80,6 +94,17 @@ theorem even_disjoint_cost {I : Type} (g : I → Int → Int) (u v : I → Int)
   | cons i rest ih =>
     obtain h | h := disjoint i <;>
       simp [sectorCost, even, h, zero] at ih ⊢ <;> omega
+
+theorem independent_sign_changes {I : Type} (g : I → Int → Int) (u v : I → Int)
+    (even : ∀ i x, g i (-x) = g i x) (signs : ∀ i, v i = u i ∨ v i = -u i)
+    (indices : List I) : sectorCost g v indices = sectorCost g u indices := by
+  unfold sectorCost
+  apply congrArg List.sum
+  apply List.map_congr_left
+  intro i _
+  rcases signs i with h | h
+  · rw [h]
+  · rw [h, even]
 
 theorem square_cost_breaks_homogeneity :
     (∀ x : Int, (-x)*(-x) = x*x) ∧ (2: Int)*2 ≠ 2*(1*1) :=

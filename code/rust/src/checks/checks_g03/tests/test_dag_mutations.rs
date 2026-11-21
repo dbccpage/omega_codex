@@ -252,7 +252,7 @@ fn top_level_bucket_count_mismatch_fails_and_recovers() {
             saved
         },
         |d, saved| derived(d).set("count", saved),
-        &["Bucket count mismatch for DERIVED: declared=999, actual=1437"],
+        &["Bucket count mismatch for DERIVED: declared=999, actual=1462"],
     );
 }
 

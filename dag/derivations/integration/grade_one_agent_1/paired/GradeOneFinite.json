@@ -1,12 +1,12 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/GradeOneFinite.lean",
-  "source_sha256": "2cce6b6f46785e84ee068e0adb72fbf5a69d3eecd87d6f590b50009d8aef0325",
+  "source_sha256": "5681b9b96bc485807060c46057b05afcd7ef8809f827fab8a3e908f9ecd94bc6",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 13,
+  "theorems_checked": 15,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -16,6 +16,7 @@
     "swap_involution": [
       "propext"
     ],
+    "empty_on_exchangeable_pairs": [],
     "symmetric_strict_order_empty": [
       "propext"
     ],
@@ -28,6 +29,10 @@
       "Quot.sound"
     ],
     "even_disjoint_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "independent_sign_changes": [
       "propext",
       "Quot.sound"
     ],

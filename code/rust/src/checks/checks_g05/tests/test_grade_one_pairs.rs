@@ -96,8 +96,11 @@ fn augmented_reports_and_words() {
 
 #[test]
 fn excluded_outcome_and_symmetric_orders() {
-    let allowed = [false, true];
-    assert!(!allowed[0] && allowed[1]);
+    // Both models forbid the first successor. The second model still has a
+    // reachable goal, so forbidding that edge does not justify pruning the action.
+    let successors = [vec![1usize], vec![1, 2]];
+    assert!(successors.iter().all(|model| !model.contains(&0)));
+    assert!(successors.iter().any(|model| model.contains(&2)));
     // Exhaust all strict relations on three letters and all transpositions.
     for r in 0u32..512 {
         let rel = |a: u32, b: u32| r & (1 << (3 * a + b)) != 0;
@@ -247,6 +250,20 @@ fn weights_mixer_and_bit_shadow() {
             assert_eq!(p == Q::from_integer(0), a == 0);
         }
     }
+    let normalize = |w: [Q; 2]| {
+        let total = w[0] + w[1];
+        (total != Q::from_integer(0)).then(|| w.map(|x| x / total))
+    };
+    let profiles = [[0, 1], [1, 0], [1, 1], [1, 2], [2, 4], [3, 5]].map(|w| w.map(Q::from_integer));
+    for u in profiles {
+        let report = normalize(u).unwrap();
+        assert_eq!(normalize(report), Some(report));
+        for v in profiles {
+            let scale = (u[0] + u[1]) / (v[0] + v[1]);
+            assert_eq!(Some(report) == normalize(v), u == v.map(|x| x * scale));
+        }
+    }
+    assert_eq!(normalize([Q::from_integer(0); 2]), None);
     let cases = [(1, 1), (-1, -1), (0, 0)];
     assert_eq!(cases.map(|(a, b)| a + b), [2, -2, 0]);
     assert_eq!([2i32, 0, 0].map(|v| v * v).iter().sum::<i32>(), 4);
@@ -380,6 +397,10 @@ fn boundary_and_uncoded_interpretation() {
         assert_eq!(degree, [0; 4]);
     }
     assert_ne!(boundary.map(|(s, _, _)| s), boundary.map(|(s, _, _)| -s));
+    let triangles = [[0, 1, 2], [0, 1, 3], [0, 2, 3], [1, 2, 3]];
+    let tetrahedra: Vec<[u8; 4]> = vec![];
+    assert!((0..4).all(|v| triangles.iter().any(|face| !face.contains(&v))));
+    assert!(!tetrahedra.contains(&[0, 1, 2, 3]));
     // All unary Boolean operations can be assigned to the uncoded input.
     for f in 0u8..4 {
         for b in [false, true] {
@@ -504,7 +525,8 @@ fn truthful_guards_and_filling_the_cycle() {
                 if a == 0 && b == 0 && c == 0 {
                     assert_eq!(cost, 1);
                 }
-                assert_eq!(Some(residual.iter().sum::<i32>()), Some(1));
+                let face_reading = |filled: bool| filled.then(|| residual.iter().sum::<i32>());
+                assert_eq!((face_reading(false), face_reading(true)), (None, Some(1)));
             }
         }
     }
@@ -576,8 +598,18 @@ fn local_moves_and_cycle_minima() {
             assert_eq!(run(s, &[2, 1]), Some(t));
         }
     }
+    let paths = [vec![1, 2], vec![2, 1], vec![2, 1, 3, -3]];
+    assert!(paths.iter().all(|p| p.iter().sum::<i32>() == 3));
     // For every potential the cycle gradients telescope. Test both signs of
     // circulation and the potential concentrating the full defect on one edge.
+    // Two length-three cycles share their only defective edge. A single
+    // correction repairs both cycles, whereas the sum of their two costs is 2.
+    let shared = [1i32, 0, 0, 0, 0];
+    assert_eq!(
+        (shared[0] + shared[1] + shared[2]).abs() + (shared[0] + shared[3] + shared[4]).abs(),
+        2
+    );
+    assert_eq!(shared.iter().map(|h| h.abs()).sum::<i32>(), 1);
     for data in [vec![1, 0, 0], vec![-2, 3, -4, 1], vec![1, 0, 2, 1, 0]] {
         let circ: i32 = data.iter().sum();
         let mut f = vec![0; data.len()];
@@ -608,4 +640,90 @@ fn finite_descent_exhausts_the_budget() {
         assert_eq!(reachable, [0].into_iter().collect());
         assert!(reachable.into_iter().flat_map(|n| 0..n).next().is_none());
     }
+}
+
+#[test]
+fn all_62_rows_bind_both_evidence_paths() {
+    use codex_check_common::{dag, repo_path};
+    use std::collections::BTreeMap;
+    let graph = dag().unwrap();
+    let nodes: BTreeMap<_, _> = graph["nodes"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|n| (n["id"].as_str().unwrap(), n))
+        .collect();
+    let edges: BTreeSet<_> = graph["edges"]
+        .as_array()
+        .unwrap()
+        .iter()
+        .filter(|e| e["kind"] == "extends_to")
+        .map(|e| (e["from"].as_str().unwrap(), e["to"].as_str().unwrap()))
+        .collect();
+    let index = std::fs::read_to_string(repo_path(
+        "dag/derivations/integration/grade_one_agent_1/queue.tsv",
+    ))
+    .unwrap();
+    let mut lines = index.lines();
+    let header: Vec<_> = lines.next().unwrap().split('\t').collect();
+    let mut seen = BTreeSet::new();
+    for line in lines {
+        let fields: Vec<_> = line.split('\t').collect();
+        assert_eq!(fields.len(), header.len());
+        let row: BTreeMap<_, _> = header.iter().copied().zip(fields).collect();
+        let (owe, der) = (row["obligation"], row["evidence_owner"]);
+        assert!(seen.insert(owe));
+        assert_eq!(row["status"], "closed");
+        assert_eq!(
+            nodes[owe]["status_detail"], "DISCHARGED_PROOF_OBLIGATION",
+            "{owe}"
+        );
+        assert!(edges.contains(&(der, owe)), "{der} -> {owe}");
+        let artifacts = &nodes[der]["artifacts"];
+        assert_eq!(row["lean_module"], artifacts["lean_file"].as_str().unwrap());
+        assert_eq!(
+            row["lean_receipt"],
+            artifacts["receipt_json"].as_str().unwrap()
+        );
+        let receipt: serde_json::Value =
+            serde_json::from_slice(&std::fs::read(repo_path(row["lean_receipt"])).unwrap())
+                .unwrap();
+        assert_eq!(receipt["verified"], true);
+        let mut deps = BTreeSet::new();
+        for th in row["lean_theorems"].split_whitespace() {
+            assert!(
+                artifacts["lean_theorems"]
+                    .as_array()
+                    .unwrap()
+                    .iter()
+                    .any(|v| v == th),
+                "{owe}: {th}"
+            );
+            for ax in receipt["dependencies"][th].as_array().unwrap() {
+                deps.insert(ax.as_str().unwrap());
+            }
+        }
+        let expected = if deps.is_empty() {
+            "none".to_owned()
+        } else {
+            deps.into_iter().collect::<Vec<_>>().join(" ")
+        };
+        assert_eq!(expected, row["axioms"]);
+        for spec in row["rust_tests"].split(" | ") {
+            let (file, names) = spec.split_once('#').unwrap();
+            assert!(
+                artifacts["rust_checks"]
+                    .as_array()
+                    .unwrap()
+                    .iter()
+                    .any(|v| v == file),
+                "{owe}: {file}"
+            );
+            let src = std::fs::read_to_string(repo_path(file)).unwrap();
+            for name in names.split(',') {
+                assert!(src.contains(&format!("fn {name}(")), "{owe}: {name}");
+            }
+        }
+    }
+    assert_eq!(seen.len(), 62);
 }
