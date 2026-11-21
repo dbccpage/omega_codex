@@ -1,0 +1,74 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeTwoAgentSix.lean",
+  "source_sha256": "86816c6cd27a13befc56d6b28a73e4164aa65cb8412351c4d618c24cbd162fa8",
+  "direct_imports": {
+    "lean4/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2"
+  },
+  "import_closure": {
+    "lean4/Reasoning/GradeOne/FiniteGraphs.lean": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "refine_is_kernel_meet": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refine_is_coarsest": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ising_char_poly_factorization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counter_live_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counter_twice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counter_moore_state_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "counterfactual_membership": [
+      "propext",
+      "Quot.sound"
+    ],
+    "precondition_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shown_from_complete_cases": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refuted_from_one_case": [
+      "propext",
+      "Quot.sound"
+    ],
+    "missing_case_refuses_shown": [],
+    "separation_blocks_identification": [],
+    "release_valid_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diamond_chord_defect_census": [
+      "propext"
+    ],
+    "prism_chord_defect_census": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "35593f17c10eacc084b154875f09bedd9c4d51a80dfed78886e2166fb0533387"
+}

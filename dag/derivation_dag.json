@@ -9532,6 +9532,17 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.GradeTwoAgentSix",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwoAgentSix.lean",
+      "receipt": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -95502,7 +95513,7 @@
       "id": "OWE-4683",
       "code": "INTAKE-4683",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Legacy observation_cost.rs computes fixed vs adaptive query cost with exact prices (DER-152 states …",
       "statement": "Recovered claim (low value): Legacy observation_cost.rs computes fixed vs adaptive query cost with exact prices (DER-152 states adaptive 2 vs fixed 3 in Lean); no Omega Rust Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md (sha256 f6ba84becfb2), row observation_cost.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -95519,7 +95530,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -96205,7 +96217,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p01.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p01.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -96280,7 +96293,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -96507,7 +96521,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_5.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_5.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -96582,7 +96597,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -96716,7 +96732,7 @@
       "id": "OWE-4731",
       "code": "INTAKE-4731",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Least report repair: splitting report classes by question answers terminates at the partition 'equal …",
       "statement": "Recovered claim (low value): Least report repair: splitting report classes by question answers terminates at the partition 'equal report and equal answer row on every question' (meet of the report kernel and question-family kernel), verified pairwise. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g4_top_finite_2.md (sha256 4c769f584169), T:finite_report_repair.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -96733,7 +96749,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g4_top_finite_2.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g4_top_finite_2.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -97161,7 +97178,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -97413,7 +97431,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_11.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_11.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -97750,7 +97769,7 @@
       "id": "OWE-4772",
       "code": "INTAKE-4772",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Two-site transverse Ising characteristic polynomial (x^2-J^2)(x^2-J^2-4h^2)",
       "statement": "Recovered claim (low value): Two-site transverse Ising characteristic polynomial (x^2-J^2)(x^2-J^2-4h^2) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md (sha256 57ee5fc68794), ising row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -97767,7 +97786,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -98052,7 +98072,7 @@
       "id": "OWE-4784",
       "code": "INTAKE-4784",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Bounded counter Moore machine has (d+1)(d+2)/2+2 states",
       "statement": "Recovered claim (low value): Bounded counter Moore machine has (d+1)(d+2)/2+2 states Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md (sha256 0f7f4b4f866b), counter row. The reader could not decide whether a node carries it (TFQ-0628). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -98069,7 +98089,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -98878,7 +98899,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -98903,7 +98925,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -99136,7 +99159,7 @@
       "id": "OWE-4827",
       "code": "INTAKE-4827",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Brute-force spanning-tree counts of the diamond (4 vertices, 5 edges) and prism (6 vertices, 9 edges) and …",
       "statement": "Recovered claim (low value): Brute-force spanning-tree counts of the diamond (4 vertices, 5 edges) and prism (6 vertices, 9 edges) and how many trees leave a chord defect for one cochain Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md (sha256 461b745a90d7), row coupled_relational_operad.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -99153,7 +99176,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -99510,7 +99534,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -100553,7 +100578,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -100578,7 +100604,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -100679,7 +100706,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -106465,7 +106493,7 @@
       "id": "OWE-6118",
       "code": "INTAKE-6118",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Counterfactual: abduce every background consistent with the observation, rerun each with one variable …",
       "statement": "Recovered claim (low value): Counterfactual: abduce every background consistent with the observation, rerun each with one variable forced and the same background; the answer is the set of values, never a pick. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/same_background/lean/SameBackground.lean:pos_answer_exact,own_neg_same_background. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/same-background-twins; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -106482,7 +106510,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -106540,7 +106569,7 @@
       "id": "OWE-6121",
       "code": "INTAKE-6121",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "A release manifest links every in-scope claim to a test or one of four obligation kinds; frontier = claims …",
       "statement": "Recovered claim (low value): A release manifest links every in-scope claim to a test or one of four obligation kinds; frontier = claims with no test; no self-certification or authority effect. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/scoped_release/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/scoped-release; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -106557,7 +106586,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -106952,7 +106982,7 @@
       "id": "OWE-6137",
       "code": "INTAKE-6137",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Hoare triples over a finite Nat interval with x:=x+c: shown needs exactly the precondition values as …",
       "statement": "Recovered claim (low value): Hoare triples over a finite Nat interval with x:=x+c: shown needs exactly the precondition values as witness, refuted needs one counterexample; unwitnessed 'shown' stays unproved. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/witnessed_triples/lean/WitnessedTriples.lean. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/witnessed-triples; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/witnessed_triples/spec.py; pfp/infrastructure/tower_research/level_engine/payload/witnessed_triples/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -106969,7 +106999,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -112526,7 +112557,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -112626,7 +112658,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     },
@@ -166003,6 +166036,239 @@
           "dag/derivations/FILE_RECEIPTS.tsv",
           "dag/derivations/integration/grade2_agent2/contracts.md",
           "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-34731",
+      "code": "GRADE-TWO-RESULT-4731",
+      "title": "Coarsest finite report repair",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Recursive splitting by the listed answers yields the meet of report and answer kernels. Every adequate refinement of the report kernel is contained in that meet.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "lean_module": "Reasoning.GradeTwoAgentSix",
+        "receipt_json": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+        "lean_theorems": [
+          "refine_is_kernel_meet",
+          "refine_is_coarsest"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_agent_6/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-34772",
+      "code": "GRADE-TWO-RESULT-4772",
+      "title": "Two-site open Ising determinant",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The characteristic determinant of the two-site one-bond transverse Ising matrix factors as (x²−J²)(x²−J²−4h²), as an integer polynomial identity.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "lean_module": "Reasoning.GradeTwoAgentSix",
+        "receipt_json": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+        "lean_theorems": [
+          "ising_char_poly_factorization"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_agent_6/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-34784",
+      "code": "GRADE-TWO-RESULT-4784",
+      "title": "Bounded counter carrier cardinality",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The carrier at depths r from zero through d has r+1 clips per depth. With distinct guard-refusal and context-exhausted outputs its cardinality is (d+1)(d+2)/2+2.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "lean_module": "Reasoning.GradeTwoAgentSix",
+        "receipt_json": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+        "lean_theorems": [
+          "counter_live_count",
+          "counter_twice",
+          "counter_moore_state_count"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_agent_6/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-34827",
+      "code": "GRADE-TWO-RESULT-4827",
+      "title": "Diamond and prism chord-defect census",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "At the stated oriented graph and cochain inputs the tree-rooted residual masses are positive for all eight diamond and all 75 prism spanning trees.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "lean_module": "Reasoning.GradeTwoAgentSix",
+        "receipt_json": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+        "lean_theorems": [
+          "diamond_chord_defect_census",
+          "prism_chord_defect_census"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g06/tests/test_grade_two_graph_replay.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_agent_6/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36118",
+      "code": "GRADE-TWO-RESULT-6118",
+      "title": "Exact same-background answer set",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For a supplied background list, consistency test and rerun with forced variable, the output contains exactly the values obtained by rerunning each consistent background at that same background.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "lean_module": "Reasoning.GradeTwoAgentSix",
+        "receipt_json": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+        "lean_theorems": [
+          "counterfactual_membership"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_agent_6/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36121",
+      "code": "GRADE-TWO-RESULT-6121",
+      "title": "Scoped release manifest verification",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "With resolved test indexes and four typed obligation kinds, the release check is true exactly for covered claims, the precise untested frontier, and false self-certification and authority flags.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "lean_module": "Reasoning.GradeTwoAgentSix",
+        "receipt_json": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+        "lean_theorems": [
+          "release_valid_iff"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_agent_6/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36137",
+      "code": "GRADE-TWO-RESULT-6137",
+      "title": "Witnessed triples on finite Nat intervals",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The precondition enumeration is exact. Complete successful cases establish the triple, a failing member refutes it, and omitting a member defeats completeness.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "lean_module": "Reasoning.GradeTwoAgentSix",
+        "receipt_json": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+        "lean_theorems": [
+          "precondition_exact",
+          "shown_from_complete_cases",
+          "refuted_from_one_case",
+          "missing_case_refuses_shown"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_agent_6/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-34883",
+      "code": "GRADE-TWO-RESULT-4883",
+      "title": "Standing separation blocks profile identification",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A standing inequality on two observed profiles conflicts with identifying those profiles. The terminal census on the sealed Reading P program is a separate historical result.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwoAgentSix.lean",
+        "lean_module": "Reasoning.GradeTwoAgentSix",
+        "receipt_json": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+        "lean_theorems": [
+          "separation_blocks_identification"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_agent_6/README.md"
         ]
       }
     }
@@ -229487,6 +229753,120 @@
       "to": "OWE-6131",
       "kind": "extends_to",
       "note": "Prices the missing totality term with a finite counterexample."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34731",
+      "kind": "supplies_terms",
+      "note": "Theorems checked under the pinned Lean core host."
+    },
+    {
+      "from": "DER-34731",
+      "to": "OWE-4731",
+      "kind": "extends_to",
+      "note": "Discharge on the terms of the verified declarations. refine_is_kernel_meet, refine_is_coarsest."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34772",
+      "kind": "supplies_terms",
+      "note": "Theorems checked under the pinned Lean core host."
+    },
+    {
+      "from": "DER-34772",
+      "to": "OWE-4772",
+      "kind": "extends_to",
+      "note": "Discharge on the terms of the verified declarations. ising_char_poly_factorization."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34784",
+      "kind": "supplies_terms",
+      "note": "Theorems checked under the pinned Lean core host."
+    },
+    {
+      "from": "DER-34784",
+      "to": "OWE-4784",
+      "kind": "extends_to",
+      "note": "Discharge on the terms of the verified declarations. counter_live_count, counter_twice, counter_moore_state_count."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34827",
+      "kind": "supplies_terms",
+      "note": "Theorems checked under the pinned Lean core host."
+    },
+    {
+      "from": "DER-34827",
+      "to": "OWE-4827",
+      "kind": "extends_to",
+      "note": "Discharge on the terms of the verified declarations. diamond_chord_defect_census, prism_chord_defect_census."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36118",
+      "kind": "supplies_terms",
+      "note": "Theorems checked under the pinned Lean core host."
+    },
+    {
+      "from": "DER-36118",
+      "to": "OWE-6118",
+      "kind": "extends_to",
+      "note": "Discharge on the terms of the verified declarations. counterfactual_membership."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36121",
+      "kind": "supplies_terms",
+      "note": "Theorems checked under the pinned Lean core host."
+    },
+    {
+      "from": "DER-36121",
+      "to": "OWE-6121",
+      "kind": "extends_to",
+      "note": "Discharge on the terms of the verified declarations. release_valid_iff."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36137",
+      "kind": "supplies_terms",
+      "note": "Theorems checked under the pinned Lean core host."
+    },
+    {
+      "from": "DER-36137",
+      "to": "OWE-6137",
+      "kind": "extends_to",
+      "note": "Discharge on the terms of the verified declarations. precondition_exact, shown_from_complete_cases, refuted_from_one_case, missing_case_refuses_shown."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34883",
+      "kind": "supplies_terms",
+      "note": "Theorems checked under the pinned Lean core host."
+    },
+    {
+      "from": "DER-34883",
+      "to": "OWE-4883",
+      "kind": "extends_to",
+      "note": "Independent reduction on the stated profiles. separation_blocks_identification."
+    },
+    {
+      "from": "DER-340",
+      "to": "OWE-4683",
+      "kind": "extends_to",
+      "note": "Existing finite exact-price owner: fixedOpt_spec, adaptiveOpt_spec, V_bellman, same_rational_prices, fixedTable_complete, bellmanTable_complete. DER-152 supplies the unit-price fixture."
+    },
+    {
+      "from": "TFQ-0628",
+      "to": "DER-34784",
+      "kind": "derives",
+      "note": "Counter clip classes at a fixed depth supply the live-state count."
+    },
+    {
+      "from": "DER-24796",
+      "to": "DER-34827",
+      "kind": "derives",
+      "note": "Reuses the finite graph owner for subset enumeration and propagation."
     }
   ],
   "terms_catalog": {
@@ -229609,7 +229989,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1866,
+      "count": 1874,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {

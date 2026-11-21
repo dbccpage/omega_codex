@@ -1,0 +1,8 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade_two_agent_6"
+
+[[lean_lib]]
+name = "GradeTwoAgentSix"
+srcDir = "lean4"
+roots = ["Reasoning.GradeTwoAgentSix", "Reasoning.GradeOne.FiniteGraphs"]
