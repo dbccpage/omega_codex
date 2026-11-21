@@ -424,3 +424,8 @@
 {"action": "added", "blob": "ecb3bc79a5d1f1772ed2b13a8488c198b6cb0007", "destination": "lean4/tfqm/ExactRatPoly.contract.score.yaml", "mode": "100644", "source": "ExactRatPoly.contract.score.yaml"}
 {"action": "added", "blob": "8ae9bb8adbd7de21d89c93cb57e10f1cd185452f", "destination": "lean4/tfqm/ExactRatPoly.lean", "mode": "100644", "source": "ExactRatPoly.lean"}
 {"action": "added", "blob": "79a20e83e1c93601c6f615aa1e0b2e43e85a1bc4", "destination": "lean4/tfqm/ExportSzollosiCoefficients.contract.score.yaml", "mode": "100644", "source": "ExportSzollosiCoefficients.contract.score.yaml"}
+{"action": "added", "blob": "74171cce9b290b22669a0bd149ddac5c5dc701a0", "destination": "lean4/tfqm/ExportSzollosiCoefficients.lean", "mode": "100644", "source": "ExportSzollosiCoefficients.lean"}
+{"action": "added", "blob": "d3f19c8338db82f2fe5d605589a8ed176877460c", "destination": "lean4/tfqm/ExportSzollosiSystem.contract.score.yaml", "mode": "100644", "source": "ExportSzollosiSystem.contract.score.yaml"}
+{"action": "added", "blob": "efb3bec2586208b4195f9635fc97570af6c525f0", "destination": "lean4/tfqm/ExportSzollosiSystem.lean", "mode": "100644", "source": "ExportSzollosiSystem.lean"}
+{"action": "added", "blob": "774d50677955977b7a48375738f81796a71f5cf6", "destination": "lean4/tfqm/Expressivity.contract.score.yaml", "mode": "100644", "source": "Expressivity.contract.score.yaml"}
+{"action": "added", "blob": "873038a25a32f752b662a28274221e59e5140153", "destination": "lean4/tfqm/Expressivity.lean", "mode": "100644", "source": "Expressivity.lean"}
