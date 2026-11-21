@@ -1734,3 +1734,8 @@
 {"action": "added", "blob": "9c72d4ad9b395cd27fef1ff1536e4db7488e6e29", "destination": "lean4/tfqm/MultiChartTransitionCocycle.lean", "mode": "100644", "source": "MultiChartTransitionCocycle.lean"}
 {"action": "added", "blob": "2be975f8a1fc7c44c28cd252052b00537847be08", "destination": "lean4/tfqm/NativeHistoryCost.contract.score.yaml", "mode": "100644", "source": "NativeHistoryCost.contract.score.yaml"}
 {"action": "added", "blob": "6c8cb24ee1820830130e3528652d9820ee7b54cb", "destination": "lean4/tfqm/NativeHistoryCost.lean", "mode": "100644", "source": "NativeHistoryCost.lean"}
+{"action": "added", "blob": "987fbec222ea98584e9acc450b3f78ee34852fb5", "destination": "lean4/tfqm/NativeHistoryGuard.contract.score.yaml", "mode": "100644", "source": "NativeHistoryGuard.contract.score.yaml"}
+{"action": "added", "blob": "b1aa25447f185a2b5570dbfc9adaf7c620c38d73", "destination": "lean4/tfqm/NativeHistoryGuard.lean", "mode": "100644", "source": "NativeHistoryGuard.lean"}
+{"action": "added", "blob": "88ce2165f016948dcfe54f4150cef9c20b205ba9", "destination": "lean4/tfqm/NoSignalling.contract.score.yaml", "mode": "100644", "source": "NoSignalling.contract.score.yaml"}
+{"action": "reused", "blob": "a93091485fd0bd441eda43f47b27c16eb6ddadb2", "destination": "lean4/NoSignalling.lean", "mode": "100644", "source": "NoSignalling.lean"}
+{"action": "added", "blob": "9a32011a55362a8934a3654b3daec746b48f8803", "destination": "lean4/tfqm/NoSignallingCore.contract.score.yaml", "mode": "100644", "source": "NoSignallingCore.contract.score.yaml"}
