@@ -1,6 +1,6 @@
 //! Replays the P0 public laws as exact rationals, emitting TSV for independent comparison.
 //! Generated from the retained P0 inputs, with no expected certificate values.
-use tfqm_finite_probability::bell_joint_extension::{certify_joint_law,verify_joint_certificate,joint_expectation,response_products,chsh_linear};
+use engine_finite_probability::bell_joint_extension::{certify_joint_law,verify_joint_certificate,joint_expectation,response_products,chsh_linear};
 use num_bigint::BigInt;
 use num_rational::BigRational as Q;
 fn parse(s:&str)->Q { let (n,d)=s.split_once('/').unwrap_or((s,"1"));Q::new(n.parse::<BigInt>().unwrap(),d.parse::<BigInt>().unwrap()) }

@@ -1,6 +1,6 @@
 //! Explicit public rays/contexts in; computed complete census and witnesses out.
 use std::io::{self, BufRead};
-use tfqm_finite_probability::cabello_certificates::certify;
+use engine_finite_probability::cabello_certificates::certify;
 fn main() {
     for line in io::stdin().lock().lines() {
         let line = line.unwrap();

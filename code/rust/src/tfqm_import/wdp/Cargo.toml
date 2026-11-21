@@ -38,7 +38,7 @@ engine_epk = { path = "../engine/engine_local_green_global_red_lggr" }
 engine_number_theory = { path = "../../number_theory" }
 engine_combinatorics = { path = "../../combinatorics" }
 engine_quantum_physics = { path = "../../quantum_physics" }
-tfqm_finite_probability = { path = "../../finite_probability" }
+tfqm_finite_probability = { package = "engine_finite_probability", path = "../../finite_probability" }
 engine_solvers = { path = "../engine/engine_solvers" }
 engine_category_theory = { path = "../../category_theory" }
 engine_general_relativity = { path = "../engine/engine_general_relativity" }
@@ -46,7 +46,7 @@ engine_replay = { path = "../engine/engine_replay" }
 engine_wdp = { path = "../engine/engine_wdp" }
 
 [dev-dependencies]
-engine_finite_probability = { path = "../../finite_probability/foundations" }
+engine_finite_probability = { path = "../../finite_probability" }
 engine_majorana = { path = "../engine/engine_majorana" }
 serde_yaml = "0.9"
 

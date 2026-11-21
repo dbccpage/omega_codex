@@ -11,7 +11,7 @@ test = false
 doctest = false
 
 [dependencies]
-engine_finite_probability = { path = "../../../src/finite_probability/foundations" }
+engine_finite_probability = { path = "../../../src/finite_probability" }
 engine_functional = { path = "../../../src/functional" }
 engine_kernel = { path = "../../../src/core/kernel" }
 engine_lie_theory = { path = "../../../src/lie_theory" }

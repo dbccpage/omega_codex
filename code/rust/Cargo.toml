@@ -10,7 +10,6 @@ members = [
     "src/number_theory",
     "src/homotopy_type_theory",
     "src/fusion_categories",
-    "src/finite_probability/foundations",
     "src/functional",
     "src/lie_theory",
     "src/higher_category_theory",
@@ -105,7 +104,8 @@ engine_number_theory = { path = "src/number_theory" }
 engine_holonomy = { path = "src/discrete_holonomy" }
 engine_types = { path = "src/tfqm_import/engine/engine_types" }
 engine_category_theory = { path = "src/category_theory" }
-tfqm_finite_probability = { path = "src/finite_probability" }
+engine_finite_probability = { path = "src/finite_probability" }
+tfqm_finite_probability = { package = "engine_finite_probability", path = "src/finite_probability" }
 tfqm_fsp = { path = "src/fsp" }
 engine_fusion_categories = { path = "src/fusion_categories" }
 engine_higher_category_theory = { path = "src/higher_category_theory" }

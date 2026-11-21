@@ -717,7 +717,18 @@ dependencies = [
 name = "engine_finite_probability"
 version = "0.1.0"
 dependencies = [
- "tfqm_finite_probability",
+ "engine_combinatorics",
+ "engine_kernel",
+ "engine_number_theory",
+ "governance",
+ "linear_algebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "serde_json",
+ "thiserror",
 ]
 
 [[package]]
@@ -1638,7 +1649,6 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 name = "linear_algebra"
 version = "0.1.0"
 dependencies = [
- "engine_category_theory",
  "engine_combinatorics",
  "nalgebra",
  "num-bigint",
@@ -2846,24 +2856,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tfqm_finite_probability"
-version = "0.1.0"
-dependencies = [
- "engine_combinatorics",
- "engine_kernel",
- "engine_number_theory",
- "governance",
- "linear_algebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "thiserror",
-]
-
-[[package]]
 name = "tfqm_fsp"
 version = "0.1.0"
 dependencies = [
@@ -3048,6 +3040,7 @@ dependencies = [
  "engine_certifiers",
  "engine_combinatorics",
  "engine_epk",
+ "engine_finite_probability",
  "engine_functional",
  "engine_general_relativity",
  "engine_homology",
@@ -3072,7 +3065,6 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
- "tfqm_finite_probability",
  "tfqm_holonomy",
  "tfqm_local_green_global_red_lggr",
  "thiserror",
@@ -3085,6 +3077,7 @@ dependencies = [
  "blake3",
  "engine_category_theory",
  "engine_combinatorics",
+ "engine_finite_probability",
  "engine_functional",
  "engine_fusion_categories",
  "engine_general_relativity",
@@ -3115,7 +3108,6 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
- "tfqm_finite_probability",
  "tfqm_fsp",
  "tfqm_holonomy",
  "tfqm_linear_algebra",
