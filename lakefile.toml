@@ -71,11 +71,6 @@ defaultTargets = [
 ]
 
 [[lean_lib]]
-name = "Owe3095"
-srcDir = "lean4"
-roots = ["Owe3095.ClockCore", "Owe3095.IndexedIntervals"]
-
-[[lean_lib]]
 name = "DitaTorus"
 srcDir = "lean4"
 

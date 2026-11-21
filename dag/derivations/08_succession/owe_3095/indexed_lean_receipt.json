@@ -60,5 +60,6 @@
       "Quot.sound"
     ]
   },
-  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "1ef658bc72b6c4e88868ca245a846cce989f3abb08b5b30716fa80336726e2f5"
 }

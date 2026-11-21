@@ -55,7 +55,7 @@ The five original Rust tests now run as a named workspace target against the imp
 ## Replay from the repository root
 
 ```sh
-lake build Owe3095.IndexedIntervals
+lake -f dag/derivations/08_succession/owe_3095/lakefile.toml build Owe3095.IndexedIntervals
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Owe3095.IndexedIntervals --verify-receipt
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --test finite_chain_clock
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag

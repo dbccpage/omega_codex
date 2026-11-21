@@ -9062,7 +9062,8 @@
       "imports": [
         "Owe3095.ClockCore"
       ],
-      "receipt": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json"
+      "receipt": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json",
+      "scoped_project": true
     }
   ]
 }

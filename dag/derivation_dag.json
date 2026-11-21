@@ -8511,7 +8511,8 @@
       "allowed_axioms": [
         "Quot.sound",
         "propext"
-      ]
+      ],
+      "scoped_project": true
     }
   ],
   "nodes": [
