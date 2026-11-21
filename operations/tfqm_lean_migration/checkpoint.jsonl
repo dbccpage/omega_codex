@@ -1554,3 +1554,8 @@
 {"action": "added", "blob": "fe353c25af20efe48506a935a5fb649b175477e5", "destination": "lean4/tfqm/KitaevHoneycombCore.lean", "mode": "100644", "source": "KitaevHoneycombCore.lean"}
 {"action": "reused", "blob": "7b1cff2df64ddda7633602d493980757f4329df7", "destination": "lean4/KitaevSectorBlock.contract.score.yaml", "mode": "100644", "source": "KitaevSectorBlock.contract.score.yaml"}
 {"action": "reused", "blob": "ef49d6bd41255ff11b38fa5485ba592bc7f9e9bc", "destination": "lean4/KitaevSectorBlock.lean", "mode": "100644", "source": "KitaevSectorBlock.lean"}
+{"action": "added", "blob": "ecce7a6da74a4a84cde0371020db6e2359613c20", "destination": "lean4/tfqm/L1CellBisectionBridge.contract.score.yaml", "mode": "100644", "source": "L1CellBisectionBridge.contract.score.yaml"}
+{"action": "added", "blob": "c14c42457c5a91d0944d31ae0f6260784dadf3c1", "destination": "lean4/tfqm/L1CellBisectionBridge.lean", "mode": "100644", "source": "L1CellBisectionBridge.lean"}
+{"action": "reused", "blob": "6fab8c4620059b72a092af9ca2a79c7448582ad1", "destination": "lean4/L1MinkowskiSquareExpansion.contract.score.yaml", "mode": "100644", "source": "L1MinkowskiSquareExpansion.contract.score.yaml"}
+{"action": "reused", "blob": "4931f41280cca03b17760df37f2de27b9a7b4dc8", "destination": "lean4/L1MinkowskiSquareExpansion.lean", "mode": "100644", "source": "L1MinkowskiSquareExpansion.lean"}
+{"action": "reused", "blob": "a6176599ec19ca35d279803dba6aaaa3ed437ff4", "destination": "lean4/L1OrthogonalAdditivity.contract.score.yaml", "mode": "100644", "source": "L1OrthogonalAdditivity.contract.score.yaml"}
