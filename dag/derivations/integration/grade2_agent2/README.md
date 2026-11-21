@@ -74,7 +74,7 @@ On the two-datum, unary, two-item separation base, the pruned levels contain one
 
 ### OWE-6099
 
-Given validated controller and orbit replays, surviving repair IDs take priority. A child proposal requires accepted independent replay and complete same-level search. The other branches produce the three source refusal codes. DER-26099. [Lean](../../../../lean4/GradeTwo/RecoveredContracts.lean#L21) · [Checked declarations](RecoveredContracts.json) · [Source and decoded input contract](contracts.md)
+Given validated controller and orbit replays, surviving repair IDs take priority. A child proposal requires accepted independent replay and complete same-level search. The other branches produce the three source refusal codes. DER-26099. DER-36099 binds each emitted child receipt to the complete caller problem. [Corrected claim and foreign-child replay](bound_child/README.md). [Lean](../../../../lean4/GradeTwo/RecoveredContracts.lean#L21) · [Checked declarations](RecoveredContracts.json) · [Source and decoded input contract](contracts.md)
 
 ### OWE-6115
 

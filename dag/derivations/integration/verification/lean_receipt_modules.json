@@ -10444,6 +10444,19 @@
       ],
       "receipt": "dag/derivations/integration/agent4_final_grade_one/UpstreamProofs.json",
       "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.CallerBoundChild",
+      "namespace": "GradeTwo.CallerBoundChild.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "GradeTwo.RecoveredContracts"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/bound_child/receipt.json",
+      "scoped_project": true
     }
   ]
 }

@@ -36663,6 +36663,7 @@ Recovered claim (low value): registry.json pins 101 stage checkers (levels 0..10
 Recovered claim (low value): Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal (NO_ACTIVE_OBSTRUCTION, INCOMPLETE_SEARCH_EVIDENCE, NO_ADMISSIBLE_RESPONSE) or a replayed ConservativeExtensionProposal. Legacy source: pfp/infrastructure/adapters/retained_profile_cec_bridge.py:_terminalize_declared_search_impl,evaluate_cec_child_packet. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/cec-terminal-trichotomy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - [Grade-two result and evidence for OWE-6099](../dag/derivations/integration/grade2_agent2/README.md#owe-6099)
+- [Caller-bound child replay and proof (DER-36099)](../dag/derivations/integration/grade2_agent2/bound_child/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 
 <a id="owe-6100"></a>

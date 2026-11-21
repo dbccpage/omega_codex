@@ -9608,6 +9608,17 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "GradeTwo.CallerBoundChild",
+      "source": "lean4/GradeTwo/CallerBoundChild.lean",
+      "receipt": "dag/derivations/integration/grade2_agent2/bound_child/receipt.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
     }
   ],
   "nodes": [
@@ -168585,6 +168596,39 @@
           "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
+    },
+    {
+      "id": "DER-36099",
+      "code": "CALLER-BOUND-CEC-CHILD",
+      "title": "A child receipt belongs to the caller of the bridge controller",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Each emitted child receipt comes from an accepted independently replayed packet whose complete parent bridge problem equals the caller. With valid agreeing inputs and an active orbit, a proposal requires no surviving repair, a complete same-level search, and at least one such child. A foreign child is ineligible even when its receipt replays for its own parent.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/CallerBoundChild.lean",
+        "lean_module": "GradeTwo.CallerBoundChild",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/bound_child/receipt.json",
+        "lean_theorems": [
+          "accepts_iff",
+          "foreign_refused",
+          "mem_receipt_ids_iff",
+          "proposal_iff_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/bound_child/README.md",
+          "dag/derivations/integration/grade2_agent2/bound_child/controller.py",
+          "dag/derivations/integration/grade2_agent2/bound_child/replay.py"
+        ]
+      }
     }
   ],
   "edges": [
@@ -233387,6 +233431,24 @@
       "to": "OWE-6397",
       "kind": "extends_to",
       "note": "DER-36397 checks the recovered assertion on the terms in its linked receipt."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36099",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26099",
+      "to": "DER-36099",
+      "kind": "derives",
+      "note": "Reuses the source branch trichotomy and its foreign-child counterexample."
+    },
+    {
+      "from": "DER-36099",
+      "to": "OWE-6099",
+      "kind": "extends_to",
+      "note": "Establishes the stronger caller-bound child proposal and refusal contract."
     }
   ],
   "terms_catalog": {
@@ -233509,7 +233571,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1941,
+      "count": 1942,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
