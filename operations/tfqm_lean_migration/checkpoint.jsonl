@@ -99,3 +99,8 @@
 {"action": "reused", "blob": "d4c6046aedb52d7f1931ec1a699375015c714f5c", "destination": "lean4/BornEffectValuation.contract.score.yaml", "mode": "100644", "source": "BornEffectValuation.contract.score.yaml"}
 {"action": "reused", "blob": "8a24a1bb3f908021fbf47f48a5b6e46681969af3", "destination": "lean4/BornEffectValuation.lean", "mode": "100644", "source": "BornEffectValuation.lean"}
 {"action": "reused", "blob": "4c65ed6b10fbb475ec588b641a89889aa4251d72", "destination": "lean4/BornEffectValuation.lean.doc.yaml", "mode": "100644", "source": "BornEffectValuation.lean.doc.yaml"}
+{"action": "reused", "blob": "5dba1f09f726356e295666b044ff7322129b1381", "destination": "lean4/BornGaussRat.contract.score.yaml", "mode": "100644", "source": "BornGaussRat.contract.score.yaml"}
+{"action": "reused", "blob": "0de09e6886dbff66cdf6b57434c220fa5f7441fd", "destination": "lean4/BornGaussRat.lean", "mode": "100644", "source": "BornGaussRat.lean"}
+{"action": "reused", "blob": "46835ced49920bad6551fa6994ecf5fb60618317", "destination": "lean4/BornGaussRat.lean.doc.yaml", "mode": "100644", "source": "BornGaussRat.lean.doc.yaml"}
+{"action": "reused", "blob": "2758ade0f9af6ffaa59750cfa0759e12d00e559e", "destination": "lean4/BornGaussianFiniteModel.contract.score.yaml", "mode": "100644", "source": "BornGaussianFiniteModel.contract.score.yaml"}
+{"action": "reused", "blob": "b44d7f8fd17b295713107eaebd6aacac496bee1d", "destination": "lean4/BornGaussianFiniteModel.lean", "mode": "100644", "source": "BornGaussianFiniteModel.lean"}
