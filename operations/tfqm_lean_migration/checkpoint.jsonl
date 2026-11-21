@@ -3089,3 +3089,8 @@
 {"action": "added", "blob": "27e964e0d1a24ab725c70eb67fe1900d96e4a409", "destination": "lean4/tfqm/lakefile.lean.doc.yaml", "mode": "100644", "source": "lakefile.lean.doc.yaml"}
 {"action": "reused", "blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915", "destination": "lean4/tfqm_authorization/lean-toolchain", "mode": "100644", "source": "lean-toolchain"}
 {"action": "added", "blob": "e16a494945abc59bb9478e9950256eb3c77e44d4", "destination": "lean4/tfqm/majorana_claim_oracle.py", "mode": "100644", "source": "majorana_claim_oracle.py"}
+{"action": "added", "blob": "fa9244a0c43cfb05131132420e5403ec6e681636", "destination": "lean4/tfqm/provenance.md", "mode": "100644", "source": "provenance.md"}
+{"action": "added", "blob": "82adde037aa76ac103deb3179d93c04d5664dfb1", "destination": "lean4/tfqm/qm_compose_monoidal_structure.md", "mode": "100644", "source": "qm_compose_monoidal_structure.md"}
+{"action": "added", "blob": "63d209f4bec81c5c4383e799065eefb107cc4c8c", "destination": "lean4/tfqm/qm_continuum_non_promotion.md", "mode": "100644", "source": "qm_continuum_non_promotion.md"}
+{"action": "added", "blob": "1db8c04a7a2778e1d84d18b08065c505ff9bb326", "destination": "lean4/tfqm/qm_gellmann_decoherence_matrix.md", "mode": "100644", "source": "qm_gellmann_decoherence_matrix.md"}
+{"action": "added", "blob": "65fc695a8d0a5ae368d85df9a59290ecc5256186", "destination": "lean4/tfqm/qm_gellmann_matrix_projections.md", "mode": "100644", "source": "qm_gellmann_matrix_projections.md"}
