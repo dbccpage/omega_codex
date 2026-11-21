@@ -1664,3 +1664,8 @@
 {"action": "added", "blob": "c24e55cfaec3fff9129727be9b51cc9c5c10cdba", "destination": "lean4/tfqm/MubBalancedQuadraticPolynomials.lean", "mode": "100644", "source": "MubBalancedQuadraticPolynomials.lean"}
 {"action": "added", "blob": "5197225c64bb89277c1c04b24a8f98fa53b9d602", "destination": "lean4/tfqm/MubBalancedTable.contract.score.yaml", "mode": "100644", "source": "MubBalancedTable.contract.score.yaml"}
 {"action": "added", "blob": "0b522dedc193b4c654e077be6f68c50e97c7eb9e", "destination": "lean4/tfqm/MubBalancedTable.lean", "mode": "100644", "source": "MubBalancedTable.lean"}
+{"action": "added", "blob": "6de519709e15586bedeb37e56c4c04156133b6a6", "destination": "lean4/tfqm/MubBoundedBlockChart.contract.score.yaml", "mode": "100644", "source": "MubBoundedBlockChart.contract.score.yaml"}
+{"action": "added", "blob": "136dde45b27818e4a4038775c9e2bf05e429c0d8", "destination": "lean4/tfqm/MubBoundedBlockChart.lean", "mode": "100644", "source": "MubBoundedBlockChart.lean"}
+{"action": "added", "blob": "4dd3bf9408432ac344af1c0a5b627876e1e132ce", "destination": "lean4/tfqm/MubBoundedCodedSystem.contract.score.yaml", "mode": "100644", "source": "MubBoundedCodedSystem.contract.score.yaml"}
+{"action": "added", "blob": "076fda2aa8bda2bdbc9270a1b54377f0a64a9f6e", "destination": "lean4/tfqm/MubBoundedCodedSystem.lean", "mode": "100644", "source": "MubBoundedCodedSystem.lean"}
+{"action": "added", "blob": "9ad9a5f966f66f78ce71961d1a688644c24076a2", "destination": "lean4/tfqm/MubBoundedCoefficientExpansion.contract.score.yaml", "mode": "100644", "source": "MubBoundedCoefficientExpansion.contract.score.yaml"}
