@@ -1,0 +1,26 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+  "source_sha256": "a211f5fe1fb6f22e9e630342b1a1a20566b0b9a4ceffd2d38c27d31f70488784",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "triplet_projectors": [],
+    "integer_left_inverses": [],
+    "pair_entry_bound": [],
+    "surviving_products": [],
+    "all_pairs_injective_certificate": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "5d91967c84b6ec170642811442fc3fa8a210c74ea487ef57f21ac78fbb42f669"
+}
