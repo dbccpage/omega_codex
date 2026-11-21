@@ -314,3 +314,8 @@
 {"action": "added", "blob": "5481098fb178154e78c6a79ba305b81b4edac96e", "destination": "lean4/tfqm/CustodyReceiptNumerals.contract.score.yaml", "mode": "100644", "source": "CustodyReceiptNumerals.contract.score.yaml"}
 {"action": "added", "blob": "8b55bb2d153f399d56ed586f761c6c04d6f44a1d", "destination": "lean4/tfqm/CustodyReceiptNumerals.lean", "mode": "100644", "source": "CustodyReceiptNumerals.lean"}
 {"action": "added", "blob": "f9314cc99e6de1eb8fb31f177303c4d967c5ae77", "destination": "lean4/tfqm/CyclicInclusionCharacterSums.contract.score.yaml", "mode": "100644", "source": "CyclicInclusionCharacterSums.contract.score.yaml"}
+{"action": "added", "blob": "dc6f21b3001ee2af89ddffcda78b54d8a94ecc24", "destination": "lean4/tfqm/CyclicInclusionCharacterSums.lean", "mode": "100644", "source": "CyclicInclusionCharacterSums.lean"}
+{"action": "added", "blob": "e9090428f6fbc21ba21edf3950aa17761060e3b4", "destination": "lean4/tfqm/CyclicSelfDualityMu4Characters.contract.score.yaml", "mode": "100644", "source": "CyclicSelfDualityMu4Characters.contract.score.yaml"}
+{"action": "added", "blob": "f0e1d96267ea9a94175b00b1ecb19067f9288be2", "destination": "lean4/tfqm/CyclicSelfDualityMu4Characters.lean", "mode": "100644", "source": "CyclicSelfDualityMu4Characters.lean"}
+{"action": "added", "blob": "af0f42dc4bb6fe40c3f8f3275ee794df9b499f94", "destination": "lean4/tfqm/CyclotomicTowerDirected.contract.score.yaml", "mode": "100644", "source": "CyclotomicTowerDirected.contract.score.yaml"}
+{"action": "added", "blob": "39e87b8a6f57874a8fbfa388a2f75a099dda2b95", "destination": "lean4/tfqm/CyclotomicTowerDirected.lean", "mode": "100644", "source": "CyclotomicTowerDirected.lean"}
