@@ -925,6 +925,30 @@ impl F2Span {
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
 
 #[cfg(test)]
+mod solve_tests {
+    use super::*;
+
+    #[test]
+    fn particular_point_and_full_affine_space_agree() {
+        let matrix = F2Matrix::from_rows(&[vec![0, 1, 1], vec![0, 1, 1]]).unwrap();
+        let rhs = F2Vector::from_bits(&[1, 1]).unwrap();
+        let point = matrix.solve_particular(&rhs).unwrap().unwrap();
+        assert_eq!(point.to_bits(), vec![0, 1, 0]);
+        let space = matrix.solve(&rhs).unwrap().unwrap();
+        assert_eq!(space.particular(), &point);
+        assert_eq!(space.dimension(), 2);
+        for solution in space.enumerate(4).unwrap() {
+            assert_eq!(matrix.mul_vec(&solution).unwrap(), rhs);
+        }
+
+        let inconsistent = F2Vector::from_bits(&[1, 0]).unwrap();
+        assert!(matrix.solve_particular(&inconsistent).unwrap().is_none());
+        assert!(matrix.solve(&inconsistent).unwrap().is_none());
+        assert!(matrix.solve_particular(&F2Vector::zeros(1).unwrap()).is_err());
+    }
+}
+
+#[cfg(test)]
 mod inverse_tests {
     use super::*;
 
