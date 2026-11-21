@@ -209,3 +209,8 @@
 {"action": "added", "blob": "33e01a1f02e8a69fab9a337be04a2bb69660c2ee", "destination": "lean4/tfqm/CochainCurvatureReggeDeficit.lean", "mode": "100644", "source": "CochainCurvatureReggeDeficit.lean"}
 {"action": "added", "blob": "e4451e03ccf52e3509ef2d331d328d22b768122a", "destination": "lean4/tfqm/CochainObstruction.contract.score.yaml", "mode": "100644", "source": "CochainObstruction.contract.score.yaml"}
 {"action": "added", "blob": "57a81f9ca25967c88960efd6015f95fadabd5fe7", "destination": "lean4/tfqm/CochainObstruction.lean", "mode": "100644", "source": "CochainObstruction.lean"}
+{"action": "added", "blob": "edb8db6c156b1e3aefd3cddbbdae7108655c3779", "destination": "lean4/tfqm/CochainWindow.contract.score.yaml", "mode": "100644", "source": "CochainWindow.contract.score.yaml"}
+{"action": "added", "blob": "5a811c5692cfe6c36dfee77d93a4b6da7af8fc38", "destination": "lean4/tfqm/CochainWindow.lean", "mode": "100644", "source": "CochainWindow.lean"}
+{"action": "added", "blob": "f56fe8a83df62907c76a906a50965c30a831cfc2", "destination": "lean4/tfqm/CofiberBanachQuotient.contract.score.yaml", "mode": "100644", "source": "CofiberBanachQuotient.contract.score.yaml"}
+{"action": "added", "blob": "81beda3282fd92d4908521b5506b58f9a590c2e7", "destination": "lean4/tfqm/CofiberBanachQuotient.lean", "mode": "100644", "source": "CofiberBanachQuotient.lean"}
+{"action": "added", "blob": "f4142f206bbdcacef162018e9002d1fd6f89e982", "destination": "lean4/tfqm/CollapseBarrier.contract.score.yaml", "mode": "100644", "source": "CollapseBarrier.contract.score.yaml"}
