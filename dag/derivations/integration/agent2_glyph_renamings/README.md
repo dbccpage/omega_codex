@@ -14,6 +14,8 @@ The Rust checker builds the two bounded carriers from the glyph grammar. For the
 
 The Python routines from the pinned source independently returned 25,245 constructible pairs, zero disagreements, 128 maps under both counts, individual prices 2 and joint price 4. [Source test cases](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/symmetry_floor/test_symmetry_floor.py#L74)
 
+Review uncovered a reporting error that could pass the pairwise test. Altering the counter to increment for every pair printed 30,625 successes and exited successfully. The checker now asserts the independently replayed 25,245 successes. It rejected that mutation, reversed containment, omission of reflection, and substituting “any” for “every” in the joint price. Lean also rejected an extension that returned the target on unrelated orbits.
+
 Run from the Omega root with its pinned toolchain.
 
 ```sh

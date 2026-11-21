@@ -148,6 +148,7 @@ fn main() {
             admissible += usize::from(contains);
         }
     }
+    assert_eq!(admissible, 25_245);
     let small = carrier(1, 1);
     let (total, counted) = exhaust_eight(&small);
     assert_eq!((total, counted, predicted_count(&small)), (16_777_216, 128, 128));

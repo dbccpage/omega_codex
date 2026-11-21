@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 4499 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 835 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3645 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 4544 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 851 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3674 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 835 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1613 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 851 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1577 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 4499,
-    "perfected_count": 835,
+    "total_nodes": 4544,
+    "perfected_count": 851,
     "conditionally_perfected_count": 19,
-    "non_perfected_count": 3645,
+    "non_perfected_count": 3674,
     "bucket_counts": {
-      "DERIVED": 1798,
+      "DERIVED": 1843,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 1682,
+      "lean_verified": 1723,
       "lean_partial": 5,
-      "lean_missing": 2812,
-      "checks_present": 1099,
-      "checks_missing": 3400,
+      "lean_missing": 2816,
+      "checks_present": 1119,
+      "checks_missing": 3425,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
       "rust_mechanized": 461,
-      "prose_documented": 4499,
+      "prose_documented": 4544,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 1084
+      "nodes_with_ungated_checks": 1104
     },
-    "lean_formalized_total_theorems": 21609,
-    "lean_formalized_total_modules": 889,
-    "unique_rust_checks": 666,
-    "nodes_with_rust_checks_count": 1099,
+    "lean_formalized_total_theorems": 21699,
+    "lean_formalized_total_modules": 898,
+    "unique_rust_checks": 670,
+    "nodes_with_rust_checks_count": 1119,
     "rust_verified": true,
-    "rust_files_present": 4381,
+    "rust_files_present": 4388,
     "rust_mechanized_nodes_count": 461
   },
   "perfected_nodes": [
@@ -887,7 +887,23 @@
     "DER-24789",
     "DER-24742",
     "DER-24759",
-    "DER-24765"
+    "DER-24765",
+    "DER-24715",
+    "DER-24844",
+    "DER-26366",
+    "DER-24881",
+    "DER-24886",
+    "DER-24429",
+    "DER-24437",
+    "DER-24456",
+    "DER-24691",
+    "DER-24706",
+    "DER-24767",
+    "DER-24800",
+    "DER-24831",
+    "DER-26349",
+    "DER-26350",
+    "DER-26365"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -4555,7 +4571,36 @@
     "DER-31918",
     "DER-31997",
     "DER-31877",
-    "DER-31999"
+    "DER-31999",
+    "DER-24488",
+    "DER-24618",
+    "DER-24619",
+    "DER-24620",
+    "DER-24621",
+    "DER-24622",
+    "DER-24623",
+    "DER-24624",
+    "DER-24625",
+    "DER-24626",
+    "DER-24627",
+    "DER-24628",
+    "DER-24739",
+    "DER-24852",
+    "DER-26133",
+    "DER-26136",
+    "DER-26151",
+    "DER-24879",
+    "DER-24439",
+    "DER-24441",
+    "DER-24443",
+    "DER-24446",
+    "DER-24448",
+    "DER-24463",
+    "DER-24468",
+    "DER-24471",
+    "DER-24849",
+    "DER-24890",
+    "DER-24891"
   ],
   "nodes": [
     {
@@ -169807,14 +169852,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Genesis-WDP bridge: hidden defect fibre dimension 6-3=3; diamond price curl zero iff path sums agree, \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4429). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24429."
       ],
       "facets": {
         "lean_4": {
@@ -169848,9 +169891,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -170378,9 +170422,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -170470,14 +170515,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "O022 seven-row capability registry: only row 6 (complex Hilbert CPTP) admits all 4 columns; unsealed \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4439). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24439."
       ],
       "facets": {
         "lean_4": {
@@ -170511,9 +170554,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -170644,9 +170688,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -170736,14 +170781,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "C4 symmetry-orbit sum of the two L1 minimizers is (1,1,1,1), shift-invariant, weight 2*Phi_1; Section 25: \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4443). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24443."
       ],
       "facets": {
         "lean_4": {
@@ -170777,9 +170820,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -170935,14 +170979,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "(3+4i)^n has nonzero imaginary part for n=1..4; Z[i] has no element of norm 1/2 (2(a^2+b^2) != 1); \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4446). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24446."
       ],
       "facets": {
         "lean_4": {
@@ -170976,9 +171018,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -171068,14 +171111,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Finite carrier projector ranks sum to carrier size (2,3,6,9,27); d-1 < d^2-1 for d>=2 \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4448). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24448."
       ],
       "facets": {
         "lean_4": {
@@ -171109,9 +171150,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -171600,14 +171642,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Sector conditioning is idempotent and project-then-mix differs from mix-then-project on (1,0,1) \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4456). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24456."
       ],
       "facets": {
         "lean_4": {
@@ -171641,9 +171681,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -172063,14 +172104,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Injective renaming preserves pair membership and obstruction persists under rewriting \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4463). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24463."
       ],
       "facets": {
         "lean_4": {
@@ -172104,9 +172143,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -172394,14 +172434,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Import boundary certificates: rho+/rho- share the diagonal; 10<14<20; [[2,1],[1,1]] discriminant 5 is not \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4468). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24468."
       ],
       "facets": {
         "lean_4": {
@@ -172435,9 +172473,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -172593,14 +172632,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Dynamics bundle: 2x2 associativity, Euler 1 < 1+e^2, trace cyclicity Tr(U A U^-1)=Tr A (Heisenberg \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4471). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24471."
       ],
       "facets": {
         "lean_4": {
@@ -172634,9 +172671,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -173717,14 +173755,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Every linear-tree dendroidal inner horn has a filler whose outer faces recover the horn and whose inner \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4488). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24488."
       ],
       "facets": {
         "lean_4": {
@@ -173758,9 +173794,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DendroidalSet.lean"
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DendroidalSet.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182306,14 +182343,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Differential of an odd element is even",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4618). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24618."
       ],
       "facets": {
         "lean_4": {
@@ -182347,9 +182382,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/AllDegreeCurvature.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/AllDegreeCurvature.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182373,14 +182409,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Conjugation by invertible endpoints preserves zero curvature",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4619). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24619."
       ],
       "facets": {
         "lean_4": {
@@ -182414,9 +182448,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/AllDegreeCurvature.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/AllDegreeCurvature.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182440,14 +182475,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Curvature is coboundary-related to zero iff it is a coboundary (definitional)",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4620). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24620."
       ],
       "facets": {
         "lean_4": {
@@ -182481,9 +182514,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CohomologyClass.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CohomologyClass.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182548,9 +182582,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182574,14 +182609,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Subchains of strict chains are strict",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4622). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24622."
       ],
       "facets": {
         "lean_4": {
@@ -182615,9 +182648,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182641,14 +182675,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "A transport is flat iff it is chain-composable",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4623). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24623."
       ],
       "facets": {
         "lean_4": {
@@ -182682,9 +182714,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvatureCochain.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvatureCochain.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182708,14 +182741,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Residual vanishes identically on the declared fixture",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4624). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24624."
       ],
       "facets": {
         "lean_4": {
@@ -182749,9 +182780,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivation.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivation.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182816,9 +182848,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/FlatLossAndCurvature.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/FlatLossAndCurvature.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182842,14 +182875,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Corner projections are idempotent",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4626). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24626."
       ],
       "facets": {
         "lean_4": {
@@ -182883,9 +182914,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182909,14 +182941,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Distinct corner projections are orthogonal",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4627). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24627."
       ],
       "facets": {
         "lean_4": {
@@ -182950,9 +182980,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -182976,14 +183007,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Horizontal mixed composition identity for transports",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4628). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24628."
       ],
       "facets": {
         "lean_4": {
@@ -183017,9 +183046,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/TransportIdentities.lean"
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/TransportIdentities.lean",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -187169,14 +187199,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Ray-set counts: Cabello 18 rays, 63 orthogonal pairs, 9 frames, 0 colourings; Peres 33 rays, 72 pairs, 16 \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4691). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24691."
       ],
       "facets": {
         "lean_4": {
@@ -187210,9 +187238,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -188168,14 +188197,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4706). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24706."
       ],
       "facets": {
         "lean_4": {
@@ -188209,9 +188236,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -188767,14 +188795,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Closed-representative method: (d1 B) gamma0 = d1 omega with B = [d0 | d1^T] is always consistent over Q \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4715). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24715."
       ],
       "facets": {
         "lean_4": {
@@ -188808,9 +188834,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -190374,14 +190401,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Integral chain equivalence (p,i,H,G with ip - id = dH + Hd, pi - id = dG + Gd): a target filling b of pz \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4739). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24739."
       ],
       "facets": {
         "lean_4": {
@@ -190415,9 +190440,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -192244,14 +192270,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4767). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24767."
       ],
       "facets": {
         "lean_4": {
@@ -192285,9 +192309,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -194446,14 +194471,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Density matrix recovered from an additive frame function evaluated on a basis of effects (assumes \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4800). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24800."
       ],
       "facets": {
         "lean_4": {
@@ -194487,9 +194510,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -196517,14 +196541,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4831). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24831."
       ],
       "facets": {
         "lean_4": {
@@ -196558,9 +196580,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -197382,14 +197405,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Chain retraction over Q: rank of H_k(inclusion) and solvability; hollow-in-solid tetrahedron has a class \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4844). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24844."
       ],
       "facets": {
         "lean_4": {
@@ -197423,9 +197444,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -197757,9 +197779,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -197958,9 +197981,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -199718,14 +199742,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: interval-contraction confluent.",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4879). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24879."
       ],
       "facets": {
         "lean_4": {
@@ -199759,9 +199781,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -199852,14 +199875,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: idd floor 1 with 43/8 probes.",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4881). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24881."
       ],
       "facets": {
         "lean_4": {
@@ -199893,9 +199914,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -200187,14 +200209,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: Target7 costs are non-cocycles.",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4886). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-24886."
       ],
       "facets": {
         "lean_4": {
@@ -200228,9 +200248,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -200496,9 +200517,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -200563,9 +200585,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -216710,14 +216733,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Linear terms: use counts computed from leaves and binders; every consumed name in scope, consumed exactly \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-6133). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-26133."
       ],
       "facets": {
         "lean_4": {
@@ -216751,9 +216772,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -216952,9 +216974,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -217916,14 +217939,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Claimed isolating intervals of a rational polynomial's real roots are checked by Sturm sign-change counts \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-6151). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-26151."
       ],
       "facets": {
         "lean_4": {
@@ -217957,9 +217978,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -231178,14 +231200,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-6349). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-26349."
       ],
       "facets": {
         "lean_4": {
@@ -231219,9 +231239,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -231245,14 +231266,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0); \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-6350). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-26350."
       ],
       "facets": {
         "lean_4": {
@@ -231286,9 +231305,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -232250,14 +232270,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-6365). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-26365."
       ],
       "facets": {
         "lean_4": {
@@ -232291,9 +232309,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade2_agent4/RESULTS.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -232317,14 +232336,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Catalog ids [18,4] S3xC3, [32,21] C8xC4, [32,45] C4xC4xC2, [64,182] C4^3 do not match SmallGroups \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-6366). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-26366."
       ],
       "facets": {
         "lean_4": {
@@ -232358,9 +232375,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade_two_agent_5/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -343961,6 +343979,3241 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/integration/agent2_grade_one_remaining/README.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24488",
+      "code": "INTAKE-RESULT-4488",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For the two-vertex unary tree, graft the two given corolla witnesses",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.SourceResults",
+          "source_file": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/SourceResults.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "linear_horn_faces"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DendroidalSet.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24618",
+      "code": "INTAKE-RESULT-4618",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "If d preserves negatives and anticommutes with parity p, then p(a) = \u2212a implies p(d(a)) = d(a)",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "odd_to_even"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/AllDegreeCurvature.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24619",
+      "code": "INTAKE-RESULT-4619",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Over a possibly noncommutative semiring, l\u00b7g = 1 and h\u00b7r = 1 imply g\u00b7x\u00b7h = 0 iff x = 0",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "zero_at_endpoints"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/AllDegreeCurvature.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24620",
+      "code": "INTAKE-RESULT-4620",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Index the four faces in order DCB, DCA, DBA, CBA",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "related_zero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CohomologyClass.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24621",
+      "code": "INTAKE-RESULT-4621",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Extend a degree-n strict-interior cochain by zero, then restrict to valid interiors",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "restriction_after_extension"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24622",
+      "code": "INTAKE-RESULT-4622",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For any relation, a sublist of the interior keeps both endpoints and inherits pairwise strictness from the original chain",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "subchain_strict"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/ConcreteIncidence.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24623",
+      "code": "INTAKE-RESULT-4623",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "The defect rBA(rCB(x)) \u2212 rCA(x) vanishes at every input exactly when the two composite routes agree at every input",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "flat_iff_composable"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvatureCochain.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24624",
+      "code": "INTAKE-RESULT-4624",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For upper-to-lower restrictions on a four-vertex chain, \u03b4\u2082\u03b4\u2081t \u2212 [K,t] vanishes on every input",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "cancel_faces",
+            "residual_zero"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/CurvedDerivation.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24625",
+      "code": "INTAKE-RESULT-4625",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "The displayed 3\u00d73 projection has nonnegative entries and each column sums to one",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "normalized_projection"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/FlatLossAndCurvature.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24626",
+      "code": "INTAKE-RESULT-4626",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "On dependent sections, retain coordinate x and set every other coordinate to zero",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "corner_idempotent"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24627",
+      "code": "INTAKE-RESULT-4627",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For distinct indices x and z, the composite of the z-corner followed by the x-corner is the zero map on dependent sections",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "corner_orthogonal"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/HeterogeneousIncidence.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24628",
+      "code": "INTAKE-RESULT-4628",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Expand (g+b)(f+a) \u2212 gf using both distributive laws",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Transport",
+          "source_file": "lean4/Reasoning/GradeTwo/Transport.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "horizontal_mixed"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/recovered_sources/papers_lean_recovery/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/lean4/TransportIdentities.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24715",
+      "code": "INTAKE-RESULT-4715",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For any finite list of rational face rows and any edge cochain, a rational combination of those rows matches all face evaluations",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Gram",
+          "source_file": "lean4/Reasoning/GradeTwo/Gram.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Gram.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "extendSpan",
+            "matchSpan",
+            "rightLinear",
+            "gram_feasible",
+            "symmetric_dot",
+            "linear_dot",
+            "norm_nonnegative",
+            "definite_dot",
+            "rational_gram_feasible",
+            "solution_translate"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g04/tests/test_gamma_reconciliation.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g04/tests/test_gamma_reconciliation.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
+            "code/rust/src/tfqm_import/wdp/solver_of_solvers.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24739",
+      "code": "INTAKE-RESULT-4739",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For p:S\u2192T and i:T\u2192S, d_T b=pz lifts to d_S(ib\u2212Hz)=z on source cycles when ip\u2212id=dH+Hd",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Chains",
+          "source_file": "lean4/Reasoning/GradeTwo/Chains.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/Chains.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "lift_filling",
+            "obstruction_pairing",
+            "transport_obstruction"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_03.md",
+            "code/rust/src/homology/src/integral_chain_equivalence.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24844",
+      "code": "INTAKE-RESULT-4844",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For inclusion j of the hollow tetrahedron into the solid, the degree-two source class maps to zero",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.FiniteEvidence",
+          "source_file": "lean4/Reasoning/GradeTwo/FiniteEvidence.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "fundamental_cycle",
+            "no_tetrahedral_retraction"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+            "code/rust/src/finite_probability/pfp_chain_retraction.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24852",
+      "code": "INTAKE-RESULT-4852",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "After trial division, the implementation accepts a perfect square cofactor regardless of size",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.SourceResults",
+          "source_file": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/SourceResults.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "square_cofactor_exception"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+            "code/rust/src/number_theory/src/rational.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-26133",
+      "code": "INTAKE-RESULT-6133",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "On the recovered term fixtures the source recursively computes leaf and binder uses, checks scope and both multiplicity bounds, applies the copyable-kind rule and compares the computed pair type to the declaration",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.SourceResults",
+          "source_file": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/SourceResults.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "linear_term_verdicts"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/FILE_RECEIPTS.tsv"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-26136",
+      "code": "INTAKE-RESULT-6136",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "All eight recovered wire fixtures replay, including the refused output-to-output and missing-return cases",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-26136); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade_two_agent_5/finite_inputs.json"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-26151",
+      "code": "INTAKE-RESULT-6151",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "On the supplied rational-polynomial fixtures the source computes a Sturm sequence, filters zero signs at endpoints, verifies squarefreeness and endpoint values, and checks a variation drop of one",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.SourceResults",
+          "source_file": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/SourceResults.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "sturm_verdicts"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/FILE_RECEIPTS.tsv"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-26366",
+      "code": "INTAKE-RESULT-6366",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Right regular permutation groups from the four catalog tables have GAP SmallGroups IDs [18,3], [32,3], [32,21], [64,55]",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.FiniteEvidence",
+          "source_file": "lean4/Reasoning/GradeTwo/FiniteEvidence.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "catalog_discrepancies"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/grade_two_agent_5/finite_inputs.json"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24879",
+      "code": "INTAKE-RESULT-4879",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "The supplied step (k,i+1)\u2192(k,i) reaches (k,0)",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.SourceResults",
+          "source_file": "lean4/Reasoning/GradeTwo/SourceResults.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/SourceResults.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "toZero",
+            "scale",
+            "interval_confluence",
+            "equivalence_at_scale"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24881",
+      "code": "INTAKE-RESULT-4881",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For reading R on 19 sealed genesis states, each state has minimum RequireSame response size one among its separated-pair probes",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.FiniteEvidence",
+          "source_file": "lean4/Reasoning/GradeTwo/FiniteEvidence.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "both_cost_censuses"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "dag/derivations/integration/grade_two_agent_5/finite_inputs.json"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24886",
+      "code": "INTAKE-RESULT-4886",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "For each of four named edge costs, a pure Target 7 square has left-path sum minus right-path sum equal to one",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.FiniteEvidence",
+          "source_file": "lean4/Reasoning/GradeTwo/FiniteEvidence.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "target7_four_witnesses"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g04/tests/grade_two_agent_5.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_agent_5/README.md",
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "dag/derivations/integration/grade_two_agent_5/finite_inputs.json"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24429",
+      "code": "INTAKE-RESULT-4429",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Genesis-WDP bridge: hidden defect fibre dimension 6-3=3; diamond price curl zero iff path sums agree,",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "diamond_and_gate",
+            "observer_ranks"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean",
+            "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24437",
+      "code": "INTAKE-RESULT-4437",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Minkowski 2ab>0 strict subadditivity, sqrt2 irrational for q<20, decoherence trace partition, custody",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "minkowski_trace_and_reported_counts",
+            "sqrt_two_bounded_denominator"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean",
+            "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24439",
+      "code": "INTAKE-RESULT-4439",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "O022 seven-row capability registry: only row 6 (complex Hilbert CPTP) admits all 4 columns; unsealed",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "extended_registry_minimum"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24441",
+      "code": "INTAKE-RESULT-4441",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "C500 ten blocks and 22<53 custody audit counts (fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate)",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "c500_scoped_blocks"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24443",
+      "code": "INTAKE-RESULT-4443",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "C4 symmetry-orbit sum of the two L1 minimizers is (1,1,1,1), shift-invariant, weight 2*Phi_1; Section 25:",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "cycle_minimum",
+            "cycle_orbits"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24446",
+      "code": "INTAKE-RESULT-4446",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "(3+4i)^n has nonzero imaginary part for n=1..4; Z[i] has no element of norm 1/2 (2(a^2+b^2) != 1);",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "rotation_and_norm",
+            "rational_roots"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24448",
+      "code": "INTAKE-RESULT-4448",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Finite carrier projector ranks sum to carrier size (2,3,6,9,27); d-1 < d^2-1 for d>=2",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "finite_carrier_dimension",
+            "carrier_projector_ranks"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24456",
+      "code": "INTAKE-RESULT-4456",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Sector conditioning is idempotent and project-then-mix differs from mix-then-project on (1,0,1)",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "sector_idempotence",
+            "three_site_order"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean",
+            "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24463",
+      "code": "INTAKE-RESULT-4463",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Injective renaming preserves pair membership and obstruction persists under rewriting",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "pair_membership",
+            "renamed_obstruction"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24468",
+      "code": "INTAKE-RESULT-4468",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Import boundary certificates: rho+/rho- share the diagonal; 10<14<20; [[2,1],[1,1]] discriminant 5 is not",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "five_divides_square_root",
+            "no_rational_square_five",
+            "import_boundary"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24471",
+      "code": "INTAKE-RESULT-4471",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Dynamics bundle: 2x2 associativity, Euler 1 < 1+e^2, trace cyclicity Tr(U A U^-1)=Tr A (Heisenberg",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "dynamics",
+            "conjugation_trace"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+            "lean4/DerivationDagQMClosure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24691",
+      "code": "INTAKE-RESULT-4691",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Ray-set counts: Cabello 18 rays, 63 orthogonal pairs, 9 frames, 0 colourings; Peres 33 rays, 72 pairs, 16",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Colourings",
+          "source_file": "lean4/Reasoning/GradeTwo/Colourings.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/Colourings.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "cabello_census",
+            "peres_census",
+            "e8_completions",
+            "e8_incidence_totals"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md",
+            "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24706",
+      "code": "INTAKE-RESULT-4706",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.StochasticRows",
+          "source_file": "lean4/Reasoning/GradeTwo/StochasticRows.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "square_bound",
+            "member_le_sum",
+            "isometric_row",
+            "binary_squares",
+            "permutation_support",
+            "embedding_iff"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+            "code/rust/src/quantum_physics/src/stochastic_unitary_boundary.rs",
+            "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24767",
+      "code": "INTAKE-RESULT-4767",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.QuantumReadouts",
+          "source_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "eight_kraus_censuses",
+            "split_weight_outer"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+            "code/rust/src/tfqm_import/qm/campaigns/channel_census.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24800",
+      "code": "INTAKE-RESULT-4800",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Density matrix recovered from an additive frame function evaluated on a basis of effects (assumes",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.StochasticRows",
+          "source_file": "lean4/Reasoning/GradeTwo/StochasticRows.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "gram_recovery",
+            "linear_basis_reconstruction",
+            "normalized_positive_recovery"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+            "code/rust/src/quantum_physics/src/busch_effects.rs",
+            "code/rust/src/tfqm_import/qm/campaigns/busch_effects.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24831",
+      "code": "INTAKE-RESULT-4831",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.ProjectorKernels",
+          "source_file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+          "receipt_verified": true,
+          "theorems_count": 10,
+          "theorems": [
+            "nontrivial_diagonal_trace",
+            "identity_diagonal_trace",
+            "independent_word_trace",
+            "generator_sector_dimension",
+            "minimizing_sector_multiplicity",
+            "involution_splits",
+            "commuting_split_preserves_eigenvalue",
+            "disjoint_signs",
+            "word_on_eigenvector",
+            "penalty_on_sector"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+            "code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/stabilizer/solver.rs",
+            "code/rust/src/quantum_physics/examples/grade_two_pauli.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24849",
+      "code": "INTAKE-RESULT-4849",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1))",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-24849); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 2,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+            "code/rust/src/checks/checks_g02/src/bin/check_grade_two_entropy.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+            "code/rust/src/checks/checks_g02/src/bin/check_grade_two_entropy.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 5,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+            "code/rust/src/finite_probability/entropy_exact.rs",
+            "lean4/Reasoning/GradeTwo/RationalEntropy.lean",
+            "dag/derivations/integration/grade2_agent4/RationalEntropy.json"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-26349",
+      "code": "INTAKE-RESULT-6349",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.ProjectorKernels",
+          "source_file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "triplet_projectors",
+            "integer_left_inverses",
+            "pair_entry_bound"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 5,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
+            "dag/derivations/integration/grade2_agent4/fixtures/poison_02_pairwise_satisfiable_frustrated.json",
+            "dag/derivations/integration/grade2_agent4/fixtures/example_03_triplet_triangle_frustrated.json",
+            "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-26350",
+      "code": "INTAKE-RESULT-6350",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0);",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.ProjectorKernels",
+          "source_file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "surviving_products",
+            "all_pairs_injective_certificate"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 5,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
+            "dag/derivations/integration/grade2_agent4/fixtures/poison_01_entangled_only_kernel.json",
+            "dag/derivations/integration/grade2_agent4/fixtures/poison_02_pairwise_satisfiable_frustrated.json",
+            "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-26365",
+      "code": "INTAKE-RESULT-6365",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.Colourings",
+          "source_file": "lean4/Reasoning/GradeTwo/Colourings.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent4/Colourings.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "threshold"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 6,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/legacy_2026-11-10/units/PFP-48.map.json",
+            "dag/derivations/integration/grade2_agent4/fixtures/c043_poison_04.json",
+            "dag/derivations/integration/grade2_agent4/fixtures/w23.cnf",
+            "dag/derivations/integration/grade2_agent4/fixtures/w23.drat",
+            "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24890",
+      "code": "INTAKE-RESULT-4890",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "19L57G1 legacy result not carried: QOne receiver group laws.",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-24890); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "lean4/Reasoning/GradeTwo/ReceiverReplay.lean",
+            "dag/derivations/integration/grade2_agent4/receiver_sources.tsv"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-24891",
+      "code": "INTAKE-RESULT-4891",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "19L57G1 legacy result not carried: fresh-rep balance (Moebius, phi), ruled classical.",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-24891); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent4/RESULTS.md",
+            "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+            "lean4/Reasoning/GradeTwo/ReceiverReplay.lean",
+            "dag/derivations/integration/grade2_agent4/receiver_sources.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
