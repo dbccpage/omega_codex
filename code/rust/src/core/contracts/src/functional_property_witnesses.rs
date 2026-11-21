@@ -246,6 +246,23 @@ mod __omega_functional_property_witnesses {
 }
 
 #[cfg(test)]
+mod contract_conformance {
+    use crate::binding::ImplementsContract;
+    use crate::contract_images::FiniteObstructionTrichotomyContract;
+    use engine_policy::trichotomy::ObstructionDiagnosticClass;
+
+    impl ImplementsContract<FiniteObstructionTrichotomyContract> for ObstructionDiagnosticClass {}
+
+    #[test]
+    fn obstruction_status_binds_and_audits_its_contract() {
+        crate::assert_contract_binding!(
+            ObstructionDiagnosticClass,
+            FiniteObstructionTrichotomyContract
+        );
+    }
+}
+
+#[cfg(test)]
 mod l4_boundary_tests_aa831788 {
     // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0
     use super::*;

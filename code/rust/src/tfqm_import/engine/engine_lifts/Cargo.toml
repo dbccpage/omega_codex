@@ -14,11 +14,11 @@ test = false
 doctest = false
 
 [dependencies]
-engine_policy = { path = "../engine_policy" }
+engine_policy = { path = "../../../core/policy" }
 serde = { version = "1.0", features = ["derive"] }
 engine_functional = { path = "../../../functional" }
 engine_category_theory = { path = "../../../category_theory" }
-engine_types = { path = "../engine_types" }
+engine_types = { path = "../../../core/types" }
 engine_solvers = { path = "../engine_solvers" }
 engine_wdp = { path = "../engine_wdp" }
 num-bigint = { version = "0.4", features = ["serde"] }

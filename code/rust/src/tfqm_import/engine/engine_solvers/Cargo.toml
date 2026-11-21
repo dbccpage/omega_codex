@@ -15,9 +15,9 @@ doctest = false
 
 [dependencies]
 engine_category_theory = { path = "../../../category_theory" }
-engine_policy = { path = "../engine_policy" }
+engine_policy = { path = "../../../core/policy" }
 
-engine_types = { path = "../engine_types" }
+engine_types = { path = "../../../core/types" }
 linear_algebra = { path = "../../../linear_algebra" }
 engine_homology = { path = "../../../homology" }
 engine_functional = { path = "../../../functional" }
@@ -45,7 +45,7 @@ rand_distr = "0.4"
 hex = "0.4"
 
 [dev-dependencies]
-engine_replay = { path = "../engine_replay" }
+engine_replay = { path = "../../../core/replay" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 

@@ -674,6 +674,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+ "syn 2.0.119",
  "thiserror",
 ]
 
@@ -694,7 +695,6 @@ dependencies = [
  "engine_functional",
  "engine_kernel",
  "engine_policy",
- "engine_solvers",
  "engine_types",
  "erased-serde",
  "linear_algebra",
@@ -945,6 +945,7 @@ dependencies = [
  "num-rational",
  "num-traits",
  "serde",
+ "serde_json",
 ]
 
 [[package]]
@@ -1003,7 +1004,6 @@ dependencies = [
 name = "engine_policy"
 version = "0.1.0"
 dependencies = [
- "engine_contracts",
  "engine_functional",
  "engine_kernel",
  "hex",
@@ -1012,9 +1012,7 @@ dependencies = [
  "num-traits",
  "serde",
  "serde_json",
- "serde_yaml",
  "sha2",
- "tempfile",
  "thiserror",
  "unicode-normalization",
 ]

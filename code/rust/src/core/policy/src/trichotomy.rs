@@ -366,23 +366,6 @@ mod tests {
 }
 
 #[cfg(test)]
-mod contract_conformance {
-    use super::ObstructionDiagnosticClass;
-    use engine_contracts::binding::ImplementsContract;
-    use engine_contracts::contract_images::FiniteObstructionTrichotomyContract;
-
-    impl ImplementsContract<FiniteObstructionTrichotomyContract> for ObstructionDiagnosticClass {}
-
-    #[test]
-    fn obstruction_status_binds_and_audits_its_contract() {
-        engine_contracts::assert_contract_binding!(
-            ObstructionDiagnosticClass,
-            FiniteObstructionTrichotomyContract
-        );
-    }
-}
-
-#[cfg(test)]
 mod l4_boundary_tests_bbecb7f7 {
     // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0
     use super::*;

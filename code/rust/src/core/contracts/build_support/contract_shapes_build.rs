@@ -65,6 +65,23 @@ fn contracts_dir() -> Option<PathBuf> {
     let manifest = PathBuf::from(std::env::var("CARGO_MANIFEST_DIR").ok()?);
     let mut cursor: &Path = manifest.as_path();
     loop {
+        let core_from_workspace = cursor
+            .join("src")
+            .join("core")
+            .join("contracts")
+            .join("corpus")
+            .join("contracts_pfp");
+        if core_from_workspace.is_dir() {
+            return Some(core_from_workspace);
+        }
+        let core_from_src = cursor
+            .join("core")
+            .join("contracts")
+            .join("corpus")
+            .join("contracts_pfp");
+        if core_from_src.is_dir() {
+            return Some(core_from_src);
+        }
         let primary = cursor
             .join("engine_contracts")
             .join("corpus")
@@ -121,7 +138,18 @@ pub fn enforce_packet_contracts(crate_name: &str) {
 /// which is how `omega_symbol_game` holds the former epics modules.
 pub fn enforce_packet_contracts_grouped(parts: &[(&str, &str)]) {
     println!("cargo::rerun-if-changed=build.rs");
-    println!("cargo::rerun-if-changed=../contract_shapes_build.rs");
+    if let Ok(manifest) = std::env::var("CARGO_MANIFEST_DIR") {
+        let base = Path::new(&manifest);
+        for rel in [
+            "../../../core/contracts/build_support/contract_shapes_build.rs",
+            "../../core/contracts/build_support/contract_shapes_build.rs",
+        ] {
+            if base.join(rel).exists() {
+                println!("cargo::rerun-if-changed={rel}");
+                break;
+            }
+        }
+    }
     let mut shapes_body = String::new();
     let mut tests_body = String::new();
     let mut enforced = 0usize;
@@ -369,7 +397,18 @@ fn render_contract_entry(
 
 fn render_packet_contracts(crate_name: &str, module_prefix: &str) -> RenderedContracts {
     println!("cargo::rerun-if-changed=build.rs");
-    println!("cargo::rerun-if-changed=../contract_shapes_build.rs");
+    if let Ok(manifest) = std::env::var("CARGO_MANIFEST_DIR") {
+        let base = Path::new(&manifest);
+        for rel in [
+            "../../../core/contracts/build_support/contract_shapes_build.rs",
+            "../../core/contracts/build_support/contract_shapes_build.rs",
+        ] {
+            if base.join(rel).exists() {
+                println!("cargo::rerun-if-changed={rel}");
+                break;
+            }
+        }
+    }
 
     let dir = match contracts_dir() {
         Some(dir) => dir,

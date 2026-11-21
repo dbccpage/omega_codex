@@ -15,12 +15,12 @@ test = false
 doctest = false
 
 [dependencies]
-engine_policy = { path = "../engine_policy" }
-engine_types = { path = "../engine_types" }
+engine_policy = { path = "../../../core/policy" }
+engine_types = { path = "../../../core/types" }
 engine_homotopy_type_theory = { path = "../../../homotopy_type_theory" }
 engine_functional = { path = "../../../functional" }
 engine_wdp = { path = "../engine_wdp" }
-engine_certifiers = { path = "../engine_certifiers" }
+engine_certifiers = { path = "../../../core/certifiers" }
 engine_epk = { path = "../engine_local_green_global_red_lggr" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"

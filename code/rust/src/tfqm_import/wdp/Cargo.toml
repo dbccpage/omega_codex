@@ -13,12 +13,12 @@ default = []
 
 [dependencies]
 engine_wire_primitives = { path = "../../core/wire_primitives" }
-engine_policy = { path = "../engine/engine_policy" }
-engine_types = { path = "../engine/engine_types" }
-engine_certifiers = { path = "../engine/engine_certifiers" }
+engine_policy = { path = "../../core/policy" }
+engine_types = { path = "../../core/types" }
+engine_certifiers = { path = "../../core/certifiers" }
 nalgebra = "0.33"
 tfqm_local_green_global_red_lggr = { path = "../../lggr/evaluation" }
-engine_measurement = { path = "../engine/engine_measurement" }
+engine_measurement = { path = "../../core/measurement" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -42,7 +42,7 @@ tfqm_finite_probability = { package = "engine_finite_probability", path = "../..
 engine_solvers = { path = "../engine/engine_solvers" }
 engine_category_theory = { path = "../../category_theory" }
 engine_general_relativity = { path = "../engine/engine_general_relativity" }
-engine_replay = { path = "../engine/engine_replay" }
+engine_replay = { path = "../../core/replay" }
 engine_wdp = { path = "../engine/engine_wdp" }
 
 [dev-dependencies]

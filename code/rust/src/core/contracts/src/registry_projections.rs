@@ -42,6 +42,8 @@ pub const CORPUS: &str = "code/rust/src/engine/engine_contracts/corpus/contract_
 pub(crate) const GOVERNANCE: &str = "code/rust/src/engine/engine_contracts/corpus/";
 const IMPORT_ROOT: &str = "code/rust/src/tfqm_import";
 pub(crate) const IMPORTED_CORPUS: &str = "code/rust/src/tfqm_import/engine/engine_contracts/corpus";
+#[allow(dead_code)]
+pub(crate) const CORE_CORPUS: &str = "code/rust/src/core/contracts/corpus";
 const MAX_BYTES: usize = 4 * 1024 * 1024;
 
 #[derive(Debug, thiserror::Error)]

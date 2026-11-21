@@ -14,12 +14,12 @@ doctest = false
 
 [dependencies]
 engine_wire_primitives = { path = "../../../core/wire_primitives" }
-engine_policy = { path = "../engine_policy" }
-engine_types = { path = "../engine_types" }
-engine_certifiers = { path = "../engine_certifiers" }
+engine_policy = { path = "../../../core/policy" }
+engine_types = { path = "../../../core/types" }
+engine_certifiers = { path = "../../../core/certifiers" }
 nalgebra = "0.33"
 engine_epk = { path = "../engine_local_green_global_red_lggr" }
-engine_measurement = { path = "../engine_measurement" }
+engine_measurement = { path = "../../../core/measurement" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -43,7 +43,7 @@ engine_solvers = { path = "../engine_solvers" }
 
 engine_category_theory = { path = "../../../category_theory" }
 engine_general_relativity = { path = "../engine_general_relativity" }
-engine_replay = { path = "../engine_replay" }
+engine_replay = { path = "../../../core/replay" }
 
 [dev-dependencies]
 engine_homology = { path = "../../../homology" }

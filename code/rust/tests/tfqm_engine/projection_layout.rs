@@ -7,7 +7,7 @@ const IMPORTED: &str = "code/rust/src/tfqm_import/engine/engine_contracts/corpus
 
 fn copy_fixture(root: &Path, layout: &str) -> (String, String) {
     let source = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../src/tfqm_import/engine/engine_contracts/corpus");
+        .join("../../src/core/contracts/corpus");
     let manifest_name = Path::new(MANIFEST).strip_prefix(LEGACY).unwrap();
     let mut manifest: Value =
         serde_json::from_slice(&fs::read(source.join(manifest_name)).unwrap()).unwrap();

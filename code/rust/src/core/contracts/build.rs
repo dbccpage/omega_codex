@@ -25,6 +25,7 @@ fn main() {
     let out_dir = PathBuf::from(std::env::var("OUT_DIR").expect("checked invariant"));
     let corpus_dir = manifest.join("corpus");
     let locations = [
+        registry::projections::CORE_CORPUS,
         registry::projections::IMPORTED_CORPUS,
         registry::projections::GOVERNANCE.trim_end_matches('/'),
     ];

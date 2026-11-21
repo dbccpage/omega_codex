@@ -13,8 +13,8 @@ doctest = false
 
 [dependencies]
 anomalon_regge_hinge = { path = "../omega_general_relativity" }
-engine_policy = { path = "../tfqm_import/engine/engine_policy" }
-engine_certifiers = { path = "../tfqm_import/engine/engine_certifiers" }
+engine_policy = { path = "../core/policy" }
+engine_certifiers = { path = "../core/certifiers" }
 engine_holonomy = { path = "../discrete_holonomy" }
 linear_algebra = { path = "../linear_algebra" }
 engine_homology = { path = "../homology" }

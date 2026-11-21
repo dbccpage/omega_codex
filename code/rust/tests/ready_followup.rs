@@ -47,7 +47,7 @@ fn cabello_vertex_census() {
 
 // Reuse the original tests, including their independently constructed adversarial inputs.
 #[allow(dead_code)]
-#[path = "../src/tfqm_import/engine/engine_measurement/src/affine_calibration.rs"]
+#[path = "../src/core/measurement/src/affine_calibration.rs"]
 mod calibration;
 #[allow(dead_code)]
 #[path = "../src/finite_probability/entropy_exact.rs"]

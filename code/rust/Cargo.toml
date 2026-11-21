@@ -41,6 +41,12 @@ members = [
     "src/core/constants",
     "src/core/kernel",
     "src/core/wire_primitives",
+    "src/core/policy",
+    "src/core/types",
+    "src/core/measurement",
+    "src/core/replay",
+    "src/core/contracts",
+    "src/core/certifiers",
     "src/runtime/prompt_evolution",
     "src/auth_incompleteness",
     "src/fsp",
@@ -52,10 +58,8 @@ members = [
 # These imported crates were path dependencies of the standalone TFQM package.
 # Keep their independent test and binary targets outside workspace-wide commands.
 exclude = [
-    "src/tfqm_import/engine/engine_certifiers",
     "src/tfqm_import/engine/engine_general_relativity",
     "src/tfqm_import/engine/engine_lifts",
-    "src/tfqm_import/engine/engine_measurement",
     "src/tfqm_import/engine/engine_pipelines",
     "src/tfqm_import/engine/engine_runtime",
     "src/tfqm_import/engine/engine_state",
@@ -89,7 +93,11 @@ nalgebra = "0.33"
 linear_algebra = { path = "src/linear_algebra" }
 algebraic_fields = { path = "src/algebraic_fields" }
 engine_homology = { path = "src/homology" }
-engine_policy = { path = "src/tfqm_import/engine/engine_policy" }
+engine_policy = { path = "src/core/policy" }
+engine_measurement = { path = "src/core/measurement" }
+engine_replay = { path = "src/core/replay" }
+engine_contracts = { path = "src/core/contracts" }
+engine_certifiers = { path = "src/core/certifiers" }
 engine_functional = { path = "src/functional" }
 engine_solvers = { path = "src/tfqm_import/engine/engine_solvers" }
 constants = { path = "src/core/constants" }
@@ -103,7 +111,7 @@ engine_runtime = { path = "src/tfqm_import/engine/engine_runtime" }
 engine_quantum_physics = { path = "src/quantum_physics" }
 engine_number_theory = { path = "src/number_theory" }
 engine_holonomy = { path = "src/discrete_holonomy" }
-engine_types = { path = "src/tfqm_import/engine/engine_types" }
+engine_types = { path = "src/core/types" }
 engine_category_theory = { path = "src/category_theory" }
 engine_finite_probability = { path = "src/finite_probability" }
 tfqm_finite_probability = { package = "engine_finite_probability", path = "src/finite_probability" }

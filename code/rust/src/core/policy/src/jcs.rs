@@ -1,6 +1,6 @@
 //! Local-CI receipt profile, not full RFC 8785 conformance. AuthorityEffect: None.
 
-include!("../../jcs_subset.rs");
+include!("../../contracts/build_support/jcs_subset.rs");
 
 pub(crate) const GATE_LIMITS: Limits = Limits {
     max_bytes: 4_194_304,
