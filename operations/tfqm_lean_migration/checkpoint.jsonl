@@ -439,3 +439,8 @@
 {"action": "reused", "blob": "8828578b0500eb5f8e129672407cfb30c7b5c69d", "destination": "lean4/FermionSignAll.lean", "mode": "100644", "source": "FermionSignAll.lean"}
 {"action": "added", "blob": "d8f2afdeb109644d4aa4ae71b8822ab6aa62c12f", "destination": "lean4/tfqm/FermionSignCore.contract.score.yaml", "mode": "100644", "source": "FermionSignCore.contract.score.yaml"}
 {"action": "reused", "blob": "5f3049d8844110c1247723c12aaebecdd87da0d2", "destination": "lean4/FermionSignCore.lean", "mode": "100644", "source": "FermionSignCore.lean"}
+{"action": "reused", "blob": "ca5a0188a21e127616efe2f162fccac7e171b0d5", "destination": "lean4/FermionSignHubbardProtected.contract.score.yaml", "mode": "100644", "source": "FermionSignHubbardProtected.contract.score.yaml"}
+{"action": "reused", "blob": "7f4b214e390c3bdda69ed4a29ad621692ff6dbfe", "destination": "lean4/FermionSignHubbardProtected.lean", "mode": "100644", "source": "FermionSignHubbardProtected.lean"}
+{"action": "reused", "blob": "63dc802065d35fd466308d91a122e2b54b8a3272", "destination": "lean4/FermionSignImaginaryMuRealDet.contract.score.yaml", "mode": "100644", "source": "FermionSignImaginaryMuRealDet.contract.score.yaml"}
+{"action": "reused", "blob": "b8612b693f8795b7b8d653e07a7e5aa2b777c2b7", "destination": "lean4/FermionSignImaginaryMuRealDet.lean", "mode": "100644", "source": "FermionSignImaginaryMuRealDet.lean"}
+{"action": "reused", "blob": "8fabbd0070a25be955dfd90815f45a9d3b77df46", "destination": "lean4/FermionSignLatticeAnomalyInflow.contract.score.yaml", "mode": "100644", "source": "FermionSignLatticeAnomalyInflow.contract.score.yaml"}
