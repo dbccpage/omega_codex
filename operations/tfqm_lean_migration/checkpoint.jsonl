@@ -2119,3 +2119,8 @@
 {"action": "added", "blob": "f64e0bc9048d8609600ff4537fa167fcf096a968", "destination": "lean4/tfqm/RichardsonErrorMitigation.lean", "mode": "100644", "source": "RichardsonErrorMitigation.lean"}
 {"action": "added", "blob": "d0d5786b9caad925d16b708e7bf9f06c406a3a87", "destination": "lean4/tfqm/RootDiffStructure.contract.score.yaml", "mode": "100644", "source": "RootDiffStructure.contract.score.yaml"}
 {"action": "added", "blob": "603ae1d209bcaf926a86c69c7358159657917a5b", "destination": "lean4/tfqm/RootDiffStructure.lean", "mode": "100644", "source": "RootDiffStructure.lean"}
+{"action": "added", "blob": "70456fe4aeb731c62f42c803c3ab2d418b324862", "destination": "lean4/tfqm/RootDiffStructure.lean.doc.yaml", "mode": "100644", "source": "RootDiffStructure.lean.doc.yaml"}
+{"action": "added", "blob": "6fcc3b2b2a0d3c6c51baf4e8be60c9adbaa3002a", "destination": "lean4/tfqm/RotationGroups.contract.score.yaml", "mode": "100644", "source": "RotationGroups.contract.score.yaml"}
+{"action": "reused", "blob": "426581c93cfda75b1d601364af481cc69898ce43", "destination": "lean4/RotationGroups.lean", "mode": "100644", "source": "RotationGroups.lean"}
+{"action": "added", "blob": "9f00724185b6b86964a82f3c96d062d67f283fd4", "destination": "lean4/tfqm/RouteCFourierLandingBypass.contract.score.yaml", "mode": "100644", "source": "RouteCFourierLandingBypass.contract.score.yaml"}
+{"action": "added", "blob": "26a5e08f0875ed9bf04badfa870ff1f61315db76", "destination": "lean4/tfqm/RouteCFourierLandingBypass.lean", "mode": "100644", "source": "RouteCFourierLandingBypass.lean"}
