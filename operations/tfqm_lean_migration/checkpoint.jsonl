@@ -404,3 +404,8 @@
 {"action": "added", "blob": "15ecc84a5c47c5a2f599a1bca5efe95c4c71d6a0", "destination": "lean4/tfqm/EntropyDefs.contract.score.yaml", "mode": "100644", "source": "EntropyDefs.contract.score.yaml"}
 {"action": "added", "blob": "9a593bde9bbc019c20f41e28b111142c5d5c34e5", "destination": "lean4/tfqm/EntropyDefs.lean", "mode": "100644", "source": "EntropyDefs.lean"}
 {"action": "added", "blob": "806b652d5c85db62ae8749ee7d64b3b443dd5f2e", "destination": "lean4/tfqm/EntropyDichotomy.contract.score.yaml", "mode": "100644", "source": "EntropyDichotomy.contract.score.yaml"}
+{"action": "reused", "blob": "d1b782b158ff0878299b8d200995f7799d76df40", "destination": "lean4/EntropyDichotomy.lean", "mode": "100644", "source": "EntropyDichotomy.lean"}
+{"action": "added", "blob": "ac4e7aa914a4c919d4b1e02ae7de9d62c3cbeba6", "destination": "lean4/tfqm/EntropyPurity.contract.score.yaml", "mode": "100644", "source": "EntropyPurity.contract.score.yaml"}
+{"action": "reused", "blob": "e414d5fd64f6642c32842edc3e3f9f0333ce9592", "destination": "lean4/EntropyPurity.lean", "mode": "100644", "source": "EntropyPurity.lean"}
+{"action": "added", "blob": "d9fb17f8f00af9f27f2fdb6d77aae43eeacb6596", "destination": "lean4/tfqm/EntropyReduction.contract.score.yaml", "mode": "100644", "source": "EntropyReduction.contract.score.yaml"}
+{"action": "added", "blob": "99ac812b89105e934bf5e2e44f567ae5678d7d7f", "destination": "lean4/tfqm/EntropyReduction.lean", "mode": "100644", "source": "EntropyReduction.lean"}
