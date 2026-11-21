@@ -109,7 +109,7 @@ The current PFP validator at b81d9270c2145d3f77cbfb7ae2444c1c623bcd80 accepts a 
 
 ## Verification
 
-The branch began at c78c028fe13a17eb2fe8fb8d7fa37638dab1d870 and was reconciled with main at c4f3d951223d2a18fcb1cf5555b679ef43066848. The TFQM example uses automatic Cargo discovery to preserve the historical manifest binding. The 15 new Lean declarations use only the axiom dependencies listed in the [receipt](GradeTwoAgentSix.json).
+The branch began at c78c028fe13a17eb2fe8fb8d7fa37638dab1d870 and was reconciled with main at 2c045ef25ccb7510543742b34a57e1f605065c59. The TFQM example uses automatic Cargo discovery to preserve the historical manifest binding. The 15 new Lean declarations use only the axiom dependencies listed in the [receipt](GradeTwoAgentSix.json).
 
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Reasoning.GradeTwoAgentSix --verify-receipt
@@ -123,4 +123,4 @@ The [archive replay results](archive_replay.json) carry the two legacy revisions
 
 The adversarial review rejected a changed Ising coefficient, a missing Moore boundary output, a prism count of 74, and an unwitnessed DAG discharge for OWE-4725. The native correspondence generator reused four inherited finite-to-continuum executions after checking their successful exit status and each recorded source and import hash against this checkout. The finite-to-continuum sources, toolchain and workspace dependencies match the base for those checks.
 
-The regenerated correspondence audit and test gap catalog cover all 4,575 DAG nodes. The audit reused 671 gate classifications from the reconciled main after checking the registered owners, bound files, and gate declarations. It ran the native classifier for the new graph replay. The full Lake build passed all 1,027 jobs from a shorter Windows path after the 3,082 tracked inputs were checked against their Git blobs.
+The regenerated correspondence audit and test gap catalog cover all 4,575 DAG nodes. The audit reused 671 gate classifications from the reconciled main after checking the registered owners, bound files, and gate declarations. It ran the native classifier for the new graph replay. The full Lake build passed all 1,027 jobs from a shorter Windows path after the tracked inputs were checked against their Git blobs. The Rust workspace build passed, both Fisher test targets compiled, and all 211 affected integration tests passed.
