@@ -1744,3 +1744,8 @@
 {"action": "reused", "blob": "85e4c7a61882813788ca8f9d18797c90a8d6aec9", "destination": "lean4/NoisyComputationViabilityCertificate.lean", "mode": "100644", "source": "NoisyComputationViabilityCertificate.lean"}
 {"action": "reused", "blob": "1fc223fc289f98a3ba315ff2de200c81bee0c7f7", "destination": "lean4/NoisyReversibleLimitsImport.contract.score.yaml", "mode": "100644", "source": "NoisyReversibleLimitsImport.contract.score.yaml"}
 {"action": "reused", "blob": "28979950a407ea59c12fc38dd142e4df2d0725bb", "destination": "lean4/NoisyReversibleLimitsImport.lean", "mode": "100644", "source": "NoisyReversibleLimitsImport.lean"}
+{"action": "added", "blob": "357b77361d310bf44efe1d179d0f43aff439aeb0", "destination": "lean4/tfqm/NonAbelianBfBraiding.contract.score.yaml", "mode": "100644", "source": "NonAbelianBfBraiding.contract.score.yaml"}
+{"action": "added", "blob": "a0d61b901388940a1c391cb1c6fb89ed4c053487", "destination": "lean4/tfqm/NonAbelianBfBraiding.lean", "mode": "100644", "source": "NonAbelianBfBraiding.lean"}
+{"action": "added", "blob": "cd12093a637c2e73f13a5a949622100474788afd", "destination": "lean4/tfqm/NonAbelianGaugeSigns.contract.score.yaml", "mode": "100644", "source": "NonAbelianGaugeSigns.contract.score.yaml"}
+{"action": "added", "blob": "07fb3e924cc214981f646b6c141b7e7e60808cd7", "destination": "lean4/tfqm/NonAbelianGaugeSigns.lean", "mode": "100644", "source": "NonAbelianGaugeSigns.lean"}
+{"action": "added", "blob": "764637c87de382743060aaf89d7c658ac86f882e", "destination": "lean4/tfqm/NormApproximationFrontier.contract.score.yaml", "mode": "100644", "source": "NormApproximationFrontier.contract.score.yaml"}
