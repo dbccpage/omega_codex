@@ -1,17 +1,17 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 3879 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 3881 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (774 modules, 20438 theorems).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (776 modules, 20449 theorems).
 2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 1023 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 4381 Rust source files covering 459 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 331 nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes (192 nodes with every gated check verified by a receipt of its own run; 98 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `dag/derivations/`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 3879 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 776 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3084 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 3881 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 776 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3086 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
 - **Narrowest defensible claim**: All 776 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 459 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
-- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2390 remaining open bridge obligations.
+- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2378 remaining open bridge obligations.
 
 ---
 
@@ -19,24 +19,24 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **3879** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Total DAG Nodes** | **3881** | 100.0% | Complete node population in `derivation_dag.json` |
 | **Perfected Nodes** | **776** | 20.0% | All three facets verified, unconditionally derived, zero open bridge dependencies |
 | **Conditionally Perfected** | **19** | 0.5% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **3084** | 79.5% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
-| — *DERIVED (Non-Perfected)* | 383 | 9.9% | Derived nodes with an incomplete facet |
+| **Non-Perfected Nodes** | **3086** | 79.5% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
+| — *DERIVED (Non-Perfected)* | 385 | 9.9% | Derived nodes with an incomplete facet |
 | — *OWED (Supplied Premises and Choices)* | 43 | 1.1% | Priced host substrate, supplied modelling premises, and unfreezing choices |
-| — *OWED (Open Bridge Obligations)* | 2390 | 61.6% | Questions awaiting a checked result |
+| — *OWED (Open Bridge Obligations)* | 2378 | 61.3% | Questions awaiting a checked result |
 | — *OWED (Checked Prices)* | 9 | 0.2% | Terms identified by receipt-backed derivations |
-| — *OWED (Discharged Historical Obligations)* | 249 | 6.4% | Historical records linked to checked results |
+| — *OWED (Discharged Historical Obligations)* | 261 | 6.7% | Historical records linked to checked results |
 | — *IMAGINED (Planned Stages)* | 10 | 0.3% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 1079 derived + 5 partial | 2795 missing | 20438 theorems across 774 modules |
-| **Facet 2: Rust Mechanization** | 1178 derived + 82 owed (459 Rust-mechanized) | 2856 missing | 658 Rust checks + 4381 Rust kernel files (presence; 192/331 gated nodes with verified Rust execution receipts, 98 recorded under Python) |
-| **Facet 3: Mathematical Prose** | 3879 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 1081 derived + 5 partial | 2795 missing | 20449 theorems across 776 modules |
+| **Facet 2: Rust Mechanization** | 1180 derived + 82 owed (459 Rust-mechanized) | 2858 missing | 658 Rust checks + 4381 Rust kernel files (presence; 192/331 gated nodes with verified Rust execution receipts, 98 recorded under Python) |
+| **Facet 3: Mathematical Prose** | 3881 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -50,7 +50,7 @@ Each node in the derivation DAG is evaluated under three criteria:
 
 - **`PERFECTED` (776 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (19 nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `supplies_terms` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
-- **`NON_PERFECTED` (3084 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
+- **`NON_PERFECTED` (3086 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Rust check relies on; the Rust implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
 
@@ -910,11 +910,11 @@ These 19 nodes have complete Lean 4 formalizations, executable Rust checks, and 
 
 ---
 
-## Section 3: Non-Perfected Nodes (3084 Nodes)
+## Section 3: Non-Perfected Nodes (3086 Nodes)
 
-The 3084 non-perfected nodes include the following records.
+The 3086 non-perfected nodes include the following records.
 
-### Group 3.1: DERIVED Nodes with an Incomplete Facet (383 Nodes)
+### Group 3.1: DERIVED Nodes with an Incomplete Facet (385 Nodes)
 
 | Node ID | Code | Mechanization | Prose Ref | Non-Perfection Rationale |
 |---|---|---|---|---|
@@ -1301,6 +1301,8 @@ The 3084 non-perfected nodes include the following records.
 | `DER-16467` | `QUEUE-PROOF-3386` |  | `dag/derivations/integration/next_50_easy/results.md` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-16468` | `QUEUE-PROOF-3390` |  | `dag/derivations/integration/next_50_easy/results.md` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-16469` | `QUEUE-PROOF-3391` |  | `dag/derivations/integration/next_50_easy/results.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16570` | `ENCOUNTER-11003` |  | `dag/derivations/integration/encounter_and_replay/README.md`, `experiments/gerunds_reunion_astra/docs/tally_and_experience.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-16571` | `ENCOUNTER-11004` |  | `dag/derivations/integration/encounter_and_replay/README.md`, `experiments/gerunds_reunion_astra/docs/tally_and_experience.md` | Lacks Rust mechanization: no Rust check is registered. |
 
 ### Group 3.2: OWED Supplied Premises and Choices (43 Nodes)
 
@@ -1324,7 +1326,7 @@ The 3084 non-perfected nodes include the following records.
 | `OWE-8113` | `LGGR-CHOICE-BEARING-LEAN-DECLARATIONS` | `SUPPLIED_HOST_TERMS` | None (0 thms) | None | Supplied host substrate admission (OWE-8113). Functions as an admitted foundation rather than a derived theorem. |
 | `OWE-8040` | `CW-AST06-FIXTURE-TERMS` | `SUPPLIED_HOST_TERMS` | None (0 thms) | None | Supplied host substrate admission (OWE-8040). Functions as an admitted foundation rather than a derived theorem. |
 
-### Group 3.3: OWED Open Bridge Obligations (2390 Nodes)
+### Group 3.3: OWED Open Bridge Obligations (2378 Nodes)
 
 | Node ID | Code | Layer | Lean Status | Rust Checks | Primary Open Bridge Problem |
 |---|---|---|---|---|---|
@@ -1796,26 +1798,16 @@ The 3084 non-perfected nodes include the following records.
 | `OWE-3607` | `INTAKE-3607` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3607). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3608` | `INTAKE-3608` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3608). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3609` | `INTAKE-3609` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3609). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3610` | `INTAKE-3610` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3610). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3611` | `INTAKE-3611` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3611). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3612` | `INTAKE-3612` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3612). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3613` | `INTAKE-3613` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3613). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3614` | `INTAKE-3614` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3614). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3615` | `INTAKE-3615` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3615). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3616` | `INTAKE-3616` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3616). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3617` | `INTAKE-3617` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3617). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3618` | `INTAKE-3618` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3618). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3619` | `INTAKE-3619` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3619). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3620` | `INTAKE-3620` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3620). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3621` | `INTAKE-3621` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3621). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3622` | `INTAKE-3622` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3622). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3623` | `INTAKE-3623` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3623). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3624` | `INTAKE-3624` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3624). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3625` | `INTAKE-3625` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3625). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3626` | `INTAKE-3626` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3626). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3627` | `INTAKE-3627` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3627). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3628` | `INTAKE-3628` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3628). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3629` | `INTAKE-3629` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3629). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3630` | `INTAKE-3630` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3630). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3631` | `INTAKE-3631` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3631). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3632` | `INTAKE-3632` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3632). Awaiting constructive discharge or minimal-premise reduction. |
@@ -3711,9 +3703,7 @@ The 3084 non-perfected nodes include the following records.
 | `OWE-10707` | `RULER-PRESENTATION-TERMS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-10707). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-10300` | `READOUT-KEEPS-WEIGHT-UNDER-MIXING-TERMS` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-10300). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-11002` | `REPORT-DESCENT-ENGINE-GATE` | `5_INTERNAL_METATHEORY` | None | None | Open bridge proof obligation (OWE-11002). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-11003` | `WALK-HOLONOMY-CALIBRATION` | `5_INTERNAL_METATHEORY` | None | None | Open bridge proof obligation (OWE-11003). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-8036` | `CIV-02-IDENTITY-EVIDENCE` | `3_POST_SEAL_SEPARATION_AND_RETENTION` | None | None | Open bridge proof obligation (OWE-8036). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-11004` | `REPORT-CLOSURE-PHENOMENAL` | `5_INTERNAL_METATHEORY` | None | None | Open bridge proof obligation (OWE-11004). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-8108` | `LGGR-O01-GENERAL-FINITE-DECODER-OR-COLLISION-THEO` | `9_INFORMATION_EVALUATOR_DEFECTS` | None | None | Open bridge proof obligation (OWE-8108). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-8110` | `LGGR-O03-CONSTRUCTIVE-LEAN-CORE` | `9_INFORMATION_EVALUATOR_DEFECTS` | None | None | Open bridge proof obligation (OWE-8110). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-8111` | `LGGR-O04-LP-CERTIFICATES-FOR-CF-AND-N-MIN-IN-RUST` | `9_INFORMATION_EVALUATOR_DEFECTS` | None | None | Open bridge proof obligation (OWE-8111). Awaiting constructive discharge or minimal-premise reduction. |
@@ -3733,7 +3723,7 @@ The 3084 non-perfected nodes include the following records.
 | `OWE-47` | `DER-14703` | `not_isIntegerThread_thirdThread`, `thirdThread_prefix_indistinguishable`, `not_twoAdicContinuous_mod3Generator`, `discreteContinuous_all` |
 | `OWE-116` | `DER-16113` | `column_permutation`, `outside_horizon_correction`, `annulus_restriction_exact_iff`, `one_visible_one_outside` |
 
-### Group 3.4: OWED Discharged Historical Obligations (249 Nodes)
+### Group 3.4: OWED Discharged Historical Obligations (261 Nodes)
 
 | Node ID | Checked Discharge | Prose References |
 |---|---|---|
@@ -3947,6 +3937,16 @@ The 3084 non-perfected nodes include the following records.
 | `OWE-3579` | Historical proof obligation. Checked discharge: DER-16419. | `dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md`, `dag/derivations/integration/shortlist_44/README.md` |
 | `OWE-3580` | Historical proof obligation. Checked discharge: DER-16408. | `dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md`, `dag/derivations/integration/shortlist_44/README.md` |
 | `OWE-3583` | Historical proof obligation. Checked discharge: DER-16421. | `dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md`, `dag/derivations/integration/shortlist_44/README.md` |
+| `OWE-3610` | Historical proof obligation. Checked discharge: DER-16418. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3616` | Historical proof obligation. Checked discharge: DER-16412. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3618` | Historical proof obligation. Checked discharge: DER-10506. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3620` | Historical proof obligation. Checked discharge: DER-10502. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3621` | Historical proof obligation. Checked discharge: DER-10505. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3622` | Historical proof obligation. Checked discharge: DER-10504. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3623` | Historical proof obligation. Checked discharge: DER-10503. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3624` | Historical proof obligation. Checked discharge: DER-10500. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3627` | Historical proof obligation. Checked discharge: DER-10509. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-3629` | Historical proof obligation. Checked discharge: DER-10509. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/encounter_and_replay/README.md` |
 | `OWE-3634` | Historical proof obligation. Checked discharge: DER-11021. | `dag/derivations/FILE_RECEIPTS.tsv` |
 | `OWE-3976` | Historical proof obligation. Checked discharge: DER-706. | `dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` |
 | `OWE-3977` | Historical proof obligation. Checked discharge: DER-705, DER-704. | `dag/derivations/01_pregenesis/involution_primitive/WirPrimitiveChecks.axioms.txt`, `dag/derivations/01_pregenesis/der_704_unordered_pointing.md`, `dag/derivations/01_pregenesis/der_705_one_way_reading.md` |
@@ -3984,6 +3984,8 @@ The 3084 non-perfected nodes include the following records.
 | `OWE-10708` | Historical proof obligation. Checked discharge: DER-12710. | `dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md`, `dag/derivations/03_finite_obstruction/gravity/README.md` |
 | `OWE-10302` | Historical proof obligation. Checked discharge: DER-16213, DER-16221. | `dag/derivations/12_l1_to_l2/der_12302_weight_keeping_not_forced.md`, `dag/derivations/08_spine/obligation_derivations/readout.md` |
 | `OWE-10303` | Historical proof obligation. Checked discharge: DER-16218. | `dag/derivations/12_l1_to_l2/der_12303_sign_matrix_mixing.md`, `dag/derivations/08_spine/obligation_derivations/algebra.md` |
+| `OWE-11003` | Historical proof obligation. Checked discharge: DER-16570. | `dag/derivations/12_reasoning/der_13002_report_descent.md`, `dag/derivations/integration/encounter_and_replay/README.md` |
+| `OWE-11004` | Historical proof obligation. Checked discharge: DER-16571. | `dag/derivations/12_reasoning/der_13004_report_closure.md`, `dag/derivations/integration/encounter_and_replay/README.md` |
 | `OWE-10900` | Historical proof obligation. Checked discharge: DER-16202. | `dag/derivations/07_computation/der_12902_counted_np_verifier.md`, `dag/derivations/08_spine/obligation_derivations/computation.md` |
 | `OWE-8109` | Historical proof obligation. Checked discharge: DER-16014, DER-16022, DER-16205. | `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`, `dag/derivations/08_spine/obligation_derivations/repair.md` |
 
@@ -4004,7 +4006,7 @@ The 3084 non-perfected nodes include the following records.
 
 ---
 
-## Section 4: Comprehensive Master Table of All 3879 DAG Nodes
+## Section 4: Comprehensive Master Table of All 3881 DAG Nodes
 
 | ID | Code | Bucket | Status Detail | Lean Module | Thms | Rust Checks | Classification |
 |---|---|---|---|---|---:|---|---|
@@ -5299,26 +5301,26 @@ The 3084 non-perfected nodes include the following records.
 | `OWE-3607` | `INTAKE-3607` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3608` | `INTAKE-3608` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3609` | `INTAKE-3609` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3610` | `INTAKE-3610` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3610` | `INTAKE-3610` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3611` | `INTAKE-3611` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3612` | `INTAKE-3612` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3613` | `INTAKE-3613` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3614` | `INTAKE-3614` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3615` | `INTAKE-3615` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3616` | `INTAKE-3616` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3616` | `INTAKE-3616` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3617` | `INTAKE-3617` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3618` | `INTAKE-3618` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3618` | `INTAKE-3618` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3619` | `INTAKE-3619` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3620` | `INTAKE-3620` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3621` | `INTAKE-3621` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3622` | `INTAKE-3622` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3623` | `INTAKE-3623` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3624` | `INTAKE-3624` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3620` | `INTAKE-3620` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3621` | `INTAKE-3621` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3622` | `INTAKE-3622` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3623` | `INTAKE-3623` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3624` | `INTAKE-3624` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3625` | `INTAKE-3625` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3626` | `INTAKE-3626` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3627` | `INTAKE-3627` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3627` | `INTAKE-3627` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3628` | `INTAKE-3628` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3629` | `INTAKE-3629` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3629` | `INTAKE-3629` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3630` | `INTAKE-3630` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3631` | `INTAKE-3631` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3632` | `INTAKE-3632` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -7491,11 +7493,11 @@ The 3084 non-perfected nodes include the following records.
 | `DER-13002` | `REPORT-DESCENT` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Reasoning.ReportDescent` | 16 | 1 scripts | `PERFECTED` |
 | `OWE-11002` | `REPORT-DESCENT-ENGINE-GATE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-13003` | `WALK-HOLONOMY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Reasoning.WalkHolonomy` | 16 | 1 scripts | `PERFECTED` |
-| `OWE-11003` | `WALK-HOLONOMY-CALIBRATION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-11003` | `WALK-HOLONOMY-CALIBRATION` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-10604` | `CIV-02-IDENTITY-ACROSS-PRESENTATIONS` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `CognitiveWarfare.TestCiv.IdentityAcrossPresentations` | 6 | 1 scripts | `PERFECTED` |
 | `OWE-8036` | `CIV-02-IDENTITY-EVIDENCE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-13004` | `REPORT-CLOSURE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Reasoning.ReportClosure` | 12 | 1 scripts | `PERFECTED` |
-| `OWE-11004` | `REPORT-CLOSURE-PHENOMENAL` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-11004` | `REPORT-CLOSURE-PHENOMENAL` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `DER-12306` | `GAUSSIAN-READOUT-ORBITS-PARALLELOGRAM-AND-AXIS-SEPARABILITY` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.GaussianReadout` | 179 | 2 scripts | `PERFECTED` |
 | `DER-12307` | `INNER-BOOKKEEPING-CERTIFICATE-AND-QUARTER-TURN-EQUIVALENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.InnerBookkeeping` | 41 | 2 scripts | `PERFECTED` |
 | `DER-12308` | `OPERATIONAL-INNER-SPLITTING-EQUIVALENCES-AND-UPSTREAM-INDEPENDENCE` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `WitnessedDifference.OperationalInnerSplitting` | 25 | 2 scripts | `PERFECTED` |
@@ -7887,26 +7889,28 @@ The 3084 non-perfected nodes include the following records.
 | `DER-16467` | `QUEUE-PROOF-3386` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ExactMeasurementTables` | 6 | 0 scripts | `NON_PERFECTED` |
 | `DER-16468` | `QUEUE-PROOF-3390` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ConcreteHintSteps` | 1 | 0 scripts | `NON_PERFECTED` |
 | `DER-16469` | `QUEUE-PROOF-3391` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ConcreteHintSteps` | 4 | 0 scripts | `NON_PERFECTED` |
+| `DER-16570` | `ENCOUNTER-11003` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.EncounterClocks` | 6 | 0 scripts | `NON_PERFECTED` |
+| `DER-16571` | `ENCOUNTER-11004` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.EncounterTestimony` | 5 | 0 scripts | `NON_PERFECTED` |
 
 ---
 
 ## Section 5: Facet-by-Facet Deep Audit Findings
 
 ### 5.1 Lean 4.33.0 Formalization Facet
-- **Total Modules Bound**: 774 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 20438 theorems checked in constructive core Lean 4.33.0.
-- **Axiom Audit**: Verified `#print axioms` across all 774 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
+- **Total Modules Bound**: 776 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
+- **Total Theorems Audited**: 20449 theorems checked in constructive core Lean 4.33.0.
+- **Axiom Audit**: Verified `#print axioms` across all 776 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt at its registered DAG artifact path matching the source file SHA-256 and direct import hashes.
-- **Coverage**: 1079 of 1178 DERIVED nodes bind to verified Lean theorems. 5 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 99 (`DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`, `DER-16303`, `DER-16307`, `DER-16308`, `DER-16309`, `DER-16310`, `DER-16328`, `DER-16329`, `DER-16330`, `DER-16331`, `DER-16332`, `DER-16333`, `DER-16334`, `DER-16335`, `DER-16336`, `DER-16337`, `DER-16338`, `DER-16339`, `DER-16340`, `DER-16341`, `DER-16342`, `DER-16343`, `DER-16344`, `DER-16345`, `DER-16346`, `DER-16347`, `DER-16348`, `DER-16349`, `DER-16351`, `DER-16352`, `DER-16353`, `DER-16354`, `DER-16355`, `DER-16356`, `DER-16357`, `DER-16358`, `DER-16360`, `DER-16361`, `DER-16362`, `DER-16363`, `DER-16364`, `DER-16365`, `DER-16366`, `DER-16367`, `DER-16370`, `DER-16371`, `DER-16372`, `DER-16373`, `DER-16374`, `DER-16375`).
+- **Coverage**: 1081 of 1180 DERIVED nodes bind to verified Lean theorems. 5 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 99 (`DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`, `DER-16303`, `DER-16307`, `DER-16308`, `DER-16309`, `DER-16310`, `DER-16328`, `DER-16329`, `DER-16330`, `DER-16331`, `DER-16332`, `DER-16333`, `DER-16334`, `DER-16335`, `DER-16336`, `DER-16337`, `DER-16338`, `DER-16339`, `DER-16340`, `DER-16341`, `DER-16342`, `DER-16343`, `DER-16344`, `DER-16345`, `DER-16346`, `DER-16347`, `DER-16348`, `DER-16349`, `DER-16351`, `DER-16352`, `DER-16353`, `DER-16354`, `DER-16355`, `DER-16356`, `DER-16357`, `DER-16358`, `DER-16360`, `DER-16361`, `DER-16362`, `DER-16363`, `DER-16364`, `DER-16365`, `DER-16366`, `DER-16367`, `DER-16370`, `DER-16371`, `DER-16372`, `DER-16373`, `DER-16374`, `DER-16375`).
 
 ### 5.2 Rust Mechanization Facet
 - **Rust Checks**: 658 distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across 1023 nodes. The audit does not execute them; 1008 nodes have ungated checks with no execution evidence recorded here.
 - **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (4381 Rust files total, covering 459 nodes), verified via `dag/derivations/integration/verification/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
-- **Coverage**: 941 of 1178 DERIVED nodes list Rust checks (459 nodes also carry Rust kernel suites or `rust_modules`). 82 of 2691 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
+- **Coverage**: 941 of 1180 DERIVED nodes list Rust checks (459 nodes also carry Rust kernel suites or `rust_modules`). 82 of 2691 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
-- **Documentation Coverage**: 3879 of 3879 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `research/*.md`, or `dag/README.md`.
+- **Documentation Coverage**: 3881 of 3881 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `research/*.md`, or `dag/README.md`.
 - **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.
 
 ---
@@ -7921,7 +7925,7 @@ The 3084 non-perfected nodes include the following records.
 2. **Formalization of Empirical Baseline**:
    - Formalize the stated scope of each DERIVED node still without Lean: `DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`, `DER-16303`, `DER-16307`, `DER-16308`, `DER-16309`, `DER-16310`, `DER-16328`, `DER-16329`, `DER-16330`, `DER-16331`, `DER-16332`, `DER-16333`, `DER-16334`, `DER-16335`, `DER-16336`, `DER-16337`, `DER-16338`, `DER-16339`, `DER-16340`, `DER-16341`, `DER-16342`, `DER-16343`, `DER-16344`, `DER-16345`, `DER-16346`, `DER-16347`, `DER-16348`, `DER-16349`, `DER-16351`, `DER-16352`, `DER-16353`, `DER-16354`, `DER-16355`, `DER-16356`, `DER-16357`, `DER-16358`, `DER-16360`, `DER-16361`, `DER-16362`, `DER-16363`, `DER-16364`, `DER-16365`, `DER-16366`, `DER-16367`, `DER-16370`, `DER-16371`, `DER-16372`, `DER-16373`, `DER-16374`, `DER-16375`. Closing one of these items alone does not establish full DERIVED-node Lean coverage.
 3. **Input to Adversarial Attack (Milestone 4)**:
-   - Provide this catalog of 776 perfected, 19 conditional, and 3084 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
+   - Provide this catalog of 776 perfected, 19 conditional, and 3086 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
 
 ---
 

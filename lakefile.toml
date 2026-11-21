@@ -1064,6 +1064,8 @@ roots = [
   "Reasoning.ReportDescent",
   "Reasoning.WalkHolonomy",
   "Reasoning.ReportClosure",
+  "Reasoning.EncounterClocks",
+  "Reasoning.EncounterTestimony",
   "Reasoning.SummarySufficiency",
   "Reasoning.ContextualInconsistency",
   "Reasoning.JointErrorLineage",

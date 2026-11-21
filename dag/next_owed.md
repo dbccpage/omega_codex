@@ -9,18 +9,18 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2390. Ready now: 2032. Second wave: 1. Still blocked: 357.
+Open obligations: 2378. Ready now: 2020. Second wave: 1. Still blocked: 357.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
 | R2 | 1 | 0 |
 | R6 | 2 | 0 |
 | R7 | 1 | 0 |
-| B-GOV | 5 | 0 |
+| B-GOV | 3 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 62 | 0 |
-| B-INTAKE | 1959 | 1 |
+| B-INTAKE | 1949 | 1 |
 
 ## R2
 
@@ -47,9 +47,7 @@ Open obligations: 2390. Ready now: 2032. Second wave: 1. Still blocked: 357.
 |---|---:|---:|---|
 | OWE-11002 | 0 | 5 | Report descent as an engine gate: refuse or withhold 'same report, so same readout' unless the readout descend… |
 | OWE-11000 | 0 | 4 | The Omega Engine emits its results as claims with terms and receipts and runs the DAG terms check before it re… |
-| OWE-11004 | 0 | 2 | Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count |
 | OWE-121 | 0 | 1 | The Operational and Institutional Layer of Accountability: a No-Change Variant in a Running Proposal Type, Aut… |
-| OWE-11003 | 0 | 1 | Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms |
 
 ## B-AUDIT
 
@@ -140,4 +138,4 @@ Open obligations: 2390. Ready now: 2032. Second wave: 1. Still blocked: 357.
 | OWE-3061 | 0 | 2 | Two-valued function 'third coordinate odd' on rational rays (box side 5) sums to 1 on every orthogonal … |
 | OWE-3062 | 0 | 2 | Peres 33 rays: 72 orthogonal pairs, 16 triads, no Kochen-Specker 0/1 colouring |
 
-1934 more ready in B-INTAKE.
+1924 more ready in B-INTAKE.
