@@ -1634,3 +1634,8 @@
 {"action": "added", "blob": "822aa1d7a592495a8809504c28e19638c6f99221", "destination": "lean4/tfqm/MesonColorChannels.lean", "mode": "100644", "source": "MesonColorChannels.lean"}
 {"action": "added", "blob": "991fe54991eeb91c45812dd2f05c5c64eea8cc86", "destination": "lean4/tfqm/MixingObstruction.contract.score.yaml", "mode": "100644", "source": "MixingObstruction.contract.score.yaml"}
 {"action": "added", "blob": "cd3cd6f08da721cbac4f5bd247716233c2487bb3", "destination": "lean4/tfqm/MixingObstruction.lean", "mode": "100644", "source": "MixingObstruction.lean"}
+{"action": "added", "blob": "d8459a14c2176227b5294c54a75996df086eb861", "destination": "lean4/tfqm/ModuliReduction.contract.score.yaml", "mode": "100644", "source": "ModuliReduction.contract.score.yaml"}
+{"action": "added", "blob": "e6c178350ff016a72102ead7920fb22cf525b701", "destination": "lean4/tfqm/ModuliReduction.lean", "mode": "100644", "source": "ModuliReduction.lean"}
+{"action": "added", "blob": "7ba0e2872aaaf1ae6de98c27167f66897d96bafd", "destination": "lean4/tfqm/MomentPositivityObligation.contract.score.yaml", "mode": "100644", "source": "MomentPositivityObligation.contract.score.yaml"}
+{"action": "added", "blob": "cdca363605591b6a8122654fceb1546b7b00a4d3", "destination": "lean4/tfqm/MomentPositivityObligation.lean", "mode": "100644", "source": "MomentPositivityObligation.lean"}
+{"action": "added", "blob": "638bb1e3a0dbe7d1b1a5393e8b5e51e76c96ebdc", "destination": "lean4/tfqm/Mub4GaloisFieldContextuality.contract.score.yaml", "mode": "100644", "source": "Mub4GaloisFieldContextuality.contract.score.yaml"}
