@@ -164568,14 +164568,13 @@
         "lean_theorems": [
           "coarsening"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164601,14 +164600,13 @@
         "lean_theorems": [
           "image_composition"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164634,14 +164632,13 @@
         "lean_theorems": [
           "calibrated_margins"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164667,14 +164664,13 @@
         "lean_theorems": [
           "reconstruction_comparison"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164700,14 +164696,13 @@
         "lean_theorems": [
           "swap_names"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164733,14 +164728,13 @@
         "lean_theorems": [
           "structural_unit"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164768,14 +164762,13 @@
           "abs_nonneg",
           "signed_le_abs"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164802,14 +164795,13 @@
           "gauge_minimum",
           "cut_equation"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164836,14 +164828,13 @@
           "class_by_period",
           "independent_survivors"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164870,14 +164861,13 @@
           "consistent_prefix",
           "anchor_distinguishes"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164903,14 +164893,13 @@
         "lean_theorems": [
           "guard_cost"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164936,14 +164925,13 @@
         "lean_theorems": [
           "runner_up"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -164969,14 +164957,13 @@
         "lean_theorems": [
           "no_fixed_positive"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165002,14 +164989,13 @@
         "lean_theorems": [
           "constant_evaluator"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165035,14 +165021,13 @@
         "lean_theorems": [
           "cycle_witness"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json"
+          "dag/derivations/integration/agent4_final_grade_one/FactorsAndCosts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165068,14 +165053,13 @@
         "lean_theorems": [
           "deletion_at_one"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/EmptyContexts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/EmptyContexts.json"
+          "dag/derivations/integration/agent4_final_grade_one/EmptyContexts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165101,14 +165085,13 @@
         "lean_theorems": [
           "evidence_inhabited"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165134,14 +165117,13 @@
         "lean_theorems": [
           "epsilon_ceiling"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165167,14 +165149,13 @@
         "lean_theorems": [
           "one_edge"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165200,14 +165181,13 @@
         "lean_theorems": [
           "changed_fit"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165233,14 +165213,13 @@
         "lean_theorems": [
           "dyadic_descent"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165266,14 +165245,13 @@
         "lean_theorems": [
           "parity_obstructions"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165299,14 +165277,13 @@
         "lean_theorems": [
           "reversal"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165332,14 +165309,13 @@
         "lean_theorems": [
           "receipt_roles"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_records.py",
-          "dag/derivations/integration/agent4_final_grade_one/records.json"
+          "dag/derivations/integration/agent4_final_grade_one/records.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165365,14 +165341,13 @@
         "lean_theorems": [
           "closing_bond"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165398,14 +165373,13 @@
         "lean_theorems": [
           "lex_active"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165431,14 +165405,13 @@
         "lean_theorems": [
           "mock_rates"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_records.py",
-          "dag/derivations/integration/agent4_final_grade_one/records.json"
+          "dag/derivations/integration/agent4_final_grade_one/records.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165465,14 +165438,13 @@
           "tail_decreases",
           "invert_tail"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165498,14 +165470,13 @@
         "lean_theorems": [
           "weighted_min"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165531,14 +165502,13 @@
         "lean_theorems": [
           "scored_triggers"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165564,14 +165534,13 @@
         "lean_theorems": [
           "prescribed_stale_score"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_records.py",
-          "dag/derivations/integration/agent4_final_grade_one/records.json"
+          "dag/derivations/integration/agent4_final_grade_one/records.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165597,14 +165566,13 @@
         "lean_theorems": [
           "euler_determinant"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
-          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json"
+          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165630,14 +165598,13 @@
         "lean_theorems": [
           "interferometer"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
-          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json"
+          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165663,14 +165630,13 @@
         "lean_theorems": [
           "sequential_measurements"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
-          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json"
+          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165696,14 +165662,13 @@
         "lean_theorems": [
           "accepted_energy_increase"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_records.py",
-          "dag/derivations/integration/agent4_final_grade_one/records.json"
+          "dag/derivations/integration/agent4_final_grade_one/records.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165729,14 +165694,13 @@
         "lean_theorems": [
           "prefix_order"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165762,14 +165726,13 @@
         "lean_theorems": [
           "supplied_preimage"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165795,14 +165758,13 @@
         "lean_theorems": [
           "markov_rows"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
-          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json"
+          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165828,14 +165790,13 @@
         "lean_theorems": [
           "conjugate_norm"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
-          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json"
+          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -165861,14 +165822,13 @@
         "lean_theorems": [
           "up_reflect_not_undone_by_renaming"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -165896,14 +165856,13 @@
           "up_lost_fuel",
           "up_next_active_det"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -165933,14 +165892,13 @@
           "up_occDistinct_step",
           "up_dupState_unreachable"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -165968,14 +165926,13 @@
           "up_cure_kills",
           "up_slot_group_sections"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166004,14 +165961,13 @@
           "up_dual_refusal_soundness",
           "up_optimal_path_zero_gap"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166038,14 +165994,13 @@
         "lean_theorems": [
           "up_three_fixtures"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166073,14 +166028,13 @@
           "up_additive_step_zero_total",
           "up_additive_trivial_total_ne_freshCount"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166107,14 +166061,13 @@
         "lean_theorems": [
           "up_adapter_cannot_bypass_branching"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166141,14 +166094,13 @@
         "lean_theorems": [
           "parity_blocks"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166174,14 +166126,13 @@
         "lean_theorems": [
           "twist_depths"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166208,14 +166159,13 @@
           "up_instance_information",
           "up_instance_not_knows"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166246,14 +166196,13 @@
           "up_of_mu2_is_blind",
           "up_separating_is_not_base_free"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166282,14 +166231,13 @@
           "up_ruledMark_rules_ne",
           "up_ruledMark_unreachable"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166316,14 +166264,13 @@
         "lean_theorems": [
           "up_three_readers_one_runner"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166350,14 +166297,13 @@
         "lean_theorems": [
           "up_forget_twist"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166385,14 +166331,13 @@
           "up_twist_tape",
           "up_record_is_read"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166419,14 +166364,13 @@
         "lean_theorems": [
           "constant_controls"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166452,14 +166396,13 @@
         "lean_theorems": [
           "up_fixpoint_reopens"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_upstream.py",
           "dag/derivations/integration/agent4_final_grade_one/upstream.tsv",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs",
           "dag/derivations/integration/agent4_final_grade_one/upstream.json"
         ]
       }
@@ -166486,14 +166429,13 @@
         "lean_theorems": [
           "root_collapse"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/EmptyContexts.lean",
-          "dag/derivations/integration/agent4_final_grade_one/EmptyContexts.json"
+          "dag/derivations/integration/agent4_final_grade_one/EmptyContexts.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166520,14 +166462,13 @@
           "direct_beq",
           "beq_dependency_comparison"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166553,14 +166494,13 @@
         "lean_theorems": [
           "flag_decision"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166586,14 +166526,13 @@
         "lean_theorems": [
           "homotopy_quotient"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
-          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json"
+          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166619,14 +166558,13 @@
         "lean_theorems": [
           "suffix_coverage"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "dag/derivations/integration/agent4_final_grade_one/replay_records.py",
-          "dag/derivations/integration/agent4_final_grade_one/records.json"
+          "dag/derivations/integration/agent4_final_grade_one/records.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166652,14 +166590,13 @@
         "lean_theorems": [
           "determinant_scaling"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
-          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json"
+          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166685,14 +166622,13 @@
         "lean_theorems": [
           "null_prefactor"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/FiniteReaders.lean",
-          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json"
+          "dag/derivations/integration/agent4_final_grade_one/FiniteReaders.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166718,14 +166654,13 @@
         "lean_theorems": [
           "covariant_triangle"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/MatrixWitnesses.lean",
-          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json"
+          "dag/derivations/integration/agent4_final_grade_one/MatrixWitnesses.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     },
@@ -166751,14 +166686,13 @@
         "lean_theorems": [
           "loop_reversal"
         ],
-        "rust_checks": [
-          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
-        ],
+        "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent4_final_grade_one/results.tsv",
           "dag/derivations/integration/agent4_final_grade_one/README.md",
           "lean4/Reasoning/AgentFour/ReportCalculus.lean",
-          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json"
+          "dag/derivations/integration/agent4_final_grade_one/ReportCalculus.json",
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
     }
