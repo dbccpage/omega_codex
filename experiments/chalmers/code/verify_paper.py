@@ -1,0 +1,187 @@
+"""Run with python experiments/chalmers/code/verify_paper.py (standard library)."""
+
+import unittest
+from collections import Counter
+from fractions import Fraction
+from itertools import combinations, product
+from math import prod
+
+
+def free_phase(quarter_turns):
+    """A freely evolving excited ket picks up exp(-i omega tau)."""
+    return (1, -1j, -1, 1j)[quarter_turns % 4]
+
+
+def lab_modes(tails):
+    """Computational labels 00, 01, 10, 11 in incoming, outgoing order."""
+    return tuple(2 * (1 - tails[i - 1]) + tails[i] for i in range(3))
+
+
+def triangle(phase_steps):
+    """Eight amplitudes in units of 1/sqrt(8), with edge phases in quarter turns."""
+    amplitudes = {}
+    for tails in product((0, 1), repeat=3):
+        angle = sum(tail * phase for tail, phase in zip(tails, phase_steps))
+        amplitudes[lab_modes(tails)] = free_phase(angle)
+    return amplitudes
+
+
+class PaperCalculations(unittest.TestCase):
+    def test_five_spin_ring(self):
+        sites = range(5)
+        signs = {}
+        for bits in product((0, 1), repeat=5):
+            changes = sum(bits[i] != bits[(i + 1) % 5] for i in sites)
+            self.assertEqual(changes % 2, 0)
+            signs[bits] = (-1) ** (changes // 2)
+
+        for pair in combinations(sites, 2):
+            discarded = [i for i in sites if i not in pair]
+            density = Counter()
+            for bra, ket in product(signs, repeat=2):
+                if all(bra[i] == ket[i] for i in discarded):
+                    row = tuple(bra[i] for i in pair)
+                    col = tuple(ket[i] for i in pair)
+                    density[row, col] += signs[bra] * signs[ket]
+            for row, col in product(product((0, 1), repeat=2), repeat=2):
+                self.assertEqual(density[row, col], 8 if row == col else 0)
+
+        for j in sites:
+            for bits, sign in signs.items():
+                flipped = bits[:j] + (1 - bits[j],) + bits[j + 1:]
+                z_sign = (-1) ** (bits[j - 1] + bits[(j + 1) % 5])
+                self.assertEqual(z_sign * signs[flipped], -sign)
+
+    def test_two_mass_rate_and_concurrence(self):
+        # Distances in branch order 00, 01, 10, 11. G*m_A*m_B/hbar = 1.
+        energies = [Fraction(-1, b - a) for a in (0, 1) for b in (3, 4)]
+        e00, e01, e10, e11 = energies
+        self.assertEqual(abs(e00 - e01 - e10 + e11) / 2, Fraction(1, 24))
+
+        # At t = 12*pi, E*t is exactly 24*E quarter turns.
+        amplitudes = []
+        for energy in energies:
+            turns = 24 * energy
+            self.assertEqual(turns.denominator, 1)
+            amplitudes.append(Fraction(free_phase(turns.numerator), 2))
+        a, b, c, d = amplitudes
+        concurrence = 2 * abs(a * d - b * c)
+        self.assertEqual(concurrence, 1)
+        # First diagonal entry and off-diagonal entry of each real marginal.
+        marginal_entries = (
+            (a*a + b*b, a*c + b*d),
+            (a*a + c*c, a*b + c*d),
+        )
+        for diagonal, off_diagonal in marginal_entries:
+            self.assertEqual((diagonal, off_diagonal), (Fraction(1, 2), 0))
+        # The product of marginals is I/4 and the joint state is pure.
+        defect = sum(abs(value - Fraction(1, 4)) for value in (1, 0, 0, 0))
+        self.assertEqual(defect, Fraction(3, 2))
+        self.assertEqual(defect, concurrence + concurrence**2 / 2)
+
+    def test_schwarzschild_frequency_ratio(self):
+        # Radii in units of L, with the Schwarzschild radius set to 1.
+        inner, outer = Fraction(4, 3), Fraction(16, 7)
+        lapse_inner_sq, lapse_outer_sq = 1 - 1 / inner, 1 - 1 / outer
+        self.assertEqual(
+            (lapse_inner_sq, lapse_outer_sq), (Fraction(1, 2)**2, Fraction(3, 4)**2)
+        )
+        ratio_sq = lapse_inner_sq / lapse_outer_sq
+        self.assertEqual(ratio_sq, Fraction(2, 3)**2)
+        self.assertEqual((1 - ratio_sq) / (1 / inner - ratio_sq / outer), 1)
+
+    def test_pink_lamp(self):
+        def flash(tail_time, head_time, dial):
+            # The two matching outcomes have opposite amplitudes.
+            numerator = free_phase(head_time) * free_phase(dial) + free_phase(tail_time)
+            return Fraction(numerator.real**2 + numerator.imag**2) / 4
+
+        routes = ((2, 1), (1, 2))
+        table = [[flash(*route, dial) for dial in (0, 1)] for route in routes]
+        self.assertEqual(table, [[Fraction(1, 2), 1], [Fraction(1, 2), 0]])
+        for dial in range(4):
+            self.assertEqual(sum(flash(*route, dial) for route in routes) / 2, Fraction(1, 2))
+        for tail, head in routes:
+            self.assertEqual(flash(tail, head, tail - head), 1)
+
+    def test_oriented_triangle_phase(self):
+        # Evolve the occupied endpoint clocks separately and remove the all-heads phase.
+        routes = ((2, 1), (1, 3), (2, 0))
+        edge_state = triangle(tuple(tail - head for tail, head in routes))
+        heads_phase = prod(free_phase(head) for _, head in routes)
+        for tails in product((0, 1), repeat=3):
+            elapsed = [tail if occupied else head for occupied, (tail, head) in zip(tails, routes)]
+            evolved = prod(free_phase(time) for time in elapsed)
+            self.assertEqual(edge_state[lab_modes(tails)], evolved * heads_phase.conjugate())
+        self.assertEqual(edge_state[lab_modes((1, 1, 1))], -1j)
+
+    def test_triangle_outcomes(self):
+        states = (triangle((0, 0, 0)), triangle((0, 0, 2)))
+        # Omit the 1/sqrt(2) factor for each sign until squaring the amplitude.
+        rows = {
+            "0": (1, 0, 0, 0),
+            "2": (0, 0, 0, 1),
+            "+": (0, 1, 1, 0),
+            "-": (0, -1, 1, 0),
+        }
+        totals = [0, 0]
+        best = 0
+        for record in product(rows, repeat=3):
+            signs = record.count("+") + record.count("-")
+            probabilities = []
+            for h, state in enumerate(states):
+                amplitude = sum(
+                    weight * prod(rows[outcome][mode] for outcome, mode in zip(record, modes))
+                    for modes, weight in state.items()
+                )
+                probability = Fraction(amplitude**2, 8 * 2**signs)
+                probabilities.append(probability)
+                totals[h] += probability
+            if signs == 3:
+                parity_guess = record.count("-") % 2
+                self.assertEqual(probabilities[1 - parity_guess], 0)
+            else:
+                self.assertEqual(probabilities[0], probabilities[1])
+            best += max(probabilities)
+        self.assertEqual(totals, [1, 1])
+        self.assertEqual(best / 2, Fraction(5, 8))
+
+    def test_triangle_bound_and_missing_lab(self):
+        zero, pi = triangle((0, 0, 0)), triangle((0, 0, 2))
+        numbers = {modes: tuple(m.bit_count() for m in modes) for modes in zero}
+        sectors = Counter(numbers.values())
+        self.assertEqual(sectors[(1, 1, 1)], 2)
+        self.assertEqual(sorted(sectors.values()), [1, 1, 1, 1, 1, 1, 2])
+
+        difference = {}
+        for bra, ket in product(zero, repeat=2):
+            if numbers[bra] == numbers[ket]:
+                entry = Fraction(
+                    zero[bra] * zero[ket].conjugate() - pi[bra] * pi[ket].conjugate(), 8
+                )
+                if entry:
+                    difference[bra, ket] = entry
+        heads, tails = lab_modes((0, 0, 0)), lab_modes((1, 1, 1))
+        quarter = Fraction(1, 4)
+        self.assertEqual(difference, {(heads, tails): quarter, (tails, heads): quarter})
+        # The two eigenvalues of this off-diagonal block are +entry and -entry.
+        trace_norm = 2 * abs(difference[heads, tails])
+        self.assertEqual(Fraction(1, 2) + trace_norm / 4, Fraction(5, 8))
+        for missing in range(3):
+            for bra, ket in difference:
+                # Tracing the missing lab keeps a matrix unit only if these labels agree.
+                self.assertNotEqual(bra[missing], ket[missing])
+
+    def test_ca_with_shared_phase_reference(self):
+        for phase, expected_parity in ((0, 1), (2, -1)):
+            state = triangle((0, 0, phase))
+            # X at each end of CA flips A's incoming bit and C's outgoing bit.
+            parity = sum(
+                weight * state[a ^ 2, b, c ^ 1].conjugate()
+                for (a, b, c), weight in state.items()
+            )
+            self.assertEqual(Fraction(parity, 8), expected_parity)
+
+
+if __name__ == "__main__":
+    unittest.main()
