@@ -99654,7 +99654,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1))",
-      "statement": "Independent result at DER-24849. The atanh-series integral remainder bounds every positive mass contribution to Shannon entropy; zero mass gives zero, and 2/3<ln 2<1. Recovered claim (low value): Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1)) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md (sha256 f5ab181e1933), row tfqm:finite_probability/entropy_exact.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Independent result at DER-24849. Original-host Lean bounds every later rational truncation of the atanh series. Rust replays the rational entropy endpoints and zero-mass case. The written integral argument gives 2/3<ln 2≤25/36, and a native real-logarithm correspondence remains open. Recovered claim (low value): Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1)) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md (sha256 f5ab181e1933), row tfqm:finite_probability/entropy_exact.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -164515,12 +164515,13 @@
           "observer_ranks"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
-          "lean4/DerivationDagQMClosure.lean"
+          "lean4/DerivationDagQMClosure.lean",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
         ]
       }
     },
@@ -164548,12 +164549,13 @@
           "sqrt_two_bounded_denominator"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
-          "lean4/DerivationDagQMClosure.lean"
+          "lean4/DerivationDagQMClosure.lean",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
         ]
       }
     },
@@ -164734,12 +164736,13 @@
           "three_site_order"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
-          "lean4/DerivationDagQMClosure.lean"
+          "lean4/DerivationDagQMClosure.lean",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
         ]
       }
     },
@@ -164863,11 +164866,12 @@
           "e8_incidence_totals"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
         ]
       }
     },
@@ -164899,12 +164903,13 @@
           "embedding_iff"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
-          "code/rust/src/quantum_physics/src/stochastic_unitary_boundary.rs"
+          "code/rust/src/quantum_physics/src/stochastic_unitary_boundary.rs",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
         ]
       }
     },
@@ -164932,7 +164937,7 @@
           "split_weight_outer"
         ],
         "rust_checks": [
-          "code/rust/src/tfqm_import/qm/campaigns/channel_census.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
@@ -164966,12 +164971,13 @@
           "normalized_positive_recovery"
         ],
         "rust_checks": [
-          "code/rust/src/tfqm_import/qm/campaigns/busch_effects.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
-          "code/rust/src/quantum_physics/src/busch_effects.rs"
+          "code/rust/src/quantum_physics/src/busch_effects.rs",
+          "code/rust/src/tfqm_import/qm/campaigns/busch_effects.rs"
         ]
       }
     },
@@ -165007,12 +165013,13 @@
           "penalty_on_sector"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_pauli.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
-          "code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/stabilizer/solver.rs"
+          "code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/stabilizer/solver.rs",
+          "code/rust/src/quantum_physics/examples/grade_two_pauli.rs"
         ]
       }
     },
@@ -165026,7 +165033,7 @@
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
-      "statement": "The atanh-series integral remainder bounds every positive mass contribution to Shannon entropy; zero mass gives zero, and 2/3<ln 2<1.",
+      "statement": "Original-host Lean bounds every later rational truncation of the atanh series. Rust replays the rational entropy endpoints and zero-mass case. The written integral argument gives 2/3<ln 2≤25/36, and a native real-logarithm correspondence remains open.",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -165037,7 +165044,7 @@
         "receipt_json": null,
         "lean_theorems": [],
         "rust_checks": [
-          "code/rust/src/finite_probability/entropy_exact.rs",
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
           "code/rust/src/checks/checks_g02/src/bin/check_grade_two_entropy.rs"
         ],
         "doc_refs": [
@@ -165074,13 +165081,14 @@
           "pair_entry_bound"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
           "dag/derivations/integration/grade2_agent4/fixtures/poison_02_pairwise_satisfiable_frustrated.json",
-          "dag/derivations/integration/grade2_agent4/fixtures/example_03_triplet_triangle_frustrated.json"
+          "dag/derivations/integration/grade2_agent4/fixtures/example_03_triplet_triangle_frustrated.json",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
         ]
       }
     },
@@ -165108,13 +165116,14 @@
           "all_pairs_injective_certificate"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
           "dag/derivations/integration/grade2_agent4/fixtures/poison_01_entangled_only_kernel.json",
-          "dag/derivations/integration/grade2_agent4/fixtures/poison_02_pairwise_satisfiable_frustrated.json"
+          "dag/derivations/integration/grade2_agent4/fixtures/poison_02_pairwise_satisfiable_frustrated.json",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
         ]
       }
     },
@@ -165141,14 +165150,15 @@
           "threshold"
         ],
         "rust_checks": [
-          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/legacy_2026-11-10/units/PFP-48.map.json",
           "dag/derivations/integration/grade2_agent4/fixtures/c043_poison_04.json",
           "dag/derivations/integration/grade2_agent4/fixtures/w23.cnf",
-          "dag/derivations/integration/grade2_agent4/fixtures/w23.drat"
+          "dag/derivations/integration/grade2_agent4/fixtures/w23.drat",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
         ]
       }
     },
@@ -228548,9 +228558,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1821 derived results (checked by 21647 constructive Lean 4.33.0 theorems across 894 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1594 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4522-node derivation DAG is explicitly typed as DERIVED (1821), OWED (2691), or IMAGINED (10), all 21647 theorems across 894 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1843 derived results (checked by 21699 constructive Lean 4.33.0 theorems across 898 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1577 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4544-node derivation DAG is explicitly typed as DERIVED (1843), OWED (2691), or IMAGINED (10), all 21699 theorems across 898 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

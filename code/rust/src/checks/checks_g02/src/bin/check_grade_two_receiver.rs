@@ -1,4 +1,4 @@
-//! Replay the source-bound QOne laws with a local clone of dbccpage/19L57G1.
+//! Replay the source-bound QOne laws using the pinned source closure or a supplied 19L57G1 checkout.
 use codex_check_common::repo_root;
 use sha2::{Digest, Sha256};
 use std::fs;
@@ -19,9 +19,7 @@ fn checked(output: Output) -> Result<Vec<u8>, String> {
 }
 
 fn main() -> Result<(), Box<dyn std::error::Error>> {
-    let checkout = std::env::args_os()
-        .nth(1)
-        .ok_or("expected a 19L57G1 Git checkout")?;
+    let checkout = std::env::args_os().nth(1);
     let root = repo_root();
     let manifest = root.join("dag/derivations/integration/grade2_agent4/receiver_sources.tsv");
     let temp = std::env::temp_dir().join(format!("omega-grade2-receiver-{}", std::process::id()));
@@ -41,13 +39,22 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         } else {
             "research/natural_sections/lean"
         };
-        let bytes = checked(
-            Command::new("git")
-                .arg("-C")
-                .arg(&checkout)
-                .args(["show", &format!("{PIN}:{tree}/{}", rel.display())])
-                .output()?,
-        )?;
+        let bytes = if let Some(checkout) = &checkout {
+            checked(
+                Command::new("git")
+                    .arg("-C")
+                    .arg(checkout)
+                    .args(["show", &format!("{PIN}:{tree}/{}", rel.display())])
+                    .output()?,
+            )?
+        } else {
+            let dir = if module.starts_with("Derivation.") {
+                "atlas/archive/030_genesis/lean4"
+            } else {
+                "lean4/Reasoning/GradeTwo/ReceiverSource"
+            };
+            fs::read(root.join(dir).join(&rel))?
+        };
         if format!("{:x}", Sha256::digest(&bytes)) != sha {
             return Err(format!("source digest mismatch: {module}").into());
         }
