@@ -2359,3 +2359,8 @@
 {"action": "added", "blob": "08157e83b67a1013dc61141ebc3efbe97c7f6dc7", "destination": "lean4/tfqm/U1CauchyCircleCompletion.lean", "mode": "100644", "source": "U1CauchyCircleCompletion.lean"}
 {"action": "added", "blob": "06af70ce427bf97d465dcc041b867658392076b1", "destination": "lean4/tfqm/U1CauchyCircleCompletion.lean.doc.yaml", "mode": "100644", "source": "U1CauchyCircleCompletion.lean.doc.yaml"}
 {"action": "added", "blob": "8017a91c9feda42dd47587d66d51a0ea694ff55e", "destination": "lean4/tfqm/U1CayleyProjectiveCircle.contract.score.yaml", "mode": "100644", "source": "U1CayleyProjectiveCircle.contract.score.yaml"}
+{"action": "added", "blob": "2b6cc5b1a019282d465be1cd02d785e5b184a082", "destination": "lean4/tfqm/U1CayleyProjectiveCircle.lean", "mode": "100644", "source": "U1CayleyProjectiveCircle.lean"}
+{"action": "added", "blob": "c1bdcd3e921ca2b81c65f8b25bea098293a30f14", "destination": "lean4/tfqm/U1CayleyProjectiveCircle.lean.doc.yaml", "mode": "100644", "source": "U1CayleyProjectiveCircle.lean.doc.yaml"}
+{"action": "added", "blob": "ade4d4bcb91ea410566b5208047ac82dd0780c89", "destination": "lean4/tfqm/U1ChebyshevCauchyBridge.contract.score.yaml", "mode": "100644", "source": "U1ChebyshevCauchyBridge.contract.score.yaml"}
+{"action": "added", "blob": "3821250ea61a0c500dd48b5e8fd2742f8de278d9", "destination": "lean4/tfqm/U1ChebyshevCauchyBridge.lean", "mode": "100644", "source": "U1ChebyshevCauchyBridge.lean"}
+{"action": "added", "blob": "18ec8432b61fb1ee1ff6567b3b58140ea2574e7d", "destination": "lean4/tfqm/U1ChebyshevCauchyBridge.lean.doc.yaml", "mode": "100644", "source": "U1ChebyshevCauchyBridge.lean.doc.yaml"}
