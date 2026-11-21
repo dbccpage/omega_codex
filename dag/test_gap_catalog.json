@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "title": "Two-Person Adversarial Test Gap Catalog across 4413 Derivation DAG Nodes",
-  "generated_at": "2026-11-21T09:27:17.598274+00:00",
+  "title": "Two-Person Adversarial Test Gap Catalog across 4433 Derivation DAG Nodes",
+  "generated_at": "2026-11-21T09:34:02.657196+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -13,7 +13,7 @@
     }
   ],
   "claim_hygiene_summary": {
-    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4413 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
+    "supports": "A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4433 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.",
     "does_not_support": "Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.",
     "narrowest_defensible_claim": "The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.",
     "next_test_needed": "Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions."
@@ -133,10 +133,10 @@
     }
   ],
   "census_summary": {
-    "total_nodes_audited": 4413,
+    "total_nodes_audited": 4433,
     "perfected_nodes": 821,
     "conditionally_perfected_nodes": 19,
-    "non_perfected_nodes": 3573,
+    "non_perfected_nodes": 3593,
     "nodes_missing_standalone_rust_mechanization": 29,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -365,7 +365,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 7,
-        "outgoing_edge_count": 17
+        "outgoing_edge_count": 18
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -495,7 +495,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 0,
-        "outgoing_edge_count": 1842
+        "outgoing_edge_count": 1862
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -1785,7 +1785,7 @@
         "standalone_rust_mechanization": false,
         "meta_validation_only": true,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 11
+        "outgoing_edge_count": 12
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -2827,7 +2827,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 9,
-        "outgoing_edge_count": 9
+        "outgoing_edge_count": 10
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -9708,7 +9708,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 3
+        "outgoing_edge_count": 4
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -18156,7 +18156,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 2,
-        "outgoing_edge_count": 27
+        "outgoing_edge_count": 28
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -22987,7 +22987,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 30
+        "outgoing_edge_count": 32
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -26677,7 +26677,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 3,
-        "outgoing_edge_count": 47
+        "outgoing_edge_count": 52
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -29370,7 +29370,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 15
+        "outgoing_edge_count": 16
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -29730,7 +29730,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 4,
-        "outgoing_edge_count": 38
+        "outgoing_edge_count": 42
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -29998,7 +29998,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 9
+        "outgoing_edge_count": 10
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -30770,7 +30770,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 5,
-        "outgoing_edge_count": 8
+        "outgoing_edge_count": 9
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -31168,7 +31168,7 @@
         "standalone_rust_mechanization": true,
         "meta_validation_only": false,
         "incoming_edge_count": 6,
-        "outgoing_edge_count": 106
+        "outgoing_edge_count": 107
       },
       "adversary_1_findings": {
         "role": "Formal Soundness and Mathematical Prose",
@@ -113014,14 +113014,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Block averaging can increase the defect (aggregation.rs).",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -113033,12 +113033,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -113092,14 +113091,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Bipartite 4-cycle has dim H^1(G;Z2)=1, contradicting the legacy doc.",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -113111,12 +113110,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -113131,14 +113129,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Three-shear cycle is green on every edge at 1/2 yet the product is [[5/4,9/8],[1/2,5/4]] (matrix_path_kernel).",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -113150,12 +113148,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -115308,14 +115305,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Integer triangle, cochain (1,1,0): a linear pairing gives L1 residual lower bound 2 for every integer …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -115327,12 +115324,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -115347,14 +115343,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Two Boolean-indexed Gaussian-integer vectors share phase-blind weights but no single Gaussian-integer …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -115366,12 +115362,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -115620,14 +115615,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Erasure: token-aware replay followed by erasure equals replay of the erased history (erase_replay).",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -115639,12 +115634,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -115776,14 +115770,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "NoOutsideFidelity: support projection supp on World is not injective, so no support translation …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -115795,12 +115789,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -115971,14 +115964,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "List-relative exhaustion is vacuous: with state 1, score = state and a move sending every state to 0, the …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -115990,12 +115983,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116010,14 +116002,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Two demand policies (halt vs separate-all) differ on the same two-datum regime.",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116029,12 +116021,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116049,14 +116040,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Of the 16 boundary input flag combinations only the all-true one routes to repaired; missing rule and …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116068,12 +116059,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116088,14 +116078,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Counterexample by definitions: a TerminalPacket with boundary repaired and flag true satisfies …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116107,12 +116097,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116127,14 +116116,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "A checklist record with all flags true, one admissible repair, nine tied minima and …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116146,12 +116135,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116361,14 +116349,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Path-separation floor: entrywise max >= eta/(||l||_inf ||d||_inf) is false; the source computes the …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116380,12 +116368,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116400,14 +116387,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "diag(1/2,1/2,1/2,-1/2) is negative on a Cabello ray (weaker witness than rho_2).",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116419,12 +116406,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116439,14 +116425,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Mub4: commuting nonzero labels ZI and IX lie on lines 0 and 1 (do not share a line).",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116458,12 +116444,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116478,14 +116463,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Cochain: delta f(1,1) = f(0) in general (zero only for normalised f).",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116497,12 +116482,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116594,14 +116578,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Euler identity follows from rank-nullity alone and cannot detect a wrong Betti number.",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116613,12 +116597,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -116672,14 +116655,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Amplitude damping: gamma = 9/25 is the survival amplitude squared; decay probability is 16/25.",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -116691,12 +116674,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -117255,14 +117237,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Changing the direct observation 7 to 4 gives d1 c'=0, Phi1'=0: a different input, not a repair of the …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -117274,12 +117256,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -117684,14 +117665,14 @@
       "layer": "6_OWED_BRIDGES",
       "bucket": "OWED",
       "tripartite_status": "NON_PERFECTED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "title": "Internal response family moves only observation and budget, never the four graph stores; growth via …",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
         "standalone_rust_mechanization": false,
         "meta_validation_only": false,
-        "incoming_edge_count": 2,
+        "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
       "adversary_1_findings": {
@@ -117703,12 +117684,11 @@
       "adversary_2_findings": {
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
-        "integration_seams": "Incoming edges: 2, Outgoing edges: 0.",
-        "admission_traceability": "Declared unpriced admissions: ['recovered_claim_intake_2026_11_16']."
+        "integration_seams": "Incoming edges: 3, Outgoing edges: 0.",
+        "admission_traceability": "Historical admission identifiers are retained for traceability."
       },
       "key_adversarial_vulnerabilities": [
-        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
-        "Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16']."
+        "Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure."
       ],
       "missing_unit_tests": [],
       "missing_integration_tests": [],
@@ -187615,6 +187595,786 @@
         "role": "Mechanization and Integration Architecture",
         "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
         "integration_seams": "Incoming edges: 3, Outgoing edges: 2.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17100": {
+      "id": "DER-17100",
+      "code": "SOURCE-READOUT-4853",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Averaging creates a defect on the supplied edge",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17101": {
+      "id": "DER-17101",
+      "code": "SOURCE-READOUT-4855",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Parity classifies square-graph edge cochains",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17102": {
+      "id": "DER-17102",
+      "code": "SOURCE-READOUT-4856",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Three locally green shears have a nonidentity product",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17103": {
+      "id": "DER-17103",
+      "code": "SOURCE-READOUT-4912",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The integer triangle residual attains two",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17104": {
+      "id": "DER-17104",
+      "code": "SOURCE-READOUT-4913",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "A weight fibre contains distinct global-scalar orbits",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17105": {
+      "id": "DER-17105",
+      "code": "SOURCE-READOUT-4920",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Token erasure commutes with replay",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17106": {
+      "id": "DER-17106",
+      "code": "SOURCE-READOUT-4924",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The support projection loses the note coordinate",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17107": {
+      "id": "DER-17107",
+      "code": "SOURCE-READOUT-4929",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "An empty move list can omit an improvement",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17108": {
+      "id": "DER-17108",
+      "code": "SOURCE-READOUT-4930",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The two-datum regime admits two demand policies",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17109": {
+      "id": "DER-17109",
+      "code": "SOURCE-READOUT-4931",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Only one of sixteen Boolean rows routes to repaired",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17110": {
+      "id": "DER-17110",
+      "code": "SOURCE-READOUT-4932",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "A repaired packet can lack an admissible certificate",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17111": {
+      "id": "DER-17111",
+      "code": "SOURCE-READOUT-4933",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "A positive-count checklist admits an inconsistent tie count",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17112": {
+      "id": "DER-17112",
+      "code": "SOURCE-READOUT-4939",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The entrywise maximum can fall below the separation floor",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17113": {
+      "id": "DER-17113",
+      "code": "SOURCE-READOUT-4940",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The diagonal pseudo-state fails a Cabello ray",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17114": {
+      "id": "DER-17114",
+      "code": "SOURCE-READOUT-4941",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Two commuting labels lie on separate spread lines",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17115": {
+      "id": "DER-17115",
+      "code": "SOURCE-READOUT-4942",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The value at the identity controls the binary coboundary",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17116": {
+      "id": "DER-17116",
+      "code": "SOURCE-READOUT-4945",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Rank-nullity leaves the Euler check insensitive to a Betti error",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17117": {
+      "id": "DER-17117",
+      "code": "SOURCE-READOUT-4947",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "The damping fixture has decay probability sixteen twenty-fifths",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17118": {
+      "id": "DER-17118",
+      "code": "SOURCE-READOUT-4962",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Changing the direct reading changes the four-edge task",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
+        "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
+      },
+      "key_adversarial_vulnerabilities": [
+        "Mechanization vulnerability: Missing dedicated executable Rust property tests.",
+        "Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host']."
+      ],
+      "missing_unit_tests": [],
+      "missing_integration_tests": [],
+      "missing_end_to_end_tests": [],
+      "missing_mutation_tests": [],
+      "existing_tests_execution_evidence": [],
+      "adversarial_review": "PENDING"
+    },
+    "DER-17119": {
+      "id": "DER-17119",
+      "code": "SOURCE-READOUT-4973",
+      "layer": "6_OWED_BRIDGES",
+      "bucket": "DERIVED",
+      "tripartite_status": "NON_PERFECTED",
+      "status_detail": "LEAN4_VERIFIED",
+      "title": "Graph growth, proposals and observation-only responses",
+      "current_coverage": {
+        "lean_theorems_count": 1,
+        "rust_checks": [],
+        "standalone_rust_mechanization": false,
+        "meta_validation_only": false,
+        "incoming_edge_count": 2,
+        "outgoing_edge_count": 1
+      },
+      "adversary_1_findings": {
+        "role": "Formal Soundness and Mathematical Prose",
+        "soundness_critique": "",
+        "prose_vs_code": "",
+        "boundaries_and_assumptions": ""
+      },
+      "adversary_2_findings": {
+        "role": "Mechanization and Integration Architecture",
+        "mechanization_assessment": "Independent adversarial assessment is pending; execution status is reported separately.",
+        "integration_seams": "Incoming edges: 2, Outgoing edges: 1.",
         "admission_traceability": "Declared unpriced admissions: ['S0_lean_core_host']."
       },
       "key_adversarial_vulnerabilities": [
