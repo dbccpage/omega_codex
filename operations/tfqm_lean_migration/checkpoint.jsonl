@@ -1569,3 +1569,8 @@
 {"action": "reused", "blob": "a6bcc93ee37fe58331946f0891cc7ba8ab5b19da", "destination": "lean4/L1SignedPermutationGauge.contract.score.yaml", "mode": "100644", "source": "L1SignedPermutationGauge.contract.score.yaml"}
 {"action": "reused", "blob": "ba3d0cfff42d6a8e41985ff33a735199626094a4", "destination": "lean4/L1SignedPermutationGauge.lean", "mode": "100644", "source": "L1SignedPermutationGauge.lean"}
 {"action": "reused", "blob": "a389427b5eec41ad47233d0928ac95eef919c795", "destination": "lean4/L1U1SelectorOtherSegment.contract.score.yaml", "mode": "100644", "source": "L1U1SelectorOtherSegment.contract.score.yaml"}
+{"action": "reused", "blob": "ee9f6f1b19571542004acf355d78bde03a2c08e1", "destination": "lean4/L1U1SelectorOtherSegment.lean", "mode": "100644", "source": "L1U1SelectorOtherSegment.lean"}
+{"action": "added", "blob": "9bedf8104e736ce5e85cb6def09276fd911f3104", "destination": "lean4/tfqm/LatticeDiracDoubling.contract.score.yaml", "mode": "100644", "source": "LatticeDiracDoubling.contract.score.yaml"}
+{"action": "added", "blob": "d2b0403e26de22a5ff14ebebcc2f9336fd5d9f87", "destination": "lean4/tfqm/LatticeDiracDoubling.lean", "mode": "100644", "source": "LatticeDiracDoubling.lean"}
+{"action": "added", "blob": "0cca9e1023b4372d2fbc7f674c2a2c3331646111", "destination": "lean4/tfqm/LatticeGaugeManybodyBenchmark.contract.score.yaml", "mode": "100644", "source": "LatticeGaugeManybodyBenchmark.contract.score.yaml"}
+{"action": "added", "blob": "ee6e02ef0d95c10c3491e55c500fac6d9bd4adb4", "destination": "lean4/tfqm/LatticeGaugeManybodyBenchmark.lean", "mode": "100644", "source": "LatticeGaugeManybodyBenchmark.lean"}
