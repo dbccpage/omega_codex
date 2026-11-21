@@ -164,3 +164,8 @@
 {"action": "reused", "blob": "f6dfe37043bf9db5b4d9266558b9d9cc87432c79", "destination": "lean4/CHSHNormAdmission.lean", "mode": "100644", "source": "CHSHNormAdmission.lean"}
 {"action": "added", "blob": "15daf8920bb9204948095f0b282cc943e9dec741", "destination": "lean4/tfqm/CabelloSignPolytope.contract.score.yaml", "mode": "100644", "source": "CabelloSignPolytope.contract.score.yaml"}
 {"action": "added", "blob": "e9e9380a75ede063f09acaed2393f745e21ee7a4", "destination": "lean4/tfqm/CabelloSignPolytope.lean", "mode": "100644", "source": "CabelloSignPolytope.lean"}
+{"action": "added", "blob": "7c4ae82e71d2f2d2618228f7b1a131405e1b2394", "destination": "lean4/tfqm/CabelloVertexData.contract.score.yaml", "mode": "100644", "source": "CabelloVertexData.contract.score.yaml"}
+{"action": "added", "blob": "c6e61dc0f00bd820e2fd721ae5272a00578ea0b9", "destination": "lean4/tfqm/CabelloVertexData.lean", "mode": "100644", "source": "CabelloVertexData.lean"}
+{"action": "added", "blob": "747db8c36dabfb2bc80776a48e7c816cff67960d", "destination": "lean4/tfqm/CancellationCertificates.contract.score.yaml", "mode": "100644", "source": "CancellationCertificates.contract.score.yaml"}
+{"action": "added", "blob": "abeaefaa2603ddac0372d3a873c9a6ac83a7f585", "destination": "lean4/tfqm/CancellationCertificates.lean", "mode": "100644", "source": "CancellationCertificates.lean"}
+{"action": "added", "blob": "0913cb4ee19536e95f540718bd767b11288ee145", "destination": "lean4/tfqm/CandidateGramPositivity.contract.score.yaml", "mode": "100644", "source": "CandidateGramPositivity.contract.score.yaml"}
