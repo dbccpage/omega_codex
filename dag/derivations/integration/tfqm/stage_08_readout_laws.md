@@ -1,6 +1,6 @@
 # Sector readouts and transition probability
 
-Four Stage 08 reference checks now exercise the exact Rust arithmetic in Omega. They cover the natural-number square and cube identities, axis additivity for one nonsymmetric matrix, sector-permutation symmetry and transition probabilities for two Gaussian-rational coordinates. Each original checker ran at TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`. The extract preserves its output, source digest, DAG status and historical Lean receipt. [Evidence index](stage_08_readout_laws.json)
+Four Stage 08 reference checks now exercise the exact Rust arithmetic in Omega. They cover the natural-number square and cube identities, axis additivity for one nonsymmetric matrix, sector-permutation symmetry and transition probabilities for two Gaussian-rational coordinates. Each original checker ran at TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`. The extract preserves its output, source digest, DAG status and historical Lean receipt. [Evidence index](stage_08_readout_laws.rust-workspace.json)
 
 | Example | Native result |
 |---|---|

@@ -6,7 +6,7 @@
   "transitions": [
     {
       "path": "atlas/archive/papers/core/mub6/artifacts/mub_target_a10_global_cover_receipt.json",
-      "historical_snapshot": "code/rust/tests/mub_target_a10_global_cover_receipt.json",
+      "historical_snapshot": "code/rust/quality/fixture_register/history/mub_target_a10_global_cover_receipt.json",
       "before_sha256": "403a692d6b156e70c89a8befc4cfe0c3e47f3e80670c8b282c7b315131b00a98",
       "after_sha256": "70299966492a6f4675c32b4ac5cca64c4ebffee8fe26af933c2da4b7f59876e3",
       "added_fields": {
@@ -17,7 +17,7 @@
     },
     {
       "path": "atlas/archive/papers/core/mub6/artifacts/mub_target_a12_smale_sentry_receipt.json",
-      "historical_snapshot": "code/rust/tests/mub_target_a12_smale_sentry_receipt.json",
+      "historical_snapshot": "code/rust/quality/fixture_register/history/mub_target_a12_smale_sentry_receipt.json",
       "before_sha256": "29902b40cbf238ccb7dd50fcf53e0f72b8a30d8a24df17b84ae7a4c064520ac9",
       "after_sha256": "c42683bbb5c42bdd6e0c2228a8196e656859f15519610db7a9378b72d88d9d10",
       "added_fields": {
@@ -28,7 +28,7 @@
     },
     {
       "path": "atlas/archive/papers/core/mub6/artifacts/mub_target_a2_deltoid_cusp_receipt.json",
-      "historical_snapshot": "code/rust/tests/mub_target_a2_deltoid_cusp_receipt.json",
+      "historical_snapshot": "code/rust/quality/fixture_register/history/mub_target_a2_deltoid_cusp_receipt.json",
       "before_sha256": "e818a88d2658dee3e020b053f812032d7a24ce893455d7e0172bef99c1ac1dda",
       "after_sha256": "9051c50cff977d4ae42fa20b7e981883a29e73e44e4b574cc6f8b2e58b59ae64",
       "added_fields": {
@@ -39,7 +39,7 @@
     },
     {
       "path": "atlas/archive/papers/core/mub6/artifacts/mub_target_a8_collar_boundary_receipt.json",
-      "historical_snapshot": "code/rust/tests/mub_target_a8_collar_boundary_receipt.json",
+      "historical_snapshot": "code/rust/quality/fixture_register/history/mub_target_a8_collar_boundary_receipt.json",
       "before_sha256": "597f71a52b625c96455db86b3cb08e3ddeea40dce7350c508ea9bc5d09e0c858",
       "after_sha256": "80ddb8955d447c61051520c8823a4714f9deea1cf7edccfa3473a8c49f967803",
       "added_fields": {

@@ -1,6 +1,6 @@
 # Stage 27 tensor composition
 
-TFQ-0410 through TFQ-0416 reconstruct the state cone, effects and measurements of a finite composite quantum system on explicit operational terms. The seven records, seven routes and their two outside inputs come from TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`. Each record retains its source status of `PROVED_LEAN`. The packet includes all ten documents from the Stage 27 directory. [Written proofs](../../27_tensor_composition/sources/tensor_composition_proofs.md) · [Statements, routes and source bindings](tensor_stage.json)
+TFQ-0410 through TFQ-0416 reconstruct the state cone, effects and measurements of a finite composite quantum system on explicit operational terms. The seven records, seven routes and their two outside inputs come from TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`. Each record retains its source status of `PROVED_LEAN`. The packet includes all ten documents from the Stage 27 directory. [Written proofs](../../27_tensor_composition/sources/tensor_composition_proofs.md) · [Statements, routes and source bindings](tensor_stage.rust-workspace.json)
 
 | Conclusion | Terms used in the source |
 |---|---|

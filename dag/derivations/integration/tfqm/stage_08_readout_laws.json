@@ -580,8 +580,8 @@
     }
   ],
   "native_test_targets": [
-    "code/rust/tests/stage08_sector_laws.rs",
-    "code/rust/tests/stage08_transition.rs"
+    "code/rust/tfqm/tests/stage08_sector_laws.rs",
+    "code/rust/tfqm/tests/stage08_transition.rs"
   ],
   "typed_input_rejections": [
     {

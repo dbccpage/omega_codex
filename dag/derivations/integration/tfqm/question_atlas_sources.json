@@ -34,7 +34,7 @@
     },
     "code/rust/src/engine/engine_functional/src/phi1.rs": {
       "source_blob": "3578e9cb438554a25da9573153793b5dc2bfbd1b",
-      "destination": "code/rust/src/functional/src/phi1.rs",
+      "destination": "code/rust/src/engine_functional/src/phi1.rs",
       "destination_blob": "3578e9cb438554a25da9573153793b5dc2bfbd1b"
     },
     "code/rust/src/qm/campaigns/residual_density.rs": {
@@ -74,7 +74,7 @@
     },
     "code/rust/src/engine/engine_number_theory/src/finite_field.rs": {
       "source_blob": "498446bf6fd852c4fcc5f6a6270a8e39c2c46be1",
-      "destination": "code/rust/src/number_theory/src/finite_field.rs",
+      "destination": "code/rust/src/engine_number_theory/src/finite_field.rs",
       "destination_blob": "498446bf6fd852c4fcc5f6a6270a8e39c2c46be1"
     },
     "dag/derivations/10_finite_qm_core/sources/finite_qm_guide_map.md": {
@@ -115,7 +115,7 @@
     "code/rust/src/qm/campaigns/axiom_selection.rs": {
       "source_blob": "03f7ad54478fb75a2a03704d9a625f9d192632c1",
       "destination": "code/rust/src/tfqm_import/qm/campaigns/axiom_selection.rs",
-      "destination_blob": "25ae6f1ab9e0ed581ec7d30bf4155c7912fb3abb"
+      "destination_blob": "03f7ad54478fb75a2a03704d9a625f9d192632c1"
     },
     "code/rust/src/finite_probability/phase_scope.rs": {
       "source_blob": "a127b6e304156f9f653397c36ab42d6c5d3a4a3e",
@@ -184,7 +184,7 @@
     },
     "code/rust/src/engine/engine_number_theory/src/cyclotomic_ordered.rs": {
       "source_blob": "61ba8a65b5a21fd2c4c469b5895c66191fbb264f",
-      "destination": "code/rust/src/number_theory/src/cyclotomic_ordered.rs",
+      "destination": "code/rust/src/engine_number_theory/src/cyclotomic_ordered.rs",
       "destination_blob": "61ba8a65b5a21fd2c4c469b5895c66191fbb264f"
     },
     "code/rust/src/qm/campaigns/sector_conditioning.rs": {
@@ -224,7 +224,7 @@
     },
     "code/rust/src/engine/engine_lie_theory/src/weyl_operators.rs": {
       "source_blob": "dbe64ac07269962544ee0c523f3c986245b705ac",
-      "destination": "code/rust/src/lie_theory/src/weyl_operators.rs",
+      "destination": "code/rust/src/engine_lie_theory/src/weyl_operators.rs",
       "destination_blob": "dbe64ac07269962544ee0c523f3c986245b705ac"
     },
     "lean4/CommutingObservables.lean": {
@@ -249,7 +249,7 @@
     },
     "code/rust/src/engine/engine_lie_theory/src/cayley.rs": {
       "source_blob": "7e91179eae8cf4df86a6ad2f898422a48b266118",
-      "destination": "code/rust/src/lie_theory/src/cayley.rs",
+      "destination": "code/rust/src/engine_lie_theory/src/cayley.rs",
       "destination_blob": "7e91179eae8cf4df86a6ad2f898422a48b266118"
     },
     "dag/derivations/11_finite_qm_dynamics/sources/qm_033_schrodinger_finite_shadow.md": {
@@ -325,7 +325,7 @@
     "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md": {
       "source_blob": "35df44d740c86e3499384ba97672afdc23dc51b4",
       "destination": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
-      "destination_blob": "aeb510ca4e54d0c8919c9919ff7e71a7d4bdaee7"
+      "destination_blob": "658ee07068cfcf5b395ebd60df93a5c65346b30b"
     },
     "lean4/QuantumCorrelation.lean": {
       "source_blob": "c2cd39b845e57881c563003b01d2850e5dbc3b05",
@@ -459,7 +459,7 @@
     },
     "code/rust/src/engine/engine_functional/src/distinguishability.rs": {
       "source_blob": "6760fa901c37933399362ddcc7c57de54e5acc8e",
-      "destination": "code/rust/src/functional/src/distinguishability.rs",
+      "destination": "code/rust/src/engine_functional/src/distinguishability.rs",
       "destination_blob": "fb124de5e9121d5419ba4e29e7f0c291f7908dc0"
     },
     "code/rust/src/finite_probability/stochastic_map.rs": {
@@ -579,7 +579,7 @@
     },
     "code/rust/src/engine/engine_lie_theory/src/pauli_symplectic.rs": {
       "source_blob": "8be64c6f91c4ce4bff59d2c98644d0aa3bd3ade0",
-      "destination": "code/rust/src/lie_theory/src/pauli_symplectic.rs",
+      "destination": "code/rust/src/engine_lie_theory/src/pauli_symplectic.rs",
       "destination_blob": "8be64c6f91c4ce4bff59d2c98644d0aa3bd3ade0"
     },
     "code/rust/src/engine/engine_majorana/src/repair_limit.rs": {
@@ -734,7 +734,7 @@
     },
     "code/rust/src/engine/engine_lie_theory/src/rotation.rs": {
       "source_blob": "8e6a883eda90ed2a37efea0d339ba8d5ba4191c1",
-      "destination": "code/rust/src/lie_theory/src/rotation.rs",
+      "destination": "code/rust/src/engine_lie_theory/src/rotation.rs",
       "destination_blob": "8e6a883eda90ed2a37efea0d339ba8d5ba4191c1"
     },
     "lean4/LorentzBoost.lean": {
@@ -754,7 +754,7 @@
     },
     "code/rust/src/engine/engine_lie_theory/src/lorentz.rs": {
       "source_blob": "7a136e72aaaac1278757827a8b4233215990578f",
-      "destination": "code/rust/src/lie_theory/src/lorentz.rs",
+      "destination": "code/rust/src/engine_lie_theory/src/lorentz.rs",
       "destination_blob": "7a136e72aaaac1278757827a8b4233215990578f"
     },
     "code/rust/src/qm/campaigns/qed_hadronic.rs": {
@@ -840,7 +840,7 @@
     "code/rust/src/qm/textbook_problems.rs": {
       "source_blob": "3659e7de9b1ba2401fbf189b9bb3900fb363403c",
       "destination": "code/rust/src/tfqm_import/qm/textbook_problems.rs",
-      "destination_blob": "d7f0570fb53c91c8522e18ae7f75e2454bdb347a"
+      "destination_blob": "cec449316a3d4eb6e428468164103a593eb63597"
     },
     "code/rust/src/qm/mod.rs": {
       "source_blob": "777806a422f1e80357b1c25ac7758a87d096805d",

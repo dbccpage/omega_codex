@@ -409,7 +409,7 @@ fn annotated_receipts_preserve_history_and_fixture_status() {
     let history = std::fs::read(directory.join("fixture_receipt_register.json")).unwrap();
     let current = std::fs::read(directory.join("fixture_receipt_register_current.json")).unwrap();
     let transitions: Value = serde_json::from_slice(
-        &std::fs::read(directory.join("fixture_receipt_transitions.json")).unwrap(),
+        &std::fs::read(directory.join("fixture_receipt_transitions.rust-workspace.json")).unwrap(),
     )
     .unwrap();
     assert_eq!(transitions["authority_effect"], "None");
