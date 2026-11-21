@@ -1749,3 +1749,8 @@
 {"action": "added", "blob": "cd12093a637c2e73f13a5a949622100474788afd", "destination": "lean4/tfqm/NonAbelianGaugeSigns.contract.score.yaml", "mode": "100644", "source": "NonAbelianGaugeSigns.contract.score.yaml"}
 {"action": "added", "blob": "07fb3e924cc214981f646b6c141b7e7e60808cd7", "destination": "lean4/tfqm/NonAbelianGaugeSigns.lean", "mode": "100644", "source": "NonAbelianGaugeSigns.lean"}
 {"action": "added", "blob": "764637c87de382743060aaf89d7c658ac86f882e", "destination": "lean4/tfqm/NormApproximationFrontier.contract.score.yaml", "mode": "100644", "source": "NormApproximationFrontier.contract.score.yaml"}
+{"action": "added", "blob": "9a85e9fba0d30d7fba45c392f6d528ccfdba10c5", "destination": "lean4/tfqm/NormApproximationFrontier.lean", "mode": "100644", "source": "NormApproximationFrontier.lean"}
+{"action": "added", "blob": "978e3085a32f0e9e28881c6ecd48fcf987939cdd", "destination": "lean4/tfqm/NormalFormLaws.contract.score.yaml", "mode": "100644", "source": "NormalFormLaws.contract.score.yaml"}
+{"action": "reused", "blob": "fc393777d9f4c1307e4a4739200ae6597f9670ee", "destination": "lean4/NormalFormLaws.lean", "mode": "100644", "source": "NormalFormLaws.lean"}
+{"action": "added", "blob": "890e052f2ed520b0684f5b8417a39f16225dfd45", "destination": "lean4/tfqm/NormalizedTriplesChart.contract.score.yaml", "mode": "100644", "source": "NormalizedTriplesChart.contract.score.yaml"}
+{"action": "added", "blob": "9937e3d970c9fbcc5152535d4ff36ad196c6d930", "destination": "lean4/tfqm/NormalizedTriplesChart.lean", "mode": "100644", "source": "NormalizedTriplesChart.lean"}
