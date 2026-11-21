@@ -1,5 +1,7 @@
 # Omega Codex Atlas
 
+The [cognitive-warfare archive](archive/100_cognitive_warfare/README.md) holds the paper library and its source editions. The [TFQM source guide](archive/tfqm/source_guide.md) links the integrated books to their provenance.
+
 Run the transfer verifier from the Omega Codex root to check the landing and all 105 Born-readout claim links.
 
 ```sh

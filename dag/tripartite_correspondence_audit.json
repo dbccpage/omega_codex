@@ -289329,7 +289329,7 @@
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
             "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
-            "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+            "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289399,7 +289399,7 @@
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
             "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
-            "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+            "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292673,7 +292673,7 @@
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
             "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
-            "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
+            "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"

@@ -51,7 +51,7 @@ Use the repository's pinned Lean 4.33.0 for the follow-up closure. The scratch o
 $out = Join-Path $env:TEMP ('omega-ast-' + [guid]::NewGuid())
 New-Item -ItemType Directory -Path "$out/Reasoning","$out/CognitiveWarfare" | Out-Null
 $env:LEAN_PATH = $out
-$paper = 'atlas/sources/cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction'
+$paper = 'atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction'
 $jobs = @(
   @('lean4/Reasoning/SummarySufficiency.lean','Reasoning/SummarySufficiency'),
   @('lean4/CognitiveWarfare/Papers009to014.lean','CognitiveWarfare/Papers009to014'),

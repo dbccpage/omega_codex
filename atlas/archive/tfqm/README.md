@@ -4,17 +4,17 @@ AuthorityEffect: None.
 
 ## Consolidated Atlas, 2026-11-15
 
-Top-level atlas triad unifying [`dag/derivation_dag.json`](../dag/derivation_dag.json) (`1,026` nodes, `1,034` routes, `1,078` `TFQ-*` records across `36` stages) and [`atlas/archive/finite_quantum_mechanics/claims/`](archive/finite_quantum_mechanics/claims/claim_ledger.yaml) (`834` source claims, `131` application claims, `FQM-DAG1`, `FQM-CARRIER-CONTRACT-V2`, `42` gaps, `17` discharged, `13` `ATLAS-REV-*` findings):
+Top-level atlas triad unifying [`dag/derivation_dag.json`](../../../dag/derivations/tfqm/derivation_dag.json) (`1,026` nodes, `1,034` routes, `1,078` `TFQ-*` records across `36` stages) and [`atlas/archive/finite_quantum_mechanics/claims/`](../finite_quantum_mechanics/claims/claim_ledger.yaml) (`834` source claims, `131` application claims, `FQM-DAG1`, `FQM-CARRIER-CONTRACT-V2`, `42` gaps, `17` discharged, `13` `ATLAS-REV-*` findings):
 
-- [`atlas.md`](atlas.md) — 14-chapter monograph and DAG index (`#dag-index`)
-- [`atlas_claim_ledger.md`](atlas_claim_ledger.md) — complete Part I DAG claim ledger and Part II FQM reconciliation
-- [`atlas_change_log.md`](atlas_change_log.md) — inventory, corpus boundaries, and PDF/Zenodo provenance log
+- [`atlas.md`](../../atlas.md#tfqm-edition) — 14-chapter monograph and DAG index (`#dag-index`)
+- [`atlas_claim_ledger.md`](../../atlas_claim_ledger.md#tfqm-edition) — complete Part I DAG claim ledger and Part II FQM reconciliation
+- [`atlas_change_log.md`](../../atlas_change_log.md#tfqm-edition) — inventory, corpus boundaries, and PDF/Zenodo provenance log
 
 Regenerate or check via `python -I -X utf8 ops/dag_reports/build_atlas.py --write` / `--check`.
 
 ## Where the folders are
 
-On 2026-11-16 every study folder (`classical_action_waves`, `everett_mw`, `finite_carriers_to_born`, `finite_dynamics_and_action`, `finite_quantum_mechanics`) was moved into [`archive/`](archive/) with the former `papers/` and `education/` trees. The move changed paths only; the paths named below without `archive/` are relative to `atlas/archive/`.
+On 2026-11-16 every study folder (`classical_action_waves`, `everett_mw`, `finite_carriers_to_born`, `finite_dynamics_and_action`, `finite_quantum_mechanics`) was moved into [`archive/`](..) with the former `papers/` and `education/` trees. The move changed paths only; the paths named below without `archive/` are relative to `atlas/archive/`.
 
 ## What this is
 
@@ -32,26 +32,26 @@ The remaining folders in this repository (`everett_mw`, `finite_quantum_mechanic
 
 ## Classical action and quantum waves, 2026-11-12
 
-[`classical_action_waves`](archive/classical_action_waves/) is not a copied source. It holds a draft paper written here, [what classical action gives exactly](archive/classical_action_waves/classical_action_waves.md), a draft [note to the authors](archive/classical_action_waves/note_to_the_authors.md) of the paper it studies, our own version of the same paper, [quantum waves from classical action](archive/classical_action_waves/quantum_waves_from_classical_action.md), which ends with where it advances the studied paper and where it does not, and a [companion page](archive/classical_action_waves/references.md) that links every claim to its record, its Lean statement and its code. The paper and the note name no file; the companion names them all. These pages are outside the import manifest and change no status.
+[`classical_action_waves`](../classical_action_waves) is not a copied source. It holds a draft paper written here, [what classical action gives exactly](../classical_action_waves/classical_action_waves.md), a draft [note to the authors](../classical_action_waves/note_to_the_authors.md) of the paper it studies, our own version of the same paper, [quantum waves from classical action](../classical_action_waves/quantum_waves_from_classical_action.md), which ends with where it advances the studied paper and where it does not, and a [companion page](../classical_action_waves/references.md) that links every claim to its record, its Lean statement and its code. The paper and the note name no file; the companion names them all. These pages are outside the import manifest and change no status.
 
 ## Finite dynamics and action, 2026-11-16
 
-[`finite_dynamics_and_action`](archive/finite_dynamics_and_action/) is not a copied source. It holds a draft paper written here, [finite dynamics and action](archive/finite_dynamics_and_action/finite_dynamics_and_action.md), which states what the 70 nodes of the `FINITE_QM_DYNAMICS` and `CONTINUUM_INTERFACE` stages support about path sums, unitary steps and classical action waves, and a [companion page](archive/finite_dynamics_and_action/references.md) that links every claim to its record, its Lean statement and its code. The paper names no file; the companion names them all. These pages are outside the import manifest and change no status.
+[`finite_dynamics_and_action`](../finite_dynamics_and_action) is not a copied source. It holds a draft paper written here, [finite dynamics and action](../finite_dynamics_and_action/finite_dynamics_and_action.md), which states what the 70 nodes of the `FINITE_QM_DYNAMICS` and `CONTINUUM_INTERFACE` stages support about path sums, unitary steps and classical action waves, and a [companion page](../finite_dynamics_and_action/references.tfqm-source.md) that links every claim to its record, its Lean statement and its code. The paper names no file; the companion names them all. These pages are outside the import manifest and change no status.
 
 ## Finite carriers to Born readout, 2026-11-16
 
-[`finite_carriers_to_born`](archive/finite_carriers_to_born/) is not a copied source. It holds a draft paper written here, [finite carriers to Born readout](archive/finite_carriers_to_born/finite_carriers_to_born.md), covering the 105 records of the `L1_EMERGENCE`, `L1_TO_L2`, `FINITE_QM_CORE` and `FINITE_HILBERT` stages: ℓ¹ emergence, the conditional ℓ¹ to ℓ² lift and its imports, Born readout, Gleason on finite rays, contextuality and Bell-type bounds. Its [companion page](archive/finite_carriers_to_born/references.md) links every record to its ledger entry and Lean declarations. The paper names no file. These pages are outside the import manifest and change no status.
+[`finite_carriers_to_born`](../finite_carriers_to_born) is not a copied source. It holds a draft paper written here, [finite carriers to Born readout](../finite_carriers_to_born/finite_carriers_to_born.md), covering the 105 records of the `L1_EMERGENCE`, `L1_TO_L2`, `FINITE_QM_CORE` and `FINITE_HILBERT` stages: ℓ¹ emergence, the conditional ℓ¹ to ℓ² lift and its imports, Born readout, Gleason on finite rays, contextuality and Bell-type bounds. Its [companion page](../finite_carriers_to_born/references.md) links every record to its ledger entry and Lean declarations. The paper names no file. These pages are outside the import manifest and change no status.
 
 ## The fermion sign on finite graphs, 2026-11-17
 
-[`fermion_sign_on_finite_graphs`](archive/fermion_sign_on_finite_graphs/) is not a copied source. It holds a draft paper written here, [the fermion sign on finite graphs](archive/fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs.md), covering the 41 records of the `FERMION_SIGN` stage: where the sign comes from, diagonal sign gauges, cancellation by pairing and meron clusters, protected Hubbard determinant sectors with negative witnesses outside them, and what does not follow. It draws on the archived `papers/core/000_meron_sign_problem`, `001_hubbard_sign_problem` and `fsp` folders. A [claim ledger](archive/fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs_claim_ledger.md), a [change log](archive/fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs_change_log.md) and a [companion page](archive/fermion_sign_on_finite_graphs/references.md) link every claim to its record, its Lean statement and its code, with an exact Rust replay and a core-Lean file of its own. The paper names no file. These pages are outside the import manifest and change no status.
+[`fermion_sign_on_finite_graphs`](../fermion_sign_on_finite_graphs) is not a copied source. It holds a draft paper written here, [the fermion sign on finite graphs](../fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs.md), covering the 41 records of the `FERMION_SIGN` stage: where the sign comes from, diagonal sign gauges, cancellation by pairing and meron clusters, protected Hubbard determinant sectors with negative witnesses outside them, and what does not follow. It draws on the archived `papers/core/000_meron_sign_problem`, `001_hubbard_sign_problem` and `fsp` folders. A [claim ledger](../fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs_claim_ledger.md), a [change log](../fermion_sign_on_finite_graphs/fermion_sign_on_finite_graphs_change_log.md) and a [companion page](../fermion_sign_on_finite_graphs/references.md) link every claim to its record, its Lean statement and its code, with an exact Rust replay and a core-Lean file of its own. The paper names no file. These pages are outside the import manifest and change no status.
 
 ## QM and computation consolidation, 2026-11-05
 
 The former `foundations/` and `core/` contents now live under the corresponding
-numbered stages in [`dag/derivations`](../dag/derivations/). Start with the
-[combined reading path](../dag/derivations/first_mark_to_quantum_gravity.md)
-and [file crosswalk](../dag/derivations/maintenance/source_consolidation/source_crosswalk.md).
+numbered stages in [`dag/derivations`](../../../dag/derivations/tfqm/derivations). Start with the
+[combined reading path](../../../dag/derivations/tfqm/derivations/first_mark_to_quantum_gravity.md)
+and [file crosswalk](../../../dag/derivations/tfqm/derivations/maintenance/source_consolidation/source_crosswalk.md).
 The computation and complexity sources were consolidated under `atlas/computation_complexity_pvnp/` and migrated to [`omega_codex`](https://github.com/dbccpage/omega_codex).
 The import counts and prior byte audit below describe their historical
 snapshots, before this further consolidation; the new manifest records this move.
@@ -68,13 +68,13 @@ later editions, not copies; these are the editions the DAG cites.
 
 ## What status these files have
 
-They are source texts. Whatever a file in `atlas/` says about being proved, verified or checked is the source's own wording. It is not a status in this repository, and it changes no node in `dag/derivation_dag.json`. The statuses in the DAG govern; see [`dag/derivations/implementation/evidence/pages/README.md`](../dag/derivations/implementation/evidence/pages/README.md) for how each status is backed.
+They are source texts. Whatever a file in `atlas/` says about being proved, verified or checked is the source's own wording. It is not a status in this repository, and it changes no node in `dag/derivation_dag.json`. The statuses in the DAG govern; see [`dag/derivations/implementation/evidence/pages/README.md`](../../../dag/derivations/tfqm/derivations/implementation/evidence/pages/README.md) for how each status is backed.
 
 The original import was a source-custody operation. The governed code-scoring policy names its own source populations, and `ops/dag_reports/build_readme_facts.py` treats `atlas/` as an archive. The current byte audit is linked below. A build or theorem claim requires the corresponding module, toolchain and verification receipt. DAG citations of copied upstream files use their current atlas paths.
 
 ## Bytes and provenance
 
-`atlas/**` is marked `-text -whitespace` in `.gitattributes`, so line endings and trailing whitespace stay as copied. [`PROVENANCE.json`](PROVENANCE.json) records the source commit, the source path, the current path, the SHA-256 and size of every file, and every exclusion rule with its count.
+`atlas/**` is marked `-text -whitespace` in `.gitattributes`, so line endings and trailing whitespace stay as copied. [`PROVENANCE.json`](../../PROVENANCE.json) records the source commit, the source path, the current path, the SHA-256 and size of every file, and every exclusion rule with its count.
 
 ## What was left out, and why
 
@@ -110,8 +110,8 @@ counts describe that import operation.
 For historical source citations beginning with `atlas/papers/`, the current
 local prefix is `atlas/`. Imported snapshots and their recorded byte hashes
 preserve the original citation text. Mutable education and derivation links
-have a separate [relocation receipt](../dag/derivations/evidence/reviews/checker_review_ledger/2026-11-05-atlas-reference-cleanup.json).
+have a separate [relocation receipt](../../../dag/derivations/tfqm/derivations/evidence/reviews/checker_review_ledger/2026-11-05-atlas-reference-cleanup.json).
 
-The [publication relocation audit](../dag/derivations/evidence/reviews/checker_review_ledger/2026-11-05-publication-atlas.json) checks this PR tree. Earlier November 5 cleanup receipts record observations in the maintainer's older source checkout; their mismatches and missing files do not describe this publication checkout. The later `everett_mw` notes are outside the original 5,613-file import manifest.
+The [publication relocation audit](../../../dag/derivations/tfqm/derivations/evidence/reviews/checker_review_ledger/2026-11-05-publication-atlas.json) checks this PR tree. Earlier November 5 cleanup receipts record observations in the maintainer's older source checkout; their mismatches and missing files do not describe this publication checkout. The later `everett_mw` notes are outside the original 5,613-file import manifest.
 
 The publication audit matches 5,606 of the original 5,613 import records. Seven requirements/lock files already differed from those recorded import bytes on the PR base; the move preserves those files and the original manifest digests. All 5,613 manifest destinations are present.

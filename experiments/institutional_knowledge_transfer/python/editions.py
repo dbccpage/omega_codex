@@ -13,19 +13,19 @@ INPUTS = [
     {"input":"Key document with export header", "filename":"Pasted text.txt", "sha256":"e01afd2d6ac81293091708b90b885a38ffdd6b68528354e2743786ce03c698da"}
 ]
 
-OLD_EDITION = PurePosixPath("atlas/archive/100_cognitive_warfare")
-NEW_EDITION = PurePosixPath("atlas/sources/cognitive_warfare")
-OWED_SOURCES = PurePosixPath("dag/derivations/cw_migration/source")
+ARCHIVE = PurePosixPath("atlas/archive/100_cognitive_warfare")
+FORMER_SOURCES = PurePosixPath("atlas/sources/cognitive_warfare")
+OWED_EDITION = ARCHIVE / "lean4_owed_OWE-8032"
+OWED_SOURCES = PurePosixPath("dag/derivations/cw_migration/source/lean4_owed_OWE-8032")
 
 
 def edition_path(name):
     path = PurePosixPath(name)
-    if not path.is_relative_to(OLD_EDITION):
-        return path
-    relative = path.relative_to(OLD_EDITION)
-    if relative.parts[:1] == ("lean4_owed_OWE-8032",):
-        return OWED_SOURCES / relative
-    return NEW_EDITION / relative
+    if path.is_relative_to(FORMER_SOURCES):
+        path = ARCHIVE / path.relative_to(FORMER_SOURCES)
+    if path.is_relative_to(OWED_EDITION):
+        return OWED_SOURCES / path.relative_to(OWED_EDITION)
+    return path
 
 
 def git(*args):
