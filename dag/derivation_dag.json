@@ -112,6 +112,17 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.GlyphRenamingExtension",
+      "source": "lean4/Reasoning/GlyphRenamingExtension.lean",
+      "receipt": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
     }
   ],
   "nodes": [
@@ -787,10 +798,10 @@
       "id": "OWE-3698",
       "code": "INTAKE-3698",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On the 4-renaming glyph carrier (dividers<=2, data<=3), held-set containment is necessary and sufficient …",
-      "statement": "Recovered claim (medium value): On the 4-renaming glyph carrier (dividers<=2, data<=3), held-set containment is necessary and sufficient for an equivariant rule carrying one inscription to another: 30,625 pairs, 0 disagreements. Legacy source: research/symmetry_floor/floor.py:containment_matches_constructibility; test_symmetry_floor.py:test_containment_is_necessary_and_sufficient. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-containment-characterisation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33698 through Action.pair_extension_iff and the comparison of all 30,625 source-target pairs. Recovered claim (medium value): On the 4-renaming glyph carrier (dividers<=2, data<=3), held-set containment is necessary and sufficient for an equivariant rule carrying one inscription to another: 30,625 pairs, 0 disagreements. Legacy source: research/symmetry_floor/floor.py:containment_matches_constructibility; test_symmetry_floor.py:test_containment_is_necessary_and_sufficient. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-containment-characterisation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -804,7 +815,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_glyph_renamings/README.md"
         ]
       }
     },
@@ -812,10 +824,10 @@
       "id": "OWE-3699",
       "code": "INTAKE-3699",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Over a closed 8-inscription carrier, exactly 128 of 16,777,216 maps are equivariant, matching the …",
-      "statement": "Recovered claim (medium value): Over a closed 8-inscription carrier, exactly 128 of 16,777,216 maps are equivariant, matching the stabilizer-containment count. Legacy source: research/symmetry_floor/floor.py:counted_rule_count; test_exhaustion_over_every_map. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-map-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33698 through the independent exhaustive and orbit counts of 128 equivariant maps on eight inscriptions. Recovered claim (medium value): Over a closed 8-inscription carrier, exactly 128 of 16,777,216 maps are equivariant, matching the stabilizer-containment count. Legacy source: research/symmetry_floor/floor.py:counted_rule_count; test_exhaustion_over_every_map. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-map-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -829,7 +841,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_glyph_renamings/README.md"
         ]
       }
     },
@@ -837,10 +850,10 @@
       "id": "OWE-3700",
       "code": "INTAKE-3700",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On the 175-inscription price carrier, invariant offered sets need >=2 successors to break one non-identity …",
-      "statement": "Recovered claim (medium value): On the 175-inscription price carrier, invariant offered sets need >=2 successors to break one non-identity renaming and >=4 to break all three. Legacy source: research/symmetry_floor/floor.py:price_of_a_break. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-price-of-break; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33698 through the minimum invariant-offer costs 2, 2, 2 and 4 on 175 inscriptions. Recovered claim (medium value): On the 175-inscription price carrier, invariant offered sets need >=2 successors to break one non-identity renaming and >=4 to break all three. Legacy source: research/symmetry_floor/floor.py:price_of_a_break. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-price-of-break; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -854,7 +867,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_glyph_renamings/README.md"
         ]
       }
     },
@@ -1896,6 +1910,44 @@
           "dag/derivations/integration/grade2_agent4/receiver_sources.tsv"
         ]
       }
+    },
+    {
+      "id": "DER-33698",
+      "code": "GLYPH-RENAMING-EXTENSION",
+      "title": "Equivariant extension, finite map count and least invariant offers",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "2_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the four-renaming action a prescribed pair extends exactly when the stabilizer of the source is contained in that of the target. On the eight-inscription carrier 128 of 16,777,216 endofunctions commute with the action. Among invariant offers at a fully held source on the 175-inscription carrier, the least cardinality moving some member under a specified nonidentity renaming is two. The least cardinality moving a member under each of the three is four.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GlyphRenamingExtension.lean",
+        "lean_module": "Reasoning.GlyphRenamingExtension",
+        "receipt_json": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",
+        "lean_theorems": [
+          "held_necessary",
+          "undo",
+          "compatible",
+          "located",
+          "all_names",
+          "extend_orbit",
+          "outside",
+          "extend_equivariant",
+          "pair_extension_iff"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g05/src/bin/check_glyph_renamings.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_glyph_renamings/README.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -2598,6 +2650,36 @@
       "from": "DER-24891",
       "to": "OWE-4891",
       "note": "Registers independent evidence and the precise outstanding qualification."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33698",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core host for the extension proof."
+    },
+    {
+      "from": "DER-03",
+      "to": "DER-33698",
+      "kind": "extends_to",
+      "note": "Provides the worksheet comparison with relabelling. The two commuting involutions and bounded glyph grammars are supplied in this slice."
+    },
+    {
+      "from": "DER-33698",
+      "to": "OWE-3698",
+      "kind": "extends_to",
+      "note": "Resolved by DER-33698 through Action.pair_extension_iff and the comparison of all 30,625 source-target pairs."
+    },
+    {
+      "from": "DER-33698",
+      "to": "OWE-3699",
+      "kind": "extends_to",
+      "note": "Resolved by DER-33698 through the independent exhaustive and orbit counts of 128 equivariant maps on eight inscriptions."
+    },
+    {
+      "from": "DER-33698",
+      "to": "OWE-3700",
+      "kind": "extends_to",
+      "note": "Resolved by DER-33698 through the minimum invariant-offer costs 2, 2, 2 and 4 on 175 inscriptions."
     }
   ],
   "terms_catalog": {
@@ -2625,7 +2707,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1843,
+      "count": 1844,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -2638,9 +2720,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1843 derived results (checked by 21699 constructive Lean 4.33.0 theorems across 898 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1577 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4544-node derivation DAG is explicitly typed as DERIVED (1843), OWED (2691), or IMAGINED (10), all 21699 theorems across 898 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1844 derived results (checked by 21708 constructive Lean 4.33.0 theorems across 899 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1574 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4545-node derivation DAG is explicitly typed as DERIVED (1844), OWED (2691), or IMAGINED (10), all 21708 theorems across 899 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {
