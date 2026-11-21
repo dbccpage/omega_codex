@@ -2344,3 +2344,8 @@
 {"action": "reused", "blob": "d0edde1187ca0c7b05898727da33b91455a3ea1e", "destination": "lean4/TransitionProbability.contract.score.yaml", "mode": "100644", "source": "TransitionProbability.contract.score.yaml"}
 {"action": "reused", "blob": "6f65d628df6a783dc5a7c3566ec856ee9a743d86", "destination": "lean4/TransitionProbability.lean", "mode": "100644", "source": "TransitionProbability.lean"}
 {"action": "added", "blob": "60bf24d2d4eba2dd746b4ec27d041d22424f3bb8", "destination": "lean4/tfqm/TriangleNetworkComplexCarrier.contract.score.yaml", "mode": "100644", "source": "TriangleNetworkComplexCarrier.contract.score.yaml"}
+{"action": "added", "blob": "b8aecdcf1287f95b84740fd698be2a5eb26abbe3", "destination": "lean4/tfqm/TriangleNetworkComplexCarrier.lean", "mode": "100644", "source": "TriangleNetworkComplexCarrier.lean"}
+{"action": "added", "blob": "6f2294f806f4bf2ebdc2c6f56c908b391a187adc", "destination": "lean4/tfqm/TripleExtensionAssembly.contract.score.yaml", "mode": "100644", "source": "TripleExtensionAssembly.contract.score.yaml"}
+{"action": "added", "blob": "7fe5172e222de1508f957f5e44f18d703c08090a", "destination": "lean4/tfqm/TripleExtensionAssembly.lean", "mode": "100644", "source": "TripleExtensionAssembly.lean"}
+{"action": "added", "blob": "24f579e4d65d7d0fd279fe7174305fd93dca6fec", "destination": "lean4/tfqm/TripleGaugeReduction.contract.score.yaml", "mode": "100644", "source": "TripleGaugeReduction.contract.score.yaml"}
+{"action": "added", "blob": "5aa98f9988ccac1046dd9724773115e0f21501cb", "destination": "lean4/tfqm/TripleGaugeReduction.lean", "mode": "100644", "source": "TripleGaugeReduction.lean"}
