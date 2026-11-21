@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 4655 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 859 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3777 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 4656 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 859 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3778 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 859 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1462 remaining open bridge obligations."
@@ -21,31 +21,31 @@
     ]
   },
   "summary": {
-    "total_nodes": 4655,
+    "total_nodes": 4656,
     "perfected_count": 859,
     "conditionally_perfected_count": 19,
-    "non_perfected_count": 3777,
+    "non_perfected_count": 3778,
     "bucket_counts": {
-      "DERIVED": 1954,
+      "DERIVED": 1955,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 1834,
+      "lean_verified": 1835,
       "lean_partial": 5,
       "lean_missing": 2816,
       "checks_present": 1127,
-      "checks_missing": 3528,
+      "checks_missing": 3529,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
       "rust_mechanized": 461,
-      "prose_documented": 4655,
+      "prose_documented": 4656,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 1112
     },
-    "lean_formalized_total_theorems": 21889,
-    "lean_formalized_total_modules": 909,
+    "lean_formalized_total_theorems": 21893,
+    "lean_formalized_total_modules": 910,
     "unique_rust_checks": 673,
     "nodes_with_rust_checks_count": 1127,
     "rust_verified": true,
@@ -4711,7 +4711,8 @@
     "DER-36385",
     "DER-36387",
     "DER-37107",
-    "DER-37322"
+    "DER-37322",
+    "DER-36099"
   ],
   "nodes": [
     {
@@ -214520,7 +214521,7 @@
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Historical proof obligation. Checked discharge: DER-26099."
+        "Historical proof obligation. Checked discharge: DER-26099, DER-36099."
       ],
       "facets": {
         "lean_4": {
@@ -355215,6 +355216,79 @@
             "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
             "dag/derivations/integration/agent4_grade_one_remainder/README.md",
             "dag/derivations/integration/agent4_grade_one_remainder/replay.py"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-36099",
+      "code": "CALLER-BOUND-CEC-CHILD",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "A child receipt belongs to the caller of the bridge controller",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "GradeTwo.CallerBoundChild",
+          "source_file": "lean4/GradeTwo/CallerBoundChild.lean",
+          "receipt_file": "dag/derivations/integration/grade2_agent2/bound_child/receipt.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "accepts_iff",
+            "foreign_refused",
+            "mem_receipt_ids_iff",
+            "proposal_iff_bound"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/grade2_agent2/bound_child/README.md",
+            "dag/derivations/integration/grade2_agent2/bound_child/controller.py",
+            "dag/derivations/integration/grade2_agent2/bound_child/replay.py"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
