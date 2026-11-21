@@ -1,0 +1,51 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/agent4_source_readouts"
+
+[[lean_lib]]
+name = "SourceReadouts"
+srcDir = "lean4"
+roots = [
+  "GaussIntKernel",
+  "PhaseBlindPresentation",
+  "QuotientFiber",
+  "Reasoning.SourceReadouts",
+  "tfqm.GleasonCyclotomicObstruction",
+  "tfqm.Mub4GaloisFieldContextuality",
+  "tfqm.PregenesisWdpPhiWellDefinedL1Duality",
+]
+
+[[lean_lib]]
+name = "RegimeSources"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+roots = [
+  "Derivation.Apartness",
+  "Derivation.Attachment",
+  "Derivation.Basic",
+  "Derivation.Bridge",
+  "Derivation.Compression",
+  "Derivation.ContactBridge",
+  "Derivation.ContactKernel",
+  "Derivation.DiffInterface",
+  "Derivation.Erasure",
+  "Derivation.FidelityClosure",
+  "Derivation.Generator",
+  "Derivation.GraphGenesis",
+  "Derivation.HigherStructure",
+  "Derivation.Inertia",
+  "Derivation.NoOutside",
+  "Derivation.NoOutsideFidelity",
+  "Derivation.ObsDescent",
+  "Derivation.PresentationDescent",
+  "Derivation.PresentationNaturality",
+  "Derivation.PresentationRelativity",
+  "Derivation.PrimDiff",
+  "Derivation.PrimitiveCats",
+  "Derivation.PrimitiveContact",
+  "Derivation.PrimitiveCore",
+  "Derivation.PrimitivePassage",
+  "Derivation.QuotientRetention",
+  "Derivation.Refusal",
+  "Derivation.RefusalFrontier",
+  "Derivation.Represented",
+]
