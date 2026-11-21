@@ -107,7 +107,12 @@ def verify_trees():
             # before integration when reconstructing the original TFQM tree.
             originals = source_documents()
             require(set(originals) == {"atlas/" + name for name in DOCS}, "incomplete original Atlas inventory")
-            entries.update({name: ("100644", originals["atlas/" + name]) for name in DOCS})
+            for name in DOCS:
+                archive = "atlas/archive/tfqm/original/" + name
+                mode, oid = tracked[archive]
+                require(oid == originals["atlas/" + name] and blob((ROOT / archive).read_bytes()) == oid,
+                        f"archived original Atlas document differs from the pinned source: {name}")
+                entries[name] = mode, oid
         require(tree_id(entries) == TREE_IDS[domain], f"{domain} differs from its pinned source tree")
         counts[domain] = len(entries)
     return counts
