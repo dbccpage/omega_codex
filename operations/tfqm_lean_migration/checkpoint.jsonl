@@ -2114,3 +2114,8 @@
 {"action": "reused", "blob": "6799f86f5d0fc59712689a1bb29e72b1a0cc6c86", "destination": "lean4/ReversibilityGate.contract.score.yaml", "mode": "100644", "source": "ReversibilityGate.contract.score.yaml"}
 {"action": "reused", "blob": "698d3377618e5002a101999718101c8d4a0d000d", "destination": "lean4/ReversibilityGate.lean", "mode": "100644", "source": "ReversibilityGate.lean"}
 {"action": "added", "blob": "21cb337a05408bb6abb3993f69b90f88d7de5557", "destination": "lean4/tfqm/RibbonCategoryCatalog.contract.score.yaml", "mode": "100644", "source": "RibbonCategoryCatalog.contract.score.yaml"}
+{"action": "added", "blob": "e2a7838f96017f4449a3da91a8628353c70d320f", "destination": "lean4/tfqm/RibbonCategoryCatalog.lean", "mode": "100644", "source": "RibbonCategoryCatalog.lean"}
+{"action": "added", "blob": "d130d1ecf6c2971a425db409b325742f1f982016", "destination": "lean4/tfqm/RichardsonErrorMitigation.contract.score.yaml", "mode": "100644", "source": "RichardsonErrorMitigation.contract.score.yaml"}
+{"action": "added", "blob": "f64e0bc9048d8609600ff4537fa167fcf096a968", "destination": "lean4/tfqm/RichardsonErrorMitigation.lean", "mode": "100644", "source": "RichardsonErrorMitigation.lean"}
+{"action": "added", "blob": "d0d5786b9caad925d16b708e7bf9f06c406a3a87", "destination": "lean4/tfqm/RootDiffStructure.contract.score.yaml", "mode": "100644", "source": "RootDiffStructure.contract.score.yaml"}
+{"action": "added", "blob": "603ae1d209bcaf926a86c69c7358159657917a5b", "destination": "lean4/tfqm/RootDiffStructure.lean", "mode": "100644", "source": "RootDiffStructure.lean"}
