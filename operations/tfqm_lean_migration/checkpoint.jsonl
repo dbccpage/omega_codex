@@ -229,3 +229,8 @@
 {"action": "added", "blob": "c2b8b23770977fd4050706f1438ef905b0b210b7", "destination": "lean4/tfqm/ComplexCoefficientScalars.contract.score.yaml", "mode": "100644", "source": "ComplexCoefficientScalars.contract.score.yaml"}
 {"action": "added", "blob": "d0cb82123d0d0d1a3cf85b7cca286bef8666f8fb", "destination": "lean4/tfqm/ComplexCoefficientScalars.lean", "mode": "100644", "source": "ComplexCoefficientScalars.lean"}
 {"action": "reused", "blob": "81e0a1a31c557f256b63bea18e6e5fd05106f6ba", "destination": "lean4/ComplexFieldImport.contract.score.yaml", "mode": "100644", "source": "ComplexFieldImport.contract.score.yaml"}
+{"action": "reused", "blob": "7afb1e60283ba6b0f60c4c370599f0a4fe8b2097", "destination": "lean4/ComplexFieldImport.lean", "mode": "100644", "source": "ComplexFieldImport.lean"}
+{"action": "added", "blob": "5f2e51fce2f30b26467d749a71c487625307b52f", "destination": "lean4/tfqm/ComplexFieldSelection.contract.score.yaml", "mode": "100644", "source": "ComplexFieldSelection.contract.score.yaml"}
+{"action": "added", "blob": "f7e98dcfd95f59cc8dfad61f708e4132ee9799a6", "destination": "lean4/tfqm/ComplexFieldSelection.lean", "mode": "100644", "source": "ComplexFieldSelection.lean"}
+{"action": "added", "blob": "0007bb4ce63ca117844ea50c6a81805f8f026fd9", "destination": "lean4/tfqm/ComplexFieldSelection.lean.doc.yaml", "mode": "100644", "source": "ComplexFieldSelection.lean.doc.yaml"}
+{"action": "added", "blob": "578e153808c99d87bf4f8d6b92aefaef455652b7", "destination": "lean4/tfqm/Complexification.contract.score.yaml", "mode": "100644", "source": "Complexification.contract.score.yaml"}
