@@ -1754,3 +1754,8 @@
 {"action": "reused", "blob": "fc393777d9f4c1307e4a4739200ae6597f9670ee", "destination": "lean4/NormalFormLaws.lean", "mode": "100644", "source": "NormalFormLaws.lean"}
 {"action": "added", "blob": "890e052f2ed520b0684f5b8417a39f16225dfd45", "destination": "lean4/tfqm/NormalizedTriplesChart.contract.score.yaml", "mode": "100644", "source": "NormalizedTriplesChart.contract.score.yaml"}
 {"action": "added", "blob": "9937e3d970c9fbcc5152535d4ff36ad196c6d930", "destination": "lean4/tfqm/NormalizedTriplesChart.lean", "mode": "100644", "source": "NormalizedTriplesChart.lean"}
+{"action": "added", "blob": "9043763f501fc0d4c1fd76be7b7639f6e0b779e5", "destination": "lean4/tfqm/ObligationMonoid.contract.score.yaml", "mode": "100644", "source": "ObligationMonoid.contract.score.yaml"}
+{"action": "added", "blob": "1adf7f4bfaa9e3a58c536835fbe5c40f12093a40", "destination": "lean4/tfqm/ObligationMonoid.lean", "mode": "100644", "source": "ObligationMonoid.lean"}
+{"action": "added", "blob": "398cdc0507e4f1383400e110d1270814d39706d3", "destination": "lean4/tfqm/ObligationMonoid.lean.doc.yaml", "mode": "100644", "source": "ObligationMonoid.lean.doc.yaml"}
+{"action": "added", "blob": "0c525a78b19930b5762205c045aa6b36459016d4", "destination": "lean4/tfqm/ObserverDeclarationRefusal.contract.score.yaml", "mode": "100644", "source": "ObserverDeclarationRefusal.contract.score.yaml"}
+{"action": "added", "blob": "d8d9fc610cdd98ef2754427b2ef3deb9564a77f0", "destination": "lean4/tfqm/ObserverDeclarationRefusal.lean", "mode": "100644", "source": "ObserverDeclarationRefusal.lean"}
