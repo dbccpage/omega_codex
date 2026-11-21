@@ -2044,3 +2044,8 @@
 {"action": "added", "blob": "5370837973c0790ffacdd75be491c5d022caa9c8", "destination": "lean4/tfqm/PromptResources.lean", "mode": "100644", "source": "PromptResources.lean"}
 {"action": "added", "blob": "92c8af39c39f7cc07d6712960e5414a3ac78e149", "destination": "lean4/tfqm/PromptStructure.contract.score.yaml", "mode": "100644", "source": "PromptStructure.contract.score.yaml"}
 {"action": "added", "blob": "c84ced70b16ee8cbedd79e5b0eae522dc19cbe3a", "destination": "lean4/tfqm/PromptStructure.lean", "mode": "100644", "source": "PromptStructure.lean"}
+{"action": "added", "blob": "e0f9aced7918f88436309563fab7cfe88b6af7fc", "destination": "lean4/tfqm/ProtectedAnswerTransport.contract.score.yaml", "mode": "100644", "source": "ProtectedAnswerTransport.contract.score.yaml"}
+{"action": "added", "blob": "60e59a162e46132a39c7154d5ad2be39eea9cfa5", "destination": "lean4/tfqm/ProtectedAnswerTransport.lean", "mode": "100644", "source": "ProtectedAnswerTransport.lean"}
+{"action": "added", "blob": "3490d9e4e076fe073c78012290bd20a096c41e1d", "destination": "lean4/tfqm/PythagoreanPellTsirelsonConvergence.contract.score.yaml", "mode": "100644", "source": "PythagoreanPellTsirelsonConvergence.contract.score.yaml"}
+{"action": "added", "blob": "bf3961d5753d077165ac33a7bc568cf2f93bc398", "destination": "lean4/tfqm/PythagoreanPellTsirelsonConvergence.lean", "mode": "100644", "source": "PythagoreanPellTsirelsonConvergence.lean"}
+{"action": "reused", "blob": "db2ccb16e61aeeff74b162bd15c73275196a6361", "destination": "lean4/QcConcatenation.contract.score.yaml", "mode": "100644", "source": "QcConcatenation.contract.score.yaml"}
