@@ -1,0 +1,67 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/AgentFour/Aliases.lean",
+  "source_sha256": "d1348e7865001ec4f75361abb7366fe15ff2cae4da06f9ae8ea656fa608e2a1a",
+  "direct_imports": {
+    "lean4/Reasoning/AgentFour/EmptyContexts.lean": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
+    "lean4/Reasoning/AgentFour/FactorsAndCosts.lean": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+    "lean4/Reasoning/AgentFour/FiniteReaders.lean": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
+    "lean4/Reasoning/AgentFour/MatrixWitnesses.lean": "4231cb42f9c3c10b1acf442a8f31bddd75a00ebfb2d7e8397f68c6637abe447a",
+    "lean4/Reasoning/AgentFour/ReportCalculus.lean": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
+    "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
+    "lean4/Reasoning/AgentFour/EmptyContexts.lean": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
+    "lean4/Reasoning/AgentFour/FactorsAndCosts.lean": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+    "lean4/Reasoning/AgentFour/FiniteReaders.lean": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
+    "lean4/Reasoning/AgentFour/MatrixWitnesses.lean": "4231cb42f9c3c10b1acf442a8f31bddd75a00ebfb2d7e8397f68c6637abe447a",
+    "lean4/Reasoning/AgentFour/ReportCalculus.lean": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "coarsening": [],
+    "image_composition": [],
+    "reconstruction_comparison": [],
+    "swap_names": [
+      "propext"
+    ],
+    "structural_unit": [],
+    "constant_evaluator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "runner_up": [],
+    "evidence_inhabited": [],
+    "parity_obstructions": [],
+    "lex_active": [],
+    "prefix_order": [],
+    "supplied_preimage": [],
+    "closing_bond": [
+      "propext",
+      "Quot.sound"
+    ],
+    "parity_blocks": [],
+    "twist_depths": [
+      "propext"
+    ],
+    "constant_controls": [],
+    "direct_beq": [],
+    "beq_dependency_comparison": [],
+    "flag_decision": [
+      "propext"
+    ],
+    "root_collapse": [
+      "propext"
+    ],
+    "covariant_triangle": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "0c32cca6ffd5477ebec90598b0fa70fbdffa76b94e7dd04217d7aa73fd6aa5d8"
+}

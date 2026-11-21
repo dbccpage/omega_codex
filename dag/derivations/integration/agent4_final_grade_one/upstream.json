@@ -1,0 +1,180 @@
+{
+  "repository": "https://github.com/dbccpage/19L57G1.git",
+  "revision": "217130a61a1c591d42f746f7508ffa27b6f7b03b",
+  "targets": {
+    "OWE-6164": {
+      "import": "BoundarySeed.Challenge3",
+      "roots": [
+        "research/boundary_seed/lean"
+      ],
+      "theorems": [
+        "BoundarySeed.reflect_not_undone_by_renaming"
+      ]
+    },
+    "OWE-6170": {
+      "import": "Cycle",
+      "roots": [
+        "research/coherent_process_limits/lean",
+        "research/represented_execution/lean",
+        "research/setting_translation/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "Observe.lost_fuel",
+        "Observe.next_active_det"
+      ]
+    },
+    "OWE-6172": {
+      "import": "ResearchConservationLadder.Reachable",
+      "roots": [
+        "research/conservation_ladder/lean",
+        "research/native_bridge/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "ResearchConservationLadder.passage_charge_genesis",
+        "ResearchConservationLadder.passage_charge_const",
+        "ResearchConservationLadder.occDistinct_step",
+        "ResearchConservationLadder.dupState_unreachable"
+      ]
+    },
+    "OWE-6174": {
+      "import": "ConventionPrice.Promotion",
+      "roots": [
+        "research/convention_price/lean"
+      ],
+      "theorems": [
+        "ConventionPrice.cure_kills",
+        "ConventionPrice.slot_group_sections"
+      ]
+    },
+    "OWE-6180": {
+      "import": "DualCertificate",
+      "roots": [
+        "research/endogenous_continuum/lean"
+      ],
+      "theorems": [
+        "DualCertificate.dual_path_bound",
+        "DualCertificate.dual_refusal_soundness",
+        "DualCertificate.optimal_path_zero_gap"
+      ]
+    },
+    "OWE-6190": {
+      "import": "ExchangeCoefficients",
+      "roots": [
+        "research/exchange_coefficients/lean",
+        "research/natural_sections/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "ExchangeCoefficients.three_fixtures"
+      ]
+    },
+    "OWE-6201": {
+      "import": "FreshCharacters.Characters",
+      "roots": [
+        "research/fresh_characters/lean"
+      ],
+      "theorems": [
+        "FreshCharacters.Char.additive_step_zero_total",
+        "FreshCharacters.Char.additive_trivial_total_ne_freshCount"
+      ]
+    },
+    "OWE-6206": {
+      "import": "Obstruction",
+      "roots": [
+        "research/g010_primitive_removal/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "G010.adapter_cannot_bypass_branching"
+      ]
+    },
+    "OWE-6252": {
+      "import": "ResearchQmBridge.Instance",
+      "roots": [
+        "research/qm_bridge/lean",
+        "research/two_theorems/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "ResearchQmBridge.Instance.instance_information",
+        "ResearchQmBridge.Instance.instance_not_knows"
+      ]
+    },
+    "OWE-6257": {
+      "import": "ReachMeasure.Blindness",
+      "roots": [
+        "research/reach_measure/lean"
+      ],
+      "theorems": [
+        "ReachMeasure.mu1_agree",
+        "ReachMeasure.mu2_agree",
+        "ReachMeasure.responses_differ",
+        "ReachMeasure.of_mu2_is_blind",
+        "ReachMeasure.separating_is_not_base_free"
+      ]
+    },
+    "OWE-6266": {
+      "import": "Reachable",
+      "roots": [
+        "research/reachable/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "Reachable.ruledMark_wf",
+        "Reachable.ruledMark_rules_ne",
+        "Reachable.ruledMark_unreachable"
+      ]
+    },
+    "OWE-6268": {
+      "import": "Depth",
+      "roots": [
+        "research/record_reading/lean",
+        "research/coherent_process_limits/lean",
+        "research/represented_execution/lean",
+        "research/setting_translation/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "Depth.three_readers_one_runner"
+      ]
+    },
+    "OWE-6269": {
+      "import": "Record",
+      "roots": [
+        "research/record_reading/lean",
+        "research/coherent_process_limits/lean",
+        "research/represented_execution/lean",
+        "research/setting_translation/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "Record.forget_twist"
+      ]
+    },
+    "OWE-6272": {
+      "import": "Record",
+      "roots": [
+        "research/record_reading/lean",
+        "research/coherent_process_limits/lean",
+        "research/represented_execution/lean",
+        "research/setting_translation/lean",
+        "lean4"
+      ],
+      "theorems": [
+        "Record.twist_tape",
+        "Record.record_is_read"
+      ]
+    },
+    "OWE-6306": {
+      "import": "StandingCommitment.Commitment",
+      "roots": [
+        "research/standing_commitment/lean"
+      ],
+      "theorems": [
+        "StandingCommitment.Standing.fixpoint_reopens"
+      ]
+    }
+  }
+}

@@ -10241,6 +10241,89 @@
       ],
       "receipt": "dag/derivations/integration/grade_two_agent_5/Transport.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.Aliases",
+      "namespace": "Reasoning.AgentFour.Aliases.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.AgentFour.EmptyContexts",
+        "Reasoning.AgentFour.FactorsAndCosts",
+        "Reasoning.AgentFour.FiniteReaders",
+        "Reasoning.AgentFour.MatrixWitnesses",
+        "Reasoning.AgentFour.ReportCalculus"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/Aliases.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.Constructive",
+      "namespace": "Reasoning.AgentFour.Constructive.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.AgentFour.Order",
+        "Reasoning.AgentFour.ReportCalculus"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/Constructive.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.ConstructiveMatrices",
+      "namespace": "Reasoning.AgentFour.ConstructiveMatrices.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.AgentFour.Order"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/ConstructiveMatrices.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.RecordFacts",
+      "namespace": "Reasoning.AgentFour.RecordFacts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/RecordFacts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.UpstreamProofs",
+      "namespace": "Reasoning.AgentFour.UpstreamProofs.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.AgentFour.Legacy.BoundarySeed.Challenge3",
+        "Reasoning.AgentFour.Legacy.ConventionPrice.Promotion",
+        "Reasoning.AgentFour.Legacy.Cycle",
+        "Reasoning.AgentFour.Legacy.Depth",
+        "Reasoning.AgentFour.Legacy.DualCertificate",
+        "Reasoning.AgentFour.Legacy.ExchangeCoefficients",
+        "Reasoning.AgentFour.Legacy.FreshCharacters.Characters",
+        "Reasoning.AgentFour.Legacy.Obstruction",
+        "Reasoning.AgentFour.Legacy.ReachMeasure.Blindness",
+        "Reasoning.AgentFour.Legacy.Reachable",
+        "Reasoning.AgentFour.Legacy.Record",
+        "Reasoning.AgentFour.Legacy.ResearchConservationLadder.Reachable",
+        "Reasoning.AgentFour.Legacy.ResearchQmBridge.Instance",
+        "Reasoning.AgentFour.Legacy.StandingCommitment.Commitment"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/UpstreamProofs.json",
+      "scoped_project": true
     }
   ]
 }

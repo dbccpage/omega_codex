@@ -1,0 +1,57 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/AgentFour/FiniteReaders.lean",
+  "source_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "closing_bond": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invert_zero_failures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "independent_tail": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "toxicity_denominators": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "parity_blocks": [],
+    "twist_depths": [
+      "propext"
+    ],
+    "constant_controls": [],
+    "standard_beq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "direct_beq": [],
+    "beq_dependency_comparison": [],
+    "flag_decision": [
+      "propext"
+    ],
+    "matched_speed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
