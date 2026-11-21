@@ -724,3 +724,8 @@
 {"action": "added", "blob": "cc390bdf744ed0483cdbb37825f30fcd98da0248", "destination": "lean4/tfqm/HWCarrierThread.contract.score.yaml", "mode": "100644", "source": "HWCarrierThread.contract.score.yaml"}
 {"action": "added", "blob": "bd11442639027ffc4a32bf49b0609236b292fc6c", "destination": "lean4/tfqm/HWCarrierThread.lean", "mode": "100644", "source": "HWCarrierThread.lean"}
 {"action": "added", "blob": "630abc31c6821e2f8c4ed55c955d49389d56732f", "destination": "lean4/tfqm/HWFullThread.contract.score.yaml", "mode": "100644", "source": "HWFullThread.contract.score.yaml"}
+{"action": "added", "blob": "e0f19fc0e1ff9ec28cefc8f76da7e1518174b4e8", "destination": "lean4/tfqm/HWFullThread.lean", "mode": "100644", "source": "HWFullThread.lean"}
+{"action": "reused", "blob": "87429c5bd3170733f4a6a491cceee69116dd3054", "destination": "lean4/HWKernel.contract.score.yaml", "mode": "100644", "source": "HWKernel.contract.score.yaml"}
+{"action": "reused", "blob": "d0f05f57926dae0567f55afa7c34feb0426bab0e", "destination": "lean4/HWKernel.lean", "mode": "100644", "source": "HWKernel.lean"}
+{"action": "added", "blob": "886d20cdf780aaa22a8e941b92806568904eab62", "destination": "lean4/tfqm/HWThread.contract.score.yaml", "mode": "100644", "source": "HWThread.contract.score.yaml"}
+{"action": "added", "blob": "dc2509b2d275f35338fa4056b8b54b885cbc0242", "destination": "lean4/tfqm/HWThread.lean", "mode": "100644", "source": "HWThread.lean"}
