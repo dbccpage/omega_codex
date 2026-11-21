@@ -1544,3 +1544,8 @@
 {"action": "added", "blob": "7dc04b18ba66e13913061643a84adddfe7eb7815", "destination": "lean4/tfqm/KernelReflectionScaled.lean", "mode": "100644", "source": "KernelReflectionScaled.lean"}
 {"action": "added", "blob": "59d1e9e70b42f6c6a797b8f58aeac155f1eb1d8f", "destination": "lean4/tfqm/KernelReflectionSzollosiDeltoid.contract.score.yaml", "mode": "100644", "source": "KernelReflectionSzollosiDeltoid.contract.score.yaml"}
 {"action": "added", "blob": "c7919ebbea2b29a1502092f2da53aff7b2b6661e", "destination": "lean4/tfqm/KernelReflectionSzollosiDeltoid.lean", "mode": "100644", "source": "KernelReflectionSzollosiDeltoid.lean"}
+{"action": "added", "blob": "88f202a345b758619cc52960902b7b570db52fea", "destination": "lean4/tfqm/KernelReflectionTaoConfluence.contract.score.yaml", "mode": "100644", "source": "KernelReflectionTaoConfluence.contract.score.yaml"}
+{"action": "added", "blob": "7fed57518b6d30585f0adcb17ad50501e8c0c1ae", "destination": "lean4/tfqm/KernelReflectionTaoConfluence.lean", "mode": "100644", "source": "KernelReflectionTaoConfluence.lean"}
+{"action": "added", "blob": "1c121aee67dc3e5a0524d81ec34b8c42fdb3423e", "destination": "lean4/tfqm/KernelReflectionTaoHaagerup.contract.score.yaml", "mode": "100644", "source": "KernelReflectionTaoHaagerup.contract.score.yaml"}
+{"action": "added", "blob": "01e850e0e6a6216bd376c19e99c883a6b3823ef8", "destination": "lean4/tfqm/KernelReflectionTaoHaagerup.lean", "mode": "100644", "source": "KernelReflectionTaoHaagerup.lean"}
+{"action": "reused", "blob": "b28696f5a6920c70779544abff87addb836be8f3", "destination": "lean4/KitaevChainImport.contract.score.yaml", "mode": "100644", "source": "KitaevChainImport.contract.score.yaml"}
