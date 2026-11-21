@@ -8,7 +8,7 @@
   <text x="59" y="40" fill="#a7cbbc" font-size="16" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" letter-spacing="1.7" font-weight="bold">OMEGA CODEX   /   RECONSTRUCTION ATLAS</text>
   <text x="54" y="112" fill="#fff9e8" font-size="72" font-family="Baskervville, Noto Serif, serif">Genesis to Cosmos</text>
   <text x="60" y="143" fill="#d9e6d9" font-size="21" font-family="DM Sans, Liberation Sans, sans-serif">From the U0 orbit toward a self-hosted checker</text>
-  <text x="1030" y="91" fill="#fff9e8" font-size="49" font-family="Baskervville, Noto Serif, serif">2,123</text>
+  <text x="1030" y="91" fill="#fff9e8" font-size="49" font-family="Baskervville, Noto Serif, serif">2,118</text>
   <text x="1032" y="125" fill="#b9d6ca" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">Native open</text>
   <text x="1283" y="91" fill="#fff9e8" font-size="49" font-family="Baskervville, Noto Serif, serif">4,082</text>
   <text x="1285" y="125" fill="#b9d6ca" font-size="19" font-family="DM Sans, Liberation Sans, sans-serif">Native nodes</text>
@@ -13589,19 +13589,19 @@
   </a>
   <a href="reconstruction_map.html#OWE-7100" xlink:href="reconstruction_map.html#OWE-7100">
     <title>OWE-7100 · Open AONF obligation on the two-rule at an active obstruction</title>
-    <rect x="1134.61" y="1094.02" width="2.36" height="2.36" fill="#a54427" />
+    <rect x="1134.61" y="1094.02" width="2.36" height="2.36" fill="#26745d" />
   </a>
   <a href="reconstruction_map.html#OWE-7101" xlink:href="reconstruction_map.html#OWE-7101">
     <title>OWE-7101 · Open AONF obligation on a proposal that is not execution</title>
-    <rect x="1134.61" y="1097.03" width="2.36" height="2.36" fill="#a54427" />
+    <rect x="1134.61" y="1097.03" width="2.36" height="2.36" fill="#26745d" />
   </a>
   <a href="reconstruction_map.html#OWE-7102" xlink:href="reconstruction_map.html#OWE-7102">
     <title>OWE-7102 · Open AONF obligation on extension resolution</title>
-    <rect x="1134.61" y="1100.04" width="2.36" height="2.36" fill="#a54427" />
+    <rect x="1134.61" y="1100.04" width="2.36" height="2.36" fill="#26745d" />
   </a>
   <a href="reconstruction_map.html#OWE-7103" xlink:href="reconstruction_map.html#OWE-7103">
     <title>OWE-7103 · Open AONF obligation on an inert refusal</title>
-    <rect x="1134.61" y="1103.05" width="2.36" height="2.36" fill="#a54427" />
+    <rect x="1134.61" y="1103.05" width="2.36" height="2.36" fill="#26745d" />
   </a>
   <a href="reconstruction_map.html#OWE-7104" xlink:href="reconstruction_map.html#OWE-7104">
     <title>OWE-7104 · Open AONF obligation on a supplied station order</title>
@@ -13689,7 +13689,7 @@
   </a>
   <a href="reconstruction_map.html#OWE-7302" xlink:href="reconstruction_map.html#OWE-7302">
     <title>OWE-7302 · Open MSSN boundary-quotient obligation on nilpotence</title>
-    <rect x="1140.62" y="1109.06" width="2.36" height="2.36" fill="#a54427" />
+    <rect x="1140.62" y="1109.06" width="2.36" height="2.36" fill="#26745d" />
   </a>
   <a href="reconstruction_map.html#OWE-7303" xlink:href="reconstruction_map.html#OWE-7303">
     <title>OWE-7303 · Open MSSN boundary-quotient obligation on exactness solvability</title>
@@ -13827,7 +13827,7 @@
     <title>OWE-7999 · Simplex normal forms retirement intake</title>
     <rect x="1152.65" y="1091.02" width="2.36" height="2.36" fill="#a54427" />
   </a>
-  <text x="409.7315175097276" y="1141" fill="#a54427" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">2,046 open</text>
+  <text x="409.7315175097276" y="1141" fill="#a54427" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">2,041 open</text>
   <text x="1189.6614785992217" y="1071" fill="#173a37" font-size="16" font-family="DM Sans, Liberation Sans, sans-serif" font-weight="bold">Unplaced · 682</text>
   <a href="reconstruction_map.html#DER-338" xlink:href="reconstruction_map.html#DER-338">
     <title>DER-338 · Equal Repair Cost and Observation Sufficiency on the Hidden Chord-Square</title>
@@ -20665,7 +20665,7 @@
   </a>
   <text x="1431.1984435797665" y="1141" fill="#a54427" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">196 open</text>
   <path d="M59 1149 H1741" fill="none" stroke="#b7c6b9" stroke-width="1" />
-  <text x="59" y="1178" fill="#465e56" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">DAG 94d2cef98ec4   /   claims 3a3156419a79   /   TFQM be848a5c3858</text>
+  <text x="59" y="1178" fill="#465e56" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace">DAG 08e1aff08e94   /   claims 3a3156419a79   /   TFQM be848a5c3858</text>
   <a href="reconstruction_map.html#new-results" xlink:href="reconstruction_map.html#new-results">
     <title>Browse the new native results</title>
     <text x="890" y="1178" fill="#26745d" font-size="16" font-family="DM Sans, Liberation Sans, sans-serif" text-anchor="middle">Browse new native results →</text>
