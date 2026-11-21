@@ -2149,3 +2149,8 @@
 {"action": "added", "blob": "c290f8e128b2404a4497bdf5e6316eab695d150c", "destination": "lean4/tfqm/SixOperations.contract.score.yaml", "mode": "100644", "source": "SixOperations.contract.score.yaml"}
 {"action": "added", "blob": "2dcc6873c1309f68f8503aeeb996b79444b48217", "destination": "lean4/tfqm/SixOperations.lean", "mode": "100644", "source": "SixOperations.lean"}
 {"action": "added", "blob": "c6282080a337797956f8f1380e5a5c1d2c4e2313", "destination": "lean4/tfqm/SixOperations.lean.doc.yaml", "mode": "100644", "source": "SixOperations.lean.doc.yaml"}
+{"action": "added", "blob": "d31fc18470cebe69c938392d61607022fd8bdcb2", "destination": "lean4/tfqm/SnCarrierPfp.contract.score.yaml", "mode": "100644", "source": "SnCarrierPfp.contract.score.yaml"}
+{"action": "added", "blob": "a597091459eb128727533dd75f840e8a7c8f69f6", "destination": "lean4/tfqm/SnCarrierPfp.lean", "mode": "100644", "source": "SnCarrierPfp.lean"}
+{"action": "added", "blob": "7facdca558eb307dcd171048f223769d12550117", "destination": "lean4/tfqm/SnCarrierPfp.lean.doc.yaml", "mode": "100644", "source": "SnCarrierPfp.lean.doc.yaml"}
+{"action": "added", "blob": "3c3f5c000dcc9956d824f38d713d284986f721ad", "destination": "lean4/tfqm/SnOffImageRefusal.contract.score.yaml", "mode": "100644", "source": "SnOffImageRefusal.contract.score.yaml"}
+{"action": "added", "blob": "e9e6938cb5b6cca3e6e7ef85aa314cce5337493a", "destination": "lean4/tfqm/SnOffImageRefusal.lean", "mode": "100644", "source": "SnOffImageRefusal.lean"}
