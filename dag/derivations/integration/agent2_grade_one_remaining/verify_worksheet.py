@@ -41,7 +41,14 @@ def main():
     owners = {}
     for edge in dag["edges"]:
         if edge["kind"] == "extends_to" and nodes[edge["from"]]["bucket"] == "DERIVED":
-            owners.setdefault(edge["to"], []).append(nodes[edge["from"]])
+            proof = nodes[edge["from"]]
+            # Several obligations can share a proof owner. The discharge edge
+            # identifies the declarations assigned to this particular target.
+            assignment = re.match(r"Resolved by (?:the existing )?" + re.escape(proof["id"]) +
+                                  r" \(([^()]+)\)\.", edge.get("note", ""))
+            if assignment:
+                declarations = set(re.split(r",\s*(?:and )?| and ", assignment[1]))
+                owners.setdefault(edge["to"], []).append((proof, declarations))
     inventory = {entry["module"]: entry for entry in dag["lean_inventory"]}
     used_modules = set()
     used_declarations = set()
@@ -50,7 +57,8 @@ def main():
         require(nodes[target]["status_detail"] == "DISCHARGED_PROOF_OBLIGATION", f"Open target {target}")
         names = set(re.findall(r"`([A-Za-z][\w']*)`", row))
         require(names, f"Missing declarations for {target}")
-        matches = [n for n in owners.get(target, []) if names <= set(n["artifacts"].get("lean_theorems", []))]
+        matches = [proof for proof, declarations in owners.get(target, [])
+                   if declarations == names and names <= set(proof["artifacts"]["lean_theorems"])]
         require(len(matches) == 1, f"Expected one matching proof owner for {target}, got {len(matches)}")
         artifacts = matches[0]["artifacts"]
         module = artifacts["lean_module"]

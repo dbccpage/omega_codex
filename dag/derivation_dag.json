@@ -220772,7 +220772,7 @@
       "from": "DER-16784",
       "to": "OWE-3820",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16784 (section_round_trip). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220796,13 +220796,13 @@
       "from": "DER-16785",
       "to": "OWE-3981",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16785 (single_link_descent). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "DER-16785",
       "to": "OWE-3982",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16785 (crossed_link_descent). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220820,13 +220820,13 @@
       "from": "DER-16786",
       "to": "OWE-3983",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16786 (three_point_section). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "DER-16786",
       "to": "OWE-3986",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16786 (three_point_section, failed_involution_needs_three). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220844,7 +220844,7 @@
       "from": "DER-16787",
       "to": "OWE-3988",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16787 (incompatible_possibilities). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220862,13 +220862,13 @@
       "from": "DER-16788",
       "to": "OWE-3963",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16788 (full_reset_merges). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "DER-16788",
       "to": "OWE-3965",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16788 (swap_and_reset). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220886,7 +220886,7 @@
       "from": "DER-16789",
       "to": "OWE-3964",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16789 (deletion_countermodels). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220904,7 +220904,7 @@
       "from": "DER-16790",
       "to": "OWE-4055",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16790 (binary_and_ternary_faults). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220922,7 +220922,7 @@
       "from": "DER-16791",
       "to": "OWE-4084",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16791 (no_downstream_refinement). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -224834,7 +224834,7 @@
       "from": "DER-31662",
       "to": "OWE-4015",
       "kind": "extends_to",
-      "note": "Resolved by DER-31662 (incompatible_diagonals)."
+      "note": "Resolved by DER-31662 (incompatible_diagonals, no_affine_section)."
     },
     {
       "from": "DER-31662",
