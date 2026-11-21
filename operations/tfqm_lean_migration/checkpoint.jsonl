@@ -699,3 +699,8 @@
 {"action": "added", "blob": "ef06fbb5d8c7b9b4da13fde5a0f7a6cc0bd635cf", "destination": "lean4/tfqm/GleasonCyclotomicObstruction.lean", "mode": "100644", "source": "GleasonCyclotomicObstruction.lean"}
 {"action": "reused", "blob": "42c104547da44ed845e7a017550e3d0a7a18c849", "destination": "lean4/GleasonGaussianBridge.contract.score.yaml", "mode": "100644", "source": "GleasonGaussianBridge.contract.score.yaml"}
 {"action": "reused", "blob": "1959113744949d7d3d8b194cf1955a6b0b9b1617", "destination": "lean4/GleasonGaussianBridge.lean", "mode": "100644", "source": "GleasonGaussianBridge.lean"}
+{"action": "reused", "blob": "e48babe296e995e492b246892c885555a865aad9", "destination": "lean4/GleasonImport.contract.score.yaml", "mode": "100644", "source": "GleasonImport.contract.score.yaml"}
+{"action": "reused", "blob": "cef1ae77ae1e9f501685871dbb74ed99359dd7b2", "destination": "lean4/GleasonImport.lean", "mode": "100644", "source": "GleasonImport.lean"}
+{"action": "added", "blob": "6dc561a96f52d64cd512923e11fcc3b212253ccd", "destination": "lean4/tfqm/GleasonRationalPlane.contract.score.yaml", "mode": "100644", "source": "GleasonRationalPlane.contract.score.yaml"}
+{"action": "added", "blob": "769ea11fae06179a61fc1d5925697e268d1b9362", "destination": "lean4/tfqm/GleasonRationalPlane.lean", "mode": "100644", "source": "GleasonRationalPlane.lean"}
+{"action": "reused", "blob": "41b289415cb2d7a109eada462be1bec524d1739c", "destination": "lean4/GleasonRealSphere.contract.score.yaml", "mode": "100644", "source": "GleasonRealSphere.contract.score.yaml"}
