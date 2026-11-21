@@ -11,16 +11,18 @@ from pathlib import Path
 PFP_REVISION = "8050c66900899771766f33e8f5fdd200b7dd9120"
 
 
-def check_source(root):
-    paths = ("ops/operations/domain/level_engine_context.py",
-             "ops/operations/use_cases/level_engine", "ops/governance/contracts/level_engine/v2",
-             "pfp/infrastructure/tower_research/level_engine",
-             "pfp/infrastructure/tower_evidence/level_engine/v1")
+def check_source(root, payload):
+    paths = {"ops/governance/contracts/level_engine/v2/PINS.json"}
+    for name in ("instance.json", "mutation.json", "expect.json"):
+        paths.add((payload / name).relative_to(root).as_posix())
+    for name, module in sys.modules.copy().items():
+        if name.split(".")[0] in {"pfp", "operations"} and getattr(module, "__file__", None):
+            paths.add(Path(module.__file__).resolve().relative_to(root).as_posix())
     git = ["git", "-C", str(root)]
-    subprocess.run([*git, "diff", "--quiet", PFP_REVISION, "--", *paths], check=True)
-    extra = subprocess.check_output([*git, "ls-files", "--others", "--exclude-standard", "--", *paths])
-    if extra.strip():
-        raise ValueError("Untracked files in the PFP replay inputs: " + extra.decode())
+    pinned = subprocess.check_output([*git, "ls-tree", "-r", "--name-only", PFP_REVISION,
+                                      "--", *sorted(paths)], text=True).splitlines()
+    check(set(pinned), paths, "source paths in pinned PFP tree")
+    subprocess.run([*git, "diff", "--quiet", PFP_REVISION, "--", *sorted(paths)], check=True)
 
 
 def check(actual, expected, label):
@@ -34,7 +36,6 @@ def main():
     parser.add_argument("vendor", type=Path)
     args = parser.parse_args()
     root = args.pfp.resolve()
-    check_source(root)
     sys.path[1:1] = [str(root), str(root / "ops")]
     from operations.domain.level_engine_context import configure_context, configure_vendor_import_scope
     from pfp.infrastructure.tower_research.level_engine.context import installed_context
@@ -77,6 +78,8 @@ def main():
         check(new.code, failure, name + " corrected")
         phase = "PASS" if failure == "ACCEPT" else "NOT_EVALUATED"
         check(dict(new.decoded)["answers_exact"], phase, name + " evaluation phase")
+        if new.satisfied:
+            check(corrected.describe(fixture.structure), {"answers": [[1]]}, name + " report")
         print(f"{name}: {old} -> {new.code}, answers_exact={phase}")
 
     rows = pos.structure.tuples
@@ -91,6 +94,32 @@ def main():
             "FAILS:constant_column_typed")
     control("untyped_variable_only", [r for r in split if r != ("typed", (5, 0))],
             "FAILS:variable_column_typed")
+
+    # Insert a second type immediately after type 0 in the finite carrier.
+    # Both types contain a,b,c, so membership cannot account for either refusal.
+    check(pos.structure.sorts[0], ("type", 1), "initial type carrier")
+    sorts = (("type", 2), *pos.structure.sorts[1:])
+
+    def two_types(name, bindings, typings, expected_code):
+        tuples = [(rel, tuple(i + 1 if i else 0 for i in ids))
+                  for rel, ids in bindings if rel != "typed"]
+        tuples.extend(("member", (v, 1)) for v in (2, 3, 4))
+        tuples.extend(("typed", pair) for pair in typings)
+        fixture = replace(pos, structure=replace(pos.structure, sorts=sorts, tuples=tuple(tuples)))
+        check(source.found(fixture.structure), {(2,)}, name + " recomputed join")
+        for model in (source, corrected):
+            check(verdict(model, fixture), expected_code, name)
+        print(f"{name}: {expected_code}")
+
+    separate = [(6, 0), (7, 1)]
+    independent = [("binds_const", (10, 5, 2)) if r == ("binds_var", (10, 5, 12)) else r
+                   for r in split]
+    independent.append(("binds_var", (9, 6, 12)))
+    two_types("distinct_variable_types", independent, separate, "ACCEPT")
+    two_types("shared_variable_type_conflict", rows, separate, "FAILS:one_type")
+    two_types("nonfunctional_column_types", rows, [(c, t) for c in (6, 7) for t in (0, 1)],
+              "FAILS:one_typed")
+    check_source(root, payload)
 
 
 if __name__ == "__main__":

@@ -10,6 +10,9 @@ ANSWER_TYPE = original.ANSWER_TYPE
 BOUND = original.BOUND
 MEASURE = original.MEASURE
 LEAN_COMPONENTS = original.LEAN_COMPONENTS
+CLAUSES = original.CLAUSES
+EXACT = original.EXACT
+describe = original.describe
 
 
 def compile_obligation(e, fx):
