@@ -1,3 +1,7 @@
+//! Exact finite signed transport certificates on COMPLETE supplied coefficients.
+//! AuthorityEffect: None. The only gauge class is diagonal +/-1. A Hamiltonian
+//! interpretation, path partition or sampler is not inferred from this graph.
+
 use num_rational::BigRational;
 use num_traits::Zero;
 use serde::{Deserialize, Serialize};

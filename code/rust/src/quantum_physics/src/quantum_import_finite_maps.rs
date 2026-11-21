@@ -1798,35 +1798,51 @@ use linear_algebra::backend::basic_matrix::BasicMatrix;
 use engine_holonomy::gauge_fixing::{
     holonomy_verdict, tree_gauge_indexed, EdgeConnection, HolonomyVerdict, PureGaugeVerdict,
 };
-use engine_holonomy::{CellComplex, ExactMatrix, OrientedStep};
+use engine_holonomy::{CellComplex, ExactMatrix, HolonomyError, OrientedStep};
 use engine_homology::finite_poset::FinitePoset;
 use engine_homology::restriction_dga::{Cochain, OperatorCarrier, RestrictionError};
 use engine_kernel::resource_limits::OperationLimits;
 
-/// Construct a 2x2 upper-triangular Borel matrix `[[d1, b], [0, d2]]` in `GL(2, Q)`.
-fn borel2(d1: Q, b: Q, d2: Q) -> ExactMatrix<Q> {
-    ExactMatrix::try_new(2, 2, vec![d1, b, Q::zero(), d2])
+fn to_br(r: Q) -> BigRational {
+    BigRational::new(BigInt::from(*r.numer()), BigInt::from(*r.denom()))
+}
+
+fn borel2_br(d1: BigRational, b: BigRational, d2: BigRational) -> ExactMatrix<BigRational> {
+    ExactMatrix::try_new(2, 2, vec![d1, b, BigRational::zero(), d2])
         .checked_invariant_b90405c2("2x2 Borel matrix")
 }
 
+/// Construct a 2x2 upper-triangular Borel matrix `[[d1, b], [0, d2]]` in `GL(2, Q)`.
+fn borel2(d1: Q, b: Q, d2: Q) -> ExactMatrix<BigRational> {
+    borel2_br(to_br(d1), to_br(b), to_br(d2))
+}
+
 /// Extract the diagonal quotient projection `pi_{B/N}(M) = diag(M_{00}, M_{11})` in `T = B/N`.
-fn borel2_torus_part(m: &ExactMatrix<Q>) -> ExactMatrix<Q> {
-    borel2(*m.get(0, 0), Q::zero(), *m.get(1, 1))
+fn borel2_torus_part(m: &ExactMatrix<BigRational>) -> Result<ExactMatrix<BigRational>, HolonomyError> {
+    Ok(borel2_br(
+        m.get(0, 0)?.clone(),
+        BigRational::zero(),
+        m.get(1, 1)?.clone(),
+    ))
 }
 
 /// Extract the right unipotent factor `n(M) = diag(d1, d2)^{-1} M = [[1, b/d1], [0, 1]]` in `N`.
-fn borel2_unipotent_part(m: &ExactMatrix<Q>) -> ExactMatrix<Q> {
-    let d1 = *m.get(0, 0);
-    let b = *m.get(0, 1);
-    borel2(Q::one(), b / d1, Q::one())
+fn borel2_unipotent_part(
+    m: &ExactMatrix<BigRational>,
+) -> Result<ExactMatrix<BigRational>, HolonomyError> {
+    let d1 = m.get(0, 0)?;
+    let b = m.get(0, 1)?;
+    Ok(borel2_br(BigRational::one(), b / d1, BigRational::one()))
 }
 
-fn is_unit_upper_triangular(m: &ExactMatrix<Q>) -> bool {
-    *m.get(0, 0) == Q::one() && *m.get(1, 0) == Q::zero() && *m.get(1, 1) == Q::one()
+fn is_unit_upper_triangular(m: &ExactMatrix<BigRational>) -> bool {
+    m.get(0, 0).is_ok_and(|v| *v == BigRational::one())
+        && m.get(1, 0).is_ok_and(|v| v.is_zero())
+        && m.get(1, 1).is_ok_and(|v| *v == BigRational::one())
 }
 
-fn is_diagonal_2x2(m: &ExactMatrix<Q>) -> bool {
-    *m.get(0, 1) == Q::zero() && *m.get(1, 0) == Q::zero()
+fn is_diagonal_2x2(m: &ExactMatrix<BigRational>) -> bool {
+    m.get(0, 1).is_ok_and(|v| v.is_zero()) && m.get(1, 0).is_ok_and(|v| v.is_zero())
 }
 
 /// Punctured diamond cell complex on 4 vertices `v0..v3`, 5 edges:
@@ -1855,11 +1871,11 @@ fn punctured_diamond_complex() -> CellComplex {
 /// `tree_edges` (3 edge indices on the 4-vertex punctured diamond) rooted at `0`.
 fn custom_tree_dressing_gl2(
     _diamond: &CarrierGraph,
-    conn: &EdgeConnection<Q>,
+    conn: &EdgeConnection<BigRational>,
     tree_edges: &[usize],
-) -> Vec<ExactMatrix<Q>> {
+) -> Vec<ExactMatrix<BigRational>> {
     const PUNCTURED_DIAMOND_EDGES: [(usize, usize); 5] = [(0, 1), (1, 2), (0, 2), (2, 3), (1, 3)];
-    let id2 = ExactMatrix::<Q>::try_identity(2).checked_invariant_b90405c2("id2");
+    let id2 = ExactMatrix::<BigRational>::try_identity(2).checked_invariant_b90405c2("id2");
     let mut adj: Vec<Vec<(usize, usize, i8)>> = vec![Vec::new(); 4];
     for &e_idx in tree_edges {
         let (u, v) = PUNCTURED_DIAMOND_EDGES[e_idx];
@@ -1899,19 +1915,9 @@ fn bm2_from_i64(a00: i64, a01: i64, a10: i64, a11: i64) -> BasicMatrix<BigRation
         .checked_invariant_b90405c2("2x2 matrix")
 }
 
-fn bm2_from_q(m: &ExactMatrix<Q>) -> BasicMatrix<BigRational> {
-    let to_br = |r: &Q| BigRational::new(BigInt::from(*r.numer()), BigInt::from(*r.denom()));
-    BasicMatrix::from_row_major(
-        2,
-        2,
-        vec![
-            to_br(m.get(0, 0)),
-            to_br(m.get(0, 1)),
-            to_br(m.get(1, 0)),
-            to_br(m.get(1, 1)),
-        ],
-    )
-    .checked_invariant_b90405c2("2x2 BasicMatrix")
+fn bm2_from_q(m: &ExactMatrix<BigRational>) -> BasicMatrix<BigRational> {
+    BasicMatrix::from_row_major(m.rows(), m.cols(), m.as_slice().to_vec())
+        .checked_invariant_b90405c2("2x2 BasicMatrix")
 }
 
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -1955,10 +1961,10 @@ pub struct Qm213NonAbelianDfmReport {
 
 fn check_qm213_borel_two_stage(
     complex: &CellComplex,
-    borel_conn: &EdgeConnection<Q>,
-    tg_borel: &engine_holonomy::gauge_fixing::TreeGauge<Q>,
-    u_n_vec: &[ExactMatrix<Q>],
-    u_t_vec: &[ExactMatrix<Q>],
+    borel_conn: &EdgeConnection<BigRational>,
+    tg_borel: &engine_holonomy::gauge_fixing::TreeGauge<BigRational>,
+    u_n_vec: &[ExactMatrix<BigRational>],
+    u_t_vec: &[ExactMatrix<BigRational>],
 ) -> (bool, bool, bool, bool, bool, bool, bool) {
     let stage1_all_unipotent = u_n_vec.iter().all(is_unit_upper_triangular);
     let stage2_all_diagonal = u_t_vec.iter().all(is_diagonal_2x2);
@@ -1979,11 +1985,14 @@ fn check_qm213_borel_two_stage(
             conn_stage1
                 .value(e)
                 .checked_invariant_b90405c2("checked invariant"),
-        ) == borel2_torus_part(
-            borel_conn
-                .value(e)
-                .checked_invariant_b90405c2("checked invariant"),
         )
+        .checked_invariant_b90405c2("torus part")
+            == borel2_torus_part(
+                borel_conn
+                    .value(e)
+                    .checked_invariant_b90405c2("checked invariant"),
+            )
+            .checked_invariant_b90405c2("torus part")
     });
 
     // Residual symmetry of the first kind: arbitrary diagonal torus gauge transformation t: V -> T = B/N
@@ -2029,8 +2038,8 @@ fn check_qm213_borel_two_stage(
 fn check_second_kind_intertwiner_and_invariants(
     complex: &CellComplex,
     diamond: &CarrierGraph,
-    u_sub: &EdgeConnection<Q>,
-    id2: &ExactMatrix<Q>,
+    u_sub: &EdgeConnection<BigRational>,
+    id2: &ExactMatrix<BigRational>,
 ) -> (bool, bool) {
     let tree_1 = [0usize, 2, 3]; // edges (0,1), (0,2), (2,3)
     let tree_2 = [0usize, 1, 4]; // edges (0,1), (1,2), (1,3)
@@ -2043,7 +2052,7 @@ fn check_second_kind_intertwiner_and_invariants(
         .gauge_transform(complex, &u_t2)
         .checked_invariant_b90405c2("dressed_t2");
     // Transition vertex map C(v) = u_{T_2}(v) u_{T_1}(v)^{-1}
-    let transition_c: Vec<ExactMatrix<Q>> = u_t2
+    let transition_c: Vec<ExactMatrix<BigRational>> = u_t2
         .iter()
         .zip(&u_t1)
         .map(|(g2, g1)| {
@@ -2107,7 +2116,7 @@ fn check_second_kind_intertwiner_and_invariants(
 pub fn evaluate_qm213_nonabelian_dfm_control() -> Qm213NonAbelianDfmReport {
     let complex = punctured_diamond_complex();
     let diamond = CarrierGraph::diamond();
-    let id2 = ExactMatrix::<Q>::try_identity(2).checked_invariant_b90405c2("id2");
+    let id2 = ExactMatrix::<BigRational>::try_identity(2).checked_invariant_b90405c2("id2");
 
     // ------------------------------------------------------------------------
     // Part (a): Substantial vs. Artificial via LocalGreen / GlobalRed
@@ -2219,9 +2228,9 @@ pub fn evaluate_qm213_nonabelian_dfm_control() -> Qm213NonAbelianDfmReport {
         let t_v = tg_borel
             .transport_from_root(v)
             .checked_invariant_b90405c2("t_v");
-        let d_v = borel2_torus_part(t_v);
+        let d_v = borel2_torus_part(t_v).checked_invariant_b90405c2("d_v");
         let d_v_inv = d_v.inverse().checked_invariant_b90405c2("d_v_inv");
-        let n_v = borel2_unipotent_part(t_v);
+        let n_v = borel2_unipotent_part(t_v).checked_invariant_b90405c2("n_v");
         let n_v_inv = n_v.inverse().checked_invariant_b90405c2("n_v_inv");
         let u_n_v = d_v
             .matmul(&n_v_inv)
@@ -2317,7 +2326,7 @@ pub fn evaluate_qm213_nonabelian_dfm_control() -> Qm213NonAbelianDfmReport {
         .checked_invariant_b90405c2("D_A K");
 
     // Stage 1 unipotent vertex dressing u_N: V(P_5) -> N <| B_2(Q)
-    let u_n_p5_q: Vec<ExactMatrix<Q>> = [q(2, 1), q(-3, 2), q(5, 3), q(-7, 4), q(11, 5)]
+    let u_n_p5_q: Vec<ExactMatrix<BigRational>> = [q(2, 1), q(-3, 2), q(5, 3), q(-7, 4), q(11, 5)]
         .into_iter()
         .map(|off| borel2(Q::one(), off, Q::one()))
         .collect();
@@ -2354,7 +2363,7 @@ pub fn evaluate_qm213_nonabelian_dfm_control() -> Qm213NonAbelianDfmReport {
     });
 
     // Stage 2 / Quotient torus transformation t: V(P_5) -> T = B/N
-    let t_p5_q: Vec<ExactMatrix<Q>> = [
+    let t_p5_q: Vec<ExactMatrix<BigRational>> = [
         (q(2, 1), q(3, 1)),
         (q(1, 2), q(5, 3)),
         (q(3, 4), q(2, 5)),
@@ -2384,7 +2393,7 @@ pub fn evaluate_qm213_nonabelian_dfm_control() -> Qm213NonAbelianDfmReport {
         .checked_invariant_b90405c2("D_{(A^{u_N})^t} K");
 
     // Composite one-shot dressing u_total = t * u_N in B_2(Q)
-    let u_tot_p5_q: Vec<ExactMatrix<Q>> = t_p5_q
+    let u_tot_p5_q: Vec<ExactMatrix<BigRational>> = t_p5_q
         .iter()
         .zip(&u_n_p5_q)
         .map(|(t_m, n_m)| {

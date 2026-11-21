@@ -1,3 +1,8 @@
+//! Discrete connection Laplacian Delta_U = D - A_U and spectral verification.
+//!
+//! AuthorityEffect: None.
+//! Governing Rule: RULE[user_global] (Hermiticity, PSD quadratic form, Zero-Float Law).
+
 use crate::connection::DiscreteConnection;
 use crate::error::HolonomyError;
 use crate::graph::CellComplex;

@@ -2,7 +2,7 @@
 //! AuthorityEffect: None.
 use num_rational::BigRational;
 use engine_kernel::resource_limits::OperationLimits;
-use tfqm_holonomy::{
+use engine_holonomy::{
     compute_loop_holonomy, curvature_commutator, plaquette_curvature, DiscreteConnection,
     ExactMatrix, HolonomyError,
 };

@@ -1,3 +1,7 @@
+//! Discrete oriented cell complex representation for cell complexes and graphs.
+//!
+//! AuthorityEffect: None.
+//! Governing Rule: RULE[user_global] (canonical ordered adjacency, deterministic SHA-256).
 
 use crate::error::HolonomyError;
 use engine_kernel::resource_limits::{check_and_reserve, OperationLimits};

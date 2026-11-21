@@ -1,3 +1,7 @@
+//! Orbits of checked partial functions on finite carriers. Periodic indices are
+//! reduced modulo the cycle before lookup, even for usize::MAX.
+//! AuthorityEffect: None.
+
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
 pub enum TransportOrbitError {
     #[error("partial-function carrier exceeds the finite budget")]

@@ -1,11 +1,12 @@
 [package]
-name = "tfqm_holonomy"
+name = "engine_holonomy"
 version = "0.1.0"
 edition = "2021"
+description = "Exact discrete holonomy loops, connection Laplacians, and curvature commutators for the engine"
 license = "Apache-2.0"
 
 [lib]
-name = "tfqm_holonomy"
+name = "engine_holonomy"
 path = "lib.rs"
 
 [features]

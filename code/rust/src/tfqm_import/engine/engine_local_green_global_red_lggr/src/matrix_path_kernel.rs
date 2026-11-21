@@ -94,20 +94,18 @@ impl RationalMatrix2x2 {
         )?)
     }
 
-    fn from_native(matrix: &ExactMatrix<BigRational>) -> Self {
-        Self {
-            m00: matrix.get(0, 0).clone(),
-            m01: matrix.get(0, 1).clone(),
-            m10: matrix.get(1, 0).clone(),
-            m11: matrix.get(1, 1).clone(),
-        }
+    fn from_native(matrix: &ExactMatrix<BigRational>) -> Result<Self, MatrixPathError> {
+        Ok(Self {
+            m00: matrix.get(0, 0)?.clone(),
+            m01: matrix.get(0, 1)?.clone(),
+            m10: matrix.get(1, 0)?.clone(),
+            m11: matrix.get(1, 1)?.clone(),
+        })
     }
 
     /// Product arithmetic is owned by the exact holonomy matrix backend.
     pub fn multiply(&self, other: &Self) -> Result<Self, MatrixPathError> {
-        Ok(Self::from_native(
-            &self.to_native()?.matmul(&other.to_native()?)?,
-        ))
+        Self::from_native(&self.to_native()?.matmul(&other.to_native()?)?)
     }
 
     pub fn determinant(&self) -> Result<BigRational, MatrixPathError> {
@@ -118,8 +116,12 @@ impl RationalMatrix2x2 {
     pub fn l1_norm(&self) -> Result<BigRational, MatrixPathError> {
         let native = self.to_native()?;
         let rows = (0..2)
-            .map(|i| (0..2).map(|j| native.get(i, j).clone()).collect())
-            .collect::<Vec<_>>();
+            .map(|i| {
+                (0..2)
+                    .map(|j| native.get(i, j).cloned())
+                    .collect::<Result<Vec<_>, _>>()
+            })
+            .collect::<Result<Vec<_>, _>>()?;
         engine_functional::residual_splitting::weighted_l1_operator_norm(
             &rows,
             &[BigRational::one(), BigRational::one()],
@@ -133,10 +135,10 @@ impl RationalMatrix2x2 {
     pub fn deviation_from_identity(&self) -> Result<BigRational, MatrixPathError> {
         let native = self.to_native()?;
         let diff = Self {
-            m00: native.get(0, 0) - BigRational::one(),
-            m01: native.get(0, 1).clone(),
-            m10: native.get(1, 0).clone(),
-            m11: native.get(1, 1) - BigRational::one(),
+            m00: native.get(0, 0)? - BigRational::one(),
+            m01: native.get(0, 1)?.clone(),
+            m10: native.get(1, 0)?.clone(),
+            m11: native.get(1, 1)? - BigRational::one(),
         };
         diff.l1_norm()
     }
@@ -280,7 +282,7 @@ impl EvaluatedPathKernelGraph {
             .map(|patch| {
                 patch
                     .to_native()
-                    .map(|native| RationalMatrix2x2::from_native(&native))
+                    .and_then(|native| RationalMatrix2x2::from_native(&native))
             })
             .collect::<Result<_, _>>()?;
         if overlaps
