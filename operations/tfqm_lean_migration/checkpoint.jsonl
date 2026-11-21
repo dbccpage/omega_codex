@@ -539,3 +539,8 @@
 {"action": "added", "blob": "a3830fca2a15d6a18e8f3d141d28e8a3bbdba3b3", "destination": "lean4/tfqm/FqhLaughlinBraiding.contract.score.yaml", "mode": "100644", "source": "FqhLaughlinBraiding.contract.score.yaml"}
 {"action": "added", "blob": "9275fe76e0e780c4e254f07dcf4e07f426eb8336", "destination": "lean4/tfqm/FqhLaughlinBraiding.lean", "mode": "100644", "source": "FqhLaughlinBraiding.lean"}
 {"action": "added", "blob": "b0a635a48a6bb7569d8d47ce4b8edde279b24bf8", "destination": "lean4/tfqm/FrameAdditivity.contract.score.yaml", "mode": "100644", "source": "FrameAdditivity.contract.score.yaml"}
+{"action": "added", "blob": "49d0cc25e888a2eb6c0a236b3fb54037e402e307", "destination": "lean4/tfqm/FrameAdditivity.lean", "mode": "100644", "source": "FrameAdditivity.lean"}
+{"action": "added", "blob": "256efd6650866f04e8c8e8674f1e5a3163476b20", "destination": "lean4/tfqm/FramePotentialObstruction.contract.score.yaml", "mode": "100644", "source": "FramePotentialObstruction.contract.score.yaml"}
+{"action": "added", "blob": "e848b6570fe043a9e5455cf3e8ff07f276b57668", "destination": "lean4/tfqm/FramePotentialObstruction.lean", "mode": "100644", "source": "FramePotentialObstruction.lean"}
+{"action": "reused", "blob": "ccb43ef99ecee476b9b8572ea3e6d4fa4e9e5d36", "destination": "lean4/FreeLinearization.contract.score.yaml", "mode": "100644", "source": "FreeLinearization.contract.score.yaml"}
+{"action": "reused", "blob": "b4713bfd389e1a65eb57bc69625c2dbf8c8f528e", "destination": "lean4/FreeLinearization.lean", "mode": "100644", "source": "FreeLinearization.lean"}
