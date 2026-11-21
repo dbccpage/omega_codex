@@ -754,3 +754,8 @@
 {"action": "added", "blob": "31b2bdfa14be3e6f33cc33509e106d4650a81758", "destination": "lean4/tfqm/HilbertLiftL2Model.lean.doc.yaml", "mode": "100644", "source": "HilbertLiftL2Model.lean.doc.yaml"}
 {"action": "added", "blob": "7c23abea35ae4bdb77c3598388916de25347bce5", "destination": "lean4/tfqm/HilbertLiftOperators.contract.score.yaml", "mode": "100644", "source": "HilbertLiftOperators.contract.score.yaml"}
 {"action": "added", "blob": "e90e70f08fa240a21bac6e8b72b838b9262c0dfd", "destination": "lean4/tfqm/HilbertLiftOperators.lean", "mode": "100644", "source": "HilbertLiftOperators.lean"}
+{"action": "added", "blob": "129d680c36c22aa19375a39aad1e94c94329c377", "destination": "lean4/tfqm/HilbertLiftOperators.lean.doc.yaml", "mode": "100644", "source": "HilbertLiftOperators.lean.doc.yaml"}
+{"action": "added", "blob": "2d5d4ee479941635102334ae0ba5b8ab52af977f", "destination": "lean4/tfqm/HilbertLiftRationalUniformity.contract.score.yaml", "mode": "100644", "source": "HilbertLiftRationalUniformity.contract.score.yaml"}
+{"action": "added", "blob": "ca52c07cda520f918f03081079a94085c40ff918", "destination": "lean4/tfqm/HilbertLiftRationalUniformity.lean", "mode": "100644", "source": "HilbertLiftRationalUniformity.lean"}
+{"action": "added", "blob": "5ba8dff16f0084ae65beb5b8271784155c7cea7e", "destination": "lean4/tfqm/HilbertLiftRationalUniformity.lean.doc.yaml", "mode": "100644", "source": "HilbertLiftRationalUniformity.lean.doc.yaml"}
+{"action": "added", "blob": "355140e58894723031c07cff0b15792152bc213d", "destination": "lean4/tfqm/HilbertMubFamily.contract.score.yaml", "mode": "100644", "source": "HilbertMubFamily.contract.score.yaml"}
