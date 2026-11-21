@@ -1,6 +1,8 @@
 # Grade-one proofs and finite checks
 
-This packet starts from the 62 ready rows in the Agent 1 worksheet at `e33b3c371d450b0a211cba376fe6a7d82ce55dca`. Of those rows, 29 now have a native discharge and 6 have an exact Rust check awaiting native Lean discharge. The remaining 27 await a first pass here. The [queue](queue.tsv) gives a disposition and evidence owner for each row.
+All 62 rows now have paired evidence. The [current results](paired/README.md) and [full queue](queue.tsv) link each obligation to its theorem statements, axiom dependencies and Rust tests. The figures below record the first pass merged in #459.
+
+This packet starts from the 62 ready rows in the Agent 1 worksheet at `e33b3c371d450b0a211cba376fe6a7d82ce55dca`. Of those rows, 29 now have a native discharge and 6 have an exact Rust check awaiting native Lean discharge. At that revision 27 awaited a first pass.
 
 The H3 rows recorded unrestated historical helpers. Each linked seed account already reported all its blocking clauses covered. Closing these nine bookkeeping rows adds zero new seed theorems. For the eleventh seed, the DAG wording now agrees with the direction of `collision_r_not_s`. The scope correction at DER-42 records the local-move hypothesis used by the formal proof.
 
@@ -44,7 +46,7 @@ The H3 rows recorded unrestated historical helpers. Each linked seed account alr
 | OWE-5018 | [DER-9322](../../../../lean4/WitnessedDifference/H3DischargeTwentyfirst.lean) · [receipt](../h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentyfirst.json) · [account](../h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md) | The given legal changes keep the identification image outside reach. The separate marked carrier also keeps its own image outside reach. | false_eq_true_elim, refusal_leaves_given, identify_image_spec (full list in receipt) | none |
 | OWE-8000 | [DER-16808](../../../../code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs) · [test](../../../../code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs) | On the pair of disjoint PR boxes with eight contexts, contextual fraction is 1. The minimum unweighted L1 distance from the probability table to noncontextual marginals is 4, so half the distance is 2. The separate cochain repair LP optimizes over potentials. | disjoint_pr_boxes, every_case_has_verified_primal_and_dual | Rust |
 
-## Six rows with Rust evidence awaiting Lean
+## Six Rust results at the first-pass revision
 
 | Obligations | Result to carry into Lean |
 | --- | --- |

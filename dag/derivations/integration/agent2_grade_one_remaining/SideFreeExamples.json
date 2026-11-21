@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/SideFreeExamples.lean",
+  "source_sha256": "369f5bc3d87eece146835e1890c20d2ce6659c09222ca49ebbec0e3547c72b87",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "base_exchange_is_an_automorphism": [
+      "propext"
+    ],
+    "exchange_moves_zero_to_one": [
+      "propext"
+    ],
+    "keep_labels_exchange_is_an_automorphism": [
+      "propext"
+    ],
+    "extra_mark_exchange_is_an_automorphism": [
+      "propext"
+    ],
+    "withdrawal_moves_no_index": [
+      "propext"
+    ],
+    "exchange_is_not_the_identity": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
