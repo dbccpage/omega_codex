@@ -18,12 +18,24 @@ pub fn repo_root() -> PathBuf {
     here.ancestors().nth(5).expect("repo root above code/rust/src/checks/<crate>").to_path_buf()
 }
 
-/// Locate registered Lean sources, including the four recovered libraries in lakefile.toml.
+/// Locate registered Lean sources, including the source roots declared in lakefile.toml.
 pub fn lean_module_source(module: &str) -> String {
     let suffix = format!("{}.lean", module.replace('.', "/"));
+    let recovered_dir = match module {
+        _ if module.starts_with("AutoPFinite.") => Some("lean4/autop"),
+        "AtpuC5Circuit" => Some("lean4/atpu"),
+        "RationalForest" => Some("dag/derivations/06_wdp/lggr_cochain_recovery"),
+        "MinimaxRecovery" => Some("dag/derivations/09_information/lggr_minimax_recovery"),
+        "Diagonalization" => Some("dag/derivations/integration/recovered_sources/19L57G1"),
+        "ObserverHierarchy" | "SeparationCapacity" => Some("dag/derivations/integration/shortlist_44/observer"),
+        _ => None,
+    };
+    if let Some(dir) = recovered_dir {
+        return format!("{dir}/{suffix}");
+    }
     let archive = "dag/derivations/integration/recovered_sources/external_sources";
     let directory = match module {
-        "Derivation.Basic" | "Derivation.CountTransport" | "Derivation.TransitionTransport" => "19L57G1/lean4",
+        _ if module.starts_with("Derivation.") => "19L57G1/lean4",
         "ExactRat" | "ExactRat.Basic" | "ExactRat.Laws" | "ExactRat.Linear" | "ExactRat.Poly" => "anomalon/lean4",
         "RefinedSums" => "anomalon/lean4/research_programs/level_engine",
         "ProtectedRewrite" | "ConcretePromptRewrite" | "ConcreteHintDPO" | "GateIdeal"

@@ -955,7 +955,8 @@ name = "Handoffs"
 srcDir = "lean4"
 roots = [
   "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
-  "Handoffs.InvolutionPrimitive.PostMergeReviewChecks"
+  "Handoffs.InvolutionPrimitive.PostMergeReviewChecks",
+  "Handoffs.LggrForest.ForestAcyclicity"
 ]
 # Paper 000 finite memory bounds. Core only. Pinned toolchain stays v4.33.0.
 [[lean_lib]]
@@ -1069,7 +1070,13 @@ roots = [
   "Reasoning.ReadyIntake",
   "Reasoning.RecoveredPassages",
   "Reasoning.ReadyFollowup",
-  "Reasoning.QueueTerms"
+  "Reasoning.QueueTerms",
+  "Reasoning.ForestObstructions",
+  "Reasoning.ExactFixtures",
+  "Reasoning.WeightedKernels",
+  "Reasoning.FiniteCheckers",
+  "Reasoning.QuotientFactors",
+  "Reasoning.PresentationObligations"
 ]
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
@@ -1125,7 +1132,51 @@ srcDir = "lean4"
 [[lean_lib]]
 name = "RecoveryRegime"
 srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
-roots = ["Derivation.Basic", "Derivation.CountTransport", "Derivation.TransitionTransport"]
+roots = [
+  "Derivation.Apartness",
+  "Derivation.Attachment",
+  "Derivation.Basic",
+  "Derivation.Breaking",
+  "Derivation.Bridge",
+  "Derivation.ClosureSymmetry",
+  "Derivation.Completion",
+  "Derivation.Compression",
+  "Derivation.ContactBridge",
+  "Derivation.ContactKernel",
+  "Derivation.ControllerCategory",
+  "Derivation.CountTransport",
+  "Derivation.Counting",
+  "Derivation.DiffInterface",
+  "Derivation.Erasure",
+  "Derivation.Ext",
+  "Derivation.FidelityClosure",
+  "Derivation.Generator",
+  "Derivation.GraphGenesis",
+  "Derivation.HigherStructure",
+  "Derivation.Inertia",
+  "Derivation.Minimality",
+  "Derivation.NoOutside",
+  "Derivation.ObsDescent",
+  "Derivation.PresentationDescent",
+  "Derivation.PresentationNaturality",
+  "Derivation.PresentationRelativity",
+  "Derivation.PrimDiff",
+  "Derivation.PrimitiveCats",
+  "Derivation.PrimitiveContact",
+  "Derivation.PrimitiveCore",
+  "Derivation.PrimitivePassage",
+  "Derivation.Progress",
+  "Derivation.QuotientRetention",
+  "Derivation.Refusal",
+  "Derivation.RefusalFrontier",
+  "Derivation.Represented",
+  "Derivation.ResidualClosure",
+  "Derivation.Rounds",
+  "Derivation.RuleBridge",
+  "Derivation.StableContent",
+  "Derivation.TransitionAlphabet",
+  "Derivation.TransitionTransport"
+]
 
 [[lean_lib]]
 name = "RecoveryExactRat"
@@ -1141,3 +1192,28 @@ roots = ["RefinedSums"]
 name = "RecoveryWoland"
 srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
 roots = ["ProtectedRewrite", "ConcretePromptRewrite", "ConcreteHintDPO", "GateIdeal", "PlanarTree", "SlotSelection", "ExplicitInputAction", "ExplicitGraftLaws", "SymmetricGateQuotient"]
+
+[[lean_lib]]
+name = "RationalForest"
+srcDir = "dag/derivations/06_wdp/lggr_cochain_recovery"
+
+[[lean_lib]]
+name = "MinimaxRecovery"
+srcDir = "dag/derivations/09_information/lggr_minimax_recovery"
+
+[[lean_lib]]
+name = "Diagonalization"
+srcDir = "dag/derivations/integration/recovered_sources/19L57G1"
+
+[[lean_lib]]
+name = "ObserverHierarchySources"
+srcDir = "dag/derivations/integration/shortlist_44/observer"
+roots = [
+  "ObserverHierarchy",
+  "SeparationCapacity"
+]
+
+[[lean_lib]]
+name = "LggrQuotientSource"
+srcDir = "lean4"
+roots = ["LGGR.PrimitiveDifference"]

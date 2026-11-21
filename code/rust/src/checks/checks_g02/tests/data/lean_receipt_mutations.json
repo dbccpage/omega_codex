@@ -633,6 +633,20 @@
      }
     }
    ]
+  },
+  {
+   "test": "test_shortened_quadrature_grid_is_rejected",
+   "module": "Reasoning.ExactFixtures",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "check_one_grid_size_instead_of_64",
+     "theorems_checked": "reviewed",
+     "edit": "replace_first",
+     "target": "(List.range 64).all",
+     "replacement": "(List.range 1).all"
+    }
+   ]
   }
  ]
 }
