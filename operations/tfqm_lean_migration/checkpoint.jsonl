@@ -1649,3 +1649,8 @@
 {"action": "added", "blob": "525c93e926e3a77bce87e9954e516a2b0dc8dd30", "destination": "lean4/tfqm/Mub6WeylHeisenbergD6.contract.score.yaml", "mode": "100644", "source": "Mub6WeylHeisenbergD6.contract.score.yaml"}
 {"action": "added", "blob": "99404cf2943725dedc4e00052c615a98ee6acb29", "destination": "lean4/tfqm/Mub6WeylHeisenbergD6.lean", "mode": "100644", "source": "Mub6WeylHeisenbergD6.lean"}
 {"action": "added", "blob": "76cee19a09354f055b8bbc371a0366710d568c75", "destination": "lean4/tfqm/MubBalancedCodedSystem.contract.score.yaml", "mode": "100644", "source": "MubBalancedCodedSystem.contract.score.yaml"}
+{"action": "added", "blob": "9796192600c13689746df6ab6e0e4f6b9c2ba1d9", "destination": "lean4/tfqm/MubBalancedCodedSystem.lean", "mode": "100644", "source": "MubBalancedCodedSystem.lean"}
+{"action": "added", "blob": "bf2fb0bea93d680271d9ee25c121bff38360ec09", "destination": "lean4/tfqm/MubBalancedCoefficients.contract.score.yaml", "mode": "100644", "source": "MubBalancedCoefficients.contract.score.yaml"}
+{"action": "added", "blob": "ba0ea04685b55fc911f1b6e3972bba6e02661aea", "destination": "lean4/tfqm/MubBalancedCoefficients.lean", "mode": "100644", "source": "MubBalancedCoefficients.lean"}
+{"action": "added", "blob": "683611d5ed62bb4211a2ec57e6daa3e67bc19cf2", "destination": "lean4/tfqm/MubBalancedCompletion.contract.score.yaml", "mode": "100644", "source": "MubBalancedCompletion.contract.score.yaml"}
+{"action": "added", "blob": "52eca580a69bb171af58a184d1ceadfcdfa69127", "destination": "lean4/tfqm/MubBalancedCompletion.lean", "mode": "100644", "source": "MubBalancedCompletion.lean"}
