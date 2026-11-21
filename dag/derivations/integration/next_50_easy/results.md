@@ -52,7 +52,7 @@ For OWE-3350 the archived theorem assumes a vector has a scaled unit representat
 | OWE-3378 | DER-16460 | Discharged | The entangled table gives the specified Z and X joint weights, with Alice’s marginal (½, ½) in both settings. | [ExactMeasurementTables](ExactMeasurementTables.json) |
 | OWE-3379 | DER-16461 | Discharged | Reduction on the filled triangle pairs (1,3), (2,4), (5,6). Seven cells survive on pages 1 and 2, one on page 3, and the differentials square to zero. | [ExactMeasurementTables](ExactMeasurementTables.json) |
 | OWE-3380 | DER-16462 | Discharged | For X = U and Y = U, the observational difference is one and the intervention difference is zero. The cyclic control is rejected. | [ExactMeasurementTables](ExactMeasurementTables.json) |
-| OWE-3381 | DER-16463 | Discharged | The normalized entangled table has rank two and the product table has rank one. An additional Lean evaluation checked the latter rank directly. | [ExactMeasurementTables](ExactMeasurementTables.json) |
+| OWE-3381 | DER-16463 | Discharged | The normalized entangled table has rank two and the product table has rank one. The theorem `product_table_rank_one` proves the product rank directly. | [ExactMeasurementTables](ExactMeasurementTables.json) |
 | OWE-3382 | DER-16464 | Discharged | For the zero basis state, Z then X and X then Z give different joint tables. The finite calculation also checks the conditionals at zero weight. | [ExactMeasurementTables](ExactMeasurementTables.json) |
 | OWE-3384 | DER-16465 | Discharged | The reduced table equals I/2. Its trace is one and the stated nonnegativity check passes. | [ExactMeasurementTables](ExactMeasurementTables.json) |
 | OWE-3385 | DER-16466 | Discharged | The computational projectors form a complete measurement on (3/5, 4i/5). The exact outcome weights are 9/25 and 16/25. | [ExactMeasurementTables](ExactMeasurementTables.json) |
@@ -62,28 +62,16 @@ For OWE-3350 the archived theorem assumes a vector has a scaled unit representat
 
 ## Reproduction
 
-From the repository root with the pinned toolchain, run
+From the repository root, use the pinned Lean toolchain to replay each receipt, run the compilable mutations, and validate the graph.
 
 ```sh
 for group in PacketQuotients GuardedReadouts ProjectorSectors FiniteGaugeIdentities CategoryWitnesses ExactMeasurementTables ConcreteHintSteps; do
   cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module "Reasoning.$group" --verify-receipt || exit 1
 done
 OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts
-```
-
-The prism proof enumerates spanning trees by merging distinct connected components. Removing all three rungs yields zero. The balanced-exponent mutation keeps the proof compilable while assuming its answer in a new hypothesis. The reviewed receipt must reject the weakened theorem.
-
-## Reproduce the checks
-
-From the repository root, build `Reasoning.FiniteGaugeIdentities` with Lake. The following commands check its receipt, run the negative test with live Lean compilation, and validate the graph.
-
-```sh
-lake build Reasoning.FiniteGaugeIdentities
-cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Reasoning.FiniteGaugeIdentities --verify-receipt
-OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts test_restricted_power_rule_is_rejected
 cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
 ```
 
-The negative test adds the hypothesis `k = 1` to a theorem that characterizes the balanced exponent for every natural `k`. The altered theorem compiles, and the receipt check rejects the change of statement.
+The prism proof enumerates spanning trees by merging distinct connected components. Removing all three rungs yields zero. The exponent mutation adds the hypothesis `k = 1` to a theorem that characterizes the balanced exponent for every natural `k`. The altered theorem compiles and the reviewed receipt rejects the changed source.
 
-All seven receipts reproduced. The dependency census covered 1,233 theorems in 41 newly exposed Lake roots, including the 121 declarations in the seven result modules. The targeted Rust suites passed 187 tests, including 54 compilable mutation variants. A separate check changed the OWE-3350 edge to a discharge and observed the intake test fail. Restoring the scoped edge made the same test pass.
+All seven receipts reproduced. Lean reported 1,233 theorem constants across the 41 newly exposed Lake roots, including compiler-generated constants. The receipt checker’s declaration-range filter selected 592. The seven result receipts bind 121 of those declarations. The targeted Rust suites passed 187 tests, including 54 compilable mutation variants. A separate check changed the OWE-3350 edge to a discharge and observed the intake test fail. Restoring the scoped edge made the same test pass.

@@ -231,6 +231,17 @@ fn catalog_of_the_current_dag_is_consistent() {
     let catalog = cat::synthesize_catalog(&root, "T").unwrap();
     let dag = jsonx::parse_file(&root.join("dag/derivation_dag.json")).unwrap();
     let nodes = catalog.g("nodes").as_obj().unwrap();
+    let supplier = catalog.g("nodes").g("OWE-01");
+    let stored = jsonx::parse_file(&root.join("dag/test_gap_catalog.json")).unwrap();
+    assert_eq!(
+        supplier.g("adversary_2_findings").g("integration_seams"),
+        stored.g("nodes").g("OWE-01").g("adversary_2_findings").g("integration_seams"),
+        "regeneration must preserve the reviewed edge counts"
+    );
+    assert_eq!(
+        supplier.g("current_coverage").g("outgoing_edge_count").as_int().unwrap(),
+        &dag.g("edges").items().iter().filter(|edge| edge.g("from").as_str() == Some("OWE-01")).count().into()
+    );
     let census = catalog.g("census_summary");
     let n = |k: &str| census.g(k).as_int().unwrap().clone();
     assert_eq!(nodes.len(), dag.g("nodes").items().len());
