@@ -10254,6 +10254,59 @@
       ],
       "receipt": "dag/derivations/integration/grade_two_agent_5/Transport.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Colourings",
+      "namespace": "Reasoning.GradeTwo.Colourings.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/Colourings.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.ProjectorKernels",
+      "namespace": "Reasoning.GradeTwo.ProjectorKernels.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "namespace": "Reasoning.GradeTwo.QuantumReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "CoupledRelationalProjectors"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.StochasticRows",
+      "namespace": "Reasoning.GradeTwo.StochasticRows.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+      "scoped_project": true
     }
   ]
 }

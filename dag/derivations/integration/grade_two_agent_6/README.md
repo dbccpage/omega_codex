@@ -52,7 +52,7 @@ For each constructed matrix G of dimension 30 or 36, replay the witness entries 
 
 ### OWE-4816
 
-On a coherently oriented cycle with nonnegative edge weights w, repair a vector cochain by a coboundary. Compare all rational vertex potentials of the supplied stalk dimension. Cost is Σ wₑ‖ωₑ−d₀fₑ‖₁. The residuals sum to the circulation u. The triangle inequality bounds cost below by min(w)‖u‖₁; fit all other edges along the resulting path to attain it on a least-weight edge. The triangle with weights (2,3,2) and cochain ((1,0),(0,1),(0,0)) gives 4. For the separate operator norm, use the maximum of the weighted column sums divided by the input coordinate weights. This is the least upper bound over nonzero cochains for the induced weighted L1 norm, attained by a basis input in a maximizing column. On the unit-weight matrix with rows (1,−1,0) and (0,1,−1) it is 2. The named input values are covered by exact Rust. The remaining native term is the rational vector and weighted column specialization of the quotient and induced norm theorems. [Source review](../rust_source_review_2026-11-12/slice_05_anom_wdp.md#L31) · [Rust replay](../../../../code/rust/src/tfqm_import/examples/grade_two_agent_six/wdp.rs) · [Scalar cycle owner](../../../../lean4/WitnessedDifference/CycleL1Minimum.lean)
+On a coherently oriented cycle with nonnegative edge weights w, repair a vector cochain by a coboundary. Compare all rational vertex potentials of the supplied stalk dimension. Cost is Σ wₑ‖ωₑ−d₀fₑ‖₁. The residuals sum to the circulation u. The triangle inequality bounds cost below by min(w)‖u‖₁; fit all other edges along the resulting path to attain it on a least-weight edge. The triangle with weights (2,3,2) and cochain ((1,0),(0,1),(0,0)) gives 4. For the separate operator norm, use the maximum of the weighted column sums divided by the positive input coordinate weights. This is the least upper bound over nonzero cochains for the induced weighted L1 norm, attained by a basis input in a maximizing column. On the unit-weight matrix with rows (1,−1,0) and (0,1,−1) it is 2. The named input values are covered by exact Rust. The remaining native term is the rational vector and weighted column specialization of the quotient and induced norm theorems. [Source review](../rust_source_review_2026-11-12/slice_05_anom_wdp.md#L31) · [Rust replay](../../../../code/rust/src/tfqm_import/examples/grade_two_agent_six/wdp.rs) · [Scalar cycle owner](../../../../lean4/WitnessedDifference/CycleL1Minimum.lean)
 
 ### OWE-4817
 
@@ -70,7 +70,7 @@ Repair a rational data vector x by an image shift d₀a. Compare all rational po
 
 ### OWE-6118
 
-**Native discharge.** The PFP-31 source supplies a finite binary background list, a parent-ordered deterministic evaluator, an observational consistency test, a forced assignment, and a query of the rerun. The positive case and the changed-background negative case are carried by DER-24532. The new theorem works for any supplied list and total deterministic rerun: a value is in the answer exactly when some listed consistent background produces it under the rerun at that same background. Use membership to read the observable set; repeated values have the same membership. When both backgrounds are consistent and the query is U, both answers survive. [PFP-31 map](../legacy_2026-11-10/units/PFP-31.map.json#L431) · [Archived evaluator](../recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SameBackground.lean) · [Lean](../../../../lean4/Reasoning/GradeTwoAgentSix.lean#L89)
+**Native discharge.** The PFP-31 source supplies a finite binary background list, a parent-ordered deterministic evaluator, an observational consistency test, a forced assignment, and a query of the rerun. The positive case and the changed-background negative case are carried by DER-24532. The new theorem works for any supplied list and total deterministic rerun: a value is in the answer exactly when some listed consistent background produces it under the rerun at that same background. Read the output as a set by membership. Repeated values have the same membership. When both backgrounds are consistent and the query is U, both answers survive. [PFP-31 map](../legacy_2026-11-10/units/PFP-31.map.json#L431) · [Archived evaluator](../recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SameBackground.lean) · [Lean](../../../../lean4/Reasoning/GradeTwoAgentSix.lean#L89)
 
 ### OWE-6121
 
@@ -109,7 +109,7 @@ The current PFP validator at b81d9270c2145d3f77cbfb7ae2444c1c623bcd80 accepts a 
 
 ## Verification
 
-The branch began at c78c028fe13a17eb2fe8fb8d7fa37638dab1d870 and was reconciled with main at b22d7d262669fd12707f339b73504d2f619e5ad3. The TFQM example uses automatic Cargo discovery to preserve the historical manifest binding. The 15 new Lean declarations use only the axiom dependencies listed in the [receipt](GradeTwoAgentSix.json).
+The branch began at c78c028fe13a17eb2fe8fb8d7fa37638dab1d870 and was reconciled with main at 4e4e49413628ed3531a3a18dd6636b26642d21ce. The TFQM example uses automatic Cargo discovery to preserve the historical manifest binding. The 15 new Lean declarations use only the axiom dependencies listed in the [receipt](GradeTwoAgentSix.json).
 
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Reasoning.GradeTwoAgentSix --verify-receipt
@@ -120,3 +120,5 @@ cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g03 --bin val
 ```
 
 The [archive replay results](archive_replay.json) carry the two legacy revisions and the identification export digest. For C030 and C031, run `test_trivial_responders.py` and `test_enumeration_completeness.py` in the PFP checkout. The current 24 tests passed. The supplied-truth control was also run through both C031 checkers on each of the three enumerations. For V6, compare the divisor formula above with `research/multi_magnitude/cyclotomic.py` at every (n,a) in the stated domain.
+
+The adversarial review rejected a changed Ising coefficient, a missing Moore boundary output, a prism count of 74, and an unwitnessed DAG discharge for OWE-4725. The native correspondence generator reused four inherited finite-to-continuum executions after checking their successful exit status and each recorded source and import hash against this checkout. The finite-to-continuum sources, toolchain and workspace dependencies match the base for those checks.
