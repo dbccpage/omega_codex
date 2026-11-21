@@ -160908,7 +160908,7 @@
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
-      "statement": "The three numbered declarations prove the identity and composition rules for preimages and Hausdorff separation. An additional finite-subcover proof shows every compact subset of a Hausdorff space is closed.",
+      "statement": "The three numbered declarations establish the identity and composition rules for preimages and Hausdorff separation. An additional finite-subcover proof shows every compact subset of a Hausdorff space is closed.",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -160939,7 +160939,7 @@
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
-      "statement": "The six numbered source declarations establish closure, interior, frontier and preimage properties. Additional declarations prove finite unions of compact sets are compact and continuous surjective images of connected spaces are connected.",
+      "statement": "The six numbered source declarations establish closure, interior, frontier and preimage properties. Additional declarations establish that finite unions of compact sets are compact and continuous surjective images of connected spaces are connected.",
       "holds_on": [
         "S0_lean_core_host"
       ],
