@@ -32,7 +32,7 @@ On D₂ the scaled projectors are J and 2I−J, and on D₃ they are J and 3I−
 
 ### OWE-4456
 
-Use weights (1,0,1), condition on sites 0 and 1, and mix with the permutation channel interchanging sites 1 and 2. Both orders have positive conditioning mass. Conditioning first gives (1,0,0), which the channel fixes. Mixing first gives (1,1,0), normalized to (½,½,0). These are different even after arbitrary positive rescaling. This specifies an explicit mixing channel for the existential witness. For any positive sector mass the conditioned vector is supported on the sector and its sector sum is one, hence conditioning again fixes it. For matrices, P₀(P₀ A P₀)P₀=P₀ A P₀. [Source formulation](../../10_finite_qm_core/sources/qm_021_measurement_update_as_idempotent_conditioning.md) · [Exact normalized replay](../../../../code/rust/src/quantum_physics/examples/grade_two_readouts.rs)
+Use weights (1,0,1), condition on sites 0 and 1, and mix the identity channel equally with the channel interchanging sites 1 and 2. Both orders have positive conditioning mass. Conditioning first gives (1,0,0), which the channel fixes. Mixing first gives (1,½,½), whose conditioning is (⅔,⅓,0). These are different even after arbitrary positive rescaling. This specifies an explicit mixing channel for the existential witness. For any positive sector mass the conditioned vector is supported on the sector and its sector sum is one, hence conditioning again fixes it. For matrices, P₀(P₀ A P₀)P₀=P₀ A P₀. [Source formulation](../../10_finite_qm_core/sources/qm_021_measurement_update_as_idempotent_conditioning.md) · [Exact normalized replay](../../../../code/rust/src/quantum_physics/examples/grade_two_readouts.rs)
 
 ### OWE-4463
 
@@ -74,7 +74,7 @@ The source-linked executable checks XX, ZZ, YY with YY=−XX·ZZ, a spectator qu
 
 ### OWE-4849
 
-Take a finite normalized rational probability vector and a positive truncation count N. For 0<p≤1 use u=(1−p)/(1+p), so 0≤u<1. The substitution p=(1−u)/(1+u) gives −ln p=∫₀ᵘ 2/(1−x²) dx. The finite geometric identity splits the integrand into 2Σₖ₌₀ᴺ⁻¹ x²ᵏ + 2x²ᴺ/(1−x²). The remainder is nonnegative and bounded by 2u²ᴺ⁺¹/((2N+1)(1−u²)) on integration. Multiplying by p gives the source's lower and upper rational endpoints, since its t equals −u. Summing the intervals encloses Shannon entropy. For p=0 the continuous extension of −p ln p is zero and the implementation skips the logarithm. For p=1 the sum and tail both vanish. At p=½, u=⅓ and N=1, the partial sum for ln 2 is 2/3 and the positive remainder is at most 1/36. Thus 2/3<ln 2≤25/36<1. Rust checks the endpoints and zero-mass handling. A native Lean proof connecting the finite bound to the real logarithm remains open. [Enclosure implementation](../../../../code/rust/src/finite_probability/entropy_exact.rs)
+Take a finite normalized rational probability vector and a positive truncation count N. For 0<p≤1 use u=(1−p)/(1+p), so 0≤u<1. The substitution p=(1−u)/(1+u) gives −ln p=∫₀ᵘ 2/(1−x²) dx. The finite geometric identity splits the integrand into 2Σₖ₌₀ᴺ⁻¹ x²ᵏ + 2x²ᴺ/(1−x²). The remainder is nonnegative and bounded by 2u²ᴺ⁺¹/((2N+1)(1−u²)) on integration. Multiplying by p gives the source's lower and upper rational endpoints, since its t equals −u. Summing the intervals encloses Shannon entropy. For p=0 the continuous extension of −p ln p is zero and the implementation skips the logarithm. For p=1 the sum and tail both vanish. At p=½, u=⅓ and N=1, the partial sum for ln 2 is 2/3 and the positive remainder is at most 1/36. Thus 2/3<ln 2≤25/36<1. Lean proves the lower and upper bounds simultaneously for every later rational truncation and every positive starting denominator. The original-host receipt explicitly records the classical dependency of the pinned Rat operations. Taking the limit in the integral identity above gives the stated enclosure of the real logarithm. Rust checks the endpoints and zero-mass handling. The native inventory still lacks a choice-free real-logarithm correspondence. [Rational-tail proof](../../../../lean4/Reasoning/GradeTwo/RationalEntropy.lean) · [Original-host receipt](RationalEntropy.json) [Enclosure implementation](../../../../code/rust/src/finite_probability/entropy_exact.rs)
 
 ### OWE-6349
 
@@ -110,6 +110,7 @@ cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p engine_quan
 cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p theory_of_finite_qm --lib channel_census::tests::test_channel_census
 cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p theory_of_finite_qm --lib busch_effects::tests::test_state_recovery_all_10_combinations
 cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p tfqm_finite_probability --lib entropy_exact::tests::
+cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_grade_two_entropy
 cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_grade_two_receiver -- /path/to/19L57G1
 ```
 

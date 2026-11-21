@@ -163724,8 +163724,7 @@
       ],
       "statement": "The two boundary maps and three-patch observer have (dim H,dim K)=(0,2) and (3,6). The diamond price condition and five-obligation gate hold on the supplied window.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -163758,8 +163757,7 @@
       ],
       "statement": "Every signed numerator is excluded for 0<q<20 in p²=2q². Positive-input Minkowski, trace partition and the 48-row recount hold. Historical custody coverage remains unresolved.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -163792,8 +163790,7 @@
       ],
       "statement": "Only row 6 of the seven-row capability registry admits all four predicates. The unsealed extension changes the minimum from seven to five.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -163823,8 +163820,7 @@
       ],
       "statement": "All ten scoped block flags and the arithmetic 22<53 replay. The dated custody report gives 22/52 and the intake gives 22/53; the common file inventory remains unresolved.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -163854,8 +163850,7 @@
       ],
       "statement": "The two alternating C4 representatives attain the period-two L1 minimum. Their orbit sum is shift invariant and the adjacent-pair sector selectors both give (4,4).",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -163886,8 +163881,7 @@
       ],
       "statement": "Four Gaussian powers have imaginary parts 4,24,44,−336, twice an integer norm cannot equal one, and the quadratic has no rational root with positive denominator below twenty.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -163918,8 +163912,7 @@
       ],
       "statement": "Exact projector traces give the five finite carrier rank decompositions; the dimension inequality holds for every d≥2.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -163948,10 +163941,9 @@
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
-      "statement": "Sector projection is idempotent and the normalized first-two-site conditioning and the last-two-site permutation disagree in opposite orders at (1,0,1).",
+      "statement": "Sector projection is idempotent and the normalized first-two-site conditioning and an equal mixture of identity and last-two-site swap disagree in opposite orders at (1,0,1).",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -163984,8 +163976,7 @@
       ],
       "statement": "Injective renaming preserves and reflects pair membership, maintains distinct endpoints and preserves the obstruction under arbitrary prefix insertion.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164016,8 +164007,7 @@
       ],
       "statement": "The two matrices have common diagonal, the thresholds satisfy 10<14<20, and discriminant five is not the square of any rational number.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164049,8 +164039,7 @@
       ],
       "statement": "Integer 2×2 conjugation with VU=I preserves trace; associativity, Euler strictness and the cross term hold for arbitrary admissible entries.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164081,8 +164070,7 @@
       ],
       "statement": "Cabello has 18 rays, 63 orthogonal pairs, nine frames and zero colourings; Peres has 33,72,16; each of 120 E8 rays occurs in 135 of 2025 frames.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164116,8 +164104,7 @@
       ],
       "statement": "Every nonnegative rational isometric stochastic square matrix has permutation support; a two-state step embeds precisely at positive determinant, including identity.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164154,8 +164141,7 @@
       ],
       "statement": "Four-square splitting preserves each Choi outer product. Exact ranks for the eight rational channel fixtures are 1,2,2,2,4,4,2,2.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164188,8 +164174,7 @@
       ],
       "statement": "Normalized positive additive effect valuations with their supplied linear extension determine the Hermitian state by trace-dual basis reconstruction; the exact recovery checks enforce trace one and positivity.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164223,8 +164208,7 @@
       ],
       "statement": "For commuting Hermitian Pauli penalties each generator-sign sector has dimension 2^(n−k); minimization and multiplicity follow. The output carrier can refuse a mathematically valid exact energy.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164254,8 +164238,7 @@
       ],
       "statement": "The atanh-series integral remainder bounds every positive mass contribution to Shannon entropy; zero mass gives zero, and 2/3<ln 2<1.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164264,12 +164247,15 @@
         "receipt_json": null,
         "lean_theorems": [],
         "rust_checks": [
-          "code/rust/src/finite_probability/entropy_exact.rs"
+          "code/rust/src/finite_probability/entropy_exact.rs",
+          "code/rust/src/checks/checks_g02/src/bin/check_grade_two_entropy.rs"
         ],
         "doc_refs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
-          "code/rust/src/finite_probability/entropy_exact.rs"
+          "code/rust/src/finite_probability/entropy_exact.rs",
+          "lean4/Reasoning/GradeTwo/RationalEntropy.lean",
+          "dag/derivations/integration/grade2_agent4/RationalEntropy.json"
         ]
       }
     },
@@ -164285,8 +164271,7 @@
       ],
       "statement": "Each triplet projector has kernel dimension two. All three two-projector stacks have bounded integral 6L and the full triangle integral 9L, giving exact left inverses.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164321,8 +164306,7 @@
       ],
       "statement": "Every pair in poison_02 has zero common kernel; poison_01 has kernel spanned by the product vectors |010> and |100>.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164356,8 +164340,7 @@
       ],
       "statement": "W(2,3)=9 by six avoiding words of length eight and none of length nine, with the pinned binary CNF independently refuted by a checked DRAT trace.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164391,8 +164374,7 @@
       ],
       "statement": "On the supplied QOne quotient, group laws, layer coverage and a nonzero half of order two replay independently of the priced acquisition step.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -164423,8 +164405,7 @@
       ],
       "statement": "The supplied quotient has unique fresh representatives. The divisor recurrence identifies Möbius μ and the coprime residue count identifies Euler φ on positive integers, preserving the historical classical nonclaim.",
       "holds_on": [
-        "S0_lean_core_host",
-        "recovered_claim_intake_2026_11_16"
+        "S0_lean_core_host"
       ],
       "defines_terms": [],
       "artifacts": {
@@ -227134,12 +227115,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24429",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24429",
       "to": "OWE-4429",
@@ -227150,12 +227125,6 @@
       "from": "OWE-01",
       "to": "DER-24437",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24437",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227170,12 +227139,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24439",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24439",
       "to": "OWE-4439",
@@ -227186,12 +227149,6 @@
       "from": "OWE-01",
       "to": "DER-24441",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24441",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227206,12 +227163,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24443",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24443",
       "to": "OWE-4443",
@@ -227222,12 +227173,6 @@
       "from": "OWE-01",
       "to": "DER-24446",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24446",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227242,12 +227187,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24448",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24448",
       "to": "OWE-4448",
@@ -227258,12 +227197,6 @@
       "from": "OWE-01",
       "to": "DER-24456",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24456",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227278,12 +227211,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24463",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24463",
       "to": "OWE-4463",
@@ -227294,12 +227221,6 @@
       "from": "OWE-01",
       "to": "DER-24468",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24468",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227314,12 +227235,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24471",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24471",
       "to": "OWE-4471",
@@ -227330,12 +227245,6 @@
       "from": "OWE-01",
       "to": "DER-24691",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24691",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227350,12 +227259,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24706",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24706",
       "to": "OWE-4706",
@@ -227366,12 +227269,6 @@
       "from": "OWE-01",
       "to": "DER-24767",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24767",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227386,12 +227283,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24800",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24800",
       "to": "OWE-4800",
@@ -227402,12 +227293,6 @@
       "from": "OWE-01",
       "to": "DER-24831",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24831",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227422,12 +227307,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24849",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24849",
       "to": "OWE-4849",
@@ -227438,12 +227317,6 @@
       "from": "OWE-01",
       "to": "DER-26349",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-26349",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227458,12 +227331,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-26350",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-26350",
       "to": "OWE-6350",
@@ -227474,12 +227341,6 @@
       "from": "OWE-01",
       "to": "DER-26365",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-26365",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",
@@ -227494,12 +227355,6 @@
       "note": "Supplies the verification host."
     },
     {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24890",
-      "note": "Supplies the recorded statement and source provenance."
-    },
-    {
       "kind": "extends_to",
       "from": "DER-24890",
       "to": "OWE-4890",
@@ -227510,12 +227365,6 @@
       "from": "OWE-01",
       "to": "DER-24891",
       "note": "Supplies the verification host."
-    },
-    {
-      "kind": "supplies_terms",
-      "from": "OWE-3000",
-      "to": "DER-24891",
-      "note": "Supplies the recorded statement and source provenance."
     },
     {
       "kind": "extends_to",

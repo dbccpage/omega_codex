@@ -169,13 +169,13 @@ theorem carrier_projector_ranks :
 theorem sector_idempotence : type_of% @qm021_idempotent_conditioning_and_order_sensitivity :=
   @qm021_idempotent_conditioning_and_order_sensitivity
 
--- Unnormalised representatives for the first-two-site sector and a permutation channel.
+-- Unnormalised representatives for the first-two-site sector and twice the equal mixture of the identity and the last-site swap.
 def mask (v : Nat × Nat × Nat) := (v.1, v.2.1, (0 : Nat))
-def mix (v : Nat × Nat × Nat) := (v.1, v.2.2, v.2.1)
+def mix (v : Nat × Nat × Nat) := (2*v.1, v.2.1 + v.2.2, v.2.2 + v.2.1)
 
 theorem three_site_order :
-    mix (mask (1,0,1)) = (1,0,0) ∧ mask (mix (1,0,1)) = (1,1,0) ∧
-    ∀ a b : Nat, 0 < a → 0 < b → (a*1,a*1) ≠ (b*1, b*0) := by
+    mix (mask (1,0,1)) = (2,0,0) ∧ mask (mix (1,0,1)) = (2,1,0) ∧
+    ∀ a b : Nat, 0 < a → 0 < b → (a*2,a*1) ≠ (b*2, b*0) := by
   refine ⟨rfl, rfl, ?_⟩
   intro a b ha _ eqn
   have := congrArg Prod.snd eqn

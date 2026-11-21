@@ -178,17 +178,20 @@ fn ray_census() {
 
 fn stochastic_witnesses() {
     let event = [true, true, false];
-    let swap = |w: &[Rational]| vec![w[0].clone(), w[2].clone(), w[1].clone()];
+    let mix = |w: &[Rational]| {
+        let average = (&w[1] + &w[2]) / ri(2);
+        vec![w[0].clone(), average.clone(), average]
+    };
     let input = [ri(1), ri(0), ri(1)];
     let conditioned = condition_weights(&input, &event).unwrap();
     assert_eq!(
         condition_weights(&conditioned, &event).unwrap(),
         conditioned
     );
-    assert_eq!(swap(&conditioned), [ri(1), ri(0), ri(0)]);
+    assert_eq!(mix(&conditioned), [ri(1), ri(0), ri(0)]);
     assert_eq!(
-        condition_weights(&swap(&input), &event).unwrap(),
-        [rq(1, 2), rq(1, 2), ri(0)]
+        condition_weights(&mix(&input), &event).unwrap(),
+        [rq(2, 3), rq(1, 3), ri(0)]
     );
     for (a, b) in [
         (ri(0), ri(0)),

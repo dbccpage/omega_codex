@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
-  "source_sha256": "ac4cd71a3f042c95a888b8fa0077c01b063bdcb5a5ecdb2442a402641decab4c",
+  "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
   "direct_imports": {
     "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
     "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79"
