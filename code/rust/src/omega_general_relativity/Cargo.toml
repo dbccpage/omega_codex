@@ -1,0 +1,17 @@
+[package]
+name = "anomalon_regge_hinge"
+version = "0.1.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+description = "Metric hinge calculations used in the GR-002 walk"
+autobins = false
+
+[lib]
+path = "hinge.rs"
+
+[dependencies]
+omega_number_theory = { package = "engine_number_theory", path = "../number_theory" }
+linear_algebra = { workspace = true }
+num-rational = { workspace = true }
+num-traits = { workspace = true }
+thiserror = { workspace = true }

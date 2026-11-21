@@ -93,6 +93,7 @@ members = [
     "src/operad_theory",
     "src/homology",
     "src/quantum_physics",
+    "src/omega_general_relativity",
     "src/tfqm_import/linear_algebra",
     "src/discrete_holonomy",
     "src/sheaf_theory",

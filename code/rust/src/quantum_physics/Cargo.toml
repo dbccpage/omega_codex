@@ -12,6 +12,7 @@ license = "PolyForm-Noncommercial-1.0.0"
 doctest = false
 
 [dependencies]
+anomalon_regge_hinge = { path = "../omega_general_relativity" }
 engine_policy = { path = "../tfqm_import/engine/engine_policy" }
 engine_certifiers = { path = "../tfqm_import/engine/engine_certifiers" }
 engine_holonomy = { path = "../discrete_holonomy" }

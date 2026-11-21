@@ -61,6 +61,10 @@ path = "bin/finite_cli.rs"
 name = "entropy_cli"
 path = "bin/entropy_cli.rs"
 
+[[bin]]
+name = "regge_walk"
+path = "qm/entrypoints/regge_walk.rs"
+
 [dev-dependencies]
 proptest = { workspace = true }
 sha2 = { workspace = true }

@@ -29,6 +29,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "anomalon_regge_hinge"
+version = "0.1.0"
+dependencies = [
+ "engine_number_theory",
+ "linear_algebra",
+ "num-rational",
+ "num-traits",
+ "thiserror",
+]
+
+[[package]]
 name = "anyhow"
 version = "1.0.104"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -990,6 +1001,7 @@ dependencies = [
 name = "engine_quantum_physics"
 version = "0.1.0"
 dependencies = [
+ "anomalon_regge_hinge",
  "constants",
  "engine_category_theory",
  "engine_certifiers",
