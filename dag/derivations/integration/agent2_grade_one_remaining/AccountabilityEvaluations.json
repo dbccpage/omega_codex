@@ -1,0 +1,18 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/AccountabilityEvaluations.lean",
+  "source_sha256": "02ac5b57c35c6fa243d426f08ce8f176d9f9f7c6b1202cbe7186c46e5b9b624a",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 1,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "fixture_results": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

@@ -624,6 +624,7 @@ lean4/Reasoning/SourceReadouts.lean text eol=lf
 dag/derivations/integration/agent4_source_readouts/**/*.lean text eol=lf
 dag/derivations/integration/agent4_source_readouts/**/lakefile.toml text eol=lf
 dag/derivations/integration/agent4_source_readouts/lakefile.toml text eol=lf
+/dag/derivations/integration/agent2_grade_one_remaining/lakefile.toml text eol=lf
 
 dag/derivations/integration/agent3_grade_one_fixtures/lakefile.toml text eol=lf
 lean4/Reasoning/GradeOne/BudgetGate.lean text eol=lf

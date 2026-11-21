@@ -9165,7 +9165,7 @@
       "module": "Reasoning.FiniteAuditControls",
       "source": "lean4/Reasoning/FiniteAuditControls.lean",
       "receipt": "dag/derivations/integration/agent2_grade_one_remaining/FiniteAuditControls.json",
-      "theorems_checked": 9,
+      "theorems_checked": 10,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -9314,6 +9314,94 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.ArithmeticControls",
+      "source": "lean4/Reasoning/ArithmeticControls.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ArithmeticControls.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.FiniteImageAndRoots",
+      "source": "lean4/Reasoning/FiniteImageAndRoots.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/FiniteImageAndRoots.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.RankAndSectorModels",
+      "source": "lean4/Reasoning/RankAndSectorModels.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RankAndSectorModels.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.AccountabilityEvaluations",
+      "source": "lean4/Reasoning/AccountabilityEvaluations.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/AccountabilityEvaluations.json",
+      "theorems_checked": 1,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.ExactRationalReplays",
+      "source": "lean4/Reasoning/ExactRationalReplays.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ExactRationalReplays.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.OrderedPolynomialControls",
+      "source": "lean4/Reasoning/OrderedPolynomialControls.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.json",
+      "theorems_checked": 17,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.PhaseAndAmplitude",
+      "source": "lean4/Reasoning/PhaseAndAmplitude.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.DiagonalResidualCounterexample",
+      "source": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
     }
   ],
   "nodes": [
@@ -71440,10 +71528,10 @@
       "id": "OWE-3753",
       "code": "INTAKE-3753",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "bulk_kitaev_invariant(t, Delta, mu) returns the sign of (mu + 2t)(mu - 2t), and None when that product is …",
-      "statement": "Recovered claim (low value): bulk_kitaev_invariant(t, Delta, mu) returns the sign of (mu + 2t)(mu - 2t), and None when that product is 0 or when Delta = 0 and the product is <= 0. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/bulk-kitaev-invariant-closed-form; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31753 (kitaev_cases). Recovered claim (low value): bulk_kitaev_invariant(t, Delta, mu) returns the sign of (mu + 2t)(mu - 2t), and None when that product is 0 or when Delta = 0 and the product is <= 0. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/bulk-kitaev-invariant-closed-form; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -71457,7 +71545,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -73723,10 +73812,10 @@
       "id": "OWE-3844",
       "code": "INTAKE-3844",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Interval dependency in recursive Neville: nodes 0, 2, 1, samples in [-1,1], evaluation at 3: recursive …",
-      "statement": "Recovered claim (low value): Interval dependency in recursive Neville: nodes 0, 2, 1, samples in [-1,1], evaluation at 3: recursive interval propagation gives [-13, 13] while the tight Lagrange enclosure sum |L_i(3)| = 1 + 3 + 3 gives [-7, 7]; a designated target 10 lies in the recursive box but not the tight one, so the independent Lagrange replay refuses it. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/neville-interval-dependency-gap; main carries only a special case or weaker form (DER-181). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31753 (neville_interval). Recovered claim (low value): Interval dependency in recursive Neville: nodes 0, 2, 1, samples in [-1,1], evaluation at 3: recursive interval propagation gives [-13, 13] while the tight Lagrange enclosure sum |L_i(3)| = 1 + 3 + 3 gives [-7, 7]; a designated target 10 lies in the recursive box but not the tight one, so the independent Lagrange replay refuses it. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/neville-interval-dependency-gap; main carries only a special case or weaker form (DER-181). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -73740,7 +73829,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -74548,10 +74638,10 @@
       "id": "OWE-3877",
       "code": "INTAKE-3877",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "H(F_p) with cocycle inv2*omega: for p = 3 and 5 and every central character c, the Schroedinger action …",
-      "statement": "Recovered claim (low value): H(F_p) with cocycle inv2*omega: for p = 3 and 5 and every central character c, the Schroedinger action satisfies the representation law on all group pairs, checked exhaustively. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/heisenberg-schroedinger-law; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31877 (schroedinger_difference, prime_characters). Recovered claim (low value): H(F_p) with cocycle inv2*omega: for p = 3 and 5 and every central character c, the Schroedinger action satisfies the representation law on all group pairs, checked exhaustively. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-0.map.json as qm_python-0/heisenberg-schroedinger-law; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -74565,7 +74655,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -75429,10 +75520,10 @@
       "id": "OWE-3912",
       "code": "INTAKE-3912",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The projection P = [[1/2,1/2,0],[1/2,1/2,0],[0,0,1]] has zero curvature in this module's sense yet loses a …",
-      "statement": "Recovered claim (low value): The projection P = [[1/2,1/2,0],[1/2,1/2,0],[0,0,1]] has zero curvature in this module's sense yet loses a question (it merges two states that a question separates). Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/zero-curvature-question-loss; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31753 (flat_projection). Recovered claim (low value): The projection P = [[1/2,1/2,0],[1/2,1/2,0],[0,0,1]] has zero curvature in this module's sense yet loses a question (it merges two states that a question separates). Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/zero-curvature-question-loss; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -75446,7 +75537,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -75579,10 +75671,10 @@
       "id": "OWE-3918",
       "code": "INTAKE-3918",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Nodes 1/16, 1/36, 1/64; Neville weights (4/15, -81/35, 64/21) with moments 1, 0, 0 (sum |w| = 197/35)",
-      "statement": "Recovered claim (low value): Nodes 1/16, 1/36, 1/64; Neville weights (4/15, -81/35, 64/21) with moments 1, 0, 0 (sum |w| = 197/35). A remainder function vanishing at all three nodes has H(0) = -1/36864, so samples at the nodes do not determine the remainder at 0. The extrapolation value is 99562368/35. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/neville-node-vanishing-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31918 (neville_moments). The supplied samples give 20241820/7. The extrapolate 99562368/35 in the source is false. Recovered claim (low value): Nodes 1/16, 1/36, 1/64; Neville weights (4/15, -81/35, 64/21) with moments 1, 0, 0 (sum |w| = 197/35). A remainder function vanishing at all three nodes has H(0) = -1/36864, so samples at the nodes do not determine the remainder at 0. The extrapolation value is 99562368/35. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/neville-node-vanishing-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -75596,7 +75688,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -75729,10 +75822,10 @@
       "id": "OWE-3924",
       "code": "INTAKE-3924",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "With C_P(x) = ||x - P x||_1 and a checked pairwise premise ||P rho - P sigma||_1 <= L ||rho - sigma||_1: …",
-      "statement": "Recovered claim (low value): With C_P(x) = ||x - P x||_1 and a checked pairwise premise ||P rho - P sigma||_1 <= L ||rho - sigma||_1: C_P(rho) >= C_P(sigma) - (1 + L) ||rho - sigma||_1. A failed premise is a refusal even when the conclusion holds. Receipt E8: rho = (1,2), sigma = (1,0), P = diag(1,0), L = 1/2 gives source distance 2, projection distance 0, C_P(rho) = 2 and lower bound -3. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/projection-transfer-reverse-triangle; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31918 (transfer, transfer_control, projected_distances). Recovered claim (low value): With C_P(x) = ||x - P x||_1 and a checked pairwise premise ||P rho - P sigma||_1 <= L ||rho - sigma||_1: C_P(rho) >= C_P(sigma) - (1 + L) ||rho - sigma||_1. A failed premise is a refusal even when the conclusion holds. Receipt E8: rho = (1,2), sigma = (1,0), P = diag(1,0), L = 1/2 gives source distance 2, projection distance 0, C_P(rho) = 2 and lower bound -3. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/projection-transfer-reverse-triangle; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -75746,7 +75839,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -77530,10 +77624,10 @@
       "id": "OWE-3995",
       "code": "INTAKE-3995",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Normalized nonconstant harmonic amplitude sqrt(3/7)(1+x) on (0,1) satisfies both interior classical …",
-      "statement": "Recovered claim (low value): Normalized nonconstant harmonic amplitude sqrt(3/7)(1+x) on (0,1) satisfies both interior classical equations exactly. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md (sha256 1f9a0c2621eb), Proposal 3, failed attempts. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31877 (harmonic_normalization). Recovered claim (low value): Normalized nonconstant harmonic amplitude sqrt(3/7)(1+x) on (0,1) satisfies both interior classical equations exactly. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md (sha256 1f9a0c2621eb), Proposal 3, failed attempts. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -77547,7 +77641,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -77580,10 +77675,10 @@
       "id": "OWE-3997",
       "code": "INTAKE-3997",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Qubit reports (tr rho X, tr rho Z) have a common PSD state iff x^2+z^2 <= 1; s(1,1) has u=(1,-2) with u^T …",
-      "statement": "Recovered claim (low value): Qubit reports (tr rho X, tr rho Z) have a common PSD state iff x^2+z^2 <= 1; s(1,1) has u=(1,-2) with u^T s u = -1. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md (sha256 1f9a0c2621eb), Proposal 4, App. B. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31997 (qubit_determinant, disk_coordinates). Recovered claim (low value): Qubit reports (tr rho X, tr rho Z) have a common PSD state iff x^2+z^2 <= 1; s(1,1) has u=(1,-2) with u^T s u = -1. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md (sha256 1f9a0c2621eb), Proposal 4, App. B. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -77597,7 +77692,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -77631,10 +77727,10 @@
       "id": "OWE-3999",
       "code": "INTAKE-3999",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Coercivity cannot be dropped: K e_n = e_n/n on l^2 is bounded symmetric nonnegative with zero kernel but …",
-      "statement": "Recovered claim (low value): Coercivity cannot be dropped: K e_n = e_n/n on l^2 is bounded symmetric nonnegative with zero kernel but no uniform residual bound. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md (sha256 481501b8585b), B3 section 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31999 (diagonal_symmetric, diagonal_nonnegative, bounded_on_square_summable, zero_kernel, no_lower_bound, reciprocal_weights). Recovered claim (low value): Coercivity cannot be dropped: K e_n = e_n/n on l^2 is bounded symmetric nonnegative with zero kernel but no uniform residual bound. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md (sha256 481501b8585b), B3 section 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -77648,7 +77744,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -77656,10 +77753,10 @@
       "id": "OWE-4000",
       "code": "INTAKE-4000",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Complex Hermitian freedom cannot repair the qubit (1,1) report: det = -1/4 - t^2 < 0.",
-      "statement": "Recovered claim (low value): Complex Hermitian freedom cannot repair the qubit (1,1) report: det = -1/4 - t^2 < 0. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md (sha256 481501b8585b), B4 section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31997 (negative_free_coordinate). Recovered claim (low value): Complex Hermitian freedom cannot repair the qubit (1,1) report: det = -1/4 - t^2 < 0. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md (sha256 481501b8585b), B4 section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -77673,7 +77770,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md"
+          "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -78041,7 +78139,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Two binary singleton-mean reports: affinity would force delta++ + delta-- = delta+- + delta-+, so no …",
-      "statement": "Resolved by DER-31662 (incompatible_diagonals). Recovered claim (low value): Two binary singleton-mean reports: affinity would force delta++ + delta-- = delta+- + delta-+, so no admissibility-preserving affine section. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md (sha256 a733daeecc8f), B4 response. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31662 (incompatible_diagonals, no_affine_section). Recovered claim (low value): Two binary singleton-mean reports: affinity would force delta++ + delta-- = delta+- + delta-+, so no admissibility-preserving affine section. Read in dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md (sha256 a733daeecc8f), B4 response. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78189,10 +78287,10 @@
       "id": "OWE-4021",
       "code": "INTAKE-4021",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared …",
-      "statement": "Recovered claim (low value): Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared interval 16 elapse 4+4=8; rational boost ((5t-3x)/4,(5x-3t)/4) preserves t^2-x^2 and sends (0,4) to (-3,5). Read in dag/derivations/06_wdp/clock_comparison/README.md (sha256 cdec01b383bf), Where relativity enters. A check exists (code/rust/tests/port/wdp/clock_comparison.rs (squared_interval / boosted_dt asserts)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31918 (clock_witness). Recovered claim (low value): Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared interval 16 elapse 4+4=8; rational boost ((5t-3x)/4,(5x-3t)/4) preserves t^2-x^2 and sends (0,4) to (-3,5). Read in dag/derivations/06_wdp/clock_comparison/README.md (sha256 cdec01b383bf), Where relativity enters. A check exists (code/rust/tests/port/wdp/clock_comparison.rs (squared_interval / boosted_dt asserts)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78206,7 +78304,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/clock_comparison/README.md"
+          "dag/derivations/06_wdp/clock_comparison/README.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -78214,10 +78313,10 @@
       "id": "OWE-4022",
       "code": "INTAKE-4022",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "[model] Matched products: for nonnegative costs min of product = product of minima (control (2,3),(5,7) -> …",
-      "statement": "Recovered claim (low value): [model] Matched products: for nonnegative costs min of product = product of minima (control (2,3),(5,7) -> 10); fails with negative costs ((-1,2),(-3,1)). Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31997 (attained_products, signed_product_control). Recovered claim (low value): [model] Matched products: for nonnegative costs min of product = product of minima (control (2,3),(5,7) -> 10); fails with negative costs ((-1,2),(-3,1)). Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78231,7 +78330,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md"
+          "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -78265,10 +78365,10 @@
       "id": "OWE-4024",
       "code": "INTAKE-4024",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "[model] Conjugate pairing via q=(1+i)/2: z+=q a_i, z-=conj(q a_i) gives paired coordinates with sector …",
-      "statement": "Recovered claim (low value): [model] Conjugate pairing via q=(1+i)/2: z+=q a_i, z-=conj(q a_i) gives paired coordinates with sector mass p_i without sqrt 2. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31997 (paired_sector_mass). Recovered claim (low value): [model] Conjugate pairing via q=(1+i)/2: z+=q a_i, z-=conj(q a_i) gives paired coordinates with sector mass p_i without sqrt 2. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78282,7 +78382,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md"
+          "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -78290,10 +78391,10 @@
       "id": "OWE-4025",
       "code": "INTAKE-4025",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "[model] Normalized composition p_i = sum_k alpha_k p_i^(k) with alpha_k proportional to w_k A_k (weight …",
-      "statement": "Recovered claim (low value): [model] Normalized composition p_i = sum_k alpha_k p_i^(k) with alpha_k proportional to w_k A_k (weight times component total), not to w_k alone. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31997 (mass_mixture). Recovered claim (low value): [model] Normalized composition p_i = sum_k alpha_k p_i^(k) with alpha_k proportional to w_k A_k (weight times component total), not to w_k alone. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78307,7 +78408,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md"
+          "dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -78565,10 +78667,10 @@
       "id": "OWE-4036",
       "code": "INTAKE-4036",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq)",
-      "statement": "Recovered claim (low value): Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31997 (four_readout_bound). Recovered claim (low value): Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78582,7 +78684,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md"
+          "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -78640,10 +78743,10 @@
       "id": "OWE-4039",
       "code": "INTAKE-4039",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Upstream (R): Ptolemy inequality fails for l1 and l-infinity",
-      "statement": "Recovered claim (low value): Upstream (R): Ptolemy inequality fails for l1 and l-infinity Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Ptolemy row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31753 (ptolemy_witnesses). Recovered claim (low value): Upstream (R): Ptolemy inequality fails for l1 and l-infinity Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Ptolemy row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78657,7 +78760,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md"
+          "dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -79354,10 +79458,10 @@
       "id": "OWE-4067",
       "code": "INTAKE-4067",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Quotient defect Def(q) = |X| - |q(X)| vanishes iff q is injective on finite X",
-      "statement": "Recovered claim (low value): Quotient defect Def(q) = |X| - |q(X)| vanishes iff q is injective on finite X Read in dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md (sha256 a8abd7a171b3), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-32067 (image_mem, image_bound, defect_iff_injective). Recovered claim (low value): Quotient defect Def(q) = |X| - |q(X)| vanishes iff q is injective on finite X Read in dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md (sha256 a8abd7a171b3), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -79371,7 +79475,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md"
+          "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -79482,10 +79587,10 @@
       "id": "OWE-4072",
       "code": "INTAKE-4072",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + …",
-      "statement": "Recovered claim (low value): Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + eta_k (evaluated as declared; soundness not shown) Read in dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md (sha256 e22b8c889fa6), 1.2. A check exists (code/rust/src/wdp/chapters/ch13_measurement_extension.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31918 (affine_stages). Recovered claim (low value): Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + eta_k (evaluated as declared; soundness not shown) Read in dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md (sha256 e22b8c889fa6), 1.2. A check exists (code/rust/src/wdp/chapters/ch13_measurement_extension.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -79499,7 +79604,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md"
+          "dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -79507,10 +79613,10 @@
       "id": "OWE-4073",
       "code": "INTAKE-4073",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive …",
-      "statement": "Recovered claim (low value): On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive interference) Read in dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md (sha256 093cd4ba47c4), 1.2, 1.5. The reader could not decide whether a node carries it (integer analogue lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean:fsum_eq_zero_iff; rational check in code/rust/src/wdp/chapters/ch17_weighted_histories.rs; not in TFQ-0594 statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31918 (weighted_sum_zero). Recovered claim (low value): On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive interference) Read in dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md (sha256 093cd4ba47c4), 1.2, 1.5. The reader could not decide whether a node carries it (integer analogue lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean:fsum_eq_zero_iff; rational check in code/rust/src/wdp/chapters/ch17_weighted_histories.rs; not in TFQ-0594 statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -79524,7 +79630,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md"
+          "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -79582,10 +79689,10 @@
       "id": "OWE-4076",
       "code": "INTAKE-4076",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For 1<=C<B the set {G PSD, rank G<=C} is nonconvex: G1=sum_{i<=C} e_i e_i^T, G2=sum_{2..C+1} e_i e_i^T …",
-      "statement": "Recovered claim (low value): For 1<=C<B the set {G PSD, rank G<=C} is nonconvex: G1=sum_{i<=C} e_i e_i^T, G2=sum_{2..C+1} e_i e_i^T have rank C, midpoint rank C+1; C=0 gives {0}, C>=B redundant. Read in dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md (sha256 053533d8f4b1), sec. 3 item 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-32076 (diagonal_nonconvex, rank_boundaries). Recovered claim (low value): For 1<=C<B the set {G PSD, rank G<=C} is nonconvex: G1=sum_{i<=C} e_i e_i^T, G2=sum_{2..C+1} e_i e_i^T have rank C, midpoint rank C+1; C=0 gives {0}, C>=B redundant. Read in dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md (sha256 053533d8f4b1), sec. 3 item 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -79599,7 +79706,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md"
+          "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -82606,10 +82714,10 @@
       "id": "OWE-4193",
       "code": "INTAKE-4193",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Q has no square root of 3 (so rational boosts need Pythagorean pairs)",
-      "statement": "Recovered claim (low value): Q has no square root of 3 (so rational boosts need Pythagorean pairs) Read in dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md (sha256 ff3486c0d159), Lorentz section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-32067 (dvd_of_square, sqrt_three). Recovered claim (low value): Q has no square root of 3 (so rational boosts need Pythagorean pairs) Read in dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md (sha256 ff3486c0d159), Lorentz section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -82623,7 +82731,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md"
+          "dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -82806,10 +82915,10 @@
       "id": "OWE-4201",
       "code": "INTAKE-4201",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Rust fixtures F01-F15",
-      "statement": "Recovered claim (low value): Rust fixtures F01-F15 Read in dag/derivations/integration/der_349_accountability_instances.md (sha256 b1134ddfb061), fixtures. A check exists (code/rust/src/checks/checks_g05 tests/test_accountability_fixtures.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-32201 (fixture_results). Recovered claim (low value): Rust fixtures F01-F15 Read in dag/derivations/integration/der_349_accountability_instances.md (sha256 b1134ddfb061), fixtures. A check exists (code/rust/src/checks/checks_g05 tests/test_accountability_fixtures.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -82823,7 +82932,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/der_349_accountability_instances.md"
+          "dag/derivations/integration/der_349_accountability_instances.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -83363,10 +83473,10 @@
       "id": "OWE-4223",
       "code": "INTAKE-4223",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Strict descent without termination",
-      "statement": "Recovered claim (low value): Strict descent without termination Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-31753 (halving_never_ends). Recovered claim (low value): Strict descent without termination Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -83380,7 +83490,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md"
+          "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     },
@@ -160794,6 +160905,7 @@
           "count_gap",
           "odd_triangle",
           "incompatible_diagonals",
+          "no_affine_section",
           "permutation_starts",
           "terminal_mean"
         ],
@@ -163254,6 +163366,283 @@
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md",
           "code/rust/src/homology/src/tfqm/l5a_challenges.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-31753",
+      "code": "GRADE1-AGENT2-3753",
+      "title": "Kitaev signs, interval arithmetic, projection fibres, metric defects and halving",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Kitaev signs, interval arithmetic, projection fibres, metric defects and halving. Checked declarations and their per-target source terms are listed in the linked results table.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ArithmeticControls.lean",
+        "lean_module": "Reasoning.ArithmeticControls",
+        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/ArithmeticControls.json",
+        "lean_theorems": [
+          "kitaev_cases",
+          "ptolemy_witnesses",
+          "flat_projection",
+          "neville_interval",
+          "zero_nonnegative_sum",
+          "halving_never_ends",
+          "diagonal_has_no_gap"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-32067",
+      "code": "GRADE1-AGENT2-4067",
+      "title": "Finite image defect and the rational square root obstruction",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_CHAPTER",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Finite image defect and the rational square root obstruction. Checked declarations and their per-target source terms are listed in the linked results table.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteImageAndRoots.lean",
+        "lean_module": "Reasoning.FiniteImageAndRoots",
+        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/FiniteImageAndRoots.json",
+        "lean_theorems": [
+          "image_mem",
+          "image_bound",
+          "full_image",
+          "defect_zero",
+          "defect_iff_injective",
+          "dvd_of_square",
+          "sqrt_three"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-32076",
+      "code": "GRADE1-AGENT2-4076",
+      "title": "Diagonal ranks of shifted projections and their midpoint",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Diagonal ranks of shifted projections and their midpoint. Checked declarations and their per-target source terms are listed in the linked results table.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RankAndSectorModels.lean",
+        "lean_module": "Reasoning.RankAndSectorModels",
+        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/RankAndSectorModels.json",
+        "lean_theorems": [
+          "front_rank",
+          "shifted_rank",
+          "diagonal_nonconvex",
+          "rank_boundaries"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-32201",
+      "code": "GRADE1-AGENT2-4201",
+      "title": "Accountability fixtures F01 through F15",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Accountability fixtures F01 through F15. Checked declarations and their per-target source terms are listed in the linked results table.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AccountabilityEvaluations.lean",
+        "lean_module": "Reasoning.AccountabilityEvaluations",
+        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/AccountabilityEvaluations.json",
+        "lean_theorems": [
+          "fixture_results"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-31918",
+      "code": "GRADE1-AGENT2-3918",
+      "title": "Three-node extrapolation, metric transfer, rational boosts and calibration",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Three-node extrapolation, metric transfer, rational boosts and calibration. Checked declarations and their per-target source terms are listed in the linked results table.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactRationalReplays.lean",
+        "lean_module": "Reasoning.ExactRationalReplays",
+        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/ExactRationalReplays.json",
+        "lean_theorems": [
+          "clock_witness",
+          "neville_moments",
+          "affine_stages",
+          "weighted_sum_zero",
+          "transfer",
+          "transfer_control",
+          "projected_distances",
+          "unequal_component_totals"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-31997",
+      "code": "GRADE1-AGENT2-3997",
+      "title": "Ordered-field bounds on four readouts, qubit reports, paired mass and product costs",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "8_ONE_WAY_OF_SEEING_SEAM",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Ordered-field bounds on four readouts, qubit reports, paired mass and product costs. Checked declarations and their per-target source terms are listed in the linked results table.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/OrderedPolynomialControls.lean",
+        "lean_module": "Reasoning.OrderedPolynomialControls",
+        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.json",
+        "lean_theorems": [
+          "atom_val",
+          "add_val",
+          "sub_val",
+          "mul_val",
+          "balance_eq",
+          "square_nonneg",
+          "conjugate_pair",
+          "paired_sector_mass",
+          "qubit_determinant",
+          "two_readout_bound",
+          "four_readout_bound",
+          "mass_mixture",
+          "attained_products",
+          "signed_product_control",
+          "report_disk",
+          "disk_coordinates",
+          "negative_free_coordinate"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-31877",
+      "code": "GRADE1-AGENT2-3877",
+      "title": "Schrödinger character phases and interior harmonic normalization",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Schrödinger character phases and interior harmonic normalization. Checked declarations and their per-target source terms are listed in the linked results table.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/PhaseAndAmplitude.lean",
+        "lean_module": "Reasoning.PhaseAndAmplitude",
+        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.json",
+        "lean_theorems": [
+          "schroedinger_difference",
+          "prime_characters",
+          "harmonic_normalization",
+          "qubit_witness",
+          "invisible_coordinate"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-31999",
+      "code": "GRADE1-AGENT2-3999",
+      "title": "Reciprocal diagonal without a positive lower residual bound on square-summable sequences",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Reciprocal diagonal without a positive lower residual bound on square-summable sequences. Checked declarations and their per-target source terms are listed in the linked results table.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/DiagonalResidualCounterexample.lean",
+        "lean_module": "Reasoning.DiagonalResidualCounterexample",
+        "receipt_json": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.json",
+        "lean_theorems": [
+          "square_nonneg",
+          "diagonal_symmetric",
+          "diagonal_nonnegative",
+          "partial_contraction",
+          "bounded_on_square_summable",
+          "zero_kernel",
+          "basis_energy",
+          "unit_basis_energy",
+          "no_lower_bound",
+          "height_ge_one",
+          "positive_scale_lt",
+          "reciprocal_weights"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_one_remaining/README.md"
         ]
       }
     }
@@ -220383,7 +220772,7 @@
       "from": "DER-16784",
       "to": "OWE-3820",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16784 (section_round_trip). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220407,13 +220796,13 @@
       "from": "DER-16785",
       "to": "OWE-3981",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16785 (single_link_descent). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "DER-16785",
       "to": "OWE-3982",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16785 (crossed_link_descent). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220431,13 +220820,13 @@
       "from": "DER-16786",
       "to": "OWE-3983",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16786 (three_point_section). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "DER-16786",
       "to": "OWE-3986",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16786 (three_point_section, failed_involution_needs_three). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220455,7 +220844,7 @@
       "from": "DER-16787",
       "to": "OWE-3988",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16787 (incompatible_possibilities). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220473,13 +220862,13 @@
       "from": "DER-16788",
       "to": "OWE-3963",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16788 (full_reset_merges). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "DER-16788",
       "to": "OWE-3965",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16788 (swap_and_reset). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220497,7 +220886,7 @@
       "from": "DER-16789",
       "to": "OWE-3964",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16789 (deletion_countermodels). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220515,7 +220904,7 @@
       "from": "DER-16790",
       "to": "OWE-4055",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16790 (binary_and_ternary_faults). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -220533,7 +220922,7 @@
       "from": "DER-16791",
       "to": "OWE-4084",
       "kind": "extends_to",
-      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+      "note": "Resolved by DER-16791 (no_downstream_refinement). Discharges the target on the terms of the corresponding Lean declaration."
     },
     {
       "from": "OWE-01",
@@ -224445,7 +224834,7 @@
       "from": "DER-31662",
       "to": "OWE-4015",
       "kind": "extends_to",
-      "note": "Resolved by DER-31662 (incompatible_diagonals)."
+      "note": "Resolved by DER-31662 (incompatible_diagonals, no_affine_section)."
     },
     {
       "from": "DER-31662",
@@ -225622,6 +226011,324 @@
       "to": "OWE-4836",
       "kind": "extends_to",
       "note": "Discharges the recovered obligation on the terms of the checked declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-31753",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core verification host."
+    },
+    {
+      "from": "DER-114",
+      "to": "DER-31753",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-181",
+      "to": "DER-31753",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-261",
+      "to": "DER-31753",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-69",
+      "to": "DER-31753",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-85",
+      "to": "DER-31753",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-31753",
+      "to": "OWE-3753",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31753 (kitaev_cases)."
+    },
+    {
+      "from": "DER-31753",
+      "to": "OWE-3844",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31753 (neville_interval)."
+    },
+    {
+      "from": "DER-31753",
+      "to": "OWE-3912",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31753 (flat_projection)."
+    },
+    {
+      "from": "DER-31753",
+      "to": "OWE-4039",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31753 (ptolemy_witnesses)."
+    },
+    {
+      "from": "DER-31753",
+      "to": "OWE-4223",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31753 (halving_never_ends)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-32067",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core verification host."
+    },
+    {
+      "from": "TFQ-0538",
+      "to": "DER-32067",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "TFQ-0617",
+      "to": "DER-32067",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-32067",
+      "to": "OWE-4067",
+      "kind": "extends_to",
+      "note": "Resolved by DER-32067 (image_mem, image_bound, defect_iff_injective)."
+    },
+    {
+      "from": "DER-32067",
+      "to": "OWE-4193",
+      "kind": "extends_to",
+      "note": "Resolved by DER-32067 (dvd_of_square, sqrt_three)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-32076",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core verification host."
+    },
+    {
+      "from": "DER-363",
+      "to": "DER-32076",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-32076",
+      "to": "OWE-4076",
+      "kind": "extends_to",
+      "note": "Resolved by DER-32076 (diagonal_nonconvex, rank_boundaries)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-32201",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core verification host."
+    },
+    {
+      "from": "DER-349",
+      "to": "DER-32201",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-32201",
+      "to": "OWE-4201",
+      "kind": "extends_to",
+      "note": "Resolved by DER-32201 (fixture_results)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-31918",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core verification host."
+    },
+    {
+      "from": "DER-181",
+      "to": "DER-31918",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-384",
+      "to": "DER-31918",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "TFQ-0590",
+      "to": "DER-31918",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "TFQ-0594",
+      "to": "DER-31918",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "TFQ-0607",
+      "to": "DER-31918",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-31918",
+      "to": "OWE-3918",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31918 (neville_moments). The supplied samples give 20241820/7. The extrapolate 99562368/35 in the source is false."
+    },
+    {
+      "from": "DER-31918",
+      "to": "OWE-3924",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31918 (transfer, transfer_control, projected_distances)."
+    },
+    {
+      "from": "DER-31918",
+      "to": "OWE-4021",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31918 (clock_witness)."
+    },
+    {
+      "from": "DER-31918",
+      "to": "OWE-4072",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31918 (affine_stages)."
+    },
+    {
+      "from": "DER-31918",
+      "to": "OWE-4073",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31918 (weighted_sum_zero)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-31997",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core verification host."
+    },
+    {
+      "from": "DER-84",
+      "to": "DER-31997",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-9137",
+      "to": "DER-31997",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-9154",
+      "to": "DER-31997",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-9159",
+      "to": "DER-31997",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-9160",
+      "to": "DER-31997",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-31997",
+      "to": "OWE-3997",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31997 (qubit_determinant, disk_coordinates)."
+    },
+    {
+      "from": "DER-31997",
+      "to": "OWE-4000",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31997 (negative_free_coordinate)."
+    },
+    {
+      "from": "DER-31997",
+      "to": "OWE-4022",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31997 (attained_products, signed_product_control)."
+    },
+    {
+      "from": "DER-31997",
+      "to": "OWE-4024",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31997 (paired_sector_mass)."
+    },
+    {
+      "from": "DER-31997",
+      "to": "OWE-4025",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31997 (mass_mixture)."
+    },
+    {
+      "from": "DER-31997",
+      "to": "OWE-4036",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31997 (four_readout_bound)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-31877",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core verification host."
+    },
+    {
+      "from": "DER-62",
+      "to": "DER-31877",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-9159",
+      "to": "DER-31877",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-31877",
+      "to": "OWE-3877",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31877 (schroedinger_difference, prime_characters)."
+    },
+    {
+      "from": "DER-31877",
+      "to": "OWE-3995",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31877 (harmonic_normalization)."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-31999",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned Lean core verification host."
+    },
+    {
+      "from": "DER-9160",
+      "to": "DER-31999",
+      "kind": "extends_to",
+      "note": "Supplies the registered comparison or source context in the per-target index."
+    },
+    {
+      "from": "DER-31999",
+      "to": "OWE-3999",
+      "kind": "extends_to",
+      "note": "Resolved by DER-31999 (diagonal_symmetric, diagonal_nonnegative, bounded_on_square_summable, zero_kernel, no_lower_bound, reciprocal_weights)."
     }
   ],
   "terms_catalog": {
@@ -225744,7 +226451,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1790,
+      "count": 1798,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -225757,9 +226464,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1790 derived results (checked by 21547 constructive Lean 4.33.0 theorems across 881 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1636 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4491-node derivation DAG is explicitly typed as DERIVED (1790), OWED (2691), or IMAGINED (10), all 21547 theorems across 881 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1798 derived results (checked by 21609 constructive Lean 4.33.0 theorems across 889 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1613 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4499-node derivation DAG is explicitly typed as DERIVED (1798), OWED (2691), or IMAGINED (10), all 21609 theorems across 889 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

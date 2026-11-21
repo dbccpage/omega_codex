@@ -10077,6 +10077,104 @@
       ],
       "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.ArithmeticControls",
+      "namespace": "Reasoning.ArithmeticControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ArithmeticControls.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.FiniteImageAndRoots",
+      "namespace": "Reasoning.FiniteImageAndRoots",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/FiniteImageAndRoots.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.RankAndSectorModels",
+      "namespace": "Reasoning.RankAndSectorModels",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RankAndSectorModels.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.AccountabilityEvaluations",
+      "namespace": "Reasoning.AccountabilityEvaluations",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/AccountabilityEvaluations.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.ExactRationalReplays",
+      "namespace": "Reasoning.ExactRationalReplays",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.RationalLorentzBoost",
+        "WitnessedDifference.ConstructiveRationalHost",
+        "WitnessedDifference.LocalCalculus"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ExactRationalReplays.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.OrderedPolynomialControls",
+      "namespace": "Reasoning.OrderedPolynomialControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveOrderedField"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.PhaseAndAmplitude",
+      "namespace": "Reasoning.PhaseAndAmplitude",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.DiagonalResidualCounterexample",
+      "namespace": "Reasoning.DiagonalResidualCounterexample",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveOrderedField"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.json",
+      "scoped_project": true
     }
   ]
 }
