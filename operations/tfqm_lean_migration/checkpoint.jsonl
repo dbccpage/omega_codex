@@ -2414,3 +2414,8 @@
 {"action": "added", "blob": "b160e15ed087667a2e923c4d09de18a495037c9e", "destination": "lean4/tfqm/WdpGrowthNoRepair.contract.score.yaml", "mode": "100644", "source": "WdpGrowthNoRepair.contract.score.yaml"}
 {"action": "added", "blob": "63bb14d8ba4699c75ebc474a5887015ee9f1ac4f", "destination": "lean4/tfqm/WdpGrowthNoRepair.lean", "mode": "100644", "source": "WdpGrowthNoRepair.lean"}
 {"action": "added", "blob": "3c78a028f4c2b07392411a0374cd041e19f7ce8e", "destination": "lean4/tfqm/WdpGrowthNoRepair.lean.doc.yaml", "mode": "100644", "source": "WdpGrowthNoRepair.lean.doc.yaml"}
+{"action": "added", "blob": "452aab2e7ce9f87f4f862b9b726be25edb1546bc", "destination": "lean4/tfqm/WdpProtectedQuestions.contract.score.yaml", "mode": "100644", "source": "WdpProtectedQuestions.contract.score.yaml"}
+{"action": "added", "blob": "aa1f953131fcef94d8e6e893f76671ade74fc95b", "destination": "lean4/tfqm/WdpProtectedQuestions.lean", "mode": "100644", "source": "WdpProtectedQuestions.lean"}
+{"action": "added", "blob": "ece5ef00c8283489f9624a1ae5593cfc602a4785", "destination": "lean4/tfqm/WdpProtectedQuestions.lean.doc.yaml", "mode": "100644", "source": "WdpProtectedQuestions.lean.doc.yaml"}
+{"action": "added", "blob": "74a1bbe0662a40112507e1a25198f7b44942d8a3", "destination": "lean4/tfqm/WdpQuotientSequence.contract.score.yaml", "mode": "100644", "source": "WdpQuotientSequence.contract.score.yaml"}
+{"action": "added", "blob": "4f6ffeb090aaba48fc09a1df7fdc62db81722aec", "destination": "lean4/tfqm/WdpQuotientSequence.lean", "mode": "100644", "source": "WdpQuotientSequence.lean"}
