@@ -559,3 +559,8 @@
 {"action": "added", "blob": "f9593ef5605b6c34d6cf6e4ca0cf3f8afb6fb942", "destination": "lean4/tfqm/FrontierEntanglingPhase.lean", "mode": "100644", "source": "FrontierEntanglingPhase.lean"}
 {"action": "added", "blob": "b28f988e6f056da394851e78e327619aa64dd36f", "destination": "lean4/tfqm/FrontierFiveQubitPerfectTensor.contract.score.yaml", "mode": "100644", "source": "FrontierFiveQubitPerfectTensor.contract.score.yaml"}
 {"action": "added", "blob": "8e5719eadb4b01394771b3fbcf5e9015a8d5f2a8", "destination": "lean4/tfqm/FrontierFiveQubitPerfectTensor.lean", "mode": "100644", "source": "FrontierFiveQubitPerfectTensor.lean"}
+{"action": "added", "blob": "afdc0147465de8a68121c67d6b4102d7b1c01feb", "destination": "lean4/tfqm/FrontierHappyMincut.contract.score.yaml", "mode": "100644", "source": "FrontierHappyMincut.contract.score.yaml"}
+{"action": "added", "blob": "75021290617177e971a940ef034866d56071ca70", "destination": "lean4/tfqm/FrontierHappyMincut.lean", "mode": "100644", "source": "FrontierHappyMincut.lean"}
+{"action": "added", "blob": "a9961f42506799989590fabcf108760830cd3c98", "destination": "lean4/tfqm/FrontierLinearExtension.contract.score.yaml", "mode": "100644", "source": "FrontierLinearExtension.contract.score.yaml"}
+{"action": "added", "blob": "44b56bdcf22f8e4d0e4eeced196747975511f131", "destination": "lean4/tfqm/FrontierLinearExtension.lean", "mode": "100644", "source": "FrontierLinearExtension.lean"}
+{"action": "added", "blob": "40e7955ac225caf6529d6e9980a91912e0f1acd2", "destination": "lean4/tfqm/FrontierLogicalReconstruction.contract.score.yaml", "mode": "100644", "source": "FrontierLogicalReconstruction.contract.score.yaml"}
