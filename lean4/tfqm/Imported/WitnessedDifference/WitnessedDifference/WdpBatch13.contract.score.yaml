@@ -1,0 +1,135 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean",
+      "sha256": "1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8"
+    },
+    "boundaries": [
+      "Exact finite/symbolic Lean 4 module or Lake configuration; no continuum or universal scope is claimed beyond proved declarations."
+    ],
+    "contract_id": "imported-wdp-wdpbatch13-build-v1",
+    "evidence": [
+      {
+        "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean",
+        "sha256": "1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "owned_invariants": [
+      "Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch13 elaborates with zero admissions."
+    ],
+    "purpose": "Imported WitnessedDifference formal module WdpBatch13 wired into lean4/lakefile.lean.",
+    "schema_id": "tfqm.source-contract.v1"
+  },
+  "contract_history": [
+    {
+      "bytes": 1065,
+      "original_paths": [
+        "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.contract.score.yaml#imported-wdp-wdpbatch13-build-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean\",\n    \"sha256\": \"1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8\"\n  },\n  \"boundaries\": [\n    \"Exact finite/symbolic Lean 4 module or Lake configuration; no continuum or universal scope is claimed beyond proved declarations.\"\n  ],\n  \"contract_id\": \"imported-wdp-wdpbatch13-build-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean\",\n      \"sha256\": \"1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch13 elaborates with zero admissions.\"\n  ],\n  \"purpose\": \"Imported WitnessedDifference formal module WdpBatch13 wired into lean4/lakefile.lean.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean",
+          "sha256": "1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8"
+        },
+        "boundaries": [
+          "Exact finite/symbolic Lean 4 module or Lake configuration; no continuum or universal scope is claimed beyond proved declarations."
+        ],
+        "contract_id": "imported-wdp-wdpbatch13-build-v1",
+        "evidence": [
+          {
+            "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean",
+            "sha256": "1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch13 elaborates with zero admissions."
+        ],
+        "purpose": "Imported WitnessedDifference formal module WdpBatch13 wired into lean4/lakefile.lean.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "e311406ff059cc960ef90c0d3b53dc6d9b935a4869b7e35d03b3e5d6c98ce4f8"
+    }
+  ],
+  "current_contract": "e311406ff059cc960ef90c0d3b53dc6d9b935a4869b7e35d03b3e5d6c98ce4f8",
+  "current_scoring": "60a8d883f0b0f67e9f054aa2813821b9046aafda8063c53f17a38b7101ba4ab5",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1866,
+      "original_paths": [
+        "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.contract.score.yaml#imported-wdp-wdpbatch13-build-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean\",\n    \"sha256\": \"1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8\"\n  },\n  \"assessment_id\": \"imported-wdp-wdpbatch13-build-v1\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Imported WitnessedDifference formal module WdpBatch13 wired into lean4/lakefile.lean.\",\n    \"G2\": \"Exact symbolic/formal Lean 4 kernel checking; zero floating-point operations.\",\n    \"G3\": \"Explicit module boundaries and zero admissions (no sorry, admit, native_decide, unsafe, or custom axiom).\",\n    \"G4\": \"lake build WdpWdpBatch13 (exit code 0; standard axioms only).\",\n    \"G5\": \"Self-contained Lean 4 module under lean4/lakefile.lean.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-09T11:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean\",\n      \"sha256\": \"1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch13 elaborates with zero admissions.\",\n  \"open_higher_grade_findings\": [\n    \"Bounded formal module receipt does not claim scope beyond its proved theorem statements.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean",
+          "sha256": "1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8"
+        },
+        "assessment_id": "imported-wdp-wdpbatch13-build-v1",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Imported WitnessedDifference formal module WdpBatch13 wired into lean4/lakefile.lean.",
+          "G2": "Exact symbolic/formal Lean 4 kernel checking; zero floating-point operations.",
+          "G3": "Explicit module boundaries and zero admissions (no sorry, admit, native_decide, unsafe, or custom axiom).",
+          "G4": "lake build WdpWdpBatch13 (exit code 0; standard axioms only).",
+          "G5": "Self-contained Lean 4 module under lean4/lakefile.lean."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-09T11:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/Imported/WitnessedDifference/WitnessedDifference/WdpBatch13.lean",
+            "sha256": "1075160ccd3aeb230a20325d26686ebb85863069de243dde7721ea74254440c8"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Module Imported.WitnessedDifference.WitnessedDifference.WdpBatch13 elaborates with zero admissions.",
+        "open_higher_grade_findings": [
+          "Bounded formal module receipt does not claim scope beyond its proved theorem statements."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "60a8d883f0b0f67e9f054aa2813821b9046aafda8063c53f17a38b7101ba4ab5"
+    }
+  ]
+}
