@@ -10546,6 +10546,19 @@
       "receipt": "dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json",
       "scoped_project": true,
       "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
+    },
+    {
+      "module": "GradeTwo.CallerBoundChild",
+      "namespace": "GradeTwo.CallerBoundChild.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "GradeTwo.RecoveredContracts"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/bound_child/receipt.json",
+      "scoped_project": true
     }
   ]
 }
