@@ -4,6 +4,8 @@ OWE-200 asks what Lean 4.33.1 can prove when declarations may depend on `propext
 
 The five unrestricted verdicts remain open. To use a countermodel to rule out a proof, every permitted derivation of a typed equality must preserve its meaning in that model. The latest review establishes the auxiliary forest recursion for one nested tree declaration. Constructing the main tree recursor in the set-coded fork and checking its two constructor equations is the next step for that declaration. [Nested recursor review](nested_recursors/README.md) · [Receipt](nested_recursors/receipt.json)
 
+For the exact native judgment, the five model verdicts, and the two tree equations you can work on next, see the [proof handoff](proof_handoff.md).
+
 ## Unique choice and binary selection
 
 This addresses the converse to
