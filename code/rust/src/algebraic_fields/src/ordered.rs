@@ -140,7 +140,7 @@ fn validated_sign(operation: &'static str, sign: i8, is_zero: bool) -> Result<i8
 /// diagonalisation. By Sylvester's law they do not depend on the diagonalisation.
 /// Counts are immutable and their sum is representable in usize.
 /// ```compile_fail
-/// use tfqm_linear_algebra::linear_algebra::ordered::Inertia;
+/// use algebraic_fields::linear_algebra::ordered::Inertia;
 /// let _ = Inertia { positive: usize::MAX, negative: 1, zero: 0 };
 /// ```
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]

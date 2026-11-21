@@ -17,7 +17,7 @@ doctest = false
 tfqm-errors = ["dep:tfqm_linear_algebra"]
 
 [dependencies]
-tfqm_linear_algebra = { path = "../../linear_algebra", optional = true }
+tfqm_linear_algebra = { package = "algebraic_fields", path = "../../../algebraic_fields", optional = true }
 engine_homology = { path = "../../../homology" }
 engine_holonomy = { path = "../../../discrete_holonomy" }
 serde = { version = "1.0", features = ["derive"] }

@@ -43,7 +43,7 @@ pub enum SmithError {
 #[derive(Debug, Clone, PartialEq, Eq)]
 /// Positive divisibility-ordered factors can only be admitted through checks.
 /// ```compile_fail
-/// use tfqm_linear_algebra::linear_algebra::smith_form::SmithDiagonal;
+/// use algebraic_fields::linear_algebra::smith_form::SmithDiagonal;
 /// let _ = SmithDiagonal { invariants: Vec::new() };
 /// ```
 pub struct SmithDiagonal {
@@ -82,12 +82,12 @@ impl SmithDiagonal {
 
 /// An owned dense result whose transforms were tracked and replayed.
 /// ```compile_fail
-/// use tfqm_linear_algebra::linear_algebra::smith_form::SmithNormalForm;
+/// use algebraic_fields::linear_algebra::smith_form::SmithNormalForm;
 /// let _ = SmithNormalForm { diagonal: panic!(), diagonal_matrix: panic!(),
 ///     u: panic!(), v: panic!() };
 /// ```
 /// ```
-/// use tfqm_linear_algebra::linear_algebra::{BasicMatrix, smith_form::{smith_normal_form_with_limits, SmithLimits, SmithError}};
+/// use algebraic_fields::linear_algebra::{BasicMatrix, smith_form::{smith_normal_form_with_limits, SmithLimits, SmithError}};
 /// use num_bigint::BigInt;
 /// let matrix = BasicMatrix::from_row_major(1, 1, vec![BigInt::from(6)])?;
 /// let form = smith_normal_form_with_limits(&matrix, SmithLimits::default())?;

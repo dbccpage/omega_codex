@@ -11,7 +11,7 @@ license = "PolyForm-Noncommercial-1.0.0"
 tfqm-errors = ["dep:tfqm_linear_algebra"]
 
 [dependencies]
-tfqm_linear_algebra = { path = "../tfqm_import/linear_algebra", optional = true }
+tfqm_linear_algebra = { package = "algebraic_fields", path = "../algebraic_fields", optional = true }
 engine_category_theory = { path = "../category_theory" }
 # Exact scalars (rationals, cyclotomic and quadratic fields, GF(2)) are owned by number theory;
 # exact matrices and elimination are owned by linear algebra. This crate builds group and

@@ -29,6 +29,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "algebraic_fields"
+version = "0.1.0"
+dependencies = [
+ "blake3",
+ "engine_number_theory",
+ "linear_algebra",
+ "nalgebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "anomalon_regge_hinge"
 version = "0.1.0"
 dependencies = [
@@ -772,6 +789,7 @@ dependencies = [
 name = "engine_general_relativity"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "engine_holonomy",
  "engine_homology",
  "engine_lie_theory",
@@ -782,7 +800,6 @@ dependencies = [
  "num-traits",
  "serde",
  "serde_json",
- "tfqm_linear_algebra",
  "thiserror",
 ]
 
@@ -822,6 +839,7 @@ dependencies = [
 name = "engine_homology"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "blake3",
  "engine_contracts",
  "engine_functional",
@@ -838,7 +856,6 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
- "tfqm_linear_algebra",
  "thiserror",
 ]
 
@@ -871,6 +888,7 @@ dependencies = [
 name = "engine_lie_theory"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "engine_category_theory",
  "engine_number_theory",
  "linear_algebra",
@@ -878,7 +896,6 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
- "tfqm_linear_algebra",
  "thiserror",
 ]
 
@@ -2911,23 +2928,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tfqm_linear_algebra"
-version = "0.1.0"
-dependencies = [
- "blake3",
- "engine_number_theory",
- "linear_algebra",
- "nalgebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "thiserror",
-]
-
-[[package]]
 name = "tfqm_local_green_global_red_lggr"
 version = "0.1.0"
 dependencies = [
@@ -3074,6 +3074,7 @@ dependencies = [
 name = "theory_of_finite_qm"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "blake3",
  "engine_category_theory",
  "engine_combinatorics",
@@ -3110,7 +3111,6 @@ dependencies = [
  "sha2",
  "tfqm_fsp",
  "tfqm_holonomy",
- "tfqm_linear_algebra",
  "tfqm_local_green_global_red_lggr",
  "tfqm_mub",
  "tfqm_wdp",

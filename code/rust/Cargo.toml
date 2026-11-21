@@ -17,7 +17,7 @@ members = [
     "src/homology",
     "src/quantum_physics",
     "src/omega_general_relativity",
-    "src/tfqm_import/linear_algebra",
+    "src/algebraic_fields",
     "src/discrete_holonomy",
     "src/sheaf_theory",
     "src/genesis_tm",
@@ -67,7 +67,7 @@ exclude = [
 default-members = [
     "src/core/omega_codex_kernels",
     "src/tfqm_import",
-    "src/tfqm_import/linear_algebra",
+    "src/algebraic_fields",
     "src/homology",
     "src/divergence",
     "src/code_manipulation",
@@ -87,6 +87,7 @@ blake3 = "1.5"
 hex = "0.4"
 nalgebra = "0.33"
 linear_algebra = { path = "src/linear_algebra" }
+algebraic_fields = { path = "src/algebraic_fields" }
 engine_homology = { path = "src/homology" }
 engine_policy = { path = "src/tfqm_import/engine/engine_policy" }
 engine_functional = { path = "src/functional" }

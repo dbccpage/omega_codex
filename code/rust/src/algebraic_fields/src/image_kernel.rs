@@ -175,8 +175,8 @@ impl<T: CheckedExactField> RawSubspaceBasis<T> {
 /// as the refusal, so a bad import cannot be what makes the refusal fail.
 ///
 /// ```
-/// use tfqm_linear_algebra::linear_algebra::basic_matrix::BasicMatrix;
-/// use tfqm_linear_algebra::linear_algebra::image_kernel::ExactRowReduction;
+/// use algebraic_fields::linear_algebra::basic_matrix::BasicMatrix;
+/// use algebraic_fields::linear_algebra::image_kernel::ExactRowReduction;
 /// use num_rational::Rational64;
 /// let a = BasicMatrix::from_row_major(2, 2, vec![
 ///     Rational64::new(2, 1),
@@ -188,8 +188,8 @@ impl<T: CheckedExactField> RawSubspaceBasis<T> {
 /// ```
 ///
 /// ```compile_fail,E0277
-/// use tfqm_linear_algebra::linear_algebra::basic_matrix::BasicMatrix;
-/// use tfqm_linear_algebra::linear_algebra::image_kernel::ExactRowReduction;
+/// use algebraic_fields::linear_algebra::basic_matrix::BasicMatrix;
+/// use algebraic_fields::linear_algebra::image_kernel::ExactRowReduction;
 /// let a = BasicMatrix::from_row_major(2, 2, vec![2_i64, 1, 1, 0]).unwrap();
 /// let _ = a.rank();
 /// ```

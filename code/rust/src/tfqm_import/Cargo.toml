@@ -14,7 +14,7 @@ path = "lib.rs"
 default = []
 
 [dependencies]
-tfqm_linear_algebra = { path = "linear_algebra" }
+tfqm_linear_algebra = { package = "algebraic_fields", path = "../algebraic_fields" }
 num-rational = { workspace = true, features = ["serde"] }
 num-bigint = { workspace = true, features = ["serde"] }
 num-traits = { workspace = true }
