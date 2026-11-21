@@ -549,3 +549,8 @@
 {"action": "added", "blob": "ab4fe8d893e3a668ccdf153d11c5a57840fd7d90", "destination": "lean4/tfqm/FreeMonoidNoniso.lean.doc.yaml", "mode": "100644", "source": "FreeMonoidNoniso.lean.doc.yaml"}
 {"action": "added", "blob": "cc5fbec444f2d61168e680fbdb2168ed2c970904", "destination": "lean4/tfqm/FreshLetterRecoveryContracts.contract.score.yaml", "mode": "100644", "source": "FreshLetterRecoveryContracts.contract.score.yaml"}
 {"action": "added", "blob": "59520c3768195c93a2d9c6d168d620a92ba46dae", "destination": "lean4/tfqm/FreshLetterRecoveryContracts.lean", "mode": "100644", "source": "FreshLetterRecoveryContracts.lean"}
+{"action": "added", "blob": "ec87175775dd5fa49b2b133412cf9681fb766f87", "destination": "lean4/tfqm/FrontierAreaSpectrum.contract.score.yaml", "mode": "100644", "source": "FrontierAreaSpectrum.contract.score.yaml"}
+{"action": "added", "blob": "c23a70e1ff1f846c33c758d742ced1257acb70bc", "destination": "lean4/tfqm/FrontierAreaSpectrum.lean", "mode": "100644", "source": "FrontierAreaSpectrum.lean"}
+{"action": "added", "blob": "f487e2f9fc8afc61ff791db7e34e99cebb2426f6", "destination": "lean4/tfqm/FrontierClassical6j.contract.score.yaml", "mode": "100644", "source": "FrontierClassical6j.contract.score.yaml"}
+{"action": "added", "blob": "d964adf393294c1e34288fd23151e5c3ab90cebf", "destination": "lean4/tfqm/FrontierClassical6j.lean", "mode": "100644", "source": "FrontierClassical6j.lean"}
+{"action": "added", "blob": "7f405bb8ed46fe372452531c92effc3b0ccfbfaf", "destination": "lean4/tfqm/FrontierDistinguishability.contract.score.yaml", "mode": "100644", "source": "FrontierDistinguishability.contract.score.yaml"}
