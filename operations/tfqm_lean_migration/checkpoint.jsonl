@@ -189,3 +189,8 @@
 {"action": "added", "blob": "a1d552569253aaba42c5f7e432566a309c4d4eb6", "destination": "lean4/tfqm/ChainRetraction.contract.score.yaml", "mode": "100644", "source": "ChainRetraction.contract.score.yaml"}
 {"action": "added", "blob": "16482f6f10f9afccd9aa9fe1b109506d60c615ac", "destination": "lean4/tfqm/ChainRetraction.lean", "mode": "100644", "source": "ChainRetraction.lean"}
 {"action": "added", "blob": "1961497ce5abc8bc4e3472a58d1b994bc8947734", "destination": "lean4/tfqm/ChainRetraction.lean.doc.yaml", "mode": "100644", "source": "ChainRetraction.lean.doc.yaml"}
+{"action": "added", "blob": "c06258546fce9e8e85b083e8a697b9f6be71d778", "destination": "lean4/tfqm/ChiralAnomalyInflow.contract.score.yaml", "mode": "100644", "source": "ChiralAnomalyInflow.contract.score.yaml"}
+{"action": "added", "blob": "83aa99ed7e5a2e43323c3680d7624ba264c746f3", "destination": "lean4/tfqm/ChiralAnomalyInflow.lean", "mode": "100644", "source": "ChiralAnomalyInflow.lean"}
+{"action": "added", "blob": "8ad98de7c9822c9cfce3009605528e34b533f6ff", "destination": "lean4/tfqm/ChiralSuperconductorCore.contract.score.yaml", "mode": "100644", "source": "ChiralSuperconductorCore.contract.score.yaml"}
+{"action": "added", "blob": "c342d0fbae4e3b1aa50ba4bf7f69e76ed237e983", "destination": "lean4/tfqm/ChiralSuperconductorCore.lean", "mode": "100644", "source": "ChiralSuperconductorCore.lean"}
+{"action": "reused", "blob": "dd5dbf3942bfabdab233d922cdc5fb2e093a4798", "destination": "lean4/CircleU1Import.contract.score.yaml", "mode": "100644", "source": "CircleU1Import.contract.score.yaml"}
