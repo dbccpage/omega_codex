@@ -74,7 +74,7 @@ theorem incompatible_possibilities :
     exact distinct true (left.symm.trans right)
 
 /-- OWE-3820. Take Y to be the image of the quotient. The round trip fixes all
-chosen representatives, is idempotent, and fixes every point iff its fibre is a singleton. -/
+chosen representatives, is idempotent, and fixes every point exactly when all fibres are singletons. -/
 theorem section_round_trip {X Y : Type} (q : X → Y) (s : Y → X) (sectionLaw : ∀ y, q (s y) = y) :
     (∀ y, s (q (s y)) = s y) ∧ (∀ x, s (q (s (q x))) = s (q x)) ∧
     ((∀ x, s (q x) = x) ↔ ∀ a b, q a = q b → a = b) := by
@@ -92,6 +92,8 @@ def chooseThree (b : Bool) : Fin 3 := if b then 1 else 0
 
 /-- OWE-3983 and the upper bound in OWE-3986. Index 2 is the extra true point. -/
 theorem three_point_section :
+    (readThree 0 = false ∧ readThree 1 = true ∧ readThree 2 = true) ∧
+    (chooseThree false = 0 ∧ chooseThree true = 1) ∧
     (∀ b, readThree (chooseThree b) = b) ∧
     mate readThree chooseThree 2 = 0 ∧
     mate readThree chooseThree (mate readThree chooseThree 2) = 1 ∧ (1 : Fin 3) ≠ 2 := by
