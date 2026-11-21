@@ -589,3 +589,8 @@
 {"action": "added", "blob": "fb30d490622255a9d67c1ff25a1813b756e696ba", "destination": "lean4/tfqm/GaugeAuthorForcingCore.lean", "mode": "100644", "source": "GaugeAuthorForcingCore.lean"}
 {"action": "added", "blob": "dc58abef04988f950cfa80e497ba0fbe7bd17fb0", "destination": "lean4/tfqm/GaugeBlackHoleRegularityObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeBlackHoleRegularityObstructions.contract.score.yaml"}
 {"action": "added", "blob": "567e8f80cd8d2c0cb6769b6ffa7bc2b03a083efe", "destination": "lean4/tfqm/GaugeBlackHoleRegularityObstructions.lean", "mode": "100644", "source": "GaugeBlackHoleRegularityObstructions.lean"}
+{"action": "added", "blob": "1ef3e5b52c35387153241be1588204397d0c4ddd", "destination": "lean4/tfqm/GaugeCalibrationAppendixChecks.contract.score.yaml", "mode": "100644", "source": "GaugeCalibrationAppendixChecks.contract.score.yaml"}
+{"action": "added", "blob": "af8c1fd22b2a967929a94d19f1fad96bf9f0de85", "destination": "lean4/tfqm/GaugeCalibrationAppendixChecks.lean", "mode": "100644", "source": "GaugeCalibrationAppendixChecks.lean"}
+{"action": "added", "blob": "9c6dfa79fa50a4c77777acb2b285a6f63cfdd707", "destination": "lean4/tfqm/GaugeChargePhaseDescent.contract.score.yaml", "mode": "100644", "source": "GaugeChargePhaseDescent.contract.score.yaml"}
+{"action": "added", "blob": "bd06f3883445d14fccd86d57a15458bd652a2cc1", "destination": "lean4/tfqm/GaugeChargePhaseDescent.lean", "mode": "100644", "source": "GaugeChargePhaseDescent.lean"}
+{"action": "added", "blob": "c5d5db7b27674db391c2801e2679c0b90742b1ef", "destination": "lean4/tfqm/GaugeConnectionMetricChoices.contract.score.yaml", "mode": "100644", "source": "GaugeConnectionMetricChoices.contract.score.yaml"}
