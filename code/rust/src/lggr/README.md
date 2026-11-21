@@ -18,11 +18,13 @@ cargo run -p lggr_derivations --bin lggr_derive      # re-derive the verdict of 
 |---|---|
 | `descent` | decoder-or-collision, evaluator defect (`lggr/descent.py`) |
 | `history` | telescoping, endpoint vs every-prefix, witness audit (`lggr/witnesses.py`) |
-| `linear` | exact Gaussian elimination, weighted-l1 certificates, cochain classes (`lggr/linear.py`) |
+| `linear` | weighted-l1 certificates and cochain classes using exact `linear_algebra` solves (`lggr/linear.py`) |
 | `transport` | commuting squares and chain retractions (`lggr/transport.py`) |
 | `streaming` | online fiber, prefix and cycle-closure monitors (`lggr/streaming.py`; practitioner fixtures in `src/practitioner.rs`) |
 | `minimax` | observer-fiber floor |
 | `bell` | CHSH, odd cycles, Mermin–Peres by exhaustive enumeration |
+| [evaluation](evaluation/lib.rs) | Named directed graphs from homology, matrix transport from holonomy, and path-kernel diagnostics |
+| [recovery](recovery/mod.rs) | Batch 01 finite witnesses, shared with `omega_codex_kernels::lggr_recovery` |
 | `selectors` | host elimination rule (`atlas/retired_code/operations_swarm/selectors.py`) |
 | `chain`, `canon` | canonical JSON, SHA-256 and hash-chained event logs (`atlas/retired_code/operations_swarm/hashing.py`) |
 

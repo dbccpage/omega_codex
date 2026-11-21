@@ -4,15 +4,15 @@
 //! PG-WDP-DEGREE1-WINDOW. Scope: graph windows with positive integer weights, integer d1 rows and an integer
 //! 1-cochain; Phi1 by vertex enumeration of the repair arrangement, with a primal potential and a dual vector as
 //! witnesses. No complex coefficients, no other norms, no derivation of the window. AuthorityEffect: None.
-use num_bigint::BigInt;
+use engine_number_theory::rational::ri as q;
+use linear_algebra::backend::basic_matrix::BasicMatrix;
+use linear_algebra::exact_field::{elimination, matrix};
+use linear_algebra::linear_algebra::image_kernel::{solve_in_image_with_rank, ImageMembership};
+use linear_algebra::linear_algebra::incidence_matrix::multigraph_incidence_matrix;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
 
-fn q(n: i64) -> BigRational {
-    BigRational::from_integer(BigInt::from(n))
-}
-
-fn fs(x: &BigRational) -> String {
+pub(super) fn fs(x: &BigRational) -> String {
     if x.denom().is_one() {
         x.numer().to_string()
     } else {
@@ -30,7 +30,7 @@ pub struct Window {
     pub h: Vec<i64>,
 }
 
-fn ints(s: &str) -> Option<Vec<i64>> {
+pub(super) fn ints(s: &str) -> Option<Vec<i64>> {
     if s == "-" {
         return Some(vec![]);
     }
@@ -62,93 +62,37 @@ pub fn parse_window<'a>(mut parts: impl Iterator<Item = &'a str>) -> Option<Wind
 
 /// Edge-by-vertex coboundary matrix (loop rows are zero).
 pub fn d0_rows(nv: usize, edges: &[(usize, usize)]) -> Vec<Vec<i64>> {
-    edges
-        .iter()
-        .map(|&(s, t)| {
-            let mut row = vec![0i64; nv];
-            if s != t {
-                row[s] = -1;
-                row[t] = 1;
-            }
-            row
-        })
+    let incidence = multigraph_incidence_matrix(nv, edges).expect("validated graph endpoints");
+    (0..incidence.rows())
+        .map(|i| incidence.as_slice()[i * nv..(i + 1) * nv].to_vec())
         .collect()
 }
 
-fn to_q(rows: &[Vec<i64>]) -> Vec<Vec<BigRational>> {
-    rows.iter().map(|r| r.iter().map(|&x| q(x)).collect()).collect()
+fn rational_matrix(rows: &[Vec<i64>]) -> BasicMatrix<BigRational> {
+    matrix::from_rows(rows.iter().map(|row| row.iter().copied().map(q).collect()).collect())
+        .expect("rectangular integer rows")
 }
 
 pub fn rank(rows: &[Vec<i64>]) -> usize {
-    let mut mat = to_q(rows);
-    let ncol = if mat.is_empty() { 0 } else { mat[0].len() };
-    let mut rk = 0;
-    for c in 0..ncol {
-        let piv = match (rk..mat.len()).find(|&i| !mat[i][c].is_zero()) {
-            Some(p) => p,
-            None => continue,
-        };
-        mat.swap(rk, piv);
-        for i in 0..mat.len() {
-            if i != rk && !mat[i][c].is_zero() {
-                let f = mat[i][c].clone() / mat[rk][c].clone();
-                let base = mat[rk].clone();
-                for j in 0..ncol {
-                    mat[i][j] = mat[i][j].clone() - f.clone() * base[j].clone();
-                }
-            }
-        }
-        rk += 1;
-    }
-    rk
+    elimination::rank(&rational_matrix(rows)).expect("exact rational rank")
 }
 
-/// Solve rows * x = rhs for linearly independent rows (free variables 0); None when dependent.
+/// Solve independent constraints with every free variable set to zero.
 fn solve_rows(rows: &[Vec<i64>], rhs: &[i64]) -> Option<Vec<BigRational>> {
-    let r = rows.len();
-    let n = rows[0].len();
-    let mut mat: Vec<Vec<BigRational>> = (0..r)
-        .map(|i| {
-            let mut row: Vec<BigRational> = rows[i].iter().map(|&x| q(x)).collect();
-            row.push(q(rhs[i]));
-            row
-        })
-        .collect();
-    let mut pivs = Vec::new();
-    let mut rk = 0;
-    for c in 0..n {
-        let piv = match (rk..r).find(|&i| !mat[i][c].is_zero()) {
-            Some(p) => p,
-            None => continue,
-        };
-        mat.swap(rk, piv);
-        let pv = mat[rk][c].clone();
-        for j in 0..=n {
-            mat[rk][j] = mat[rk][j].clone() / pv.clone();
-        }
-        for i in 0..r {
-            if i != rk && !mat[i][c].is_zero() {
-                let f = mat[i][c].clone();
-                let base = mat[rk].clone();
-                for j in 0..=n {
-                    mat[i][j] = mat[i][j].clone() - f.clone() * base[j].clone();
-                }
-            }
-        }
-        pivs.push(c);
-        rk += 1;
-        if rk == r {
-            break;
-        }
+    let matrix = rational_matrix(rows);
+    let rhs: Vec<_> = rhs.iter().copied().map(q).collect();
+    solution_at_rank(&matrix, &rhs, matrix.rows())
+}
+
+fn solution_at_rank(
+    matrix: &BasicMatrix<BigRational>,
+    rhs: &[BigRational],
+    required_rank: usize,
+) -> Option<Vec<BigRational>> {
+    match solve_in_image_with_rank(matrix, rhs).ok()? {
+        (rank, ImageMembership::InImage(witness)) if rank == required_rank => Some(witness.potential),
+        _ => None,
     }
-    if rk < r {
-        return None;
-    }
-    let mut x = vec![BigRational::zero(); n];
-    for (i, &c) in pivs.iter().enumerate() {
-        x[c] = mat[i][n].clone();
-    }
-    Some(x)
 }
 
 fn combos(m: usize, r: usize) -> Vec<Vec<usize>> {
@@ -211,37 +155,8 @@ pub fn phi1(nv: usize, edges: &[(usize, usize)], w: &[i64], h: &[i64]) -> BigRat
 
 /// Solve sum_j y_j cols[j] = rhs; None unless the solution exists and is unique.
 fn unique_solution(cols: &[Vec<i64>], rhs: &[BigRational]) -> Option<Vec<BigRational>> {
-    let r = cols.len();
-    let n = rhs.len();
-    let mut rows: Vec<Vec<BigRational>> = (0..n)
-        .map(|i| {
-            let mut row: Vec<BigRational> = (0..r).map(|j| q(cols[j][i])).collect();
-            row.push(rhs[i].clone());
-            row
-        })
-        .collect();
-    let mut used: Vec<usize> = Vec::new();
-    for j in 0..r {
-        let p = (0..n).find(|i| !used.contains(i) && !rows[*i][j].is_zero())?;
-        used.push(p);
-        let pivot = rows[p][j].clone();
-        for c in 0..=r {
-            rows[p][c] = rows[p][c].clone() / pivot.clone();
-        }
-        for i in 0..n {
-            if i != p && !rows[i][j].is_zero() {
-                let f = rows[i][j].clone();
-                let base = rows[p].clone();
-                for c in 0..=r {
-                    rows[i][c] = rows[i][c].clone() - f.clone() * base[c].clone();
-                }
-            }
-        }
-    }
-    if (0..n).any(|i| !used.contains(&i) && !rows[i][r].is_zero()) {
-        return None;
-    }
-    Some((0..r).map(|j| rows[used[j]][r].clone()).collect())
+    let matrix = matrix::from_fn(rhs.len(), cols.len(), |i, j| q(cols[j][i])).ok()?;
+    solution_at_rank(&matrix, rhs, matrix.cols())
 }
 
 /// Dual: maximum of y.h over d0^T y = 0, |y_e| <= w_e and the first maximising vertex y (same order as the Python producer).

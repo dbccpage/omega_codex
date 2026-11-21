@@ -5,7 +5,7 @@
   "debug_tests_passed": true,
   "release_tests_passed": true,
   "file_sha256": {
-    "code/rust/Cargo.toml": "17bdd820032cc712d6ee6b49309278c8c2df4a74497add4c5f44ed3e4f482f4c",
+    "code/rust/Cargo.toml": "35f74cf7724667febcb0998291be03b1fa1591fc7630879c1c3b992aa7575ca5",
     "code/rust/src/lib.rs": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
     "code/rust/tests/unit/test_kernels_unit.rs": "a75241af9251a57f59111ad725d1f9649796dfa8271b405521c5c189575b7ec9",
     "code/rust/tests/integration/test_wdp_po_integration.rs": "1fe8f7e54a5978ea2e6ba7c7d7407c7c460cb31f79347e03940c2f34729d9c95",
@@ -23,7 +23,7 @@
   "scope": "Source-bound verification receipt for Rust 4-tier exact rational kernels in debug and release profiles.",
   "recorded": {
     "date": "2026-11-20",
-    "on_top_of_commit": "baa9189d723e55ff8b00efa06a7b5df61474644f",
+    "on_top_of_commit": "627234206a1feaca3ccd065262e6a8729733832d",
     "toolchain": "rustc 1.99.0 (b940084d7 2026-09-28)",
     "commands": [
       "cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test unit_kernels --test integration_wdp_po --test e2e_trimodal_pipeline --test mutation_adversarial",
@@ -39,14 +39,14 @@
       "release": 11
     },
     "execution": {
-      "debug": "dag/derivations/integration/verification/rust_kernels_tfqm_workspace/kernels_debug.txt",
-      "release": "dag/derivations/integration/verification/rust_kernels_tfqm_workspace/kernels_release.txt"
+      "debug": "dag/derivations/integration/verification/rust_kernels_lggr_probability_workspace/kernels_debug.txt",
+      "release": "dag/derivations/integration/verification/rust_kernels_lggr_probability_workspace/kernels_release.txt"
     },
-    "note": "Replayed the four kernel test targets after consolidating the Rust workspace and integrating TFQM homology and quantum physics."
+    "note": "Replayed the four kernel test targets with the shared finite probability and LGGR implementations."
   },
   "supersedes": {
-    "path": "dag/derivations/integration/verification/rust_kernels_tfqm_workspace/previous_receipt.json",
-    "sha256": "547b5d59bb0c3dc9641751590c081f7beac341d2edf2714ebf1cb2a5c73c157a",
+    "path": "dag/derivations/integration/verification/rust_kernels_lggr_probability_workspace/previous_receipt.json",
+    "sha256": "611a5bca32c2a49e584adbb226547e6516b7e7bf73f52271b02e1bf77df58397",
     "why": "Retain the prior execution receipt for its recorded manifest."
   }
 }

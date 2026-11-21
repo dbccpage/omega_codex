@@ -325,7 +325,7 @@
     "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md": {
       "source_blob": "35df44d740c86e3499384ba97672afdc23dc51b4",
       "destination": "dag/derivations/27_tensor_composition/sources/qm_071_entanglement_as_a_separability_obstruction.md",
-      "destination_blob": "aeb510ca4e54d0c8919c9919ff7e71a7d4bdaee7"
+      "destination_blob": "d8f4ad5d3e581a036029bb32e294aee7e4e7ccdb"
     },
     "lean4/QuantumCorrelation.lean": {
       "source_blob": "c2cd39b845e57881c563003b01d2850e5dbc3b05",
@@ -465,7 +465,7 @@
     "code/rust/src/finite_probability/stochastic_map.rs": {
       "source_blob": "844730992a33aaebc3b8c5ac50e4d5c363a9afaa",
       "destination": "code/rust/src/finite_probability/stochastic_map.rs",
-      "destination_blob": "844730992a33aaebc3b8c5ac50e4d5c363a9afaa"
+      "destination_blob": "f2e56e171d4cff05cc3ce6eb14e848cd11970962"
     },
     "dag/derivations/13_finite_qm_information/sources/qm_081_trace_norm_cptp_transport_audit.md": {
       "source_blob": "de8302048b1c8837fb79d185df1d8670bc566869",

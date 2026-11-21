@@ -3,7 +3,7 @@
 This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all {n_nodes} nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
 1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` ({total_lean_modules} modules, {total_lean_theorems} theorems).
-2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/checks/<crate>/src/bin/*.rs`, `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; {fc_checks_present} nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs`; {rust_rs_count} Rust source files covering {fc_rust_mechanized} nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, {fc_gated_nodes} nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes ({fc_gated_execution_verified} nodes with every gated check verified by a receipt of its own run; {fc_gated_recorded_under_python} nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
+2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/src/checks/<crate>/src/bin/*.rs`, `code/rust/src/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; {fc_checks_present} nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs`; {rust_rs_count} Rust source files covering {fc_rust_mechanized} nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, {fc_gated_nodes} nodes) are read from execution receipts in `dag/derivations/integration/verification/gated_execution_receipts/` bound to the current bytes ({fc_gated_execution_verified} nodes with every gated check verified by a receipt of its own run; {fc_gated_recorded_under_python} nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{{01_pregenesis,03_finite_obstruction,06_wdp}}/*.md` and research map bindings in `dag/derivations/`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
@@ -87,22 +87,22 @@ These {n_cond} nodes have complete Lean 4 formalizations, executable Rust checks
 
 1. **`DER-12` (`RT-06-OQ-08-RT-12-CLOSURE-DUALITY-AND-HORIZON-MORPHISM`)**:
    - *Checked in Lean*: `lean4/RetentionAndRefusal.lean` (`oq08_refinement_commutes_at_zero_adm_ret_cost`, `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost`, 8 theorems total).
-   - *Checked in Rust*: `code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs`. The historical Python script `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py` is kept as a record under `legacy_audit_scripts` and is not run.
+   - *Checked in Rust*: `code/rust/src/checks/checks_g03/tests/test_owe12_cost_replay.rs`. The historical Python script `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py` is kept as a record under `legacy_audit_scripts` and is not run.
    - *Why Conditional*: Replay commutation is verified for zero admission/retention cost (`cAdm = 0, cRet = 0`) and singleton views. Unconditional discharge requires bridge `OWE-12` (non-singleton multi-locus view translation and positive admission/retention cost-accounting reconciliation).
 
 2. **`DER-22` (`SLICE-IX-TEN-STICK-RESIDUAL-AND-PHASE-LIFT-MODELS`)**:
    - *Checked in Lean*: `lean4/ProfilePreorderAndGenerator.lean` (9 theorems covering `reflectIndex10_involutive`, `stickLeft_reflect_eq_stickRight`, `proj2_intertwines_counterpart`, `step4_period_four`).
-   - *Checked in Rust*: `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs`.
+   - *Checked in Rust*: `code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs`.
    - *Why Conditional*: The 10-stick carrier and 4-state cycle are supplied structures. Unconditional discharge requires bridge `OWE-08` (endogenous forcing of non-trivial 2-step sheet-flip holonomy over trivial lift, and endogenous carrier selection of $n = 10$ over the minimal $n = 3$ reflection residuality threshold).
 
 3. **`DER-23` (`SLICE-IX-SUPPLIED-GENERATOR-TRACE-AND-RADIUS-PROFILE-COLLISION`)**:
    - *Checked in Lean*: `lean4/ProfilePreorderAndGenerator.lean` (35 theorems covering `stepM_lower_bound_two_steps`, `reflective_chain_growth`, `depth_d_obstruction`, `finite_marks_outrun`).
-   - *Checked in Rust*: `code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/checks/checks_g06/tests/test_profile_preorder_and_generator.rs`.
+   - *Checked in Rust*: `code/rust/src/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs`, `code/rust/src/checks/checks_g06/tests/test_profile_preorder_and_generator.rs`.
    - *Why Conditional*: Formalization assumes the two-constructor `MItem` split (`tok` vs. `receipt`) and external step scheduling. Unconditional discharge requires bridges `OWE-07` (endogenous witnessing rule acquisition without constructor splitting) and `OWE-13` (endogenous state-mutation repair under fixed-radius observation or bounded memory).
 
 4. **`DER-82` (`WDP-TWO-MOVES-POLAR-PAIRING-AND-UNIQUENESS`)**:
    - *Checked in Lean*: `lean4/WitnessedDifference/TwoMoves.lean` (9 theorems covering `upper_implies_law`, `polar_additive`, `polar_int_homogeneous`, `law_implies_capacity_bound`, `law_implies_reciprocity`, `polar_is_the_readout`).
-   - *Checked in Rust*: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs`.
+   - *Checked in Rust*: `code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs`, `code/rust/src/checks/checks_g08/src/bin/check_one_way_of_seeing.rs`.
    - *Why Conditional*: Polar bi-additivity, integer homogeneity, discrete Cauchy-Schwarz, and readout uniqueness over `Int` are conditional on admitting presentation-observation reciprocity (`OWE-14`), witness capacity conservation (`OWE-15`), and a fixed real-embedded `sqrt(2)` scalar action (`OWE-16`).
 
 ---
@@ -167,7 +167,7 @@ The {n_non} non-perfected nodes include the following records.
 - **Coverage**: {fc_lean_verified} of {derived_total} DERIVED nodes bind to verified Lean theorems. {fc_lean_partial} OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: {derived_without_lean_count} ({derived_without_lean_ids}).
 
 ### 5.2 Rust Mechanization Facet
-- **Rust Checks**: {unique_checks_count} distinct Rust check programs and test targets in `code/rust/checks/` and `code/rust/tests/port/` are registered and present across {fc_checks_present} nodes. The audit does not execute them; {fc_nodes_with_ungated_checks} nodes have ungated checks with no execution evidence recorded here.
+- **Rust Checks**: {unique_checks_count} distinct Rust check programs and test targets in `code/rust/src/checks/` and `code/rust/tests/port/` are registered and present across {fc_checks_present} nodes. The audit does not execute them; {fc_nodes_with_ungated_checks} nodes have ungated checks with no execution evidence recorded here.
 - **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{{unit,integration,e2e,mutation}}/*.rs` ({rust_rs_count} Rust files total, covering {fc_rust_mechanized} nodes), verified via `{rust_receipt_rel}` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
 - **Coverage**: {derived_with_checks} of {derived_total} DERIVED nodes list Rust checks ({fc_rust_mechanized} nodes also carry Rust kernel suites or `rust_modules`). {owed_with_checks} of {owed_total} OWED nodes list Rust checks. 0 of {imagined_total} IMAGINED nodes possess mechanization.

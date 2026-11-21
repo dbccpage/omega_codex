@@ -86,7 +86,7 @@ members = [
     "src/number_theory",
     "src/homotopy_type_theory",
     "src/fusion_categories",
-    "src/finite_probability_foundations",
+    "src/finite_probability/foundations",
     "src/functional",
     "src/lie_theory",
     "src/higher_category_theory",
@@ -99,7 +99,7 @@ members = [
     "src/genesis_tm",
     "src/gleason_checks",
     "src/chsh_norm_admission",
-    "src/local_green_global_red_lggr",
+    "src/lggr/evaluation",
     "src/finite_probability",
     "src/holonomy",
     "src/variety_fisher",
@@ -174,7 +174,7 @@ engine_fusion_categories = { path = "src/fusion_categories" }
 engine_higher_category_theory = { path = "src/higher_category_theory" }
 tfqm_holonomy = { path = "src/holonomy" }
 engine_homotopy_type_theory = { path = "src/homotopy_type_theory" }
-tfqm_local_green_global_red_lggr = { path = "src/local_green_global_red_lggr" }
+tfqm_local_green_global_red_lggr = { path = "src/lggr/evaluation" }
 engine_majorana = { path = "src/tfqm_import/engine/engine_majorana" }
 tfqm_mub = { path = "src/tfqm_import/mub" }
 engine_operad_theory = { path = "src/operad_theory" }

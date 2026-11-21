@@ -6,7 +6,7 @@
   "tfqm_test_file": "code/rust/tests/ready_followup.rs",
   "tfqm_test_sha256": "0a9f7ef65b97cd16182196a64371e6c9cd42ece1f6b889b92075979b4db8142c",
   "tfqm_tests_passed": 66,
-  "tfqm_lock_sha256": "645e373f7e77637330bcf52c454982b3eef9e481af1052ac9c006be78d1cd544",
+  "tfqm_lock_sha256": "57b364a0d622b75cba587ff532767324cfe040b358f2610a4479c0d0b99bd9d6",
   "passed_over": [
     {
       "target": "OWE-3076",
@@ -429,7 +429,7 @@
       "statement": "Push a normalized signed valuation forward by summing each report block. Its pushforward is a probability law exactly when all block totals are nonnegative. For a mass-preserving sum of outcome maps, evaluate a single hidden point in each source block. Its target-block row sums must agree throughout the block for each outcome and be nonnegative. Conversely these common sums define a report instrument whose total transition has row sums one. If the negative mass is N, total absolute weight is 1+2N and the triangle inequality gives |\u03a3wf| \u2264 \u2016f\u2016\u221e(1+2N). The signed three-point example attains the bound and distinguishes both failure modes.",
       "method": "exact_rust",
       "source": "code/rust/src/finite_probability/signed_representation.rs",
-      "source_sha256": "215c00d6d0a8e625442712752638f65a972aa6dbbac6cc52aacd0e239720e413",
+      "source_sha256": "5b1a302b03c4a7ce8dbc2062e6d71bcc9e7af149598b42b154af4146a3c6124f",
       "tests": [
         "signed_reports"
       ],
@@ -454,5 +454,11 @@
       "other_sources": {},
       "evidence_description": "Exact Rust checks. [affine_calibration.rs](../../../../code/rust/src/tfqm_import/engine/engine_measurement/src/affine_calibration.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`calibration::tests::correlated_sequential_realizations_inside_all_enclosures`, `calibration::tests::nominal_update_supremum_is_attained_at_an_endpoint`)"
     }
-  ]
+  ],
+  "supersedes": {
+    "revision": "627234206a1feaca3ccd065262e6a8729733832d",
+    "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
+    "sha256": "ca8c8099e5d2c03e37b4072a9244b0914fe72f89242b3a7f3fcd44bc329f9f3a",
+    "archived_copy": "dag/derivations/integration/ready_intake_25/verified_results.tfqm-workspace.json"
+  }
 }

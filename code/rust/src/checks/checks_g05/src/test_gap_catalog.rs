@@ -333,6 +333,7 @@ pub fn load_inputs(root: &Path) -> Result<Inputs, String> {
                 nid.clone(),
                 J::obj([
                     ("id", J::s(nid.clone())),
+                    ("integration_seams", entry.g("adversary_2_findings").g("integration_seams").clone()),
                     ("current_coverage", entry.get("current_coverage").cloned().unwrap_or_else(|| J::Obj(vec![]))),
                     ("missing_unit_tests", list("missing_unit_tests")),
                     ("missing_integration_tests", list("missing_integration_tests")),
@@ -482,12 +483,13 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
         };
         let incoming = edge_count("to");
         let outgoing = edge_count("from");
-        let reviewed_edge = |key: &str, current: &J| {
-            if review_pending {
-                current.clone()
-            } else {
-                cov2.get(key).cloned().unwrap_or_else(|| J::i(0))
-            }
+        let integration_seams = if review_pending {
+            format!("Incoming edges: {}, Outgoing edges: {}.", py_str(&incoming), py_str(&outgoing))
+        } else if let Some(authored) = adv2_c.g("integration_seams").as_str() {
+            authored.to_owned()
+        } else {
+            let count = |key: &str| cov2.get(key).map(py_str).unwrap_or_else(|| "0".into());
+            format!("Incoming edges: {}, Outgoing edges: {}.", count("incoming_edge_count"), count("outgoing_edge_count"))
         };
         let strs = |v: &Vec<String>| J::arr(v.iter().map(|s| J::s(s.clone())));
 
@@ -545,14 +547,7 @@ pub fn synthesize_catalog(root: &Path, generated_at: &str) -> Result<J, String> 
                             "Has dedicated Rust checks, but requires assertion hardening and boundary testing."
                         }),
                     ),
-                    (
-                        "integration_seams",
-                        J::s(format!(
-                            "Incoming edges: {}, Outgoing edges: {}.",
-                            py_str(&reviewed_edge("incoming_edge_count", &incoming)),
-                            py_str(&reviewed_edge("outgoing_edge_count", &outgoing))
-                        )),
-                    ),
+                    ("integration_seams", J::s(integration_seams)),
                     ("admission_traceability", if priced_obligation {
                         J::s("The supplier records the checked price and its receipt-backed theorems.")
                     } else if discharged_obligation {
