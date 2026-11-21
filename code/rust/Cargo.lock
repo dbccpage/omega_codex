@@ -652,9 +652,11 @@ name = "engine_category_theory"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "linear_algebra",
  "num-rational",
  "num-traits",
  "serde",
+ "thiserror",
 ]
 
 [[package]]
