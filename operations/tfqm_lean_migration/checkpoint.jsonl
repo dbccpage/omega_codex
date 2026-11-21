@@ -2164,3 +2164,8 @@
 {"action": "added", "blob": "10e31cade952c3a7eb4e81b37c92f72911e1654b", "destination": "lean4/tfqm/SparseRectangularExclusion.contract.score.yaml", "mode": "100644", "source": "SparseRectangularExclusion.contract.score.yaml"}
 {"action": "added", "blob": "94326d2d14b9c400a7df26b1525a240393f60d2f", "destination": "lean4/tfqm/SparseRectangularExclusion.lean", "mode": "100644", "source": "SparseRectangularExclusion.lean"}
 {"action": "added", "blob": "6dbf26a3c1e012b86abe53accc9315a23a1240a7", "destination": "lean4/tfqm/SpinfoamBoundaryUnitarity.contract.score.yaml", "mode": "100644", "source": "SpinfoamBoundaryUnitarity.contract.score.yaml"}
+{"action": "added", "blob": "a1689d8a2e22d75b3a3ddb90293b94cebe66adba", "destination": "lean4/tfqm/SpinfoamBoundaryUnitarity.lean", "mode": "100644", "source": "SpinfoamBoundaryUnitarity.lean"}
+{"action": "added", "blob": "db8d103187612fb03e8565a6aa4e869b5c35a58d", "destination": "lean4/tfqm/SteaneFanoCodeTransversalGates.contract.score.yaml", "mode": "100644", "source": "SteaneFanoCodeTransversalGates.contract.score.yaml"}
+{"action": "added", "blob": "7637b7c7c7a5b1a5619eb0171ab24f75334d1395", "destination": "lean4/tfqm/SteaneFanoCodeTransversalGates.lean", "mode": "100644", "source": "SteaneFanoCodeTransversalGates.lean"}
+{"action": "added", "blob": "ac2b212188f9c40896a02a5cd70da898bffec798", "destination": "lean4/tfqm/StoneContinuousTimeIntegerSlice.contract.score.yaml", "mode": "100644", "source": "StoneContinuousTimeIntegerSlice.contract.score.yaml"}
+{"action": "added", "blob": "2803d9bbc1681cd3400904ccb13445ccc1c04d87", "destination": "lean4/tfqm/StoneContinuousTimeIntegerSlice.lean", "mode": "100644", "source": "StoneContinuousTimeIntegerSlice.lean"}
