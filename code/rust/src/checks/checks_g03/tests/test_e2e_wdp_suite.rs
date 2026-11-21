@@ -1100,12 +1100,15 @@ fn tier1_f12_intake_bridge_census() {
             unit_decomposition_bridges += 1;
             continue;
         }
+        // Preserve the intake census when the original neighbor supplies the discharge.
+        let original_neighbor = note.starts_with(&format!("Recovered claim that belongs next to {from}."));
+        if intake.contains(to) && !intake.contains(from) &&
+            (kind == "motivates_bridge" || (kind == "extends_to" && original_neighbor)) {
+            assert!(original_neighbor, "{from} -> {to}: {note}");
+            assert!(from_neighbor.insert(to.to_string()), "{to} has two neighbor arrows");
+        }
         if kind != "motivates_bridge" {
             continue;
-        }
-        if intake.contains(to) && !intake.contains(from) {
-            assert!(note.starts_with("Recovered claim that belongs next to "), "{from} -> {to}: {note}");
-            assert!(from_neighbor.insert(to.to_string()), "{to} has two neighbor arrows");
         }
         if intake.contains(from) && to.starts_with("OWE-7") {
             // The one recovered claim that a simplex-normal-forms contract cites.

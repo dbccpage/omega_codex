@@ -163861,7 +163861,7 @@
       "from": "DER-42",
       "to": "OWE-3117",
       "kind": "extends_to",
-      "note": "The Lean lemmas transport a run across a local swap and preserve a cochain total along a supplied move sequence. Global simple connectivity remains a written argument."
+      "note": "Recovered claim that belongs next to DER-42. The Lean lemmas transport a run across a local swap and preserve a cochain total along a supplied move sequence. Global simple connectivity remains a written argument."
     },
     {
       "from": "OWE-3000",
@@ -169573,7 +169573,7 @@
       "from": "DER-114",
       "to": "OWE-3593",
       "kind": "extends_to",
-      "note": "For any length k, the minimum over integer vertex potentials on a unit cycle is the absolute circulation. The registered rational-cycle account records a shared-edge counterexample to adding minima over overlapping cycles."
+      "note": "Recovered claim that belongs next to DER-114. For any length k, the minimum over integer vertex potentials on a unit cycle is the absolute circulation. The registered rational-cycle account records a shared-edge counterexample to adding minima over overlapping cycles."
     },
     {
       "from": "OWE-3000",
