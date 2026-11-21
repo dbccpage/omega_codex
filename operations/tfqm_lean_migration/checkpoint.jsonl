@@ -234,3 +234,8 @@
 {"action": "added", "blob": "f7e98dcfd95f59cc8dfad61f708e4132ee9799a6", "destination": "lean4/tfqm/ComplexFieldSelection.lean", "mode": "100644", "source": "ComplexFieldSelection.lean"}
 {"action": "added", "blob": "0007bb4ce63ca117844ea50c6a81805f8f026fd9", "destination": "lean4/tfqm/ComplexFieldSelection.lean.doc.yaml", "mode": "100644", "source": "ComplexFieldSelection.lean.doc.yaml"}
 {"action": "added", "blob": "578e153808c99d87bf4f8d6b92aefaef455652b7", "destination": "lean4/tfqm/Complexification.contract.score.yaml", "mode": "100644", "source": "Complexification.contract.score.yaml"}
+{"action": "added", "blob": "8e743ce48c47a2673169118aae8242f620f99001", "destination": "lean4/tfqm/Complexification.lean", "mode": "100644", "source": "Complexification.lean"}
+{"action": "added", "blob": "b54cb32c5c2978178ad47e260bb3ad33c66c8f11", "destination": "lean4/tfqm/CompositionTensorMub.contract.score.yaml", "mode": "100644", "source": "CompositionTensorMub.contract.score.yaml"}
+{"action": "added", "blob": "50b279f524daaf397d9c820da371a3b9c0eaa3f8", "destination": "lean4/tfqm/CompositionTensorMub.lean", "mode": "100644", "source": "CompositionTensorMub.lean"}
+{"action": "reused", "blob": "cd1880d3ad3ff2851a17364262ba1f331a891a47", "destination": "lean4/ComputabilityDtm2InputRequestPlanned.contract.score.yaml", "mode": "100644", "source": "ComputabilityDtm2InputRequestPlanned.contract.score.yaml"}
+{"action": "reused", "blob": "f2c3edcf28339463e964766ba162775a230755ee", "destination": "lean4/ComputabilityDtm2InputRequestPlanned.lean", "mode": "100644", "source": "ComputabilityDtm2InputRequestPlanned.lean"}
