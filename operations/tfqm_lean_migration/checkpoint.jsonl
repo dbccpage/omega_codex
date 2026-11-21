@@ -2204,3 +2204,8 @@
 {"action": "added", "blob": "999349e1584399661e9a38b124f4532d1479baed", "destination": "lean4/tfqm/SzollosiNativeReflection.contract.score.yaml", "mode": "100644", "source": "SzollosiNativeReflection.contract.score.yaml"}
 {"action": "added", "blob": "f32b25a2338be2b79800c9fdd27f4acee2770290", "destination": "lean4/tfqm/SzollosiNativeReflection.lean", "mode": "100644", "source": "SzollosiNativeReflection.lean"}
 {"action": "added", "blob": "ebb681efa5947ce31c9b2e4ea7f56fbd56fd641b", "destination": "lean4/tfqm/SzollosiQuadraticSystem.contract.score.yaml", "mode": "100644", "source": "SzollosiQuadraticSystem.contract.score.yaml"}
+{"action": "added", "blob": "b2dcc3f61c3f72fd7a55e209ce77cf493df945c9", "destination": "lean4/tfqm/SzollosiQuadraticSystem.lean", "mode": "100644", "source": "SzollosiQuadraticSystem.lean"}
+{"action": "added", "blob": "bfa09858b48947d9949ef954f31b2035953ad542", "destination": "lean4/tfqm/SzollosiQuartetSystem.contract.score.yaml", "mode": "100644", "source": "SzollosiQuartetSystem.contract.score.yaml"}
+{"action": "added", "blob": "90746a4f5d75a1fb5330f61acff991bde53d75f2", "destination": "lean4/tfqm/SzollosiQuartetSystem.lean", "mode": "100644", "source": "SzollosiQuartetSystem.lean"}
+{"action": "added", "blob": "cdd0603dacd0fbc29a7f40d0098e46248b70061b", "destination": "lean4/tfqm/SzollosiRectangularExclusion.contract.score.yaml", "mode": "100644", "source": "SzollosiRectangularExclusion.contract.score.yaml"}
+{"action": "added", "blob": "66d301c56ec45a5f69e77e02fbb9e5393cfb7460", "destination": "lean4/tfqm/SzollosiRectangularExclusion.lean", "mode": "100644", "source": "SzollosiRectangularExclusion.lean"}
