@@ -354,3 +354,8 @@
 {"action": "added", "blob": "0b8838b518cfa161ba1ad9c2a1b0bac2d656a0d7", "destination": "lean4/tfqm/DiscretePhaseEstimation.lean", "mode": "100644", "source": "DiscretePhaseEstimation.lean"}
 {"action": "added", "blob": "4955814206fd94d62c6d646d09799c79219f81b4", "destination": "lean4/tfqm/DiscretePythagoreanBellChsh.contract.score.yaml", "mode": "100644", "source": "DiscretePythagoreanBellChsh.contract.score.yaml"}
 {"action": "added", "blob": "27abf04a3c47410ba2570c57d271cb39c0131004", "destination": "lean4/tfqm/DiscretePythagoreanBellChsh.lean", "mode": "100644", "source": "DiscretePythagoreanBellChsh.lean"}
+{"action": "added", "blob": "705857b3d850edf91fbd45ecb906954ac3efb198", "destination": "lean4/tfqm/DiscreteQuantumTeleportation.contract.score.yaml", "mode": "100644", "source": "DiscreteQuantumTeleportation.contract.score.yaml"}
+{"action": "added", "blob": "60a7cb97f5f7f8287ea9b23d27f95caa4d6723a4", "destination": "lean4/tfqm/DiscreteQuantumTeleportation.lean", "mode": "100644", "source": "DiscreteQuantumTeleportation.lean"}
+{"action": "added", "blob": "68a3beb6c97d7dde2ff66bb9683c6f5a9c630326", "destination": "lean4/tfqm/DiscreteSpinfoamAmplitudes.contract.score.yaml", "mode": "100644", "source": "DiscreteSpinfoamAmplitudes.contract.score.yaml"}
+{"action": "added", "blob": "f3bbf4a53b8c318a6888deca8bf40015670116d9", "destination": "lean4/tfqm/DiscreteSpinfoamAmplitudes.lean", "mode": "100644", "source": "DiscreteSpinfoamAmplitudes.lean"}
+{"action": "added", "blob": "f11e972a27028ad5fee0a656b32a02bb0b0a4808", "destination": "lean4/tfqm/DiscreteSuperdenseCoding.contract.score.yaml", "mode": "100644", "source": "DiscreteSuperdenseCoding.contract.score.yaml"}
