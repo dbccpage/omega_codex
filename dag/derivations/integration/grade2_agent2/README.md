@@ -95,3 +95,16 @@ Chain verification uses the pinned root, issuer certify and leaf release rights,
 ### OWE-6131
 
 The typed-column relation can be empty while all functional and compatibility clauses hold and the claimed join replays. Exactly one type per bound variable requires a total column-typing term. DER-26131. [Lean](../../../../lean4/GradeTwo/RecoveredContracts.lean#L249) · [Checked declarations](RecoveredContracts.json) · [Source and decoded input contract](contracts.md)
+
+## Replay
+
+From the repository root, run the native receipt checker once for each of GradeTwo.AgentTwo, GradeTwo.RecoveredContracts and GradeTwo.FiniteLedgers. The commands below also exercise the raw JSON boundary, the independent Rust census and DAG validation.
+
+```text
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module GradeTwo.AgentTwo --verify-receipt
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module GradeTwo.RecoveredContracts --verify-receipt
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module GradeTwo.FiniteLedgers --verify-receipt
+lake -f dag/derivations/integration/grade2_agent2/lakefile.toml env lean lean4/GradeTwo/JsonReplay.lean
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test grade_two_ladder
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
+```
