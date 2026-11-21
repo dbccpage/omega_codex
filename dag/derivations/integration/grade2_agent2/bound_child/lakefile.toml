@@ -1,0 +1,9 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade2_bound_child"
+defaultTargets = ["CallerBoundChild"]
+
+[[lean_lib]]
+name = "CallerBoundChild"
+srcDir = "lean4"
+roots = ["GradeTwo.RecoveredContracts", "GradeTwo.CallerBoundChild"]

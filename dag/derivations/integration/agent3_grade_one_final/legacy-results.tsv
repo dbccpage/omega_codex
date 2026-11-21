@@ -1,0 +1,11 @@
+row	module	declaration	kernel_report
+4871	ConventionPrice.ParityLaws	ConventionPrice.relabelled_eq	'ConventionPrice.relabelled_eq' does not depend on any axioms
+4871	ConventionPrice.ParityLaws	ConventionPrice.cycle_parity_sum	'ConventionPrice.cycle_parity_sum' does not depend on any axioms
+4871	ConventionPrice.ParityLaws	ConventionPrice.pointwise_cycle_invariant	'ConventionPrice.pointwise_cycle_invariant' does not depend on any axioms
+4873	Cycle	Observe.lost_fuel	'Observe.lost_fuel' depends on axioms: [propext, Quot.sound]
+4878	DiagonalIdentity.Dual	DiagonalIdentity.Dual.dual_on_declared_carriers	'DiagonalIdentity.Dual.dual_on_declared_carriers' depends on axioms: [propext, Quot.sound]
+4885	ObstructionHomology	M109ObstructionHomology.native_rule_span_circulation	'M109ObstructionHomology.native_rule_span_circulation' does not depend on any axioms
+4885	ObstructionHomology	M109ObstructionHomology.native_rule_span_not_exact	'M109ObstructionHomology.native_rule_span_not_exact' depends on axioms: [propext, Quot.sound]
+4888	Restart	Restart.orbitRep_rootL_01	'Restart.orbitRep_rootL_01' depends on axioms: [propext]
+4888	Restart	Restart.orbitRep_rootF_01	'Restart.orbitRep_rootF_01' depends on axioms: [propext]
+4888	Restart	Restart.not_orbitRep_rootF_12	'Restart.not_orbitRep_rootF_12' depends on axioms: [propext, Quot.sound]

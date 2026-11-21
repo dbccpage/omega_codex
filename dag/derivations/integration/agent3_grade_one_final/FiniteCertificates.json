@@ -1,0 +1,83 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean",
+  "source_sha256": "62be72bb71337c2cd0a74ee5293c6409e971221a1accf7e3710e529556d74344",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "phase_derivative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tangent_dimensions": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simultaneous_return": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_return": [
+      "propext"
+    ],
+    "certifies_galois": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_products": [
+      "propext"
+    ],
+    "profitable_deviation": [
+      "propext"
+    ],
+    "prisoners_dilemma": [],
+    "split_square": [],
+    "contraction_membership": [],
+    "binary_steps": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_chain": [],
+    "four_charge_pairs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_charge_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_charges": [],
+    "lesser_comm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "global_sign": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sorted_eq_of_perm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "permuted_charges": [
+      "propext",
+      "Quot.sound"
+    ],
+    "valid_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "square_mod_eleven": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d4987a8e62945b745ffd5f8fc5ed9c3125e87d0ea783e5ad44bee5a486468c86"
+}
