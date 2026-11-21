@@ -1549,3 +1549,8 @@
 {"action": "added", "blob": "1c121aee67dc3e5a0524d81ec34b8c42fdb3423e", "destination": "lean4/tfqm/KernelReflectionTaoHaagerup.contract.score.yaml", "mode": "100644", "source": "KernelReflectionTaoHaagerup.contract.score.yaml"}
 {"action": "added", "blob": "01e850e0e6a6216bd376c19e99c883a6b3823ef8", "destination": "lean4/tfqm/KernelReflectionTaoHaagerup.lean", "mode": "100644", "source": "KernelReflectionTaoHaagerup.lean"}
 {"action": "reused", "blob": "b28696f5a6920c70779544abff87addb836be8f3", "destination": "lean4/KitaevChainImport.contract.score.yaml", "mode": "100644", "source": "KitaevChainImport.contract.score.yaml"}
+{"action": "reused", "blob": "d27ae273d72e958488dd102fc83de4db65fdb386", "destination": "lean4/KitaevChainImport.lean", "mode": "100644", "source": "KitaevChainImport.lean"}
+{"action": "added", "blob": "82f321d276d424b6df538b84db979638830e13ec", "destination": "lean4/tfqm/KitaevHoneycombCore.contract.score.yaml", "mode": "100644", "source": "KitaevHoneycombCore.contract.score.yaml"}
+{"action": "added", "blob": "fe353c25af20efe48506a935a5fb649b175477e5", "destination": "lean4/tfqm/KitaevHoneycombCore.lean", "mode": "100644", "source": "KitaevHoneycombCore.lean"}
+{"action": "reused", "blob": "7b1cff2df64ddda7633602d493980757f4329df7", "destination": "lean4/KitaevSectorBlock.contract.score.yaml", "mode": "100644", "source": "KitaevSectorBlock.contract.score.yaml"}
+{"action": "reused", "blob": "ef49d6bd41255ff11b38fa5485ba592bc7f9e9bc", "destination": "lean4/KitaevSectorBlock.lean", "mode": "100644", "source": "KitaevSectorBlock.lean"}
