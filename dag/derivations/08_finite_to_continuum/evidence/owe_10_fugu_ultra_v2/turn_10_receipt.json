@@ -1,0 +1,35 @@
+{
+  "packet_sha256": "88237ae4bc29bec35f81e0ba6a15434e9fcff036115c0fe6514eb254ede5553d",
+  "helper_sha256": "6c400c415317e2f6013f3d8be6f5723b5013b7a86d75835663c356b27c2dc850",
+  "endpoint": "https://api.sakana.ai/v1/responses",
+  "requested_model": "fugu-ultra-v2.0",
+  "effort": "xhigh",
+  "turn": 10,
+  "history_messages": 19,
+  "history_sha256": "461d3bd2683dff45713810d7a4590180756125913c83867fcaab2ba9b822f7d1",
+  "prompt_sha256": "1f6becd0aa988eec434d90f0524699e76412d989e9f6180751c69412cae93f1b",
+  "started_utc": "2026-11-21T10:20:40.458310+00:00",
+  "transport": "streaming",
+  "attempt_file": "turn_10_attempt.json",
+  "ended_utc": "2026-11-21T10:32:49.222546+00:00",
+  "elapsed_seconds": 728.755,
+  "max_output_tokens": 128000,
+  "model": "fugu-ultra-v2.0",
+  "response_id": "resp-caf546a0ab3e",
+  "status": "completed",
+  "usage": {
+    "input_tokens": 19673,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "orchestration_input_cached_tokens": 2086,
+      "orchestration_input_tokens": 70076
+    },
+    "output_tokens": 16820,
+    "output_tokens_details": {
+      "reasoning_tokens": 13466,
+      "orchestration_output_tokens": 51753
+    },
+    "total_tokens": 36493
+  },
+  "reply_sha256": "86b6f9c4420c494a70124f0dce30c17056ad999bf03cfea8598c82ef4d0acc78"
+}
