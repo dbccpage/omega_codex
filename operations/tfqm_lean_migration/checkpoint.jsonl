@@ -219,3 +219,8 @@
 {"action": "added", "blob": "adb9716e76033541214dec139afd5381334f19fb", "destination": "lean4/tfqm/CollapseDilations.contract.score.yaml", "mode": "100644", "source": "CollapseDilations.contract.score.yaml"}
 {"action": "added", "blob": "8fb61918e42a278efbb9b2b3f8fdefefd220eaa1", "destination": "lean4/tfqm/CollapseDilations.lean", "mode": "100644", "source": "CollapseDilations.lean"}
 {"action": "added", "blob": "1fcde74c3f5e8969a191ad46ef9514e229de76be", "destination": "lean4/tfqm/CollarGluing.contract.score.yaml", "mode": "100644", "source": "CollarGluing.contract.score.yaml"}
+{"action": "added", "blob": "d6dc1992d219a8d7ca2f093ac3dbc345c1f82bc0", "destination": "lean4/tfqm/CollarGluing.lean", "mode": "100644", "source": "CollarGluing.lean"}
+{"action": "added", "blob": "b5c8693968b5998d049b8afe0a7ae91c925eca62", "destination": "lean4/tfqm/ColorTwinCoverage.contract.score.yaml", "mode": "100644", "source": "ColorTwinCoverage.contract.score.yaml"}
+{"action": "added", "blob": "753ad372b64315dbffb97ac0d2845595a32f9e00", "destination": "lean4/tfqm/ColorTwinCoverage.lean", "mode": "100644", "source": "ColorTwinCoverage.lean"}
+{"action": "added", "blob": "27a53cdae178cbf97330684a7c8271a2ddc01cdb", "destination": "lean4/tfqm/CommutativeFlatMoments.contract.score.yaml", "mode": "100644", "source": "CommutativeFlatMoments.contract.score.yaml"}
+{"action": "added", "blob": "3946b714361f2ec2425c83e97eed064c1662bd59", "destination": "lean4/tfqm/CommutativeFlatMoments.lean", "mode": "100644", "source": "CommutativeFlatMoments.lean"}
