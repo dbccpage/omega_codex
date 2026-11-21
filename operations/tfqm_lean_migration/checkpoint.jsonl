@@ -449,3 +449,8 @@
 {"action": "reused", "blob": "c79aaa4c85672fced5e098b3b62c25aec00f268f", "destination": "lean4/FermionSignLatticeWessZuminoSusy.lean", "mode": "100644", "source": "FermionSignLatticeWessZuminoSusy.lean"}
 {"action": "reused", "blob": "ebecc565a2a673a99c258d5f9fa35b8425190e61", "destination": "lean4/FermionSignQcdChemicalPotentialDet.contract.score.yaml", "mode": "100644", "source": "FermionSignQcdChemicalPotentialDet.contract.score.yaml"}
 {"action": "reused", "blob": "827a5ff988e17d4da8ad7bd016cb1b71f854093c", "destination": "lean4/FermionSignQcdChemicalPotentialDet.lean", "mode": "100644", "source": "FermionSignQcdChemicalPotentialDet.lean"}
+{"action": "reused", "blob": "68a68cfa272f623db43cfcaf310c26e0c54731f4", "destination": "lean4/FermionSignSu2AdjointRealDet.contract.score.yaml", "mode": "100644", "source": "FermionSignSu2AdjointRealDet.contract.score.yaml"}
+{"action": "reused", "blob": "aee534f5df8fb81c34333a7f78d03dc7b7ff7a7e", "destination": "lean4/FermionSignSu2AdjointRealDet.lean", "mode": "100644", "source": "FermionSignSu2AdjointRealDet.lean"}
+{"action": "reused", "blob": "cf9456a2238f20820c432757ab3eb5b6a85569fc", "destination": "lean4/FermionSignThetaTermComplexWeight.contract.score.yaml", "mode": "100644", "source": "FermionSignThetaTermComplexWeight.contract.score.yaml"}
+{"action": "reused", "blob": "2fc255b533ff753fb64edb2c71fa77c8394fe65e", "destination": "lean4/FermionSignThetaTermComplexWeight.lean", "mode": "100644", "source": "FermionSignThetaTermComplexWeight.lean"}
+{"action": "reused", "blob": "9dbd14a67408db07fc39efe08357e7f75484bd23", "destination": "lean4/FermionSignU1WilsonAction.contract.score.yaml", "mode": "100644", "source": "FermionSignU1WilsonAction.contract.score.yaml"}
