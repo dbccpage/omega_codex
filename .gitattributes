@@ -609,3 +609,5 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 # The scoped Lean receipt hashes this Lake configuration byte for byte.
 /dag/derivations/integration/parallel_50_4305_4354/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one/lakefile.toml text eol=lf
+/dag/derivations/integration/grade_one_agent_4/lakefile.toml text eol=lf
+/lean4/Reasoning/FiniteRecoveryChecks.lean text eol=lf

@@ -106,6 +106,31 @@ fn independent_search_square() {
     assert_eq!(m::brute_min(&m::sq_d0(), &m::sq_w(), &m::sq_h(), &q(4), &q(1)), q(3));
 }
 
+#[test]
+fn directed_triangle_cut_and_nearest_coboundary() {
+    // Edge order is a→b, b→c, c→a. The last edge reverses tri_d0's orientation.
+    let d0 = qmat(&[[-1, 1, 0], [0, -1, 1], [1, 0, -1]]);
+    let weights = qvec(&[1, 2, 2]);
+    let claims = qvec(&[1, 1, 1]);
+    let dual = qvec(&[1, 1, 1]);
+    let nearest = qvec(&[0, -2, -1]);
+    let cut = qvec(&[0, 1, 2]);
+    assert_eq!(m::apply(&d0, &nearest), qvec(&[-2, 1, 1]));
+    let cut_claims = m::apply(&d0, &cut);
+    assert_eq!(cut_claims, qvec(&[1, 1, -2]));
+    assert_eq!(claims.iter().cloned().sum::<Q>(), q(3));
+    assert_eq!(cut_claims.iter().cloned().sum::<Q>(), q(0));
+
+    let optimum = m::verify_l1_certificate(&d0, &weights, &claims, &nearest, &dual).unwrap();
+    assert_eq!(optimum.status, "OPTIMALITY_VERIFIED");
+    assert_eq!((optimum.lower_bound, optimum.primal_value), (q(3), q(3)));
+    let expensive = m::verify_l1_certificate(&d0, &weights, &claims, &cut, &dual).unwrap();
+    assert_eq!((expensive.lower_bound, expensive.primal_value), (q(3), q(6)));
+    let repaired = m::verify_l1_certificate(&d0, &weights, &cut_claims, &cut, &z3()).unwrap();
+    assert_eq!(repaired.status, "OPTIMALITY_VERIFIED");
+    assert_eq!((repaired.lower_bound, repaired.primal_value), (q(0), q(0)));
+}
+
 // ---------------------------------------------------------------- larger fixtures
 
 /// Exact rank by elimination (independent of the module's solver).
