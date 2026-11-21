@@ -1,0 +1,46 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+  "source_sha256": "54a2ba5c5beb09b727140c79077ad7331183cf7fc69044dbc97a32e55d112eba",
+  "direct_imports": {
+    "lean4/Reasoning/GradeOne/Remaining/ArchiveData.lean": "a3c6c784f8d1525a6ad38e602882c9b4fe7437e3f5e0c90fc6dba3c586ea13ee"
+  },
+  "import_closure": {
+    "lean4/Reasoning/GradeOne/Remaining/ArchiveData.lean": "a3c6c784f8d1525a6ad38e602882c9b4fe7437e3f5e0c90fc6dba3c586ea13ee"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "registered_stages": [
+      "propext"
+    ],
+    "pilot_answers": [],
+    "answer_types": [
+      "propext"
+    ],
+    "clause_totals": [
+      "propext"
+    ],
+    "losses": [
+      "propext"
+    ],
+    "refusal_cascade": [],
+    "clause_alignment": [],
+    "adapter_comparison": [
+      "propext"
+    ],
+    "dropped_twins": [
+      "propext"
+    ],
+    "axiom_policies": [],
+    "classified_moves": [],
+    "tolerance_is_weaker": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d4987a8e62945b745ffd5f8fc5ed9c3125e87d0ea783e5ad44bee5a486468c86"
+}

@@ -1,0 +1,8 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/agent3_grade_one_final"
+
+[[lean_lib]]
+name = "GradeOneRemainder"
+srcDir = "lean4"
+roots = ["Reasoning.GradeOne.Remaining.ArchiveFacts", "Reasoning.GradeOne.Remaining.FiniteCertificates", "Reasoning.GradeOne.Remaining.LabelledGraphs", "Reasoning.GradeOne.Remaining.ProofBoundaries", "Reasoning.GradeOne.Remaining.ArchiveData"]
