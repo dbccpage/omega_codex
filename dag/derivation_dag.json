@@ -9553,6 +9553,61 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.RationalRepair",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/RationalRepair.json",
+      "theorems_checked": 47,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.Source25Future",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/Source25Future.lean",
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/Source25Future.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.IntervalBounds",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/IntervalBounds.lean",
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/IntervalBounds.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.MatrixSteps",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/MatrixSteps.lean",
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/MatrixSteps.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.V6Census",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/V6Census.lean",
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/V6Census.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -96228,7 +96283,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p01.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -96304,7 +96360,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -96532,7 +96589,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_5.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -96608,7 +96666,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -97189,7 +97248,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -97442,7 +97502,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_11.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -98892,7 +98953,7 @@
       "id": "OWE-4816",
       "code": "INTAKE-4816",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Single-cycle quotient min_w ||sum omega_e||_1 (tested value 4) and operator-norm column bound (value 2)",
       "statement": "Recovered claim (low value): Single-cycle quotient min_w ||sum omega_e||_1 (tested value 4) and operator-norm column bound (value 2) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md (sha256 f521ee9eff14), row gauge_classification.rs. The reader could not decide whether a node carries it (gauge nodes TFQ-0602..0605 cover l1 forcing, not these values). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -98910,7 +98971,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -98918,7 +98980,7 @@
       "id": "OWE-4817",
       "code": "INTAKE-4817",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Future-compression partition refinement of source-25 states (<=3 terms, count <=4) to horizon 2; clipped …",
       "statement": "Recovered claim (low value): Future-compression partition refinement of source-25 states (<=3 terms, count <=4) to horizon 2; clipped report decodes one capped count from the signed sum Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md (sha256 f521ee9eff14), row genesis_future_compression.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -98936,7 +98998,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -99527,7 +99590,7 @@
       "id": "OWE-4841",
       "code": "INTAKE-4841",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Quotient norm invariant under adding an image vector; two packets with the same quotient norm (6) and …",
       "statement": "Recovered claim (low value): Quotient norm invariant under adding an image vector; two packets with the same quotient norm (6) and different cokernel dimension Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md (sha256 5acc0636504e), row data_repair_packet.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -99545,7 +99608,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -100589,7 +100653,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -100615,7 +100680,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -100717,7 +100783,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -112568,7 +112635,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/FILE_RECEIPTS.tsv",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -112669,7 +112737,8 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/FILE_RECEIPTS.tsv",
-          "dag/derivations/integration/grade_two_agent_6/README.md"
+          "dag/derivations/integration/grade_two_agent_6/README.md",
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -166312,6 +166381,262 @@
           "dag/derivations/integration/grade2_agent2/typed_query/README.md",
           "dag/derivations/integration/grade2_agent2/typed_query/spec.py",
           "dag/derivations/integration/grade2_agent2/typed_query/replay.py"
+        ]
+      }
+    },
+    {
+      "id": "DER-36216",
+      "code": "GRADE-TWO-NATIVE-FOLLOWUP-4816",
+      "title": "Rational vector cycle minimum and weighted column norm",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the supplied oriented cycle, a least-weight edge times the absolute coordinate circulation gives the exact minimum over all rational vertex potentials. Weighted matrix norm bounds are equivalent to the column bounds and the two named inputs attain 4 and 2.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+        "lean_module": "Reasoning.GradeTwo.RationalRepair",
+        "receipt_json": "dag/derivations/integration/grade_two_native_follow_up/RationalRepair.json",
+        "lean_theorems": [
+          "vector_cycle_minimum",
+          "weighted_operator_norm",
+          "vector_triangle_minimum",
+          "two_by_three_operator_norm",
+          "rat_le_refl",
+          "neg_le_neg",
+          "sub_add_cancel_q",
+          "magnitude_zero",
+          "magnitude_nonneg",
+          "le_magnitude",
+          "neg_le_magnitude",
+          "add_le_add",
+          "mul_le_mul_of_nonneg_left",
+          "mul_le_mul_of_nonneg_right",
+          "magnitude_add",
+          "sum_nil",
+          "sum_cons",
+          "sum_add",
+          "sum_congr",
+          "sum_le_sum",
+          "sum_mul_left",
+          "apply_add",
+          "packet_cost_lower",
+          "sum_zero",
+          "sum_swap",
+          "sum_sub",
+          "magnitude_sum",
+          "sum_append",
+          "prefix_step",
+          "prefix_indicator",
+          "prefix_telescope",
+          "circulation_unchanged",
+          "scalar_cycle_lower",
+          "concentrated_residual",
+          "scalar_cycle_attains",
+          "vector_cost_by_coordinate",
+          "magnitude_of_nonpos",
+          "magnitude_mul",
+          "weighted_matrix_column_bound",
+          "apply_basis",
+          "basis_mass"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36217",
+      "code": "GRADE-TWO-NATIVE-FOLLOWUP-4817",
+      "title": "Source-25 continuation signatures and clipped counts",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the supplied transition table, equality of keys agrees with continuation observations at each horizon for both terminal modes, and each layer refines the preceding one. At total mass at most four the clipped signed counts and signed sum determine the counts, with explicit positive and negative single-entry recovery.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Source25Future.lean",
+        "lean_module": "Reasoning.GradeTwo.Source25Future",
+        "receipt_json": "dag/derivations/integration/grade_two_native_follow_up/Source25Future.json",
+        "lean_theorems": [
+          "signature_correct",
+          "horizon_refines",
+          "class_index_correct",
+          "clipped_report_injective",
+          "recover_single_positive",
+          "recover_single_negative",
+          "mass_five_clipping_counterexample",
+          "clipped_small"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36241",
+      "code": "GRADE-TWO-NATIVE-FOLLOWUP-4841",
+      "title": "Rational repair quotient under image shifts",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Adding a matrix-image vector preserves the exact cost set. The named line and plane have minimum 6 and the respective quotient coordinates identify precisely the image classes with sections onto two and one rational coordinates.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RationalRepair.lean",
+        "lean_module": "Reasoning.GradeTwo.RationalRepair",
+        "receipt_json": "dag/derivations/integration/grade_two_native_follow_up/RationalRepair.json",
+        "lean_theorems": [
+          "image_shift_costs",
+          "packet_minima",
+          "line_quotient_coordinates",
+          "plane_quotient_coordinates",
+          "line_readout_section",
+          "plane_readout_section"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36210",
+      "code": "GRADE-TWO-NATIVE-FOLLOWUP-4710",
+      "title": "Interval membership in a gap and closed-pair separation",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Rational interval membership is constant between endpoints, the endpoint and gap count satisfies the alphabet bound, and overlapping closed intervals prevent fixed pair separation.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/IntervalBounds.lean",
+        "lean_module": "Reasoning.GradeTwo.IntervalBounds",
+        "receipt_json": "dag/derivations/integration/grade_two_native_follow_up/IntervalBounds.json",
+        "lean_theorems": [
+          "membership_constant_between_endpoints",
+          "nonempty_signature_alphabet_bound",
+          "fixed_pair_separation"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36248",
+      "code": "GRADE-TWO-NATIVE-FOLLOWUP-4748",
+      "title": "Rational left-null refutation and reversible row addition",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A rational left-null certificate refutes the supplied system, and a reversible elementary row addition commutes with applying the matrix. The full pivot induction and arbitrary determinant law remain separate.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/MatrixSteps.lean",
+        "lean_module": "Reasoning.GradeTwo.MatrixSteps",
+        "receipt_json": "dag/derivations/integration/grade_two_native_follow_up/MatrixSteps.json",
+        "lean_theorems": [
+          "left_action_pairing",
+          "left_null_refutes",
+          "row_add_inverse",
+          "row_add_commutes_with_apply"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36258",
+      "code": "GRADE-TWO-NATIVE-FOLLOWUP-4758",
+      "title": "Exact field pivot and shear identities",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A nonzero pivot clears its supported entry, a shear has a reverse shear, and a nonzero off-diagonal entry can be turned into a diagonal value 2 using an inverse and conjugation. The block induction remains separate.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/MatrixSteps.lean",
+        "lean_module": "Reasoning.GradeTwo.MatrixSteps",
+        "receipt_json": "dag/derivations/integration/grade_two_native_follow_up/MatrixSteps.json",
+        "lean_theorems": [
+          "pivot_isolates",
+          "inverse_shear",
+          "zero_diagonal_pivot"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36287",
+      "code": "GRADE-TWO-NATIVE-FOLLOWUP-4887",
+      "title": "Bounded V6 divisor-sum census",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the integer divisor-sum rows through order 60 the checked counts are 54 diverse and 29 refused. The row at order three is a refusal. Native correspondence with the cyclotomic carrier remains separate.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/V6Census.lean",
+        "lean_module": "Reasoning.GradeTwo.V6Census",
+        "receipt_json": "dag/derivations/integration/grade_two_native_follow_up/V6Census.json",
+        "lean_theorems": [
+          "bounded_v6_census",
+          "three_refuses"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_native_follow_up/README.md"
         ]
       }
     }
@@ -229928,6 +230253,90 @@
       "to": "OWE-6131",
       "kind": "extends_to",
       "note": "Establishes the corrected contract with checked totality on bound columns; the original source claim remains priced."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36216",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36216",
+      "to": "OWE-4816",
+      "kind": "extends_to",
+      "note": "Discharge on the checked terms. vector_cycle_minimum, weighted_operator_norm, vector_triangle_minimum, two_by_three_operator_norm."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36217",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36217",
+      "to": "OWE-4817",
+      "kind": "extends_to",
+      "note": "Discharge on the checked terms. signature_correct, horizon_refines, class_index_correct, clipped_report_injective, recover_single_positive, recover_single_negative, mass_five_clipping_counterexample."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36241",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36241",
+      "to": "OWE-4841",
+      "kind": "extends_to",
+      "note": "Discharge on the checked terms. image_shift_costs, packet_minima, line_quotient_coordinates, plane_quotient_coordinates, line_readout_section, plane_readout_section."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36210",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36210",
+      "to": "OWE-4710",
+      "kind": "extends_to",
+      "note": "Independent reduction. membership_constant_between_endpoints, nonempty_signature_alphabet_bound, fixed_pair_separation."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36248",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36248",
+      "to": "OWE-4748",
+      "kind": "extends_to",
+      "note": "Independent reduction. left_action_pairing, left_null_refutes, row_add_inverse, row_add_commutes_with_apply."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36258",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36258",
+      "to": "OWE-4758",
+      "kind": "extends_to",
+      "note": "Independent reduction. pivot_isolates, inverse_shear, zero_diagonal_pivot."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36287",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36287",
+      "to": "OWE-4887",
+      "kind": "extends_to",
+      "note": "Independent reduction. bounded_v6_census, three_refuses."
     }
   ],
   "terms_catalog": {
@@ -230050,7 +230459,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1875,
+      "count": 1882,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {

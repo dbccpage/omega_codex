@@ -1,0 +1,46 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeTwo/Source25Future.lean",
+  "source_sha256": "7ad68859eb743be1f2142aebfb8eeb336529311c89b25bdc80c6b88b8a6bb241",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 8,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "signature_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "horizon_refines": [
+      "propext"
+    ],
+    "class_index_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clipped_small": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recover_single_positive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recover_single_negative": [
+      "propext",
+      "Quot.sound"
+    ],
+    "clipped_report_injective": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mass_five_clipping_counterexample": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "33d97148e05651e1a6a73848d5d3c41e0a95ed0ba162f174678b3b92650691a7"
+}
