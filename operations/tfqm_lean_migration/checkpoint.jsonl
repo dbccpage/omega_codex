@@ -2189,3 +2189,8 @@
 {"action": "added", "blob": "7f1bdfaf2bd521118dfcce90e2bd80dd8d1b91b9", "destination": "lean4/tfqm/SzollosiExecutableSystem.lean", "mode": "100644", "source": "SzollosiExecutableSystem.lean"}
 {"action": "added", "blob": "4cc01ff90eef80c30756f3459175a58dc6b0890c", "destination": "lean4/tfqm/SzollosiGaugeBalance.contract.score.yaml", "mode": "100644", "source": "SzollosiGaugeBalance.contract.score.yaml"}
 {"action": "added", "blob": "52690f7e6f3aae38441ff05895327082dceb13da", "destination": "lean4/tfqm/SzollosiGaugeBalance.lean", "mode": "100644", "source": "SzollosiGaugeBalance.lean"}
+{"action": "added", "blob": "12b2bd4c9fcf944ea65c1a32f3702f27230acb80", "destination": "lean4/tfqm/SzollosiGaugedCover.contract.score.yaml", "mode": "100644", "source": "SzollosiGaugedCover.contract.score.yaml"}
+{"action": "added", "blob": "6f914f18b0da526ecadf53bf2d30e69809f81748", "destination": "lean4/tfqm/SzollosiGaugedCover.lean", "mode": "100644", "source": "SzollosiGaugedCover.lean"}
+{"action": "added", "blob": "759254708634e5b14a522d9ef20f35cee3035744", "destination": "lean4/tfqm/SzollosiGaugedExecutable.contract.score.yaml", "mode": "100644", "source": "SzollosiGaugedExecutable.contract.score.yaml"}
+{"action": "added", "blob": "fb4954f4dafbf47685fe33301f978c3be7cae4d1", "destination": "lean4/tfqm/SzollosiGaugedExecutable.lean", "mode": "100644", "source": "SzollosiGaugedExecutable.lean"}
+{"action": "added", "blob": "91c866f2142b9c6e08480196e64c81f1e1881738", "destination": "lean4/tfqm/SzollosiGaugedReflection.contract.score.yaml", "mode": "100644", "source": "SzollosiGaugedReflection.contract.score.yaml"}
