@@ -139,3 +139,8 @@
 {"action": "reused", "blob": "a7af439a6e2eee855cb7bd85b39595e3e48aece6", "destination": "lean4/BornPairingBoundary.lean", "mode": "100644", "source": "BornPairingBoundary.lean"}
 {"action": "added", "blob": "83bcf8935b2760c8137a8d1f1be4af031a06ebbf", "destination": "lean4/tfqm/BornPsdDecomposition.contract.score.yaml", "mode": "100644", "source": "BornPsdDecomposition.contract.score.yaml"}
 {"action": "added", "blob": "82ebe841d402580fabd5bfdc430701f474c58f9a", "destination": "lean4/tfqm/BornPsdDecomposition.lean", "mode": "100644", "source": "BornPsdDecomposition.lean"}
+{"action": "added", "blob": "ef4efdf2638efe81165654e3e1f6e72cb8f7943a", "destination": "lean4/tfqm/BornPsdDecomposition.lean.doc.yaml", "mode": "100644", "source": "BornPsdDecomposition.lean.doc.yaml"}
+{"action": "added", "blob": "0977b9ca21aeb706b7573d27c730552c0dfe570a", "destination": "lean4/tfqm/BornRationalRayObstruction.contract.score.yaml", "mode": "100644", "source": "BornRationalRayObstruction.contract.score.yaml"}
+{"action": "added", "blob": "00d737100b126718fb4815db2866b415548d118a", "destination": "lean4/tfqm/BornRationalRayObstruction.lean", "mode": "100644", "source": "BornRationalRayObstruction.lean"}
+{"action": "added", "blob": "ec023b67814cc11bb73fbd67d1472059a9508d35", "destination": "lean4/tfqm/BornRationalSphereObstruction.contract.score.yaml", "mode": "100644", "source": "BornRationalSphereObstruction.contract.score.yaml"}
+{"action": "added", "blob": "a1d9b039518c4edc5dc5bb42a5d47e9ff89abb03", "destination": "lean4/tfqm/BornRationalSphereObstruction.lean", "mode": "100644", "source": "BornRationalSphereObstruction.lean"}

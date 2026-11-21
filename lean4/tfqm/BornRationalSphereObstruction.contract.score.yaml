@@ -1,0 +1,390 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/BornRationalSphereObstruction.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/BornRationalSphereObstruction.lean",
+      "sha256": "50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "lean4/BornRationalSphereObstruction.lean",
+        "sha256": "50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812",
+    "subject": "lean4/BornRationalSphereObstruction.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 1150,
+      "original_paths": [
+        "lean4/BornRationalSphereObstruction.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/BornRationalSphereObstruction.lean\nsource_sha256: bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:born-effect-valuation:bf329537287f4cc508d9\nsymbols:\n- IsRay\n- dot\n- mul_emod_two_eq_one\n- normSq\n- orthogonal_rays_odd_positions_differ\n- parity\n- parity_frame_function\n- parity_not_quadratic\n- parity_odd_smul\n- parity_two_valued\n- ray_034\n- ray_043\n- ray_340\n- ray_e1\n- ray_e2\n- ray_e3\n- ray_exactly_one_odd\n- sq_emod_eight\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Rays are integer triples, not all even, with square norm; the gcd/odd-multiple remark is a docstring,\n  not formalised.\n- Shows projection-only additivity on rational rays does not select the quadratic form; no claim about\n  real orthonormal bases.\nevidence:\n- dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Rays are integer triples, not all even, with square norm; the gcd/odd-multiple remark is a docstring, not formalised.",
+          "Shows projection-only additivity on rational rays does not select the quadratic form; no claim about real orthonormal bases."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:born-effect-valuation:bf329537287f4cc508d9",
+        "evidence": [
+          "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812",
+        "subject": "lean4/BornRationalSphereObstruction.lean",
+        "symbols": [
+          "IsRay",
+          "dot",
+          "mul_emod_two_eq_one",
+          "normSq",
+          "orthogonal_rays_odd_positions_differ",
+          "parity",
+          "parity_frame_function",
+          "parity_not_quadratic",
+          "parity_odd_smul",
+          "parity_two_valued",
+          "ray_034",
+          "ray_043",
+          "ray_340",
+          "ray_e1",
+          "ray_e2",
+          "ray_e3",
+          "ray_exactly_one_odd",
+          "sq_emod_eight"
+        ]
+      },
+      "sha256": "be59f25deb07d6ac8f26e80a20a5f94f9a1e2e00b50e6b67141f38af0d93fea4"
+    },
+    {
+      "bytes": 1263,
+      "original_paths": [
+        "lean4/BornRationalSphereObstruction.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/BornRationalSphereObstruction.lean\nsource_sha256: bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:born-effect-valuation:bf329537287f4cc508d9\nsymbols:\n- IsRay\n- dot\n- mul_emod_two_eq_one\n- normSq\n- orthogonal_rays_odd_positions_differ\n- parity\n- parity_frame_function\n- parity_not_quadratic\n- parity_odd_smul\n- parity_two_valued\n- ray_034\n- ray_043\n- ray_340\n- ray_e1\n- ray_e2\n- ray_e3\n- ray_exactly_one_odd\n- sq_emod_eight\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Rays are integer triples, not all even, with square norm; parity_odd_smul formalises invariance under\n  odd scalings, while the remark that every rational point of S^2 has a primitive representative is a\n  docstring, not formalised.\n- Shows projection-only additivity on rational rays does not select the quadratic form; no claim about\n  real orthonormal bases.\nevidence:\n- dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Rays are integer triples, not all even, with square norm; parity_odd_smul formalises invariance under odd scalings, while the remark that every rational point of S^2 has a primitive representative is a docstring, not formalised.",
+          "Shows projection-only additivity on rational rays does not select the quadratic form; no claim about real orthonormal bases."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:born-effect-valuation:bf329537287f4cc508d9",
+        "evidence": [
+          "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812",
+        "subject": "lean4/BornRationalSphereObstruction.lean",
+        "symbols": [
+          "IsRay",
+          "dot",
+          "mul_emod_two_eq_one",
+          "normSq",
+          "orthogonal_rays_odd_positions_differ",
+          "parity",
+          "parity_frame_function",
+          "parity_not_quadratic",
+          "parity_odd_smul",
+          "parity_two_valued",
+          "ray_034",
+          "ray_043",
+          "ray_340",
+          "ray_e1",
+          "ray_e2",
+          "ray_e3",
+          "ray_exactly_one_odd",
+          "sq_emod_eight"
+        ]
+      },
+      "sha256": "4fde443ee07e925f8e4baa92e4befc1be1be70cb0baedb232aee50386e2fba75"
+    },
+    {
+      "bytes": 1615,
+      "original_paths": [
+        "lean4/BornRationalSphereObstruction.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/BornRationalSphereObstruction.lean\",\n    \"sha256\": \"bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/BornRationalSphereObstruction.lean\",\n      \"sha256\": \"bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\",\n  \"subject\": \"lean4/BornRationalSphereObstruction.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/BornRationalSphereObstruction.lean",
+          "sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/BornRationalSphereObstruction.lean",
+            "sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812",
+        "subject": "lean4/BornRationalSphereObstruction.lean"
+      },
+      "sha256": "c0fe2962517139eba3b69ba8a09d7a519e864d200a244c5bcf8ac3f0737bc06b"
+    },
+    {
+      "bytes": 1615,
+      "original_paths": [
+        "lean4/BornRationalSphereObstruction.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/BornRationalSphereObstruction.lean\",\n    \"sha256\": \"50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/BornRationalSphereObstruction.lean\",\n      \"sha256\": \"50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\",\n  \"subject\": \"lean4/BornRationalSphereObstruction.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/BornRationalSphereObstruction.lean",
+          "sha256": "50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/BornRationalSphereObstruction.lean",
+            "sha256": "50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812",
+        "subject": "lean4/BornRationalSphereObstruction.lean"
+      },
+      "sha256": "0e58ee119bc27f877008c1dae924ec6b9912bee308df8e37fdcee6330f95cd88"
+    }
+  ],
+  "current_contract": "0e58ee119bc27f877008c1dae924ec6b9912bee308df8e37fdcee6330f95cd88",
+  "current_scoring": "1e2f7ab777ca1fad2d1999f00cecae7bea921d247f0e905b87ab29eded17fdc3",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/BornRationalSphereObstruction.lean.contract.yaml": "4fde443ee07e925f8e4baa92e4befc1be1be70cb0baedb232aee50386e2fba75",
+    "lean4/BornRationalSphereObstruction.lean.score.yaml": "43ceabdbcb3bdd0e273c6c835d6dd7284dab217b262c4e10663e9da21611a4e0"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 933,
+      "original_paths": [
+        "lean4/BornRationalSphereObstruction.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/BornRationalSphereObstruction.lean\nsource_sha256: bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812",
+        "subject": "lean4/BornRationalSphereObstruction.lean"
+      },
+      "sha256": "43ceabdbcb3bdd0e273c6c835d6dd7284dab217b262c4e10663e9da21611a4e0"
+    },
+    {
+      "bytes": 1600,
+      "original_paths": [
+        "lean4/BornRationalSphereObstruction.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/BornRationalSphereObstruction.lean\",\n    \"sha256\": \"bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/BornRationalSphereObstruction.lean\",\n      \"sha256\": \"bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/BornRationalSphereObstruction.lean",
+          "sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/BornRationalSphereObstruction.lean",
+            "sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9a15b378863242bcf690c08fad4f9d155c08ca8cad3eb57171644f944f57852b"
+    },
+    {
+      "bytes": 2042,
+      "original_paths": [
+        "lean4/BornRationalSphereObstruction.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/BornRationalSphereObstruction.lean\",\n    \"sha256\": \"50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/BornRationalSphereObstruction.lean\",\n      \"sha256\": \"50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/BornRationalSphereObstruction.lean\",\n    \"from_sha256\": \"bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/BornRationalSphereObstruction.lean",
+          "sha256": "50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/BornRationalSphereObstruction.lean",
+            "sha256": "50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/BornRationalSphereObstruction.lean",
+          "from_sha256": "bf329537287f4cc508d944ea0ce780096d36df81216728d03a192ea741457812",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "1e2f7ab777ca1fad2d1999f00cecae7bea921d247f0e905b87ab29eded17fdc3"
+    }
+  ]
+}
