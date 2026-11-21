@@ -1879,3 +1879,8 @@
 {"action": "added", "blob": "a5bacf1568af6a9170ea3313c47fc18c01cb4373", "destination": "lean4/tfqm/PrimitiveSpineSummary.lean", "mode": "100644", "source": "PrimitiveSpineSummary.lean"}
 {"action": "added", "blob": "9451c668146aad4cc1188b54b0d5462f7cee03ae", "destination": "lean4/tfqm/PrimitiveTerminalPacket.contract.score.yaml", "mode": "100644", "source": "PrimitiveTerminalPacket.contract.score.yaml"}
 {"action": "added", "blob": "8ea9b0a636d9f1bd781eb70094d193923181c6ed", "destination": "lean4/tfqm/PrimitiveTerminalPacket.lean", "mode": "100644", "source": "PrimitiveTerminalPacket.lean"}
+{"action": "added", "blob": "a96bf383d94688ec8bfb2f76436de49cf6d0d80f", "destination": "lean4/tfqm/ProbabilitySimplex.contract.score.yaml", "mode": "100644", "source": "ProbabilitySimplex.contract.score.yaml"}
+{"action": "added", "blob": "74521cb0ecbe96e6f381eb3482eaa8d79731d55d", "destination": "lean4/tfqm/ProbabilitySimplex.lean", "mode": "100644", "source": "ProbabilitySimplex.lean"}
+{"action": "added", "blob": "664259afdf6e246c4502965cc7f3ae918a96ed0a", "destination": "lean4/tfqm/ProjectionEscapeResidual.contract.score.yaml", "mode": "100644", "source": "ProjectionEscapeResidual.contract.score.yaml"}
+{"action": "added", "blob": "0bf81d27103a785de11c6da351c10ddf11e397fd", "destination": "lean4/tfqm/ProjectionEscapeResidual.lean", "mode": "100644", "source": "ProjectionEscapeResidual.lean"}
+{"action": "added", "blob": "5d96ced81d61ab5a3e43dd3fbb159d6ea52c0237", "destination": "lean4/tfqm/ProjectionFiberPrimitiveDifference.contract.score.yaml", "mode": "100644", "source": "ProjectionFiberPrimitiveDifference.contract.score.yaml"}
