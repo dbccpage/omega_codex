@@ -2264,3 +2264,8 @@
 {"action": "added", "blob": "d321db4b16cc0552abb04d120d7d80779f619f7b", "destination": "lean4/tfqm/TargetA4Gramian.contract.score.yaml", "mode": "100644", "source": "TargetA4Gramian.contract.score.yaml"}
 {"action": "added", "blob": "620e3b45060707ddc2d8658c7d585895aec4669c", "destination": "lean4/tfqm/TargetA4Gramian.lean", "mode": "100644", "source": "TargetA4Gramian.lean"}
 {"action": "added", "blob": "f335a27e8194033af3aad867e648464b0931ba58", "destination": "lean4/tfqm/TargetA5FiniteCover.contract.score.yaml", "mode": "100644", "source": "TargetA5FiniteCover.contract.score.yaml"}
+{"action": "added", "blob": "615e7ddefa93e18fce5db1cb36c80c5243e69cc3", "destination": "lean4/tfqm/TargetA5FiniteCover.lean", "mode": "100644", "source": "TargetA5FiniteCover.lean"}
+{"action": "added", "blob": "df8fb2f2d6355cdc10c6da02d52fc0b6e399dd7b", "destination": "lean4/tfqm/TargetA6TaoConfluence.contract.score.yaml", "mode": "100644", "source": "TargetA6TaoConfluence.contract.score.yaml"}
+{"action": "added", "blob": "4d2312012a9a792c2ef6993d31d14b7040ee3e39", "destination": "lean4/tfqm/TargetA6TaoConfluence.lean", "mode": "100644", "source": "TargetA6TaoConfluence.lean"}
+{"action": "added", "blob": "50430aedb289396cf192ec1186215f31fae407be", "destination": "lean4/tfqm/TargetA7ZeroRelVariety.contract.score.yaml", "mode": "100644", "source": "TargetA7ZeroRelVariety.contract.score.yaml"}
+{"action": "added", "blob": "d94a66337649ef07646706a4fbe977e9c9d0e861", "destination": "lean4/tfqm/TargetA7ZeroRelVariety.lean", "mode": "100644", "source": "TargetA7ZeroRelVariety.lean"}
