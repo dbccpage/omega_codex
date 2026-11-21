@@ -204,3 +204,8 @@
 {"action": "added", "blob": "3a9fb08087b419f7c9b0800c9c58f3aad4d88feb", "destination": "lean4/tfqm/Cobordism5dAnomaly.contract.score.yaml", "mode": "100644", "source": "Cobordism5dAnomaly.contract.score.yaml"}
 {"action": "added", "blob": "faae479eb0d9349593b8b3432f68f9c4d0bf8839", "destination": "lean4/tfqm/Cobordism5dAnomaly.lean", "mode": "100644", "source": "Cobordism5dAnomaly.lean"}
 {"action": "added", "blob": "c77a07a676c8aaf0c6b439d0893b0ba11ad95160", "destination": "lean4/tfqm/CoboundaryHolonomy.contract.score.yaml", "mode": "100644", "source": "CoboundaryHolonomy.contract.score.yaml"}
+{"action": "added", "blob": "e2c7ba19d22fdc6b121cc7d2809a15ed3d1c04c0", "destination": "lean4/tfqm/CoboundaryHolonomy.lean", "mode": "100644", "source": "CoboundaryHolonomy.lean"}
+{"action": "added", "blob": "165ea53798c3cf6a03120f71cc5d150368b2a2dc", "destination": "lean4/tfqm/CochainCurvatureReggeDeficit.contract.score.yaml", "mode": "100644", "source": "CochainCurvatureReggeDeficit.contract.score.yaml"}
+{"action": "added", "blob": "33e01a1f02e8a69fab9a337be04a2bb69660c2ee", "destination": "lean4/tfqm/CochainCurvatureReggeDeficit.lean", "mode": "100644", "source": "CochainCurvatureReggeDeficit.lean"}
+{"action": "added", "blob": "e4451e03ccf52e3509ef2d331d328d22b768122a", "destination": "lean4/tfqm/CochainObstruction.contract.score.yaml", "mode": "100644", "source": "CochainObstruction.contract.score.yaml"}
+{"action": "added", "blob": "57a81f9ca25967c88960efd6015f95fadabd5fe7", "destination": "lean4/tfqm/CochainObstruction.lean", "mode": "100644", "source": "CochainObstruction.lean"}
