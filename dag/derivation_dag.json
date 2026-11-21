@@ -117684,10 +117684,10 @@
       "id": "OWE-7100",
       "code": "SNF-M3-AONF-TWO-RULE",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open AONF obligation on the two-rule at an active obstruction",
-      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117704,7 +117704,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
         ]
       }
     },
@@ -117712,10 +117713,10 @@
       "id": "OWE-7101",
       "code": "SNF-M3-AONF-PROPOSAL",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open AONF obligation on a proposal that is not execution",
-      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117732,7 +117733,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
         ]
       }
     },
@@ -117740,10 +117742,10 @@
       "id": "OWE-7102",
       "code": "SNF-M3-AONF-EXTENSION",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open AONF obligation on extension resolution",
-      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117760,7 +117762,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
         ]
       }
     },
@@ -117768,10 +117771,10 @@
       "id": "OWE-7103",
       "code": "SNF-M3-AONF-REFUSAL",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open AONF obligation on an inert refusal",
-      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.",
+      "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -117788,7 +117791,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
         ]
       }
     },
@@ -117939,7 +117943,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open PDNF obligation on irreflexivity and distinctness",
-      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.irreflexivity_forces_distinctness, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. DER-01 states that pairwise soundness of a relation is equivalent to its irreflexivity; the contract statement stays open here until it is matched to that theorem. Reconstruction: The two declarations in DER-01 give the contract in both directions.",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.irreflexivity_forces_distinctness, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. irrefl_witness_ne and irrefl_iff_soundness give distinct endpoints for every witnessed pair of an irreflexive relation and the converse pairwise criterion. Discharged by DER-01.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -118108,7 +118112,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open RPNF obligation on deterministic replay",
-      "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there. Reconstruction: DER-16203 checks the following result. On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails.",
+      "statement": "The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. equal_history_replay gives identical replay for equal event lists from a common state. Discharged by DER-16203.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -118386,10 +118390,10 @@
       "id": "OWE-7302",
       "code": "SNF-M5-MSSN-BQNF-NIL",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open MSSN boundary-quotient obligation on nilpotence",
-      "statement": "The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. DER-10003 states the declared-face case (d1_d0_of_declared_face); the contract statement stays open here until it is matched to that theorem.",
+      "statement": "The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -118406,7 +118410,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
         ]
       }
     },
@@ -193039,8 +193044,8 @@
     {
       "from": "DER-10003",
       "to": "OWE-7302",
-      "kind": "motivates_bridge",
-      "note": "DER-10003 states the declared-face case cited by mssn.bqnf.nilpotence."
+      "kind": "extends_to",
+      "note": "d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003."
     },
     {
       "from": "DER-91",
@@ -193058,7 +193063,7 @@
       "from": "DER-01",
       "to": "OWE-7109",
       "kind": "extends_to",
-      "note": "The named contract is exactly irrefl_witness_ne and irrefl_iff_soundness."
+      "note": "irrefl_witness_ne and irrefl_iff_soundness give distinct endpoints for every witnessed pair of an irreflexive relation and the converse pairwise criterion. Discharged by DER-01."
     },
     {
       "from": "OWE-4378",
@@ -193069,26 +193074,26 @@
     {
       "from": "DER-250",
       "to": "OWE-7100",
-      "kind": "motivates_bridge",
-      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+      "kind": "extends_to",
+      "note": "With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250."
     },
     {
       "from": "DER-250",
       "to": "OWE-7101",
-      "kind": "motivates_bridge",
-      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+      "kind": "extends_to",
+      "note": "unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250."
     },
     {
       "from": "DER-250",
       "to": "OWE-7102",
-      "kind": "motivates_bridge",
-      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+      "kind": "extends_to",
+      "note": "extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250."
     },
     {
       "from": "DER-250",
       "to": "OWE-7103",
-      "kind": "motivates_bridge",
-      "note": "DER-250 rebuilds the cited source module in core Lean; the obligation is not yet matched to one of its theorems."
+      "kind": "extends_to",
+      "note": "refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250."
     },
     {
       "from": "DER-250",
@@ -199130,7 +199135,7 @@
       "from": "DER-16203",
       "to": "OWE-7115",
       "kind": "extends_to",
-      "note": "BCNF implication, deterministic replay and square-readout curvature on the stated carrier."
+      "note": "equal_history_replay gives identical replay for equal event lists from a common state. Discharged by DER-16203."
     },
     {
       "from": "DER-16203",
@@ -205243,7 +205248,7 @@
   },
   "claim_hygiene_scope": {
     "supports": "A machine-readable, acyclicity-checked dependency graph separating 1369 derived results (checked by 20864 constructive Lean 4.33.0 theorems across 796 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2152 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "does_not_support": "Any claim that the 2147 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
     "narrowest_defensible_claim": "Every node in the 4070-node derivation DAG is explicitly typed as DERIVED (1369), OWED (2691), or IMAGINED (10), all 20864 theorems across 796 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
