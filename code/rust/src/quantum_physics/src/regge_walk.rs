@@ -3,7 +3,7 @@
 
 pub mod metric_return;
 
-use engine_general_relativity::dihedral_angles::{
+use omega_general_relativity::dihedral_angles::{
     pentachoron_dihedral_angle_at_triangle, tetrahedron_dihedral_angle_at_edge, triangle_angle_at,
 };
 use engine_holonomy::{

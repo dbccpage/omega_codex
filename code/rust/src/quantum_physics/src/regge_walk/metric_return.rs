@@ -1,10 +1,10 @@
 //! The same closed six-sector hinge can carry trivial transport or an order-two
 //! return. The inputs below are shared squared edge lengths.
-use anomalon_regge_hinge::certified_dihedral::{
+use omega_general_relativity::hinge::certified_dihedral::{
     deficit_enclosure, DeficitEnclosure, GeometryError, MetricHingeStar,
 };
-pub use anomalon_regge_hinge::metric_hinge_transport::Orientation;
-use anomalon_regge_hinge::metric_hinge_transport::{MetricHingeTransport, TransportError};
+pub use omega_general_relativity::hinge::metric_hinge_transport::Orientation;
+use omega_general_relativity::hinge::metric_hinge_transport::{MetricHingeTransport, TransportError};
 use engine_number_theory::rational::{ri, rq, Rational};
 use std::collections::BTreeMap;
 
@@ -55,7 +55,7 @@ pub fn six_sector_transport(
 #[cfg(test)]
 mod tests {
     use super::*;
-    use anomalon_regge_hinge::certified_dihedral::DeficitSign;
+    use omega_general_relativity::hinge::certified_dihedral::DeficitSign;
     use linear_algebra::regge_exact::So4;
 
     #[test]

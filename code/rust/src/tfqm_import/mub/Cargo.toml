@@ -37,7 +37,7 @@ engine_homotopy_type_theory = { path = "../../homotopy_type_theory" }
 engine_pipelines = { path = "../engine/engine_pipelines" }
 engine_state = { path = "../engine/engine_state" }
 engine_quantum_physics = { path = "../../quantum_physics" }
-engine_solvers = { path = "../engine/engine_solvers" }
+engine_solvers = { path = "../../solvers" }
 engine_certifiers = { path = "../../core/certifiers" }
 engine_symbol_host_runtime = { path = "../engine/engine_symbol_host_runtime" }
 pyo3 = { version = "0.29", optional = true }
