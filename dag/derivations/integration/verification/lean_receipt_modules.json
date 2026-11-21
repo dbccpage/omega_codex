@@ -10494,6 +10494,58 @@
       "imports": [],
       "receipt": "dag/derivations/integration/grade_three_identification/Identification.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
+      "namespace": "Reasoning.GradeOne.Remaining.ArchiveFacts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeOne.Remaining.ArchiveData"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
+      "scoped_project": true,
+      "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
+    },
+    {
+      "module": "Reasoning.GradeOne.Remaining.FiniteCertificates",
+      "namespace": "Reasoning.GradeOne.Remaining.FiniteCertificates.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json",
+      "scoped_project": true,
+      "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
+    },
+    {
+      "module": "Reasoning.GradeOne.Remaining.LabelledGraphs",
+      "namespace": "Reasoning.GradeOne.Remaining.LabelledGraphs.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent3_grade_one_final/LabelledGraphs.json",
+      "scoped_project": true,
+      "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
+    },
+    {
+      "module": "Reasoning.GradeOne.Remaining.ProofBoundaries",
+      "namespace": "Reasoning.GradeOne.Remaining.ProofBoundaries.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json",
+      "scoped_project": true,
+      "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
     }
   ]
 }

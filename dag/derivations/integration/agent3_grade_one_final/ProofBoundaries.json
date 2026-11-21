@@ -1,0 +1,41 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean",
+  "source_sha256": "d2d8230d7a23854f019c11355fabfdcc83060cb060ce8d92ee426e040aa36f79",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "selfStep": [],
+    "unary_loop": [],
+    "modulus_squared": [],
+    "dot_truncates": [],
+    "length_truncates": [],
+    "zero_power": [],
+    "identity_history": [
+      "propext"
+    ],
+    "scaled_mass": [],
+    "fractional_cover": [],
+    "cancelling_cardinal_errors": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singleton_order": [],
+    "complement_involution_requires_dne": [],
+    "complement_cover_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singleton_connected": [],
+    "singleton_clopens_require_em": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d4987a8e62945b745ffd5f8fc5ed9c3125e87d0ea783e5ad44bee5a486468c86"
+}
