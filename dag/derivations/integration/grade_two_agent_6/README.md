@@ -109,7 +109,7 @@ The current PFP validator at b81d9270c2145d3f77cbfb7ae2444c1c623bcd80 accepts a 
 
 ## Verification
 
-The branch began at c78c028fe13a17eb2fe8fb8d7fa37638dab1d870 and was reconciled with main at 66cbb105a91708954b4a1977bcd796e1f4a00177. The TFQM example uses automatic Cargo discovery to preserve the historical manifest binding. The 15 new Lean declarations use only the axiom dependencies listed in the [receipt](GradeTwoAgentSix.json).
+The branch began at c78c028fe13a17eb2fe8fb8d7fa37638dab1d870 and was reconciled with main at b22d7d262669fd12707f339b73504d2f619e5ad3. The TFQM example uses automatic Cargo discovery to preserve the historical manifest binding. The 15 new Lean declarations use only the axiom dependencies listed in the [receipt](GradeTwoAgentSix.json).
 
 ```powershell
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Reasoning.GradeTwoAgentSix --verify-receipt
