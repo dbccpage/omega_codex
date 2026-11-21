@@ -464,3 +464,8 @@
 {"action": "added", "blob": "51c843a6edc96e1d6e2c069a7e387d56f3d1bbdc", "destination": "lean4/tfqm/FibonacciAnyonBraiding.contract.score.yaml", "mode": "100644", "source": "FibonacciAnyonBraiding.contract.score.yaml"}
 {"action": "added", "blob": "951a90b0722e60fdc6bf847e4517d805c7c83ce0", "destination": "lean4/tfqm/FibonacciAnyonBraiding.lean", "mode": "100644", "source": "FibonacciAnyonBraiding.lean"}
 {"action": "added", "blob": "acc7271385529a61198fd087d8a1f2b2e03d33bf", "destination": "lean4/tfqm/FieldEquationConstraintReplay.contract.score.yaml", "mode": "100644", "source": "FieldEquationConstraintReplay.contract.score.yaml"}
+{"action": "added", "blob": "665863582670b57c0d63d91952ee20b4da3badef", "destination": "lean4/tfqm/FieldEquationConstraintReplay.lean", "mode": "100644", "source": "FieldEquationConstraintReplay.lean"}
+{"action": "added", "blob": "3d4034b80297bbb53978ebe47625a694e05a52f7", "destination": "lean4/tfqm/FiniteBasisCover.contract.score.yaml", "mode": "100644", "source": "FiniteBasisCover.contract.score.yaml"}
+{"action": "added", "blob": "1e2c122d87ae218a7f5ff9dae55d92a310aff899", "destination": "lean4/tfqm/FiniteBasisCover.lean", "mode": "100644", "source": "FiniteBasisCover.lean"}
+{"action": "added", "blob": "1a6bb566885098e1cbf7d3890d7a75ca56d4b727", "destination": "lean4/tfqm/FiniteCochain.contract.score.yaml", "mode": "100644", "source": "FiniteCochain.contract.score.yaml"}
+{"action": "added", "blob": "c007e20cc5a09f5301017ef5e8cca1cdc2cb6b38", "destination": "lean4/tfqm/FiniteCochain.lean", "mode": "100644", "source": "FiniteCochain.lean"}
