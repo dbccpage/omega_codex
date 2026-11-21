@@ -40,9 +40,6 @@ pub const MANIFEST: &str =
     "code/rust/src/engine/engine_contracts/corpus/documentation/engine_contracts.v1.json";
 pub const CORPUS: &str = "code/rust/src/engine/engine_contracts/corpus/contract_canonical_definitions/";
 pub(crate) const GOVERNANCE: &str = "code/rust/src/engine/engine_contracts/corpus/";
-const IMPORT_ROOT: &str = "code/rust/src/tfqm_import";
-pub(crate) const IMPORTED_CORPUS: &str = "code/rust/src/tfqm_import/engine/engine_contracts/corpus";
-#[allow(dead_code)]
 pub(crate) const CORE_CORPUS: &str = "code/rust/src/core/contracts/corpus";
 const MAX_BYTES: usize = 4 * 1024 * 1024;
 
@@ -380,12 +377,12 @@ pub fn verify_projected_corpus(repository: &Path) -> Result<ProjectionReport, Pr
     let repository = repository
         .canonicalize()
         .map_err(|e| error("PROJECTION_ROOT_INVALID", MANIFEST, e))?;
-    // The manifest records paths at the TFQM revision. Select the physical tree
-    // once, before reading any entries, so an incomplete import fails as a unit.
-    let location = match std::fs::symlink_metadata(repository.join(IMPORT_ROOT)) {
-        Ok(_) => IMPORTED_CORPUS,
+    // Select the physical tree once, before reading any entries, so an
+    // incomplete core projection cannot fall back to legacy governance.
+    let location = match std::fs::symlink_metadata(repository.join(CORE_CORPUS)) {
+        Ok(_) => CORE_CORPUS,
         Err(e) if e.kind() == std::io::ErrorKind::NotFound => GOVERNANCE.trim_end_matches('/'),
-        Err(e) => return Err(error("PROJECTION_ROOT_INVALID", IMPORT_ROOT, e)),
+        Err(e) => return Err(error("PROJECTION_ROOT_INVALID", CORE_CORPUS, e)),
     };
     verify_corpus_at(&repository, location)
 }
@@ -468,6 +465,36 @@ pub(crate) fn verify_corpus_at(
 }
 
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
+
+#[cfg(test)]
+mod core_corpus_tests {
+    use super::*;
+
+    #[test]
+    fn verify_projected_corpus_selects_core_corpus_at_repo_root() {
+        let repo_root = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .nth(5)
+            .expect("repository root");
+        let report = verify_projected_corpus(repo_root).expect("core corpus projection");
+        assert!(report.reviewed_projections > 0);
+        let core_corpus = repo_root
+            .canonicalize()
+            .expect("canonical repo root")
+            .join(CORE_CORPUS);
+        assert!(report
+            .watched_paths
+            .iter()
+            .all(|path| path.starts_with(&core_corpus) && path.exists()));
+    }
+
+    #[test]
+    fn verify_projected_corpus_refuses_missing_root() {
+        let missing = Path::new(env!("CARGO_MANIFEST_DIR")).join("nonexistent_projection_root");
+        let err = verify_projected_corpus(&missing).expect_err("missing root must fail");
+        assert_eq!(err.code, "PROJECTION_ROOT_INVALID");
+    }
+}
 
 #[cfg(test)]
 mod l4_mutation_checks_c6bbee79 {

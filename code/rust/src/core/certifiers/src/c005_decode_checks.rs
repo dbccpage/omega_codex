@@ -678,7 +678,7 @@ mod tests {
 
     fn golden() -> Value {
         serde_json::from_str(include_str!(
-            "../../tests/engine_certifiers/fixtures/c005_decode_checks_golden.json"
+            "../fixtures/c005_decode_checks_golden.json"
         ))
         .expect("golden fixture")
     }

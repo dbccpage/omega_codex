@@ -1006,6 +1006,8 @@ fn repository_root() -> std::path::PathBuf {
         .join("..")
         .join("..")
         .join("..")
+        .join("..")
+        .join("..")
 }
 
 /// `MECHANIZED` is refused unless `locus` names a Lean file that exists and

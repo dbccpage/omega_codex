@@ -113,7 +113,7 @@ mod tests {
 
     const CORPUS: &str = include_str!(concat!(
         env!("CARGO_MANIFEST_DIR"),
-        "/../tests/engine_contracts/fixtures/nomos_urn_golden_vectors_v1.json"
+        "/fixtures/nomos_urn_golden_vectors_v1.json"
     ));
 
     /// The name the corpus records for a refusal, so both languages can be held

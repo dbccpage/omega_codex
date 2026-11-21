@@ -26,7 +26,6 @@ fn main() {
     let corpus_dir = manifest.join("corpus");
     let locations = [
         registry::projections::CORE_CORPUS,
-        registry::projections::IMPORTED_CORPUS,
         registry::projections::GOVERNANCE.trim_end_matches('/'),
     ];
     let (repo_root, location) = manifest
