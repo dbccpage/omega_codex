@@ -937,8 +937,6 @@ pub enum Runner {
     Bin { package: String, name: String },
     /// `cargo test --offline -p <package> --test <name> -- --nocapture` in `code/rust`.
     Test { package: String, name: String },
-    /// An integration test in the separate TFQM workspace.
-    TfqmCrateTest { name: String },
 }
 
 /// The integration tests of the inquiry-boundary workspace member.
@@ -964,18 +962,14 @@ pub fn is_lggr_crate_test(check_rel: &str) -> bool {
 /// The Rust target that carries a listed check, or `None` when there is none.
 ///
 /// A path `code/rust/src/checks/<package>/src/bin/<name>.rs` or `.../tests/<name>.rs` names its
-/// target directly. A path `code/rust/tests/...rs` is a test target of the kernel crate
-/// `omega_codex_kernels`, named by the `[[test]]` entry of `code/rust/Cargo.toml` whose
-/// `path` it is. Anything else (a `.py` path in particular) has no runner: no interpreter is
+/// target directly. A path `code/rust/tests/...rs` is resolved against the kernel and TFQM
+/// manifests by its registered `[[test]]` path. Anything else (a `.py` path in particular) has no runner: no interpreter is
 /// ever started, and a listed check without a Rust target is an error for the caller.
 pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
     let parts: Vec<&str> = check_rel.split('/').collect();
     let stem = |file: &str| file.rsplit_once('.').map(|(s, _)| s.to_string()).unwrap_or_else(|| file.to_string());
     if !check_rel.ends_with(".rs") {
         return None;
-    }
-    if let ["code", "rust", "tfqm", "tests", file] = parts.as_slice() {
-        return Some(Runner::TfqmCrateTest { name: stem(file) });
     }
     if is_cw_crate_test(check_rel) {
         return Some(Runner::Test { package: "inquiry-boundary".into(), name: stem(parts[parts.len() - 1]) });
@@ -995,8 +989,14 @@ pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
     if !in_crate.starts_with("tests/") {
         return None;
     }
-    let manifest = std::fs::read_to_string(root.join("code/rust/Cargo.toml")).ok()?;
-    kernel_test_name(&manifest, in_crate).map(|name| Runner::Test { package: KERNEL_PACKAGE.into(), name })
+    let packages = [
+        ("code/rust/Cargo.toml", KERNEL_PACKAGE, in_crate.to_owned()),
+        ("code/rust/src/tfqm_import/Cargo.toml", "theory_of_finite_qm", format!("../../{in_crate}")),
+    ];
+    packages.iter().find_map(|(manifest_path, package, target_path)| {
+        let manifest = std::fs::read_to_string(root.join(manifest_path)).ok()?;
+        kernel_test_name(&manifest, target_path).map(|name| Runner::Test { package: (*package).into(), name })
+    })
 }
 
 /// The package name of the kernel crate in `code/rust`.
@@ -1080,23 +1080,16 @@ fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
         Runner::Test { package, name } => {
             cmd.args(["test", "--offline", "-p", package, "--test", name, "--", "--nocapture"])
         }
-        Runner::TfqmCrateTest { name } => {
-            cmd.args(["test", "--offline", "--test", name, "--", "--nocapture"])
-        }
-    };
-    let dir = match runner {
-        Runner::TfqmCrateTest { .. } => "code/rust/tfqm",
-        _ => "code/rust",
     };
     let out = cmd
-        .current_dir(root.join(dir))
+        .current_dir(root.join("code/rust"))
         .env("OMEGA_CODEX_ROOT", root)
         .output()
         .map_err(|e| format!("Check {check_rel}: cannot start cargo: {e}"))?;
     let stdout = String::from_utf8_lossy(&out.stdout).into_owned();
     let stderr = String::from_utf8_lossy(&out.stderr).into_owned();
     let skipped = match runner {
-        Runner::Test { .. } | Runner::TfqmCrateTest { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
+        Runner::Test { .. } => parse_skipped(&format!("{stdout}\n{stderr}")),
         Runner::Bin { .. } => 0,
     };
     Ok(CheckRun { exit_code: out.status.code().unwrap_or(-1), stdout, stderr, skipped })
@@ -1115,11 +1108,12 @@ mod tests {
 
     #[test]
     fn runner_of_a_direct_path() {
-        let root = Path::new("/nowhere");
+        let repo = codex_check_common::repo_root();
         assert_eq!(
-            resolve_runner(root, "code/rust/tfqm/tests/ready_intake.rs"),
-            Some(Runner::TfqmCrateTest { name: "ready_intake".into() })
+            resolve_runner(&repo, "code/rust/tests/ready_intake.rs"),
+            Some(Runner::Test { package: "theory_of_finite_qm".into(), name: "ready_intake".into() })
         );
+        let root = Path::new("/nowhere");
         assert_eq!(
             resolve_runner(root, "code/rust/src/checks/checks_g03/src/bin/check_cf_negative_mass.rs"),
             Some(Runner::Bin { package: "checks_g03".into(), name: "check_cf_negative_mass".into() })

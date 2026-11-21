@@ -1,3 +1,4 @@
+use tfqm_linear_algebra::provider::ProviderTransport;
 use crate::linear_algebra::basic_matrix::BasicMatrix;
 use crate::linear_algebra::image_kernel::ExactRowReduction;
 use num_traits::Zero;

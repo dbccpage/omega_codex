@@ -28,15 +28,15 @@ flate2 = "1"
 sha2 = "0.10"
 thiserror = "2"
 linear_algebra = { path = "../../linear_algebra" }
-engine_functional = { path = "../../engine_functional" }
-engine_number_theory = { path = "../../engine_number_theory" }
+engine_functional = { path = "../../functional" }
+engine_number_theory = { path = "../../number_theory" }
 tfqm_wdp = { path = "../wdp" }
 engine_types = { path = "../engine/engine_types" }
 engine_contracts = { path = "../engine/engine_contracts" }
-engine_homotopy_type_theory = { path = "../../engine_homotopy_type_theory" }
+engine_homotopy_type_theory = { path = "../../homotopy_type_theory" }
 engine_pipelines = { path = "../engine/engine_pipelines" }
 engine_state = { path = "../engine/engine_state" }
-engine_quantum_physics = { path = "../engine/engine_quantum_physics" }
+engine_quantum_physics = { path = "../../quantum_physics" }
 engine_solvers = { path = "../engine/engine_solvers" }
 engine_certifiers = { path = "../engine/engine_certifiers" }
 engine_symbol_host_runtime = { path = "../engine/engine_symbol_host_runtime" }

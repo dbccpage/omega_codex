@@ -1,0 +1,643 @@
+{
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+  "roots": [
+    "TransitionProbability",
+    "L1OrthogonalAdditivity",
+    "L1SectorSymmetry",
+    "L1MinkowskiSquareExpansion"
+  ],
+  "local_module_closure": [
+    {
+      "module": "TransitionProbability",
+      "source": "lean4/TransitionProbability.lean",
+      "sha256": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36",
+      "contract_sha256": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36",
+      "contract_matches_pinned_source": true,
+      "imports": [
+        "FiniteWignerSimilarity"
+      ],
+      "already_on_base": false
+    },
+    {
+      "module": "L1OrthogonalAdditivity",
+      "source": "lean4/L1OrthogonalAdditivity.lean",
+      "sha256": "d1efcb6a16253d9069632c564b0c5afdb7490adb5f5d6262a80653394e1f7555",
+      "contract_sha256": "d1efcb6a16253d9069632c564b0c5afdb7490adb5f5d6262a80653394e1f7555",
+      "contract_matches_pinned_source": true,
+      "imports": [],
+      "already_on_base": false
+    },
+    {
+      "module": "L1SectorSymmetry",
+      "source": "lean4/L1SectorSymmetry.lean",
+      "sha256": "0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488",
+      "contract_sha256": "0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488",
+      "contract_matches_pinned_source": true,
+      "imports": [
+        "Mathlib.Data.Matrix.Basic",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Fin.VecNotation",
+        "Mathlib.LinearAlgebra.Matrix.DotProduct",
+        "Mathlib.Logic.Equiv.Basic",
+        "Mathlib.Tactic.FinCases",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Algebra.BigOperators.Fin"
+      ],
+      "already_on_base": false
+    },
+    {
+      "module": "L1MinkowskiSquareExpansion",
+      "source": "lean4/L1MinkowskiSquareExpansion.lean",
+      "sha256": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
+      "contract_sha256": "b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed",
+      "contract_matches_pinned_source": true,
+      "imports": [],
+      "already_on_base": false
+    },
+    {
+      "module": "FiniteWignerSimilarity",
+      "source": "lean4/FiniteWignerSimilarity.lean",
+      "sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e",
+      "contract_sha256": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
+      "contract_matches_pinned_source": false,
+      "imports": [
+        "FiniteWignerTheorem",
+        "SectorFormHermitian",
+        "Mathlib.Data.ZMod.Basic",
+        "Mathlib.Data.Fin.VecNotation",
+        "Mathlib.Data.Rat.Lemmas",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "already_on_base": false
+    },
+    {
+      "module": "FiniteWignerTheorem",
+      "source": "lean4/FiniteWignerTheorem.lean",
+      "sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527",
+      "contract_sha256": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
+      "contract_matches_pinned_source": false,
+      "imports": [
+        "FiniteWignerKernel"
+      ],
+      "already_on_base": false
+    },
+    {
+      "module": "SectorFormHermitian",
+      "source": "lean4/SectorFormHermitian.lean",
+      "sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1",
+      "contract_sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1",
+      "contract_matches_pinned_source": true,
+      "imports": [
+        "BornHermitianCarrier",
+        "BornHermitianPsdDecomposition",
+        "Mathlib.Data.Fin.VecNotation",
+        "Mathlib.Logic.Equiv.Basic",
+        "Mathlib.Tactic.FinCases"
+      ],
+      "already_on_base": false
+    },
+    {
+      "module": "FiniteWignerKernel",
+      "source": "lean4/FiniteWignerKernel.lean",
+      "sha256": "4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814",
+      "contract_sha256": "29346e2ba6220f3d2587a609c93d77d6d06a87a48d8297cb3a80c1f3231660ab",
+      "contract_matches_pinned_source": false,
+      "imports": [
+        "BornHermitianCarrier",
+        "BornHermitianPsdDecomposition",
+        "Mathlib.LinearAlgebra.Matrix.NonsingularInverse",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "already_on_base": false
+    },
+    {
+      "module": "BornHermitianCarrier",
+      "source": "lean4/BornHermitianCarrier.lean",
+      "sha256": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5",
+      "contract_sha256": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5",
+      "contract_matches_pinned_source": true,
+      "imports": [
+        "BornEffectValuation",
+        "BornGaussRat",
+        "Mathlib.Data.Matrix.Basic",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.Data.Matrix.Basis",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.Algebra.Star.Pi",
+        "Mathlib.Algebra.Order.BigOperators.Ring.Finset",
+        "Mathlib.Algebra.Order.Ring.Unbundled.Basic",
+        "Mathlib.Algebra.Order.Floor.Semiring",
+        "Mathlib.Data.Rat.Floor",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Abel"
+      ],
+      "already_on_base": true
+    },
+    {
+      "module": "BornHermitianPsdDecomposition",
+      "source": "lean4/BornHermitianPsdDecomposition.lean",
+      "sha256": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f",
+      "contract_sha256": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f",
+      "contract_matches_pinned_source": true,
+      "imports": [
+        "BornHermitianCarrier",
+        "Mathlib.Algebra.Order.Field.Rat",
+        "Mathlib.Algebra.BigOperators.Fin",
+        "Mathlib.Algebra.Star.Pi",
+        "Mathlib.Data.Matrix.Mul",
+        "Mathlib.LinearAlgebra.Matrix.ConjTranspose",
+        "Mathlib.LinearAlgebra.Matrix.Trace",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "already_on_base": true
+    },
+    {
+      "module": "BornEffectValuation",
+      "source": "lean4/BornEffectValuation.lean",
+      "sha256": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a",
+      "contract_sha256": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a",
+      "contract_matches_pinned_source": true,
+      "imports": [
+        "Mathlib.Algebra.Module.Defs",
+        "Mathlib.Algebra.Order.Field.Rat",
+        "Mathlib.Algebra.Order.Ring.Rat",
+        "Mathlib.Data.Rat.Defs",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Abel",
+        "Mathlib.Tactic.Positivity",
+        "Mathlib.Tactic.LinearCombination",
+        "Mathlib.Tactic.NormNum"
+      ],
+      "already_on_base": true
+    },
+    {
+      "module": "BornGaussRat",
+      "source": "lean4/BornGaussRat.lean",
+      "sha256": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b",
+      "contract_sha256": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b",
+      "contract_matches_pinned_source": true,
+      "imports": [
+        "Mathlib.Algebra.Algebra.Defs",
+        "Mathlib.Algebra.BigOperators.Group.Finset.Defs",
+        "Mathlib.Algebra.CharZero.Defs",
+        "Mathlib.Algebra.Order.Field.Rat",
+        "Mathlib.Algebra.Order.Ring.Unbundled.Basic",
+        "Mathlib.Algebra.Star.Basic",
+        "Mathlib.Tactic.NormNum",
+        "Mathlib.Tactic.Ring"
+      ],
+      "already_on_base": true
+    }
+  ],
+  "records": [
+    {
+      "node_id": "L1-IMP-TRANSITION-PROBABILITY-LAW",
+      "node_status": "IMPORTED_ASSUMPTION",
+      "registry_record": "TFQ-1047",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "checker": {
+        "source": "dag/derivations/08_l1_to_l2/checks/l1-imp-transition-probability-law.py",
+        "sha256": "9641eb17d294a9160f69dc02f2102c18780b6ade7867246aa98da1072f4029d2",
+        "contract": {
+          "file": "dag/derivations/08_l1_to_l2/checks/l1-imp-transition-probability-law.contract.score.yaml",
+          "matches_checker": true
+        },
+        "output": {
+          "boundary_rejections": [
+            "boolean scalar",
+            "floating scalar",
+            "unchecked component",
+            "zero inverse",
+            "zero ray",
+            "zero effect",
+            "zero state",
+            "extra effect coordinate",
+            "extra state coordinate",
+            "extra ray coordinate",
+            "missing ray coordinate",
+            "mutable vector",
+            "boolean coordinate",
+            "floating coordinate",
+            "boolean scale"
+          ],
+          "countermodel_probabilities": [
+            "9/10",
+            "1/10"
+          ],
+          "grid": {
+            "ordered_pairs": 6400,
+            "orthogonal_pairs": 512,
+            "vectors": 80
+          },
+          "imaginary_probe_probabilities": [
+            "1",
+            "0"
+          ],
+          "mutations": [
+            {
+              "mutation": "drop probability denominator",
+              "outcome": "killed"
+            },
+            {
+              "mutation": "drop conjugation in inner product",
+              "outcome": "killed"
+            },
+            {
+              "mutation": "remove conditional branch: conjugate every vector",
+              "outcome": "killed"
+            },
+            {
+              "mutation": "replace dynamics by identity",
+              "outcome": "killed"
+            },
+            {
+              "mutation": "stretch inverse without reciprocal",
+              "outcome": "killed"
+            }
+          ],
+          "scope": "symbolic identities, exact witnesses, finite grid; no general claim from sampling",
+          "status": "PASS",
+          "stretch_probabilities": [
+            "1/2",
+            "1/5"
+          ],
+          "symbolic_identities": [
+            "norm_multiplicative",
+            "orthogonal_partner",
+            "real_probe",
+            "imaginary_probe",
+            "gram_calibration"
+          ],
+          "witness_inner_products": [
+            "3",
+            "-1"
+          ],
+          "witness_norms": [
+            "2",
+            "5"
+          ]
+        }
+      },
+      "lean_source": "lean4/TransitionProbability.lean",
+      "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json",
+      "declarations": 80,
+      "axioms_reported": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "earlier_import_hashes": {
+        "lean4/TransitionProbability.lean": {
+          "recorded_sha256": "c1049f591250df2dfcb3f87f2f7a8c4e2b3ba51949d08f86a3d53d23fcf82b42",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/CampaignTransitionProbability.lean",
+              "blob": "52e3fe1c7a882f84a5024d7c3ac37bf80828473b"
+            }
+          ],
+          "pinned_sha256": "b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36"
+        },
+        "lean4/FiniteWignerSimilarity.lean": {
+          "recorded_sha256": "d4244d574e5710133144d985426b646c1f7ed4d18ffc489d6f1605be5483cb37",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/FiniteWignerSimilarity.lean",
+              "blob": "5333e9c36cd5ef60ce513bc60e6b165b70d2cac1"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/verification/s01/FiniteWignerSimilarity.lean",
+              "blob": "5333e9c36cd5ef60ce513bc60e6b165b70d2cac1"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/FiniteWignerSimilarity.lean",
+              "blob": "5333e9c36cd5ef60ce513bc60e6b165b70d2cac1"
+            }
+          ],
+          "pinned_sha256": "1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e"
+        },
+        "lean4/FiniteWignerTheorem.lean": {
+          "recorded_sha256": "b2474d25f679caeb99da3348c7bed0b5f0fe408d9b93667016fc8da9ebeb8292",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/FiniteWignerTheorem.lean",
+              "blob": "2545a252534d9e87a10de6f7b234dae30084c4f5"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/verification/t01/FiniteWignerTheorem.lean",
+              "blob": "2545a252534d9e87a10de6f7b234dae30084c4f5"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/FiniteWignerTheorem.lean",
+              "blob": "2545a252534d9e87a10de6f7b234dae30084c4f5"
+            }
+          ],
+          "pinned_sha256": "77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527"
+        },
+        "lean4/FiniteWignerKernel.lean": {
+          "recorded_sha256": "29346e2ba6220f3d2587a609c93d77d6d06a87a48d8297cb3a80c1f3231660ab",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/FiniteWignerKernel.lean",
+              "blob": "29906a2a48552aebe84c3517f4f534b2f1b516b3"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/L1-IMP-LINEAR-ISOMETRIC-DYNAMICS/runs/20261021T190000Z_finite_wigner/verification/k01/FiniteWignerKernel.lean",
+              "blob": "29906a2a48552aebe84c3517f4f534b2f1b516b3"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/FiniteWignerKernel.lean",
+              "blob": "29906a2a48552aebe84c3517f4f534b2f1b516b3"
+            }
+          ],
+          "pinned_sha256": "4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814"
+        },
+        "lean4/BornHermitianCarrier.lean": {
+          "recorded_sha256": "ce59c8f922be95483f8e6c6319d92dfcca15244f23067af62a2564419e388336",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/BornHermitianCarrier.lean",
+              "blob": "542ed1cab2b5395be4df79de1fb6af0a3f97897d"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/verification/hermitian_carrier_01/BornHermitianCarrier.lean",
+              "blob": "542ed1cab2b5395be4df79de1fb6af0a3f97897d"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/BornHermitianCarrier.lean",
+              "blob": "542ed1cab2b5395be4df79de1fb6af0a3f97897d"
+            }
+          ],
+          "pinned_sha256": "7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5"
+        },
+        "lean4/BornEffectValuation.lean": {
+          "recorded_sha256": "667f6f7a73ca630a4c395a424a68398c9daebfba404d5284abe56dfdbe2955cc",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean/BornEffectValuation.lean",
+              "blob": "81f3ed31def2482df5d9c189a5576d4f2a038e5f"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T205000Z_effect_valuation_lean/verification/effect_valuation_01/BornEffectValuation.lean",
+              "blob": "81f3ed31def2482df5d9c189a5576d4f2a038e5f"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/BornEffectValuation.lean",
+              "blob": "81f3ed31def2482df5d9c189a5576d4f2a038e5f"
+            }
+          ],
+          "pinned_sha256": "c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a"
+        },
+        "lean4/BornGaussRat.lean": {
+          "recorded_sha256": "b3cd5a1f31afc2f074455cc29337108b57366739b707668448f2328d16c2c056",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/BornGaussRat.lean",
+              "blob": "e32830538dd4e464d5ddf5ddf0792a012ccfaff5"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/verification/gauss_rat_01/BornGaussRat.lean",
+              "blob": "e32830538dd4e464d5ddf5ddf0792a012ccfaff5"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/BornGaussRat.lean",
+              "blob": "e32830538dd4e464d5ddf5ddf0792a012ccfaff5"
+            }
+          ],
+          "pinned_sha256": "5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b"
+        },
+        "lean4/BornHermitianPsdDecomposition.lean": {
+          "recorded_sha256": "35fe7beaeab4e29cc2c0b710a911d403aa1a573db5634e9c92af9618ce16eb32",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/BornHermitianPsdDecomposition.lean",
+              "blob": "80cc1dc53b8f7807f99f44b24804d1569aa937e9"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/FQ-GAP-BORN-UNIQUENESS-GLEASON/runs/20261020T224000Z_gaussian_hermitian_carrier/verification/hermitian_psd_01/BornHermitianPsdDecomposition.lean",
+              "blob": "80cc1dc53b8f7807f99f44b24804d1569aa937e9"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/BornHermitianPsdDecomposition.lean",
+              "blob": "80cc1dc53b8f7807f99f44b24804d1569aa937e9"
+            }
+          ],
+          "pinned_sha256": "21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f"
+        },
+        "lean4/SectorFormHermitian.lean": {
+          "recorded_sha256": "78ea0b521e573c51d4a1ced879454648a6ba2ca37d87f54f5383eaaccd551efc",
+          "historical_matches": [
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/SectorFormHermitian.lean",
+              "blob": "b048ab84f3ab78b77d0027d9c32ccb20a12ef1a9"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "dag/results/L1-IMP-HILBERT-INNER-PRODUCT/runs/20261021T013500Z_sector_form/verification/h01/SectorFormHermitian.lean",
+              "blob": "b048ab84f3ab78b77d0027d9c32ccb20a12ef1a9"
+            },
+            {
+              "commit": "d9457d192fd667339678e6a8c6fcc582320e2232",
+              "path": "lean4/SectorFormHermitian.lean",
+              "blob": "b048ab84f3ab78b77d0027d9c32ccb20a12ef1a9"
+            }
+          ],
+          "pinned_sha256": "0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1"
+        }
+      }
+    },
+    {
+      "node_id": "L1-IMP-ORTHOGONAL-ADDITIVITY",
+      "node_status": "CONDITIONAL",
+      "registry_record": null,
+      "source_registry_status": null,
+      "checker": {
+        "source": "dag/derivations/08_l1_to_l2/checks/l1-imp-orthogonal-additivity.py",
+        "sha256": "53301605a494e593942ec185a5e0fa8d9be8d6ce4faabf827ea7566ba433fd67",
+        "contract": {
+          "file": "dag/derivations/08_l1_to_l2/checks/l1-imp-orthogonal-additivity.contract.score.yaml",
+          "matches_checker": true
+        },
+        "output": {
+          "checks": 874,
+          "failed": 0,
+          "vectors": 289,
+          "coefficient_identity": [
+            1,
+            0,
+            1
+          ],
+          "negative_controls": 2,
+          "scope": "One nonsymmetric integer coefficient matrix and a finite input census; universal integer statements are separately Lean checked."
+        }
+      },
+      "lean_source": "lean4/L1OrthogonalAdditivity.lean",
+      "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-imp-orthogonal-additivity_lean_replay.json",
+      "declarations": 6,
+      "axioms_reported": [
+        "propext"
+      ],
+      "earlier_import_hashes": {}
+    },
+    {
+      "node_id": "L1-IMP-SECTOR-SYMMETRY-LAW",
+      "node_status": "IMPORTED_ASSUMPTION",
+      "registry_record": "TFQ-1001",
+      "source_registry_status": "IMPORTED_ASSUMPTION",
+      "checker": {
+        "source": "dag/derivations/08_l1_to_l2/checks/l1-imp-sector-symmetry-law.py",
+        "sha256": "e5255dab4f44288ed9befbb213e2ce11129ffe522da582450073aa2808fc3c2f",
+        "contract": null,
+        "output": "--- 1. Sector Additivity & Orthogonality ---\r\n  [OK] Sector additivity defect on disjoint supports equals 2*G_01 (forces G_01 = 0 for symmetric G)\r\n--- 2. Transitive Permutation Selection (SymPy 3-Sector) ---\r\n  [OK] Invariance under transitive permutation forces d0 = d1 = d2 = c, selecting G = c*I_3\r\n--- 3. Countermodel 1: Distinguished Labels on Fin 2 (diag(1, 2)) ---\r\n  [OK] diag(1, 2) is sector-additive and orbit-constant, but G_00 != G_11 breaks scalar uniqueness\r\n--- 4. Countermodel 2: Distinguished Label on Fin 3 (diag(1, 1, 2) with swap(0, 1)) ---\r\n  [OK] diag(1, 1, 2) is invariant under swap(0, 1) with constant orbit values {0, 1} -> 1 and {2} -> 2, breaking G = c*I_3\r\n--- 5. Countermodel 3: Transitive Symmetry without Sector Additivity (1 + J) ---\r\n  [OK] 1 + J satisfies transitive symmetry but fails sector additivity (cross-sector interference defect = 2)\r\n\r\nALL 5 INDEPENDENT CHECKS PASSED."
+      },
+      "lean_source": "lean4/L1SectorSymmetry.lean",
+      "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json",
+      "declarations": 81,
+      "axioms_reported": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "earlier_import_hashes": {}
+    },
+    {
+      "node_id": "L1-QM020-THM2B-MINKOWSKI",
+      "node_status": "IMPORTED_ASSUMPTION",
+      "registry_record": null,
+      "source_registry_status": null,
+      "checker": {
+        "source": "dag/derivations/08_l1_to_l2/checks/l1-qm020-thm2b-minkowski.py",
+        "sha256": "cfe98d59bb392c36f49115328b700fc126f6d862d53352cf77ba3fea94a6573a",
+        "contract": {
+          "file": "dag/derivations/08_l1_to_l2/checks/l1-qm020-thm2b-minkowski.contract.score.yaml",
+          "matches_checker": true
+        },
+        "output": "bound=12 pairs=169 failures=0 witness_square=64 witness_cross=30 witness_masses=34 witness_cubic=512"
+      },
+      "lean_source": "lean4/L1MinkowskiSquareExpansion.lean",
+      "receipt": "dag/derivations/evidence/lean_receipts/campaign_l1-qm020-thm2b-minkowski_lean_replay.json",
+      "declarations": 9,
+      "axioms_reported": [
+        "Quot.sound",
+        "propext"
+      ],
+      "earlier_import_hashes": {}
+    }
+  ],
+  "source_reviews": [
+    {
+      "path": "dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_independent_replay.json",
+      "source_digest_matches": false,
+      "matching_source": {
+        "revision": "b50b2b021679755848d33c4d2018a350bfc27e1c",
+        "path": "checks/independent/l1-imp-transition-probability-law.py",
+        "sha256": "67537675ef4a328ecf875de7447ddc07f850f0da732afc6cb7a2d1e7ed83e8de"
+      }
+    },
+    {
+      "path": "dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_independent_review_replay.json",
+      "source_digest_matches": true,
+      "matching_source": {
+        "revision": "740d2df50cea8dad45d1cde98ca258b022156c6d",
+        "path": "checks/independent/l1-imp-transition-probability-law.py",
+        "sha256": "9641eb17d294a9160f69dc02f2102c18780b6ade7867246aa98da1072f4029d2"
+      }
+    }
+  ],
+  "native_test_targets": [
+    "code/rust/tests/stage08_sector_laws.rs",
+    "code/rust/tests/stage08_transition.rs"
+  ],
+  "typed_input_rejections": [
+    {
+      "case": "boolean scalar",
+      "expression": "z(true, 0)",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "floating scalar",
+      "expression": "z(0.5, 0)",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "unchecked component",
+      "expression": "G::new(q(1), 0)",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "extra effect coordinate",
+      "expression": "probability(&[z(1,0), z(0,0), z(1,0)], &e0)",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "extra state coordinate",
+      "expression": "probability(&e0, &[z(1,0), z(0,0), z(1,0)])",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "extra ray coordinate",
+      "expression": "ray_key(&[z(1,0),z(0,0),z(1,0)])",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "missing ray coordinate",
+      "expression": "ray_key(&[z(1,0)])",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "mutable vector",
+      "expression": "ray_key(&mut vec![z(1,0),z(0,0)])",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "boolean coordinate",
+      "expression": "ray_key(&[z(1,0), true])",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "floating coordinate",
+      "expression": "ray_key(&[z(1,0), 0.0])",
+      "diagnostic": "E0308"
+    },
+    {
+      "case": "boolean scale",
+      "expression": "scale(true, &e0)",
+      "diagnostic": "E0308"
+    }
+  ]
+}

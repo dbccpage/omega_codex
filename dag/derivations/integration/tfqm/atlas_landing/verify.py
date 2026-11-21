@@ -14,8 +14,8 @@ ROOT = HERE.parents[4]
 ATLAS = ROOT / "atlas"
 DAG = ROOT / "dag/derivations/tfqm"
 PIN = "be848a5c3858ec1babe9201464bfc3cb66a2413a"
-# Git blob of atlas/tfqm/source_map.json from the reviewed migration.
-REVIEWED_MAP_BLOB = "3c134f410327cc1eed675e154a95513b7cce5c13"
+# Git blob of atlas/tfqm/source_map.rust-workspace.json from the reviewed migration.
+REVIEWED_MAP_BLOB = "64a37a2f97c8045b04cb56b0f9517d4249482ca9"
 SOURCE = "dbccpage/theory_of_finite_quantum_mechanics"
 TREE_IDS = {"atlas": "b2202c5d16c48752ef61abed2a719f0251581c08",
             "dag": "ef0d1ebdc89e7e82b899b518edfa77a00e067cfe"}
@@ -189,7 +189,7 @@ def verify_born_claim_links(navigator):
 
 
 def verify_atlas():
-    map_bytes = (ATLAS / "tfqm/source_map.json").read_bytes()
+    map_bytes = (ATLAS / "tfqm/source_map.rust-workspace.json").read_bytes()
     require(blob(map_bytes) == REVIEWED_MAP_BLOB, "reviewed Atlas source map differs from its pinned blob")
     source_map = json.loads(map_bytes)
     require(source_map["source_repository"] == SOURCE and source_map["source_revision"] == PIN,

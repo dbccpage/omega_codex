@@ -1,0 +1,1023 @@
+{
+  "queue_snapshot": "d1a9429d3284d9dffec6d759096a55f25f3584a6",
+  "attachment_sha256": "43e0d45ec7ab87bd861562adaef691ed4945f076bbc3e3402717eb736a06f392",
+  "after": "OWE-11004",
+  "next": "OWE-3069",
+  "profiles": {
+    "odd_characteristic": {
+      "receipt": "dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json",
+      "receipt_sha256": "c6ffea0c7c63b8026e7862b5b74364f234970dce759dde850517ba6cbfa35641",
+      "sources": {
+        "dag/derivations/integration/ready_intake_50/odd_characteristic/MubPrimePowerOddCharacteristic.lean": "lean4/MubPrimePowerOddCharacteristic.lean"
+      }
+    },
+    "readouts": {
+      "receipt": "dag/derivations/evidence/chsh_norm_admission/verification.json",
+      "receipt_sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84",
+      "sources": {
+        "lean4/CHSHNormAdmission.lean": "lean4/CHSHNormAdmission.lean"
+      }
+    },
+    "bell": {
+      "receipt": "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json",
+      "receipt_sha256": "3d5bac06bc4dd31c87c9080b558da5e6b12a3d50da04e2e99751b3f8bdfb15af",
+      "sources": {
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Averaging.lean": "lean4/Bell/Averaging.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/BinaryScenarios.lean": "lean4/Bell/BinaryScenarios.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAnalysis.lean": "lean4/Bell/ChainAnalysis.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean": "lean4/Bell/ChainAsymptotic.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedComparison.lean": "lean4/Bell/ChainedComparison.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedData.lean": "lean4/Bell/ChainedData.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedQuantum.lean": "lean4/Bell/ChainedQuantum.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainWitness.lean": "lean4/Bell/ChainWitness.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean": "lean4/Bell/CHSH.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Clifford.lean": "lean4/Bell/Clifford.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CliffordObservables.lean": "lean4/Bell/CliffordObservables.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean": "lean4/Bell/Comparison.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ComparisonData.lean": "lean4/Bell/ComparisonData.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean": "lean4/Bell/CompleteQuantumUnbounded.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContextualFraction.lean": "lean4/Bell/ContextualFraction.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContinuumShadows.lean": "lean4/Bell/ContinuumShadows.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ConvexDistance.lean": "lean4/Bell/ConvexDistance.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLifting.lean": "lean4/Bell/CycleLifting.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLimits.lean": "lean4/Bell/CycleLimits.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleParity.lean": "lean4/Bell/CycleParity.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CyclicProfile.lean": "lean4/Bell/CyclicProfile.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Dynamics.lean": "lean4/Bell/Dynamics.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean": "lean4/Bell/Extension.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveComparison.lean": "lean4/Bell/FiveComparison.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveData.lean": "lean4/Bell/FiveData.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveQuantum.lean": "lean4/Bell/FiveQuantum.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FullChainBounds.lean": "lean4/Bell/FullChainBounds.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/GHZEvolution.lean": "lean4/Bell/GHZEvolution.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/GramQuantum.lean": "lean4/Bell/GramQuantum.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Integral.lean": "lean4/Bell/Integral.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/LinearProgramming.lean": "lean4/Bell/LinearProgramming.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/LocalGram.lean": "lean4/Bell/LocalGram.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/MaximallyEntangled.lean": "lean4/Bell/MaximallyEntangled.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/NegativeMassFamilies.lean": "lean4/Bell/NegativeMassFamilies.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean": "lean4/Bell/Observer.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/PlanarQuantum.lean": "lean4/Bell/PlanarQuantum.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Polyhedral.lean": "lean4/Bell/Polyhedral.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/PolyhedralProjection.lean": "lean4/Bell/PolyhedralProjection.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Quantum.lean": "lean4/Bell/Quantum.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumComparisons.lean": "lean4/Bell/QuantumComparisons.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumExample.lean": "lean4/Bell/QuantumExample.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumMeasurement.lean": "lean4/Bell/QuantumMeasurement.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumState.lean": "lean4/Bell/QuantumState.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumTrace.lean": "lean4/Bell/QuantumTrace.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumWindows.lean": "lean4/Bell/QuantumWindows.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/RampSums.lean": "lean4/Bell/RampSums.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Repair.lean": "lean4/Bell/Repair.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/RepairGeometry.lean": "lean4/Bell/RepairGeometry.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ScenarioRestriction.lean": "lean4/Bell/ScenarioRestriction.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Separable.lean": "lean4/Bell/Separable.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SignedDuality.lean": "lean4/Bell/SignedDuality.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedComparison.lean": "lean4/Bell/SmoothedComparison.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedFamily.lean": "lean4/Bell/SmoothedFamily.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SparseCertificates.lean": "lean4/Bell/SparseCertificates.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/TangentCone.lean": "lean4/Bell/TangentCone.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell.lean": "lean4/Bell.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Census.lean": "lean4/Census.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/lakefile.lean": "lean4/lakefile.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/lean-toolchain": "lean4/lean-toolchain",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/vendor/lakefile.lean": "lean4/vendor/lakefile.lean",
+        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/vendor/manifest.json": "lean4/vendor/manifest.json"
+      }
+    },
+    "parity_dga": {
+      "receipt": "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json",
+      "receipt_sha256": "9369449e15db27a3691e939214b1ac81bdd456bebbae416c8a74de83f937c1d3",
+      "sources": {
+        "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean"
+      }
+    },
+    "incidence": {
+      "receipt": "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json",
+      "receipt_sha256": "8bc5ffb291611f94a67d1f06cf4e8b4bfdd842626c7733453906c6a3782f6f37",
+      "sources": {
+        "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean",
+        "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean"
+      }
+    }
+  },
+  "results": [
+    {
+      "target": "OWE-119",
+      "queue_inputs": [
+        "DER-363",
+        "DER-12900"
+      ],
+      "statement": "For exact deterministic parity on two bits, the raw pair needs two probes. Supplying the reversible presentation (x xor y, y) lowers the online optimum to one. Producing its parity coordinate from the raw input still needs two probes.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "declarations": [
+        "raw_parity_lower",
+        "presented_parity"
+      ],
+      "owners": [
+        "DER-16300"
+      ]
+    },
+    {
+      "target": "OWE-3001",
+      "queue_inputs": [
+        "DER-62"
+      ],
+      "statement": "For the half-coefficient convention over the Eisenstein integers, the 144 ordered Gram entries give four orthogonal bases of complex dimension three. Every normalized cross-basis squared overlap is 1/3.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "declarations": [
+        "half_chirp_bases"
+      ],
+      "owners": [
+        "DER-16301"
+      ]
+    },
+    {
+      "target": "OWE-3002",
+      "queue_inputs": [
+        "DER-62"
+      ],
+      "statement": "For the unit-coefficient chirps, conjugate multiplication on integer pairs gives diagonal Gram entries 1 or 3 and cross-basis squared norms 1 or 3. Normalization gives 1/3 for every pair from distinct bases.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "declarations": [
+        "chirp_bases"
+      ],
+      "owners": [
+        "DER-16302"
+      ]
+    },
+    {
+      "target": "OWE-3003",
+      "queue_inputs": [
+        "DER-175"
+      ],
+      "statement": "Over an odd finite field of size q, a nontrivial star-compatible additive character into an involutive commutative domain gives the character orthogonality sum and Gauss squared norm q, hence the q+1-family Gram identities. The complex realization gives q+1 mutually unbiased bases.",
+      "method": "recorded_lean",
+      "profile": "odd_characteristic",
+      "declarations": [
+        "MubPrimePower.PrimePowerOdd.sum_mulShift",
+        "MubPrimePower.PrimePowerOdd.weil_sum_mul_star",
+        "MubPrimePower.PrimePowerOdd.mub_family",
+        "MubPrimePower.PrimePowerOdd.card_bases"
+      ],
+      "owners": [
+        "DER-16303"
+      ]
+    },
+    {
+      "target": "OWE-3005",
+      "queue_inputs": [
+        "DER-62"
+      ],
+      "statement": "Displaced parity matrices give the qutrit Born pairing and Fourier covariance. All twelve affine lines have stabilizer tables. The sign state (1,1,\u22121) has W(0,0)=\u22121/9, negative mass 2/9 and excess of the \u2113\u00b9 norm over one of 4/9.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "declarations": [
+        "phase_point_completeness",
+        "fourier_phase_points",
+        "affine_line_tables",
+        "magic_negativity_conventions"
+      ],
+      "owners": [
+        "DER-16304"
+      ]
+    },
+    {
+      "target": "OWE-3007",
+      "queue_inputs": [
+        "DER-9154"
+      ],
+      "statement": "Two disjoint sectors with amplitudes 1 and 2 have additive normalized linear weights (1/3,2/3). Squaring the same amplitudes gives (1/5,4/5). Thus disjoint additivity alone admits a different probability assignment.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "declarations": [
+        "additive_weights_need_not_be_born"
+      ],
+      "owners": [
+        "DER-16305"
+      ]
+    },
+    {
+      "target": "OWE-3009",
+      "queue_inputs": [
+        "DER-06"
+      ],
+      "statement": "For a Boolean observation of a list context, changing all holes one at a time gives a one-hole context of the same arity at the first change of observation. The arbitrary-hole family includes every one-hole context.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "declarations": [
+        "one_hole"
+      ],
+      "owners": [
+        "DER-16306"
+      ]
+    },
+    {
+      "target": "OWE-3019",
+      "queue_inputs": [
+        "DER-85"
+      ],
+      "statement": "For g(0)=0, equality of three-sector squared lengths preserving total g implies g(x)=A(x\u00b2), with A(t)=g((t+1)/2)\u2212g((t\u22121)/2) additive on the reals.",
+      "method": "recorded_lean",
+      "profile": "readouts",
+      "declarations": [
+        "CHSHNormAdmission.three_sector_norm_conservation_implies_quadratic_additivity"
+      ],
+      "owners": [
+        "DER-16307"
+      ]
+    },
+    {
+      "target": "OWE-3021",
+      "queue_inputs": [
+        "DER-85"
+      ],
+      "statement": "The two-parameter readout conserves the two-sector Hadamard total. At normalization \u03b1=1 the multiplicative comparison gives \u03b2\u00b2=2. The positive Pell order test gives \u03b2\u2265140/99, selects \u03b2=\u221a2 and yields the squared readout.",
+      "method": "recorded_lean",
+      "profile": "readouts",
+      "declarations": [
+        "CHSHNormAdmission.qsqrt2_hadamard_quadratic_family_and_monotonicity_squeeze",
+        "CHSHNormAdmission.qsqrt2_hadamard_family_positive_squeeze_selects_sqrt2"
+      ],
+      "owners": [
+        "DER-16308"
+      ]
+    },
+    {
+      "target": "OWE-3023",
+      "queue_inputs": [
+        "DER-114"
+      ],
+      "statement": "Four complex Hilbert-space contractions obey the CHSH operator bound 2\u221a2. The same bound applies to unit-vector expectations. The registered finite model attains it.",
+      "method": "recorded_lean",
+      "profile": "bell",
+      "declarations": [
+        "Bell.Quantum.tsirelson_operator_bound",
+        "Bell.Quantum.tsirelson_pure_state_bound",
+        "Bell.QuantumExample.tsirelson_attained"
+      ],
+      "owners": [
+        "DER-16309"
+      ]
+    },
+    {
+      "target": "OWE-3024",
+      "queue_inputs": [
+        "DER-200"
+      ],
+      "statement": "For the four prescribed cosine correlations on the complete chain grid, n\u226564, unit total signed mass and CF\u22641 imply CF\u2264(160/17)N(q) for every compatible q, hence for the minimum negative mass.",
+      "method": "recorded_lean",
+      "profile": "bell",
+      "declarations": [
+        "Bell.FullChainBounds.quantum_grid_bound",
+        "Bell.FullChainBounds.complete_chain_cap"
+      ],
+      "owners": [
+        "DER-16310"
+      ]
+    },
+    {
+      "target": "OWE-3025",
+      "queue_inputs": [
+        "DER-349"
+      ],
+      "statement": "All 48 LGGR obligations tagged closed_at_type resolve to named Lean theorems in five already registered owners. Each source and its receipt agree at the recorded digest.",
+      "method": "registered_lean",
+      "accounting": "dag/derivations/integration/lggr_recovery_batch_01/accounting.json",
+      "owners": [
+        "DER-9711",
+        "DER-9712",
+        "DER-9715",
+        "DER-9717",
+        "DER-9718"
+      ]
+    },
+    {
+      "target": "OWE-3026",
+      "queue_inputs": [
+        "DER-105"
+      ],
+      "statement": "A datum renaming transports the whole impose-and-respond transition. Every transition of the renamed regime is in its image.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "transStep_rename_fwd",
+        "transStep_image_total"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean",
+      "original_declarations": [
+        "Derivation.transStep_rename_fwd",
+        "Derivation.transStep_image_total"
+      ],
+      "owners": [
+        "DER-16312"
+      ]
+    },
+    {
+      "target": "OWE-3027",
+      "queue_inputs": [
+        "DER-207"
+      ],
+      "statement": "For the left sums of x\u00b2 on [0,1] with n=2\u1d4f and k\u22651, the absolute error is at most 1/(2n). The coefficient 1/3 fails at n=2 and 49/100 fails at n=32.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "pos_every_depth",
+        "pos_sums_exact",
+        "pos_nodes",
+        "near_tight_every_depth",
+        "near_far_every_depth",
+        "squares_scaled"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/RefinedSums.lean",
+      "original_declarations": [
+        "RefinedSums.pos_every_depth",
+        "RefinedSums.pos_sums_exact",
+        "RefinedSums.pos_nodes",
+        "RefinedSums.near_tight_every_depth",
+        "RefinedSums.near_far_every_depth"
+      ],
+      "owners": [
+        "DER-16313"
+      ]
+    },
+    {
+      "target": "OWE-3028",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "The hint square has a pushout mediator for every matching cocone. Its host and rule restrictions determine it uniquely.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "hint_pushout",
+        "mediator_host",
+        "mediator_rule",
+        "mediator_unique"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean",
+      "original_declarations": [
+        "Woland.ConcreteHintDPO.hint_pushout",
+        "Woland.ConcreteHintDPO.mediator_host",
+        "Woland.ConcreteHintDPO.mediator_rule",
+        "Woland.ConcreteHintDPO.mediator_unique"
+      ],
+      "owners": [
+        "DER-16314"
+      ]
+    },
+    {
+      "target": "OWE-3029",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "The selected hint rewrite has two commuting pushout squares, giving the specified double-pushout step.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "selected_hint_dpo",
+        "selected_square_commutes"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean",
+      "original_declarations": [
+        "Woland.ConcreteHintDPO.selected_hint_dpo",
+        "Woland.ConcreteHintDPO.selected_square_commutes"
+      ],
+      "owners": [
+        "DER-16315"
+      ]
+    },
+    {
+      "target": "OWE-3030",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "Grafting into two distinct slots commutes after shifting the later slot by the first graft\u2019s arity minus one.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "graft_disjoint",
+        "graft_disjoint_ordered"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "original_declarations": [
+        "Woland.InputAction.ExplicitTree.graft_disjoint",
+        "Woland.InputAction.ExplicitTree.graft_disjoint_ordered"
+      ],
+      "owners": [
+        "DER-16316"
+      ]
+    },
+    {
+      "target": "OWE-3031",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "The identity tree is a left and a right unit for explicit graft.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "graft_left_unit",
+        "graft_right_unit"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "original_declarations": [
+        "Woland.InputAction.ExplicitTree.graft_left_unit",
+        "Woland.InputAction.ExplicitTree.graft_right_unit"
+      ],
+      "owners": [
+        "DER-16317"
+      ]
+    },
+    {
+      "target": "OWE-3032",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "Nested explicit graft is associative at the shifted inner slot i+j.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "graft_nested"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "original_declarations": [
+        "Woland.InputAction.ExplicitTree.graft_nested"
+      ],
+      "owners": [
+        "DER-16318"
+      ]
+    },
+    {
+      "target": "OWE-3033",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "Splicing at disjoint positions in either order produces the same coordinate list after index adjustment.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "splice_disjoint"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "original_declarations": [
+        "Woland.InputAction.splice_disjoint"
+      ],
+      "owners": [
+        "DER-16319"
+      ]
+    },
+    {
+      "target": "OWE-3034",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "Nested splice agrees with splicing the composite. The coordinate witnesses agree, are natural under relabeling and have the stated surjective cover.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "splice_nested",
+        "nested_coordinate",
+        "nestedLeft_natural",
+        "nestedRight_natural",
+        "nestedLeft_surjective"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "original_declarations": [
+        "Woland.InputAction.splice_nested",
+        "Woland.InputAction.nested_coordinate",
+        "Woland.InputAction.nestedLeft_natural",
+        "Woland.InputAction.nestedRight_natural",
+        "Woland.InputAction.nestedLeft_surjective"
+      ],
+      "owners": [
+        "DER-16320"
+      ]
+    },
+    {
+      "target": "OWE-3035",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "Permuting the outer or inner tree transports graft through the corresponding block permutation.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "graft_outer_action",
+        "graft_inner_action"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean",
+      "original_declarations": [
+        "Woland.InputAction.ExplicitTree.graft_outer_action",
+        "Woland.InputAction.ExplicitTree.graft_inner_action"
+      ],
+      "owners": [
+        "DER-16321"
+      ]
+    },
+    {
+      "target": "OWE-3036",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "A term projects to bottom exactly when rejected. Two surviving terms have the same image exactly when they are equal.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "project_eq_bottom_iff",
+        "project_eq_project_iff"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean",
+      "original_declarations": [
+        "Woland.GateIdeal.project_eq_bottom_iff",
+        "Woland.GateIdeal.project_eq_project_iff"
+      ],
+      "owners": [
+        "DER-16322"
+      ]
+    },
+    {
+      "target": "OWE-3037",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "Projection through the gate ideal commutes with substitution. Bottom in either participating input is absorbing.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "project_substitution",
+        "bottom_outer_absorbs",
+        "bottom_inner_absorbs"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean",
+      "original_declarations": [
+        "Woland.GateIdeal.project_substitution",
+        "Woland.GateIdeal.bottom_outer_absorbs",
+        "Woland.GateIdeal.bottom_inner_absorbs"
+      ],
+      "owners": [
+        "DER-16323"
+      ]
+    },
+    {
+      "target": "OWE-3038",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "The action respects the Rees relation and descends to the quotient, preserving identity, composition and inverses.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "action_respects_rees",
+        "quotientAction_identity",
+        "quotientAction_comp",
+        "quotientAction_inverse"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "original_declarations": [
+        "Woland.SymmetricGateQuotient.action_respects_rees",
+        "Woland.SymmetricGateQuotient.quotientAction_identity",
+        "Woland.SymmetricGateQuotient.quotientAction_comp",
+        "Woland.SymmetricGateQuotient.quotientAction_inverse"
+      ],
+      "owners": [
+        "DER-16324"
+      ]
+    },
+    {
+      "target": "OWE-3039",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "The external typed action commutes with composition. Quotient substitution is equivariant under its composite block action.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "compose_action",
+        "quotientSubstitute_action"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "original_declarations": [
+        "Woland.SymmetricGateQuotient.TypedExternal.compose_action",
+        "Woland.SymmetricGateQuotient.quotientSubstitute_action"
+      ],
+      "owners": [
+        "DER-16325"
+      ]
+    },
+    {
+      "target": "OWE-3040",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "Left and right unit laws descend to quotient substitution.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "quotient_left_unit",
+        "quotient_right_unit"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "original_declarations": [
+        "Woland.SymmetricGateQuotient.quotient_left_unit",
+        "Woland.SymmetricGateQuotient.quotient_right_unit"
+      ],
+      "owners": [
+        "DER-16326"
+      ]
+    },
+    {
+      "target": "OWE-3041",
+      "queue_inputs": [
+        "DER-9108"
+      ],
+      "statement": "Nested associativity and disjoint interchange descend to the quotient, completing those symmetric coloured operad laws.",
+      "method": "native_lean",
+      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "declarations": [
+        "quotient_nested",
+        "quotient_disjoint"
+      ],
+      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "original_declarations": [
+        "Woland.SymmetricGateQuotient.quotient_nested",
+        "Woland.SymmetricGateQuotient.quotient_disjoint"
+      ],
+      "owners": [
+        "DER-16327"
+      ]
+    },
+    {
+      "target": "OWE-3042",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "In the all-degree parity DGA an odd connection a has D\u2090F\u2090=0 (Bianchi).",
+      "method": "recorded_lean",
+      "profile": "parity_dga",
+      "declarations": [
+        "Paper001AllDegree.ParityDGA.bianchi"
+      ],
+      "owners": [
+        "DER-16328"
+      ]
+    },
+    {
+      "target": "OWE-3043",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "In the same parity DGA, D\u2090\u00b2x=F\u2090x\u2212xF\u2090 for every ring element x and odd connection a.",
+      "method": "recorded_lean",
+      "profile": "parity_dga",
+      "declarations": [
+        "Paper001AllDegree.ParityDGA.covariant_square"
+      ],
+      "owners": [
+        "DER-16329"
+      ]
+    },
+    {
+      "target": "OWE-3044",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "Internal deletion with alternating signs squares to zero because the two orders of deleting each pair have opposite signs.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Concrete.alternating_square"
+      ],
+      "owners": [
+        "DER-16330"
+      ]
+    },
+    {
+      "target": "OWE-3045",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "Internal differentiation b obeys graded Leibniz for the overlapping cup with the shifted cochain degree.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Concrete.b_leibniz"
+      ],
+      "owners": [
+        "DER-16331"
+      ]
+    },
+    {
+      "target": "OWE-3046",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "The incidence differential b squares to zero on list cochains by the internal-deletion cancellation.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Concrete.b_square"
+      ],
+      "owners": [
+        "DER-16332"
+      ]
+    },
+    {
+      "target": "OWE-3047",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "For list cochains the covariant differential has square given by commutation with F=ba+a cup a.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Concrete.covariant_square"
+      ],
+      "owners": [
+        "DER-16333"
+      ]
+    },
+    {
+      "target": "OWE-3048",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "The overlapping cup is associative by splitting the same list at the same two shared endpoints.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Concrete.cup_assoc"
+      ],
+      "owners": [
+        "DER-16334"
+      ]
+    },
+    {
+      "target": "OWE-3049",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "Internal deletion preserves strict subchains. Restriction gives b\u00b2=0 on the intrinsic strict-chain cochains of any poset.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Concrete.poset_b_nilpotent"
+      ],
+      "owners": [
+        "DER-16335"
+      ]
+    },
+    {
+      "target": "OWE-3050",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "On intrinsic poset cochains the square of the covariant differential is the curvature commutator.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Concrete.poset_d_square"
+      ],
+      "owners": [
+        "DER-16336"
+      ]
+    },
+    {
+      "target": "OWE-3051",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "The overlapping cup and internal differential restrict to strict chains and obey graded Leibniz on any poset.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Concrete.poset_leibniz"
+      ],
+      "owners": [
+        "DER-16337"
+      ]
+    },
+    {
+      "target": "OWE-3052",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "For coefficients in endpoint-dependent Hom spaces, the faithful block embedding preserves product and differential, transporting the graded Leibniz rule.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Heterogeneous.b_leibniz"
+      ],
+      "owners": [
+        "DER-16338"
+      ]
+    },
+    {
+      "target": "OWE-3053",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "Applying the faithful block embedding identifies heterogeneous b\u00b2 with zero, hence b\u00b2=0 on the endpoint-Hom cochains themselves.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Heterogeneous.b_square"
+      ],
+      "owners": [
+        "DER-16339"
+      ]
+    },
+    {
+      "target": "OWE-3054",
+      "queue_inputs": [
+        "DER-120"
+      ],
+      "statement": "Faithful block embedding intertwines both the heterogeneous covariant square and curvature commutator, giving their equality.",
+      "method": "recorded_lean",
+      "profile": "incidence",
+      "declarations": [
+        "Paper001Heterogeneous.covariant_square"
+      ],
+      "owners": [
+        "DER-16340"
+      ]
+    },
+    {
+      "target": "OWE-3055",
+      "queue_inputs": [
+        "TFQ-0616"
+      ],
+      "statement": "Exact inertia of the four-site CAR ring response at each M=1,2,3,4 has (positive, negative, zero)=(4M,1,4M\u22121) on 8M labels.",
+      "method": "exact_rust",
+      "source": "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_all_m_inertia.rs",
+      "source_sha256": "5140c3b3b54c3ff0fd9402fbe61e5547dc8c10dbc4043215c87836508116f762",
+      "test": "inertia::tests::four_finite_inertias_are_the_selected_observations",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16341"
+      ]
+    },
+    {
+      "target": "OWE-3056",
+      "queue_inputs": [
+        "TFQ-0605"
+      ],
+      "statement": "The two-outcome measure-and-prepare construction sends a nonzero traceless Hermitian X to any traceless Hermitian Y of no larger trace norm. Absolute homogeneity and CPTP monotonicity give a scalar multiple of trace norm. The exact Rust control exercises the construction with rational sign certificates.",
+      "method": "exact_rust",
+      "source": "code/rust/src/quantum_physics/src/difference_transport_channel.rs",
+      "source_sha256": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
+      "test": "helstrom_transport",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16342"
+      ]
+    },
+    {
+      "target": "OWE-3058",
+      "queue_inputs": [
+        "DER-260"
+      ],
+      "statement": "Exhausting Pauli weight in increasing order and testing logical witnesses gives [[9,1,3]], [[4,2,2]], [[7,1,3]] and [[5,1,3]]. A distance-one code and a redundant-generator presentation also pass.",
+      "method": "exact_rust",
+      "source": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
+      "source_sha256": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
+      "test": "stabilizer_distance",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16343"
+      ]
+    },
+    {
+      "target": "OWE-3059",
+      "queue_inputs": [
+        "DER-37"
+      ],
+      "statement": "Every gradient pushes forward to a gradient precisely when there are at most two target vertices, at most one occupied fibre, or equal fibre sizes. Otherwise a three-cycle certifies obstruction.",
+      "method": "exact_rust",
+      "source": "code/rust/src/linear_algebra/src/gauge_pair_transport.rs",
+      "source_sha256": "dc97426a64fd18de652a9e08da27ff5b95357d94792da44df387712d87681d68",
+      "test": "gradient_descent_criterion",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16344"
+      ]
+    },
+    {
+      "target": "OWE-3061",
+      "queue_inputs": [
+        "TFQ-0579"
+      ],
+      "statement": "On all rational unit-ray representatives generated at box bound 5, third-coordinate parity sums to one on every enumerated orthogonal triple. Six rays give an inconsistent system for any symmetric quadratic realization.",
+      "method": "exact_rust",
+      "source": "code/rust/src/tfqm_import/qm/born_effect_valuation.rs",
+      "source_sha256": "e6f6219dd100f45e078de5084ae3215e655ea8127c31d59270e290d985237d7d",
+      "test": "rational_sphere_colouring",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16345"
+      ]
+    },
+    {
+      "target": "OWE-3062",
+      "queue_inputs": [
+        "DER-116"
+      ],
+      "statement": "The Peres 33 rays have 72 orthogonal pairs and 16 triads. Their joint Boolean constraint system is unsatisfiable.",
+      "method": "exact_rust",
+      "source": "code/rust/src/quantum_physics/src/kochen_specker.rs",
+      "source_sha256": "cc0a7449605c147cff37569a3dfbe847d5b782270e07bf5c5ed4a524248dfbaf",
+      "test": "peres_and_cabello",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16346"
+      ]
+    },
+    {
+      "target": "OWE-3063",
+      "queue_inputs": [
+        "DER-94"
+      ],
+      "statement": "A trace-one 4\u00d74 Cabello witness gives all 18 expectations in [0,1] and unit context sums, yet its exhibited eigenvector has eigenvalue \u22121/2.",
+      "method": "exact_rust",
+      "source": "code/rust/src/tfqm_import/qm/campaigns/gleason.rs",
+      "source_sha256": "83de9c4539f75b8769d5dc5f4c40ff7ea7f0c8c8a470544c60d3c5aa994bd779",
+      "test": "peres_and_cabello",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16347"
+      ]
+    },
+    {
+      "target": "OWE-3066",
+      "queue_inputs": [
+        "DER-262"
+      ],
+      "statement": "A rational planar rotation (c,s) has a rational rotation half-step exactly when (1+c)/2 is a rational square. The rotation (3/5,4/5) fails. The rational commutant candidate calculation also excludes a general rational matrix root for that example.",
+      "method": "exact_rust",
+      "source": "code/rust/src/tfqm_import/qm/discrete_time_stone.rs",
+      "source_sha256": "ef82e159783288894401f0be81f20f5a5ffc7ba95c9eac538984303126e3f210",
+      "test": "rotation_half_step",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16348"
+      ]
+    },
+    {
+      "target": "OWE-3068",
+      "queue_inputs": [
+        "TFQ-0609"
+      ],
+      "statement": "The exact characteristic-polynomial, square-free factorization and Sturm routines enclose the eigenvalues of Gaussian-rational Hermitian matrices with multiplicities. The Heisenberg bond has spectrum \u22123,1,1,1, operator norm 3 and trace norm 6.",
+      "method": "exact_rust",
+      "source": "code/rust/src/tfqm_import/wdp/po000_exact.rs",
+      "source_sha256": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685",
+      "test": "spectrum::tests::unit_charpoly_and_roots_of_heisenberg_bond",
+      "test_file": "code/rust/tests/ready_intake.rs",
+      "owners": [
+        "DER-16349"
+      ]
+    }
+  ],
+  "passed_over": [
+    {
+      "target": "OWE-08",
+      "reason": "Identical visible traces admit different hidden lifts. The conditional six-slot and ten-slot results do not supply endogenous terms selecting the lift or funding independent writes."
+    },
+    {
+      "target": "OWE-12",
+      "reason": "The funded positive-event-cost constructions cover particular traces. A zero event cost and an unfunded refinement can still break the proposed general replay."
+    },
+    {
+      "target": "OWE-51",
+      "reason": "The row asks the Clay P versus NP question. The presentation-dependent parity example at OWE-119 does not settle it."
+    },
+    {
+      "target": "OWE-117",
+      "reason": "The terms giving witness content before distinction, a checked account of the source\u2019s closure layer, and a common comparison class and cost remain open."
+    },
+    {
+      "target": "OWE-121",
+      "reason": "No supplied result attests that the deployed situation belongs to the model or checks the deployed responder and its handoff against the certificate rule."
+    },
+    {
+      "target": "OWE-200",
+      "reason": "A countermodel for a hypothesis does not supply the required soundness of the intended constructive Lean host in that model."
+    },
+    {
+      "target": "OWE-350",
+      "reason": "The R7 finite syntax presentation lacks a proved correspondence between its equality checker and its intended equality."
+    },
+    {
+      "target": "OWE-3006",
+      "reason": "The queued power-sum inequality fails at p=2. For x=(2,1), y=(2,\u22121), the second coordinate has opposite signs, yet the left side is 16 and the right side is 10. QM_020 Theorem 2b concerns strict norm subadditivity on disjoint nonzero supports.",
+      "counterexample_owner": "DER-16350"
+    },
+    {
+      "target": "OWE-3008",
+      "reason": "Gleason\u2019s theorem is known. The local dimension-three results with additional regularity do not recover the queued all-dimensions frame-function theorem under its stated terms."
+    }
+  ]
+}

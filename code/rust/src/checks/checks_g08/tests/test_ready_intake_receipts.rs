@@ -5,7 +5,7 @@ use std::collections::{BTreeMap, BTreeSet};
 use std::fs;
 use std::path::Path;
 
-const LEDGER: &str = "dag/derivations/integration/ready_intake_50/verified_results.json";
+const LEDGER: &str = "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json";
 const INCIDENCE_DIGEST: &str = "8bc5ffb291611f94a67d1f06cf4e8b4bfdd842626c7733453906c6a3782f6f37";
 
 fn file(path: &str) -> Vec<u8> {
@@ -276,7 +276,7 @@ fn all_fifty_have_scoped_owners() {
                     sha256_hex(&file(string(&row["source"]))),
                     string(&row["source_sha256"])
                 );
-                let receipt = json("dag/derivations/integration/ready_intake_50/rust_replay.json");
+                let receipt = json("dag/derivations/integration/ready_intake_50/rust_replay.rust-workspace.json");
                 assert_eq!(receipt["exit_code"], 0);
                 assert!(entries(&receipt["passed"]).contains(&row["test"]));
                 for (path, digest) in receipt["sources"].as_object().unwrap() {

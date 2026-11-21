@@ -7,7 +7,7 @@ use theory_of_finite_qm::qm::campaigns::weyl_ccr_residual as weyl;
 
 fn archive(file: &str) -> Value {
     let path = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../atlas/archive/finite_quantum_mechanics")
+        .join("../../../../atlas/archive/finite_quantum_mechanics")
         .join(file);
     serde_json::from_slice(&fs::read(&path).unwrap_or_else(|e| panic!("{}: {e}", path.display())))
         .expect("archived JSON")

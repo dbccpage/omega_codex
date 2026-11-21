@@ -17,8 +17,8 @@ doctest = false
 [dependencies]
 blake3 = "1.8"
 engine_policy = { path = "../engine_policy" }
-engine_holonomy = { path = "../../../engine_holonomy" }
-engine_homology = { path = "../../../engine_homology" }
+engine_holonomy = { path = "../../../discrete_holonomy" }
+engine_homology = { path = "../../../homology" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
@@ -27,7 +27,7 @@ serde_json = "1.0"
 sha2 = "0.10"
 thiserror = "2"
 engine_types = { path = "../engine_types" }
-engine_functional = { path = "../../../engine_functional" }
+engine_functional = { path = "../../../functional" }
 engine_replay = { path = "../engine_replay" }
 linear_algebra = { package = "linear_algebra", path = "../../../linear_algebra" }
 
