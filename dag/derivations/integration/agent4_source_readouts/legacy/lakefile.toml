@@ -1,0 +1,13 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/agent4_legacy_readouts"
+
+[[lean_lib]]
+name = "OriginalKernel"
+srcDir = "dag/derivations/integration/recovered_sources/tfqm/legacy"
+roots = ["PrimitiveDifference"]
+
+[[lean_lib]]
+name = "OriginalPackets"
+srcDir = "lean4/tfqm"
+roots = ["WorldPresentation", "WorldLiftExhaustion", "PointedObstructionClassifier", "PrimitiveObstructionPipeline", "PrimitiveRepairWitness", "PrimitiveAdmissibleRepair", "PrimitiveRepairCertificate", "PrimitiveRepairBoundary", "PrimitiveTerminalPacket"]

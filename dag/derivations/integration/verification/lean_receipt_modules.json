@@ -9621,6 +9621,25 @@
       ],
       "receipt": "dag/derivations/integration/agent3_grade_one_completion/TypedSyntax.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.SourceReadouts",
+      "namespace": "Reasoning.SourceReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Derivation.Erasure",
+        "Derivation.GraphGenesis",
+        "Derivation.NoOutsideFidelity",
+        "QuotientFiber",
+        "tfqm.GleasonCyclotomicObstruction",
+        "tfqm.Mub4GaloisFieldContextuality",
+        "tfqm.PregenesisWdpPhiWellDefinedL1Duality"
+      ],
+      "receipt": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+      "scoped_project": true
     }
   ]
 }
