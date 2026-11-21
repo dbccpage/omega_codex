@@ -30,6 +30,8 @@ def read_edition(html):
     if edition["claim_revision"] != data["revision"]:
         raise ValueError("Edition was built for a different claim map")
     data["nodes"].update(edition["nodes"])
+    for index, edge in edition.get("discharged_edges", []):
+        data["edges"][index] = edge
     data["edges"].extend(edition["edges"])
     data["dag_revision"] = edition["revision"]
     data["tfqm"] = edition["tfqm"]
@@ -61,8 +63,19 @@ def main():
         if any(old[k] != nodes[key][k] for k in ("title", "code")):
             raise ValueError(f"Review the historical claim mapping at {key}")
     edges = base["edges"]
-    if dag["edges"][:len(edges)] != edges:
-        raise ValueError("Review changed historical edges before refreshing")
+    if len(dag["edges"]) < len(edges):
+        raise ValueError("Review removed historical edges before refreshing")
+    discharged_edges = []
+    for index, (old, new) in enumerate(zip(edges, dag["edges"])):
+        if old == new:
+            continue
+        # A historical proposed bridge can become the discharge for that same obligation.
+        same_pair = (old["from"], old["to"]) == (new["from"], new["to"])
+        if not (same_pair and old["kind"] == "motivates_bridge" and new["kind"] == "extends_to"
+                and nodes[new["from"]]["bucket"] == "DERIVED"
+                and nodes[new["to"]]["status_detail"] == "DISCHARGED_PROOF_OBLIGATION"):
+            raise ValueError(f"Review changed historical edge {old['from']} → {old['to']}")
+        discharged_edges.append((index, new))
     if any(e[k] not in nodes for e in dag["edges"] for k in ("from", "to")):
         raise ValueError("Unknown native edge endpoint")
     source = dag["source_graphs"]["tfqm"]
@@ -73,6 +86,8 @@ def main():
     changed = {k: n for k,n in nodes.items() if n != base["nodes"].get(k)}
     edition = dict(revision=rev, claim_revision=base["revision"], dag_sha256=hashlib.sha256(raw).hexdigest(),
                    nodes=changed, edges=dag["edges"][len(edges):], tfqm=source)
+    if discharged_edges:
+        edition["discharged_edges"] = discharged_edges
     payload = json.dumps(edition, ensure_ascii=False, separators=(",", ":")).encode()
     encoded = base64.b64encode(gzip.compress(payload, mtime=0)).decode()
     html, count = re.subn(r'(?<=id="edition">)[^<]*(?=</script>)', encoded, html)
