@@ -9422,6 +9422,7 @@ In lean4/WitnessedDifference/HornAbovePointConverse.lean (formal distinction onl
 
 OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then "priced" means "equivalent to the named principle" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Jech’s second Cohen model separates the two principles in the choice-free set interpretation of Carneiro’s formal Lean 3 theory. The exact Lean 4.33.0 checks give an axiom-free equivalence with the family-of-pairs section schema and a converse using Classical.choice. Transferring the semantic separation to sound Lean 4 rules and resolving the other host-strength questions remain open.
 
+- [Choice-free Lean model reviews and current proof obligation](../dag/derivations/01_pregenesis/owe_200/README.md)
 - Terms: `S0_lean_core_host`
 - Derivation: No path mapped in the DAG or by node ID under the derivation directory.
 - Lean: No Lean source recorded.
@@ -12924,10 +12925,11 @@ Recovered claim (medium value): If |t - x| &lt;= r and a stage realises y = (a +
 
 ## OWE-3095 · For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Calibrated clock intervals
 
-Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa &gt; 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| &lt;= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s&lt;=i&lt;t} d_i| &lt;= sum_{s&lt;=i&lt;t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-16813. Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa &gt; 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| &lt;= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s&lt;=i&lt;t} d_i| &lt;= sum_{s&lt;=i&lt;t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-16813 · calibrated clock intervals](../dag/derivations/08_succession/owe_3095/README.md)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-384](#der-384)
 

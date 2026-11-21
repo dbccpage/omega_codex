@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 1959. Ready now: 1602. Second wave: 1. Still blocked: 356.
+Open obligations: 1702. Ready now: 1345. Second wave: 1. Still blocked: 356.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -19,8 +19,8 @@ Open obligations: 1959. Ready now: 1602. Second wave: 1. Still blocked: 356.
 | B-GOV | 3 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 52 | 0 |
-| B-INTAKE | 1541 | 1 |
+| NONE | 51 | 0 |
+| B-INTAKE | 1285 | 1 |
 
 ## R2
 
@@ -79,7 +79,6 @@ Open obligations: 1959. Ready now: 1602. Second wave: 1. Still blocked: 356.
 | OWE-5007 | 0 | 2 | Unrestated helpers of the eighth seed |
 | OWE-5019 | 0 | 2 | Unrestated helpers of the twentysecond seed |
 | OWE-5020 | 0 | 2 | Unrestated helpers of the twentythird seed |
-| OWE-8000 | 0 | 2 | Contextual fraction against half an L1 distance stays unreconstructed |
 | OWE-8111 | 0 | 2 | LGGR LP certificates for CF and N_min in Rust |
 | OWE-8001 | 0 | 1 | Live-memory trials and native logs are host observations |
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
@@ -105,8 +104,9 @@ Open obligations: 1959. Ready now: 1602. Second wave: 1. Still blocked: 356.
 | OWE-8022 | 0 | 1 | Individual ledger rows stay owed |
 | OWE-8023 | 0 | 1 | Change-log replay pointers stay observations |
 | OWE-8024 | 0 | 1 | Seat names and rumor text stay unformalized |
+| OWE-8025 | 0 | 1 | Actor names and flight labels stay unformalized |
 
-12 more ready in NONE.
+11 more ready in NONE.
 
 ## B-INTAKE
 
@@ -138,4 +138,4 @@ Open obligations: 1959. Ready now: 1602. Second wave: 1. Still blocked: 356.
 | OWE-3061 | 0 | 2 | Two-valued function 'third coordinate odd' on rational rays (box side 5) sums to 1 on every orthogonal … |
 | OWE-3062 | 0 | 2 | Peres 33 rays: 72 orthogonal pairs, 16 triads, no Kochen-Specker 0/1 colouring |
 
-1516 more ready in B-INTAKE.
+1260 more ready in B-INTAKE.

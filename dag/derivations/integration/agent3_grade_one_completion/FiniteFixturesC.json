@@ -1,0 +1,86 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/FiniteFixturesC.lean",
+  "source_sha256": "5d4622ccc57dff7f3971f764560bbce01f29ff052b800d2a17902955731c6861",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SignedCells.lean": "d1bea0bf89d1fffccebe0218ddedf59a1a70576a5245b8b7edd96e869fd65915",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SignedTotals.lean": "da3b39b3ad8f29161fafd2c8008023b3a3880f6d7eb9083ca13baf9741bd5a50",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SizeKeeping.lean": "9488e7d486ee0040cf9ef2792d931fd67ea6d2f387590dde8c7b339eca3fd008",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/StableProfiles.lean": "9156d95145e7533b6bbe5b8caaa8c9f94849098ec58dc5481d6dc8a9441c07a0",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/StepWeights.lean": "e5c9cc2dddfe68f6eb51b1dab4c2bca52f74e3a135eff0d7bb690c26671f6f00",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TablePolynomial.lean": "3f17b34b45a12f40e9c4a62f1c3a776a57c2f61f977f62686bc893ea1e3575d4",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UnitRows.lean": "3bdbaa35d08f2ccc49b070166f1847e86484f13b50dba668442fe3f4dc04a992",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/WeightedUpdate.lean": "afbc803ad583b487883b64e28b194ce84d570e71e0c72eb2b333d8139e5f7dfb",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/WitnessedTriples.lean": "d5e2e87809b2a6d87519911e6330c81eeb816ed76e572d80dfe674a36afa4fd8"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat.lean": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Poly.lean": "26721952f7165470a23590b9e824b6bdc361170ea0fb920e23fa576dd2781432",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SignedCells.lean": "d1bea0bf89d1fffccebe0218ddedf59a1a70576a5245b8b7edd96e869fd65915",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SignedTotals.lean": "da3b39b3ad8f29161fafd2c8008023b3a3880f6d7eb9083ca13baf9741bd5a50",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SizeKeeping.lean": "9488e7d486ee0040cf9ef2792d931fd67ea6d2f387590dde8c7b339eca3fd008",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/StableProfiles.lean": "9156d95145e7533b6bbe5b8caaa8c9f94849098ec58dc5481d6dc8a9441c07a0",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/StepWeights.lean": "e5c9cc2dddfe68f6eb51b1dab4c2bca52f74e3a135eff0d7bb690c26671f6f00",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TablePolynomial.lean": "3f17b34b45a12f40e9c4a62f1c3a776a57c2f61f977f62686bc893ea1e3575d4",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/TableRoots.lean": "c5c62e169a0972acff65a4aeacbbae2c67f43e3837771eb9bfadd74a9c3c8a22",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UnitRows.lean": "3bdbaa35d08f2ccc49b070166f1847e86484f13b50dba668442fe3f4dc04a992",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/WeightedUpdate.lean": "afbc803ad583b487883b64e28b194ce84d570e71e0c72eb2b333d8139e5f7dfb",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/WitnessedTriples.lean": "d5e2e87809b2a6d87519911e6330c81eeb816ed76e572d80dfe674a36afa4fd8"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "SignedCellsVerdicts": [],
+    "SignedTotalsVerdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "SizeKeepingVerdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "StableProfilesVerdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "StepWeightsVerdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TablePolynomialVerdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "TableRootsVerdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "UnitRowsVerdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "UseOnceTermsVerdicts": [
+      "propext"
+    ],
+    "WeightedUpdateVerdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "WitnessedTriplesVerdicts": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+}

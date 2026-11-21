@@ -1,6 +1,6 @@
 # Grade-one derivations
 
-Each row identifies its pinned source and the declarations that check its claim. The receipt beside this file records the source digest, Lean toolchain and individual dependencies.
+This packet discharges 85 further worksheet obligations. Eighty-three rows use the eighteen modules in this directory, and two reuse registered results. Each row identifies its pinned source and the declarations that check its claim. The receipt beside this file records the source digest, Lean toolchain and individual dependencies.
 
 | Target | Lean module and declarations | Source |
 | --- | --- | --- |
@@ -87,5 +87,7 @@ Each row identifies its pinned source and the declarations that check its claim.
 | OWE-4225 | SmallGroupTables · `genus_label` | [PFP_LEDGER.md L99](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md#L99) · [problem_bank.py L94](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/ops/operations/domain/benchmarks/problem_bank.py#L94) |
 | OWE-4089 | CarrierAndStationarity · `activation_derivative_formula`, `activation_first_order_condition`, `arbitrary_derivative_label` | [der_9123_constructive_ordered_field.md L7](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivations/09_information/der_9123_constructive_ordered_field.md#L7) |
 | OWE-4096 | CarrierAndStationarity · `recover_I3` | [pinned-proof.txt L74](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-proof.txt#L74) · [CarrierRecovery.lean L82](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean#L82) · [recovery.txt L89](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivations/09_information/lggr_carrier_recovery/execution/recovery.txt#L89) |
+| OWE-4217 | FiniteReadoutLaws · `same_phi_split_by_translation`, `translation_splits_kernel` | [DER-16501 proof](../../../../lean4/Reasoning/FiniteReadoutLaws.lean) · [receipt](../../../../dag/derivations/integration/parallel_50_after_3391/FiniteReadoutLaws.json) |
+| OWE-4239 | GuardedReadouts · `detector_adequacy_rejects_constant_detectors` | [DER-16429 proof](../../../../lean4/Reasoning/GuardedReadouts.lean) · [receipt](../../../../dag/derivations/integration/next_50_easy/evidence/GuardedReadouts.json) |
 
 OWE-3681 assigns unit price to every event. The pinned grammar gives supply price zero. The two swaps each cost one, and their cumulative prices are zero under μ₁ and two under μ₂. The supply case is a counterexample to the unqualified unit-price claim.
