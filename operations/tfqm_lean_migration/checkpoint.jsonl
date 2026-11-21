@@ -3084,3 +3084,8 @@
 {"action": "added", "blob": "65d37eb69ac33cc1e8b0d739c9fae32c4ef8f6b6", "destination": "lean4/tfqm/contract/solution/var_graph_no_connected_leibnizian_2_to_4_lean.lean", "mode": "100644", "source": "contract/solution/var_graph_no_connected_leibnizian_2_to_4_lean.lean"}
 {"action": "added", "blob": "858c09d83e9482c1729da438fbf55833b69e1df3", "destination": "lean4/tfqm/contract/solution/var_wave_exact_with_q_lean.lean", "mode": "100644", "source": "contract/solution/var_wave_exact_with_q_lean.lean"}
 {"action": "reused", "blob": "ba877fa6221a94c233b1231ce2a7e3f8b9c8049c", "destination": "dag/derivations/integration/tfqm/gleason_build_inputs/lake-manifest.json", "mode": "100644", "source": "lake-manifest.json"}
+{"action": "added", "blob": "dce80ae8fa01e599a163c295001692e2123795fb", "destination": "lean4/tfqm/lakefile.contract.score.yaml", "mode": "100644", "source": "lakefile.contract.score.yaml"}
+{"action": "reused", "blob": "7ea6f1c43d5fdc7e390afa524db50236b4eb4499", "destination": "dag/derivations/integration/tfqm/gleason_build_inputs/lakefile.lean", "mode": "100644", "source": "lakefile.lean"}
+{"action": "added", "blob": "27e964e0d1a24ab725c70eb67fe1900d96e4a409", "destination": "lean4/tfqm/lakefile.lean.doc.yaml", "mode": "100644", "source": "lakefile.lean.doc.yaml"}
+{"action": "reused", "blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915", "destination": "lean4/tfqm_authorization/lean-toolchain", "mode": "100644", "source": "lean-toolchain"}
+{"action": "added", "blob": "e16a494945abc59bb9478e9950256eb3c77e44d4", "destination": "lean4/tfqm/majorana_claim_oracle.py", "mode": "100644", "source": "majorana_claim_oracle.py"}
