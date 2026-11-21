@@ -2779,3 +2779,8 @@
 {"action": "added", "blob": "5fe138607263eea0fed09da655fa52faa2b04ea5", "destination": "lean4/tfqm/contract/group/solution_1.lean", "mode": "100644", "source": "contract/group/solution_1.lean"}
 {"action": "added", "blob": "4a7a0a35134e2f1bd5c12a2eeccb53249bae3adb", "destination": "lean4/tfqm/contract/group/solution_2.lean", "mode": "100644", "source": "contract/group/solution_2.lean"}
 {"action": "added", "blob": "de34f4a7b19c28915bcae5cb0247d5a7950d7f80", "destination": "lean4/tfqm/contract/group/solution_3.lean", "mode": "100644", "source": "contract/group/solution_3.lean"}
+{"action": "added", "blob": "99d2e5f576b5bfb1e2835542612385403869b788", "destination": "lean4/tfqm/contract/group/solution_4.lean", "mode": "100644", "source": "contract/group/solution_4.lean"}
+{"action": "added", "blob": "a642363a3deac66636c33053269efb16ccaeebb3", "destination": "lean4/tfqm/contract/group/solution_5.lean", "mode": "100644", "source": "contract/group/solution_5.lean"}
+{"action": "added", "blob": "6e2d457c583df814e1628a315a67d8a0eba5ffe3", "destination": "lean4/tfqm/contract/group/solution_6.lean", "mode": "100644", "source": "contract/group/solution_6.lean"}
+{"action": "added", "blob": "8485b96e57d0d29aed3aaa2c8de686f619a143d0", "destination": "lean4/tfqm/contract/solution/ads_five_qubit_perfect_tensor_target.lean", "mode": "100644", "source": "contract/solution/ads_five_qubit_perfect_tensor_target.lean"}
+{"action": "added", "blob": "072b6dbeb7f44bede4ac3aab37f2682474528532", "destination": "lean4/tfqm/contract/solution/ads_happy_entropy_mincut_target.lean", "mode": "100644", "source": "contract/solution/ads_happy_entropy_mincut_target.lean"}
