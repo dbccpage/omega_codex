@@ -9457,6 +9457,37 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "GradeTwo.AgentTwo",
+      "source": "lean4/GradeTwo/AgentTwo.lean",
+      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+      "theorems_checked": 46,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.RecoveredContracts",
+      "source": "lean4/GradeTwo/RecoveredContracts.lean",
+      "receipt": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "GradeTwo.FiniteLedgers",
+      "source": "lean4/GradeTwo/FiniteLedgers.lean",
+      "receipt": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -85368,10 +85399,10 @@
       "id": "OWE-4295",
       "code": "INTAKE-4295",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "A fully licensed lift coexists with the LGGR witness (local product 1, global 0, deltaEval = -1) and does …",
-      "statement": "Recovered claim (low value): A fully licensed lift coexists with the LGGR witness (local product 1, global 0, deltaEval = -1) and does not force LocalGreenImpliesGlobalGreen Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), licensed_epk_lift_compatible_with_lggr, licensed_epk_lift_does_not_force_global_green. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:licensed_epk_lift_does_not_force_global_green) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "A fully licensed lift coexists with the LGGR witness (local product 1, global 0, deltaEval = -1) and does \u2026",
+      "statement": "Discharged by DER-24295. The all-five-true lift coexists with the Boolean triple (true,true,false). The local product is 1, the global reading is 0 and the defect is \u22121. Historical obligation: Recovered claim (low value): A fully licensed lift coexists with the LGGR witness (local product 1, global 0, deltaEval = -1) and does not force LocalGreenImpliesGlobalGreen Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), licensed_epk_lift_compatible_with_lggr, licensed_epk_lift_does_not_force_global_green. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:licensed_epk_lift_does_not_force_global_green) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85385,7 +85416,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85393,10 +85425,10 @@
       "id": "OWE-4296",
       "code": "INTAKE-4296",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "A licensed EPK lift candidate has all five fields true (source obstruction, new carrier, replay, residual …",
-      "statement": "Recovered claim (low value): A licensed EPK lift candidate has all five fields true (source obstruction, new carrier, replay, residual reduction, closure preservation) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), licensed_epk_lift_requires_all_lift_fields. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:licensed_epk_lift_requires_all_lift_fields) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "A licensed EPK lift candidate has all five fields true (source obstruction, new carrier, replay, residual \u2026",
+      "statement": "Discharged by DER-24296. Licensing is equivalent to source obstruction, new carrier, replay, residual reduction and closure preservation all being true. Historical obligation: Recovered claim (low value): A licensed EPK lift candidate has all five fields true (source obstruction, new carrier, replay, residual reduction, closure preservation) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), licensed_epk_lift_requires_all_lift_fields. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:licensed_epk_lift_requires_all_lift_fields) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85410,7 +85442,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85418,10 +85451,10 @@
       "id": "OWE-4297",
       "code": "INTAKE-4297",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Missing source obstruction, new carrier, or replay each refuses the lift; a carrier-only change is not …",
-      "statement": "Recovered claim (low value): Missing source obstruction, new carrier, or replay each refuses the lift; a carrier-only change is not licensed Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), missing_source_obstruction_refuses_epk_lift, missing_replay_refuses_epk_lift, carrier_change_alone_does_not_license_epk_lift. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:carrier_change_alone_does_not_license_epk_lift) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Missing source obstruction, new carrier, or replay each refuses the lift; a carrier-only change is not \u2026",
+      "statement": "Discharged by DER-24297. Setting any one of the five lift fields false suffices for refusal. A carrier change alone fails the replay test. Historical obligation: Recovered claim (low value): Missing source obstruction, new carrier, or replay each refuses the lift; a carrier-only change is not licensed Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean (sha256 02dcf984672f), missing_source_obstruction_refuses_epk_lift, missing_replay_refuses_epk_lift, carrier_change_alone_does_not_license_epk_lift. A check exists (dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean:carrier_change_alone_does_not_license_epk_lift) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85435,7 +85468,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85443,10 +85477,10 @@
       "id": "OWE-4298",
       "code": "INTAKE-4298",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Spine summary terminal packet status equals classifier terminalize q …",
-      "statement": "Recovered claim (low value): Spine summary terminal packet status equals classifier terminalize q (epk_spine_summary_terminal_status_matches_classifier) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 104-113. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Spine summary terminal packet status equals classifier terminalize q \u2026",
+      "statement": "Discharged by DER-24298. The terminal packet carries an equality to the classifier\u2019s terminalize result at the same quotient point. Historical obligation: Recovered claim (low value): Spine summary terminal packet status equals classifier terminalize q (epk_spine_summary_terminal_status_matches_classifier) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 104-113. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85460,7 +85494,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85468,10 +85503,10 @@
       "id": "OWE-4299",
       "code": "INTAKE-4299",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair …",
-      "statement": "Recovered claim (low value): Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair (epk_spine_certificate_implies_exact, _admissible_witnessed_exact) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 115-135. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair \u2026",
+      "statement": "Discharged by DER-24299. A spine with a certificate yields exact repair and an admissible witnessed exact repair at that point. Historical obligation: Recovered claim (low value): Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair (epk_spine_certificate_implies_exact, _admissible_witnessed_exact) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 115-135. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85485,7 +85520,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85493,10 +85529,10 @@
       "id": "OWE-4300",
       "code": "INTAKE-4300",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Terminal packet not ready iff boundary=repaired and hasCertificate=false …",
-      "statement": "Recovered claim (low value): Terminal packet not ready iff boundary=repaired and hasCertificate=false (epk_spine_not_ready_iff_repaired_without_certificate) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 137-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Terminal packet not ready iff boundary=repaired and hasCertificate=false \u2026",
+      "statement": "Discharged by DER-24300. Readiness fails exactly for repaired boundary and absent certificate. A blocked boundary and a certified repaired boundary both pass. Historical obligation: Recovered claim (low value): Terminal packet not ready iff boundary=repaired and hasCertificate=false (epk_spine_not_ready_iff_repaired_without_certificate) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 137-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85510,7 +85546,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85518,10 +85555,10 @@
       "id": "OWE-4301",
       "code": "INTAKE-4301",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "EPK spine ready implies packet blocked-or-repaired and lift candidate has replay, reduces Phi, preserves …",
-      "statement": "Recovered claim (low value): EPK spine ready implies packet blocked-or-repaired and lift candidate has replay, reduces Phi, preserves closure (epk_spine_ready_decomposes) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 152-172. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "EPK spine ready implies packet blocked-or-repaired and lift candidate has replay, reduces Phi, preserves \u2026",
+      "statement": "Discharged by DER-24301. Spine readiness gives a blocked or repaired packet together with replay, reduced residual and preserved closure. Historical obligation: Recovered claim (low value): EPK spine ready implies packet blocked-or-repaired and lift candidate has replay, reduces Phi, preserves closure (epk_spine_ready_decomposes) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 152-172. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85535,7 +85572,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85543,10 +85581,10 @@
       "id": "OWE-4302",
       "code": "INTAKE-4302",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Lift candidate lacking a source obstruction, or lacking a new carrier, blocks EPK spine readiness …",
-      "statement": "Recovered claim (low value): Lift candidate lacking a source obstruction, or lacking a new carrier, blocks EPK spine readiness (missing_source_obstruction_blocks_epk_spine_ready, missing_new_carrier_blocks_epk_spine_ready) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 174-202. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Lift candidate lacking a source obstruction, or lacking a new carrier, blocks EPK spine readiness \u2026",
+      "statement": "Discharged by DER-24302. Missing source obstruction or missing new carrier refutes readiness through the very same lift predicate. Historical obligation: Recovered claim (low value): Lift candidate lacking a source obstruction, or lacking a new carrier, blocks EPK spine readiness (missing_source_obstruction_blocks_epk_spine_ready, missing_new_carrier_blocks_epk_spine_ready) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 174-202. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85560,7 +85598,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85568,10 +85607,10 @@
       "id": "OWE-4303",
       "code": "INTAKE-4303",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "A raw Nat-valued phi that is not invariant-congruent cannot be the Phi of any ObstructionClassifier on the …",
-      "statement": "Recovered claim (low value): A raw Nat-valued phi that is not invariant-congruent cannot be the Phi of any ObstructionClassifier on the pointed residual quotient (epk_spine_raw_phi_noncongruent_blocks_classifier) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 80-92. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "A raw Nat-valued phi that is not invariant-congruent cannot be the Phi of any ObstructionClassifier on the \u2026",
+      "statement": "Discharged by DER-24303. A raw Nat reading unequal on equivalent representatives cannot be the pullback of a quotient classifier\u2019s Phi. Historical obligation: Recovered claim (low value): A raw Nat-valued phi that is not invariant-congruent cannot be the Phi of any ObstructionClassifier on the pointed residual quotient (epk_spine_raw_phi_noncongruent_blocks_classifier) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 80-92. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85585,7 +85624,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -85593,10 +85633,10 @@
       "id": "OWE-4304",
       "code": "INTAKE-4304",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "repairBoundaryDecision = repaired iff policyAllowed, hasRule, withinBudget and hasAdmissibleWitness all …",
-      "statement": "Recovered claim (low value): repairBoundaryDecision = repaired iff policyAllowed, hasRule, withinBudget and hasAdmissibleWitness all true (epk_spine_repair_boundary_repaired_iff) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 94-102. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "repairBoundaryDecision = repaired iff policyAllowed, hasRule, withinBudget and hasAdmissibleWitness all \u2026",
+      "statement": "Discharged by DER-24304. The repaired decision occurs exactly when policy, rule, budget and admissible witness are all present. Historical obligation: Recovered claim (low value): repairBoundaryDecision = repaired iff policyAllowed, hasRule, withinBudget and hasAdmissibleWitness all true (epk_spine_repair_boundary_repaired_iff) Read in dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean (sha256 e08e7c97d3e9), lines 94-102. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85610,7 +85650,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -86996,10 +87037,10 @@
       "id": "OWE-4358",
       "code": "INTAKE-4358",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Compiled packets have authorityEffect none; no operation tree outputs authority; undeclared sheaf-EPK maps …",
-      "statement": "Recovered claim (low value): Compiled packets have authorityEffect none; no operation tree outputs authority; undeclared sheaf-EPK maps are not epkComparisonReady (wrapper conjuncts 4-6) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean (sha256 43a7b1cbdbc4), theorem conjuncts 4-6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Compiled packets have authorityEffect none; no operation tree outputs authority; undeclared sheaf-EPK maps \u2026",
+      "statement": "Discharged by DER-24358. The final three conjuncts of the recovered firewall give zero packet authority, exclude authority-valued operation trees, and refuse comparison for an undeclared sheaf map. Historical obligation: Recovered claim (low value): Compiled packets have authorityEffect none; no operation tree outputs authority; undeclared sheaf-EPK maps are not epkComparisonReady (wrapper conjuncts 4-6) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean (sha256 43a7b1cbdbc4), theorem conjuncts 4-6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -87013,7 +87054,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -92210,10 +92252,10 @@
       "id": "OWE-4560",
       "code": "INTAKE-4560",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Controls: empty fuel, unknown profile, stale boundary, extra port field, ill-typed child, …",
-      "statement": "Recovered claim (low value): Controls: empty fuel, unknown profile, stale boundary, extra port field, ill-typed child, duplicate/out-of-range/boolean permutations are refused; identity, repeated, nullary and colour-swap decode. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), Controls namespace. A check exists (woland/NativeModelBridge.lean:Controls.stale_boundary_refuses) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Controls: empty fuel, unknown profile, stale boundary, extra port field, ill-typed child, \u2026",
+      "statement": "Discharged by DER-24560. Four legal forms decode. Empty fuel, unknown profile, stale boundary, extra port field, ill-typed child and duplicate, out-of-range or Boolean indices all refuse. Historical obligation: Recovered claim (low value): Controls: empty fuel, unknown profile, stale boundary, extra port field, ill-typed child, duplicate/out-of-range/boolean permutations are refused; identity, repeated, nullary and colour-swap decode. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), Controls namespace. A check exists (woland/NativeModelBridge.lean:Controls.stale_boundary_refuses) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -92227,7 +92269,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -92235,10 +92278,10 @@
       "id": "OWE-4561",
       "code": "INTAKE-4561",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Gate 14: a byte mismatch, dropped coordinate or coordinate-set change refuses, and under the named …",
-      "statement": "Recovered claim (low value): Gate 14: a byte mismatch, dropped coordinate or coordinate-set change refuses, and under the named TrustBoundary premises a byte mismatch projects to bottom (byte_mismatch_projects_to_bottom). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), Gate14.byte_mismatch_projects_to_bottom. A check exists (woland/NativeModelBridge.lean:Gate14.byte_mismatch_projects_to_bottom) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Gate 14: a byte mismatch, dropped coordinate or coordinate-set change refuses, and under the named \u2026",
+      "statement": "Discharged by DER-24561. Gate 14 refuses a byte mismatch, dropped coordinate or coordinate-set change. Projection to bottom uses the stated trust-boundary hypotheses. Historical obligation: Recovered claim (low value): Gate 14: a byte mismatch, dropped coordinate or coordinate-set change refuses, and under the named TrustBoundary premises a byte mismatch projects to bottom (byte_mismatch_projects_to_bottom). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), Gate14.byte_mismatch_projects_to_bottom. A check exists (woland/NativeModelBridge.lean:Gate14.byte_mismatch_projects_to_bottom) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -92252,7 +92295,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -92260,10 +92304,10 @@
       "id": "OWE-4562",
       "code": "INTAKE-4562",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "A finite vector checked by PermutationValid gives a Permutation and back without choice …",
-      "statement": "Recovered claim (low value): A finite vector checked by PermutationValid gives a Permutation and back without choice (checkedPermutation_roundtrip, checkedPermutation_vector). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), checkedPermutation_roundtrip, checkedPermutation_vector. A check exists (woland/NativeModelBridge.lean:checkedPermutation_roundtrip) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "A finite vector checked by PermutationValid gives a Permutation and back without choice \u2026",
+      "statement": "Discharged by DER-24562. The finite lookup and index-of equations yield both permutation round trips. Neither theorem uses Classical.choice. Historical obligation: Recovered claim (low value): A finite vector checked by PermutationValid gives a Permutation and back without choice (checkedPermutation_roundtrip, checkedPermutation_vector). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), checkedPermutation_roundtrip, checkedPermutation_vector. A check exists (woland/NativeModelBridge.lean:checkedPermutation_roundtrip) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -92277,7 +92321,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -92285,10 +92330,10 @@
       "id": "OWE-4563",
       "code": "INTAKE-4563",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "A decoded model's external boundary colours equal its typed profile and its postorder ordinals are 0..n-1 …",
-      "statement": "Recovered claim (low value): A decoded model's external boundary colours equal its typed profile and its postorder ordinals are 0..n-1 (decoded_external_boundary, decoded_postorder_ordinals). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), decoded_external_boundary, decoded_postorder_ordinals. A check exists (woland/NativeModelBridge.lean:decoded_external_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "A decoded model's external boundary colours equal its typed profile and its postorder ordinals are 0..n-1 \u2026",
+      "statement": "Discharged by DER-24563. The decoded external colours match the profile and postorder labels enumerate the range beginning at zero. Historical obligation: Recovered claim (low value): A decoded model's external boundary colours equal its typed profile and its postorder ordinals are 0..n-1 (decoded_external_boundary, decoded_postorder_ordinals). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), decoded_external_boundary, decoded_postorder_ordinals. A check exists (woland/NativeModelBridge.lean:decoded_external_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -92302,7 +92347,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -100275,10 +100321,10 @@
       "id": "OWE-4876",
       "code": "INTAKE-4876",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: ladder census 9375/400/3125/1528.",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: ladder census 9375/400/3125/1528. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24876. On the 5\u00d75 grid with five coefficients and three variation directions the census is 9,375 derivative checks, 400 anisotropic failures, 3,125 stationary histories, and 1,528 moving charges among 2,197 unrestricted triples. Historical obligation: Recovered claim (low value): 19L57G1 legacy result not carried: ladder census 9375/400/3125/1528. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100292,7 +100338,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -100300,10 +100347,10 @@
       "id": "OWE-4877",
       "code": "INTAKE-4877",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: stage5 cost ledger 12 vs 4.",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: stage5 cost ledger 12 vs 4. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24877. On the two-datum, unary, two-item separation base, the pruned levels contain one, two and two candidates. Both winners cost 4 to check. Exhausting the levels costs 12 priced event admissions and applications in total. Historical obligation: Recovered claim (low value): 19L57G1 legacy result not carried: stage5 cost ledger 12 vs 4. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100317,7 +100364,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -105877,10 +105925,10 @@
       "id": "OWE-6099",
       "code": "INTAKE-6099",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal …",
-      "statement": "Recovered claim (low value): Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal (NO_ACTIVE_OBSTRUCTION, INCOMPLETE_SEARCH_EVIDENCE, NO_ADMISSIBLE_RESPONSE) or a replayed ConservativeExtensionProposal. Legacy source: pfp/infrastructure/adapters/retained_profile_cec_bridge.py:_terminalize_declared_search_impl,evaluate_cec_child_packet. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/cec-terminal-trichotomy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal \u2026",
+      "statement": "Discharged by DER-26099. Given validated controller and orbit replays, surviving repair IDs take priority. A child proposal requires accepted independent replay and complete same-level search. The other branches produce the three source refusal codes. Historical obligation: Recovered claim (low value): Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal (NO_ACTIVE_OBSTRUCTION, INCOMPLETE_SEARCH_EVIDENCE, NO_ADMISSIBLE_RESPONSE) or a replayed ConservativeExtensionProposal. Legacy source: pfp/infrastructure/adapters/retained_profile_cec_bridge.py:_terminalize_declared_search_impl,evaluate_cec_child_packet. Listed in the legacy claim map legacy_2026-11-10/PFP-39.map.json as PFP-39/cec-terminal-trichotomy; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -105894,7 +105942,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -106277,10 +106326,10 @@
       "id": "OWE-6115",
       "code": "INTAKE-6115",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal …",
-      "statement": "Recovered claim (low value): Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal to the digest of the result rerun here; guessed results refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/rerun_calls/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/rerun-calls; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal \u2026",
+      "statement": "Discharged by DER-26115. A uniquely named, correctly shaped call must run a pinned tool and supply the canonical digest of the rerun result. A wrong result digest refuses. Historical obligation: Recovered claim (low value): Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal to the digest of the result rerun here; guessed results refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/rerun_calls/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/rerun-calls; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -106294,7 +106343,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -106452,10 +106502,10 @@
       "id": "OWE-6122",
       "code": "INTAKE-6122",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "A reported failure must regenerate from its seed via a pinned 32-bit LCG and fail; the shrink trace takes …",
-      "statement": "Recovered claim (low value): A reported failure must regenerate from its seed via a pinned 32-bit LCG and fail; the shrink trace takes single failing steps and ends at a local minimum; seedless reports quarantined. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/seeded_shrinks/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/seeded-shrinks; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "A reported failure must regenerate from its seed via a pinned 32-bit LCG and fail; the shrink trace takes \u2026",
+      "statement": "Discharged by DER-26122. The first list must regenerate from the seed. Every one-entry step must still fail and all neighbors of the final list must pass. Seed 36 replays [4,9,8] to [4,8,8]; omitting the seed refuses. Historical obligation: Recovered claim (low value): A reported failure must regenerate from its seed via a pinned 32-bit LCG and fail; the shrink trace takes single failing steps and ends at a local minimum; seedless reports quarantined. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/seeded_shrinks/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/seeded-shrinks; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -106469,7 +106519,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -106477,10 +106528,10 @@
       "id": "OWE-6123",
       "code": "INTAKE-6123",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts …",
-      "statement": "Recovered claim (low value): Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts in a conflict-respecting order binding before/after state digests. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/serial_receipts/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/serial-receipts; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/serial_receipts/spec.py; pfp/infrastructure/tower_research/level_engine/payload/serial_receipts/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts \u2026",
+      "statement": "Discharged by DER-26123. Schedule replay excludes foreign reads and writes against an open last writer. The receipt order covers committed transactions, respects conflicts and binds both state digests. A strict receipt order excludes cycles. Historical obligation: Recovered claim (low value): Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts in a conflict-respecting order binding before/after state digests. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/serial_receipts/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/serial-receipts; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/serial_receipts/spec.py; pfp/infrastructure/tower_research/level_engine/payload/serial_receipts/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -106494,7 +106545,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -106527,10 +106579,10 @@
       "id": "OWE-6125",
       "code": "INTAKE-6125",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "A body digest must match and its signing chain must start at the pinned root (never a supplied root), with …",
-      "statement": "Recovered claim (low value): A body digest must match and its signing chain must start at the pinned root (never a supplied root), with vouch and act rights and verifying signatures; a bare checksum is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/signed_chains/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/signed-chains; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "A body digest must match and its signing chain must start at the pinned root (never a supplied root), with \u2026",
+      "statement": "Discharged by DER-26125. Chain verification uses the pinned root, issuer certify and leaf release rights, certificate signatures and the final digest/target signature. A missing final mark or different root refuses. Historical obligation: Recovered claim (low value): A body digest must match and its signing chain must start at the pinned root (never a supplied root), with vouch and act rights and verifying signatures; a bare checksum is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/signed_chains/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/signed-chains; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -106544,7 +106596,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/README.md"
         ]
       }
     },
@@ -106677,10 +106730,10 @@
       "id": "OWE-6131",
       "code": "INTAKE-6131",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "PRICED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants …",
-      "statement": "Recovered claim (low value): Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants typed, outputs range-restricted) and answers equal the recomputed set-semantics join. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/typed_queries/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/typed-queries; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/typed_queries/spec.py; pfp/infrastructure/tower_research/level_engine/payload/typed_queries/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants \u2026",
+      "statement": "Counterexample in DER-26131. The typed-column relation can be empty while all functional and compatibility clauses hold and the claimed join replays. Exactly one type per bound variable requires a total column-typing term. Historical obligation: Recovered claim (low value): Conjunctive queries over typed tables are translated (columns exist, one type per variable, constants typed, outputs range-restricted) and answers equal the recomputed set-semantics join. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/typed_queries/spec.py. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/typed-queries; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/typed_queries/spec.py; pfp/infrastructure/tower_research/level_engine/payload/typed_queries/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -106694,7 +106747,14 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/README.md"
+        ]
+      },
+      "price_evidence": {
+        "derivation": "DER-26131",
+        "lean_theorems": [
+          "query_type_counterexample"
         ]
       }
     },
@@ -164422,6 +164482,728 @@
           "dag/derivations/integration/grade_two_agent_5/README.md",
           "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
           "dag/derivations/integration/grade_two_agent_5/finite_inputs.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-24295",
+      "code": "INTAKE-RESULT-4295",
+      "title": "A fully licensed lift coexists with the LGGR witness (local product 1, global 0, deltaEval = -1) and does \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The all-five-true lift coexists with the Boolean triple (true,true,false). The local product is 1, the global reading is 0 and the defect is \u22121.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "licensed_epk_lift_compatible_with_lggr",
+          "licensed_countermodel"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24296",
+      "code": "INTAKE-RESULT-4296",
+      "title": "A licensed EPK lift candidate has all five fields true (source obstruction, new carrier, replay, residual \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Licensing is equivalent to source obstruction, new carrier, replay, residual reduction and closure preservation all being true.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "licensed_epk_lift_requires_all_lift_fields",
+          "licensed_epk_lift_requires_source_obstruction",
+          "licensed_epk_lift_requires_new_carrier",
+          "licensed_epk_lift_requires_replay_reduction_closure",
+          "full_epk_lift_candidate_is_licensed"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24297",
+      "code": "INTAKE-RESULT-4297",
+      "title": "Missing source obstruction, new carrier, or replay each refuses the lift; a carrier-only change is not \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Setting any one of the five lift fields false suffices for refusal. A carrier change alone fails the replay test.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "missing_source_obstruction_refuses_epk_lift",
+          "missing_new_carrier_refuses_epk_lift",
+          "missing_replay_refuses_epk_lift",
+          "carrier_change_alone_does_not_license_epk_lift",
+          "missing_reduction",
+          "missing_closure"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24298",
+      "code": "INTAKE-RESULT-4298",
+      "title": "Spine summary terminal packet status equals classifier terminalize q \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The terminal packet carries an equality to the classifier\u2019s terminalize result at the same quotient point.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "epk_spine_summary_terminal_status_matches_classifier"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24299",
+      "code": "INTAKE-RESULT-4299",
+      "title": "Spine summary with certificate implies C.IsExactRepair q and AdmissibleWitnessedExactRepair \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A spine with a certificate yields exact repair and an admissible witnessed exact repair at that point.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "epk_spine_certificate_implies_exact",
+          "epk_spine_certificate_implies_admissible_witnessed_exact"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24300",
+      "code": "INTAKE-RESULT-4300",
+      "title": "Terminal packet not ready iff boundary=repaired and hasCertificate=false \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Readiness fails exactly for repaired boundary and absent certificate. A blocked boundary and a certified repaired boundary both pass.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "epk_spine_not_ready_iff_repaired_without_certificate",
+          "terminal_packet_controls"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24301",
+      "code": "INTAKE-RESULT-4301",
+      "title": "EPK spine ready implies packet blocked-or-repaired and lift candidate has replay, reduces Phi, preserves \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Spine readiness gives a blocked or repaired packet together with replay, reduced residual and preserved closure.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "epk_spine_ready_decomposes"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24302",
+      "code": "INTAKE-RESULT-4302",
+      "title": "Lift candidate lacking a source obstruction, or lacking a new carrier, blocks EPK spine readiness \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Missing source obstruction or missing new carrier refutes readiness through the very same lift predicate.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "missing_source_obstruction_blocks_epk_spine_ready",
+          "missing_new_carrier_blocks_epk_spine_ready"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24303",
+      "code": "INTAKE-RESULT-4303",
+      "title": "A raw Nat-valued phi that is not invariant-congruent cannot be the Phi of any ObstructionClassifier on the \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A raw Nat reading unequal on equivalent representatives cannot be the pullback of a quotient classifier\u2019s Phi.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "epk_spine_raw_phi_noncongruent_blocks_classifier"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24304",
+      "code": "INTAKE-RESULT-4304",
+      "title": "repairBoundaryDecision = repaired iff policyAllowed, hasRule, withinBudget and hasAdmissibleWitness all \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The repaired decision occurs exactly when policy, rule, budget and admissible witness are all present.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "epk_spine_repair_boundary_repaired_iff"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24358",
+      "code": "INTAKE-RESULT-4358",
+      "title": "Compiled packets have authorityEffect none; no operation tree outputs authority; undeclared sheaf-EPK maps \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The final three conjuncts of the recovered firewall give zero packet authority, exclude authority-valued operation trees, and refuse comparison for an undeclared sheaf map.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "packetization_contract_no_authority",
+          "operation_tree_output_not_authority",
+          "local_sheaf_consistency_does_not_prove_epk_equivalence"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24560",
+      "code": "INTAKE-RESULT-4560",
+      "title": "Controls: empty fuel, unknown profile, stale boundary, extra port field, ill-typed child, \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Four legal forms decode. Empty fuel, unknown profile, stale boundary, extra port field, ill-typed child and duplicate, out-of-range or Boolean indices all refuse.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "identity_decodes",
+          "empty_fuel_refuses",
+          "unknown_profile_refuses",
+          "stale_boundary_refuses",
+          "extra_port_field_refuses",
+          "repeated_decodes",
+          "ill_typed_child_refuses",
+          "nullary_decodes",
+          "repeated_colour_swap_decodes",
+          "duplicate_permutation_refuses",
+          "out_of_range_permutation_refuses",
+          "boolean_permutation_refuses"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24561",
+      "code": "INTAKE-RESULT-4561",
+      "title": "Gate 14: a byte mismatch, dropped coordinate or coordinate-set change refuses, and under the named \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Gate 14 refuses a byte mismatch, dropped coordinate or coordinate-set change. Projection to bottom uses the stated trust-boundary hypotheses.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "byte_mismatch_refuses",
+          "dropped_coordinate_refuses",
+          "coordinate_mismatch_refuses",
+          "byte_mismatch_projects_to_bottom"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24562",
+      "code": "INTAKE-RESULT-4562",
+      "title": "A finite vector checked by PermutationValid gives a Permutation and back without choice \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The finite lookup and index-of equations yield both permutation round trips. Neither theorem uses Classical.choice.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "checkedPermutation_roundtrip",
+          "checkedPermutation_vector"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24563",
+      "code": "INTAKE-RESULT-4563",
+      "title": "A decoded model's external boundary colours equal its typed profile and its postorder ordinals are 0..n-1 \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The decoded external colours match the profile and postorder labels enumerate the range beginning at zero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/AgentTwo.lean",
+        "lean_module": "GradeTwo.AgentTwo",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+        "lean_theorems": [
+          "decoded_external_boundary",
+          "decoded_postorder_ordinals"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24876",
+      "code": "INTAKE-RESULT-4876",
+      "title": "19L57G1 legacy result not carried: ladder census 9375/400/3125/1528.",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the 5\u00d75 grid with five coefficients and three variation directions the census is 9,375 derivative checks, 400 anisotropic failures, 3,125 stationary histories, and 1,528 moving charges among 2,197 unrestricted triples.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/FiniteLedgers.lean",
+        "lean_module": "GradeTwo.FiniteLedgers",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
+        "lean_theorems": [
+          "stationary_charge",
+          "unrestricted_charge_moves",
+          "ladder_counts"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_ladder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-24877",
+      "code": "INTAKE-RESULT-4877",
+      "title": "19L57G1 legacy result not carried: stage5 cost ledger 12 vs 4.",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the two-datum, unary, two-item separation base, the pruned levels contain one, two and two candidates. Both winners cost 4 to check. Exhausting the levels costs 12 priced event admissions and applications in total.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/FiniteLedgers.lean",
+        "lean_module": "GradeTwo.FiniteLedgers",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
+        "lean_theorems": [
+          "stage_five_costs"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-26099",
+      "code": "INTAKE-RESULT-6099",
+      "title": "Given validated finite inputs, the controller returns exactly one of SameLevelRepair, TypedRefusal \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Given validated controller and orbit replays, surviving repair IDs take priority. A child proposal requires accepted independent replay and complete same-level search. The other branches produce the three source refusal codes.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/RecoveredContracts.lean",
+        "lean_module": "GradeTwo.RecoveredContracts",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+        "lean_theorems": [
+          "proposal_iff",
+          "controller_priority"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/contracts.md",
+          "dag/derivations/integration/grade2_agent2/controller-fixtures.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-26115",
+      "code": "INTAKE-RESULT-6115",
+      "title": "Tool calls are accepted only for four pinned tools, contract-valid arguments, and a claimed digest equal \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A uniquely named, correctly shaped call must run a pinned tool and supply the canonical digest of the rerun result. A wrong result digest refuses.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/RecoveredContracts.lean",
+        "lean_module": "GradeTwo.RecoveredContracts",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+        "lean_theorems": [
+          "call_replay_iff",
+          "guesses_refused",
+          "pinned_tool_controls"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/contracts.md",
+          "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-26122",
+      "code": "INTAKE-RESULT-6122",
+      "title": "A reported failure must regenerate from its seed via a pinned 32-bit LCG and fail; the shrink trace takes \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The first list must regenerate from the seed. Every one-entry step must still fail and all neighbors of the final list must pass. Seed 36 replays [4,9,8] to [4,8,8]; omitting the seed refuses.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/RecoveredContracts.lean",
+        "lean_module": "GradeTwo.RecoveredContracts",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+        "lean_theorems": [
+          "seedless_refused",
+          "seeded_minimum"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/contracts.md",
+          "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-26123",
+      "code": "INTAKE-RESULT-6123",
+      "title": "Schedule replay: no touching a key whose last writer is open; committed conflict graph acyclic; receipts \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Schedule replay excludes foreign reads and writes against an open last writer. The receipt order covers committed transactions, respects conflicts and binds both state digests. A strict receipt order excludes cycles.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/RecoveredContracts.lean",
+        "lean_module": "GradeTwo.RecoveredContracts",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+        "lean_theorems": [
+          "receipt_order_excludes_cycles",
+          "wrong_parent_refuses",
+          "open_writer_blocks",
+          "receipt_replay_example"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/contracts.md",
+          "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-26125",
+      "code": "INTAKE-RESULT-6125",
+      "title": "A body digest must match and its signing chain must start at the pinned root (never a supplied root), with \u2026",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Chain verification uses the pinned root, issuer certify and leaf release rights, certificate signatures and the final digest/target signature. A missing final mark or different root refuses.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/RecoveredContracts.lean",
+        "lean_module": "GradeTwo.RecoveredContracts",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+        "lean_theorems": [
+          "checksum_alone_refused",
+          "supplied_root_refused"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/contracts.md",
+          "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-26131",
+      "code": "INTAKE-RESULT-6131",
+      "title": "Functional column typing does not supply total typing",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The typed-column relation can be empty while all functional and compatibility clauses hold and the claimed join replays. Exactly one type per bound variable requires a total column-typing term.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/GradeTwo/RecoveredContracts.lean",
+        "lean_module": "GradeTwo.RecoveredContracts",
+        "receipt_json": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+        "lean_theorems": [
+          "query_type_counterexample"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent2/README.md",
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent2/contracts.md",
+          "dag/derivations/integration/grade2_agent2/legacy-fixtures.json"
         ]
       }
     }
@@ -227360,6 +228142,288 @@
       "kind": "extends_to",
       "note": "Discharges the source claim on its recorded terms.",
       "from": "DER-24886"
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24295",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24295",
+      "to": "OWE-4295",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24296",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24296",
+      "to": "OWE-4296",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24297",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24297",
+      "to": "OWE-4297",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24298",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24298",
+      "to": "OWE-4298",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24299",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24299",
+      "to": "OWE-4299",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24300",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24300",
+      "to": "OWE-4300",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24301",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24301",
+      "to": "OWE-4301",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24302",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24302",
+      "to": "OWE-4302",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24303",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24303",
+      "to": "OWE-4303",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24304",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24304",
+      "to": "OWE-4304",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24358",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24358",
+      "to": "OWE-4358",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "DER-24361",
+      "to": "DER-24358",
+      "kind": "derives",
+      "note": "The previously registered sheaf component and this firewall use the same native declaration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24560",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24560",
+      "to": "OWE-4560",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24561",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24561",
+      "to": "OWE-4561",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24562",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24562",
+      "to": "OWE-4562",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24563",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24563",
+      "to": "OWE-4563",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24876",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24876",
+      "to": "OWE-4876",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-24877",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-24877",
+      "to": "OWE-4877",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26099",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26099",
+      "to": "OWE-6099",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26115",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26115",
+      "to": "OWE-6115",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26122",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26122",
+      "to": "OWE-6122",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26123",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26123",
+      "to": "OWE-6123",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26125",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26125",
+      "to": "OWE-6125",
+      "kind": "extends_to",
+      "note": "Establishes the finite or conditional statement on the documented input terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26131",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26131",
+      "to": "OWE-6131",
+      "kind": "extends_to",
+      "note": "Prices the missing totality term with a finite counterexample."
     }
   ],
   "terms_catalog": {
@@ -227482,7 +228546,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1821,
+      "count": 1844,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {

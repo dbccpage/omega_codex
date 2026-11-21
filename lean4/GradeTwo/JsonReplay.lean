@@ -1,4 +1,4 @@
-import GradeTwo.NativeModelBridge
+import GradeTwo.AgentTwo
 import Lean.Data.Json.Parser
 
 namespace GradeTwo.JsonReplay
@@ -24,5 +24,22 @@ def readPort (s : String) : Option PortWire := do
 #guard readPort "{\"schema_ref\":\"S\",\"colour_id\":\"C\",\"port_id\":\"p\"}" == some ⟨"p","C","S"⟩
 #guard readPort "{\"colour_id\":\"C\",\"port_id\":\"p\"}" == none
 #guard readPort "{\"schema_ref\":\"S\",\"colour_id\":\"C\",\"port_id\":\"p\",\"extra\":true}" == none
+
+example : GradeTwo.AgentTwo.EpkLiftCandidate := by
+  fail_if_success
+    exact {
+      hasSourceObstruction := true
+      hasNewCarrier := true
+      hasReplay := true
+      reducesPhi := true
+    }
+  exact GradeTwo.AgentTwo.fullEpkLiftCandidate
+
+open ObstructionCore PrimitiveRepairBoundary in
+example : repairBoundaryDecision ⟨true,true,true,true⟩ = .repaired ∧
+    repairBoundaryDecision ⟨false,true,true,true⟩ = .noRule ∧
+    repairBoundaryDecision ⟨true,false,true,true⟩ = .budgetUnknown ∧
+    repairBoundaryDecision ⟨true,true,false,true⟩ = .refused ∧
+    repairBoundaryDecision ⟨true,true,true,false⟩ = .noRule := by decide
 
 end GradeTwo.JsonReplay

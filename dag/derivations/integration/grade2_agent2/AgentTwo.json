@@ -1,11 +1,11 @@
 {
   "verified": true,
   "source": "lean4/GradeTwo/AgentTwo.lean",
-  "source_sha256": "a1bf349570e281e08c79cf40964616287a4d0d12604011b482ded1dd2e334c71",
+  "source_sha256": "a33be1efe2cee07e6c53f78ec6ef7ca6417298d084d8813c51a4f7c366e4d937",
   "direct_imports": {
     "lean4/tfqm/PrimitiveSpineSummary.lean": "cd31f84adeadf61de5a7b1a3f51ae677db93b2f3002f0f7d17c16dad61a0d8df",
     "lean4/tfqm/Imported/LegacyTopLevel/FiniteConsequences.lean": "3808c189afc97af17c5a64be51debbb19de8c4e9dab3b1711ca8af5aaf11d65c",
-    "lean4/GradeTwo/NativeModelBridge.lean": "4bfe8ba810cff94b79f53be81c6bfdd122a331802a519049ce1b82398d28e21c"
+    "lean4/GradeTwo/NativeModelBridge.lean": "a9d710925e34e747bb77f2d404c48f24639e3e7dbfa98c7a4117dcf13f5d605e"
   },
   "import_closure": {
     "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
@@ -15,7 +15,7 @@
     "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
     "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
     "dag/derivations/integration/recovered_sources/tfqm/legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
-    "lean4/GradeTwo/NativeModelBridge.lean": "4bfe8ba810cff94b79f53be81c6bfdd122a331802a519049ce1b82398d28e21c",
+    "lean4/GradeTwo/NativeModelBridge.lean": "a9d710925e34e747bb77f2d404c48f24639e3e7dbfa98c7a4117dcf13f5d605e",
     "lean4/tfqm/Imported/LegacyTopLevel/FiniteConsequences.lean": "3808c189afc97af17c5a64be51debbb19de8c4e9dab3b1711ca8af5aaf11d65c",
     "lean4/tfqm/Imported/LegacyTopLevel/LGGR.lean": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8",
     "lean4/tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean": "2a0d7e8d2604f4f691f675ed09fe8d7d3b5abd0ced1117a443d1269d9817d806",
@@ -34,9 +34,8 @@
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 45,
+  "theorems_checked": 46,
   "allowed_axioms": [
-    "Classical.choice",
     "Quot.sound",
     "propext"
   ],
@@ -65,70 +64,47 @@
     "epk_spine_ready_decomposes": [],
     "missing_source_obstruction_blocks_epk_spine_ready": [],
     "missing_new_carrier_blocks_epk_spine_ready": [],
+    "terminal_packet_controls": [],
     "missing_reduction": [],
     "missing_closure": [],
     "packetization_contract_no_authority": [],
     "operation_tree_output_not_authority": [],
     "local_sheaf_consistency_does_not_prove_epk_equivalence": [],
     "identity_decodes": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "empty_fuel_refuses": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "unknown_profile_refuses": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "stale_boundary_refuses": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "extra_port_field_refuses": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "repeated_decodes": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "ill_typed_child_refuses": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "nullary_decodes": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "repeated_colour_swap_decodes": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "duplicate_permutation_refuses": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "out_of_range_permutation_refuses": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "boolean_permutation_refuses": [
-      "propext",
-      "Classical.choice",
-      "Quot.sound"
+      "propext"
     ],
     "byte_mismatch_refuses": [
       "propext"
@@ -141,7 +117,6 @@
     ],
     "byte_mismatch_projects_to_bottom": [
       "propext",
-      "Classical.choice",
       "Quot.sound"
     ],
     "checkedPermutation_roundtrip": [
