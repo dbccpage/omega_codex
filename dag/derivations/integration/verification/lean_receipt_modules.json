@@ -9621,6 +9621,102 @@
       ],
       "receipt": "dag/derivations/integration/agent3_grade_one_completion/TypedSyntax.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneRetained",
+      "namespace": "Reasoning.GradeOneRetained.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Derivation.PrimDiff",
+        "Derivation.Inertia",
+        "Derivation.HigherStructure",
+        "Derivation.InterpreterBoundary",
+        "CognitiveWarfare.Source.Institution",
+        "AutoPFinite.Semantics",
+        "AutoPFinite.Boundary"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneQuantum",
+      "namespace": "Reasoning.GradeOneQuantum.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "WitnessedDifference.BornNormalizationLaws",
+        "tfqm.GleasonCyclotomicObstruction",
+        "tfqm.Imported.LegacyTopLevel.Level21DiscreteRegge"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneFinite",
+      "namespace": "Reasoning.GradeOneFinite.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneFinite.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeOneCensus",
+      "namespace": "Reasoning.GradeOneCensus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.CancellationCertificate"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCensus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneCompletion",
+      "namespace": "Reasoning.GradeOneCompletion.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.CompletionRelativeObstruction"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCompletion.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneCochains",
+      "namespace": "Reasoning.GradeOneCochains.",
+      "imports": [
+        "WitnessedDifference.Obstruction"
+      ],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/cochains/GradeOneCochains.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.DisjointBoxDistance",
+      "namespace": "Reasoning.DisjointBoxDistance.",
+      "imports": [],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/DisjointBoxDistance.json",
+      "standalone": true
     }
   ]
 }
