@@ -209432,7 +209432,7 @@
       "from": "DER-139",
       "to": "OWE-6300",
       "kind": "extends_to",
-      "note": "DER-139 supplies changing_not_of_regime for the complementary case. Recovered claim that belongs next to DER-139."
+      "note": "Recovered claim that belongs next to DER-139. Its changing_not_of_regime supplies the cross-base counterexample."
     },
     {
       "from": "OWE-3000",
