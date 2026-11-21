@@ -619,3 +619,4 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 dag/derivations/08_succession/owe_3095/lakefile.toml text eol=lf
 lean4/Owe3095/*.lean text eol=lf
+/dag/derivations/integration/agent2_grade_one_remaining/lakefile.toml text eol=lf
