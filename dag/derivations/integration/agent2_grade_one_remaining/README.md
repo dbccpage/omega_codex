@@ -156,6 +156,10 @@ The first review fixed the full Boolean readout and both section representatives
 
 **OWE-4201.** The Rust verifier recomputed evaluations and endings for F01–F15, and rejected planted endings, transfers, supported verdicts and a lossy channel. The Lean table recomputes the evaluation on the projected observations separately. SHA-256 for the original fixture is `5f0923dd2851be5ecbd749da72ac7c74d1cdc5cdfeaaa5ec84d101207a3816b2`. [Fixtures](../accountability_fixtures.json)
 
+**OWE-3798.** The original `holonomy_does_not_recover_an_unwrapped_deficit_without_branch_data` Rust test passed against Omega’s migrated geometry libraries. It constructs the four- and eight-sector stars, evaluates the holonomy and checks that the eight-sector certified deficit has upper endpoint below −6. The Lean check gives the eight quarter-turn identity for every input vector and the deficit bound for any supplied rational enclosure with lower endpoint above 3 for π. [Pinned Rust test](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/code/rust/tests/core_general_relativity/metric_hinge_transport.rs#L132)
+
+Five negative controls on the last packet failed as intended. Lean rejected radius 12, midpoint rank C, the archived Neville extrapolate, doubling the cubic normalization coefficient and replacing the four-readout factor of four by two. Replacing the worksheet’s last target with a duplicate also failed the independent worksheet check.
+
 The supplied ready-grade worksheet has SHA-256 `669cd0d9b9cf9dfc804a95a4c69e67548f8f0d9e357a01edb5ead630b06975d5`. Each Lean receipt lists the dependencies for each declaration. Replay a module from the repository root using the pinned toolchain.
 
 ```sh
