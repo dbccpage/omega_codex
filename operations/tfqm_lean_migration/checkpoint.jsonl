@@ -634,3 +634,8 @@
 {"action": "added", "blob": "a2bcd4873707eaf93acec2d7166a6066898f1c8c", "destination": "lean4/tfqm/GaugeSpectralReductionObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeSpectralReductionObstructions.contract.score.yaml"}
 {"action": "added", "blob": "642abab8bb08d985cd3350a813d4defc37281052", "destination": "lean4/tfqm/GaugeSpectralReductionObstructions.lean", "mode": "100644", "source": "GaugeSpectralReductionObstructions.lean"}
 {"action": "added", "blob": "535db90784aa5041f1a9191ba67c099eea527ef5", "destination": "lean4/tfqm/GaugeTorsionQuadraticObstruction.contract.score.yaml", "mode": "100644", "source": "GaugeTorsionQuadraticObstruction.contract.score.yaml"}
+{"action": "added", "blob": "72921411ce8c79d26d1c6adbe91425cf5222d05f", "destination": "lean4/tfqm/GaugeTorsionQuadraticObstruction.lean", "mode": "100644", "source": "GaugeTorsionQuadraticObstruction.lean"}
+{"action": "added", "blob": "b3bd8f464d43517faceeb7fa8566ea5843beae08", "destination": "lean4/tfqm/GaugeTorsorOriginObstruction.contract.score.yaml", "mode": "100644", "source": "GaugeTorsorOriginObstruction.contract.score.yaml"}
+{"action": "added", "blob": "5d05a30b986efcf96717ed6d5cd68ddfe112eaa6", "destination": "lean4/tfqm/GaugeTorsorOriginObstruction.lean", "mode": "100644", "source": "GaugeTorsorOriginObstruction.lean"}
+{"action": "added", "blob": "45183ad82c4659ea5b208b175b3f226329b4ea37", "destination": "lean4/tfqm/GaugeTorusSpectralChecks.contract.score.yaml", "mode": "100644", "source": "GaugeTorusSpectralChecks.contract.score.yaml"}
+{"action": "added", "blob": "0ce319c2bb4f79f50c72da2195deb8832f8cb3f3", "destination": "lean4/tfqm/GaugeTorusSpectralChecks.lean", "mode": "100644", "source": "GaugeTorusSpectralChecks.lean"}
