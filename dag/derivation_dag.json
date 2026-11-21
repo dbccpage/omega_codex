@@ -8093,6 +8093,76 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.CategoryWitnesses",
+      "source": "lean4/Reasoning/CategoryWitnesses.lean",
+      "receipt": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.PacketQuotients",
+      "source": "lean4/Reasoning/PacketQuotients.lean",
+      "receipt": "dag/derivations/integration/next_50_easy/PacketQuotients.json",
+      "theorems_checked": 3,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.FiniteGaugeIdentities",
+      "source": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+      "receipt": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+      "theorems_checked": 14,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.ProjectorSectors",
+      "source": "lean4/Reasoning/ProjectorSectors.lean",
+      "receipt": "dag/derivations/integration/next_50_easy/ProjectorSectors.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.ConcreteHintSteps",
+      "source": "lean4/Reasoning/ConcreteHintSteps.lean",
+      "receipt": "dag/derivations/integration/next_50_easy/ConcreteHintSteps.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.ExactMeasurementTables",
+      "source": "lean4/Reasoning/ExactMeasurementTables.lean",
+      "receipt": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+      "theorems_checked": 50,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GuardedReadouts",
+      "source": "lean4/Reasoning/GuardedReadouts.lean",
+      "receipt": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+      "theorems_checked": 22,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -57742,10 +57812,10 @@
       "id": "OWE-3265",
       "code": "INTAKE-3265",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "P5: proposal-weighted composition under G1-G4: flatKernel of proposal-weighted contribution = matrixKernel \u2026",
-      "statement": "Recovered claim (medium value): P5: proposal-weighted composition under G1-G4: flatKernel of proposal-weighted contribution = matrixKernel of eval*proposal*action weights, given separate evaluator/proposal/action factorizations. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section G. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16389. Recovered claim (medium value): P5: proposal-weighted composition under G1-G4: flatKernel of proposal-weighted contribution = matrixKernel of eval*proposal*action weights, given separate evaluator/proposal/action factorizations. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section G. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -57759,7 +57829,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean"
+          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -57767,10 +57838,10 @@
       "id": "OWE-3266",
       "code": "INTAKE-3266",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "H2: a DetectorStructuralGuard on samples implies NGD count < global failure count.",
-      "statement": "Recovered claim (medium value): H2: a DetectorStructuralGuard on samples implies NGD count < global failure count. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section H. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16422. Recovered claim (medium value): H2: a DetectorStructuralGuard on samples implies NGD count < global failure count. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section H. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -57784,7 +57855,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean"
+          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -57792,10 +57864,10 @@
       "id": "OWE-3267",
       "code": "INTAKE-3267",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "I3: local product of composed carriers is invariant (InvariantCongruent) on joint carrier fibres \u2026",
-      "statement": "Recovered claim (medium value): I3: local product of composed carriers is invariant (InvariantCongruent) on joint carrier fibres jointCarrierPD. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16423. Recovered claim (medium value): I3: local product of composed carriers is invariant (InvariantCongruent) on joint carrier fibres jointCarrierPD. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -57809,7 +57881,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean"
+          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -57817,10 +57890,10 @@
       "id": "OWE-3268",
       "code": "INTAKE-3268",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "I7a: if Eg is invariant on joint carrier classes, the diagnostic pair (localProduct, Eg) factors through \u2026",
-      "statement": "Recovered claim (medium value): I7a: if Eg is invariant on joint carrier classes, the diagnostic pair (localProduct, Eg) factors through the packet quotient. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16424. Recovered claim (medium value): I7a: if Eg is invariant on joint carrier classes, the diagnostic pair (localProduct, Eg) factors through the packet quotient. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -57834,7 +57907,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean"
+          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -57842,10 +57916,10 @@
       "id": "OWE-3269",
       "code": "INTAKE-3269",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "I7b: if Eg is mixed on a joint carrier class, Eg does not factor through the packet quotient.",
-      "statement": "Recovered claim (medium value): I7b: if Eg is mixed on a joint carrier class, Eg does not factor through the packet quotient. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16425. Recovered claim (medium value): I7b: if Eg is mixed on a joint carrier class, Eg does not factor through the packet quotient. Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -57859,7 +57933,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean"
+          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59189,10 +59264,10 @@
       "id": "OWE-3322",
       "code": "INTAKE-3322",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Context-fingerprint PD on kappa x alpha: local readout factors, joint (local,global) readout does not when \u2026",
-      "statement": "Recovered claim (medium value): Context-fingerprint PD on kappa x alpha: local readout factors, joint (local,global) readout does not when phi x = phi y but psi x != psi y (localGreenGlobalRed_context_obstruction_of_witness) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 475-531. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16403. Recovered claim (medium value): Context-fingerprint PD on kappa x alpha: local readout factors, joint (local,global) readout does not when phi x = phi y but psi x != psi y (localGreenGlobalRed_context_obstruction_of_witness) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 475-531. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59206,7 +59281,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59240,10 +59316,10 @@
       "id": "OWE-3324",
       "code": "INTAKE-3324",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Six load-bearing separations (dedup, require, accept, budget, license, refusal certificate): each guard \u2026",
-      "statement": "Recovered claim (medium value): Six load-bearing separations (dedup, require, accept, budget, license, refusal certificate): each guard switched off alone fails its probe while kernelDesc passes. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean (sha256 f59ab72fb947), lines 99-121. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean:dedup_load_bearing (and five siblings)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16426. Recovered claim (medium value): Six load-bearing separations (dedup, require, accept, budget, license, refusal certificate): each guard switched off alone fails its probe while kernelDesc passes. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean (sha256 f59ab72fb947), lines 99-121. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean:dedup_load_bearing (and five siblings)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59257,7 +59333,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59265,10 +59342,10 @@
       "id": "OWE-3325",
       "code": "INTAKE-3325",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "iso_of_relabel_eq: two regimes with ordered reqs whose relabellings coincide as regimes are Iso \u2026",
-      "statement": "Recovered claim (medium value): iso_of_relabel_eq: two regimes with ordered reqs whose relabellings coincide as regimes are Iso (canonical-key soundness kernel). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean (sha256 b164133df00c), line 225. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean:iso_of_relabel_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16427. Recovered claim (medium value): iso_of_relabel_eq: two regimes with ordered reqs whose relabellings coincide as regimes are Iso (canonical-key soundness kernel). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean (sha256 b164133df00c), line 225. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean:iso_of_relabel_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59282,7 +59359,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59420,10 +59498,10 @@
       "id": "OWE-3331",
       "code": "INTAKE-3331",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Under R_orig={ab->c, bc->a}, abc rewrites to cc and aa, both normal forms, and the peak (cc,aa) is not \u2026",
-      "statement": "Recovered claim (medium value): Under R_orig={ab->c, bc->a}, abc rewrites to cc and aa, both normal forms, and the peak (cc,aa) is not joinable (r_orig_not_joinable) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 120-200. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16428. Recovered claim (medium value): Under R_orig={ab->c, bc->a}, abc rewrites to cc and aa, both normal forms, and the peak (cc,aa) is not joinable (r_orig_not_joinable) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 120-200. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59437,7 +59515,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59445,10 +59524,10 @@
       "id": "OWE-3332",
       "code": "INTAKE-3332",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Any DetectorAdequacy certificate (positive control passes, negative control fails) rules out both constant \u2026",
-      "statement": "Recovered claim (medium value): Any DetectorAdequacy certificate (positive control passes, negative control fails) rules out both constant detectors (detector_adequacy_rejects_constant_detectors) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 175-192. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16429. Recovered claim (medium value): Any DetectorAdequacy certificate (positive control passes, negative control fails) rules out both constant detectors (detector_adequacy_rejects_constant_detectors) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 175-192. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59462,7 +59541,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59470,10 +59550,10 @@
       "id": "OWE-3333",
       "code": "INTAKE-3333",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The constant-pass detector is total but admits no adequacy certificate; full eight-clause fidelity does \u2026",
-      "statement": "Recovered claim (medium value): The constant-pass detector is total but admits no adequacy certificate; full eight-clause fidelity does not supply one; finite Bool witness of the separation (constant_pass_detector_not_adequate, eight_clause_fidelity_does_not_certify_constant_detector, finite_bool_fidelity_adequacy_separation) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 194-255. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16430. Recovered claim (medium value): The constant-pass detector is total but admits no adequacy certificate; full eight-clause fidelity does not supply one; finite Bool witness of the separation (constant_pass_detector_not_adequate, eight_clause_fidelity_does_not_certify_constant_detector, finite_bool_fidelity_adequacy_separation) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 194-255. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59487,7 +59567,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59495,10 +59576,10 @@
       "id": "OWE-3334",
       "code": "INTAKE-3334",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Scalar maximum does not descend under deletion of the maximum: [10,9] and [10,2] share max 10 but \u2026",
-      "statement": "Recovered claim (medium value): Scalar maximum does not descend under deletion of the maximum: [10,9] and [10,2] share max 10 but post-deletion maxima 9 != 2 (scalar_max_fails_quotient_descent) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 203-210. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16431. Recovered claim (medium value): Scalar maximum does not descend under deletion of the maximum: [10,9] and [10,2] share max 10 but post-deletion maxima 9 != 2 (scalar_max_fails_quotient_descent) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 203-210. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59512,7 +59593,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59520,10 +59602,10 @@
       "id": "OWE-3335",
       "code": "INTAKE-3335",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Freshness authorization is monotone in the observer preorder, and two observers can disagree on one packet \u2026",
-      "statement": "Recovered claim (medium value): Freshness authorization is monotone in the observer preorder, and two observers can disagree on one packet when lag lies between their budgets (observer_relative_monotonicity, observer_relativity_asymmetry) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 385-425. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16432. Recovered claim (medium value): Freshness authorization is monotone in the observer preorder, and two observers can disagree on one packet when lag lies between their budgets (observer_relative_monotonicity, observer_relativity_asymmetry) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 385-425. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59537,7 +59619,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59620,10 +59703,10 @@
       "id": "OWE-3339",
       "code": "INTAKE-3339",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For a pure term list (single weight D, all others 0) sum_j w_j a_j = D*b, hence G = 0, and a pure system \u2026",
-      "statement": "Recovered claim (medium value): For a pure term list (single weight D, all others 0) sum_j w_j a_j = D*b, hence G = 0, and a pure system has an identically zero log-prime form (sum_weighted_exps_of_pure, gamma_num_of_pure, gamma_vanishing_of_pure, purity_dichotomy_vanishing) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Purity.lean (sha256 43bbd574a2d6), lines 18-95. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16433. Recovered claim (medium value): For a pure term list (single weight D, all others 0) sum_j w_j a_j = D*b, hence G = 0, and a pure system has an identically zero log-prime form (sum_weighted_exps_of_pure, gamma_num_of_pure, gamma_vanishing_of_pure, purity_dichotomy_vanishing) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Purity.lean (sha256 43bbd574a2d6), lines 18-95. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59637,7 +59720,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Purity.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Purity.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59645,10 +59729,10 @@
       "id": "OWE-3340",
       "code": "INTAKE-3340",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stage 2: on D2 the scaled projectors 2P+=((1,1),(1,1)), 2P-=((1,-1),(-1,1)) are idempotent (P^2=2P), \u2026",
-      "statement": "Recovered claim (medium value): Stage 2: on D2 the scaled projectors 2P+=((1,1),(1,1)), 2P-=((1,-1),(-1,1)) are idempotent (P^2=2P), orthogonal, complete, rank of P- is 1 (stage2_..., decide) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 186-206. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16434. Recovered claim (medium value): Stage 2: on D2 the scaled projectors 2P+=((1,1),(1,1)), 2P-=((1,-1),(-1,1)) are idempotent (P^2=2P), orthogonal, complete, rank of P- is 1 (stage2_..., decide) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 186-206. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59662,7 +59746,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59670,10 +59755,10 @@
       "id": "OWE-3341",
       "code": "INTAKE-3341",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stage 4: on D3 the transposition commutator K=[T01,T12]=((0,-1,1),(1,0,-1),(-1,1,0)) has trace 0, \u2026",
-      "statement": "Recovered claim (medium value): Stage 4: on D3 the transposition commutator K=[T01,T12]=((0,-1,1),(1,0,-1),(-1,1,0)) has trace 0, K^3+3K=0, and (R^2+R+I) and (K^2+3I) vanish on W0 (stage4_..., decide) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 234-266. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16435. Recovered claim (medium value): Stage 4: on D3 the transposition commutator K=[T01,T12]=((0,-1,1),(1,0,-1),(-1,1,0)) has trace 0, K^3+3K=0, and (R^2+R+I) and (K^2+3I) vanish on W0 (stage4_..., decide) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 234-266. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59687,7 +59772,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59695,10 +59781,10 @@
       "id": "OWE-3342",
       "code": "INTAKE-3342",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stage 5: D2 x D3 prism graph (6,9,b1=4,75 spanning trees), holonomies (-2,1); four scaled sector \u2026",
-      "statement": "Recovered claim (medium value): Stage 5: D2 x D3 prism graph (6,9,b1=4,75 spanning trees), holonomies (-2,1); four scaled sector projectors with ranks (1,1,2,2), complete and orthogonal; J23 = sigma (x) K satisfies J^3+3J=0 and (J^2+3I)Pi_{-,W0}=0 Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 268-316. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16436. Recovered claim (medium value): Stage 5: D2 x D3 prism graph (6,9,b1=4,75 spanning trees), holonomies (-2,1); four scaled sector projectors with ranks (1,1,2,2), complete and orthogonal; J23 = sigma (x) K satisfies J^3+3J=0 and (J^2+3I)Pi_{-,W0}=0 Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 268-316. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59712,7 +59798,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59720,10 +59807,10 @@
       "id": "OWE-3343",
       "code": "INTAKE-3343",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stage 6: D3 x D3 five scaled sectors under factor swap with ranks (1,2,2,3,1), complete and orthogonal; \u2026",
-      "statement": "Recovered claim (medium value): Stage 6: D3 x D3 five scaled sectors under factor swap with ranks (1,2,2,3,1), complete and orthogonal; (K(x)K)^2 = 9 on Pi00; R(x)R traces (0,1,0) on sym/alt sectors; antisymmetric singlet 2x2 minor 1 vs 0 for separable Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 318-358. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16437. Recovered claim (medium value): Stage 6: D3 x D3 five scaled sectors under factor swap with ranks (1,2,2,3,1), complete and orthogonal; (K(x)K)^2 = 9 on Pi00; R(x)R traces (0,1,0) on sym/alt sectors; antisymmetric singlet 2x2 minor 1 vs 0 for separable Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 318-358. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59737,7 +59824,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59745,10 +59833,10 @@
       "id": "OWE-3344",
       "code": "INTAKE-3344",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stage 7: D3^3 binomial projectors ranks (1,6,12,8); on W0^(x)3 the S3 factor-permutation sectors have \u2026",
-      "statement": "Recovered claim (medium value): Stage 7: D3^3 binomial projectors ranks (1,6,12,8); on W0^(x)3 the S3 factor-permutation sectors have ranks (4,4,0) so Lambda^3(W0)=0; Levi-Civita line has rank 1, lies in Pi^(1,2), R^3-parity +1, T01^3-parity -1 Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 360-520. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16438. Recovered claim (medium value): Stage 7: D3^3 binomial projectors ranks (1,6,12,8); on W0^(x)3 the S3 factor-permutation sectors have ranks (4,4,0) so Lambda^3(W0)=0; Levi-Civita line has rank 1, lies in Pi^(1,2), R^3-parity +1, T01^3-parity -1 Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 360-520. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59762,7 +59850,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59770,10 +59859,10 @@
       "id": "OWE-3345",
       "code": "INTAKE-3345",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stage 7: inside W000 the R^(x)3-invariant subspace has rank 2, splits (1,1) under T01^(x)3, ((K^(x)3)^2 + \u2026",
-      "statement": "Recovered claim (medium value): Stage 7: inside W000 the R^(x)3-invariant subspace has rank 2, splits (1,1) under T01^(x)3, ((K^(x)3)^2 + 27 I)Pi000 = 0; Levi-Civita vector has L1 mass 6 and is killed by Pi000 (stage7_w000_r3_split_pin_eq, stage7_pigeonhole_pin_eq) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 470-535. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16439. Recovered claim (medium value): Stage 7: inside W000 the R^(x)3-invariant subspace has rank 2, splits (1,1) under T01^(x)3, ((K^(x)3)^2 + 27 I)Pi000 = 0; Levi-Civita vector has L1 mass 6 and is killed by Pi000 (stage7_w000_r3_split_pin_eq, stage7_pigeonhole_pin_eq) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 470-535. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59787,7 +59876,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59870,10 +59960,10 @@
       "id": "OWE-3349",
       "code": "INTAKE-3349",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Coordinatewise weighted L1: an additive, single-axis homogeneous 3-edge gauge equals x0 nu(e0)+x1 \u2026",
-      "statement": "Recovered claim (medium value): Coordinatewise weighted L1: an additive, single-axis homogeneous 3-edge gauge equals x0 nu(e0)+x1 nu(e1)+x2 nu(e2); edge transitivity collapses to w*(x0+x1+x2) (gs003_coordinate_l1_weighted_sum_and_orbit_collapse) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 21. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16440. Recovered claim (medium value): Coordinatewise weighted L1: an additive, single-axis homogeneous 3-edge gauge equals x0 nu(e0)+x1 nu(e1)+x2 nu(e2); edge transitivity collapses to w*(x0+x1+x2) (gs003_coordinate_l1_weighted_sum_and_orbit_collapse) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 21. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59887,7 +59977,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59912,7 +60003,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -59945,10 +60037,10 @@
       "id": "OWE-3352",
       "code": "INTAKE-3352",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Discrete 2-vertex Hermitian graph Schrodinger dpsi/dt = -iH psi: L2 mass rate is identically 0 for all \u2026",
-      "statement": "Recovered claim (medium value): Discrete 2-vertex Hermitian graph Schrodinger dpsi/dt = -iH psi: L2 mass rate is identically 0 for all integer parameters; 3-cycle holonomy is gauge invariant and cannot be removed (ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 24. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16442. Recovered claim (medium value): Discrete 2-vertex Hermitian graph Schrodinger dpsi/dt = -iH psi: L2 mass rate is identically 0 for all integer parameters; 3-cycle holonomy is gauge invariant and cannot be removed (ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 24. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -59962,7 +60054,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60020,10 +60113,10 @@
       "id": "OWE-3355",
       "code": "INTAKE-3355",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Skew-Hermitian generator conserves L2 mass while stochastic Laplacian decreases it (rate -8) \u2026",
-      "statement": "Recovered claim (medium value): Skew-Hermitian generator conserves L2 mass while stochastic Laplacian decreases it (rate -8) (ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1080. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16443. Recovered claim (medium value): Skew-Hermitian generator conserves L2 mass while stochastic Laplacian decreases it (rate -8) (ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1080. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60037,7 +60130,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60120,10 +60214,10 @@
       "id": "OWE-3359",
       "code": "INTAKE-3359",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "QM020 thm4/6/7: diagonal vs rank-1 purity redundancy, p=2 vs p=4 separation on (1,1), +/- coherent states \u2026",
-      "statement": "Recovered claim (medium value): QM020 thm4/6/7: diagonal vs rank-1 purity redundancy, p=2 vs p=4 separation on (1,1), +/- coherent states separated only by off-diagonal (qm020_thm4_hilbert_lift_redundancy, qm020_thm6_p1_scope_fence, qm020_thm7_representation_capacity) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.202-250. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16444. Recovered claim (medium value): QM020 thm4/6/7: diagonal vs rank-1 purity redundancy, p=2 vs p=4 separation on (1,1), +/- coherent states separated only by off-diagonal (qm020_thm4_hilbert_lift_redundancy, qm020_thm6_p1_scope_fence, qm020_thm7_representation_capacity) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.202-250. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60137,7 +60231,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60145,10 +60240,10 @@
       "id": "OWE-3360",
       "code": "INTAKE-3360",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Diagonal 2x2 maps compose as diagonals, while Hadamard H^2 has nonzero off-diagonal obstruction to \u2026",
-      "statement": "Recovered claim (medium value): Diagonal 2x2 maps compose as diagonals, while Hadamard H^2 has nonzero off-diagonal obstruction to diagonal factorization (qm003_c17_diagonal_composable_factorization, qm003_c17_off_diagonal_obstruction_to_diagonal_factorization) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.256-268. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16445. Recovered claim (medium value): Diagonal 2x2 maps compose as diagonals, while Hadamard H^2 has nonzero off-diagonal obstruction to diagonal factorization (qm003_c17_diagonal_composable_factorization, qm003_c17_off_diagonal_obstruction_to_diagonal_factorization) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.256-268. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60162,7 +60257,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60170,10 +60266,10 @@
       "id": "OWE-3361",
       "code": "INTAKE-3361",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "1^(2k)+1^(2k)=2^k iff k=1, i.e",
-      "statement": "Recovered claim (medium value): 1^(2k)+1^(2k)=2^k iff k=1, i.e. p=2 is the unique even exponent with the balanced-state normalization (power_rule_p2_unique_even_exponent) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.292. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16446. Recovered claim (medium value): 1^(2k)+1^(2k)=2^k iff k=1, i.e. p=2 is the unique even exponent with the balanced-state normalization (power_rule_p2_unique_even_exponent) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.292. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60187,7 +60283,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60195,10 +60292,10 @@
       "id": "OWE-3362",
       "code": "INTAKE-3362",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Trace-zero pinching contraction on 2x2: a^2 <= a^2+b^2, equality iff b=0 (trace_zero_pinching_contraction)",
-      "statement": "Recovered claim (medium value): Trace-zero pinching contraction on 2x2: a^2 <= a^2+b^2, equality iff b=0 (trace_zero_pinching_contraction) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.340. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16447. Recovered claim (medium value): Trace-zero pinching contraction on 2x2: a^2 <= a^2+b^2, equality iff b=0 (trace_zero_pinching_contraction) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.340. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60212,7 +60309,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60245,10 +60343,10 @@
       "id": "OWE-3364",
       "code": "INTAKE-3364",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Finite Feynman: opposite-phase paths give (H^2)_01 = 0 while stochastic sum is 2 \u2026",
-      "statement": "Recovered claim (medium value): Finite Feynman: opposite-phase paths give (H^2)_01 = 0 while stochastic sum is 2 (qm032_finite_feynman_interference_vs_stochastic) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.423. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16448. Recovered claim (medium value): Finite Feynman: opposite-phase paths give (H^2)_01 = 0 while stochastic sum is 2 (qm032_finite_feynman_interference_vs_stochastic) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.423. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60262,7 +60360,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60295,10 +60394,10 @@
       "id": "OWE-3366",
       "code": "INTAKE-3366",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Chain homotopy f ~ g iff f - g = d h is reflexive, symmetric and transitive on closed degree-0 morphisms \u2026",
-      "statement": "Recovered claim (medium value): Chain homotopy f ~ g iff f - g = d h is reflexive, symmetric and transitive on closed degree-0 morphisms (isHomotopic_refl, isHomotopic_symm, isHomotopic_trans) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DGCategory.lean (sha256 2db5ed1fcd3e), lines 164-207. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16449. Recovered claim (medium value): Chain homotopy f ~ g iff f - g = d h is reflexive, symmetric and transitive on closed degree-0 morphisms (isHomotopic_refl, isHomotopic_symm, isHomotopic_trans) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DGCategory.lean (sha256 2db5ed1fcd3e), lines 164-207. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60312,7 +60411,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DGCategory.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DGCategory.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60320,10 +60420,10 @@
       "id": "OWE-3367",
       "code": "INTAKE-3367",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Mapping cone block differential ((dY, f),(0, -dX)) squares to the zero block given dY dY'=0, dX dX'=0 and \u2026",
-      "statement": "Recovered claim (medium value): Mapping cone block differential ((dY, f),(0, -dX)) squares to the zero block given dY dY'=0, dX dX'=0 and f dY' = dX f' (mapping_cone_differential_sq; canonicalMappingConeData) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DerivedCategory.lean (sha256 4a411cc41b32), lines 94-146. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16450. Recovered claim (medium value): Mapping cone block differential ((dY, f),(0, -dX)) squares to the zero block given dY dY'=0, dX dX'=0 and f dY' = dX f' (mapping_cone_differential_sq; canonicalMappingConeData) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DerivedCategory.lean (sha256 4a411cc41b32), lines 94-146. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60337,7 +60437,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DerivedCategory.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DerivedCategory.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60345,10 +60446,10 @@
       "id": "OWE-3368",
       "code": "INTAKE-3368",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Delooping: every monoidal category gives a one-object bicategory with Hom = objects, Hom2 = morphisms, \u2026",
-      "statement": "Recovered claim (medium value): Delooping: every monoidal category gives a one-object bicategory with Hom = objects, Hom2 = morphisms, interchange from tensor bifunctoriality (MonoidalCategory.toBicategory) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Monoidal.lean (sha256 63847acd16df), lines 124-171. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16451. Recovered claim (medium value): Delooping: every monoidal category gives a one-object bicategory with Hom = objects, Hom2 = morphisms, interchange from tensor bifunctoriality (MonoidalCategory.toBicategory) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Monoidal.lean (sha256 63847acd16df), lines 124-171. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60362,7 +60463,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Monoidal.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Monoidal.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60370,10 +60472,10 @@
       "id": "OWE-3369",
       "code": "INTAKE-3369",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Its delooping bicategory is not strict (nonidentity_unitors_are_not_strict)",
-      "statement": "Recovered claim (medium value): Its delooping bicategory is not strict (nonidentity_unitors_are_not_strict) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean (sha256 eb10852868d3), lines 35-41. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16452. Recovered claim (medium value): Its delooping bicategory is not strict (nonidentity_unitors_are_not_strict) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean (sha256 eb10852868d3), lines 35-41. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60387,7 +60489,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60395,10 +60498,10 @@
       "id": "OWE-3370",
       "code": "INTAKE-3370",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Identity-on-cells pseudofunctor with compositor/unitor = true exists and is not strict \u2026",
-      "statement": "Recovered claim (medium value): Identity-on-cells pseudofunctor with compositor/unitor = true exists and is not strict (nonidentity_functor_comparisons_are_not_strict) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean (sha256 eb10852868d3), lines 43-61. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16453. Recovered claim (medium value): Identity-on-cells pseudofunctor with compositor/unitor = true exists and is not strict (nonidentity_functor_comparisons_are_not_strict) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean (sha256 eb10852868d3), lines 43-61. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60412,7 +60515,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60420,10 +60524,10 @@
       "id": "OWE-3371",
       "code": "INTAKE-3371",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "A pseudonatural transformation with comparison = true exists and is not strict \u2026",
-      "statement": "Recovered claim (medium value): A pseudonatural transformation with comparison = true exists and is not strict (nonidentity_transformation_comparisons_are_not_strict) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean (sha256 eb10852868d3), lines 63-74. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16454. Recovered claim (medium value): A pseudonatural transformation with comparison = true exists and is not strict (nonidentity_transformation_comparisons_are_not_strict) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean (sha256 eb10852868d3), lines 63-74. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60437,7 +60541,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60445,10 +60550,10 @@
       "id": "OWE-3372",
       "code": "INTAKE-3372",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "In a strict 2-category, whiskering exchange (f \u25c1 \u03b2) \u226b (\u03b1 \u25b7 g') = (\u03b1 \u25b7 g) \u226b (f' \u25c1 \u03b2) follows from the \u2026",
-      "statement": "Recovered claim (medium value): In a strict 2-category, whiskering exchange (f \u25c1 \u03b2) \u226b (\u03b1 \u25b7 g') = (\u03b1 \u25b7 g) \u226b (f' \u25c1 \u03b2) follows from the interchange law (Strict2Category.whisker_exchange). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/TwoCategory.lean (sha256 670e4493baa6), theorem Strict2Category.whisker_exchange. A check exists (higher_category_theory/TwoCategory.lean:Strict2Category.whisker_exchange) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16455. Recovered claim (medium value): In a strict 2-category, whiskering exchange (f \u25c1 \u03b2) \u226b (\u03b1 \u25b7 g') = (\u03b1 \u25b7 g) \u226b (f' \u25c1 \u03b2) follows from the interchange law (Strict2Category.whisker_exchange). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/TwoCategory.lean (sha256 670e4493baa6), theorem Strict2Category.whisker_exchange. A check exists (higher_category_theory/TwoCategory.lean:Strict2Category.whisker_exchange) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60462,7 +60567,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/TwoCategory.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/TwoCategory.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60470,10 +60576,10 @@
       "id": "OWE-3373",
       "code": "INTAKE-3373",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The cup-square formula commutes with the fold map [0,1,2,0,1,2] (naturality); adding a constant term \u2026",
-      "statement": "Recovered claim (medium value): The cup-square formula commutes with the fold map [0,1,2,0,1,2] (naturality); adding a constant term breaks naturality (near_natural). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean (sha256 62dec60ecec6), pos_natural, near_natural_*. A check exists (level_engine/ClassOperations.lean:pos_natural) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16456. Recovered claim (medium value): The cup-square formula commutes with the fold map [0,1,2,0,1,2] (naturality); adding a constant term breaks naturality (near_natural). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean (sha256 62dec60ecec6), pos_natural, near_natural_*. A check exists (level_engine/ClassOperations.lean:pos_natural) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60487,7 +60593,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60495,10 +60602,10 @@
       "id": "OWE-3374",
       "code": "INTAKE-3374",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On minimal RP^2 over F2, the per-face cup-square formula a -> a\u222aa sends cohomologous test cocycles (e.g",
-      "statement": "Recovered claim (medium value): On minimal RP^2 over F2, the per-face cup-square formula a -> a\u222aa sends cohomologous test cocycles (e.g. 4262) to cohomologous results (class kept). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean (sha256 62dec60ecec6), pos_test_cocycles, pos_class_kept. A check exists (level_engine/ClassOperations.lean:pos_class_kept) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16456. Recovered claim (medium value): On minimal RP^2 over F2, the per-face cup-square formula a -> a\u222aa sends cohomologous test cocycles (e.g. 4262) to cohomologous results (class kept). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean (sha256 62dec60ecec6), pos_test_cocycles, pos_class_kept. A check exists (level_engine/ClassOperations.lean:pos_class_kept) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60512,7 +60619,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClassOperations.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60520,10 +60628,10 @@
       "id": "OWE-3375",
       "code": "INTAKE-3375",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For S3-valued links on the tetrahedron boundary, the ordered product of the four face holonomies (with \u2026",
-      "statement": "Recovered claim (medium value): For S3-valued links on the tetrahedron boundary, the ordered product of the four face holonomies (with tails) is the identity (non-abelian 2-holonomy closure); own_neg fails. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClosedFaces.lean (sha256 d699e4834828), pos_closed, pos_faces_match. A check exists (level_engine/ClosedFaces.lean:pos_closed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16457. Recovered claim (medium value): For S3-valued links on the tetrahedron boundary, the ordered product of the four face holonomies (with tails) is the identity (non-abelian 2-holonomy closure); own_neg fails. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClosedFaces.lean (sha256 d699e4834828), pos_closed, pos_faces_match. A check exists (level_engine/ClosedFaces.lean:pos_closed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60537,7 +60645,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClosedFaces.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ClosedFaces.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60545,10 +60654,10 @@
       "id": "OWE-3376",
       "code": "INTAKE-3376",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stabilizers ZZI and IZZ commute (symplectic form 0) and the three single-qubit X errors give distinct \u2026",
-      "statement": "Recovered claim (medium value): Stabilizers ZZI and IZZ commute (symplectic form 0) and the three single-qubit X errors give distinct nonzero syndromes [1,0],[1,1],[0,1]; an anticommuting pair is rejected. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/CommutingChecks.lean (sha256 94e1b63c9e3f), pos_checks_commute, pos_readings_distinct, pos_readings_exact. A check exists (level_engine/CommutingChecks.lean:pos_readings_distinct) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16458. Recovered claim (medium value): Stabilizers ZZI and IZZ commute (symplectic form 0) and the three single-qubit X errors give distinct nonzero syndromes [1,0],[1,1],[0,1]; an anticommuting pair is rejected. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/CommutingChecks.lean (sha256 94e1b63c9e3f), pos_checks_commute, pos_readings_distinct, pos_readings_exact. A check exists (level_engine/CommutingChecks.lean:pos_readings_distinct) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60562,7 +60671,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/CommutingChecks.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/CommutingChecks.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60570,10 +60680,10 @@
       "id": "OWE-3377",
       "code": "INTAKE-3377",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The unit regular tetrahedron's Gram form (d0i+d0j-dij)/2 has all leading minors positive; negative \u2026",
-      "statement": "Recovered claim (medium value): The unit regular tetrahedron's Gram form (d0i+d0j-dij)/2 has all leading minors positive; negative distances fail at minor 2, coincident points at minor 3, d(1,2)=9 at minor 2. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean (sha256 58500cc1c4fd), pos_form_positive, own_neg_*, near_degenerate_*. A check exists (level_engine/DistanceForm.lean:pos_form_positive) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16459. Recovered claim (medium value): The unit regular tetrahedron's Gram form (d0i+d0j-dij)/2 has all leading minors positive; negative distances fail at minor 2, coincident points at minor 3, d(1,2)=9 at minor 2. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean (sha256 58500cc1c4fd), pos_form_positive, own_neg_*, near_degenerate_*. A check exists (level_engine/DistanceForm.lean:pos_form_positive) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60587,7 +60697,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/DistanceForm.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60595,10 +60706,10 @@
       "id": "OWE-3378",
       "code": "INTAKE-3378",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For the entangled table [[1/2,1/2],[1/2,-1/2]], joint weights are exact (Z: 1/4 each; X: 1/2,0,0,1/2) and \u2026",
-      "statement": "Recovered claim (medium value): For the entangled table [[1/2,1/2],[1/2,-1/2]], joint weights are exact (Z: 1/4 each; X: 1/2,0,0,1/2) and Alice's marginal [1/2,1/2] is the same for Bob's Z and X choices. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/FarBlind.lean (sha256 92ecff49713d), pos_far_choice_blind, pos_table_exact. A check exists (level_engine/FarBlind.lean:pos_far_choice_blind) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16460. Recovered claim (medium value): For the entangled table [[1/2,1/2],[1/2,-1/2]], joint weights are exact (Z: 1/4 each; X: 1/2,0,0,1/2) and Alice's marginal [1/2,1/2] is the same for Bob's Z and X choices. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/FarBlind.lean (sha256 92ecff49713d), pos_far_choice_blind, pos_table_exact. A check exists (level_engine/FarBlind.lean:pos_far_choice_blind) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60612,7 +60723,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/FarBlind.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/FarBlind.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60620,10 +60732,10 @@
       "id": "OWE-3379",
       "code": "INTAKE-3379",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Filtered filled triangle over F2: column reduction pairs (1,3),(2,4),(5,6) with gap 2; pages r=1,2 keep \u2026",
-      "statement": "Recovered claim (medium value): Filtered filled triangle over F2: column reduction pairs (1,3),(2,4),(5,6) with gap 2; pages r=1,2 keep all 7 cells, page r=3 keeps only vertex 0; differentials square to zero. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/FilteredPages.lean (sha256 b70a77008c38), pos_square_zero, pos_pages_recomputed. A check exists (level_engine/FilteredPages.lean:pos_pages_recomputed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16461. Recovered claim (medium value): Filtered filled triangle over F2: column reduction pairs (1,3),(2,4),(5,6) with gap 2; pages r=1,2 keep all 7 cells, page r=3 keeps only vertex 0; differentials square to zero. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/FilteredPages.lean (sha256 b70a77008c38), pos_square_zero, pos_pages_recomputed. A check exists (level_engine/FilteredPages.lean:pos_pages_recomputed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60637,7 +60749,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/FilteredPages.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/FilteredPages.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60645,10 +60758,10 @@
       "id": "OWE-3380",
       "code": "INTAKE-3380",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "With X:=U and Y:=U, the observed difference P(Y|X=1)-P(Y|X=0)=1 while the do-difference is 0; a cyclic \u2026",
-      "statement": "Recovered claim (medium value): With X:=U and Y:=U, the observed difference P(Y|X=1)-P(Y|X=0)=1 while the do-difference is 0; a cyclic model is rejected. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean (sha256 e92e39fd798f), pos_observed_exact, pos_forced_exact. A check exists (level_engine/ForcedDifferences.lean:pos_forced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16462. Recovered claim (medium value): With X:=U and Y:=U, the observed difference P(Y|X=1)-P(Y|X=0)=1 while the do-difference is 0; a cyclic model is rejected. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean (sha256 e92e39fd798f), pos_observed_exact, pos_forced_exact. A check exists (level_engine/ForcedDifferences.lean:pos_forced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60662,7 +60775,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/ForcedDifferences.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60670,10 +60784,10 @@
       "id": "OWE-3381",
       "code": "INTAKE-3381",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The normalized table [[1/2,1/2],[1/2,-1/2]] has Schmidt rank 2 (entangled); the product state \u2026",
-      "statement": "Recovered claim (medium value): The normalized table [[1/2,1/2],[1/2,-1/2]] has Schmidt rank 2 (entangled); the product state [[3/5,0],[4/5,0]] has rank 1. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/JointRank.lean (sha256 dd6ad3515976), pos_rank_exact, own_neg_rank_exact. A check exists (level_engine/JointRank.lean:pos_rank_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16463. Recovered claim (medium value): The normalized table [[1/2,1/2],[1/2,-1/2]] has Schmidt rank 2 (entangled); the product state [[3/5,0],[4/5,0]] has rank 1. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/JointRank.lean (sha256 dd6ad3515976), pos_rank_exact, own_neg_rank_exact. A check exists (level_engine/JointRank.lean:pos_rank_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60687,7 +60801,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/JointRank.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/JointRank.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60695,10 +60810,10 @@
       "id": "OWE-3382",
       "code": "INTAKE-3382",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On |0>, measuring Z then X gives weights [[1/2,1/2],[0,0]] while X then Z gives all 1/4: sequential \u2026",
-      "statement": "Recovered claim (medium value): On |0>, measuring Z then X gives weights [[1/2,1/2],[0,0]] while X then Z gives all 1/4: sequential measurement order matters; zero-weight conditionals are absent. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/OrderedSplits.lean (sha256 ad733a29633b), pos_sequential_exact, pos_reverse_exact. A check exists (level_engine/OrderedSplits.lean:pos_reverse_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16464. Recovered claim (medium value): On |0>, measuring Z then X gives weights [[1/2,1/2],[0,0]] while X then Z gives all 1/4: sequential measurement order matters; zero-weight conditionals are absent. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/OrderedSplits.lean (sha256 ad733a29633b), pos_sequential_exact, pos_reverse_exact. A check exists (level_engine/OrderedSplits.lean:pos_reverse_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60712,7 +60827,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/OrderedSplits.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/OrderedSplits.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60745,10 +60861,10 @@
       "id": "OWE-3384",
       "code": "INTAKE-3384",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The reduced density matrix of the state with table [[1/2,1/2],[1/2,-1/2]] is I/2: trace 1, nonnegative, exact.",
-      "statement": "Recovered claim (medium value): The reduced density matrix of the state with table [[1/2,1/2],[1/2,-1/2]] is I/2: trace 1, nonnegative, exact. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SideReduction.lean (sha256 75ad6846183c), pos_reduced_exact, pos_trace_one. A check exists (level_engine/SideReduction.lean:pos_reduced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16465. Recovered claim (medium value): The reduced density matrix of the state with table [[1/2,1/2],[1/2,-1/2]] is I/2: trace 1, nonnegative, exact. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SideReduction.lean (sha256 75ad6846183c), pos_reduced_exact, pos_trace_one. A check exists (level_engine/SideReduction.lean:pos_reduced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60762,7 +60878,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SideReduction.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SideReduction.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60770,10 +60887,10 @@
       "id": "OWE-3385",
       "code": "INTAKE-3385",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For the unit state (3/5, 4i/5), the computational projectors form a complete PVM with Born weights 9/25 \u2026",
-      "statement": "Recovered claim (medium value): For the unit state (3/5, 4i/5), the computational projectors form a complete PVM with Born weights 9/25 and 16/25. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SplitWeights.lean (sha256 189d51984c3d), pos_complete, pos_weights_exact. A check exists (level_engine/SplitWeights.lean:pos_weights_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16466. Recovered claim (medium value): For the unit state (3/5, 4i/5), the computational projectors form a complete PVM with Born weights 9/25 and 16/25. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SplitWeights.lean (sha256 189d51984c3d), pos_complete, pos_weights_exact. A check exists (level_engine/SplitWeights.lean:pos_weights_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60787,7 +60904,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SplitWeights.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SplitWeights.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60795,10 +60913,10 @@
       "id": "OWE-3386",
       "code": "INTAKE-3386",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Pauli X is self-adjoint, X^2=I, and X = (+1)P+ + (-1)P- with P\u00b1 = (I\u00b1X)/2 a complete PVM; [[0,-1],[1,0]] \u2026",
-      "statement": "Recovered claim (medium value): Pauli X is self-adjoint, X^2=I, and X = (+1)P+ + (-1)P- with P\u00b1 = (I\u00b1X)/2 a complete PVM; [[0,-1],[1,0]] has no real split. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SquareOne.lean (sha256 9dc4e6d5eb82), pos_square_one, pos_spectral, pos_complete. A check exists (level_engine/SquareOne.lean:pos_spectral) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16467. Recovered claim (medium value): Pauli X is self-adjoint, X^2=I, and X = (+1)P+ + (-1)P- with P\u00b1 = (I\u00b1X)/2 a complete PVM; [[0,-1],[1,0]] has no real split. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SquareOne.lean (sha256 9dc4e6d5eb82), pos_square_one, pos_spectral, pos_complete. A check exists (level_engine/SquareOne.lean:pos_spectral) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60812,7 +60930,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SquareOne.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/SquareOne.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60895,10 +61014,10 @@
       "id": "OWE-3390",
       "code": "INTAKE-3390",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The identity complement square is a pushout (identity_complement_pushout).",
-      "statement": "Recovered claim (medium value): The identity complement square is a pushout (identity_complement_pushout). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), identity_complement_pushout. A check exists (woland/ConcreteHintDPO.lean:identity_complement_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16468. Recovered claim (medium value): The identity complement square is a pushout (identity_complement_pushout). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), identity_complement_pushout. A check exists (woland/ConcreteHintDPO.lean:identity_complement_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60912,7 +61031,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -60920,10 +61040,10 @@
       "id": "OWE-3391",
       "code": "INTAKE-3391",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The hint rewrite is deterministic, locally confluent and confluent via a decreasing rank \u2026",
-      "statement": "Recovered claim (medium value): The hint rewrite is deterministic, locally confluent and confluent via a decreasing rank (hint_deterministic, hint_locally_confluent, hint_confluent). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), hint_confluent. A check exists (woland/ConcretePromptRewrite.lean:hint_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16469. Recovered claim (medium value): The hint rewrite is deterministic, locally confluent and confluent via a decreasing rank (hint_deterministic, hint_locally_confluent, hint_confluent). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), hint_confluent. A check exists (woland/ConcretePromptRewrite.lean:hint_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -60937,7 +61057,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean",
+          "dag/derivations/integration/next_50_easy/results.md"
         ]
       }
     },
@@ -141222,6 +141343,1423 @@
           "dag/derivations/integration/shortlist_44/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-16422",
+      "code": "QUEUE-PROOF-3266",
+      "title": "Detector structural guards strictly separate NGD from all failures",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The detector guard supplies a locally red, globally red witness. That class has positive count. The source global-failure partition gives NGD plus this count, strictly exceeding NGD.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GuardedReadouts.lean",
+        "lean_module": "Reasoning.GuardedReadouts",
+        "receipt_json": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+        "lean_theorems": [
+          "count_positive_of_witness",
+          "guarded_ngd_lt_failures"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16423",
+      "code": "QUEUE-PROOF-3267",
+      "title": "Local product invariance on joint carrier fibres",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On a joint carrier fibre both component readings agree, so their local product is invariant.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/PacketQuotients.lean",
+        "lean_module": "Reasoning.PacketQuotients",
+        "receipt_json": "dag/derivations/integration/next_50_easy/PacketQuotients.json",
+        "lean_theorems": [
+          "local_product_invariant"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16424",
+      "code": "QUEUE-PROOF-3268",
+      "title": "Quotient factorization of the local and global diagnostic pair",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "When the global evaluator is constant on joint carrier fibres, the pair consisting of the local product and global evaluator factors through the packet quotient.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/PacketQuotients.lean",
+        "lean_module": "Reasoning.PacketQuotients",
+        "receipt_json": "dag/derivations/integration/next_50_easy/PacketQuotients.json",
+        "lean_theorems": [
+          "diagnostic_pair_factors_when_Eg_invariant"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16425",
+      "code": "QUEUE-PROOF-3269",
+      "title": "Mixed global readings obstruct packet quotient factorization",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Two points on one packet fibre with different global evaluations rule out a quotient factor.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/PacketQuotients.lean",
+        "lean_module": "Reasoning.PacketQuotients",
+        "receipt_json": "dag/derivations/integration/next_50_easy/PacketQuotients.json",
+        "lean_theorems": [
+          "Eg_no_factor_through_packet_quotient_of_mixed"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16426",
+      "code": "QUEUE-PROOF-3324",
+      "title": "Six individually necessary response guards",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Switch off each of six guards in turn. Deduplication, requirement, acceptance, budget, license and refusal each have a probe that changes from true to false.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GuardedReadouts.lean",
+        "lean_module": "Reasoning.GuardedReadouts",
+        "receipt_json": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+        "lean_theorems": [
+          "dedup_load_bearing",
+          "require_guard_load_bearing",
+          "accept_guard_load_bearing",
+          "budget_gate_load_bearing",
+          "license_gate_load_bearing",
+          "refusal_certificate_load_bearing"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16427",
+      "code": "QUEUE-PROOF-3325",
+      "title": "An isomorphism from equal relabelled regimes",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Coincident relabellings of two regimes with ordered requirements give an explicit isomorphism. The construction takes equality of the relabelled regimes as input.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GuardedReadouts.lean",
+        "lean_module": "Reasoning.GuardedReadouts",
+        "receipt_json": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+        "lean_theorems": [
+          "iso_of_relabel_eq"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16428",
+      "code": "QUEUE-PROOF-3331",
+      "title": "Two unjoinable terminal words under overlapping rewrites",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Under the two rules ab \u2192 c and bc \u2192 a, abc reaches both cc and aa. Both words are distinct normal forms, so the peak has no join.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GuardedReadouts.lean",
+        "lean_module": "Reasoning.GuardedReadouts",
+        "receipt_json": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+        "lean_theorems": [
+          "step_r_orig_branch1",
+          "step_r_orig_branch2",
+          "cc_is_nf_orig",
+          "aa_is_nf_orig",
+          "r_orig_not_joinable"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16429",
+      "code": "QUEUE-PROOF-3332",
+      "title": "Paired adequacy controls exclude constant detectors",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A detector that passes a positive control and fails a negative control can be neither constant-pass nor constant-fail.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GuardedReadouts.lean",
+        "lean_module": "Reasoning.GuardedReadouts",
+        "receipt_json": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+        "lean_theorems": [
+          "detector_adequacy_rejects_constant_detectors"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16430",
+      "code": "QUEUE-PROOF-3333",
+      "title": "Eight fidelity clauses coexist with inadequate constant detection",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the Boolean example, constant-pass is total and fails adequacy even when all eight fidelity clauses hold.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GuardedReadouts.lean",
+        "lean_module": "Reasoning.GuardedReadouts",
+        "receipt_json": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+        "lean_theorems": [
+          "constant_pass_detector_is_total",
+          "constant_pass_detector_not_adequate",
+          "eight_clause_fidelity_does_not_certify_constant_detector",
+          "finite_bool_fidelity_adequacy_separation"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16431",
+      "code": "QUEUE-PROOF-3334",
+      "title": "Deletion obstructs descent of a scalar maximum",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Removing the maximal entry from [10,9] and [10,2] leaves different maxima. The old maximum alone cannot determine the new one.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GuardedReadouts.lean",
+        "lean_module": "Reasoning.GuardedReadouts",
+        "receipt_json": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+        "lean_theorems": [
+          "scalar_max_fails_quotient_descent"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16432",
+      "code": "QUEUE-PROOF-3335",
+      "title": "Observer budgets separate freshness decisions",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Freshness authorization is monotone in the observer order. A lag between two observers\u2019 budgets lets them disagree on the same packet.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GuardedReadouts.lean",
+        "lean_module": "Reasoning.GuardedReadouts",
+        "receipt_json": "dag/derivations/integration/next_50_easy/GuardedReadouts.json",
+        "lean_theorems": [
+          "observer_relative_monotonicity",
+          "observer_relativity_asymmetry"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16433",
+      "code": "QUEUE-PROOF-3339",
+      "title": "Pure weighted exponents have vanishing log-prime form",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "With one weight D and all others zero, the weighted exponent sum is Db. For positive D the pure system\u2019s log-prime form vanishes.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ProjectorSectors.lean",
+        "lean_module": "Reasoning.ProjectorSectors",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ProjectorSectors.json",
+        "lean_theorems": [
+          "sum_weighted_exps_of_pure",
+          "gamma_num_of_pure",
+          "gamma_vanishing_of_pure",
+          "purity_dichotomy_vanishing"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16434",
+      "code": "QUEUE-PROOF-3340",
+      "title": "Scaled swap projectors on two points",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the two-point carrier the two scaled swap projectors have zero idempotence, orthogonality and completeness defects. The minus projector has rank one.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ProjectorSectors.lean",
+        "lean_module": "Reasoning.ProjectorSectors",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ProjectorSectors.json",
+        "lean_theorems": [
+          "stage2_d2_collision_tagging_and_swap_projectors_eq"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16435",
+      "code": "QUEUE-PROOF-3341",
+      "title": "Three-point commutator and its annihilating polynomials",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The three-point transposition commutator has trace zero, satisfies K\u00b3 + 3K = 0, and satisfies the two specified annihilation identities on W\u2080.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ProjectorSectors.lean",
+        "lean_module": "Reasoning.ProjectorSectors",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ProjectorSectors.json",
+        "lean_theorems": [
+          "stage4_d3_swap_commutator_and_cyclotomic_w0_eq"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16436",
+      "code": "QUEUE-PROOF-3342",
+      "title": "Spanning trees, holonomy and four projectors on the triangular prism",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The triangular prism has 75 spanning trees and cycle readings \u22122 and 1. Its four scaled projectors have ranks 1, 1, 2, 2 and obey the stated commutator identities.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ProjectorSectors.lean",
+        "lean_module": "Reasoning.ProjectorSectors",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ProjectorSectors.json",
+        "lean_theorems": [
+          "stage5_graph_and_holonomy_eq",
+          "stage5_projector_and_commutator_eq",
+          "prism_tree_count",
+          "prism_without_rungs"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16437",
+      "code": "QUEUE-PROOF-3343",
+      "title": "Five sectors and a singlet minor on the nine-point product",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the nine-point product, the five sector ranks are 1, 2, 2, 3, 1. The swap traces and the singlet minor distinguish the specified symmetric, alternating and separable cases.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ProjectorSectors.lean",
+        "lean_module": "Reasoning.ProjectorSectors",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ProjectorSectors.json",
+        "lean_theorems": [
+          "stage6_d3_x_d3_five_sector_ranks_and_rational_involution"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16438",
+      "code": "QUEUE-PROOF-3344",
+      "title": "Binomial and permutation ranks on the 27-point carrier",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the 27-point carrier the ranks are 1, 6, 12, 8. Within the third tensor power of W\u2080 the permutation sectors have ranks 4, 4, 0. The Levi-Civita line has the stated location and parities.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ProjectorSectors.lean",
+        "lean_module": "Reasoning.ProjectorSectors",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ProjectorSectors.json",
+        "lean_theorems": [
+          "stage7_binomial_ranks_eq",
+          "stage7_schur_weyl_ranks_eq",
+          "stage7_levi_civita_pin_eq"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16439",
+      "code": "QUEUE-PROOF-3345",
+      "title": "Rotation eigenspace and Levi-Civita projection in the third tensor power",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Within the third tensor power of W\u2080, the rotation-invariant subspace splits 1 + 1 under transposition. The squared tensor commutator acts as \u221227 on the full tensor power. The Levi-Civita vector has \u2113\u00b9 mass six and projects to zero there.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ProjectorSectors.lean",
+        "lean_module": "Reasoning.ProjectorSectors",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ProjectorSectors.json",
+        "lean_theorems": [
+          "stage7_w000_r3_split_pin_eq",
+          "stage7_pigeonhole_pin_eq"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16440",
+      "code": "QUEUE-PROOF-3349",
+      "title": "Coordinatewise gauge additivity gives weighted \u2113\u00b9",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On three natural-number coordinates, additivity and single-axis homogeneity give a weighted \u2113\u00b9 sum. Equal unit-edge weights reduce it to a constant times the coordinate sum.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "gs003_coordinate_l1_weighted_sum_and_orbit_collapse"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16441",
+      "code": "QUEUE-PROOF-3350",
+      "title": "Unit transport, radial proportionality and a missing unit direction",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Compatible contractions transporting all units force the gauge to be constant on units. Homogeneity yields proportionality for vectors represented by a scaled unit. In the natural-number two-axis model N(x,y)=x+2y and j(x,y)=x+y are both homogeneous. Identity transports the only unit (1,0), yet j(0,1)=1 while j(1,0)N(0,1)=2. Invariance on a single edge orbit gives uniform weights.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "gs001_maximal_symmetry_direction_independence_and_gauge_proportionality",
+          "unit_transport_without_radial_decomposition"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16442",
+      "code": "QUEUE-PROOF-3352",
+      "title": "Mass conservation and gauge-invariant cycle holonomy",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The integer two-vertex Schr\u00f6dinger formula has zero mass derivative. On a triangle the change in holonomy under vertex offsets telescopes, so a nonzero cycle sum persists.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16443",
+      "code": "QUEUE-PROOF-3355",
+      "title": "A skew-Hermitian generator and a dissipative stochastic example",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The two-site skew-Hermitian generator has zero squared-norm derivative. The supplied stochastic Laplacian example gives \u22128.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16444",
+      "code": "QUEUE-PROOF-3359",
+      "title": "Purity, power and phase separations on finite readings",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Three finite calculations distinguish diagonal and rank-one purity, the powers 2 and 4, and coherent signs distinguishable by an off-diagonal observable.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "qm020_thm4_hilbert_lift_redundancy",
+          "qm020_thm6_p1_scope_fence",
+          "qm020_thm7_representation_capacity"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16445",
+      "code": "QUEUE-PROOF-3360",
+      "title": "Diagonal composition and the Hadamard cross term",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Diagonal integer matrices compose coordinatewise. The (0,0) entry of the unnormalized Hadamard square is 2, while multiplying its diagonal entries alone gives 1.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "qm003_c17_diagonal_composable_factorization",
+          "qm003_c17_off_diagonal_obstruction_to_diagonal_factorization"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16446",
+      "code": "QUEUE-PROOF-3361",
+      "title": "The unique balanced even exponent",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For natural k, the balanced normalization 1^(2k) + 1^(2k) = 2^k holds exactly at k = 1.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "power_rule_p2_unique_even_exponent"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16447",
+      "code": "QUEUE-PROOF-3362",
+      "title": "The equality condition for trace-zero pinching",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Pinching the trace-zero two-by-two example leaves a\u00b2 \u2264 a\u00b2 + b\u00b2, with equality exactly when b = 0.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "trace_zero_pinching_contraction",
+          "int_mul_self_nonneg"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16448",
+      "code": "QUEUE-PROOF-3364",
+      "title": "Opposite-phase interference separates signed and stochastic composition",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "In the two-path example the off-diagonal entry of the signed square is zero. Replacing the signs by positive unit weights gives two.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+        "lean_module": "Reasoning.FiniteGaugeIdentities",
+        "receipt_json": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json",
+        "lean_theorems": [
+          "qm032_finite_feynman_interference_vs_stochastic"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16449",
+      "code": "QUEUE-PROOF-3366",
+      "title": "Chain homotopy equivalence on closed degree-zero morphisms",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Chain homotopy is reflexive, symmetric and transitive on closed degree-zero morphisms. The source supplies one theorem for each law.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CategoryWitnesses.lean",
+        "lean_module": "Reasoning.CategoryWitnesses",
+        "receipt_json": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json",
+        "lean_theorems": [
+          "isHomotopic_refl",
+          "isHomotopic_symm",
+          "isHomotopic_trans"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16450",
+      "code": "QUEUE-PROOF-3367",
+      "title": "The mapping-cone block differential squares to zero",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Multiplying the mapping-cone block differential by the next differential gives zero under the two square-zero equations and the chain-map equation.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CategoryWitnesses.lean",
+        "lean_module": "Reasoning.CategoryWitnesses",
+        "receipt_json": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json",
+        "lean_theorems": [
+          "mapping_cone_differential_sq",
+          "canonical_cone_object"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16451",
+      "code": "QUEUE-PROOF-3368",
+      "title": "Monoidal delooping and interchange",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A monoidal category gives an explicit one-object bicategory. Tensor composition provides the required interchange.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CategoryWitnesses.lean",
+        "lean_module": "Reasoning.CategoryWitnesses",
+        "receipt_json": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json",
+        "lean_theorems": [
+          "delooping_tensor",
+          "delooping_interchange"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16452",
+      "code": "QUEUE-PROOF-3369",
+      "title": "Nonidentity unitors obstruct strict delooping",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The explicit Boolean monoidal example deloops to a bicategory with nonidentity unitors, witnessing failure of strictness.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CategoryWitnesses.lean",
+        "lean_module": "Reasoning.CategoryWitnesses",
+        "receipt_json": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json",
+        "lean_theorems": [
+          "nonidentity_unitors_are_not_strict"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16453",
+      "code": "QUEUE-PROOF-3370",
+      "title": "Nonstrict pseudofunctor with identity cell maps",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The identity-on-cells pseudofunctor with the specified comparison cells fails strictness.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CategoryWitnesses.lean",
+        "lean_module": "Reasoning.CategoryWitnesses",
+        "receipt_json": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json",
+        "lean_theorems": [
+          "nonidentity_functor_comparisons_are_not_strict"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16454",
+      "code": "QUEUE-PROOF-3371",
+      "title": "Nonstrict pseudonatural comparison",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The specified pseudonatural transformation has a nonidentity comparison cell and fails strictness.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CategoryWitnesses.lean",
+        "lean_module": "Reasoning.CategoryWitnesses",
+        "receipt_json": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json",
+        "lean_theorems": [
+          "nonidentity_transformation_comparisons_are_not_strict"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16455",
+      "code": "QUEUE-PROOF-3372",
+      "title": "Whiskering exchange in a strict 2-category",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "In a strict 2-category, the two orders of whiskering agree by interchange.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CategoryWitnesses.lean",
+        "lean_module": "Reasoning.CategoryWitnesses",
+        "receipt_json": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json",
+        "lean_theorems": [
+          "whisker_exchange"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16456",
+      "code": "QUEUE-PROOF-3373",
+      "title": "Cup-square class preservation and fold naturality on the projective-plane test",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The finite cup-square calculation respects the six-vertex fold on the listed tests. Its constant-term modification fails the naturality test. On the supplied triangulation of the real projective plane, the listed cohomologous test cocycles give cohomologous cup squares.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "class_operations_pos_natural",
+          "class_operations_near_natural_natural",
+          "class_operations_pos_test_cocycles",
+          "class_operations_pos_class_kept"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16457",
+      "code": "QUEUE-PROOF-3375",
+      "title": "Ordered face holonomies on a tetrahedron",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "In the tetrahedral S\u2083 fixture the ordered face holonomies with their tails multiply to the identity. The altered control fails closure.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "closed_faces_pos_walks_ok",
+          "closed_faces_pos_faces_match",
+          "closed_faces_pos_closed",
+          "closed_faces_own_neg_closed"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16458",
+      "code": "QUEUE-PROOF-3376",
+      "title": "Commuting parity checks distinguish three single-qubit errors",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The stabilizers ZZI and IZZ commute. The three single-qubit X errors give distinct nonzero syndromes. The anticommuting control fails.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "commuting_checks_pos_checks_commute",
+          "commuting_checks_pos_readings_exact",
+          "commuting_checks_pos_readings_distinct",
+          "commuting_checks_near_anti_checks_commute"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16459",
+      "code": "QUEUE-PROOF-3377",
+      "title": "Leading Gram minors distinguish the tetrahedral distance fixtures",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The regular tetrahedron has positive leading Gram minors. The three altered distance tables first fail at minors 2, 3 and 2.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "distance_form_pos_form_positive",
+          "distance_form_pos_first_nonpositive",
+          "distance_form_own_neg_first_nonpositive",
+          "distance_form_near_degenerate_first_nonpositive",
+          "distance_form_mut_first_nonpositive"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16460",
+      "code": "QUEUE-PROOF-3378",
+      "title": "Entangled joint weights with a common marginal",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The entangled table gives the specified Z and X joint weights, with Alice\u2019s marginal (\u00bd, \u00bd) in both settings.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "far_blind_pos_splits_valid",
+          "far_blind_pos_table_exact",
+          "far_blind_pos_far_choice_blind"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16461",
+      "code": "QUEUE-PROOF-3379",
+      "title": "Persistence pairs and pages for the filled triangle",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Reduction on the filled triangle pairs (1,3), (2,4), (5,6). Seven cells survive on pages 1 and 2, one on page 3, and the differentials square to zero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "filtered_pages_pos_steps_recomputed",
+          "filtered_pages_pos_pages_recomputed",
+          "filtered_pages_pos_square_zero"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16462",
+      "code": "QUEUE-PROOF-3380",
+      "title": "Observation and intervention differ in a common-cause model",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For X = U and Y = U, the observational difference is one and the intervention difference is zero. The cyclic control is rejected.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "forced_differences_pos_acyclic",
+          "forced_differences_pos_observed_exact",
+          "forced_differences_pos_forced_exact",
+          "forced_differences_near_cycle_acyclic"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16463",
+      "code": "QUEUE-PROOF-3381",
+      "title": "Exact Schmidt ranks of entangled and product tables",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The normalized entangled table has rank two and the product table has rank one. An additional Lean evaluation checked the latter rank directly.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "joint_rank_pos_unit_size",
+          "joint_rank_pos_rank_exact",
+          "joint_rank_own_neg_unit_size",
+          "joint_rank_own_neg_rank_exact",
+          "product_table_rank_one"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16464",
+      "code": "QUEUE-PROOF-3382",
+      "title": "Ordered measurements give different sequential tables",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the zero basis state, Z then X and X then Z give different joint tables. The finite calculation also checks the conditionals at zero weight.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "ordered_splits_pos_unit_size",
+          "ordered_splits_pos_splits_valid",
+          "ordered_splits_pos_sequential_exact",
+          "ordered_splits_pos_reverse_exact",
+          "ordered_splits_pos_conditionals_exact"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16465",
+      "code": "QUEUE-PROOF-3384",
+      "title": "The one-side reduction of the entangled table",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The reduced table equals I/2. Its trace is one and the stated nonnegativity check passes.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "side_reduction_pos_reduced_exact",
+          "side_reduction_pos_trace_one",
+          "side_reduction_pos_nonnegative"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16466",
+      "code": "QUEUE-PROOF-3385",
+      "title": "Exact computational measurement weights for a complex unit state",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The computational projectors form a complete measurement on (3/5, 4i/5). The exact outcome weights are 9/25 and 16/25.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "split_weights_pos_unit_size",
+          "split_weights_pos_split_members",
+          "split_weights_pos_complete",
+          "split_weights_pos_weights_exact"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16467",
+      "code": "QUEUE-PROOF-3386",
+      "title": "Real spectral split of Pauli X and its negative control",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Pauli X is self-adjoint, squares to the identity and has the stated complete spectral split. The real rotation control has no real split.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ExactMeasurementTables.lean",
+        "lean_module": "Reasoning.ExactMeasurementTables",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json",
+        "lean_theorems": [
+          "square_one_pos_self_mirrored",
+          "square_one_pos_square_one",
+          "square_one_pos_split_members",
+          "square_one_pos_complete",
+          "square_one_pos_spectral",
+          "square_one_own_neg_real_split"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16468",
+      "code": "QUEUE-PROOF-3390",
+      "title": "The identity complement square is a pushout",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For every compatible cocone on the identity complement square in the concrete hint rewrite, there is a unique mediating map.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ConcreteHintSteps.lean",
+        "lean_module": "Reasoning.ConcreteHintSteps",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ConcreteHintSteps.json",
+        "lean_theorems": [
+          "identity_complement_pushout"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16469",
+      "code": "QUEUE-PROOF-3391",
+      "title": "Rank and confluence of the concrete hint rewrite",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The concrete hint rewrite decreases rank, is deterministic, and is locally confluent and confluent.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/ConcreteHintSteps.lean",
+        "lean_module": "Reasoning.ConcreteHintSteps",
+        "receipt_json": "dag/derivations/integration/next_50_easy/ConcreteHintSteps.json",
+        "lean_theorems": [
+          "hint_rank_decreases",
+          "hint_deterministic",
+          "hint_locally_confluent",
+          "hint_confluent"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -193478,6 +195016,606 @@
       "to": "OWE-3583",
       "kind": "extends_to",
       "note": "Discharges the target on its stated terms."
+    },
+    {
+      "from": "DER-16389",
+      "to": "OWE-3265",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16422",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-9122",
+      "to": "DER-16422",
+      "kind": "derives",
+      "note": "Uses the exact global-failure partition on source evaluation triples."
+    },
+    {
+      "from": "DER-16422",
+      "to": "OWE-3266",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16423",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16423",
+      "to": "OWE-3267",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16424",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16424",
+      "to": "OWE-3268",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16425",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16425",
+      "to": "OWE-3269",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-16403",
+      "to": "OWE-3322",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16426",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16426",
+      "to": "OWE-3324",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16427",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16427",
+      "to": "OWE-3325",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16428",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16428",
+      "to": "OWE-3331",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16429",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16429",
+      "to": "OWE-3332",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16430",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16430",
+      "to": "OWE-3333",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16431",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16431",
+      "to": "OWE-3334",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16432",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16432",
+      "to": "OWE-3335",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16433",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16433",
+      "to": "OWE-3339",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16434",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16434",
+      "to": "OWE-3340",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16435",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16435",
+      "to": "OWE-3341",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16436",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16436",
+      "to": "OWE-3342",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16437",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16437",
+      "to": "OWE-3343",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16438",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16438",
+      "to": "OWE-3344",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16439",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16439",
+      "to": "OWE-3345",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16440",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16440",
+      "to": "OWE-3349",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16441",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16441",
+      "to": "OWE-3350",
+      "kind": "motivates_bridge",
+      "note": "Identifies the required unit decomposition and a counterexample without it."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16442",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16442",
+      "to": "OWE-3352",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16443",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16443",
+      "to": "OWE-3355",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16444",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16444",
+      "to": "OWE-3359",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16445",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16445",
+      "to": "OWE-3360",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16446",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16446",
+      "to": "OWE-3361",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16447",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16447",
+      "to": "OWE-3362",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16448",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16448",
+      "to": "OWE-3364",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16449",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16449",
+      "to": "OWE-3366",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16450",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16450",
+      "to": "OWE-3367",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16451",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16451",
+      "to": "OWE-3368",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16452",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16452",
+      "to": "OWE-3369",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16453",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16453",
+      "to": "OWE-3370",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16454",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16454",
+      "to": "OWE-3371",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16455",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16455",
+      "to": "OWE-3372",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16456",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16456",
+      "to": "OWE-3373",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-16456",
+      "to": "OWE-3374",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16457",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16457",
+      "to": "OWE-3375",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16458",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16458",
+      "to": "OWE-3376",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16459",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16459",
+      "to": "OWE-3377",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16460",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16460",
+      "to": "OWE-3378",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16461",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16461",
+      "to": "OWE-3379",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16462",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16462",
+      "to": "OWE-3380",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16463",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16463",
+      "to": "OWE-3381",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16464",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16464",
+      "to": "OWE-3382",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16465",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16465",
+      "to": "OWE-3384",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16466",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16466",
+      "to": "OWE-3385",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16467",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16467",
+      "to": "OWE-3386",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16468",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16468",
+      "to": "OWE-3390",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16469",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16469",
+      "to": "OWE-3391",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
     }
   ],
   "terms_catalog": {
@@ -193600,7 +195738,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1130,
+      "count": 1178,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -193613,9 +195751,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1130 derived results (checked by 20317 constructive Lean 4.33.0 theorems across 767 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2440 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3831-node derivation DAG is explicitly typed as DERIVED (1130), OWED (2691), or IMAGINED (10), all 20317 theorems across 767 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1178 derived results (checked by 20438 constructive Lean 4.33.0 theorems across 774 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2390 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3879-node derivation DAG is explicitly typed as DERIVED (1178), OWED (2691), or IMAGINED (10), all 20438 theorems across 774 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

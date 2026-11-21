@@ -647,6 +647,20 @@
      "replacement": "(List.range 1).all"
     }
    ]
+  },
+  {
+   "test": "test_restricted_power_rule_is_rejected",
+   "module": "Reasoning.FiniteGaugeIdentities",
+   "accepts_own_regeneration": false,
+   "variants": [
+    {
+     "label": "assume_the_balanced_exponent_in_advance",
+     "theorems_checked": "reviewed",
+     "edit": "replace_first",
+     "target": "theorem power_rule_p2_unique_even_exponent (k : Nat) :",
+     "replacement": "theorem power_rule_p2_unique_even_exponent (k : Nat) (_fixed : k = 1) :"
+    }
+   ]
   }
  ]
 }

@@ -1,8 +1,10 @@
 # The next 50 ready proof candidates
 
+The [registration results](results.md) account for all 50 candidates and the replacement OWE-3266.
+
 At revision `4464e94cd`, the DAG contains 3,831 nodes and 2,440 open proof obligations. Of those open obligations, 2,082 have at least one incoming proof input and every such input is derived. One more qualifies in the second wave, and 357 are outside both waves. This uses the supplied queue’s three input relations, `derives`, `extends_to` and `motivates_bridge`. Clearing 2,440 open obligations in seven days would take 349 closures per day on average, rounded up. [DAG snapshot](https://github.com/dbccpage/omega_codex/blob/4464e94cd2b306ade255ec00e5bf3ea5fd246548/dag/derivation_dag.json)
 
-The scan resumes after OWE-3237 in the supplied ready list. Positions 205–350 contain 146 IDs. Thirty were already discharged, 50 have source proofs selected below, and 66 remain for another pass. The 50 are still open in the DAG. Each has an existing Lean declaration or construction that can be compared directly with its target. Each linked source matches the SHA-256 prefix recorded in the DAG. The table follows queue order. [Previous batch](../ready_intake_100/README.md) · [Previous shortlist results](../shortlist_44/README.md)
+The scan resumes after OWE-3237 in the supplied ready list. Positions 205–350 contain 146 IDs. Thirty were already discharged, 50 have source proofs selected below, and 66 remain for another pass. All 50 were open at the shortlist revision. Each has an existing Lean declaration or construction that can be compared directly with its target. Each linked source matches the SHA-256 prefix recorded in the DAG. The table follows queue order. [Previous batch](../ready_intake_100/README.md) · [Previous shortlist results](../shortlist_44/README.md)
 
 OWE-3265 and OWE-3322 are good first registrations. The former has the proposal-weighted kernel theorem used for DER-16389. The latter has the context-fingerprint obstruction used for DER-16403. Compare each target’s terms to its existing owner before adding a discharge edge. The six adjacent projector targets OWE-3340 through OWE-3345 can share one module replay. [Weighted kernel receipt](../shortlist_44/WeightedKernels.json) · [Quotient receipt](../shortlist_44/QuotientFactors.json)
 
@@ -79,4 +81,4 @@ The following 66 open IDs were passed over in this interval. Ranges are inclusiv
 | The archived shadow modules need a matching `PrimitiveDifference` import before their cited proofs can be replayed together. | 3336–3338 |
 | The nearby declarations include bundled identities or finite checks. The full wording still needs a separate scope comparison or an additional argument. | 3346–3348, 3351, 3353, 3356–3358, 3363, 3365, 3383 |
 
-P versus NP (OWE-51) remains in the backlog. Closure of any shortlisted row still requires checking the source statement against the DAG terms and registering the proof or linking an existing result.
+P versus NP (OWE-51) was outside this shortlist.

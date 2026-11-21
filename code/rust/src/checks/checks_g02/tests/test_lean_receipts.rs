@@ -360,7 +360,7 @@ fn stated_count(variant: &Value, reviewed_count: i64) -> i64 {
 #[test]
 fn test_mutation_table_matches_current_sources() {
     let cases = mutation_cases();
-    assert_eq!(cases.len(), 26);
+    assert_eq!(cases.len(), 27);
     let mut variants_seen = 0;
     let mut labels = BTreeSet::new();
     for case in &cases {
@@ -388,7 +388,7 @@ fn test_mutation_table_matches_current_sources() {
             variants_seen += 1;
         }
     }
-    assert_eq!(variants_seen, 53);
+    assert_eq!(variants_seen, 54);
 }
 
 // ---------------------------------------------------------------------------------------
@@ -545,4 +545,9 @@ fn test_wave2_and_projection_obstruction_ast_mutations_are_rejected() {
 #[test]
 fn test_shortened_quadrature_grid_is_rejected() {
     run_mutation_cases("test_shortened_quadrature_grid_is_rejected");
+}
+
+#[test]
+fn test_restricted_power_rule_is_rejected() {
+    run_mutation_cases("test_restricted_power_rule_is_rejected");
 }

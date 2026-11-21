@@ -1,0 +1,57 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/FiniteGaugeIdentities.lean",
+  "source_sha256": "08432211c4a0f515944c30c105538f3cecbf4b0a0664d8a5514261cf428bb621",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 14,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "int_mul_self_nonneg": [],
+    "gs003_coordinate_l1_weighted_sum_and_orbit_collapse": [],
+    "gs001_maximal_symmetry_direction_independence_and_gauge_proportionality": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unit_transport_without_radial_decomposition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ds_qm033_hermitian_graph_schrodinger_mass_conservation_and_lggr_holonomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ds_qm033_skew_hermitian_l2_norm_conservation_and_stochastic_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qm020_thm4_hilbert_lift_redundancy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qm020_thm6_p1_scope_fence": [],
+    "qm020_thm7_representation_capacity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qm003_c17_diagonal_composable_factorization": [
+      "propext"
+    ],
+    "qm003_c17_off_diagonal_obstruction_to_diagonal_factorization": [],
+    "power_rule_p2_unique_even_exponent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "trace_zero_pinching_contraction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "qm032_finite_feynman_interference_vs_stochastic": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

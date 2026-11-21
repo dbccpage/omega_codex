@@ -1076,7 +1076,14 @@ roots = [
   "Reasoning.WeightedKernels",
   "Reasoning.FiniteCheckers",
   "Reasoning.QuotientFactors",
-  "Reasoning.PresentationObligations"
+  "Reasoning.PresentationObligations",
+  "Reasoning.PacketQuotients",
+  "Reasoning.GuardedReadouts",
+  "Reasoning.ProjectorSectors",
+  "Reasoning.FiniteGaugeIdentities",
+  "Reasoning.CategoryWitnesses",
+  "Reasoning.ExactMeasurementTables",
+  "Reasoning.ConcreteHintSteps"
 ]
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
@@ -1141,6 +1148,7 @@ roots = [
   "Derivation.ClosureSymmetry",
   "Derivation.Completion",
   "Derivation.Compression",
+  "Derivation.Constitution",
   "Derivation.ContactBridge",
   "Derivation.ContactKernel",
   "Derivation.ControllerCategory",
@@ -1150,10 +1158,14 @@ roots = [
   "Derivation.Erasure",
   "Derivation.Ext",
   "Derivation.FidelityClosure",
+  "Derivation.FormRenaming",
   "Derivation.Generator",
   "Derivation.GraphGenesis",
   "Derivation.HigherStructure",
   "Derivation.Inertia",
+  "Derivation.Initiality",
+  "Derivation.IsoCanon",
+  "Derivation.IsoCollapse",
   "Derivation.Minimality",
   "Derivation.NoOutside",
   "Derivation.ObsDescent",
@@ -1217,3 +1229,56 @@ roots = [
 name = "LggrQuotientSource"
 srcDir = "lean4"
 roots = ["LGGR.PrimitiveDifference"]
+
+[[lean_lib]]
+name = "RecoveredFiniteProjectors"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"
+roots = [
+  "C750Definitions",
+  "C750Purity",
+  "C750Reduction",
+  "CoupledRelationalProjectors"
+]
+
+[[lean_lib]]
+name = "RecoveredHigherCategories"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
+roots = [
+  "Bicategory",
+  "DGCategory",
+  "DerivedCategory",
+  "HigherFunctor",
+  "HigherNaturalTransformation",
+  "Monoidal",
+  "Regression",
+  "Triangulated",
+  "TwoCategory"
+]
+
+[[lean_lib]]
+name = "RecoveredReadoutSources"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+roots = [
+  "ConfluenceFlip",
+  "FidelityAdequacy",
+  "NormalFormsCore",
+  "SLevel"
+]
+
+[[lean_lib]]
+name = "RecoveredMeasurementTables"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+roots = [
+  "ClassOperations",
+  "ClosedFaces",
+  "CommutingChecks",
+  "DistanceForm",
+  "FarBlind",
+  "FilteredPages",
+  "ForcedDifferences",
+  "JointRank",
+  "OrderedSplits",
+  "SideReduction",
+  "SplitWeights",
+  "SquareOne"
+]
