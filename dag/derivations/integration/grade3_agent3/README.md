@@ -1,10 +1,106 @@
 # Agent 3 · Twenty derivation reviews
 
-The Agent 3 grading worksheet at `c17f0f2fc` leaves its grade column blank. These are provisional Grade 3 candidates under the repository’s roughly twelve-hour rubric for proving, replaying and registering a row. The selection uses the Agent 3 assignment, excludes its published 333-row Grade 1 worksheet and the reviewed Grade 2 packets, and groups rows with related mathematical checks. A short calculation below can settle a subclaim while formal integration still accounts for most of the effort. [Assignment](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/effort_review_4x550/agent-3.tsv) · [Grading rubric](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/effort_review_4x550/README.md)
+These 20 Agent 3 worksheet rows are provisional Grade 3 candidates. The assignment at `c17f0f2fc` leaves its grade cells blank. I selected rows by the repository’s roughly twelve-hour rubric for proof, replay and registration, excluding the published Grade 1 worksheets and the reviewed Grade 2 packets. PR #488 identified twelve Grade 1 rows that overlapped the initial selection. Their results are available there. This revised review counts twenty distinct candidates outside that overlap. [Assignment](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/effort_review_4x550/agent-3.tsv) · [Grading rubric](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/effort_review_4x550/README.md) · [Grade 1 results](https://github.com/dbccpage/omega_codex/blob/ccf391cab1c1a78ffbb012c8602d50f2fa02d41b/dag/derivations/integration/agent3_grade_one_final/RESULTS.md)
 
-Each heading links to the statement in the assignment snapshot and the source or proof owner that supports the review. The input IDs are those in the worksheet. For rows without a recorded input, source links identify evidence for the proposed derivation. This packet requests no changes to DAG statuses.
+Each entry links to the worksheet’s original DAG statement and its source. The input IDs come from the worksheet. Source links for entries without a recorded input identify evidence for a possible dependency. All outcomes below are review results or proposed proofs. None has been newly registered as a DAG discharge in this change.
 
-I ran independent integer or finite-model checks for the active-set vertex census, Cabello supports, constructor signatures, mixed-radix sections, demand cancellations, bipartite graphs and local-complementation orbits. Source inspection and algebra cover the other steps. The Rust test for OWE-4451 can be run from the repository root with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_grade3_no_signalling_vertices`. The cloud checkout failed during setup. A native run of the new test is outstanding.
+I independently enumerated the no-signalling vertices, Cabello supports, finite observer signatures and primitive binary orbits. I also recounted the S3 theorem dependencies and mutation records and recomputed the tagged 35/142 totals. The Rust regression for OWE-4451 can be run from the repository root with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_grade3_no_signalling_vertices`. The cloud checkout failed during setup. A native run of the new test is outstanding.
+
+## OWE-4251 · S3 Rust and Lean comparison corpus
+
+Worksheet input `DER-342`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L82954) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/omega_products_2026-11-13/s3/README.md) · [Run receipt](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/omega_products_2026-11-13/s3/results.json) · [Corpus specification](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/omega_products_2026-11-13/s3/coverage.json)
+
+The 2,048 C5 cases factor as 16 offer subsets × 64 price triples × two hidden values. The pinned gate records 4,848 requests in total, zero false accepts and zero valid inputs rejected. Its clean-build record also gives 4,848 responses and the same LF-normalized response hash, `ed3f17e7b30528d34b0ff88639a86a3122fab0e5d5a5f95459656ae62b83fa93`. The C5 cases are a subset of the total.
+
+**Completion path.** Reuse the original Rust comparison driver and Lean JSON executable. Reconstruct the request stream in its declared order, require a one-to-one response for every request, check verdicts and decoded receipts, then check the response hash. A driver that skips the opt-in Lean test must fail this gate. The archived execution is evidence for commit `6f61f9c84117dae29270bc352ad2e9f94b573e70`. Verify the recorded source hashes against the candidate native owner before reusing that run.
+
+## OWE-4252 · Theorem dependencies and ten semantic mutations
+
+Worksheet input `DER-342`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L82979) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/omega_products_2026-11-13/s3/RESULTS.md) · [Theorem-by-theorem receipt](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/omega_products_2026-11-13/s3/lean_receipt.json) · [Mutation results](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/omega_products_2026-11-13/s3/results.json)
+
+I grouped the 49 named declarations in the source receipt by their actual axiom sets. Twelve have no axioms, 18 use only `propext`, and 19 use both `propext` and `Quot.sound`. The mutation log contains ten distinct mutated-source hashes. All ten name a theorem in that inventory and report rejection at the target theorem. The JSON transport is listed separately and uses `Classical.choice`.
+
+**Completion path.** Pin the source and toolchain, enumerate the authored declarations independently, and compare names as well as buckets. Kernel-check the baseline first. Run each mutated definition against its named theorem, require the expected failure there, then restore the source and require success. A syntax failure elsewhere cannot demonstrate sensitivity to that semantic change.
+
+## OWE-4268 · Absolute convergence of the survivor product
+
+Worksheet input `DER-51`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L83379) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/2026-11-06-original-mss-tower/omega_uros_mssn_complete_math.md#L1118)
+
+Let A(T) count primitive generators g with 0<a(g)≤T. Require finite A(T) for finite T. For x=Re(s)>σ₀ choose c with σ₀<c<x. Eventually A(n+1)≤exp(c(n+1)), so the contribution of the shell n≤a(g)<n+1 to Σ exp(−x a(g)) is at most exp(c)·exp(−(x−c)n). The geometric series converges. For the infinite tail, |exp(−s a(g))|≤1/2, and the absolute log series of each factor is bounded by twice that modulus. This proves absolute product convergence. If the first-power series converges for real x≥0, then A(T)≤exp(xT)Σexp(−x a(g)), giving the converse growth bound for an infinite primitive set.
+
+**Completion path.** Formalize the finite sublevel sets, shell comparison and absolutely summable logarithms. Separate the empty and finite generator cases and leave the equality line open. Infinitely many generators all at cost one violate local finiteness and invalidate the shell argument.
+
+## OWE-4270 · When the survivor product becomes the classical Euler product
+
+Worksheet input `DER-51`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L83429) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/00_general_theory_uros_mssn_math.md#L1132)
+
+Apply the convergence proof of OWE-4268 to the primitive count in this source. For a factor-by-factor identification with the Riemann Euler product, the primitive norms must enumerate every rational prime exactly once, with cost log p. Then exp(−s log p)=p⁻ˢ, and unique prime factorization identifies finite multisets with positive integers on Re(s)>1. The map must preserve multiplicities as well as costs. Sending two generators to 2 doubles its Euler factor, while omitting 3 removes its factor.
+
+**Completion path.** Parameterize the theorem by the prime bijection and additive extension, and transport the absolutely convergent series through unique factorization. To apply it to a particular tower one must construct that bijection. The analytic continuation or zero distribution of the classical zeta function requires additional results.
+
+## OWE-4275 · Infinite naming pressure
+
+Worksheet input `DER-51`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L83554) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md#L238)
+
+For finite Wₙ and finite nonnegative integer increments define Bₙ=Σ_{w∈Wₙ}Δ(w). Induction on N gives S(N)=S(0)+Σ_{n<N}Bₙ. Taking the supremum of the finite partial sums gives the extended-natural series. Infinitely many positive Bₙ force unbounded partial sums since the kth positive stage adds at least one. Finitely many positive Bₙ yield an eventually constant finite sum.
+
+**Missing condition for the stated iff.** Relate nonempty Wₙ to Bₙ>0 using the witness’s validated positive minimal increment. If every Wₙ is a singleton and every Δ is zero, all stages are nonempty but S stays constant. Use finite multisets or disjoint births and prove the step recurrence before reading the supremum as the number of surviving names.
+
+## OWE-4276 · The two-state leakage determinant
+
+Worksheet input `DER-51`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L83579) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md#L2242)
+
+For T=[[1,ε],[0,1+ε]] the off-diagonal entry of I−uT is −εu and its lower-left entry is zero. The determinant is (1−u)(1−(1+ε)u). For ε>0 the roots are distinct and positive. Substitution u=exp(−(s−σ)) gives real parts σ and σ+log(1+ε) for real σ, regardless of the logarithm branch. At ε=1 the polynomial is 1−3u+2u² with roots 1 and 1/2. At ε=0 the shift disappears.
+
+**Completion path.** Prove the polynomial identity over a commutative ring and the root-location corollary over the complex numbers with ε>0. The determinant has zeros there and its reciprocal has poles. To infer leakage from an engine, supply the particular growing diagonal entry 1+ε.
+
+## OWE-4277 · Triangular transfer and off-line roots
+
+Worksheet input `DER-51`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L83604) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md#L2445)
+
+Order the finite states topologically when the directed off-diagonal support is acyclic. After a simultaneous permutation of rows and columns, the determinant of I−uT is the product of the diagonal factors 1−λᵢu. A nonzero λᵢ contributes the root 1/λᵢ with its multiplicity. On the source’s positive diagonal, taking absolute values in the exponential substitution gives Re(s)=σ+log λᵢ.
+
+**Counterexample to the stronger inference.** The three-state matrix with diagonal (1,1,1), T₁₂=T₂₃=1 and other off-diagonal entries zero is persistent, nonnegative and has acyclic positive leakage. Its determinant is (1−u)³. Strict leakage does not force a diagonal entry above one. A theorem producing an off-line root needs an amplification hypothesis or a derivation of it. Prove the result using the number of transfer states m; the number of bracket states need not equal the arity k.
+
+## OWE-4278 · Expansion over free survivor multisets
+
+Worksheet input `DER-51`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L83629) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/mssn_infinity_and_riemann_shadow.md#L329)
+
+For a finite generator set F, multiply the geometric series of the individual factors. A term chooses one multiplicity per generator; its coefficient is exp(−sΣ m(g)a(g)). For an increasing exhaustion of a countable generator set, every finite-support multiset eventually appears. At x=Re(s)>σ₀ the positive majorant is the convergent product from OWE-4268, permitting passage to the limit and rearrangement. This proves the claimed sum over the free commutative monoid, with one term for the empty multiset.
+
+**Completion path.** Supply the equivalence between tower survivors and finite-support multiplicities, and prove cost additivity under it. If a later stage identifies two generators of equal positive cost, the free expansion counts two degree-one terms while the quotient has one. This isolates exactly where quotient compatibility is used.
+
+## OWE-4280 · Full binary shift and primitive orbit counts
+
+Worksheet input `DER-51`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L83679) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/2026-11-06-tower-zeta/rh-local/03_mssn_and_arithmetic.md#L37) · [Transfer and orbit formulas](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/education/9_omega_engine_documentation/004_oepfp/math/08_math_transfer_operators_periodic_orbits_and_zeta.md)
+
+The all-ones matrix has eigenvalues 2 and 0, so det(I−zA)=1−2z. There are 2ⁿ labelled binary words fixed by the nth shift. Partition them by least period to get 2ⁿ=Σ_{d|n}d·P(d), with P(d) the number of primitive cyclic orbits. For prime n only the two constant words have smaller period, giving P(n)=(2ⁿ−2)/n. Independently grouping words by cyclic rotation gave P(1)…P(8)=2,1,2,3,6,9,18,30.
+
+**Product identity.** Taking formal logarithms, the coefficient of zⁿ in log ∏(1−zᵈ)⁻ᴾ⁽ᵈ⁾ is (1/n)Σ_{d|n}d P(d)=2ⁿ/n. These are the coefficients of −log(1−2z). Formalize the finite orbit count first, then prove the series equality coefficient by coefficient. The same expansion converges analytically for |z|<1/2.
+
+## OWE-4411 · Historical floating-point debt and the diagnostic gate
+
+Worksheet input `DER-263`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L86955) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean) · [Lean theorem](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/lean4/DerivationDagQMClosure.lean#L1147) · [Scoped float-policy inventory](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/tfqm/derivations/implementation/evidence/pages/nodes/FQ-IMPL-F64-GATING.md)
+
+The seven source numbers add to 79. The Lean theorem’s third conjunct proves that sum, a Boolean refusal example and the equality test on a five-bit mask. It does not enumerate tracked files. Another preserved FQ inventory reports 370 legacy-debt files and an empty sealed map for its own scope. These counts require explicit revision and population identifiers.
+
+**Completion path.** Recover the seven-crate manifest at the claimed revision, deduplicate paths and count each crate’s actual entries, with a separate check that its sealed table is empty. Then submit a diagnostic float proposal through the real authorization entry point, with all five packet fields present, and require refusal for lack of exact evidence. Use an exact positive control on the same packet. The policy text, historical total and operational refusal are three different evidence items.
+
+## OWE-4422 · Historical DAG and 25-family drop-one check
+
+Worksheet input `DER-263`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L87230) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean) · [Drop-one theorem](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/lean4/DerivationDagQMClosure.lean#L1327) · [Historical Rust count arrays](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/tfqm_import/dag_witnesses.rs#L1348)
+
+The native declaration gives status buckets 132+0+25+14+3+3=177, ten stage counts 14+11+2+6+9+35+30+19+44+7=177, and route counts 149+12+11=172. Its 25-family theorem constructs the mask f(j)=(j≠k) for each k. This proves exactly one bit is false. Two categories could trade a node and still give the same total. The 35- and 142-row Rust lists contain 177 distinct node names across both lists, giving an independent membership set to start from.
+
+**Completion path.** Join the historical node and route manifests by ID, check unique membership, categorical counts and endpoint existence, then match the 25 flags to named families. Omit one actual family at a time and replay its affected composition or record the missing obligation. The present Omega DAG has its own population; scope these counts to the historical graph.
+
+## OWE-4434 · C4 holonomy and the 35/142 prompt tallies
+
+Worksheet input `DER-263`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L87530) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean) · [Universal cochain identity](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/lean4/DerivationDagQMClosure.lean#L1919) · [35 labelled pairs](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/tfqm_import/dag_witnesses.rs#L1872) · [142 source rows](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/tfqm_import/dag_witnesses.rs#L1935)
+
+Summing the four directed edge increments gives 5[(3−2+4−5)i+(7−4+3−2)]=20 for every integer i. The reconstructed potential telescopes to zero, so the missing-edge discrepancy is also 20. From the Rust source I read 35 labelled (shadow,countermodel) pairs with sums 2540 and 921. For the next 142 rows I recomputed shadow=4i+3r+d and countermodel=i+2r from the listed stage r, route count d and index i=36,…,177. The sums are 63620 and 16885. All 177 labels are distinct. Combined totals are 66160 and 17806.
+
+**Completion path.** Reuse the universal Lean identity for the cycle. Bind the row-by-row source replay to the original prompt manifest and compare each labelled value. Swapping two shadow entries preserves their sum and should fail the labelled comparison. A claim about the scientific validity of every individual prompt would require evidence beyond these integer tallies.
 
 ## OWE-4450 · Four CHSH values
 
@@ -38,38 +134,6 @@ On k≥2, g>0 and ν>0 put c=6k²g². Completing the square gives νt−ct²=ν�
 
 **Missing term.** To lower-bound an actual projection defect this needs a remainder estimate for the specified k-cell dynamics, for example Dₖ(t)≥νt−6k²g²t² on the declared interval. The evaluator accepts k and computes that polynomial. The k=2 owner establishes no uniform remainder at larger k. A closure proof must bound the relevant interaction sum for arbitrary k and exhibit the constants in that estimate.
 
-## OWE-4703 · Four-tick history state
-
-Worksheet input `DER-257`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L94255) · [History and residual](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/quantum_physics/src/regge_gravity_ghz_chern_finite_maps.rs#L458) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md)
-
-Write Hₜ=Uᵗψ for t modulo four. For the lowering clock shift, the coefficient at t of (I⊗U−S₋⊗I)H is UHₜ−Hₜ₊₁=0, including the wraparound by U⁴=I. For the raising shift it is UHₜ−Hₜ₋₁=Uᵗ⁻¹(U²−I)ψ. Thus the raising residual is nonzero exactly when U²ψ≠ψ. In the source U=W diag(1,i)W†, ψ=(1,0), and the second entry of W†ψ has modulus 4/5. Each raising residual block has squared norm 64/25. With U=I both residuals vanish despite U⁴=I.
-
-**Formal endpoint.** Reuse `build_page_wootters_audit` for the supplied fixture. State the universal lowering equality and the displayed iff separately. A universal positive raising-residual conclusion would be false.
-
-## OWE-4711 · Marginals of integer masses
-
-Worksheet input `TFQ-0690`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L94455) · [Original marginal tests](https://github.com/dbccpage/anomalon/blob/cdbd787a9f011d6e3391db12a04d3c9e5436e8a5/omega_engine/crates_rs/omega_wdp/src/coda/q/finite_shadow_exact.rs#L816) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md)
-
-For a joint array Jᵢⱼ=aᵢbⱼ, summing over j yields (Σb)aᵢ and summing over i yields (Σa)bⱼ. The pinned test actually obtains (2,3) and (5,0) from (2,3) and (1,0). Normalizing positive total masses recovers both probability marginals. For the second clause, a point mass on a pair projects to a point mass on each factor. It cannot project to (1,1). The source enumerates four positions and masses 1 through 4, giving all 16 of its fixtures.
-
-**Correction.** The literal integer-vector equality fails without the unit-total condition on the opposite factor. Register the scaled identity and the support statement. The probability version also needs nonzero totals.
-
-## OWE-4712 · Covering LP and fixed observation cost
-
-Worksheet input `DER-340`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L94480) · [Exact LP checker](https://github.com/dbccpage/anomalon/blob/cdbd787a9f011d6e3391db12a04d3c9e5436e8a5/omega_engine/crates_rs/omega_wdp/src/observation_cost.rs#L551) · [Fixed-cost owner](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/lean4/PricedObservation.lean#L463) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md)
-
-Let Mᵤᵢ indicate that instrument i separates unresolved pair u. For x,y≥0 with Mx≥1 and Mᵀy≤c, one has Σy≤yᵀMx≤cᵀx. Equal values certify the covering LP optimum. To certify the minimum cost of a fixed instrument subset, also exhibit an integral feasible selection at that value or prove an integrality theorem for this matrix.
-
-**Counterexample.** Three states have the same free label and three distinct protected answers. Give each state a unit-price test for “is this state i?”. Each test covers two of the three unresolved pairs. Putting 1/2 on every test and every pair gives matching primal and dual values of 3/2. Any single test leaves a pair unresolved, while two tests suffice. The integer optimum is 2. The historical checker’s return contract specifies the LP value. Reuse DER-340 for integral sufficiency and its fixed-cost fixtures.
-
-## OWE-4823 · Phase kernel of the MUB Jacobian
-
-The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L97255) · [Jacobian and phase test](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/tfqm_import/mub/native/d6_exact_tangent_obstruction.rs#L361) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md)
-
-Each row comes from ωₑ(v)=|⟨e,v⟩|²−1/6. Its real derivative at v in the direction h is 2 Re(conj(⟨e,v⟩)⟨e,h⟩). For h=iv, this is the real part of a purely imaginary number, hence zero for all 18 rows. At nonzero v this gives a nonzero kernel vector in the 12 real coordinates, so rank≤11 and cokernel dimension 18−rank≥7.
-
-**Formal endpoint.** The exact cyclotomic Rust implementation constructs the derivative, phase vector and rank. Its test uses the canonical triple and a nonzero unit vector. Bind those objects to the differential identity. A first-order impossibility claim for a particular target additionally needs that target outside the image. The dimension inequality alone cannot select one.
-
 ## OWE-4824 · Unbiased-vector exclusion on a box
 
 The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L97280) · [Box checker](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/tfqm_import/mub/native/mub6_interval_cover.rs#L28) · [Regional cover](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/tfqm_import/mub/native/mub6_cover.rs#L176) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md)
@@ -94,14 +158,6 @@ Use the flags total report, provenance supplied, provenance verified, stable rep
 
 **Constructor check.** The two-state source takes reports (0,1) in the total case. The identity or swap context controls stability. A matching or mismatching observer controls provenance verification, and composing the later swap with the target controls comparison success. I recomputed each of the six per-model flags from the point checks for all 19 accepted masks. Reuse `SelfReferenceBridges` for the implications, then bind all 64 calls to the native constructor, including the 45 refusals.
 
-## OWE-4835 · Dependent sections and mixed radices
-
-The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L97555) · [Omega cardinality checker](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/homotopy_type_theory/src/pi_type.rs#L88) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md)
-
-For ordered fibre sizes d₁,…,dₙ, appending digit a of radix d updates rank r to dr+a. For d>0 the inverse uses quotient and remainder, recovering both the preceding rank and a. Induction gives a bijection between sections and the positions below ∏dᵢ. An empty base has one section. A zero fibre makes the section space empty; reject any requested rank before division.
-
-**Finite check.** I compared Cartesian enumeration with both rank directions for all 341 ordered profiles of lengths 0–4 and sizes 0–3, covering 1,555 sections. Compare digit significance with the original TFQM API before binding the ordered results. The current Omega `PiCardinalityWitness` only computes a checked product. Its left fold can report overflow for [u64::MAX,2,0] even though the section space is empty. Check for a zero fibre before bounded multiplication and retain a separate genuine-overflow case.
-
 ## OWE-4840 · Distribution-sensitive spectral floor
 
 The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L97680) · [Historical theorem reference and verifier](https://github.com/dbccpage/anomalon/blob/cdbd787a9f011d6e3391db12a04d3c9e5436e8a5/omega_engine/crates_rs/omega_solvers/src/cert_phi1_distribution.rs#L43) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md)
@@ -109,59 +165,3 @@ The worksheet records no input. [DAG statement](https://github.com/dbccpage/omeg
 Assume a symmetric Laplacian with L≥α(I−P), where P projects on constants, α>0, and vᵢ≥0. For positive mean μ let m₂=Σvᵢ²/Σvᵢ and t=αμ/(α+μ+m₂). Write a=α−t>0. Cauchy–Schwarz gives mean(v/(a+v))≥μ/(a+m₂)≥t/α. Hence F(t)=α·mean(1/(a+v))≤1. After conjugating diag(α+v−t)−αP by the inverse square root of its positive diagonal, positive semidefiniteness is exactly F(t)≤1. The supplied Laplacian inequality transfers this floor to L+diag(v).
 
 **Sharp comparison.** F is strictly increasing below its first pole. Bisection must keep F(lo)≤1≤F(hi) and hi below that pole. With α=2 and loads (0,2), the coarse bound is 2/5, F(1/2)=20/21 and F(3/5)=120/119. The first root is 2−√2. With all loads zero use t=0 without dividing by Σv. Formalize the matrix comparison and provide a checked gap for any concrete graph. The archived verifier names a missing `PaperFOC004` source and accepts α as a premise.
-
-## OWE-4845 · Demand accounting with cancellations
-
-Worksheet input `DER-70`. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L97805) · [Four cancellation fixtures](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/finite_probability/pfp_demand_accounting.rs#L178) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md)
-
-Put S=W∖D. Inclusion–exclusion gives |S∪B|−(|W|−|D|+|B|)=|D∖W|−|S∩B| with integer subtraction. Equality therefore holds exactly when the two errors have equal cardinality. On {0,1}, take W={0}, D={1}, B={0}. Both proposed conditions fail and both sides of the proposed count equal one. I also found all four such cancellations among the 64 two-element triples, matching the existing Rust control.
-
-**Corrected count.** For one universe element there are five assignments obeying both conditions, seven obeying disjointness, and six obeying the subset condition. Independence per element gives 5ᵘ obeying both, 7ᵘ−5ᵘ violating only subset, and 6ᵘ−5ᵘ violating only disjointness. Reuse `classes` and register the corrected integer equivalence. Natural-number truncated subtraction has a different equality condition.
-
-## OWE-4848 · Labelled bipartite graph counts
-
-The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L97880) · [Labelled graph census](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/code/rust/src/finite_probability/pfp_refine_separates.rs#L317) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md)
-
-Build each simple undirected graph on labelled vertices by choosing a subset of the n(n−1)/2 possible edges. Accept a graph once if any assignment of one bit per vertex gives unequal bits at every edge. This is exactly bipartiteness, including disconnected graphs and isolated vertices. Counting witnesses instead of graphs would overcount the empty graph.
-
-**Finite check.** Independent exhaustive enumeration for n=1,2,3,4,5 gives 1,2,7,41,376. Reuse the existing Rust test `pfp_refine_separates_labelled_bipartite_counts`. For a native proof of the census, identify bit masks with labelled edge sets and boolean proper colourings, then evaluate the five finite counts.
-
-## OWE-6344 · Labelled C5 local-complementation orbit
-
-The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L110280) · [Labelled C5 input](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_poison_02_isomorphism_trap_c5.json) · [Move implementation](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/reference_solver/graph.py#L71) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json#L61)
-
-Starting from the labelled pentagon 01,12,23,34,04, apply local complementation at 2,4,3,1,0. I obtained exactly 02,24,14,13,03. Breadth-first closure under all five vertex moves reached 132 distinct labelled graphs. The target lies in this orbit. For any bipartition, complementing at a vertex on one side adds its cut row to certain other rows (or performs the corresponding column additions), preserving binary cut rank. Thus no cut can separate these two graphs.
-
-**Formal endpoint.** Replay the sequence against the pinned C5 JSON with labels fixed. Certify the orbit count by reachability of every listed graph and closure under each move. Test a mutated endpoint against exact labelled equality.
-
-## OWE-6345 · The two labelled P4 graphs
-
-The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L110305) · [Labelled P4 inputs](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/judge_packet/generate_cases.py#L212) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json#L43)
-
-The source and target P4s are 01,12,23 and 02,12,13. On A={0,1} versus {2,3}, their cut matrices are [[0,0],[1,0]] and [[1,0],[1,1]]. Their ranks over F₂ are one and two. Local complementation preserves that rank, while swapping labels 1 and 2 is an ordinary graph isomorphism. Independent orbit enumeration reaches 11 labelled graphs and excludes the target.
-
-**Formal endpoint.** Bind both labelled graphs to the example generated from `poison1`. Use the invariant to prove exclusion at any word length. Check the 11-element enumeration separately for the census clause.
-
-## OWE-6346 · Local complementation is an involution
-
-The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L110330) · [Local complementation](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/reference_solver/graph.py#L71) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json#L8)
-
-At v, toggle edge {i,j} exactly when i≠j, i,j≠v, and both are neighbours of v. Its own neighbour set is unchanged. Repeating the operation toggles each eligible edge twice, so it returns the original simple labelled graph. Induction gives sound replay of any finite word. Reversing the word gives the inverse. The certificate comparison must include every labelled edge and the vertex carrier.
-
-**Finite check.** I checked all 256 graph/vertex inputs on four labels and all 5,120 on five labels. Port the toggle law on off-diagonal adjacency bits, then use induction for arbitrary words. The finite checks cover both archived examples.
-
-## OWE-6357 · Pairwise tensor contraction
-
-The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L110605) · [Contraction specification and implementation](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/reference_solver/tensor_network.py) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/legacy_2026-11-10/units/PFP-47.map.json#L8)
-
-For distinct named indices in each tensor and at most two tensors incident to each index, a dense pair contraction visits one scalar product for each assignment of the union I∪J. Its multiplicative work in the packet’s convention is ∏dim(I∪J). Summing over the shared indices leaves I△J, whose entry count is ∏dim(I△J). Each pair merge reduces the number of live tensors by one, hence n−1 merges complete a nonempty network. The total charge is the sum of these step costs.
-
-**Boundary.** If index j is shared by three tensors then eliminating it at the first merge loses its value for the third tensor. The source rejects that input. A native model should require the same incidence bound, account for outer products, and distinguish the one scalar multiplication charge per assignment from separately counting additions.
-
-## OWE-6358 · Optimal three-tensor contraction
-
-The worksheet records no input. [DAG statement](https://github.com/dbccpage/omega_codex/blob/2dde08f2fc4ff1ddf02a123af4591cc4730a64c4/dag/derivation_dag.json#L110630) · [DP test and size refusal](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/tests/test_exact_dp_solver.py#L12) · [Intake source](https://github.com/dbccpage/omega_codex/blob/c17f0f2fca39b23b96fd6647fec975adc5dc2e7d/dag/derivations/integration/legacy_2026-11-10/units/PFP-47.map.json#L43)
-
-With dimensions (2,64,64,2), first merging AB gives 8192 followed by 256, total 8448. First merging BC gives the same two costs. First merging the disjoint tensors AC materializes 2·64·64·2=16384 entries and the final step visits all 16384 assignments again, total 32768. These are all three first splits of three labelled leaves. Each order finishes with four output entries. Hence the minimum is 8448, attained twice, when outer products are allowed.
-
-**Formal endpoint.** Bind the three costs and two optimal orders to the original network, then prove the subset-DP recurrence by splitting a contraction tree at its root. Preserve the independent size-bound control in the source test.
