@@ -1889,3 +1889,8 @@
 {"action": "added", "blob": "02c04c9583286720d7b22e04f6db3df4be54c3d4", "destination": "lean4/tfqm/PromptBellRational.lean", "mode": "100644", "source": "PromptBellRational.lean"}
 {"action": "added", "blob": "d7d2eaf03184d83db2d2d45c42c5fdacd0ccb51b", "destination": "lean4/tfqm/PromptBornBoundaries.contract.score.yaml", "mode": "100644", "source": "PromptBornBoundaries.contract.score.yaml"}
 {"action": "added", "blob": "990ad411db2e5a644511d4894da27dd6961036fc", "destination": "lean4/tfqm/PromptBornBoundaries.lean", "mode": "100644", "source": "PromptBornBoundaries.lean"}
+{"action": "added", "blob": "12b9f0c33419b0bc074ee05899282fb598636d2c", "destination": "lean4/tfqm/PromptBornBoundaries.lean.doc.yaml", "mode": "100644", "source": "PromptBornBoundaries.lean.doc.yaml"}
+{"action": "added", "blob": "1098318597d9e28ce49c966dfbb53eca761b1fd9", "destination": "lean4/tfqm/PromptBornBoundaryScope01.contract.score.yaml", "mode": "100644", "source": "PromptBornBoundaryScope01.contract.score.yaml"}
+{"action": "added", "blob": "fa43f1286d962833c4287c428baaebb819478254", "destination": "lean4/tfqm/PromptBornBoundaryScope01.lean", "mode": "100644", "source": "PromptBornBoundaryScope01.lean"}
+{"action": "added", "blob": "25d78ff27c100c09bbdbaf0bcb060bb6fbb4ac66", "destination": "lean4/tfqm/PromptBornBoundaryScope01.lean.doc.yaml", "mode": "100644", "source": "PromptBornBoundaryScope01.lean.doc.yaml"}
+{"action": "added", "blob": "c12401b10af51b8d1b6ef77c4ad1d0c7ef715978", "destination": "lean4/tfqm/PromptBornBoundaryScope02.contract.score.yaml", "mode": "100644", "source": "PromptBornBoundaryScope02.contract.score.yaml"}
