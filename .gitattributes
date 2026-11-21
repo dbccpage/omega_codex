@@ -611,6 +611,7 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /dag/derivations/integration/agent3_grade_one/lakefile.toml text eol=lf
 /dag/derivations/integration/grade_one_agent_4/lakefile.toml text eol=lf
 /lean4/Reasoning/FiniteRecoveryChecks.lean text eol=lf
+/dag/derivations/integration/grade_one_receipts/lakefile.toml text eol=lf
 
 # Preserve byte-pinned type-theory review files on every checkout.
 /dag/derivations/01_pregenesis/owe_200/** -text
