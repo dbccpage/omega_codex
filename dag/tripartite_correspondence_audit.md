@@ -11,7 +11,7 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 - **Supports**: A strict, deterministic audit of all 4070 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 777 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3274 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
 - **Narrowest defensible claim**: All 777 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 460 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
-- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2152 remaining open bridge obligations.
+- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2147 remaining open bridge obligations.
 
 ---
 
@@ -25,9 +25,9 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 | **Non-Perfected Nodes** | **3274** | 80.4% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
 | — *DERIVED (Non-Perfected)* | 573 | 14.1% | Derived nodes with an incomplete facet |
 | — *OWED (Supplied Premises and Choices)* | 43 | 1.1% | Priced host substrate, supplied modelling premises, and unfreezing choices |
-| — *OWED (Open Bridge Obligations)* | 2152 | 52.9% | Questions awaiting a checked result |
+| — *OWED (Open Bridge Obligations)* | 2147 | 52.8% | Questions awaiting a checked result |
 | — *OWED (Checked Prices)* | 9 | 0.2% | Terms identified by receipt-backed derivations |
-| — *OWED (Discharged Historical Obligations)* | 487 | 12.0% | Historical records linked to checked results |
+| — *OWED (Discharged Historical Obligations)* | 492 | 12.1% | Historical records linked to checked results |
 | — *IMAGINED (Planned Stages)* | 10 | 0.2% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
@@ -1515,7 +1515,7 @@ The 3274 non-perfected nodes include the following records.
 | `OWE-8113` | `LGGR-CHOICE-BEARING-LEAN-DECLARATIONS` | `SUPPLIED_HOST_TERMS` | None (0 thms) | None | Supplied host substrate admission (OWE-8113). Functions as an admitted foundation rather than a derived theorem. |
 | `OWE-8040` | `CW-AST06-FIXTURE-TERMS` | `SUPPLIED_HOST_TERMS` | None (0 thms) | None | Supplied host substrate admission (OWE-8040). Functions as an admitted foundation rather than a derived theorem. |
 
-### Group 3.3: OWED Open Bridge Obligations (2152 Nodes)
+### Group 3.3: OWED Open Bridge Obligations (2147 Nodes)
 
 | Node ID | Code | Layer | Lean Status | Rust Checks | Primary Open Bridge Problem |
 |---|---|---|---|---|---|
@@ -3584,10 +3584,6 @@ The 3274 non-perfected nodes include the following records.
 | `OWE-7009` | `SNF-M1-ETNF` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs` | Open bridge proof obligation (OWE-7009). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7010` | `SNF-M1-NF2` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs` | Open bridge proof obligation (OWE-7010). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7050` | `SNF-M2-NARNF` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m2.rs` | Open bridge proof obligation (OWE-7050). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-7100` | `SNF-M3-AONF-TWO-RULE` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs` | Open bridge proof obligation (OWE-7100). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-7101` | `SNF-M3-AONF-PROPOSAL` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs` | Open bridge proof obligation (OWE-7101). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-7102` | `SNF-M3-AONF-EXTENSION` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs` | Open bridge proof obligation (OWE-7102). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-7103` | `SNF-M3-AONF-REFUSAL` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs` | Open bridge proof obligation (OWE-7103). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7104` | `SNF-M3-AONF-STATION` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs` | Open bridge proof obligation (OWE-7104). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7105` | `SNF-M3-APNF-EQUIV` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs` | Open bridge proof obligation (OWE-7105). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7106` | `SNF-M3-APNF-EXHAUST` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs` | Open bridge proof obligation (OWE-7106). Awaiting constructive discharge or minimal-premise reduction. |
@@ -3607,7 +3603,6 @@ The 3274 non-perfected nodes include the following records.
 | `OWE-7122` | `SNF-M3-SERNF-RETRACT` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs` | Open bridge proof obligation (OWE-7122). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7300` | `SNF-M5-GBQNF-STOKES` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs` | Open bridge proof obligation (OWE-7300). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7301` | `SNF-M5-GBQNF-REPAIR` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs` | Open bridge proof obligation (OWE-7301). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-7302` | `SNF-M5-MSSN-BQNF-NIL` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs` | Open bridge proof obligation (OWE-7302). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7303` | `SNF-M5-MSSN-BQNF-EXACT` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs` | Open bridge proof obligation (OWE-7303). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7304` | `SNF-M5-MSSN-BQNF-FIREWALL` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs` | Open bridge proof obligation (OWE-7304). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-7305` | `SNF-M5-EQNF-HYGIENE` | `6_OWED_BRIDGES` | None | `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs` | Open bridge proof obligation (OWE-7305). Awaiting constructive discharge or minimal-premise reduction. |
@@ -3686,7 +3681,7 @@ The 3274 non-perfected nodes include the following records.
 | `OWE-47` | `DER-14703` | `not_isIntegerThread_thirdThread`, `thirdThread_prefix_indistinguishable`, `not_twoAdicContinuous_mod3Generator`, `discreteContinuous_all` |
 | `OWE-116` | `DER-16113` | `column_permutation`, `outside_horizon_correction`, `annulus_restriction_exact_iff`, `one_visible_one_outside` |
 
-### Group 3.4: OWED Discharged Historical Obligations (487 Nodes)
+### Group 3.4: OWED Discharged Historical Obligations (492 Nodes)
 
 | Node ID | Checked Discharge | Prose References |
 |---|---|---|
@@ -4150,8 +4145,13 @@ The 3274 non-perfected nodes include the following records.
 | `OWE-4809` | Historical proof obligation. Checked discharge: DER-11507. | `dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md` |
 | `OWE-4944` | Historical proof obligation. Checked discharge: DER-11508. | `dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md` |
 | `OWE-6393` | Historical proof obligation. Checked discharge: DER-12601. | `dag/derivations/FILE_RECEIPTS.tsv` |
+| `OWE-7100` | Historical proof obligation. Checked discharge: DER-250. | `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md` |
+| `OWE-7101` | Historical proof obligation. Checked discharge: DER-250. | `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md` |
+| `OWE-7102` | Historical proof obligation. Checked discharge: DER-250. | `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md` |
+| `OWE-7103` | Historical proof obligation. Checked discharge: DER-250. | `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md` |
 | `OWE-7109` | Historical proof obligation. Checked discharge: DER-01. | `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/08_spine/obligation_derivations/geometry.md` |
 | `OWE-7115` | Historical proof obligation. Checked discharge: DER-16203. | `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/08_spine/obligation_derivations/geometry.md` |
+| `OWE-7302` | Historical proof obligation. Checked discharge: DER-10003. | `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md` |
 | `OWE-9000` | Historical proof obligation. Checked discharge: DER-16214. | `dag/derivations/29_computation/der_11000_peel_one_form.md`, `atlas/atlas_claim_ledger.md`, `dag/derivations/08_spine/obligation_derivations/algebra.md` |
 | `OWE-9010` | Historical proof obligation. Checked discharge: DER-16107. | `dag/derivations/09_information/der_11010_sequential_retention.md`, `atlas/atlas_claim_ledger.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md` |
 | `OWE-9301` | Historical proof obligation. Checked discharge: DER-16206. | `dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md`, `dag/derivations/08_spine/obligation_derivations/repair.md` |
@@ -7434,10 +7434,10 @@ The 3274 non-perfected nodes include the following records.
 | `OWE-7009` | `SNF-M1-ETNF` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7010` | `SNF-M1-NF2` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7050` | `SNF-M2-NARNF` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `OWE-7100` | `SNF-M3-AONF-TWO-RULE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `OWE-7101` | `SNF-M3-AONF-PROPOSAL` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `OWE-7102` | `SNF-M3-AONF-EXTENSION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `OWE-7103` | `SNF-M3-AONF-REFUSAL` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `OWE-7100` | `SNF-M3-AONF-TWO-RULE` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `OWE-7101` | `SNF-M3-AONF-PROPOSAL` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `OWE-7102` | `SNF-M3-AONF-EXTENSION` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `OWE-7103` | `SNF-M3-AONF-REFUSAL` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7104` | `SNF-M3-AONF-STATION` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7105` | `SNF-M3-APNF-EQUIV` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7106` | `SNF-M3-APNF-EXHAUST` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
@@ -7459,7 +7459,7 @@ The 3274 non-perfected nodes include the following records.
 | `OWE-7122` | `SNF-M3-SERNF-RETRACT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7300` | `SNF-M5-GBQNF-STOKES` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7301` | `SNF-M5-GBQNF-REPAIR` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
-| `OWE-7302` | `SNF-M5-MSSN-BQNF-NIL` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
+| `OWE-7302` | `SNF-M5-MSSN-BQNF-NIL` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7303` | `SNF-M5-MSSN-BQNF-EXACT` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7304` | `SNF-M5-MSSN-BQNF-FIREWALL` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |
 | `OWE-7305` | `SNF-M5-EQNF-HYGIENE` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 1 scripts | `NON_PERFECTED` |

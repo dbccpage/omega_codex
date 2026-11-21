@@ -41284,45 +41284,45 @@ The contract nf.epistemic.nar_nf declares this proof obligation, whitespace coll
 
 ## OWE-7100 · Open AONF obligation on the two-rule at an active obstruction
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [DER-250](#der-250)
+- Discharged by: [DER-250](#der-250)
 
 <a id="owe-7101"></a>
 
 ## OWE-7101 · Open AONF obligation on a proposal that is not execution
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [DER-250](#der-250)
+- Discharged by: [DER-250](#der-250)
 
 <a id="owe-7102"></a>
 
 ## OWE-7102 · Open AONF obligation on extension resolution
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [DER-250](#der-250)
+- Discharged by: [DER-250](#der-250)
 
 <a id="owe-7103"></a>
 
 ## OWE-7103 · Open AONF obligation on an inert refusal
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.
+The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [DER-250](#der-250)
+- Discharged by: [DER-250](#der-250)
 
 <a id="owe-7104"></a>
 
@@ -41378,12 +41378,13 @@ The contract nf.derivation.obnf declares this proof obligation, whitespace colla
 
 ## OWE-7109 · Open PDNF obligation on irreflexivity and distinctness
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.irreflexivity_forces_distinctness, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. DER-01 states that pairwise soundness of a relation is equivalent to its irreflexivity; the contract statement stays open here until it is matched to that theorem.
+The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.irreflexivity_forces_distinctness, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. irrefl_witness_ne and irrefl_iff_soundness give distinct endpoints for every witnessed pair of an irreflexive relation and the converse pairwise criterion. Discharged by DER-01.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [DER-01](#der-01), [DER-10052](#der-10052)
+- Discharged by: [DER-01](#der-01)
+- Belongs next to: [DER-10052](#der-10052)
 
 <a id="owe-7110"></a>
 
@@ -41439,11 +41440,12 @@ The contract nf.derivation.pdnf declares this proof obligation, whitespace colla
 
 ## OWE-7115 · Open RPNF obligation on deterministic replay
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there.
+The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.replay_is_deterministic, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. equal_history_replay gives identical replay for equal event lists from a common state. Discharged by DER-16203.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
+- Discharged by: [DER-16203](#der-16203)
 - Belongs next to: [DER-250](#der-250), [DER-10052](#der-10052)
 
 <a id="owe-7116"></a>
@@ -41542,12 +41544,12 @@ The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed:
 
 ## OWE-7302 · Open MSSN boundary-quotient obligation on nilpotence
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. DER-10003 states the declared-face case (d1_d0_of_declared_face); the contract statement stays open here until it is matched to that theorem.
+The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.
 
 - Terms: `snf_retirement_intake_2026_11_17` (from [OWE-7999](#owe-7999))
-- Belongs next to: [DER-10003](#der-10003)
+- Discharged by: [DER-10003](#der-10003)
 
 <a id="owe-7303"></a>
 
