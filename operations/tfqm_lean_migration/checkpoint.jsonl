@@ -3104,3 +3104,8 @@
 {"action": "added", "blob": "76334ff5bf5b5f75858736e61da77ac165b8077f", "destination": "lean4/tfqm/qm_survival_theorem.md", "mode": "100644", "source": "qm_survival_theorem.md"}
 {"action": "added", "blob": "df0f1f64beb1b3c6403b273a78ea65d37beb6993", "destination": "lean4/tfqm/qm_u1_torsion_exclusion.md", "mode": "100644", "source": "qm_u1_torsion_exclusion.md"}
 {"action": "added", "blob": "c28cd9b2898216b7e51e82f746f6f634725691d1", "destination": "lean4/tfqm/qm_wave6_completion_axiom_audit.md", "mode": "100644", "source": "qm_wave6_completion_axiom_audit.md"}
+{"action": "added", "blob": "bdcc068fdccbf52c5eae7a89a3caee49989b68e4", "destination": "lean4/tfqm/qm_wave7_completion.md", "mode": "100644", "source": "qm_wave7_completion.md"}
+{"action": "added", "blob": "f595faf8f41dbf5102ab85971b5e9995749bd4f6", "destination": "lean4/tfqm/qm_wave7_completion_axiom_audit.md", "mode": "100644", "source": "qm_wave7_completion_axiom_audit.md"}
+{"action": "added", "blob": "42d883c25abfe8dc2cd2af78ff9e930b5ce858cd", "destination": "lean4/tfqm/regge_wdw_core.contract.score.yaml", "mode": "100644", "source": "regge_wdw_core.contract.score.yaml"}
+{"action": "reused", "blob": "4527360f758b8cb0f913b7843f10f7dbcb0939ed", "destination": "lean4/regge_wdw_core.lean", "mode": "100644", "source": "regge_wdw_core.lean"}
+{"action": "added", "blob": "7092accc589d73036c2aa0aab0836c036a1c9f0d", "destination": "lean4/tfqm/test_majorana_boundary.py", "mode": "100644", "source": "test_majorana_boundary.py"}
