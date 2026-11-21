@@ -10175,6 +10175,17 @@
       ],
       "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GlyphRenamingExtension",
+      "namespace": "Reasoning.GlyphRenamingExtension.Action",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",
+      "standalone": true
     }
   ]
 }
