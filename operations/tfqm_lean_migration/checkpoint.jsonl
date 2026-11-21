@@ -804,3 +804,8 @@
 {"action": "added", "blob": "acc683a09276ff2a278db9f6caf2ed92a66a0d21", "destination": "lean4/tfqm/HilbertWalkScale.lean", "mode": "100644", "source": "HilbertWalkScale.lean"}
 {"action": "added", "blob": "9bade75e3f0c89f84fb6503f99d0e998e9741278", "destination": "lean4/tfqm/HistoryReport.contract.score.yaml", "mode": "100644", "source": "HistoryReport.contract.score.yaml"}
 {"action": "added", "blob": "c4efd1c2ccafa4e4947ef010e66357ce23f196ad", "destination": "lean4/tfqm/HistoryReport.lean", "mode": "100644", "source": "HistoryReport.lean"}
+{"action": "added", "blob": "c915601ba5b11500f4586c6739d7ceaab05a50b1", "destination": "lean4/tfqm/HistoryReport.lean.doc.yaml", "mode": "100644", "source": "HistoryReport.lean.doc.yaml"}
+{"action": "added", "blob": "a122b23f2468a1c609dbcfc98e86939d7171dd56", "destination": "lean4/tfqm/HyperGramianObstruction.contract.score.yaml", "mode": "100644", "source": "HyperGramianObstruction.contract.score.yaml"}
+{"action": "added", "blob": "c60b6fa9388419789ae5c7a9a95142674824ea53", "destination": "lean4/tfqm/HyperGramianObstruction.lean", "mode": "100644", "source": "HyperGramianObstruction.lean"}
+{"action": "added", "blob": "b0b01e1af7a37392dd613cce2a9b7006f31b1774", "destination": "lean4/tfqm/IdentityConvention.contract.score.yaml", "mode": "100644", "source": "IdentityConvention.contract.score.yaml"}
+{"action": "added", "blob": "ffe260bac518e21772e312abaca5217617ea8847", "destination": "lean4/tfqm/IdentityConvention.lean", "mode": "100644", "source": "IdentityConvention.lean"}
