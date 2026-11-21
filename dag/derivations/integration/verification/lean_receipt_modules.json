@@ -9238,6 +9238,28 @@
       "imports": [],
       "receipt": "dag/derivations/integration/agent2_grade_one_remaining/FiniteAuditControls.json",
       "standalone": true
+    },
+    {
+      "module": "Reasoning.SmallGroupTables",
+      "namespace": "Reasoning.SmallGroupTables",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/SmallGroupTables.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.CarrierAndStationarity",
+      "namespace": "Reasoning.CarrierAndStationarity",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/CarrierAndStationarity.json",
+      "standalone": true
     }
   ]
 }

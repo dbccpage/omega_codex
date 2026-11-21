@@ -51,13 +51,13 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 4146);
+    assert_eq!(summary["total_nodes"], 4164);
     assert_eq!(summary["perfected_count"], 780);
     assert_eq!(summary["conditionally_perfected_count"], 19);
-    assert_eq!(summary["non_perfected_count"], 3347);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1445, "OWED": 2691, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 20977);
-    assert_eq!(summary["lean_formalized_total_modules"], 807);
+    assert_eq!(summary["non_perfected_count"], 3365);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1463, "OWED": 2691, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 21147);
+    assert_eq!(summary["lean_formalized_total_modules"], 825);
     assert_eq!(summary["unique_rust_checks"], 660);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 192);
@@ -83,7 +83,7 @@ fn node_set_parity_with_dag() {
 
     assert_eq!(perfected.len(), 780);
     assert_eq!(cond_perfected.len(), 19);
-    assert_eq!(non_perfected.len(), 3347);
+    assert_eq!(non_perfected.len(), 3365);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -794,6 +794,24 @@ fn non_perfected_derived_baseline() {
             "DER-16789",
             "DER-16790",
             "DER-16791",
+            "DER-31678",
+            "DER-31701",
+            "DER-31683",
+            "DER-32046",
+            "DER-31730",
+            "DER-31959",
+            "DER-32242",
+            "DER-31746",
+            "DER-32062",
+            "DER-31727",
+            "DER-31708",
+            "DER-31660",
+            "DER-31772",
+            "DER-31806",
+            "DER-31829",
+            "DER-31662",
+            "DER-31760",
+            "DER-32089",
         ]
     );
 }
