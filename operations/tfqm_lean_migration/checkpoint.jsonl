@@ -2244,3 +2244,8 @@
 {"action": "added", "blob": "b42d1e30c2c90965694546e84a62c334ec68947c", "destination": "lean4/tfqm/T7PiLocalization.contract.score.yaml", "mode": "100644", "source": "T7PiLocalization.contract.score.yaml"}
 {"action": "added", "blob": "0692278ea91f614f8fb1e1532295a4ebb06c15ab", "destination": "lean4/tfqm/T7PiLocalization.lean", "mode": "100644", "source": "T7PiLocalization.lean"}
 {"action": "added", "blob": "8a823ef86ce134744f245b61d54185ca83302701", "destination": "lean4/tfqm/TaoConfluenceObstruction.contract.score.yaml", "mode": "100644", "source": "TaoConfluenceObstruction.contract.score.yaml"}
+{"action": "added", "blob": "73fb7f528613d8cf88c78fb4039f64df41c6c2b0", "destination": "lean4/tfqm/TaoConfluenceObstruction.lean", "mode": "100644", "source": "TaoConfluenceObstruction.lean"}
+{"action": "added", "blob": "552160930595f976cbadd6e94bee73d3c39e31aa", "destination": "lean4/tfqm/Target3NormalizedTriples.contract.score.yaml", "mode": "100644", "source": "Target3NormalizedTriples.contract.score.yaml"}
+{"action": "added", "blob": "bb0393ff25b93c56f1c908fc722dea912f27c890", "destination": "lean4/tfqm/Target3NormalizedTriples.lean", "mode": "100644", "source": "Target3NormalizedTriples.lean"}
+{"action": "added", "blob": "9a0361cb98c526f05b3044044fe445e8ac7ed0f0", "destination": "lean4/tfqm/Target4GapPropagation.contract.score.yaml", "mode": "100644", "source": "Target4GapPropagation.contract.score.yaml"}
+{"action": "added", "blob": "6212f79b8037b2995634db659bd53f251cefa6ca", "destination": "lean4/tfqm/Target4GapPropagation.lean", "mode": "100644", "source": "Target4GapPropagation.lean"}
