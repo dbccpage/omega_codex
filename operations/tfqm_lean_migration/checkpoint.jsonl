@@ -2394,3 +2394,8 @@
 {"action": "added", "blob": "b402b63895f89a61506de82cbb231eaf1867a6c4", "destination": "lean4/tfqm/UniformRuleErasesSeparation.lean", "mode": "100644", "source": "UniformRuleErasesSeparation.lean"}
 {"action": "added", "blob": "1daf4b7734671ea28dc859b0d1092015e77e9cc7", "destination": "lean4/tfqm/UniqueDescendedDynamics.contract.score.yaml", "mode": "100644", "source": "UniqueDescendedDynamics.contract.score.yaml"}
 {"action": "added", "blob": "bd5892fd17ee41affed94d3399b6233d4765354a", "destination": "lean4/tfqm/UniqueDescendedDynamics.lean", "mode": "100644", "source": "UniqueDescendedDynamics.lean"}
+{"action": "added", "blob": "a1c953d5e3e8313be633f59ce8e56029d4dfa90b", "destination": "lean4/tfqm/UnitaryInvariance.contract.score.yaml", "mode": "100644", "source": "UnitaryInvariance.contract.score.yaml"}
+{"action": "added", "blob": "3329b17e04efdc8344a0c2fe846b95986337bd44", "destination": "lean4/tfqm/UnitaryInvariance.lean", "mode": "100644", "source": "UnitaryInvariance.lean"}
+{"action": "added", "blob": "7e59f463fdd084fee2c1df7de5c7fd8b0a6dbd6a", "destination": "lean4/tfqm/VarietyFisher.contract.score.yaml", "mode": "100644", "source": "VarietyFisher.contract.score.yaml"}
+{"action": "added", "blob": "36e27c8cbfe6432bc90bc8f8aaf50f39a9efd841", "destination": "lean4/tfqm/VarietyFisher.lean", "mode": "100644", "source": "VarietyFisher.lean"}
+{"action": "added", "blob": "b8a8bb1ba7fb90a581deea4d630ea75cc909d4c8", "destination": "lean4/tfqm/VarietyGraph.contract.score.yaml", "mode": "100644", "source": "VarietyGraph.contract.score.yaml"}
