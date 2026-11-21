@@ -843,10 +843,8 @@ version = "0.1.0"
 dependencies = [
  "algebraic_fields",
  "blake3",
- "engine_contracts",
  "engine_functional",
  "engine_homotopy_type_theory",
- "engine_majorana",
  "engine_number_theory",
  "hex",
  "linear_algebra",

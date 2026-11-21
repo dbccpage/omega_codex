@@ -10,6 +10,7 @@ autotests = false
 
 [dev-dependencies]
 engine_contracts = { path = "../../src/core/contracts" }
+engine_homology = { path = "../../src/homology" }
 engine_policy = { path = "../../src/core/policy" }
 linear_algebra = { path = "../../src/linear_algebra" }
 num-traits = "0.2"
@@ -24,6 +25,10 @@ tempfile = "3"
 [[test]]
 name = "custody_manifest_falsification"
 path = "tests/custody_manifest_falsification.rs"
+
+[[test]]
+name = "homology_contract_conformance"
+path = "tests/homology_contract_conformance.rs"
 
 [[test]]
 name = "projection_layout"

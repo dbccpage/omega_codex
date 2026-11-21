@@ -27,8 +27,3 @@ hex = "0.4"
 nalgebra = "0.33"
 sha2 = "0.10"
 
-[dev-dependencies]
-engine_contracts = { path = "../core/contracts" }
-# Independent GF(2) lattice complexes (surface_grid) that the square lattices are compared with.
-engine_majorana = { path = "../tfqm_import/engine/engine_majorana" }
-
