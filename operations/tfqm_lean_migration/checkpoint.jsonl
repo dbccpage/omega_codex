@@ -3099,3 +3099,8 @@
 {"action": "added", "blob": "ea889fd3e9bbce196a4d0d82d13557b3c1ecfc11", "destination": "lean4/tfqm/qm_lift_classification_boundary_axiom_audit.md", "mode": "100644", "source": "qm_lift_classification_boundary_axiom_audit.md"}
 {"action": "added", "blob": "be870c1363446352b90e98819f4228180aaa5664", "destination": "lean4/tfqm/qm_schrodinger_discrete_cochain.md", "mode": "100644", "source": "qm_schrodinger_discrete_cochain.md"}
 {"action": "added", "blob": "be5c342995a2f055aa2b75f5c33b03dfcd7636cb", "destination": "lean4/tfqm/qm_stage_import_map_audit.md", "mode": "100644", "source": "qm_stage_import_map_audit.md"}
+{"action": "added", "blob": "3aef4edf01f631946813961fcd8ef06530c3e33d", "destination": "lean4/tfqm/qm_superposition_cochain.md", "mode": "100644", "source": "qm_superposition_cochain.md"}
+{"action": "added", "blob": "8f45d424ec71c93fd50b4f6d4b131f0522a25499", "destination": "lean4/tfqm/qm_superposition_h1_rank.md", "mode": "100644", "source": "qm_superposition_h1_rank.md"}
+{"action": "added", "blob": "76334ff5bf5b5f75858736e61da77ac165b8077f", "destination": "lean4/tfqm/qm_survival_theorem.md", "mode": "100644", "source": "qm_survival_theorem.md"}
+{"action": "added", "blob": "df0f1f64beb1b3c6403b273a78ea65d37beb6993", "destination": "lean4/tfqm/qm_u1_torsion_exclusion.md", "mode": "100644", "source": "qm_u1_torsion_exclusion.md"}
+{"action": "added", "blob": "c28cd9b2898216b7e51e82f746f6f634725691d1", "destination": "lean4/tfqm/qm_wave6_completion_axiom_audit.md", "mode": "100644", "source": "qm_wave6_completion_axiom_audit.md"}
