@@ -2439,3 +2439,8 @@
 {"action": "added", "blob": "4b6a9482a9ccc35e0845e329cb4deedb2a23878d", "destination": "lean4/tfqm/WorldFiniteReconstruction.contract.score.yaml", "mode": "100644", "source": "WorldFiniteReconstruction.contract.score.yaml"}
 {"action": "added", "blob": "b297b58b2b2799d32ec6bfd60256ca2f938b4a40", "destination": "lean4/tfqm/WorldFiniteReconstruction.lean", "mode": "100644", "source": "WorldFiniteReconstruction.lean"}
 {"action": "added", "blob": "f8e11701feae94710c0f5afd6b723bf005bbc504", "destination": "lean4/tfqm/WorldFiniteToInfinite.contract.score.yaml", "mode": "100644", "source": "WorldFiniteToInfinite.contract.score.yaml"}
+{"action": "added", "blob": "b2d79b0cd1f9c10a278787ddee3cc5f5e3dd9ff3", "destination": "lean4/tfqm/WorldFiniteToInfinite.lean", "mode": "100644", "source": "WorldFiniteToInfinite.lean"}
+{"action": "added", "blob": "cb46dd161e7de56529d1c9434f3bd7b2a37a38d6", "destination": "lean4/tfqm/WorldGateVacuity.contract.score.yaml", "mode": "100644", "source": "WorldGateVacuity.contract.score.yaml"}
+{"action": "added", "blob": "ff21176d703af2d98c134211bf008bf38c97220a", "destination": "lean4/tfqm/WorldGateVacuity.lean", "mode": "100644", "source": "WorldGateVacuity.lean"}
+{"action": "added", "blob": "ac854b6e3021eb9a95913cf2094e341f177ac1e5", "destination": "lean4/tfqm/WorldLGGRWitness.contract.score.yaml", "mode": "100644", "source": "WorldLGGRWitness.contract.score.yaml"}
+{"action": "reused", "blob": "53d8ccd64bc6a82938b81d5a3c6c0f86a82f6dc5", "destination": "lean4/WorldLGGRWitness.lean", "mode": "100644", "source": "WorldLGGRWitness.lean"}
