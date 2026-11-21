@@ -1589,3 +1589,8 @@
 {"action": "added", "blob": "ac79714e8363755cf18aa585ee802fbff9b3d7fc", "destination": "lean4/tfqm/LorentzBoost.contract.score.yaml", "mode": "100644", "source": "LorentzBoost.contract.score.yaml"}
 {"action": "reused", "blob": "a541385f85b92f01b7bc9c737d14b828ceee6de7", "destination": "lean4/LorentzBoost.lean", "mode": "100644", "source": "LorentzBoost.lean"}
 {"action": "added", "blob": "a96f02fe35471d8a638779f0cb7b1cafdf6742c6", "destination": "lean4/tfqm/LossLedgerAssociativity.contract.score.yaml", "mode": "100644", "source": "LossLedgerAssociativity.contract.score.yaml"}
+{"action": "added", "blob": "23db1434ffd3456547fced0bf6cff3ed1bb95268", "destination": "lean4/tfqm/LossLedgerAssociativity.lean", "mode": "100644", "source": "LossLedgerAssociativity.lean"}
+{"action": "added", "blob": "60e8c49d0c7af1fc536132b784b7b5922fdba693", "destination": "lean4/tfqm/LqgContinuumLimitGap.contract.score.yaml", "mode": "100644", "source": "LqgContinuumLimitGap.contract.score.yaml"}
+{"action": "added", "blob": "0ca64f41ed3e9fd92696c9bb71587bb2cdfbc4fe", "destination": "lean4/tfqm/LqgContinuumLimitGap.lean", "mode": "100644", "source": "LqgContinuumLimitGap.lean"}
+{"action": "added", "blob": "fc62682447070b0457461b2d52aedcada8f769ac", "destination": "lean4/tfqm/LqgEprlVertexImport.contract.score.yaml", "mode": "100644", "source": "LqgEprlVertexImport.contract.score.yaml"}
+{"action": "added", "blob": "7fcd43baafe5aa282dadd4124eefd9cc2ecee6b4", "destination": "lean4/tfqm/LqgEprlVertexImport.lean", "mode": "100644", "source": "LqgEprlVertexImport.lean"}
