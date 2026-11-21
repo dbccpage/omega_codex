@@ -381,5 +381,5 @@ fn interval_registration_binds_transitive_imports() {
     let index = inventory.iter().position(|e| e.g("receipt").as_str() == Some(receipt_path)).unwrap();
     inventory.swap(0, index);
     let err = validate_dag_data(&registration_first, &edited, Options::default()).unwrap_err();
-    assert!(err.contains("f2_interval_registration/lean.json") && err.contains("SHA-256 mismatch"), "{err}");
+    assert!(err.contains(receipt_path) && err.contains("SHA-256 mismatch"), "{err}");
 }
