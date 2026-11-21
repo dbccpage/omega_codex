@@ -789,3 +789,8 @@
 {"action": "added", "blob": "d30d551256e5e0a924537afe574fabd5a7a314e5", "destination": "lean4/tfqm/HilbertWalkGleasonFin.contract.score.yaml", "mode": "100644", "source": "HilbertWalkGleasonFin.contract.score.yaml"}
 {"action": "added", "blob": "44a72eef4d0eecac35290e69f67ee66a8b7341cc", "destination": "lean4/tfqm/HilbertWalkGleasonFin.lean", "mode": "100644", "source": "HilbertWalkGleasonFin.lean"}
 {"action": "added", "blob": "4c0c4dd273966158f1a5316b5c792e9b780b2765", "destination": "lean4/tfqm/HilbertWalkGleasonFinish.contract.score.yaml", "mode": "100644", "source": "HilbertWalkGleasonFinish.contract.score.yaml"}
+{"action": "added", "blob": "b89917b397a27189880042092f1e6e3624702992", "destination": "lean4/tfqm/HilbertWalkGleasonFinish.lean", "mode": "100644", "source": "HilbertWalkGleasonFinish.lean"}
+{"action": "added", "blob": "89f4ebf941f69089f46f2c96c40d8cea45d27957", "destination": "lean4/tfqm/HilbertWalkHadamard.contract.score.yaml", "mode": "100644", "source": "HilbertWalkHadamard.contract.score.yaml"}
+{"action": "added", "blob": "7eabaa1855a40d4b44cf10b762e8bf9ff216704e", "destination": "lean4/tfqm/HilbertWalkHadamard.lean", "mode": "100644", "source": "HilbertWalkHadamard.lean"}
+{"action": "added", "blob": "c870bdc601496f5730f67236b594ea2447ab6b91", "destination": "lean4/tfqm/HilbertWalkInterface.contract.score.yaml", "mode": "100644", "source": "HilbertWalkInterface.contract.score.yaml"}
+{"action": "added", "blob": "4507f53fe53cbb89e2053e0d152212664b2c1f6b", "destination": "lean4/tfqm/HilbertWalkInterface.lean", "mode": "100644", "source": "HilbertWalkInterface.lean"}
