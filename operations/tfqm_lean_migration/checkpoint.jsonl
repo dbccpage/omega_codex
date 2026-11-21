@@ -419,3 +419,8 @@
 {"action": "reused", "blob": "0b52642acf33e6326c743b668adab8e52bf3fc80", "destination": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean", "mode": "100644", "source": "ExactRatBasic.lean"}
 {"action": "added", "blob": "7760796eaf4588f073e2264d426467f590d543cb", "destination": "lean4/tfqm/ExactRatLaws.contract.score.yaml", "mode": "100644", "source": "ExactRatLaws.contract.score.yaml"}
 {"action": "added", "blob": "9e99d1733864f8630878120fc7c3b9a3155a7d9c", "destination": "lean4/tfqm/ExactRatLaws.lean", "mode": "100644", "source": "ExactRatLaws.lean"}
+{"action": "added", "blob": "8da4814a8ce8bb60eef4b5f4694d48e739749a91", "destination": "lean4/tfqm/ExactRatLinear.contract.score.yaml", "mode": "100644", "source": "ExactRatLinear.contract.score.yaml"}
+{"action": "added", "blob": "ee4b4593c34a3570d8c7de8a4a54a50aa5acd9b3", "destination": "lean4/tfqm/ExactRatLinear.lean", "mode": "100644", "source": "ExactRatLinear.lean"}
+{"action": "added", "blob": "ecb3bc79a5d1f1772ed2b13a8488c198b6cb0007", "destination": "lean4/tfqm/ExactRatPoly.contract.score.yaml", "mode": "100644", "source": "ExactRatPoly.contract.score.yaml"}
+{"action": "added", "blob": "8ae9bb8adbd7de21d89c93cb57e10f1cd185452f", "destination": "lean4/tfqm/ExactRatPoly.lean", "mode": "100644", "source": "ExactRatPoly.lean"}
+{"action": "added", "blob": "79a20e83e1c93601c6f615aa1e0b2e43e85a1bc4", "destination": "lean4/tfqm/ExportSzollosiCoefficients.contract.score.yaml", "mode": "100644", "source": "ExportSzollosiCoefficients.contract.score.yaml"}
