@@ -41,7 +41,7 @@ theorem equivalence_at_scale (x y : Nat × Nat) : Eqv Contract x y ↔ x.1 = y.1
   · intro eq
     exact ⟨(y.1,0), eq ▸ toZero x.1 x.2, toZero y.1 y.2⟩
 
-theorem linear_term_verdicts :
+private def linear_term_verdictsFixtures : Prop :=
     (type_of% UseOnceTerms.pos_in_scope) ∧
     (type_of% UseOnceTerms.pos_at_most_once) ∧
     (type_of% UseOnceTerms.pos_at_least_once) ∧
@@ -76,8 +76,21 @@ theorem linear_term_verdicts :
     (type_of% UseOnceTerms.mut_at_most_once) ∧
     (type_of% UseOnceTerms.mut_at_least_once) ∧
     (type_of% UseOnceTerms.mut_copy_kinds) ∧
-    (type_of% UseOnceTerms.mut_type_exact) :=
-  ⟨UseOnceTerms.pos_in_scope,
+    (type_of% UseOnceTerms.mut_type_exact)
+
+open UseOnceTerms in
+theorem linear_term_verdicts :
+    (∀ ctx cp t ty,
+      (inScope ctx cp t = true ∧ atMostOnce ctx cp t = true ∧ atLeastOnce ctx cp t = true ∧
+        copyKinds ctx cp t = true ∧ typeExact ctx cp t ty = true) ↔
+      let (st, inferred) := walk cp t (start ctx)
+      st.okScope = true ∧ st.okOnce = true ∧ (∀ use ∈ st.uses, 1 ≤ use.2) ∧
+        st.okKinds = true ∧ inferred = ty) ∧
+    linear_term_verdictsFixtures := by
+  constructor
+  · intro ctx cp t ty
+    simp [inScope, atMostOnce, atLeastOnce, copyKinds, typeExact]
+  · exact ⟨UseOnceTerms.pos_in_scope,
    UseOnceTerms.pos_at_most_once,
    UseOnceTerms.pos_at_least_once,
    UseOnceTerms.pos_copy_kinds,
@@ -113,7 +126,7 @@ theorem linear_term_verdicts :
    UseOnceTerms.mut_copy_kinds,
    UseOnceTerms.mut_type_exact⟩
 
-theorem sturm_verdicts :
+private def sturm_verdictsFixtures : Prop :=
     (type_of% IsolatedRoots.pos_squarefree) ∧
     (type_of% IsolatedRoots.pos_ends_not_roots) ∧
     (type_of% IsolatedRoots.pos_isolating) ∧
@@ -141,8 +154,20 @@ theorem sturm_verdicts :
     (type_of% IsolatedRoots.mut_squarefree) ∧
     (type_of% IsolatedRoots.mut_ends_not_roots) ∧
     (type_of% IsolatedRoots.mut_isolating) ∧
-    (type_of% IsolatedRoots.mut_values_exact) :=
-  ⟨IsolatedRoots.pos_squarefree,
+    (type_of% IsolatedRoots.mut_values_exact)
+
+open IsolatedRoots in
+theorem sturm_verdicts :
+    (∀ p a b va vb,
+      (squarefree p = true ∧ endsNotRoots p a b = true ∧ isolating p a b = true ∧
+        valuesExact p a b va vb = true) ↔
+      ((chain p).getLastD []).length = 1 ∧ evalP p a ≠ 0 ∧ evalP p b ≠ 0 ∧
+        changes (chain p) a = changes (chain p) b + 1 ∧ evalP p a = va ∧ evalP p b = vb) ∧
+    sturm_verdictsFixtures := by
+  constructor
+  · intro p a b va vb
+    simp [squarefree, endsNotRoots, isolating, valuesExact, and_assoc]
+  · exact ⟨IsolatedRoots.pos_squarefree,
    IsolatedRoots.pos_ends_not_roots,
    IsolatedRoots.pos_isolating,
    IsolatedRoots.pos_values_exact,

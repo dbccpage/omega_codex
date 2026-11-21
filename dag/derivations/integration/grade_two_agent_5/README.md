@@ -70,11 +70,11 @@ Restrictions run from an upper site to a lower one. The curvature on CBA is rBA 
 
 ### OWE-4852
 
-**Open as worded · DER-24852.** After trial division, the implementation accepts a perfect square cofactor regardless of size. At limit 10 the remaining factor 37² exceeds 1000; the output is (1,37). The nonsquare 11²·13 is refused. The owner tests n = f·s² and squarefreeness over the signed range −3000 through 3000, with the explicit zero convention. The literal unconditional refusal needs the additional nonsquare-cofactor hypothesis after exhaustion. [Proof owner](../../../../lean4/Reasoning/GradeTwo/SourceResults.lean#L176) · [Lean receipt](SourceResults.json) · [Intake source](../rust_source_review_2026-11-12/slice_11_probability_state_numbers.md)
+**Open as worded · DER-24852.** After trial division, the implementation accepts a perfect square cofactor regardless of size. At limit 10 the remaining factor 37² exceeds 1000; the output is (1,37). The nonsquare 11²·13 is refused. The owner tests n = f·s² and squarefreeness over the signed range −3000 through 3000, with the explicit zero convention. The literal unconditional refusal needs the additional nonsquare-cofactor hypothesis after exhaustion. [Proof owner](../../../../lean4/Reasoning/GradeTwo/SourceResults.lean#L201) · [Lean receipt](SourceResults.json) · [Intake source](../rust_source_review_2026-11-12/slice_11_probability_state_numbers.md)
 
 ### OWE-6133
 
-**Discharged · DER-26133.** On the recovered term fixtures the source recursively computes leaf and binder uses, checks scope and both multiplicity bounds, applies the copyable-kind rule and compares the computed pair type to the declaration. The positive and negative clause verdicts replay in Lean. [Proof owner](../../../../lean4/Reasoning/GradeTwo/SourceResults.lean#L44) · [Lean receipt](SourceResults.json) · [Intake source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/pfp/infrastructure/tower_evidence/level_engine/v1/payload/use_once_terms/spec.py)
+**Discharged · DER-26133.** On the recovered term fixtures the source recursively computes leaf and binder uses, checks scope and both multiplicity bounds, applies the copyable-kind rule and compares the computed pair type to the declaration. The positive and negative clause verdicts replay in Lean. For every decoded term the five Boolean checks are equivalent to the scope, one-use and copy-kind flags from its traversal, a positive count for every recorded name, and equality of its inferred and declared types. [Proof owner](../../../../lean4/Reasoning/GradeTwo/SourceResults.lean#L82) · [Lean receipt](SourceResults.json) · [Intake source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/pfp/infrastructure/tower_evidence/level_engine/v1/payload/use_once_terms/spec.py)
 
 ### OWE-6136
 
@@ -82,7 +82,7 @@ Restrictions run from an upper site to a lower one. The curvature on CBA is rBA 
 
 ### OWE-6151
 
-**Discharged · DER-26151.** On the supplied rational-polynomial fixtures the source computes a Sturm sequence, filters zero signs at endpoints, verifies squarefreeness and endpoint values, and checks a variation drop of one. The positive, negative and mutation verdicts replay. [Proof owner](../../../../lean4/Reasoning/GradeTwo/SourceResults.lean#L116) · [Lean receipt](SourceResults.json) · [Intake source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/pfp/infrastructure/tower_research/level_engine/payload/isolated_roots/spec.py)
+**Discharged · DER-26151.** On the supplied rational-polynomial fixtures the source computes a Sturm sequence, filters zero signs at endpoints, verifies squarefreeness and endpoint values, and checks a variation drop of one. The positive, negative and mutation verdicts replay. For every decoded polynomial and endpoint pair the four checks are equivalent to a final trimmed Sturm member with one coefficient, two nonzero endpoint values, a variation drop of one, and equality to the two claimed values. [Proof owner](../../../../lean4/Reasoning/GradeTwo/SourceResults.lean#L160) · [Lean receipt](SourceResults.json) · [Intake source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/pfp/infrastructure/tower_research/level_engine/payload/isolated_roots/spec.py)
 
 ### OWE-6366
 
@@ -112,6 +112,8 @@ OWE-07 remains priced. Its links to 4879, 4881 and 4886 are recorded as `motivat
 
 The input recovery script reads PFP `8050c669` and 19L57G1 `217130a6`. It reconstructs the wiring mutation, extracts both probe measures from the hash-checked uncompressed export, rebuilds the graph and its squares, and runs GAP on each table's right regular permutations. GAP 4.14.0 with SmallGrp 1.7.0 returned all four IDs in the registered receipt. The Rust replay rebuilds the four multiplication tables from their product laws and compares their digests. [Recovery script](recover.py) · [Input receipt](finite_inputs.json)
 
+The recovered Lean owners for the use-count and Sturm clauses are byte-identical to the pinned PFP sources. Their Git blob IDs are `53c8787be9502290a1b8941053ea31244dfcf0de` and `8e73e0f7154f5172fa6958f9f8f3ec9f63ebc578`. The recovery command checks both files.
+
 ## Verification
 
 From the repository root, set `D=dag/derivations/integration/grade_two_agent_5` and run the scoped checks.
@@ -120,6 +122,7 @@ From the repository root, set `D=dag/derivations/integration/grade_two_agent_5` 
 for module in Transport Gram Chains SourceResults FiniteEvidence; do
   cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module "Reasoning.GradeTwo.$module" --verify-receipt "$D/$module.json" || exit 1
 done
+python "$D/check_lean_inputs.py"
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g04 --test grade_two_agent_5 --test test_gamma_reconciliation
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p engine_number_theory --lib squarefree_part
 python "$D/recover.py" /path/to/pinned/pfp /path/to/pinned/19L57G1

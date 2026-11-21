@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/GradeTwo/SourceResults.lean",
-  "source_sha256": "018544cd35940bdb249255ea14b670cd7ae7060a2d4a2dd06a87903a562405ce",
+  "source_sha256": "d67e374f84104e7c31ed7ce76dcbdc8c434aefa1896da73e47fea7520a4ac843",
   "direct_imports": {
     "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DendroidalSet.lean": "f64ff0ca87c216ee8c1f3d43470c827fae69688b1feeba37ced8fff3cd9ec945",
     "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/UseOnceTerms.lean": "59769ef527140739d859c5fc6c8bf938edca962ecda379b6db56fa0b48b29766",
@@ -43,7 +43,8 @@
       "propext"
     ],
     "linear_term_verdicts": [
-      "propext"
+      "propext",
+      "Quot.sound"
     ],
     "sturm_verdicts": [
       "propext",

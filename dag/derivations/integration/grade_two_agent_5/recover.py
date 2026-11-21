@@ -15,6 +15,14 @@ PROBES = "research/identification_dual/receipts/full/identification_dual_full.js
 OUT = Path(__file__).with_name("finite_inputs.json")
 
 
+def check_fixture_owners(pfp):
+    recovered = OUT.parent.parent / "recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+    for payload, name in [("use_once_terms", "UseOnceTerms"), ("isolated_roots", "IsolatedRoots")]:
+        original = pfp / WIRE.parent / payload / "lean" / (name + ".lean")
+        if original.read_bytes() != (recovered / (name + ".lean")).read_bytes():
+            raise ValueError(f"Omega fixture owner differs from the pinned PFP source for {name}")
+
+
 def tables(rows, gap):
     result = []
     for row in rows:
@@ -86,6 +94,7 @@ def main():
         actual = subprocess.check_output(["git", "-C", path, "rev-parse", "HEAD"], text=True).strip()
         if actual != rev or subprocess.run(["git", "-C", path, "diff", "--quiet", "HEAD"]).returncode:
             raise ValueError(f"{path} must be a clean checkout of {rev}")
+    check_fixture_owners(args.pfp)
     data = dict(wires=wires(args.pfp), tables=tables(json.loads((args.pfp / CATALOG).read_bytes()), args.gap),
                 probes=probes(args.l57), target7=squares(args.l57.resolve()))
     if args.write:
