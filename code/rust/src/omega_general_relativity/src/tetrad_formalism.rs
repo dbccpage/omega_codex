@@ -1,4 +1,4 @@
-//! `tetrad_formalism` — finite dual-face object for `omega_general_relativity`.
+//! `tetrad_formalism` — finite dual-face object for `engine_general_relativity`.
 //!
 //! AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen).
 //! **AuthorityEffect:** None.
@@ -53,7 +53,7 @@ mod tests {
 }
 
 // Exact invariant envelope.
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/tetrad_formalism.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/tetrad_formalism.rs
 // Claim: urn:omega:gr:tetrad:minkowski-norm:v1
 // AuthorityEffect: None
 
@@ -71,7 +71,7 @@ pub enum MinkowskiLegError {
     NormMismatch { computed: i64, claimed: i64 },
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/tetrad_formalism.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/tetrad_formalism.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:tetrad-formalism:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

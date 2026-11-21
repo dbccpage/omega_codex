@@ -417,7 +417,7 @@ pub fn evaluate_wheeler_dewitt_against_dec_laplacian(
     })
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/quantum_regge.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/quantum_regge.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:quantum-regge:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

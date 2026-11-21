@@ -241,7 +241,7 @@ impl SimplicialDiracOperator {
     }
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/dirac_operator_discrete.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/dirac_operator_discrete.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:dirac-operator-discrete:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

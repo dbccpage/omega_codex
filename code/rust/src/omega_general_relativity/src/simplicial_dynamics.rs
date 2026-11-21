@@ -29,8 +29,8 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_d32bafe4<T> for std::result::Res
 use linear_algebra::backend::basic_matrix::BasicMatrix;
 use linear_algebra::exact_field::{matrix as mx, ExactFieldError};
 use num_traits::{Signed, Zero};
-use omega_lie_theory::cayley::cayley_transform;
-use omega_number_theory::rational::{ri, rq, Rational as Q};
+use engine_lie_theory::cayley::cayley_transform;
+use engine_number_theory::rational::{ri, rq, Rational as Q};
 use serde::Serialize;
 use std::collections::{BTreeMap, BTreeSet};
 pub type V3 = [Q; 3];
@@ -39,7 +39,7 @@ pub enum SimplicialDynamicsError {
     #[error(transparent)]
     Matrix(#[from] ExactFieldError),
     #[error(transparent)]
-    Cayley(#[from] omega_lie_theory::cayley::CayleyError),
+    Cayley(#[from] engine_lie_theory::cayley::CayleyError),
     #[error("a tetrahedron has zero volume")]
     Degenerate,
     #[error("a slice vertex belongs to no tetrahedron")]
@@ -527,7 +527,7 @@ pub fn emit_angular(
     Ok(())
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/simplicial_dynamics.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/simplicial_dynamics.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:simplicial-dynamics:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

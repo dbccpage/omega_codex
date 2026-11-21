@@ -405,7 +405,7 @@ impl DecOperators {
     }
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/dec_laplacian.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/dec_laplacian.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:dec-laplacian:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

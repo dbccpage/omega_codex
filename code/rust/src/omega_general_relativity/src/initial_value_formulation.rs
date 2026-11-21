@@ -160,7 +160,7 @@ pub struct CauchyStepSummary {
     pub total_spatial_volume: f64,
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/initial_value_formulation.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/initial_value_formulation.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:initial-value-formulation:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

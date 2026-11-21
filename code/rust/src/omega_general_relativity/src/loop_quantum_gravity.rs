@@ -4,7 +4,7 @@
 use linear_algebra::backend::basic_matrix::{BasicMatrix, MatrixError};
 use linear_algebra::exact_field::elimination::determinant;
 use num_traits::Zero;
-use omega_number_theory::rational::{ri, Rational};
+use engine_number_theory::rational::{ri, Rational};
 pub const AUTHORITY_FENCE: &str =
     "AuthorityEffect None; not PROVED; not GlobalGreen; finite flux geometry; no continuum admission.";
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
@@ -148,7 +148,7 @@ impl ExactFourSimplex {
     }
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/loop_quantum_gravity.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/loop_quantum_gravity.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:loop-quantum-gravity:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

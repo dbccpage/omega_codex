@@ -1,6 +1,6 @@
 //! Finite discrete spacetime as a simplicial complex.
 //!
-//! Combinatorial carrier is [`omega_homology::simplicial::SimplicialComplex`]
+//! Combinatorial carrier is [`engine_homology::simplicial::SimplicialComplex`]
 //! (canonical face-closed complex). Metric / Regge data live in
 //! [`crate::regge_calculus`].
 //!
@@ -31,8 +31,8 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_a1cc337f<T> for std::result::Res
         }
     }
 }
-use omega_homology::errors::HomologicalError;
-use omega_homology::simplicial::{OrientedSimplex, Simplex, SimplicialComplex};
+use engine_homology::errors::HomologicalError;
+use engine_homology::simplicial::{OrientedSimplex, Simplex, SimplicialComplex};
 
 /// Fence string (proposal).
 pub const AUTHORITY_FENCE: &str =
@@ -60,7 +60,7 @@ impl DiscreteSpacetime {
         }
     }
 
-    /// Build from maximal simplices (auto face-closure via omega_homology).
+    /// Build from maximal simplices (auto face-closure via engine_homology).
     pub fn try_from_maximal(
         maximal: Vec<OrientedSimplex>,
         label: impl Into<String>,
@@ -109,7 +109,7 @@ impl DiscreteSpacetime {
     }
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/discrete_spacetime.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/discrete_spacetime.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:discrete-spacetime:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

@@ -243,7 +243,7 @@ pub fn solve_regge_field_equations_relaxation(
     })
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/field_equation.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/field_equation.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:field-equation:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

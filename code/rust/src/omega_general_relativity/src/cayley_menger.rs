@@ -320,7 +320,7 @@ pub fn simplex_volume_derivative_wrt_squared_edge(
     Ok((sign * cof) / denom)
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/cayley_menger.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/cayley_menger.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:cayley-menger:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

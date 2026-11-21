@@ -4,8 +4,8 @@ pub const AUTHORITY_FENCE: &str =
     "AuthorityEffect None; not PROVED; not GlobalGreen; finite causal set; no continuum admission.";
 use num_bigint::BigInt;
 use num_traits::Zero;
-use omega_homology::finite_poset::{FinitePoset, PosetError};
-use omega_number_theory::rational::Rational;
+use engine_homology::finite_poset::{FinitePoset, PosetError};
+use engine_number_theory::rational::Rational;
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct CausalSet {
@@ -76,7 +76,7 @@ impl CausalSet {
     }
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/causal_set.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/causal_set.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:causal-set:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

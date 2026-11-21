@@ -68,7 +68,7 @@ pub enum TriangleEulerError {
     Euler { euler: i32 },
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/schlafli.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/schlafli.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:schlafli:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

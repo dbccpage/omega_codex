@@ -204,7 +204,7 @@ pub fn pentachoron_dihedral_angle_at_triangle(
     Ok((ab / (aa.sqrt() * bb.sqrt())).clamp(-1.0, 1.0).acos())
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/dihedral_angles.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/dihedral_angles.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:dihedral-angles:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

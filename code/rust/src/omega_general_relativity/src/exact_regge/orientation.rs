@@ -33,7 +33,7 @@ pub fn tetra_boundary_of_pentatope(pentatope: [u32; 5]) -> [([u32; 4], i8); 5] {
     ]
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/exact_regge/orientation.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/exact_regge/orientation.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:orientation:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

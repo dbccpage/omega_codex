@@ -97,7 +97,7 @@ pub enum GaussBonnetError {
     Overflow,
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/scalar_curvature.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/scalar_curvature.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:scalar-curvature:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

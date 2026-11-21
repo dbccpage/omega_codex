@@ -1,13 +1,13 @@
 //! `omega_general_relativity` — domain dual-face GR crate.
 //!
 //! **Deepened (finite Regge / simplicial):**
-//! - [`discrete_spacetime`] — face-closed complex via `omega_homology::simplicial`
+//! - [`discrete_spacetime`] — face-closed complex via `engine_homology::simplicial`
 //! - [`regge_calculus`] — edge lengths, vertex deficits, 2D Regge action
 //! - [`scalar_curvature`] — deficit carriers
 //! - [`einstein_hilbert_action`] — f64 face; not the exact proxy (the sum of area_squared times kappa)
 //!
 //! **No separate `omega_simplex` crate:** simplicial complexes already live in
-//! `omega_homology::simplicial` (`Simplex`, `OrientedSimplex`, `SimplicialComplex`).
+//! `engine_homology::simplicial` (`Simplex`, `OrientedSimplex`, `SimplicialComplex`).
 //!
 //! Remaining modules may still be shape scaffolds. AuthorityEffect: None.
 //! Not continuum GR. Not PROVED / GlobalGreen.
@@ -38,6 +38,10 @@ pub mod exact_regge;
 pub mod field_equation;
 pub mod gauge_transformation;
 pub mod hamiltonian_constraint;
+pub mod hinge {
+    pub use crate::certified_dihedral;
+    pub use crate::metric_hinge_transport;
+}
 pub mod holonomy;
 pub mod initial_value_formulation;
 pub mod loop_quantum_gravity;
@@ -75,7 +79,7 @@ pub enum EdgeCountError {
     Overflow,
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/lib.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/lib.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:lib:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
@@ -127,5 +131,12 @@ mod simplex_edge_tests {
     fn a_4_simplex_has_ten_edges() {
         let edges = SimplexEdgeCount::try_complete(5);
         assert!(matches!(edges, Ok(ref e) if e.edges() == 10));
+    }
+}
+
+#[cfg(feature = "tfqm-errors")]
+impl From<tfqm_linear_algebra::linear_algebra::ExactFieldError> for simplicial_dynamics::SimplicialDynamicsError {
+    fn from(error: tfqm_linear_algebra::linear_algebra::ExactFieldError) -> Self {
+        Self::Matrix(tfqm_linear_algebra::provider::provider_error(error))
     }
 }

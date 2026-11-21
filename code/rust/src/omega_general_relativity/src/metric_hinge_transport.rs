@@ -10,7 +10,7 @@ use crate::certified_dihedral::{
 use linear_algebra::regge_exact::So4;
 use num_rational::BigRational as Q;
 use num_traits::{One, Zero};
-use omega_number_theory::{certified_angles::validate_rational, rational::sqrt_exact};
+use engine_number_theory::{certified_angles::validate_rational, rational::sqrt_exact};
 use thiserror::Error;
 
 #[derive(Debug, Error)]
@@ -144,7 +144,7 @@ impl MetricHingeTransport {
     }
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/metric_hinge_transport.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/metric_hinge_transport.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:metric-hinge-transport:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

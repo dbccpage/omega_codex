@@ -52,7 +52,7 @@ pub(super) enum Lex4Error {
     NotARearrangement { index: usize },
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/exact_regge/permute.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/exact_regge/permute.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:permute:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

@@ -15,7 +15,7 @@ use crate::cayley_menger::simplex_volume_cayley_menger;
 use crate::dec_laplacian::DecOperators;
 use crate::dihedral_angles::pentachoron_dihedral_angle_at_triangle;
 use crate::regge_calculus::{EdgeLengthMetric, ReggeError, DEFAULT_TOL};
-use omega_homology::simplicial::{OrientedSimplex, SimplicialComplex};
+use engine_homology::simplicial::{OrientedSimplex, SimplicialComplex};
 use serde::{Deserialize, Serialize};
 
 /// Detailed breakdown of 4D Regge action evaluation.
@@ -506,7 +506,7 @@ impl ReggeTriangulation4D {
     }
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/regge_4d.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/regge_4d.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:regge-4d:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

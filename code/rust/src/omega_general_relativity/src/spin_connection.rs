@@ -1,4 +1,4 @@
-//! `spin_connection` — finite dual-face object for `omega_general_relativity`.
+//! `spin_connection` — finite dual-face object for `engine_general_relativity`.
 //!
 //! AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen).
 //! **AuthorityEffect:** None.
@@ -69,7 +69,7 @@ pub enum SkewConnectionError {
     Overflow,
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/spin_connection.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/spin_connection.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:spin-connection:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

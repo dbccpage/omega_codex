@@ -1,6 +1,6 @@
 //! Finite **2D Regge calculus** on a simplicial complex.
 //!
-//! Combinatorial complex: [`omega_homology::simplicial`] (no separate
+//! Combinatorial complex: [`engine_homology::simplicial`] (no separate
 //! `omega_simplex` crate — homology already owns face-closed complexes).
 //!
 //! Metric: positive edge lengths with triangle inequalities.
@@ -39,8 +39,8 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_96a5827b<T> for std::result::Res
     }
 }
 use crate::discrete_spacetime::DiscreteSpacetime;
-use omega_homology::errors::HomologicalError;
-use omega_homology::simplicial::{OrientedSimplex, Simplex, SimplicialComplex};
+use engine_homology::errors::HomologicalError;
+use engine_homology::simplicial::{OrientedSimplex, Simplex, SimplicialComplex};
 use std::collections::BTreeMap;
 
 /// Fence string (proposal).
@@ -85,7 +85,7 @@ pub enum ReggeError {
     Computation(String),
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/regge_calculus.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/regge_calculus.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:regge-calculus:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

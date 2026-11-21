@@ -1,4 +1,4 @@
-//! `bi_crossed_product` — finite dual-face object for `omega_general_relativity`.
+//! `bi_crossed_product` — finite dual-face object for `engine_general_relativity`.
 //!
 //! AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen).
 //! **AuthorityEffect:** None.
@@ -69,7 +69,7 @@ pub enum MatchError {
     Overflow,
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/bi_crossed_product.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/bi_crossed_product.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:bi-crossed-product:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

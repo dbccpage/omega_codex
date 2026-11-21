@@ -164,7 +164,7 @@ pub fn compute_discrete_curvature_field_4d(
     })
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/ricci_curvature.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/ricci_curvature.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:ricci-curvature:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

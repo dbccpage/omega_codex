@@ -76,7 +76,7 @@ fn sorted_tetra(mut tetra: [u32; 4]) -> [u32; 4] {
     tetra
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/exact_regge/closure.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/exact_regge/closure.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:closure:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

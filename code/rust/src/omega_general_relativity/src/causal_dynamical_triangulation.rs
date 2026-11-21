@@ -1,4 +1,4 @@
-//! `causal_dynamical_triangulation` — finite dual-face object for `omega_general_relativity`.
+//! `causal_dynamical_triangulation` — finite dual-face object for `engine_general_relativity`.
 //!
 //! AUTHORING_QUALITY: human_llm_best_effort_slop (best-effort dual-face scaffold; not human-canon math; not PROVED; not GlobalGreen).
 //! **AuthorityEffect:** None.
@@ -67,7 +67,7 @@ pub enum TriangulationCensusError {
     Overflow,
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/causal_dynamical_triangulation.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/causal_dynamical_triangulation.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:causal-dynamical-triangulation:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

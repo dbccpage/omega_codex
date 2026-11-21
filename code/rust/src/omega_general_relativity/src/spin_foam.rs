@@ -27,7 +27,7 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_69e80abb<T> for std::result::Res
         }
     }
 }
-use omega_number_theory::quadratic::Quadratic;
+use engine_number_theory::quadratic::Quadratic;
 pub type IsingScalar = Quadratic<2>;
 pub const AUTHORITY_FENCE: &str =
     "AuthorityEffect None; not PROVED; not GlobalGreen; exact finite recoupling; no continuum admission.";
@@ -248,7 +248,7 @@ impl SpinFoam {
     }
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/spin_foam.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/spin_foam.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:spin-foam:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

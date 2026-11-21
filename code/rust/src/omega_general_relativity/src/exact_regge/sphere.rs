@@ -97,7 +97,7 @@ fn chart_coords(point: &[u32; 5], free: &[usize; 4]) -> [BigRational; 4] {
     std::array::from_fn(|slot| q_i64(i64::from(point[free[slot]])))
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/exact_regge/sphere.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/exact_regge/sphere.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:sphere:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

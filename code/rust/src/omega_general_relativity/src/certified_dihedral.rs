@@ -6,7 +6,7 @@
 use linear_algebra::regge_exact::{determinant, solve};
 use num_rational::BigRational as Q;
 use num_traits::Zero;
-use omega_number_theory::certified_angles::{
+use engine_number_theory::certified_angles::{
     atan_enclosure, pi_enclosure, sqrt_enclosure, validate_precision, validate_rational, AngleError,
 };
 use std::collections::{BTreeMap, BTreeSet};
@@ -25,7 +25,7 @@ pub enum GeometryError {
 }
 
 // No new kernel dependency: number theory exposes the shared Interval type.
-pub use omega_number_theory::certified_angles::RationalInterval;
+pub use engine_number_theory::certified_angles::RationalInterval;
 
 #[derive(Debug, Clone)]
 pub struct DihedralEnclosure {
@@ -280,7 +280,7 @@ pub fn deficit_enclosure(
     })
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/certified_dihedral.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/certified_dihedral.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:certified-dihedral:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.

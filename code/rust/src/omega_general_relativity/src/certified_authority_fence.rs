@@ -1,8 +1,8 @@
 //! The PROVED/GlobalGreen fence, discharged structurally.
 //!
 //! A carrier in this crate cannot mint authority. `CertifiedAuthority` is
-//! defined in `omega_types`, its sole constructor demands a matching
-//! `DescentWitness` and an `IsAuth` token, and `omega_types` is not in this
+//! defined in `engine_types`, its sole constructor demands a matching
+//! `DescentWitness` and an `IsAuth` token, and `engine_types` is not in this
 //! crate's dependency closure. That is a property of the build graph rather
 //! than a convention anyone has to honour: adding the dependency to any
 //! manifest on the path turns this test red.
@@ -13,8 +13,8 @@
 //!
 //! Dev edges are followed from this crate only. A dependency's own
 //! dev-dependencies are never linked into anything this crate builds --
-//! `omega_homology` and `omega_functional` both dev-depend on
-//! `omega_contracts`, which does reach `omega_types`, so following those edges
+//! `engine_homology` and `engine_functional` both dev-depend on
+//! `engine_contracts`, which does reach `engine_types`, so following those edges
 //! would report a violation that cannot occur.
 //!
 //! AuthorityEffect: None.
@@ -23,15 +23,15 @@ use std::collections::{BTreeSet, VecDeque};
 use std::path::{Path, PathBuf};
 
 /// The crate that defines `CertifiedAuthority`.
-const AUTHORITY_CRATE: &str = "omega_types";
+const AUTHORITY_CRATE: &str = "engine_types";
 
 /// Pinned so that re-homing the type cannot quietly make this fence vacuous.
 const AUTHORITY_TYPE_DECL: &str = "pub struct CertifiedAuthority";
 
-/// Reached only through `omega_homology`, never directly. A traversal that
+/// Reached only through `engine_homology`, never directly. A traversal that
 /// stopped at direct dependencies would fail here rather than satisfy the
 /// negative assertion below for the wrong reason.
-const MUST_REACH: &[&str] = &["linear_algebra", "omega_homotopy_type_theory"];
+const MUST_REACH: &[&str] = &["linear_algebra", "engine_homotopy_type_theory"];
 
 /// Every carrier's fence opens with this. The tail after it is per-module.
 const FENCE_PREFIX: &str = "AuthorityEffect None; not PROVED; not GlobalGreen;";
@@ -98,18 +98,22 @@ fn is_negated(before: &str) -> bool {
         .any(|word| NEGATORS.contains(&word.trim_matches(|c: char| !c.is_alphanumeric())))
 }
 
-/// The fence names `omega_types` as the crate to stay clear of. If
+/// The fence names `engine_types` as the crate to stay clear of. If
 /// `CertifiedAuthority` is ever re-homed, that name goes stale and the negative
 /// assertion starts passing for no reason at all.
 fn assert_authority_type_still_lives(root: &Path) {
-    let source = root
-        .parent()
-        .expect("crate directory has a parent")
-        .join(AUTHORITY_CRATE)
+    let Some(src_root) = root.parent() else {
+        panic!("crate directory {root:?} has no parent");
+    };
+    let source = src_root
+        .join("core")
+        .join("types")
         .join("src")
         .join("authority.rs");
-    let text =
-        std::fs::read_to_string(&source).unwrap_or_else(|err| panic!("read {source:?}: {err}"));
+    let text = match std::fs::read_to_string(&source) {
+        Ok(text) => text,
+        Err(err) => panic!("read {source:?}: {err}"),
+    };
     assert!(
         text.contains(AUTHORITY_TYPE_DECL),
         "{AUTHORITY_TYPE_DECL} is no longer in {source:?}; this fence is \
@@ -306,7 +310,7 @@ fn no_carrier_in_this_crate_can_reach_certified_authority() {
     assert_certified_authority_unreachable();
 }
 
-// Origin: omega_engine/crates_rs/omega_general_relativity/src/certified_authority_fence.rs
+// Origin: code/rust/src/engine/engine_general_relativity/src/certified_authority_fence.rs
 // Claim: urn:omega:crates_rs:omega-general-relativity:certified-authority-fence:l4-production-boundary:v1
 // AuthorityEffect: None
 // Scope Fence: Does not claim authority promotion outside declared finite bounds.
