@@ -1,0 +1,41 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/IncidenceCountermodels.lean",
+  "source_sha256": "5eac48e064f20db67dd7f8a79ef584b51e139231dfafdb82643af485e67d1b70",
+  "direct_imports": {
+    "lean4/IncidenceIdentity.lean": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd"
+  },
+  "import_closure": {
+    "lean4/IncidenceIdentity.lean": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 8,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "factors_of_respects": [
+      "Quot.sound"
+    ],
+    "equal_on_link": [
+      "Quot.sound"
+    ],
+    "single_link_descent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "crossed_link_descent": [
+      "Quot.sound"
+    ],
+    "incompatible_possibilities": [],
+    "section_round_trip": [],
+    "three_point_section": [
+      "propext"
+    ],
+    "failed_involution_needs_three": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "0aa137fec60226460ae6307a1d27bf1edfd3f197c318bfd1fbe674800254ce27"
+}

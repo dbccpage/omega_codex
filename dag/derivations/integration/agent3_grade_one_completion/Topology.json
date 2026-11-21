@@ -1,0 +1,29 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/Topology.lean",
+  "source_sha256": "9202e389f37786c227904a4f70c8a6df4254b68f3d4e2e81faf4d90bec30337b",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4/Topology50.lean": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4/Topology50.lean": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 4,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "thm_05_isClosed_union_laws": [
+      "propext",
+      "Quot.sound"
+    ],
+    "thm_23_continuous_comp": [],
+    "thm_40_isHomeo_trans": [],
+    "open_intersection_closed_complement": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+}

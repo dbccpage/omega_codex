@@ -1,0 +1,8 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/owe_3095"
+
+[[lean_lib]]
+name = "Owe3095"
+srcDir = "lean4"
+roots = ["Owe3095.ClockCore", "Owe3095.IndexedIntervals"]

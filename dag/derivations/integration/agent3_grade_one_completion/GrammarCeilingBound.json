@@ -1,0 +1,27 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/GrammarCeilingBound.lean",
+  "source_sha256": "a60b6d30c9568d1ba39bf30c1b4fe252b104083159ecf031fe8f8fe576865e53",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/GrammarCeiling.lean": "54eb7a815ed7e6db69c45d765eb12d087f5ed0e4b4308aa27adae88e1c97c1ae"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Expressivity.lean": "cb6ea864c35aed2c0d74f99255b41d210761ed8618a0316e57d8589a873c6117",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/GrammarCeiling.lean": "54eb7a815ed7e6db69c45d765eb12d087f5ed0e4b4308aa27adae88e1c97c1ae"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 1,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "expressivity_norm_le_grammar_ceiling": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+}

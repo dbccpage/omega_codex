@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/BinaryReceiptControls.lean",
+  "source_sha256": "7c7dfc49aef15e9f316efb74633daf2cf7b1d09fca6dc6dc04adac0ee1b9cd96",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 5,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "full_reset_merges": [],
+    "swap_and_reset": [],
+    "deletion_countermodels": [],
+    "binary_and_ternary_faults": [
+      "propext"
+    ],
+    "no_downstream_refinement": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "0aa137fec60226460ae6307a1d27bf1edfd3f197c318bfd1fbe674800254ce27"
+}
