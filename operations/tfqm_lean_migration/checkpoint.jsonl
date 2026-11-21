@@ -2419,3 +2419,8 @@
 {"action": "added", "blob": "ece5ef00c8283489f9624a1ae5593cfc602a4785", "destination": "lean4/tfqm/WdpProtectedQuestions.lean.doc.yaml", "mode": "100644", "source": "WdpProtectedQuestions.lean.doc.yaml"}
 {"action": "added", "blob": "74a1bbe0662a40112507e1a25198f7b44942d8a3", "destination": "lean4/tfqm/WdpQuotientSequence.contract.score.yaml", "mode": "100644", "source": "WdpQuotientSequence.contract.score.yaml"}
 {"action": "added", "blob": "4f6ffeb090aaba48fc09a1df7fdc62db81722aec", "destination": "lean4/tfqm/WdpQuotientSequence.lean", "mode": "100644", "source": "WdpQuotientSequence.lean"}
+{"action": "added", "blob": "4fed4fd59d40eb10b4906f5fa50a5b9116394bda", "destination": "lean4/tfqm/WdpQuotientSequence.lean.doc.yaml", "mode": "100644", "source": "WdpQuotientSequence.lean.doc.yaml"}
+{"action": "added", "blob": "2c80ad965115740b2bc1c7597bad316bb5f995e5", "destination": "lean4/tfqm/WeightedL1Duality.contract.score.yaml", "mode": "100644", "source": "WeightedL1Duality.contract.score.yaml"}
+{"action": "added", "blob": "25d493b36d3d0fdac89c89f873ce11946e2f7f5b", "destination": "lean4/tfqm/WeightedL1Duality.lean", "mode": "100644", "source": "WeightedL1Duality.lean"}
+{"action": "added", "blob": "8fe75a4eda93986f05cb40ad821e8aff726bc4c4", "destination": "lean4/tfqm/WeylCcrResidual.contract.score.yaml", "mode": "100644", "source": "WeylCcrResidual.contract.score.yaml"}
+{"action": "added", "blob": "9413b8e393643b72e2218dc0d34627e6bc0609cf", "destination": "lean4/tfqm/WeylCcrResidual.lean", "mode": "100644", "source": "WeylCcrResidual.lean"}
