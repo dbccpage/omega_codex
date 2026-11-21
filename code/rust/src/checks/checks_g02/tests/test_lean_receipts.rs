@@ -460,6 +460,40 @@ fn test_mutation_table_matches_current_sources() {
 
 static LEAN_LOCK: Mutex<()> = Mutex::new(());
 
+#[test]
+fn scoped_project_checks_lakes_resolved_import_source() {
+    if !lean_mutations_enabled("scoped_project_checks_lakes_resolved_import_source") {
+        return;
+    }
+    let _serial = LEAN_LOCK.lock().unwrap_or_else(|e| e.into_inner());
+    let tmp = TempDir::new_in(&repo_path(".lake/mutation-tests"), "scoped-import-").unwrap();
+    let root = tmp.path();
+    std::fs::copy(repo_path("lean-toolchain"), root.join("lean-toolchain")).unwrap();
+    for dir in ["lean4", "alternate"] {
+        std::fs::create_dir(root.join(dir)).unwrap();
+        std::fs::write(root.join(dir).join("FixtureInput.lean"), "theorem input_ok : True := trivial\n").unwrap();
+    }
+    std::fs::write(root.join("lean4/FixtureResult.lean"),
+        "import FixtureInput\nnamespace FixtureResult\ntheorem result_ok : True := input_ok\nend FixtureResult\n").unwrap();
+    let set_input_root = |dir: &str| {
+        let project = format!(
+            "name = \"scoped_fixture\"\n[[lean_lib]]\nname = \"FixtureResult\"\nsrcDir = \"lean4\"\n\
+             [[lean_lib]]\nname = \"FixtureInput\"\nsrcDir = \"{dir}\"\n"
+        );
+        std::fs::write(root.join("lakefile.toml"), project).unwrap();
+    };
+    let config = ModuleConfig {
+        module: "FixtureResult".into(), namespace: "FixtureResult.".into(),
+        allowed_axioms: BTreeSet::new(), imports: vec!["FixtureInput".into()],
+        receipt: "FixtureResult.json".into(), standalone: false, scoped_lakefile: Some("lakefile.toml".into()),
+    };
+    set_input_root("lean4");
+    assert_eq!(check(root, &config).unwrap().value()["theorems_checked"], 1);
+    set_input_root("alternate");
+    let error = check(root, &config).err().expect("Lake selected a different import source");
+    assert!(error.contains("Scoped Lake source path mismatch for FixtureInput"), "{error}");
+}
+
 fn lean_mutations_enabled(test: &str) -> bool {
     if std::env::var("OMEGA_TEST_LEAN_MUTATIONS").as_deref() == Ok("1") {
         return true;

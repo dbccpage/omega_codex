@@ -613,6 +613,41 @@ fn run_lake(root: &Path, config: &ModuleConfig, args: &[&str]) -> Result<(bool, 
     run(root, "lake", args)
 }
 
+/// Match the scoped project's module graph and source paths to the files being hashed.
+fn verify_scoped_sources(root: &Path, config: &ModuleConfig, closure: &BTreeMap<String, String>) -> Result<(), String> {
+    let query = |targets: &[String]| -> Result<String, String> {
+        let mut args = vec!["query", "--json"];
+        args.extend(targets.iter().map(String::as_str));
+        let (ok, stdout, stderr) = run_lake(root, config, &args)?;
+        if !ok {
+            return Err(format!("Cannot resolve scoped Lake sources: {stdout}{stderr}"));
+        }
+        Ok(stdout)
+    };
+    let imports = query(&[format!("+{}:transImports", config.module)])?;
+    let mut modules: Vec<String> = serde_json::from_str(&imports).map_err(|e| format!("Invalid Lake import list: {e}"))?;
+    let imported_files: BTreeSet<_> = modules.iter().map(|m| module_source_rel(m)).collect();
+    if imported_files.len() != closure.len() || !imported_files.iter().all(|p| closure.contains_key(p)) {
+        return Err(format!("Scoped Lake import closure differs from the receipt sources for {}", config.module));
+    }
+    modules.push(config.module.clone());
+    let targets: Vec<_> = modules.iter().map(|m| format!("+{m}:lean")).collect();
+    let output = query(&targets)?;
+    let paths: Vec<_> = serde_json::Deserializer::from_str(&output)
+        .into_iter::<std::path::PathBuf>().collect::<Result<_, _>>().map_err(|e| format!("Invalid Lake source path: {e}"))?;
+    if paths.len() != modules.len() {
+        return Err(format!("Incomplete scoped Lake source paths for {}", config.module));
+    }
+    for (module, resolved) in modules.iter().zip(paths) {
+        let expected = root.join(module_source_rel(module));
+        let canonical = |p: &Path| p.canonicalize().map_err(|e| format!("{}: {e}", p.display()));
+        if canonical(&root.join(&resolved))? != canonical(&expected)? {
+            return Err(format!("Scoped Lake source path mismatch for {module}: {} vs {}", resolved.display(), expected.display()));
+        }
+    }
+    Ok(())
+}
+
 /// Run the census for one module. A Lake module is imported from the Lake build; a
 /// standalone module (toolchain imports only) is first compiled to an .olean in a
 /// temporary directory under `.lake/`.
@@ -695,6 +730,9 @@ pub fn check(root: &Path, config: &ModuleConfig) -> Result<Receipt, String> {
     };
     let lakefile_before = lakefile_digest()?;
     let closure_before = import_closure(root, module);
+    if config.scoped_lakefile.is_some() {
+        verify_scoped_sources(root, config, &closure_before)?;
+    }
     if config.standalone {
         if !closure_before.is_empty() {
             return Err("A standalone proof must use only Lean toolchain imports".into());

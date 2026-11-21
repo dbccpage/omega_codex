@@ -2,7 +2,9 @@
 
 All 50 obligations have a Lean discharge. The 49 new owners use the reserved ID corresponding to each row. OWE-4314 uses DER-16400, leaving DER-16529 free. OWE-4317 and OWE-4318 reuse the component results of DER-16401. The new owners add coarsening and the obstruction under failure of congruence, respectively.
 
-The pinned assignment is at `aa3cda4d8ed9d72c9ca8c7232d4fed8f5c23ef45`. Registration uses main at `f6431468138b59a607ec13af338e9dc34481fa9a`. Its graph and verification inputs match those replayed at `714354738eb95173dda0672fcc150c34e061dfdf`. Each source below matches the digest in the intake record. For the first 14 rows, the native LGGR module carries the same declarations as the shared kernel. The regime and Anomalon imports resolve directly to the recovered files. [Assignment](https://github.com/dbccpage/omega_codex/blob/aa3cda4d8ed9d72c9ca8c7232d4fed8f5c23ef45/dag/derivations/integration/parallel_50_4305_4354/README.md) · [Native proofs](../../../../lean4/Reasoning/RecoveredStructures.lean) · [Exact theorem types](Statements.lean) · [Source hashes and transitive axioms](RecoveredStructures.json)
+The pinned assignment is at `aa3cda4d8ed9d72c9ca8c7232d4fed8f5c23ef45`. Registration uses main at `2dde08f2fc4ff1ddf02a123af4591cc4730a64c4`. Each source below matches the digest in the intake record. For the first 14 rows, the native LGGR module carries the same declarations as the shared kernel. The regime and Anomalon imports resolve directly to the recovered files. [Assignment](https://github.com/dbccpage/omega_codex/blob/aa3cda4d8ed9d72c9ca8c7232d4fed8f5c23ef45/dag/derivations/integration/parallel_50_4305_4354/README.md) · [Native proofs](../../../../lean4/Reasoning/RecoveredStructures.lean) · [Exact theorem types](Statements.lean) · [Source hashes and transitive axioms](RecoveredStructures.json)
+
+The derived input column follows the assignment's existing edge into each obligation. The owner identifies the checked result that discharges it. Each theorem's hypotheses appear in the linked statement file.
 
 | Target | Owner | Derived input | Result on the stated terms | Source |
 | --- | --- | --- | --- | --- |
@@ -67,7 +69,9 @@ The first nine rows concern integer arithmetic. The premises supply the inequali
 
 The scoped project uses Lean 4.33.0 and the 39 repository sources in the new receipt’s import closure. Lean checked 107 new declarations and the two reused declarations of DER-16400. Of the 107, 17 use no axioms, 18 use only `propext`, five use only `Quot.sound`, and 67 use both. Both reused declarations use `propext` and `Quot.sound`. [Existing descent receipt](../shortlist_44/QuotientFactors.json)
 
-Both receipts reproduced. The DAG validator accepted 3,930 nodes and 8,927 edges on the registration base. The open queue fell from 2,378 to 2,328. All 56 selected Rust tests passed across receipt verification, the terms ledger, graph mutations, both audit catalogs and the end-to-end graph checks.
+The scoped checker asks Lake for its transitive imports and the resolved source path for each import and the target. It compares those paths with the repository files whose hashes appear in the receipt. The source-resolution regression checks both a matching project and a project that selects a second copy of an imported file with identical bytes.
+
+Both receipts reproduced. The DAG validator accepted 4,070 nodes and 9,349 edges on the rebased packet. The open queue fell from 2,202 to 2,152. The selected Rust tests cover receipt verification, the terms ledger, graph mutations, both audit catalogs and the end-to-end graph checks.
 
 Run from the repository root.
 
@@ -78,4 +82,10 @@ lake -f dag/derivations/integration/parallel_50_4305_4354/lakefile.toml env lean
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts recovered_structures_discharge_the_assigned_claims
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts scoped_project_receipt_binds_its_lake_configuration
+```
+
+To replay the source-resolution regression, set `OMEGA_TEST_LEAN_MUTATIONS=1` and run the following test.
+
+```text
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts scoped_project_checks_lakes_resolved_import_source
 ```
