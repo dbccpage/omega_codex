@@ -2,6 +2,19 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.GradeTwoAgentSix",
+      "namespace": "Reasoning.GradeTwoAgentSix",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeOne.FiniteGraphs"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+      "scoped_project": true
+    },
+    {
       "module": "WitnessedDifference.ClockComparison",
       "namespace": "WitnessedDifference.ClockComparison",
       "allowed_axioms": [
