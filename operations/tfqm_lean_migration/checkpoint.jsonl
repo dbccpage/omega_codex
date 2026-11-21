@@ -159,3 +159,8 @@
 {"action": "added", "blob": "57b80dc1a2c86c9885cce9ebc1c69ec63eecc729", "destination": "lean4/tfqm/BuildabilitySetS.contract.score.yaml", "mode": "100644", "source": "BuildabilitySetS.contract.score.yaml"}
 {"action": "added", "blob": "04c5c7f01b9f5c03415d378e539ff2d88babe0bc", "destination": "lean4/tfqm/BuildabilitySetS.lean", "mode": "100644", "source": "BuildabilitySetS.lean"}
 {"action": "added", "blob": "04cae0d6beae780ab1642de20461680e7cd81395", "destination": "lean4/tfqm/CADBranch.contract.score.yaml", "mode": "100644", "source": "CADBranch.contract.score.yaml"}
+{"action": "added", "blob": "209252c57772eab0faf12f8dd003fd2193030e01", "destination": "lean4/tfqm/CADBranch.lean", "mode": "100644", "source": "CADBranch.lean"}
+{"action": "reused", "blob": "fe76524c8950c17830501c27949ab42891654028", "destination": "lean4/CHSHNormAdmission.contract.score.yaml", "mode": "100644", "source": "CHSHNormAdmission.contract.score.yaml"}
+{"action": "reused", "blob": "f6dfe37043bf9db5b4d9266558b9d9cc87432c79", "destination": "lean4/CHSHNormAdmission.lean", "mode": "100644", "source": "CHSHNormAdmission.lean"}
+{"action": "added", "blob": "15daf8920bb9204948095f0b282cc943e9dec741", "destination": "lean4/tfqm/CabelloSignPolytope.contract.score.yaml", "mode": "100644", "source": "CabelloSignPolytope.contract.score.yaml"}
+{"action": "added", "blob": "e9e9380a75ede063f09acaed2393f745e21ee7a4", "destination": "lean4/tfqm/CabelloSignPolytope.lean", "mode": "100644", "source": "CabelloSignPolytope.lean"}
