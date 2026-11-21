@@ -1,0 +1,9 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade_one_receipts"
+defaultTargets = ["GradeOneReceipts"]
+
+[[lean_lib]]
+name = "GradeOneReceipts"
+srcDir = "lean4"
+roots = ["IncidenceIdentity", "Reasoning.IncidenceCountermodels", "Reasoning.BinaryReceiptControls"]
