@@ -1,5 +1,5 @@
-#[test]
-fn quadratic_encoding_checks_all_declared_pairs() {
+//! Replay the finite question-preserving quadratic encoding in the locked TFQM workspace.
+fn main() {
     let report = tfqm_wdp::question_preserving_encoding::experiment().unwrap();
     assert_eq!(report["candidate_count"], 125);
     assert_eq!(report["task_count"], 225);
@@ -11,4 +11,9 @@ fn quadratic_encoding_checks_all_declared_pairs() {
     for row in report["tasks"].as_array().unwrap() {
         assert_eq!(row["direct_reconstruction_checker_calls"], row["cochain_reconstruction_checker_calls"]);
     }
+}
+
+#[test]
+fn quadratic_encoding_checks_all_declared_pairs() {
+    main();
 }
