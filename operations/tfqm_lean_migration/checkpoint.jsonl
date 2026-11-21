@@ -2059,3 +2059,8 @@
 {"action": "added", "blob": "1c06dbb96b9134f6bcbded1b59c21857cdfd389b", "destination": "lean4/tfqm/QcRepairQueue.lean.doc.yaml", "mode": "100644", "source": "QcRepairQueue.lean.doc.yaml"}
 {"action": "reused", "blob": "5a65ddee7141be91fa7bc73ad2193ac4b160b57d", "destination": "lean4/QcSelfObstruction.contract.score.yaml", "mode": "100644", "source": "QcSelfObstruction.contract.score.yaml"}
 {"action": "reused", "blob": "b423011dc200477ef0dd8c3954db8e42f4eee799", "destination": "lean4/QcSelfObstruction.lean", "mode": "100644", "source": "QcSelfObstruction.lean"}
+{"action": "added", "blob": "82cdfb9b14887f7971bd8248be8142e591d9816e", "destination": "lean4/tfqm/QcSelfObstruction.lean.doc.yaml", "mode": "100644", "source": "QcSelfObstruction.lean.doc.yaml"}
+{"action": "added", "blob": "02765bedb70a8bc8bf6ccd11966bbadb0650ce99", "destination": "lean4/tfqm/QuadIncompatibility.contract.score.yaml", "mode": "100644", "source": "QuadIncompatibility.contract.score.yaml"}
+{"action": "added", "blob": "9c021bb0e6f70844634d46fb544c98b2ac5f14fc", "destination": "lean4/tfqm/QuadIncompatibility.lean", "mode": "100644", "source": "QuadIncompatibility.lean"}
+{"action": "added", "blob": "912a13dd31beeca54b0b89f46e906f9ef1ce9dd5", "destination": "lean4/tfqm/QuadraticGaussReduction.contract.score.yaml", "mode": "100644", "source": "QuadraticGaussReduction.contract.score.yaml"}
+{"action": "added", "blob": "e4af997fcc9127eef7e114ac502f312234768310", "destination": "lean4/tfqm/QuadraticGaussReduction.lean", "mode": "100644", "source": "QuadraticGaussReduction.lean"}
