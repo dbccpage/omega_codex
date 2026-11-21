@@ -229,12 +229,16 @@ fn adapters(src: &Source, out: &mut String) -> Result<()> {
             "# Research-grade adapter; AuthorityEffect: None; not a production verifier.\n",
             "# Rust port pending; source custody is recorded in the Level Engine migration ledger.\n",
         );
-        let stripped = a.strip_prefix(header).ok_or_else(|| format!("missing header at {file}"))?;
+        let stripped = a
+            .strip_prefix(header)
+            .ok_or_else(|| format!("missing header at {file}"))?;
         let same = b == stripped;
         if !same {
             let old_import = "import_module(\"payload.observer_glue.spec\")";
-            let relocated = "import_module(__package__.rsplit(\".\", 1)[0] + \".payload.observer_glue.spec\")";
-            if file != "T023.py" || b.matches(old_import).count() != 1
+            let relocated =
+                "import_module(__package__.rsplit(\".\", 1)[0] + \".payload.observer_glue.spec\")";
+            if file != "T023.py"
+                || b.matches(old_import).count() != 1
                 || b.replacen(old_import, relocated, 1) != stripped
             {
                 return Err(format!("unexpected adapter difference at {file}").into());

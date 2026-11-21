@@ -235909,6 +235909,12 @@
       "from": "DER-26364",
       "to": "OWE-6364",
       "note": "Discharges the historical statement on its named terms."
+    },
+    {
+      "kind": "derives",
+      "from": "DER-26360",
+      "to": "DER-26361",
+      "note": "Excludes smaller charge lists in the five-charge minimality result."
     }
   ],
   "terms_catalog": {
