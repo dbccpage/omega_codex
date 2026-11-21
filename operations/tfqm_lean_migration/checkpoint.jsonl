@@ -499,3 +499,8 @@
 {"action": "added", "blob": "e7e8b1317a8e1d49392687d5fed82c81f795415a", "destination": "lean4/tfqm/FiniteN3ResidualDual.lean", "mode": "100644", "source": "FiniteN3ResidualDual.lean"}
 {"action": "added", "blob": "b358a3e655cafe00d863477f0b2aa3c462f0f960", "destination": "lean4/tfqm/FiniteObstructionTwoComplexes.contract.score.yaml", "mode": "100644", "source": "FiniteObstructionTwoComplexes.contract.score.yaml"}
 {"action": "reused", "blob": "4fc7d6310a63b3bbf5fff1c24225bfae64beeb35", "destination": "lean4/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean", "mode": "100644", "source": "FiniteObstructionTwoComplexes.lean"}
+{"action": "added", "blob": "1ee5f0b1f1354c16d928accc7b0c27a43a09af6f", "destination": "lean4/tfqm/FiniteOperationalClosureContract.contract.score.yaml", "mode": "100644", "source": "FiniteOperationalClosureContract.contract.score.yaml"}
+{"action": "added", "blob": "2a73b14d9e8626f7eec9241e3096c4a33f08ba7a", "destination": "lean4/tfqm/FiniteOperationalClosureContract.lean", "mode": "100644", "source": "FiniteOperationalClosureContract.lean"}
+{"action": "added", "blob": "ee32aeb11b5965793859cc12612c5e6138fc6485", "destination": "lean4/tfqm/FinitePresentedCarrier.contract.score.yaml", "mode": "100644", "source": "FinitePresentedCarrier.contract.score.yaml"}
+{"action": "added", "blob": "1df215396ce60d5040111d09e38dc639ec300f78", "destination": "lean4/tfqm/FinitePresentedCarrier.lean", "mode": "100644", "source": "FinitePresentedCarrier.lean"}
+{"action": "reused", "blob": "a3720f13a7a7b49cd2951e4b341374f9752a3452", "destination": "lean4/FiniteQFTAndGravity.contract.score.yaml", "mode": "100644", "source": "FiniteQFTAndGravity.contract.score.yaml"}
