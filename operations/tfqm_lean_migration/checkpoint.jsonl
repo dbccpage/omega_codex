@@ -1699,3 +1699,8 @@
 {"action": "added", "blob": "ce656a25ddaf97f9acdd6dbf0ecac1b30250e51f", "destination": "lean4/tfqm/MubPrimePowerConstruction.contract.score.yaml", "mode": "100644", "source": "MubPrimePowerConstruction.contract.score.yaml"}
 {"action": "added", "blob": "837c7c43ad12e3782d97a48b43721a4241b39ffa", "destination": "lean4/tfqm/MubPrimePowerConstruction.lean", "mode": "100644", "source": "MubPrimePowerConstruction.lean"}
 {"action": "added", "blob": "3fbed1690f75e8c6690c71b99d3cf46aa8a2d791", "destination": "lean4/tfqm/MubPrimePowerOddCharacteristic.contract.score.yaml", "mode": "100644", "source": "MubPrimePowerOddCharacteristic.contract.score.yaml"}
+{"action": "reused", "blob": "b5e7a32064eb309257a7aae31174733f48037d57", "destination": "dag/derivations/integration/ready_intake_50/odd_characteristic/MubPrimePowerOddCharacteristic.lean", "mode": "100644", "source": "MubPrimePowerOddCharacteristic.lean"}
+{"action": "added", "blob": "13405cb5ee0c9583a21fb49d47b1da85ebea8ad0", "destination": "lean4/tfqm/MubQuadraticCompatibilityPolynomials.contract.score.yaml", "mode": "100644", "source": "MubQuadraticCompatibilityPolynomials.contract.score.yaml"}
+{"action": "added", "blob": "87a68cb7a33267484703b04ffe30abd3d73e77be", "destination": "lean4/tfqm/MubQuadraticCompatibilityPolynomials.lean", "mode": "100644", "source": "MubQuadraticCompatibilityPolynomials.lean"}
+{"action": "added", "blob": "83e055d59132f5b4fc1097c6cf6718a500c1ec39", "destination": "lean4/tfqm/MubQuadraticLift.contract.score.yaml", "mode": "100644", "source": "MubQuadraticLift.contract.score.yaml"}
+{"action": "added", "blob": "6b92a5b31ff79585290dab7b64f5b862abd055ea", "destination": "lean4/tfqm/MubQuadraticLift.lean", "mode": "100644", "source": "MubQuadraticLift.lean"}
