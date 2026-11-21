@@ -669,3 +669,8 @@
 {"action": "added", "blob": "a7ab87e779ca2bc5e2d274dbc870a3dd68f7da7f", "destination": "lean4/tfqm/GenesisHottModel.lean", "mode": "100644", "source": "GenesisHottModel.lean"}
 {"action": "added", "blob": "889bdd4bc985b38c4871fbd36212d0654938d01f", "destination": "lean4/tfqm/GenesisHottShadow.contract.score.yaml", "mode": "100644", "source": "GenesisHottShadow.contract.score.yaml"}
 {"action": "added", "blob": "63dac44b8d497189009375d1d5651d87ef761517", "destination": "lean4/tfqm/GenesisHottShadow.lean", "mode": "100644", "source": "GenesisHottShadow.lean"}
+{"action": "added", "blob": "8f978c6b2016cdcd185bc62fb084f26f6946ef46", "destination": "lean4/tfqm/GenesisHottTruncation.contract.score.yaml", "mode": "100644", "source": "GenesisHottTruncation.contract.score.yaml"}
+{"action": "added", "blob": "3025670a1c42cc592f125f6090ea7f6d2c023d44", "destination": "lean4/tfqm/GenesisHottTruncation.lean", "mode": "100644", "source": "GenesisHottTruncation.lean"}
+{"action": "added", "blob": "fa7c7568522a97b523d3b5feac263622c4d3b128", "destination": "lean4/tfqm/GenesisNoReturn.contract.score.yaml", "mode": "100644", "source": "GenesisNoReturn.contract.score.yaml"}
+{"action": "added", "blob": "5b296805117f94283fb37fc24c3a7475c39331b6", "destination": "lean4/tfqm/GenesisNoReturn.lean", "mode": "100644", "source": "GenesisNoReturn.lean"}
+{"action": "added", "blob": "77811d3838db390badeace1a75e3e4fb2b6eb735", "destination": "lean4/tfqm/GenesisOngoingRefinement.contract.score.yaml", "mode": "100644", "source": "GenesisOngoingRefinement.contract.score.yaml"}
