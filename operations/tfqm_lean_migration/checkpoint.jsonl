@@ -1574,3 +1574,8 @@
 {"action": "added", "blob": "d2b0403e26de22a5ff14ebebcc2f9336fd5d9f87", "destination": "lean4/tfqm/LatticeDiracDoubling.lean", "mode": "100644", "source": "LatticeDiracDoubling.lean"}
 {"action": "added", "blob": "0cca9e1023b4372d2fbc7f674c2a2c3331646111", "destination": "lean4/tfqm/LatticeGaugeManybodyBenchmark.contract.score.yaml", "mode": "100644", "source": "LatticeGaugeManybodyBenchmark.contract.score.yaml"}
 {"action": "added", "blob": "ee6e02ef0d95c10c3491e55c500fac6d9bd4adb4", "destination": "lean4/tfqm/LatticeGaugeManybodyBenchmark.lean", "mode": "100644", "source": "LatticeGaugeManybodyBenchmark.lean"}
+{"action": "reused", "blob": "ff7e50b94f1364a7d1fdf5d21fbbb8458dc4d652", "destination": "lean4/LaughlinRootAmbiguity.contract.score.yaml", "mode": "100644", "source": "LaughlinRootAmbiguity.contract.score.yaml"}
+{"action": "reused", "blob": "ce6b055f57ec25e06c9e766e20f578aedcb5e2fd", "destination": "lean4/LaughlinRootAmbiguity.lean", "mode": "100644", "source": "LaughlinRootAmbiguity.lean"}
+{"action": "added", "blob": "f6e504cfe6a1c322b91557963fd3ca35f70c65ad", "destination": "lean4/tfqm/LggrFiniteResults.contract.score.yaml", "mode": "100644", "source": "LggrFiniteResults.contract.score.yaml"}
+{"action": "added", "blob": "7bd0db79b4e52e070441ee5b637d5c687acd532a", "destination": "lean4/tfqm/LggrFiniteResults.lean", "mode": "100644", "source": "LggrFiniteResults.lean"}
+{"action": "added", "blob": "47d556a25b40824d1f774f6843ad7ef4b447ddb1", "destination": "lean4/tfqm/LipschitzGapPropagation.contract.score.yaml", "mode": "100644", "source": "LipschitzGapPropagation.contract.score.yaml"}
