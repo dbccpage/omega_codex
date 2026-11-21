@@ -414,3 +414,8 @@
 {"action": "added", "blob": "8a9140b389f29f9cce1caffb4607f54141e2a8f9", "destination": "lean4/tfqm/EverettForkingTree.contract.score.yaml", "mode": "100644", "source": "EverettForkingTree.contract.score.yaml"}
 {"action": "added", "blob": "8ba43f85984efdce9a3dcb59fd3950d0646a0654", "destination": "lean4/tfqm/EverettForkingTree.lean", "mode": "100644", "source": "EverettForkingTree.lean"}
 {"action": "added", "blob": "6ec58741fb4a6fc38242fa85e6ba609f3326cc2d", "destination": "lean4/tfqm/ExactRat.contract.score.yaml", "mode": "100644", "source": "ExactRat.contract.score.yaml"}
+{"action": "added", "blob": "d38472907bbb5d9d167ca4ddfa3187f5e8958284", "destination": "lean4/tfqm/ExactRat.lean", "mode": "100644", "source": "ExactRat.lean"}
+{"action": "added", "blob": "c3937bfeb443ae0945456beb167d3c6a660eb4f8", "destination": "lean4/tfqm/ExactRatBasic.contract.score.yaml", "mode": "100644", "source": "ExactRatBasic.contract.score.yaml"}
+{"action": "reused", "blob": "0b52642acf33e6326c743b668adab8e52bf3fc80", "destination": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean", "mode": "100644", "source": "ExactRatBasic.lean"}
+{"action": "added", "blob": "7760796eaf4588f073e2264d426467f590d543cb", "destination": "lean4/tfqm/ExactRatLaws.contract.score.yaml", "mode": "100644", "source": "ExactRatLaws.contract.score.yaml"}
+{"action": "added", "blob": "9e99d1733864f8630878120fc7c3b9a3155a7d9c", "destination": "lean4/tfqm/ExactRatLaws.lean", "mode": "100644", "source": "ExactRatLaws.lean"}
