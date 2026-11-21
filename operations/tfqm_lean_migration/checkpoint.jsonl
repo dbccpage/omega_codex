@@ -244,3 +244,8 @@
 {"action": "reused", "blob": "2fecb6646531f6fb1bb9404408d71761c819d5fc", "destination": "lean4/ComputationC2Step3NotWordStep.contract.score.yaml", "mode": "100644", "source": "ComputationC2Step3NotWordStep.contract.score.yaml"}
 {"action": "reused", "blob": "5fb4b75002656fb9ca163b9aa0daf3b0573d6eab", "destination": "lean4/ComputationC2Step3NotWordStep.lean", "mode": "100644", "source": "ComputationC2Step3NotWordStep.lean"}
 {"action": "reused", "blob": "c9add2f59cf8e78c68f962e9ea65fec3556d6438", "destination": "lean4/ComputationC3NoFixedBound.contract.score.yaml", "mode": "100644", "source": "ComputationC3NoFixedBound.contract.score.yaml"}
+{"action": "reused", "blob": "a0adff082b92b9473547b0aa960ab026fb5dd897", "destination": "lean4/ComputationC3NoFixedBound.lean", "mode": "100644", "source": "ComputationC3NoFixedBound.lean"}
+{"action": "reused", "blob": "0291f65bfecbb945d18d2940c6be0098a2464e36", "destination": "lean4/ComputationC6Tm0OutputFormOpen.contract.score.yaml", "mode": "100644", "source": "ComputationC6Tm0OutputFormOpen.contract.score.yaml"}
+{"action": "reused", "blob": "4b2bffaf7e434a27bb8023bba15d1551713f1a64", "destination": "lean4/ComputationC6Tm0OutputFormOpen.lean", "mode": "100644", "source": "ComputationC6Tm0OutputFormOpen.lean"}
+{"action": "reused", "blob": "d2cd977f5ae15bc76464b80b3d42706a728c3b01", "destination": "lean4/ComputationC7EncodedInstanceReduction.contract.score.yaml", "mode": "100644", "source": "ComputationC7EncodedInstanceReduction.contract.score.yaml"}
+{"action": "reused", "blob": "b825f619eb28a74d797c1f8e00edd41d2f8607ad", "destination": "lean4/ComputationC7EncodedInstanceReduction.lean", "mode": "100644", "source": "ComputationC7EncodedInstanceReduction.lean"}
