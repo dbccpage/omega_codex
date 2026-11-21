@@ -19,3 +19,8 @@
 {"action": "added", "blob": "cad921d8ac7fc0c49f05d1f25ac8a8796d2200fc", "destination": "lean4/tfqm/AdsHappyToyNotDualityGap.lean", "mode": "100644", "source": "AdsHappyToyNotDualityGap.lean"}
 {"action": "added", "blob": "2b533998744f23a0172000609ec2f9c640df9efb", "destination": "lean4/tfqm/AdsReggeAreaRtGap.contract.score.yaml", "mode": "100644", "source": "AdsReggeAreaRtGap.contract.score.yaml"}
 {"action": "added", "blob": "7e4331623e3348ef6d121f38d6a90d17642acc0e", "destination": "lean4/tfqm/AdsReggeAreaRtGap.lean", "mode": "100644", "source": "AdsReggeAreaRtGap.lean"}
+{"action": "added", "blob": "58f4d4023c3193e15e69ba28c4cb6ac34fc13047", "destination": "lean4/tfqm/AdsRtFormulaImport.contract.score.yaml", "mode": "100644", "source": "AdsRtFormulaImport.contract.score.yaml"}
+{"action": "added", "blob": "71fcf490bda4bd1ad319304e5ce8b8b1135d93fa", "destination": "lean4/tfqm/AdsRtFormulaImport.lean", "mode": "100644", "source": "AdsRtFormulaImport.lean"}
+{"action": "added", "blob": "19bb16658d7d41e31d157ac30e0b79d4e2a7afd2", "destination": "lean4/tfqm/AlgebraicCoefficientFieldContract.contract.score.yaml", "mode": "100644", "source": "AlgebraicCoefficientFieldContract.contract.score.yaml"}
+{"action": "added", "blob": "1274be1a56fbeace7742b1f8f23de7d615ad1bc2", "destination": "lean4/tfqm/AlgebraicCoefficientFieldContract.lean", "mode": "100644", "source": "AlgebraicCoefficientFieldContract.lean"}
+{"action": "added", "blob": "4424261ba2e1c284227fd26b13bab1323ad4267f", "destination": "lean4/tfqm/AlgebraicCornerReconstruction.contract.score.yaml", "mode": "100644", "source": "AlgebraicCornerReconstruction.contract.score.yaml"}
