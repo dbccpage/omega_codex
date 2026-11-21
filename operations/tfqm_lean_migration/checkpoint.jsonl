@@ -1824,3 +1824,8 @@
 {"action": "added", "blob": "bbb315f93efb0424df5661dcaf374f35648fba83", "destination": "lean4/tfqm/PregenesisContextFidelity.lean", "mode": "100644", "source": "PregenesisContextFidelity.lean"}
 {"action": "added", "blob": "37b8d6fed744cfe8c8d3622dafeb2b059220c66e", "destination": "lean4/tfqm/PregenesisDeclaredInputFloor.contract.score.yaml", "mode": "100644", "source": "PregenesisDeclaredInputFloor.contract.score.yaml"}
 {"action": "added", "blob": "821ac80963bde13c9bc3408b6352c1f4616cfb9b", "destination": "lean4/tfqm/PregenesisDeclaredInputFloor.lean", "mode": "100644", "source": "PregenesisDeclaredInputFloor.lean"}
+{"action": "added", "blob": "ebfbe12d55cd0898741bd9eed8bc515e7f562b2d", "destination": "lean4/tfqm/PregenesisDriverBSeventhEvent.contract.score.yaml", "mode": "100644", "source": "PregenesisDriverBSeventhEvent.contract.score.yaml"}
+{"action": "added", "blob": "548534ac56f5334a9e73d4610655eca2ef5e3998", "destination": "lean4/tfqm/PregenesisDriverBSeventhEvent.lean", "mode": "100644", "source": "PregenesisDriverBSeventhEvent.lean"}
+{"action": "added", "blob": "717d9e44d98447a108e4eeddc3c00b64f305c7e8", "destination": "lean4/tfqm/PregenesisIsomorphismSoundness.contract.score.yaml", "mode": "100644", "source": "PregenesisIsomorphismSoundness.contract.score.yaml"}
+{"action": "added", "blob": "103ede920065d07043b38386bb7de1a5a3123cef", "destination": "lean4/tfqm/PregenesisIsomorphismSoundness.lean", "mode": "100644", "source": "PregenesisIsomorphismSoundness.lean"}
+{"action": "added", "blob": "f1440716dab61f155600ea1cabfb4111a4bfe548", "destination": "lean4/tfqm/PregenesisKItemDeltaGrammar.contract.score.yaml", "mode": "100644", "source": "PregenesisKItemDeltaGrammar.contract.score.yaml"}
