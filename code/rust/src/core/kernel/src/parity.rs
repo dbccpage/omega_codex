@@ -17,10 +17,10 @@ pub enum Parity {
 impl Parity {
     /// Computes the parity of a signed integer degree.
     ///
-    /// Uses bit masking (`deg & 1 == 0`) so negative degrees and `i64::MIN`
+    /// Uses bit masking (`deg & 1 == 0`) so negative degrees and `isize::MIN`
     /// are handled exactly without overflow or division traps.
     #[inline]
-    pub const fn from_degree(deg: i64) -> Self {
+    pub const fn from_degree(deg: isize) -> Self {
         if deg & 1 == 0 {
             Self::Even
         } else {
@@ -31,7 +31,7 @@ impl Parity {
     /// Returns the multiplicative sign associated with this parity:
     /// `+1` for `Even`, `-1` for `Odd`.
     #[inline]
-    pub const fn sign(self) -> i8 {
+    pub const fn sign(self) -> i64 {
         match self {
             Self::Even => 1,
             Self::Odd => -1,
@@ -59,14 +59,15 @@ impl Parity {
         }
     }
 
-    /// Computes the Koszul sign $(-1)^{|a||b|}$ for exchanging two graded
-    /// elements with parities `self` and `other`: `-1` when both are `Odd`,
+    /// Computes the Koszul sign $(-1)^{ab}$ for exchanging two graded
+    /// elements of integer degrees `a` and `b`: `-1` when both degrees are odd,
     /// and `1` otherwise.
     #[inline]
-    pub const fn koszul_sign(self, other: Self) -> i8 {
-        match (self, other) {
-            (Self::Odd, Self::Odd) => -1,
-            _ => 1,
+    pub const fn koszul_sign(a: isize, b: isize) -> i64 {
+        if (a & 1 != 0) && (b & 1 != 0) {
+            -1
+        } else {
+            1
         }
     }
 
@@ -195,11 +196,15 @@ mod tests {
 
     #[test]
     fn sign_and_negative_controls() {
-        assert_eq!(Parity::Even.sign(), 1);
-        assert_eq!(Parity::Odd.sign(), -1);
+        let even_sign: i64 = Parity::Even.sign();
+        let odd_sign: i64 = Parity::Odd.sign();
+        assert_eq!(even_sign, 1_i64);
+        assert_eq!(odd_sign, -1_i64);
 
-        assert_ne!(Parity::Even.sign(), -1);
-        assert_ne!(Parity::Odd.sign(), 1);
+        assert_ne!(even_sign, -1_i64);
+        assert_ne!(even_sign, 0_i64);
+        assert_ne!(odd_sign, 1_i64);
+        assert_ne!(odd_sign, 0_i64);
     }
 
     #[test]
@@ -219,45 +224,59 @@ mod tests {
 
     #[test]
     fn koszul_sign_truth_table_and_negative_controls() {
-        assert_eq!(Parity::Even.koszul_sign(Parity::Even), 1);
-        assert_eq!(Parity::Even.koszul_sign(Parity::Odd), 1);
-        assert_eq!(Parity::Odd.koszul_sign(Parity::Even), 1);
-        assert_eq!(Parity::Odd.koszul_sign(Parity::Odd), -1);
+        assert_eq!(Parity::koszul_sign(1, 1), -1_i64);
+        assert_eq!(Parity::koszul_sign(-1, -3), -1_i64);
+        assert_eq!(Parity::koszul_sign(0, 1), 1_i64);
+        assert_eq!(Parity::koszul_sign(1, 0), 1_i64);
+        assert_eq!(Parity::koszul_sign(0, 0), 1_i64);
+        assert_eq!(Parity::koszul_sign(isize::MAX, isize::MIN), 1_i64);
+        assert_eq!(Parity::koszul_sign(isize::MAX, isize::MAX), -1_i64);
+        assert_eq!(Parity::koszul_sign(isize::MIN, isize::MIN), 1_i64);
+        assert_eq!(Parity::koszul_sign(isize::MIN + 1, isize::MIN + 1), -1_i64);
 
-        // Negative controls: mixed or even pairs never yield -1.
-        assert_ne!(Parity::Even.koszul_sign(Parity::Even), -1);
-        assert_ne!(Parity::Even.koszul_sign(Parity::Odd), -1);
-        assert_ne!(Parity::Odd.koszul_sign(Parity::Even), -1);
-        assert_ne!(Parity::Odd.koszul_sign(Parity::Odd), 1);
+        // Negative controls: odd-odd never yields +1; mixed or even pairs never yield -1.
+        assert_ne!(Parity::koszul_sign(1, 1), 1_i64);
+        assert_ne!(Parity::koszul_sign(-1, -3), 1_i64);
+        assert_ne!(Parity::koszul_sign(0, 1), -1_i64);
+        assert_ne!(Parity::koszul_sign(1, 0), -1_i64);
+        assert_ne!(Parity::koszul_sign(0, 0), -1_i64);
+        assert_ne!(Parity::koszul_sign(isize::MAX, isize::MIN), -1_i64);
+        assert_ne!(Parity::koszul_sign(isize::MAX, isize::MAX), 1_i64);
     }
 
     #[test]
     fn from_degree_handles_signed_and_extremal_degrees() {
-        let even_degrees = [0_i64, 2, -2, 4, -4, i64::MIN, i64::MAX - 1];
-        let odd_degrees = [1_i64, -1, 3, -3, i64::MAX, i64::MIN + 1];
+        let even_degrees = [0_isize, 2, -2, 4, -4, isize::MIN, isize::MAX - 1];
+        let odd_degrees = [1_isize, -1, 3, -3, isize::MAX, isize::MIN + 1];
 
         for deg in even_degrees {
             let p = Parity::from_degree(deg);
             assert_eq!(p, Parity::Even, "degree {deg} must be Even");
             assert_ne!(p, Parity::Odd);
+            assert_eq!(p.sign(), 1_i64);
         }
 
         for deg in odd_degrees {
             let p = Parity::from_degree(deg);
             assert_eq!(p, Parity::Odd, "degree {deg} must be Odd");
             assert_ne!(p, Parity::Even);
+            assert_eq!(p.sign(), -1_i64);
         }
     }
 
     #[test]
     fn from_degree_is_additive_and_sign_multiplicative_homomorphism() {
-        let samples = [-17_i64, -3, -2, -1, 0, 1, 2, 3, 18];
+        let samples = [-17_isize, -3, -2, -1, 0, 1, 2, 3, 18];
         for &a in &samples {
             for &b in &samples {
                 let pa = Parity::from_degree(a);
                 let pb = Parity::from_degree(b);
                 assert_eq!(Parity::from_degree(a + b), pa + pb);
                 assert_eq!(Parity::from_degree(a + b).sign(), pa.sign() * pb.sign());
+                assert_eq!(
+                    Parity::koszul_sign(a, b),
+                    if pa == Parity::Odd && pb == Parity::Odd { -1 } else { 1 }
+                );
             }
         }
     }
