@@ -1,0 +1,73 @@
+{
+  "OWE-6037": {
+    "recovered": "REC_GENESIS_SUITE_1790618314",
+    "cited": "REC_GENESIS_SUITE_1790611114"
+  },
+  "OWE-6060": {
+    "counts": [
+      24,
+      24,
+      24,
+      24
+    ],
+    "latency_ms_and_turns": [
+      [
+        120,
+        8
+      ],
+      [
+        350,
+        8
+      ],
+      [
+        850,
+        8
+      ]
+    ],
+    "live": false,
+    "raw_digest_mismatches": {
+      "trace.jsonl": {
+        "git_blob_sha256": "83972d75fb7acb95627bf04f7817e8703303464616a781c831ae9f7d13a573a5",
+        "listed_sha256": "c0222d625c2b3a8cc429cbce4e697db80482873ebf74013f401264466625b8a9"
+      }
+    }
+  },
+  "OWE-6080": {
+    "confirmed": true,
+    "delivered_reports": [
+      0,
+      0
+    ],
+    "emitted_reports": [
+      0,
+      0
+    ],
+    "prescribed_phi1": "1/6"
+  },
+  "OWE-6091": {
+    "accepted_energy": [
+      0,
+      1,
+      1,
+      2
+    ],
+    "accepted_steps": [
+      "R",
+      "E",
+      "M",
+      "Lambda"
+    ],
+    "positive_phi_refused": [
+      "E",
+      "M"
+    ]
+  },
+  "OWE-6377": {
+    "hidden_cases": 64,
+    "explicit_family": {
+      "c056_b14_second_from_end": 2,
+      "c056_b15_third_from_end": 3
+    },
+    "spec_max_k": 10
+  }
+}
