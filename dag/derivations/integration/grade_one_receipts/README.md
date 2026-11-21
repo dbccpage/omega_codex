@@ -36,3 +36,5 @@ done
 ```
 
 The two quotient factorization proofs use `Quot.sound`. The single-link proof also uses `propext`, as does evaluation of the three-point fixture. The round-trip characterization, the three-point lower bound and incompatible fillings use no axioms. See the per-declaration dependencies for the binary controls. [Incidence receipt](IncidenceCountermodels.json) · [Binary receipt](BinaryReceiptControls.json)
+
+For the negative controls, Lean first accepted the two original files and then rejected six independent edits. Crossing the single link, changing the second crossed link, choosing point 2 as the true representative, or asking a locally distinct filling to identify A0 with A1 each broke an incidence proof. Replacing XOR by the first bit broke swap invariance. Restricting the simultaneous-fault witness to two values broke the ternary example.
