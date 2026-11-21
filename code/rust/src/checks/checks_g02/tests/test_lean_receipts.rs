@@ -218,6 +218,20 @@ mod with_dag_validator {
         assert!(err.contains(want), "{err}");
     }
 
+    #[test]
+    fn recovered_observer_import_binds_the_original_source_bytes() {
+        let module = module_config("Reasoning.FiniteCheckers").unwrap();
+        let receipt = reviewed(&module);
+        let rel = module_source_rel("ObserverHierarchy");
+        assert!(receipt["import_closure"][&rel].is_string());
+        assert!(receipt["direct_imports"].get(&rel).is_none());
+        let mut bytes = std::fs::read(repo_path(&rel)).unwrap();
+        bytes.extend_from_slice(b"\n-- changed archive source\n");
+        let changed = Source::repo().with_override(&rel, bytes);
+        let err = validate(&J::parse(&dag_text()).unwrap(), &changed).unwrap_err();
+        assert!(err.contains(&format!("import_closure SHA-256 mismatch for {rel}")), "{err}");
+    }
+
     /// Validate the repository DAG with one receipt presented in an edited form.
     fn validate_with_receipt(mutate: impl Fn(&mut Value)) -> Result<(), String> {
         let config = module_config(MODULE).unwrap();
@@ -346,7 +360,7 @@ fn stated_count(variant: &Value, reviewed_count: i64) -> i64 {
 #[test]
 fn test_mutation_table_matches_current_sources() {
     let cases = mutation_cases();
-    assert_eq!(cases.len(), 25);
+    assert_eq!(cases.len(), 26);
     let mut variants_seen = 0;
     let mut labels = BTreeSet::new();
     for case in &cases {
@@ -374,7 +388,7 @@ fn test_mutation_table_matches_current_sources() {
             variants_seen += 1;
         }
     }
-    assert_eq!(variants_seen, 52);
+    assert_eq!(variants_seen, 53);
 }
 
 // ---------------------------------------------------------------------------------------
@@ -526,4 +540,9 @@ fn test_layer6_foundations_transport_and_batches_ast_mutations_are_rejected() {
 #[test]
 fn test_wave2_and_projection_obstruction_ast_mutations_are_rejected() {
     run_mutation_cases("test_wave2_and_projection_obstruction_ast_mutations_are_rejected");
+}
+
+#[test]
+fn test_shortened_quadrature_grid_is_rejected() {
+    run_mutation_cases("test_shortened_quadrature_grid_is_rejected");
 }

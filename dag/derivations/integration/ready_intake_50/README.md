@@ -9,7 +9,7 @@ Starting after the two encounter targets, the ready queue takes 59 rows to reach
 | Recorded Lean/Mathlib builds | 18 | Matched each declaration, source digest, dependency report and successful build record under its original or supplementary host. |
 | Exact Rust | 9 | Ran 14 controls covering the nine targets, including witness checks and rejection cases. |
 
-The DAG marks the first 23 targets discharged. The other 27 have registered results and an open native Lean obligation under the repository’s discharge rule. The original-host records date from before this batch. Per-target theorem names, receipt paths, queue inputs, and owners are in the [machine-readable ledger](verified_results.rust-workspace.json). Exact test names and digests are in the [Rust run record](rust_replay.rust-workspace.json).
+The DAG marks the first 23 targets discharged. The other 27 have registered results and an open native Lean obligation under the repository’s discharge rule. The original-host records date from before this batch. Per-target theorem names, receipt paths, queue inputs, and owners are in the [machine-readable ledger](verified_results.rust-workspace.json). Exact test names and digests are in the [Rust run record](rust_replay.queue-terms.json).
 
 ## Results in queue order
 

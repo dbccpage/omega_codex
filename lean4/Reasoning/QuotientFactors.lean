@@ -1,0 +1,33 @@
+import LGGR.PrimitiveDifference
+
+namespace Reasoning.QuotientFactors
+
+-- OWE-3318
+theorem deltaFactorMod_exists_iff_deltaCongruentMod : type_of% @OmegaCore.PrimitiveDifference.deltaFactorMod_exists_iff_deltaCongruentMod :=
+  @OmegaCore.PrimitiveDifference.deltaFactorMod_exists_iff_deltaCongruentMod
+
+theorem deltaFactorMod_no_factor_of_zeroRel_not_rel : type_of% @OmegaCore.PrimitiveDifference.deltaFactorMod_no_factor_of_zeroRel_not_rel :=
+  @OmegaCore.PrimitiveDifference.deltaFactorMod_no_factor_of_zeroRel_not_rel
+
+-- OWE-3319
+theorem invariantFactorMod_pair_exists_iff_component_factors : type_of% @OmegaCore.PrimitiveDifference.invariantFactorMod_pair_exists_iff_component_factors :=
+  @OmegaCore.PrimitiveDifference.invariantFactorMod_pair_exists_iff_component_factors
+
+theorem invariantFactorMod_exists_iff_invariantCongruentMod : type_of% @OmegaCore.PrimitiveDifference.invariantFactorMod_exists_iff_invariantCongruentMod :=
+  @OmegaCore.PrimitiveDifference.invariantFactorMod_exists_iff_invariantCongruentMod
+
+theorem invariantFactorMod_pair_exists_iff : type_of% @OmegaCore.PrimitiveDifference.invariantFactorMod_pair_exists_iff :=
+  @OmegaCore.PrimitiveDifference.invariantFactorMod_pair_exists_iff
+
+theorem localGreenGlobalRed_pair_mod_obstruction_of_witness : type_of% @OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_mod_obstruction_of_witness :=
+  @OmegaCore.PrimitiveDifference.localGreenGlobalRed_pair_mod_obstruction_of_witness
+
+-- OWE-3320
+theorem invariantFactor_pair_exists_iff_component_factors : type_of% @OmegaCore.PrimitiveDifference.invariantFactor_pair_exists_iff_component_factors :=
+  @OmegaCore.PrimitiveDifference.invariantFactor_pair_exists_iff_component_factors
+
+-- OWE-3321
+theorem localGreenGlobalRed_context_obstruction_of_witness : type_of% @OmegaCore.PrimitiveDifference.localGreenGlobalRed_context_obstruction_of_witness :=
+  @OmegaCore.PrimitiveDifference.localGreenGlobalRed_context_obstruction_of_witness
+
+end Reasoning.QuotientFactors
