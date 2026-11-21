@@ -2174,3 +2174,8 @@
 {"action": "added", "blob": "39b5152364c872f14972eeb4f02f2c9569b53c6c", "destination": "lean4/tfqm/Su3GribovDiamond.contract.score.yaml", "mode": "100644", "source": "Su3GribovDiamond.contract.score.yaml"}
 {"action": "added", "blob": "7bfb1f774e3ce10ee44103075d031ae8b7fe90cb", "destination": "lean4/tfqm/Su3GribovDiamond.lean", "mode": "100644", "source": "Su3GribovDiamond.lean"}
 {"action": "reused", "blob": "fc84ed6c97175d613b2d153bbdeb7139c6642c7b", "destination": "lean4/Superposition.contract.score.yaml", "mode": "100644", "source": "Superposition.contract.score.yaml"}
+{"action": "reused", "blob": "954d06350fcb45a2d23d187838d3d0bba130a8b9", "destination": "lean4/Superposition.lean", "mode": "100644", "source": "Superposition.lean"}
+{"action": "added", "blob": "24d137f10d429a38840188bd8074dad78904f47c", "destination": "lean4/tfqm/SurfaceCodeToricTopology.contract.score.yaml", "mode": "100644", "source": "SurfaceCodeToricTopology.contract.score.yaml"}
+{"action": "added", "blob": "802ddee7bfbda983c19becfc30d4a3542ebaf28f", "destination": "lean4/tfqm/SurfaceCodeToricTopology.lean", "mode": "100644", "source": "SurfaceCodeToricTopology.lean"}
+{"action": "reused", "blob": "92ab39e183c3083e1ecc4c2c8d02de70d22cd467", "destination": "lean4/SwitchingNormalForm.contract.score.yaml", "mode": "100644", "source": "SwitchingNormalForm.contract.score.yaml"}
+{"action": "reused", "blob": "c2ee07c22c4f8788777167f38c199db71eb99841", "destination": "lean4/SwitchingNormalForm.lean", "mode": "100644", "source": "SwitchingNormalForm.lean"}
