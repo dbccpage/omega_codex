@@ -153652,7 +153652,7 @@
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
-      "statement": "Any single 2x2 context table is a nonnegative sum of four deterministic product tables (bare-table separability) (ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction part 1).",
+      "statement": "Every nonnegative two-by-two table is the sum of its four weighted deterministic product tables. The proof only needs left and right zero laws for addition and retains the original weights.",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -153662,7 +153662,7 @@
         "lean_module": "Reasoning.GradeOne.FiniteQuantumModels",
         "receipt_json": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.json",
         "lean_theorems": [
-          "ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction"
+          "four_nonnegative_product_tables"
         ],
         "rust_checks": [],
         "doc_refs": [

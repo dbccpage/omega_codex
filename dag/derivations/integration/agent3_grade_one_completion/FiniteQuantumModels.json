@@ -1,7 +1,7 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/GradeOne/FiniteQuantumModels.lean",
-  "source_sha256": "52f997cb7dac0ced93cf97f3352202122abbfebb2e43ac4ad31db74ad48c34ce",
+  "source_sha256": "e8d3bb2339e1c100ec758c9119b278c18ea8b0837843084d4dcc00e3e01a24a4",
   "direct_imports": {
     "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154"
   },
@@ -16,9 +16,8 @@
     "propext"
   ],
   "dependencies": {
-    "ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction": [
-      "propext",
-      "Quot.sound"
+    "four_nonnegative_product_tables": [
+      "propext"
     ],
     "ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation": [
       "propext",

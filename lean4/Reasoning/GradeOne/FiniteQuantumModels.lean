@@ -2,10 +2,23 @@ import DerivationDagQMClosure
 
 namespace Reasoning.GradeOne.FiniteQuantumModels
 
+/-- A deterministic product table carrying one weight at its chosen pair. -/
+def atPair (zero : α) (i j : Bool) (weight : α) (x y : Bool) : α :=
+  if x = i && y = j then weight else zero
+
 -- OWE-4424
-theorem ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction :
-    (type_of% @_root_.QuantumMechanics.DerivationDagQMClosure.ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction) :=
-  @_root_.QuantumMechanics.DerivationDagQMClosure.ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction
+theorem four_nonnegative_product_tables {α : Type} (zero : α) (add : α → α → α)
+    (nonneg : α → Prop) (leftZero : ∀ a, add zero a = a)
+    (rightZero : ∀ a, add a zero = a) (t : Bool → Bool → α)
+    (positive : ∀ i j, nonneg (t i j)) :
+    ∃ weights : Bool → Bool → α, (∀ i j, nonneg (weights i j)) ∧
+      ∀ x y, add (add (atPair zero false false (weights false false) x y)
+        (atPair zero false true (weights false true) x y))
+        (add (atPair zero true false (weights true false) x y)
+        (atPair zero true true (weights true true) x y)) = t x y := by
+  refine ⟨t, positive, ?_⟩
+  intro x y
+  cases x <;> cases y <;> simp [atPair, leftZero, rightZero]
 
 -- OWE-4425
 theorem ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation :
