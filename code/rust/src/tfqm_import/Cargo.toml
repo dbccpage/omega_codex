@@ -235,6 +235,10 @@ name = "quantum_correlation_tests"
 path = "../../tests/quantum_correlation_tests.rs"
 
 [[test]]
+name = "queue_contextuality"
+path = "../../tests/queue_contextuality.rs"
+
+[[test]]
 name = "ready_followup"
 path = "../../tests/ready_followup.rs"
 

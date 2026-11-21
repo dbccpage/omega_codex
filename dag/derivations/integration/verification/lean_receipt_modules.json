@@ -8440,6 +8440,15 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/integration/ready_intake_25/ReadyFollowup.json"
+    },
+    {
+      "module": "Reasoning.QueueTerms",
+      "namespace": "Reasoning.QueueTerms.",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/ready_intake_100/QueueTerms.json"
     }
   ]
 }

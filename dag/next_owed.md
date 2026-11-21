@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2485. Ready now: 2127. Second wave: 1. Still blocked: 357.
+Open obligations: 2481. Ready now: 2123. Second wave: 1. Still blocked: 357.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Open obligations: 2485. Ready now: 2127. Second wave: 1. Still blocked: 357.
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 62 | 0 |
-| B-INTAKE | 2054 | 1 |
+| B-INTAKE | 2050 | 1 |
 
 ## R2
 
@@ -140,4 +140,4 @@ Open obligations: 2485. Ready now: 2127. Second wave: 1. Still blocked: 357.
 | OWE-3061 | 0 | 2 | Two-valued function 'third coordinate odd' on rational rays (box side 5) sums to 1 on every orthogonal … |
 | OWE-3062 | 0 | 2 | Peres 33 rays: 72 orthogonal pairs, 16 triads, no Kochen-Specker 0/1 colouring |
 
-2029 more ready in B-INTAKE.
+2025 more ready in B-INTAKE.
