@@ -1499,3 +1499,8 @@
 {"action": "added", "blob": "4ca7723085b57a4ca3175b6e6cbe46dc6ba31fc9", "destination": "lean4/tfqm/Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean", "mode": "100644", "source": "Imported/WitnessedDifference/WitnessedDifference/WdpBatch9Rep.lean"}
 {"action": "added", "blob": "50cb4bf3cea9899773ecf7fff96a1b82b1ac925b", "destination": "lean4/tfqm/Imported/WitnessedDifferenceProgramme/GenesisIncidence.contract.score.yaml", "mode": "100644", "source": "Imported/WitnessedDifferenceProgramme/GenesisIncidence.contract.score.yaml"}
 {"action": "added", "blob": "dbd26157e7d5feb8d14b61d6d0db117ccfb47e26", "destination": "lean4/tfqm/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean", "mode": "100644", "source": "Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean"}
+{"action": "added", "blob": "31a7a47ca97a8a601abda7dac26a580599c27b49", "destination": "lean4/tfqm/Imported/import_manifest.json", "mode": "100644", "source": "Imported/import_manifest.json"}
+{"action": "added", "blob": "b645ed9c84fdad71b304d661ae1b79e84db89a55", "destination": "lean4/tfqm/Imported/import_manifest_programmes.json", "mode": "100644", "source": "Imported/import_manifest_programmes.json"}
+{"action": "added", "blob": "63102462afbe4729f90bc0b23481f960460aed02", "destination": "lean4/tfqm/InertDiamond.contract.score.yaml", "mode": "100644", "source": "InertDiamond.contract.score.yaml"}
+{"action": "added", "blob": "c9395aa583af930b205ce173faec2a1ccb819497", "destination": "lean4/tfqm/InertDiamond.lean", "mode": "100644", "source": "InertDiamond.lean"}
+{"action": "added", "blob": "9b74bb1eb4c547bb5e930d5814b627fc75ee24c4", "destination": "lean4/tfqm/InertDiamond.lean.doc.yaml", "mode": "100644", "source": "InertDiamond.lean.doc.yaml"}
