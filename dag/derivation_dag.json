@@ -8469,6 +8469,16 @@
         "propext"
       ],
       "scoped_project": true
+    },
+    {
+      "module": "Owe3095.IndexedIntervals",
+      "source": "lean4/Owe3095/IndexedIntervals.lean",
+      "receipt": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -42196,7 +42206,7 @@
         "N03",
         "N05"
       ],
-      "statement": "Partial result DER-16120. Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The official 4.33.0 kernel regression falls within the permitted axiom policy. A supplementary Lean 4.33.1 replay checked the concrete declarations. Historical obligation: OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Jech’s second Cohen model separates the two principles in the choice-free set interpretation of Carneiro’s formal Lean 3 theory. The exact Lean 4.33.0 checks give an axiom-free equivalence with the family-of-pairs section schema and a converse using Classical.choice. Transferring the semantic separation to sound Lean 4 rules and resolving the other host-strength questions remain open.",
+      "statement": "The fork rule review checks constructor conversion, equality elimination and dependent products. The tracked diagonal graph obstructs the proposed regular-image interpretation. Full soundness for the intended host remains open. Partial result DER-16120. Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The official 4.33.0 kernel regression falls within the permitted axiom policy. A supplementary Lean 4.33.1 replay checked the concrete declarations. Historical obligation: OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Jech’s second Cohen model separates the two principles in the choice-free set interpretation of Carneiro’s formal Lean 3 theory. The exact Lean 4.33.0 checks give an axiom-free equivalence with the family-of-pairs section schema and a converse using Classical.choice. Transferring the semantic separation to sound Lean 4 rules and resolving the other host-strength questions remain open.",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -42211,7 +42221,23 @@
           "dag/derivations/08_spine/codex_spine.md",
           "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
           "dag/derivations/01_pregenesis/owe_200/README.md",
-          "dag/derivations/08_spine/ready_obligations_2026_11_20.md"
+          "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
+          "dag/derivations/01_pregenesis/owe_200/fork_conversion_review.md",
+          "dag/derivations/01_pregenesis/owe_200/product_and_image_review.md",
+          "dag/derivations/01_pregenesis/owe_200/corrected_host/README.md",
+          "dag/derivations/01_pregenesis/owe_200/record_projection/README.md",
+          "dag/derivations/01_pregenesis/owe_200/checked_environment/README.md",
+          "dag/derivations/01_pregenesis/owe_200/indexed_w/README.md",
+          "dag/derivations/01_pregenesis/owe_200/tracked_quotient/README.md",
+          "dag/derivations/01_pregenesis/owe_200/core_soundness/README.md",
+          "dag/derivations/01_pregenesis/owe_200/fork_soundness/README.md",
+          "dag/derivations/01_pregenesis/owe_200/fork_primitives/README.md",
+          "dag/derivations/01_pregenesis/owe_200/fork_quotients/README.md",
+          "dag/derivations/01_pregenesis/owe_200/fork_lists/README.md",
+          "dag/derivations/01_pregenesis/owe_200/internal_selection/README.md",
+          "dag/derivations/01_pregenesis/owe_200/internal_selection/NATIVE_REPLAY.md",
+          "dag/derivations/01_pregenesis/owe_200/constructor_rules/README.md",
+          "dag/derivations/01_pregenesis/owe_200/nested_recursors/README.md"
         ]
       }
     },
@@ -53627,10 +53653,10 @@
       "id": "OWE-3095",
       "code": "INTAKE-3095",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets …",
-      "statement": "Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| <= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s<=i<t} d_i| <= sum_{s<=i<t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "DER-16813 discharges the interval claim for a supplied calibrated chain. Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| <= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s<=i<t} d_i| <= sum_{s<=i<t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -53646,7 +53672,8 @@
         "doc_refs": [
           "dag/derivations/FILE_RECEIPTS.tsv",
           "dag/derivations/integration/ready_intake_100/README.md",
-          "dag/derivations/integration/ready_intake_100/results.json"
+          "dag/derivations/integration/ready_intake_100/results.json",
+          "dag/derivations/08_succession/owe_3095/README.md"
         ]
       }
     },
@@ -151070,6 +151097,50 @@
         ],
         "rust_correspondence": "The exact rational primal and dual checks cover the two minima, both candidate potentials and their costs. The Lean uniqueness statement concerns every minimizing integer potential."
       }
+    },
+    {
+      "id": "DER-16813",
+      "code": "CALIBRATED-CHAIN-INTERVALS",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Calibrated clock bounds and signed discrepancy at retained endpoints",
+      "statement": "For any ordered pair of indices on one supplied finite trace, its signed calibrated reading discrepancy lies between the negative and positive sums of the intervening edge allowances. Strict endpoint partitions with summed durations give valid coarse traces. At every pair of retained indices, matching readings and block durations give identical signed discrepancies, and blockwise budget domination gives fine budget at most coarse budget. The registered Lean result uses explicit ordered arithmetic laws; the Rust check exercises the exact rational implementation. The native Lean Rat edition has a separate dependency census.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Owe3095/IndexedIntervals.lean",
+        "lean_module": "Owe3095.IndexedIntervals",
+        "receipt_json": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json",
+        "lean_theorems": [
+          "Trace.segment",
+          "Trace.between",
+          "Trace.every_interval",
+          "duration_positive",
+          "Trace.retained_block",
+          "Partition.monotone",
+          "spanSum_append",
+          "sumBetween_add",
+          "Partition.sum_blocks",
+          "spanSum_mono",
+          "Trace.refinement_intervals"
+        ],
+        "rust_checks": [
+          "code/rust/tests/finite_chain_clock.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/tfqm_import/engine/engine_measurement/src/finite_chain_clock.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/08_succession/owe_3095/README.md",
+          "dag/derivations/08_succession/owe_3095/review_receipt.json"
+        ]
+      }
     }
   ],
   "edges": [
@@ -208018,6 +208089,18 @@
       "to": "OWE-3599",
       "kind": "extends_to",
       "note": "On the directed triangle with weights (1,2,2) and claims (1,1,1), the least weighted residual costs 3 over integer vertex potentials. Every minimizer moves only edge a→b. The cut (1,1,−2) costs 6 as an edit, has circulation zero and has minimum residual zero on its own terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16813",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host for the ordered-scale theorem."
+    },
+    {
+      "from": "DER-16813",
+      "to": "OWE-3095",
+      "kind": "extends_to",
+      "note": "Deduction on finite traces and exact rational checks discharge the recovered mathematical claim."
     }
   ],
   "terms_catalog": {
@@ -208140,7 +208223,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1433,
+      "count": 1434,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {

@@ -1,0 +1,343 @@
+{
+  "obligation": "OWE-200",
+  "status": "OPEN_PROOF_OBLIGATION",
+  "local_base": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "corrected_kernel_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "release_asset_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "lean4lean_revision": "67f63b0c818920dfaed2ad07ccff187a6a8fe1e3",
+  "lean4lean_toolchain": "v4.33.0-rc2",
+  "batteries_revision": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+  "proved": [
+    "Every derivation in Native.Derivation translates into typed VEnv.IsDefEq in recordEnv when its leaves translate.",
+    "Every derivation of that fragment is sound at a decoded family of types with dependent pairs if its leaves are valid. At arbitrary fork contexts these are universe codes, natural sections, and pointed small diagrams.",
+    "At every valid field index of a finite small data telescope the fork interprets a field in its own prefix. Its typed reading and the whole tuple commute with substitution."
+  ],
+  "environment_terms": {
+    "constant_signatures": [
+      "Owe200.Packed",
+      "Owe200.Packed.mk",
+      "Owe200.Packed.rec"
+    ],
+    "recursor_conversion": "packedIotaRule uses the constructor and the stored recursor minor.",
+    "record_eta": "packedEtaRule is installed separately. Its neutral instance is accepted by rfl by 4.33.1 and pointwise pairing validates it on the fork.",
+    "ordering": "recordEnv_ordered checks predecessor typings and both equation endpoints. This is the virtual environment for one declaration."
+  },
+  "remaining": "General corrected derivations, environment installation for other inductives, and full soundness in each separating model remain open.",
+  "unfilled_reference_declarations": {
+    "Lean4Lean/Theory/Inductive.lean": "624985fd7eb91855ff615df6b2017442cf5f4384",
+    "Lean4Lean/Verify/Typing/Expr.lean": "5306484d606b606b0c72d8cd44a2733208358e27"
+  },
+  "upstream_git_blobs": {
+    "Batteries.CodeAction.Attr": "886fe20ef9cc7e7ee8a5f9084b5d436adb1c8f48",
+    "Batteries.CodeAction.Basic": "05fc1bf89f36776a75e61313ceafef493f4b1f75",
+    "Batteries.Lean.Position": "1d19c58b841a8b5ee9399a99a7dc7195c93bbe6f",
+    "Batteries.CodeAction.Misc": "62050408732ce4dbc7901666dd94ccca99bb38cd",
+    "Batteries.CodeAction.Deprecated": "1cb2ba4a49dd27890007a520eb2437b75bbbb2de",
+    "Batteries.Tactic.Alias": "2ef7bd902bc7035ae4805293ea5485c7aa581ebb",
+    "Batteries.Data.List.Basic": "bcf49991f263cdec635073a6120ff920b3f2b1a4",
+    "Batteries.CodeAction.Match": "b770f13b7f60384df0a47bde130a20e41980cce6",
+    "Batteries.CodeAction": "254bddf344ea69ae3321db7ea6d3e1f28dbabf76",
+    "Batteries.Control.ForInStep.Basic": "777dc5a8a6d9e6d01f432b33d1a4116e257e9a6a",
+    "Batteries.Control.ForInStep.Lemmas": "84f1958d2e8958dddfa976fcf15d011f9b9e3b21",
+    "Batteries.Data.List.Lemmas": "095f4906a19ccab8440e92f7035a4843cf6ca575",
+    "Batteries.Data.Array.Lemmas": "9ebdefe74464f6955350c029e1fa1355103f727d",
+    "Batteries.Lean.HashMap": "d38c0f5f2fbe6d6c8c34940a4491aa39d71bc908",
+    "Batteries.Data.HashMap.Basic": "c447b70b792dea6ccbdd801246758cf04e4c6bc1",
+    "Batteries.Tactic.Lint.Basic": "55161bb7c9e8baa6df56846d550874f709c6aeb0",
+    "Batteries.Tactic.Lint.Misc": "a8b8cdf74133573238fce78d946a841b32b45bd9",
+    "Batteries.Tactic.SeqFocus": "a425a8ad7cb9a8280c0e797090b2a7b347dd8bee",
+    "Batteries.Util.Panic": "de7ed79930046e39d16b6097e89a0d94dcb16601",
+    "Batteries.Data.UnionFind.Basic": "6ce66e19159f0a0c0ddeb9e979fe04e4a3df291e",
+    "Lean4Lean.Std.Basic": "2a057dbb1b9c33de192b601e1943872b1db0328d",
+    "Lean4Lean.Theory.VLevel": "e0b36f24839d5201ce475a06d9c896ccb82ca6b9",
+    "Lean4Lean.Theory.VExpr": "373a9fb97925005106897dcf54610bdaaf747db5",
+    "Lean4Lean.Theory.VEnv": "b0780ee9dbcfaff536498093cb4189b4bb262f9f",
+    "Lean4Lean.Theory.Typing.Basic": "c7ae89a909b77f0e53453ca129fb9238f8ec8ee9",
+    "Lean4Lean.Std.VariableBang": "b2280e8a1f7965c21b34cc1df8ec14aeed0cae50",
+    "Lean4Lean.Theory.Typing.Lemmas": "dd76144794424c7d43933ae65387ac7ec9e563f2",
+    "Lean4Lean.Theory.Typing.Strong": "de5591d0fdf4ef8d304cec7d33f3289161217f37"
+  },
+  "project_modules": [
+    {
+      "name": "Owe200.ForkQuotient",
+      "source": "lean4/Owe200/ForkQuotient.lean",
+      "sha256": "9721bff8f9a50c26572875dcde6418a209ba8fcdfa6e59a163a26563fde6bfbd"
+    },
+    {
+      "name": "Owe200.ForkQuotientConversion",
+      "source": "lean4/Owe200/ForkQuotientConversion.lean",
+      "sha256": "4ca5d4734dbcf8e508e16d437aa5895a86da0f4d562d9f1e6a42d332166a5969"
+    },
+    {
+      "name": "Owe200.ForkDependentProduct",
+      "source": "lean4/Owe200/ForkDependentProduct.lean",
+      "sha256": "297c25bc3c4cead5db56b27b4eb8d30424b4a908799d0d5341eaf14f469efa82"
+    },
+    {
+      "name": "Owe200.ForkPiCodes",
+      "source": "lean4/Owe200/ForkPiCodes.lean",
+      "sha256": "6770721d4e4bdd9ee679758482fec2d3132d20b78c984486fbf1252515f87ae7"
+    },
+    {
+      "name": "Owe200.ForkRecordTelescope",
+      "source": "lean4/Owe200/ForkRecordTelescope.lean",
+      "sha256": "7fbdf981e2ddafb01cffbd8f1897d65f97300c3cb07ca307cb049d87c819b1b0",
+      "queries": {
+        "Owe200.ForkRecordTelescope.extend_eta": [],
+        "Owe200.ForkRecordTelescope.append_substitution": [],
+        "Owe200.ForkRecordTelescope.Telescope.fieldAt_index": [],
+        "Owe200.ForkRecordTelescope.Telescope.field_here_beta": [],
+        "Owe200.ForkRecordTelescope.Telescope.field_before_beta": [],
+        "Owe200.ForkRecordTelescope.Telescope.field_substitution": [],
+        "Owe200.ForkRecordTelescope.Telescope.unpack": [],
+        "Owe200.ForkRecordTelescope.Telescope.unpack_constructor": [],
+        "Owe200.ForkRecordTelescope.Telescope.unpack_substitution": []
+      }
+    },
+    {
+      "name": "Owe200.ForkPackedRecord",
+      "source": "lean4/Owe200/ForkPackedRecord.lean",
+      "sha256": "abacd02d07fc7b53059d75bac5ce8b0be03b43f52ede162d84f9ce5357ffb4d5",
+      "queries": {
+        "Owe200.ForkPackedRecord.carrier_beta": [],
+        "Owe200.ForkPackedRecord.element_beta": [],
+        "Owe200.ForkPackedRecord.neutral_eta": [],
+        "Owe200.ForkPackedRecord.dependent_congruence": [],
+        "Owe200.ForkPackedRecord.carrier_substitution": [],
+        "Owe200.ForkPackedRecord.element_substitution": [],
+        "Owe200.ForkPackedRecord.pack_substitution": [],
+        "Owe200.ForkPackedRecord.eliminate_beta": [],
+        "Owe200.ForkPackedRecord.eliminate_substitution": []
+      }
+    },
+    {
+      "name": "PackedRecord",
+      "source": "dag/derivations/01_pregenesis/owe_200/record_projection/PackedRecord.lean",
+      "sha256": "4ff39847d13ecfb041de1c38149f90fafdebf14ebd03fb2fe4182434ff409fcf",
+      "queries": {
+        "Owe200.Packed.carrierRec_mk": [],
+        "Owe200.Packed.elementRec_mk": [],
+        "Owe200.Packed.carrierRec_projection": [],
+        "Owe200.Packed.elementRec_projection": [],
+        "Owe200.Packed.recursor_eta": []
+      }
+    },
+    {
+      "name": "PackedTranslation",
+      "source": "dag/derivations/01_pregenesis/owe_200/record_projection/PackedTranslation.lean",
+      "sha256": "5730bae68d10990b835d765a25f541e675797c2dc9663501d7fd935ed77efbda",
+      "queries": {
+        "Owe200.PackedTranslation.carrier_congr": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.element_congr": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.carrier_iota": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.element_iota": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.carrier_substitution": [],
+        "Owe200.PackedTranslation.element_substitution": []
+      }
+    },
+    {
+      "name": "InstalledRecordRule",
+      "source": "dag/derivations/01_pregenesis/owe_200/record_projection/InstalledRecordRule.lean",
+      "sha256": "da9943a972832849fe0f6794ac05d1b79e0c7a7f7e873b65eaffd7797ff80934",
+      "queries": {
+        "Owe200.PackedTranslation.iota_of_installed_rule": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.iotaRule_wellTyped": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.installed_element_projection": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.installed_element_computation": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "RecordEnvironment",
+      "source": "dag/derivations/01_pregenesis/owe_200/record_projection/RecordEnvironment.lean",
+      "sha256": "2c2ac6d9fb642768eb34397738030e9c23de52bffa792b7086a706f4ed279669",
+      "queries": {
+        "Owe200.PackedTranslation.etaRule_wellTyped": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.eta_of_installed_rule": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.recordEnv_ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.record_carrier_congr": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.record_element_congr": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.record_constructor_conversion": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PackedTranslation.record_neutral_eta": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "NativeProjection",
+      "source": "dag/derivations/01_pregenesis/owe_200/record_projection/NativeProjection.lean",
+      "sha256": "8cf3d65fdd4ba6b40661c1d753b48d3848c77a5db7350a775f022da3e6b7122d",
+      "queries": {
+        "Owe200.PackedTranslation.Native.forward": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "name": "RecordMetadata",
+      "source": "dag/derivations/01_pregenesis/owe_200/record_projection/RecordMetadata.lean",
+      "sha256": "1336e057d035aa0eebf7be3efc79d5bc803aa3ff9a88bf0bdc98dcb103694d00",
+      "queries": {},
+      "observations": [
+        "signature Owe200.Packed agrees",
+        "signature Owe200.Packed.mk agrees",
+        "signature Owe200.Packed.rec agrees",
+        "stored recursor rule agrees",
+        "primitive projection 0 agrees",
+        "primitive projection 1 agrees",
+        "both recursor expansions agree"
+      ]
+    },
+    {
+      "name": "ProjectionSoundness",
+      "source": "dag/derivations/01_pregenesis/owe_200/record_projection/ProjectionSoundness.lean",
+      "sha256": "8c150894f3506532f3b925b3bc8dd3a3e8e2a2961edafd31c118bf76f6ba0627",
+      "queries": {
+        "Owe200.PackedTranslation.Semantics.Denotes.unique": [
+          "propext"
+        ],
+        "Owe200.PackedTranslation.Semantics.sound": [
+          "propext"
+        ],
+        "Owe200.PackedTranslation.Semantics.Denotes.reindex": [
+          "propext"
+        ],
+        "Owe200.PackedTranslation.Semantics.fork_sound": [
+          "propext"
+        ],
+        "Owe200.PackedTranslation.Semantics.fork_valid_reindex": [
+          "propext"
+        ],
+        "Owe200.PackedTranslation.Semantics.nested_field_valid": [
+          "propext"
+        ]
+      }
+    }
+  ],
+  "new_query_counts": {
+    "total": 47,
+    "no_reported_axioms": 25,
+    "propext_only": 6,
+    "propext_and_Quot.sound": 16,
+    "with_Classical.choice": 0,
+    "with_sorryAx": 0
+  },
+  "negative_controls": [
+    {
+      "name": "WrongDependentField",
+      "source": "dag/derivations/01_pregenesis/owe_200/record_projection/NativeProjection.lean",
+      "replace": "| .proj ``Owe200.Packed 1 p => (lower external p).map element",
+      "with": "| .proj ``Owe200.Packed 1 p => (lower external p).map carrier",
+      "proof_start": "theorem forward",
+      "proof_end": "#print axioms forward"
+    },
+    {
+      "name": "WrongEarlierIndex",
+      "source": "lean4/Owe200/ForkRecordTelescope.lean",
+      "replace": "let field := fieldAt t ⟨i.val, h⟩\n      ⟨field.1, field.2.1, .before field.2.2⟩",
+      "with": "⟨_, A, .here⟩",
+      "proof_start": "theorem fieldAt_index",
+      "proof_end": "def Field.base"
+    }
+  ],
+  "driver_source": "import RecordMetadata\nimport ProjectionSoundness\n",
+  "verified_replay": {
+    "command": "python3 replay.py /path/to/lean-4.33.1/bin /path/to/lean4lean /path/to/batteries",
+    "working_directory": "dag/derivations/01_pregenesis/owe_200/record_projection",
+    "exit_code": 0,
+    "stdout": [
+      "replaying PackedReview with --fresh",
+      "Verified 47 new dependency lists, native metadata and 2 negative controls with Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    ],
+    "kernel_command": [
+      "leanchecker",
+      "--fresh",
+      "-v",
+      "PackedReview"
+    ],
+    "new_source_modules": 9,
+    "upstream_modules_rebuilt": 28,
+    "project_modules_rebuilt": 13,
+    "project_flags": [
+      "-DwarningAsError=true"
+    ],
+    "control_outcome": {
+      "WrongDependentField": "rejected in Native.forward",
+      "WrongEarlierIndex": "rejected in Telescope.fieldAt_index"
+    },
+    "repository_toolchain_compatibility": {
+      "version": "4.33.0",
+      "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+      "modules": [
+        "Owe200.ForkRecordTelescope",
+        "Owe200.ForkPackedRecord"
+      ],
+      "matching_dependency_queries": 18,
+      "result": "Both fork modules compiled and all 18 dependency lists matched the corrected replay."
+    },
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 3671,
+      "bucket_counts": {
+        "DERIVED": 970,
+        "OWED": 2691,
+        "IMAGINED": 10
+      },
+      "total_edges": 8341,
+      "supplies_terms_edges": 3841,
+      "lean_modules_verified": 718,
+      "total_lean_theorems": 19748,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    }
+  },
+  "review_file_sha256": {
+    "README.md": "f1a053ab48355008113815caea6c09ad45f20fe4293e8073f439c9011c91ce73",
+    "replay.py": "1b4944f2f2c25665a6da8a6758e5a2c15346d071afcf37300320f8a592b6d4de"
+  }
+}

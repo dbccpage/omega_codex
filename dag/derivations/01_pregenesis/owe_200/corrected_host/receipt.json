@@ -1,0 +1,145 @@
+{
+  "obligation": "OWE-200",
+  "status": "OPEN_PROOF_OBLIGATION",
+  "proved": "Scoped universe-sort formation and conversion with valuation evidence or a LevelConversion certificate translate into the pinned VEnv.IsDefEq.",
+  "open": "All permitted 4.33.1 typed derivations still need a forward translation or version-matched model interpretation, with the intended semantics of each principle.",
+  "target_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "release_sha256": "890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235",
+  "declarative_source": {
+    "repository": "digama0/lean4lean",
+    "commit": "67f63b0c818920dfaed2ad07ccff187a6a8fe1e3",
+    "source_toolchain": "v4.33.0-rc2",
+    "dependency_repository": "leanprover-community/batteries",
+    "dependency_commit": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+    "inspected_branch_heads": 13,
+    "inspected_tags": 1,
+    "matched_4_33_1_pin": false
+  },
+  "module_order": [
+    "SortTranslation",
+    "LevelCertificate",
+    "SortComparison",
+    "KernelObservations"
+  ],
+  "theorem_dependencies": {
+    "SortTranslation": {
+      "Owe200.SortTranslation.translate_scoped": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Owe200.SortTranslation.translate_value": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Owe200.SortTranslation.translate_named_valuation": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Owe200.SortTranslation.translate_substitution": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Owe200.SortTranslation.sort_conversion": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Owe200.SortTranslation.sort_formation": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Owe200.SortTranslation.sort_max_zero": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "LevelCertificate": {
+      "Owe200.SortTranslation.LevelConversion.eval": [
+        "propext"
+      ],
+      "Owe200.SortTranslation.certified_sort_conversion": [
+        "propext",
+        "Quot.sound"
+      ],
+      "Owe200.SortTranslation.imax_reordered": [],
+      "Owe200.SortTranslation.imax_reordered_typed": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    "SortComparison": {
+      "Owe200.SortTranslation.library_sort_conversion": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound",
+        "Level.instLawfulBEqLevel",
+        "Level.isExplicitSubsumedAux_eq",
+        "Level.normalize_eq"
+      ]
+    }
+  },
+  "native_observations": [
+    "sort = true",
+    "max commutativity = true",
+    "imax reordering at the endpoints = true",
+    "imax reordering right endpoint at the stated type = false",
+    "typed imax reordering = false",
+    "different sorts = false",
+    "beta = true",
+    "eta = true",
+    "proof irrelevance = true",
+    "local definition = true",
+    "different data variables = false",
+    "wrong assigned type = false",
+    "undeclared universe = false",
+    "forward context reference = false",
+    "duplicate universe = false",
+    "duplicate local = false",
+    "unbound variable = false",
+    "wrong local value type = false"
+  ],
+  "replay_driver": "import LevelCertificate\nimport SortComparison\nimport KernelObservations\n",
+  "file_sha256": {
+    "SortTranslation.lean": "1eae0236aef0f2c6d48b272423aa0f5603ec6aed705f362b1fdfc8304a46e696",
+    "LevelCertificate.lean": "40fd6afa46310b764729af4830ebc66ff5feed237d5df322a83b4740c2f8b134",
+    "SortComparison.lean": "6589ea741dc45c1e5ca389e18f0395ce936c7447c7eb4db4ba91bd2f06c31741",
+    "KernelObservations.lean": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d",
+    "upstream_blobs.json": "657b19b043bb58e08c16b56e4b8de41ad90482ce41da484b2ff2b2be3614a4fd",
+    "fork_replay.json": "e9bd46b9133f046779b4c31f4321a9298be3b941cd860f172ca9f8d374849f86",
+    "README.md": "df2eddd7985e7ec9d81da75a3a789cf405d19f4e4eb7b61212dedce9282e2e3f",
+    "native_sort_argument.md": "edc3f6ffd39b970a4d38db01fa297883f195cfa43709225a304da76d1e426496",
+    "replay.py": "6261eb561f0e64a9466fa20017434657a6365a516b370a5d83225e112164fa6b"
+  },
+  "conleche_source_review": {
+    "commit": "cd2eceab2e9b10404c663b468639c8aa99d0d1f2",
+    "upstream_toolchain": "v4.36.0",
+    "direct_symmetric_instance": "External image closure internalizes an ambient choice graph, contradicting the specified internal family.",
+    "compiled_on_4_33_1": [
+      "Core",
+      "Derive.Empty",
+      "Derive.Sep",
+      "Derive.Pair",
+      "Derive.Universe"
+    ],
+    "first_failed_import": "Derive.Pt",
+    "reason": "Unknown identifiers ite_eq_left and ite_eq_right, lines 164 and 167. The proposed graph instantiation was reviewed from upstream source only."
+  },
+  "native_sort_source_review": {
+    "commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "path": "src/kernel/level.cpp",
+    "git_blob": "8171e16706f550a0cea4fa198671a7bd5d12329f",
+    "source_level_argument": "On faithful finite level trees and exact primitive and container operations, structural equality or equality after normalization implies equal evaluation at every parameter assignment.",
+    "mechanized_connection_to_native_execution": false
+  },
+  "verified_replay": {
+    "command": "python3 replay.py LEAN_4_33_1_BIN LEAN4LEAN_SOURCE BATTERIES_SOURCE",
+    "build": "37 pinned dependency modules and 4 local modules",
+    "dependency_queries": 12,
+    "native_observations": 18,
+    "kernel_command": "leanchecker --fresh -v CorrectedReview",
+    "exit_code": 0,
+    "output": [
+      "replaying CorrectedReview with --fresh",
+      "Verified the OWE-200 corrected-host receipt against Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    ]
+  }
+}

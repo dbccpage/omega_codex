@@ -1,0 +1,357 @@
+{
+  "obligation": "OWE-200",
+  "obligation_status": "OPEN_PROOF_OBLIGATION",
+  "local_base": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "corrected_kernel_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "corrected_release": "v4.33.1",
+  "lean4lean_revision": "67f63b0c818920dfaed2ad07ccff187a6a8fe1e3",
+  "lean4lean_original_toolchain": "leanprover/lean4:v4.33.0-rc2",
+  "batteries_revision": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+  "native_rule": {
+    "type": "Owe200.IndexedW.Tree",
+    "parameters": 4,
+    "indices": 1,
+    "constructors": 1,
+    "motives": 1,
+    "minors": 1,
+    "constructor_fields": 3,
+    "telescope_length": 9,
+    "recursor_universe_order": [
+      "motive",
+      "data"
+    ],
+    "recursive": true,
+    "reflexive": true,
+    "nested_inductives": 0,
+    "K": false
+  },
+  "scope": "One corrected native indexed W declaration, universally quantified over the four small signature parameters. The fork permits new positions at a leaf. Root and leaf constructor computations, the typed rule under related substitutions, and recognition of both native terms at their motive type are checked.",
+  "remaining": "Interpret arbitrary permitted corrected-kernel derivations and their declaration streams in each separating model. No general translation of arbitrary native inductive families is supplied by this rule.",
+  "upstream_git_blobs": {
+    "Batteries.CodeAction.Attr": "886fe20ef9cc7e7ee8a5f9084b5d436adb1c8f48",
+    "Batteries.CodeAction.Basic": "05fc1bf89f36776a75e61313ceafef493f4b1f75",
+    "Batteries.Lean.Position": "1d19c58b841a8b5ee9399a99a7dc7195c93bbe6f",
+    "Batteries.CodeAction.Misc": "62050408732ce4dbc7901666dd94ccca99bb38cd",
+    "Batteries.CodeAction.Deprecated": "1cb2ba4a49dd27890007a520eb2437b75bbbb2de",
+    "Batteries.Tactic.Alias": "2ef7bd902bc7035ae4805293ea5485c7aa581ebb",
+    "Batteries.Data.List.Basic": "bcf49991f263cdec635073a6120ff920b3f2b1a4",
+    "Batteries.CodeAction.Match": "b770f13b7f60384df0a47bde130a20e41980cce6",
+    "Batteries.CodeAction": "254bddf344ea69ae3321db7ea6d3e1f28dbabf76",
+    "Batteries.Control.ForInStep.Basic": "777dc5a8a6d9e6d01f432b33d1a4116e257e9a6a",
+    "Batteries.Control.ForInStep.Lemmas": "84f1958d2e8958dddfa976fcf15d011f9b9e3b21",
+    "Batteries.Data.List.Lemmas": "095f4906a19ccab8440e92f7035a4843cf6ca575",
+    "Batteries.Data.Array.Lemmas": "9ebdefe74464f6955350c029e1fa1355103f727d",
+    "Batteries.Lean.HashMap": "d38c0f5f2fbe6d6c8c34940a4491aa39d71bc908",
+    "Batteries.Data.HashMap.Basic": "c447b70b792dea6ccbdd801246758cf04e4c6bc1",
+    "Batteries.Tactic.Lint.Basic": "55161bb7c9e8baa6df56846d550874f709c6aeb0",
+    "Batteries.Tactic.Lint.Misc": "a8b8cdf74133573238fce78d946a841b32b45bd9",
+    "Batteries.Tactic.SeqFocus": "a425a8ad7cb9a8280c0e797090b2a7b347dd8bee",
+    "Batteries.Util.Panic": "de7ed79930046e39d16b6097e89a0d94dcb16601",
+    "Batteries.Data.UnionFind.Basic": "6ce66e19159f0a0c0ddeb9e979fe04e4a3df291e",
+    "Lean4Lean.Std.Basic": "2a057dbb1b9c33de192b601e1943872b1db0328d",
+    "Lean4Lean.Theory.VLevel": "e0b36f24839d5201ce475a06d9c896ccb82ca6b9",
+    "Lean4Lean.Theory.VExpr": "373a9fb97925005106897dcf54610bdaaf747db5",
+    "Lean4Lean.Theory.VEnv": "b0780ee9dbcfaff536498093cb4189b4bb262f9f",
+    "Lean4Lean.Theory.VDecl": "f6825406e52883829fcded404b88b7a9e18ffbb4",
+    "Lean4Lean.Theory.Typing.Basic": "c7ae89a909b77f0e53453ca129fb9238f8ec8ee9",
+    "Lean4Lean.Std.VariableBang": "b2280e8a1f7965c21b34cc1df8ec14aeed0cae50",
+    "Lean4Lean.Theory.Typing.Lemmas": "dd76144794424c7d43933ae65387ac7ec9e563f2",
+    "Batteries.Lean.Expr": "554be997081805e4428e1598711e62c0894c75a9",
+    "Lean4Lean.Std.Control": "d4c9e9d7391f558783a8485737bc67042b460f2e",
+    "Lean4Lean.Std.ToExpr": "7a96073131309ab1ac407394168e5eccfad70671",
+    "Lean4Lean.Expr": "e9bf4da3459904763544469108fd8885aaa37d4d",
+    "Batteries.Tactic.OpenPrivate": "cae8e3d2256195c7441271608174bcb5b76d3c41",
+    "Lean4Lean.Environment.Basic": "afc942b34f7b2dfe2edd2f8688eba623fb679f1a",
+    "Lean4Lean.Inductive.Reduce": "cdac9f9e371750f60922a5ecee19612d158fc76a",
+    "Lean4Lean.Theory.Meta": "42ec4a3a00c3cefb1326935591bf4c0ed5d50b71",
+    "Lean4Lean.Theory.Typing.Strong": "de5591d0fdf4ef8d304cec7d33f3289161217f37"
+  },
+  "project_modules": [
+    {
+      "name": "Owe200.IndexedW",
+      "source": "lean4/Owe200/IndexedW.lean",
+      "sha256": "331f0e82b9ff723e4aa5d2b78f4b9146c8ed67c5acfb657d9565c7ccaa5c4327",
+      "queries": {
+        "Owe200.IndexedW.constructor_beta": []
+      },
+      "observations": []
+    },
+    {
+      "name": "OrdinaryDeclarations",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/OrdinaryDeclarations.lean",
+      "sha256": "7f53f2a4c2624fb5ce38d51f0cd3c8f16e88ffd030f93a3a51ff08726ea1ae33"
+    },
+    {
+      "name": "BodyCertificates",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/BodyCertificates.lean",
+      "sha256": "af891898fa58878140c32527fe55e1289866ee4bb10d5e4bb2adbef6fc6fae40"
+    },
+    {
+      "name": "CertifiedStream",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/CertifiedStream.lean",
+      "sha256": "dfc55a525238d7120ec22ed96a7bdc1a5a355d91f711847535468f3fe1e5be37"
+    },
+    {
+      "name": "TreeRuleData",
+      "source": "dag/derivations/01_pregenesis/owe_200/indexed_w/TreeRuleData.lean",
+      "sha256": "2c8e84decba82cc37e14568757b175e979c0925427f391b2575ef6dbb64d9d92",
+      "queries": {},
+      "observations": []
+    },
+    {
+      "name": "KernelObservations",
+      "source": "dag/derivations/01_pregenesis/owe_200/corrected_host/KernelObservations.lean",
+      "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d"
+    },
+    {
+      "name": "TargetEnvironment",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/TargetEnvironment.lean",
+      "sha256": "ceb92519321b86568ab0769bcb0850b34a69e852d4502844d56a97899bb34ee6"
+    },
+    {
+      "name": "NativeTreeRule",
+      "source": "dag/derivations/01_pregenesis/owe_200/indexed_w/NativeTreeRule.lean",
+      "sha256": "ac12c5ed4392665195fb481e67ee7d11ac806e38646910a10a6fbe9bdcb1d814",
+      "queries": {},
+      "observations": [
+        "Trust-zero replay installed the indexed tree and both conversion endpoints",
+        "Three translated headers and the stored recursive RHS match the typed rule",
+        "Corrected Lean accepted the closed equation and its open nine-binder judgment"
+      ]
+    },
+    {
+      "name": "TreeConversion",
+      "source": "dag/derivations/01_pregenesis/owe_200/indexed_w/TreeConversion.lean",
+      "sha256": "9b2b6e87a86a3eb606530f3d0a4bb0a62c885da21e973615d3ee7a57d0b1e0e2",
+      "queries": {
+        "Owe200.IndexedRule.signature_ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.IndexedRule.rule_wellTyped": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.IndexedRule.environment_ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.IndexedRule.telescope_wellFormed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.IndexedRule.nine_binders": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.IndexedRule.open_iota": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.IndexedRule.substituted_iota": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "Owe200.ForkDependentProduct",
+      "source": "lean4/Owe200/ForkDependentProduct.lean",
+      "sha256": "297c25bc3c4cead5db56b27b4eb8d30424b4a908799d0d5341eaf14f469efa82"
+    },
+    {
+      "name": "Owe200.ForkQuotient",
+      "source": "lean4/Owe200/ForkQuotient.lean",
+      "sha256": "9721bff8f9a50c26572875dcde6418a209ba8fcdfa6e59a163a26563fde6bfbd"
+    },
+    {
+      "name": "Owe200.ForkQuotientConversion",
+      "source": "lean4/Owe200/ForkQuotientConversion.lean",
+      "sha256": "4ca5d4734dbcf8e508e16d437aa5895a86da0f4d562d9f1e6a42d332166a5969"
+    },
+    {
+      "name": "Owe200.ForkPiCodes",
+      "source": "lean4/Owe200/ForkPiCodes.lean",
+      "sha256": "6770721d4e4bdd9ee679758482fec2d3132d20b78c984486fbf1252515f87ae7"
+    },
+    {
+      "name": "Owe200.ForkIndexedW",
+      "source": "lean4/Owe200/ForkIndexedW.lean",
+      "sha256": "87a790f8b936b521c77fd459fdcc05d610b78f3eba7095c556eb1e8a2c27c08d",
+      "queries": {
+        "Owe200.ForkIndexedW.recover_children": [
+          "Quot.sound"
+        ],
+        "Owe200.ForkIndexedW.align_children": [],
+        "Owe200.ForkIndexedW.constructor_restrict": [],
+        "Owe200.ForkIndexedW.formation_substitution": []
+      },
+      "observations": []
+    },
+    {
+      "name": "Owe200.ForkIndexedWElimination",
+      "source": "lean4/Owe200/ForkIndexedWElimination.lean",
+      "sha256": "dfe04ee89fcb18ae64326f1a0c7917df138007024110f69d8eead6018aa835d8",
+      "queries": {
+        "Owe200.ForkIndexedW.leaf_unique": [
+          "Quot.sound"
+        ],
+        "Owe200.ForkIndexedW.root_unique": [
+          "Quot.sound"
+        ],
+        "Owe200.ForkIndexedW.elimination_substitution": [],
+        "Owe200.ForkIndexedW.leaf_beta": [],
+        "Owe200.ForkIndexedW.elim_restrict": [],
+        "Owe200.ForkIndexedW.hypotheses_restrict": [],
+        "Owe200.ForkIndexedW.root_beta": [],
+        "Owe200.ForkIndexedW.constructor_beta": []
+      },
+      "observations": []
+    },
+    {
+      "name": "TreeRuleMeaning",
+      "source": "dag/derivations/01_pregenesis/owe_200/indexed_w/TreeRuleMeaning.lean",
+      "sha256": "4ad5b49742ef02750e3b7f979ee167c5a8326ab35a2dca4d5973d85de9b2283f",
+      "queries": {
+        "Owe200.IndexedRule.Meaning.endpoints_recognized": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.IndexedRule.Meaning.native_equation_in_fork": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "Owe200.ForkIndexedWWitness",
+      "source": "lean4/Owe200/ForkIndexedWWitness.lean",
+      "sha256": "2376952c2c49a25f5e118dcd479ec4c996af4b4ac1213e11b0e85ee6d0675871",
+      "queries": {
+        "Owe200.ForkIndexedW.LeafOnly.read_signal": [],
+        "Owe200.ForkIndexedW.LeafOnly.same_pointwise_tree": [
+          "Quot.sound"
+        ],
+        "Owe200.ForkIndexedW.LeafOnly.no_pointwise_fold": [
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    }
+  ],
+  "audit_query_counts": {
+    "total": 25,
+    "by_dependencies": [
+      {
+        "axioms": [],
+        "count": 11
+      },
+      {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "count": 5
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "count": 9
+      }
+    ]
+  },
+  "driver_source": "import NativeTreeRule\nimport TreeConversion\nimport TreeRuleMeaning\nimport Owe200.ForkIndexedWWitness\n",
+  "negative_controls": [
+    {
+      "module": "ParentInsteadOfChildIndex",
+      "source": "dag/derivations/01_pregenesis/owe_200/indexed_w/TreeRuleMeaning.lean",
+      "original": "let childIndex := apps (var 6) [var 3, var 2, var 0]",
+      "mutation": "let childIndex := var 3",
+      "proof_start": "theorem endpoints_recognized",
+      "proof_end": "universe u v"
+    },
+    {
+      "module": "OppositeLeaf",
+      "source": "lean4/Owe200/ForkIndexedWWitness.lean",
+      "original": "(.tip (signal l))",
+      "mutation": "(.tip (signal (!l)))",
+      "proof_start": "theorem read_signal",
+      "proof_end": "theorem same_pointwise_tree"
+    },
+    {
+      "module": "ReflexiveRecursorRhs",
+      "source": "dag/derivations/01_pregenesis/owe_200/indexed_w/NativeTreeRule.lean",
+      "original": "lower recursor.levelParams rule.rhs = some iota.rhs",
+      "mutation": "lower recursor.levelParams rule.rhs = some iota.lhs",
+      "proof_start": "run_cmd do",
+      "proof_end": "end Owe200.IndexedRule.Native"
+    }
+  ],
+  "review_file_sha256": {
+    "README.md": "0467214b8fc7b7db402cec07c4bcd75f04d6a6e00428ac2977dd764af592e4dd",
+    "replay.py": "7b44ed58feb1bd97759555ae449f90c7379d146161f70ca0549d85ee436c7155",
+    "../checked_environment/replay.py": "1c7b192a7a0cb5f050c608b95ed4052f1201b9038219ca40a8b366af7378b008"
+  },
+  "repository_pin_compatibility": {
+    "version": "4.33.0",
+    "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "source_modules": [
+      "Owe200.IndexedW",
+      "Owe200.ForkIndexedW",
+      "Owe200.ForkIndexedWElimination",
+      "Owe200.ForkIndexedWWitness"
+    ],
+    "flags": [
+      "-DwarningAsError=true"
+    ],
+    "all_four_compiled": true,
+    "dependency_lists_matched": 16,
+    "scope": "Compatibility of the mathematical modules. The host observation uses only corrected 4.33.1."
+  },
+  "verified_replay": {
+    "completed": true,
+    "command": "python3 replay.py /path/to/lean-4.33.1/bin /path/to/lean4lean /path/to/batteries",
+    "working_directory": "dag/derivations/01_pregenesis/owe_200/indexed_w",
+    "upstream_sources_rebuilt": 37,
+    "project_sources_rebuilt": 17,
+    "project_flags": [
+      "-DwarningAsError=true"
+    ],
+    "negative_controls_rejected": [
+      "ParentInsteadOfChildIndex",
+      "OppositeLeaf",
+      "ReflexiveRecursorRhs"
+    ],
+    "fresh_kernel_command": [
+      "leanchecker",
+      "--fresh",
+      "-v",
+      "EnvironmentReview"
+    ],
+    "fresh_kernel_exit_code": 0,
+    "stdout": [
+      "replaying EnvironmentReview with --fresh",
+      "Verified 25 dependency lists, the native observations and 3 negative controls with Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    ],
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 3671,
+      "bucket_counts": {
+        "DERIVED": 970,
+        "OWED": 2691,
+        "IMAGINED": 10
+      },
+      "total_edges": 8341,
+      "supplies_terms_edges": 3841,
+      "lean_modules_verified": 718,
+      "total_lean_theorems": 19748,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    }
+  }
+}
