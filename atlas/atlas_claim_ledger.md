@@ -37890,10 +37890,11 @@ Recovered claim (low value): Reading R: at each of 19 sealed genesis fixpoints t
 
 ## OWE-6210 · Of 288 accepted identification minima, 218 contain a uniform rule (164 rule alone); no accepted minimum …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Of 288 accepted identification minima, 218 contain a uniform rule (164 rule alone); no accepted minimum admits a form; mu1 and mu2 trees coincide. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-07. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-rule-items-dominate; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Finite census and receipt](../dag/derivations/integration/grade_three_identification/README.md#owe-6210)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-146](#der-146)
 
@@ -37901,10 +37902,11 @@ Recovered claim (low value): Of 288 accepted identification minima, 218 contain 
 
 ## OWE-6211 · Reading R: every maximal branch reaches the all-collapsed fixpoint in <= n-1 identification rounds; no …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Reading R: every maximal branch reaches the all-collapsed fixpoint in &lt;= n-1 identification rounds; no cut, no terminal_no_response. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-closure-round-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Finite census and receipt](../dag/derivations/integration/grade_three_identification/README.md#owe-6211)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-146](#der-146)
 
@@ -37912,10 +37914,11 @@ Recovered claim (low value): Reading R: every maximal branch reaches the all-col
 
 ## OWE-6212 · At every reading-R fixpoint, re-separating any collapsed-pair orbit costs exactly 2 items, always with a …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): At every reading-R fixpoint, re-separating any collapsed-pair orbit costs exactly 2 items, always with a fresh form, never on a ruled form (544 orbits). Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-10. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-reversal-costs-two; main carries only a special case or weaker form (DER-172 / IdentificationUndo.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Finite census and receipt](../dag/derivations/integration/grade_three_identification/README.md#owe-6212)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-146](#der-146)
 
@@ -37923,10 +37926,11 @@ Recovered claim (low value): At every reading-R fixpoint, re-separating any coll
 
 ## OWE-6213 · Reading P: with sealed separation requirements standing, all 38 trees terminal at root; some …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Reading P: with sealed separation requirements standing, all 38 trees terminal at root; some never-required pairs also refuse identification within 2 items via shared binary forms. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-11. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-persistence-blocks; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Finite census and receipt](../dag/derivations/integration/grade_three_identification/README.md#owe-6213)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-146](#der-146)
 
@@ -37934,10 +37938,11 @@ Recovered claim (low value): Reading P: with sealed separation requirements stan
 
 ## OWE-6214 · Alternating identify/separate runs: no fresh datum, ruled-form count never falls, but it fails to rise …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
 Recovered claim (low value): Alternating identify/separate runs: no fresh datum, ruled-form count never falls, but it fails to rise across some cycle in 18 of 38 runs (forms saturated by instances). Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-12. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-exhaustion-not-rule; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- [Finite census and receipt](../dag/derivations/integration/grade_three_identification/README.md#owe-6214)
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-146](#der-146)
 
