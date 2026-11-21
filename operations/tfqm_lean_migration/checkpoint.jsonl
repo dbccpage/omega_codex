@@ -1849,3 +1849,8 @@
 {"action": "added", "blob": "32a3d8bfa20e0bc1098fabd40fc5452d40ba4058", "destination": "lean4/tfqm/PregenesisWdpIncidenceTransport.contract.score.yaml", "mode": "100644", "source": "PregenesisWdpIncidenceTransport.contract.score.yaml"}
 {"action": "added", "blob": "15bdc74bbac026cc2844c523ec7810f625e1b55d", "destination": "lean4/tfqm/PregenesisWdpIncidenceTransport.lean", "mode": "100644", "source": "PregenesisWdpIncidenceTransport.lean"}
 {"action": "added", "blob": "6448a0340d0f9f7b76b823ddfb23c9638fff670a", "destination": "lean4/tfqm/PregenesisWdpPhiWellDefinedL1Duality.contract.score.yaml", "mode": "100644", "source": "PregenesisWdpPhiWellDefinedL1Duality.contract.score.yaml"}
+{"action": "added", "blob": "b7a517bcccb34a56be9792819b2ebc54d06c7497", "destination": "lean4/tfqm/PregenesisWdpPhiWellDefinedL1Duality.lean", "mode": "100644", "source": "PregenesisWdpPhiWellDefinedL1Duality.lean"}
+{"action": "added", "blob": "ba542ceb3f788235e695fa48a8b574a8bdfa2c36", "destination": "lean4/tfqm/PrimToQmSelection.contract.score.yaml", "mode": "100644", "source": "PrimToQmSelection.contract.score.yaml"}
+{"action": "added", "blob": "d2aacfbadd907a52696d73ee2b894b7c3cfa422b", "destination": "lean4/tfqm/PrimToQmSelection.lean", "mode": "100644", "source": "PrimToQmSelection.lean"}
+{"action": "added", "blob": "9b2a879179b0ac454f04d76ee50f06aa8c9f5ec6", "destination": "lean4/tfqm/PrimdiffAxioms.contract.score.yaml", "mode": "100644", "source": "PrimdiffAxioms.contract.score.yaml"}
+{"action": "added", "blob": "498888da4f6dd19528efbbffd49a8fc622c0ee25", "destination": "lean4/tfqm/PrimdiffAxioms.lean", "mode": "100644", "source": "PrimdiffAxioms.lean"}
