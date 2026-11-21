@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 4369);
-    assert_eq!(summary["perfected_count"], 780);
+    assert_eq!(summary["total_nodes"], 4370);
+    assert_eq!(summary["perfected_count"], 781);
     assert_eq!(summary["conditionally_perfected_count"], 19);
     assert_eq!(summary["non_perfected_count"], 3570);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1668, "OWED": 2691, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 21202);
-    assert_eq!(summary["lean_formalized_total_modules"], 844);
-    assert_eq!(summary["unique_rust_checks"], 660);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1669, "OWED": 2691, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 21213);
+    assert_eq!(summary["lean_formalized_total_modules"], 845);
+    assert_eq!(summary["unique_rust_checks"], 661);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 192);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
     assert_eq!(summary["rust_verified"], true);
     // Source inventory at regeneration, including the imported Rust modules and standalone tests.
-    assert_eq!(summary["rust_files_present"], 4374);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 460);
+    assert_eq!(summary["rust_files_present"], 4376);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 461);
 }
 
 #[test]
@@ -81,7 +81,7 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 780);
+    assert_eq!(perfected.len(), 781);
     assert_eq!(cond_perfected.len(), 19);
     assert_eq!(non_perfected.len(), 3570);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();

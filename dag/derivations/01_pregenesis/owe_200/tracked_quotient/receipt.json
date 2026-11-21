@@ -1,0 +1,449 @@
+{
+  "obligation": "OWE-200",
+  "obligation_status": "OPEN_PROOF_OBLIGATION",
+  "local_base": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "corrected_kernel_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "corrected_release": "v4.33.1",
+  "lean4lean_revision": "67f63b0c818920dfaed2ad07ccff187a6a8fe1e3",
+  "lean4lean_original_toolchain": "leanprover/lean4:v4.33.0-rc2",
+  "batteries_revision": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+  "terms": {
+    "object": "A small underlying type and an inhabited set of program realizers per element. A map or section has one finite program tracking every realized input.",
+    "logic": "External proof-irrelevant predicate truth, with excluded middle as an explicit premise for totality of the diagonal. Every predicate is classified into the indiscrete assembly of propositions. Existential truth uses ordinary propositional existence.",
+    "programs": "Finite syntax with a verified deterministic, fuel-bounded evaluator. The diagonal uses the type of programs itself as a small input carrier.",
+    "quotient": "Underlying ordinary quotient by any relation. A realizer of a class comes from some representative. Descent reuses the original tracker in arbitrary term contexts.",
+    "verdicts": {
+      "EM": true,
+      "WLEM": true,
+      "BoolComp": false,
+      "UniqueChoiceBool": false,
+      "UniqueChoice": false
+    }
+  },
+  "remaining": "The rule and formula interpretations do not give validity for every successful permitted corrected-kernel derivation. The arbitrary-derivation premise in no_target_proof_if_sound remains open.",
+  "upstream_git_blobs": {
+    "Batteries.CodeAction.Attr": "886fe20ef9cc7e7ee8a5f9084b5d436adb1c8f48",
+    "Batteries.CodeAction.Basic": "05fc1bf89f36776a75e61313ceafef493f4b1f75",
+    "Batteries.Lean.Position": "1d19c58b841a8b5ee9399a99a7dc7195c93bbe6f",
+    "Batteries.CodeAction.Misc": "62050408732ce4dbc7901666dd94ccca99bb38cd",
+    "Batteries.CodeAction.Deprecated": "1cb2ba4a49dd27890007a520eb2437b75bbbb2de",
+    "Batteries.Tactic.Alias": "2ef7bd902bc7035ae4805293ea5485c7aa581ebb",
+    "Batteries.Data.List.Basic": "bcf49991f263cdec635073a6120ff920b3f2b1a4",
+    "Batteries.CodeAction.Match": "b770f13b7f60384df0a47bde130a20e41980cce6",
+    "Batteries.CodeAction": "254bddf344ea69ae3321db7ea6d3e1f28dbabf76",
+    "Batteries.Control.ForInStep.Basic": "777dc5a8a6d9e6d01f432b33d1a4116e257e9a6a",
+    "Batteries.Control.ForInStep.Lemmas": "84f1958d2e8958dddfa976fcf15d011f9b9e3b21",
+    "Batteries.Data.List.Lemmas": "095f4906a19ccab8440e92f7035a4843cf6ca575",
+    "Batteries.Data.Array.Lemmas": "9ebdefe74464f6955350c029e1fa1355103f727d",
+    "Batteries.Lean.HashMap": "d38c0f5f2fbe6d6c8c34940a4491aa39d71bc908",
+    "Batteries.Data.HashMap.Basic": "c447b70b792dea6ccbdd801246758cf04e4c6bc1",
+    "Batteries.Tactic.Lint.Basic": "55161bb7c9e8baa6df56846d550874f709c6aeb0",
+    "Batteries.Tactic.Lint.Misc": "a8b8cdf74133573238fce78d946a841b32b45bd9",
+    "Batteries.Tactic.SeqFocus": "a425a8ad7cb9a8280c0e797090b2a7b347dd8bee",
+    "Batteries.Util.Panic": "de7ed79930046e39d16b6097e89a0d94dcb16601",
+    "Batteries.Data.UnionFind.Basic": "6ce66e19159f0a0c0ddeb9e979fe04e4a3df291e",
+    "Lean4Lean.Std.Basic": "2a057dbb1b9c33de192b601e1943872b1db0328d",
+    "Lean4Lean.Theory.VLevel": "e0b36f24839d5201ce475a06d9c896ccb82ca6b9",
+    "Lean4Lean.Theory.VExpr": "373a9fb97925005106897dcf54610bdaaf747db5",
+    "Lean4Lean.Theory.VEnv": "b0780ee9dbcfaff536498093cb4189b4bb262f9f",
+    "Lean4Lean.Theory.VDecl": "f6825406e52883829fcded404b88b7a9e18ffbb4",
+    "Lean4Lean.Theory.Typing.Basic": "c7ae89a909b77f0e53453ca129fb9238f8ec8ee9",
+    "Lean4Lean.Std.VariableBang": "b2280e8a1f7965c21b34cc1df8ec14aeed0cae50",
+    "Lean4Lean.Theory.Typing.Lemmas": "dd76144794424c7d43933ae65387ac7ec9e563f2",
+    "Batteries.Lean.Expr": "554be997081805e4428e1598711e62c0894c75a9",
+    "Lean4Lean.Std.Control": "d4c9e9d7391f558783a8485737bc67042b460f2e",
+    "Lean4Lean.Std.ToExpr": "7a96073131309ab1ac407394168e5eccfad70671",
+    "Lean4Lean.Expr": "e9bf4da3459904763544469108fd8885aaa37d4d",
+    "Batteries.Tactic.OpenPrivate": "cae8e3d2256195c7441271608174bcb5b76d3c41",
+    "Lean4Lean.Environment.Basic": "afc942b34f7b2dfe2edd2f8688eba623fb679f1a",
+    "Lean4Lean.Inductive.Reduce": "cdac9f9e371750f60922a5ecee19612d158fc76a",
+    "Lean4Lean.Theory.Meta": "42ec4a3a00c3cefb1326935591bf4c0ed5d50b71",
+    "Lean4Lean.Theory.Quot": "e52a57609c3ee143c9609dfd03ef474316873aeb"
+  },
+  "project_modules": [
+    {
+      "name": "OrdinaryDeclarations",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/OrdinaryDeclarations.lean",
+      "sha256": "7f53f2a4c2624fb5ce38d51f0cd3c8f16e88ffd030f93a3a51ff08726ea1ae33"
+    },
+    {
+      "name": "BodyCertificates",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/BodyCertificates.lean",
+      "sha256": "af891898fa58878140c32527fe55e1289866ee4bb10d5e4bb2adbef6fc6fae40"
+    },
+    {
+      "name": "CertifiedStream",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/CertifiedStream.lean",
+      "sha256": "dfc55a525238d7120ec22ed96a7bdc1a5a355d91f711847535468f3fe1e5be37"
+    },
+    {
+      "name": "QuotientJudgment",
+      "source": "dag/derivations/01_pregenesis/owe_200/tracked_quotient/QuotientJudgment.lean",
+      "sha256": "ab515814e592390a080684a02ba47f9b5ad88dd197f8c8425c3f16b31ab37a49",
+      "queries": {
+        "Owe200.TrackedQuotientJudgment.quotient_installed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.TrackedQuotientJudgment.rule_typed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.TrackedQuotientJudgment.ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.TrackedQuotientJudgment.installed_conversion": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "KernelObservations",
+      "source": "dag/derivations/01_pregenesis/owe_200/corrected_host/KernelObservations.lean",
+      "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d"
+    },
+    {
+      "name": "TargetEnvironment",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/TargetEnvironment.lean",
+      "sha256": "ceb92519321b86568ab0769bcb0850b34a69e852d4502844d56a97899bb34ee6"
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices",
+      "source": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+      "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+    },
+    {
+      "name": "WitnessedDifference.NineReadings",
+      "source": "lean4/WitnessedDifference/NineReadings.lean",
+      "sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f"
+    },
+    {
+      "name": "WitnessedDifference.PointedInitiality",
+      "source": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+    },
+    {
+      "name": "WitnessedDifference.PointingFloor",
+      "source": "lean4/WitnessedDifference/PointingFloor.lean",
+      "sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices",
+      "source": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+      "sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48"
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction",
+      "source": "lean4/WitnessedDifference/PointingExtraction.lean",
+      "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+    },
+    {
+      "name": "FivePrinciples",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/FivePrinciples.lean",
+      "sha256": "6ed525bc6c7907b5c25428a21b14f94e02f20543ec63a74f09466102074f95b6"
+    },
+    {
+      "name": "NativeQuotientRule",
+      "source": "dag/derivations/01_pregenesis/owe_200/tracked_quotient/NativeQuotientRule.lean",
+      "sha256": "28ce8ab683fa941ba562e8532fa599bf99dd3ac3b0d43aebaeb556e1e8247e1a",
+      "queries": {
+        "Owe200.TrackedQuotientJudgment.native_beta": []
+      },
+      "observations": [
+        "Trust-zero corrected kernel installed Eq, the quotient primitives, Quot.sound and both terms",
+        "Five native signatures and both endpoints at their common type match Lean4Lean's quotient rule",
+        "Corrected kernel accepted the typed quotient computation"
+      ]
+    },
+    {
+      "name": "Owe200.AssemblyPrograms",
+      "source": "lean4/Owe200/AssemblyPrograms.lean",
+      "sha256": "196f417ead3920320bc1fb5ba5e67bf235b36df97067aff9d116a6a0086d2c20",
+      "queries": {
+        "Owe200.Assembly.Program.runs_iff_eval": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.Assembly.Program.Runs.deterministic": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "Owe200.AssemblyFamilies",
+      "source": "lean4/Owe200/AssemblyFamilies.lean",
+      "sha256": "9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb",
+      "queries": {
+        "Owe200.Assembly.product_beta": [],
+        "Owe200.Assembly.product_eta": [],
+        "Owe200.Assembly.abstraction_substitution": [],
+        "Owe200.Assembly.proof_irrelevance": [],
+        "Owe200.Assembly.truth_ext": [
+          "propext"
+        ],
+        "Owe200.Assembly.proof_section_iff": [],
+        "Owe200.Assembly.all_code_substitution": [],
+        "Owe200.Assembly.exists_elim": []
+      },
+      "observations": []
+    },
+    {
+      "name": "Owe200.AssemblyQuotient",
+      "source": "lean4/Owe200/AssemblyQuotient.lean",
+      "sha256": "629839e84d2ffb3a02979e53e12c6cf7052176d4a555d620a6ebbcb31314974a",
+      "queries": {
+        "Owe200.Assembly.quot_sound": [
+          "Quot.sound"
+        ],
+        "Owe200.Assembly.same_tracker": [],
+        "Owe200.Assembly.lift_beta": [],
+        "Owe200.Assembly.lift_substitution": [],
+        "Owe200.Assembly.decode_at_constructor": [],
+        "Owe200.Assembly.quot_ind_beta": [
+          "Quot.sound"
+        ],
+        "Owe200.Assembly.prop_class_erased": [],
+        "Owe200.Assembly.prop_quotient_roundtrip": [
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "Owe200.AssemblyLogic",
+      "source": "lean4/Owe200/AssemblyLogic.lean",
+      "sha256": "911a1fac4fc0592987ac8ff0f972ec66db7419b835465318304c73bcc5c58d37",
+      "queries": {
+        "Owe200.Assembly.bit_beta": [],
+        "Owe200.Assembly.no_readout": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.Assembly.no_boolComp": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.Assembly.graph_total_unique": [],
+        "Owe200.Assembly.graph_image_obstruction": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.Assembly.no_uniqueBool": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.Assembly.no_unique": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.Assembly.wlem": [],
+        "Owe200.Assembly.five_on_terms": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ConversionClosure",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/ConversionClosure.lean",
+      "sha256": "61fe6d6cd4661830178c30529b91632afd600a677ed26d708f3c6705f706bea7"
+    },
+    {
+      "name": "Owe200.ForkDependentProduct",
+      "source": "lean4/Owe200/ForkDependentProduct.lean",
+      "sha256": "297c25bc3c4cead5db56b27b4eb8d30424b4a908799d0d5341eaf14f469efa82"
+    },
+    {
+      "name": "WitnessedDifference.FiniteHostPrinciples",
+      "source": "lean4/WitnessedDifference/FiniteHostPrinciples.lean",
+      "sha256": "c61551b4c70742dc11cb622f13a7e5dd055776c0a76e3f5654dcd1dc54c58c9f"
+    },
+    {
+      "name": "ForkSchemas",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/ForkSchemas.lean",
+      "sha256": "b337477ce681a5f05d8b79809ff0a0a16ab9a639c2fe96288da5ad82fe97d5a5"
+    },
+    {
+      "name": "CountermodelTransfer",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/CountermodelTransfer.lean",
+      "sha256": "12873785494b00203ed4c81cb5e5ba56164a402122be40b0303f21536dd719cf"
+    },
+    {
+      "name": "TrackedVerdicts",
+      "source": "dag/derivations/01_pregenesis/owe_200/tracked_quotient/TrackedVerdicts.lean",
+      "sha256": "9e154650bf4f76f73f74b4e1768c76af41756feac5c2017df816d0199c9cc7bf",
+      "queries": {
+        "Owe200.PublishedPrinciples.Tracked.verdict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.Tracked.published_verdict": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.Tracked.five_separated": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.Tracked.classical_positive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.Tracked.positive_and_negative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.PublishedPrinciples.Tracked.no_target_proof_if_sound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    }
+  ],
+  "audit_query_counts": {
+    "total": 38,
+    "by_dependencies": [
+      {
+        "axioms": [],
+        "count": 16
+      },
+      {
+        "axioms": [
+          "Quot.sound"
+        ],
+        "count": 3
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "count": 1
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "count": 3
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "count": 15
+      }
+    ]
+  },
+  "driver_source": "import NativeQuotientRule\nimport TrackedVerdicts\n",
+  "negative_controls": [
+    {
+      "module": "WrongBooleanBranch",
+      "source": "lean4/Owe200/AssemblyPrograms.lean",
+      "original": "| n+1, .casesBit _ t, .pair r (.bit true) => eval n t r",
+      "mutation": "| n+1, .casesBit f _, .pair r (.bit true) => eval n f r",
+      "proof_start": "theorem runs_of_eval",
+      "proof_end": "private theorem eventually"
+    },
+    {
+      "module": "DiscardQuotientTracker",
+      "source": "lean4/Owe200/AssemblyQuotient.lean",
+      "original": "(fun x => B x.1) e (descended R f h) := by",
+      "mutation": "(fun x => B x.1) (.constant (.bit false)) (descended R f h) := by",
+      "proof_start": "theorem same_tracker",
+      "proof_end": "def lift ("
+    },
+    {
+      "module": "ChangeDiagonalTruth",
+      "source": "lean4/Owe200/AssemblyLogic.lean",
+      "original": "def diagonal (e : Program) : Prop := ¬ Runs e e (.bit true)",
+      "mutation": "def diagonal (e : Program) : Prop := Runs e e (.bit true)",
+      "proof_start": "theorem no_readout",
+      "proof_end": "def EM :"
+    },
+    {
+      "module": "ChangedQuotientRhs",
+      "source": "dag/derivations/01_pregenesis/owe_200/tracked_quotient/NativeQuotientRule.lean",
+      "original": "lower levels r.value = some quotDefEq.rhs",
+      "mutation": "lower levels r.value = some quotDefEq.lhs",
+      "proof_start": "run_cmd do",
+      "proof_end": "#print axioms native_beta"
+    }
+  ],
+  "review_file_sha256": {
+    "README.md": "b3cadaf92e5ba2f4a11f4a901a927f542a8a9100bd225f68666fa747fe41b5df",
+    "replay.py": "038fc28273b6ee09c83625d59f91be6460719baea08eb7096a1754276d74e3b0",
+    "../checked_environment/replay.py": "1c7b192a7a0cb5f050c608b95ed4052f1201b9038219ca40a8b366af7378b008"
+  },
+  "repository_pin_compatibility": {
+    "version": "4.33.0",
+    "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+    "source_modules": [
+      "Owe200.AssemblyPrograms",
+      "Owe200.AssemblyFamilies",
+      "Owe200.AssemblyQuotient",
+      "Owe200.AssemblyLogic"
+    ],
+    "flags": [
+      "-DwarningAsError=true"
+    ],
+    "all_four_compiled": true,
+    "dependency_lists_matched": 27,
+    "scope": "Compatibility of the mathematical modules. The host observation uses only corrected 4.33.1."
+  },
+  "verified_replay": {
+    "completed": true,
+    "command": "python3 replay.py /path/to/lean-4.33.1/bin /path/to/lean4lean /path/to/batteries",
+    "working_directory": "dag/derivations/01_pregenesis/owe_200/tracked_quotient",
+    "upstream_sources_rebuilt": 37,
+    "project_sources_rebuilt": 24,
+    "project_flags": [
+      "-DwarningAsError=true"
+    ],
+    "negative_controls_rejected": [
+      "WrongBooleanBranch",
+      "DiscardQuotientTracker",
+      "ChangeDiagonalTruth",
+      "ChangedQuotientRhs"
+    ],
+    "fresh_kernel_command": [
+      "leanchecker",
+      "--fresh",
+      "-v",
+      "EnvironmentReview"
+    ],
+    "fresh_kernel_exit_code": 0,
+    "stdout": [
+      "replaying EnvironmentReview with --fresh",
+      "Verified 38 dependency lists, the native observations and 4 negative controls with Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    ],
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 3671,
+      "bucket_counts": {
+        "DERIVED": 970,
+        "OWED": 2691,
+        "IMAGINED": 10
+      },
+      "total_edges": 8341,
+      "supplies_terms_edges": 3841,
+      "lean_modules_verified": 718,
+      "total_lean_theorems": 19748,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    }
+  }
+}
