@@ -1759,3 +1759,8 @@
 {"action": "added", "blob": "398cdc0507e4f1383400e110d1270814d39706d3", "destination": "lean4/tfqm/ObligationMonoid.lean.doc.yaml", "mode": "100644", "source": "ObligationMonoid.lean.doc.yaml"}
 {"action": "added", "blob": "0c525a78b19930b5762205c045aa6b36459016d4", "destination": "lean4/tfqm/ObserverDeclarationRefusal.contract.score.yaml", "mode": "100644", "source": "ObserverDeclarationRefusal.contract.score.yaml"}
 {"action": "added", "blob": "d8d9fc610cdd98ef2754427b2ef3deb9564a77f0", "destination": "lean4/tfqm/ObserverDeclarationRefusal.lean", "mode": "100644", "source": "ObserverDeclarationRefusal.lean"}
+{"action": "added", "blob": "9d55d2f22dc2da585fb17c0173218c1249de0a14", "destination": "lean4/tfqm/ObserverPresheafAxis1WellfoundedAdmission.contract.score.yaml", "mode": "100644", "source": "ObserverPresheafAxis1WellfoundedAdmission.contract.score.yaml"}
+{"action": "added", "blob": "e566f3b8262defc005f097f74fe6e2e7e5332116", "destination": "lean4/tfqm/ObserverPresheafAxis1WellfoundedAdmission.lean", "mode": "100644", "source": "ObserverPresheafAxis1WellfoundedAdmission.lean"}
+{"action": "added", "blob": "bb6b8439164975c5f1f821cf548b2ca68c0e5858", "destination": "lean4/tfqm/ObserverPresheafAxis3Relabeling.contract.score.yaml", "mode": "100644", "source": "ObserverPresheafAxis3Relabeling.contract.score.yaml"}
+{"action": "added", "blob": "9a2155047fc519ccf370e6b21b05de5dc16b0c77", "destination": "lean4/tfqm/ObserverPresheafAxis3Relabeling.lean", "mode": "100644", "source": "ObserverPresheafAxis3Relabeling.lean"}
+{"action": "added", "blob": "13a3125cec60e97f1a01246976322bfc7aef1268", "destination": "lean4/tfqm/ObserverPresheafLeanGap.contract.score.yaml", "mode": "100644", "source": "ObserverPresheafLeanGap.contract.score.yaml"}
