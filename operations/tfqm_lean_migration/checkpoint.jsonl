@@ -239,3 +239,8 @@
 {"action": "added", "blob": "50b279f524daaf397d9c820da371a3b9c0eaa3f8", "destination": "lean4/tfqm/CompositionTensorMub.lean", "mode": "100644", "source": "CompositionTensorMub.lean"}
 {"action": "reused", "blob": "cd1880d3ad3ff2851a17364262ba1f331a891a47", "destination": "lean4/ComputabilityDtm2InputRequestPlanned.contract.score.yaml", "mode": "100644", "source": "ComputabilityDtm2InputRequestPlanned.contract.score.yaml"}
 {"action": "reused", "blob": "f2c3edcf28339463e964766ba162775a230755ee", "destination": "lean4/ComputabilityDtm2InputRequestPlanned.lean", "mode": "100644", "source": "ComputabilityDtm2InputRequestPlanned.lean"}
+{"action": "reused", "blob": "8cf6c097b83fc4596597982b8e0834edcf4ab3e3", "destination": "lean4/ComputabilityRiceTheoremImport.contract.score.yaml", "mode": "100644", "source": "ComputabilityRiceTheoremImport.contract.score.yaml"}
+{"action": "reused", "blob": "089ece39cd5dd5197cf6925a26a4269f31087945", "destination": "lean4/ComputabilityRiceTheoremImport.lean", "mode": "100644", "source": "ComputabilityRiceTheoremImport.lean"}
+{"action": "reused", "blob": "2fecb6646531f6fb1bb9404408d71761c819d5fc", "destination": "lean4/ComputationC2Step3NotWordStep.contract.score.yaml", "mode": "100644", "source": "ComputationC2Step3NotWordStep.contract.score.yaml"}
+{"action": "reused", "blob": "5fb4b75002656fb9ca163b9aa0daf3b0573d6eab", "destination": "lean4/ComputationC2Step3NotWordStep.lean", "mode": "100644", "source": "ComputationC2Step3NotWordStep.lean"}
+{"action": "reused", "blob": "c9add2f59cf8e78c68f962e9ea65fec3556d6438", "destination": "lean4/ComputationC3NoFixedBound.contract.score.yaml", "mode": "100644", "source": "ComputationC3NoFixedBound.contract.score.yaml"}
