@@ -94,3 +94,8 @@
 {"action": "added", "blob": "ce7319ff12206a1116f19c428255443878e74528", "destination": "lean4/tfqm/BilinearProduct.lean", "mode": "100644", "source": "BilinearProduct.lean"}
 {"action": "added", "blob": "87fee541ffac45b9e5517702cdff3889a8b9d175", "destination": "lean4/tfqm/BooleanValuationVsSimplex.contract.score.yaml", "mode": "100644", "source": "BooleanValuationVsSimplex.contract.score.yaml"}
 {"action": "added", "blob": "3db3404e47851d4dbf173991762432ae9ec5855b", "destination": "lean4/tfqm/BooleanValuationVsSimplex.lean", "mode": "100644", "source": "BooleanValuationVsSimplex.lean"}
+{"action": "added", "blob": "4817824300ad81ea585f1a5023e9bae342f6b220", "destination": "lean4/tfqm/BoostComposition.contract.score.yaml", "mode": "100644", "source": "BoostComposition.contract.score.yaml"}
+{"action": "added", "blob": "164db16355cab2c234e93aad99523c9ba61a57cd", "destination": "lean4/tfqm/BoostComposition.lean", "mode": "100644", "source": "BoostComposition.lean"}
+{"action": "reused", "blob": "d4c6046aedb52d7f1931ec1a699375015c714f5c", "destination": "lean4/BornEffectValuation.contract.score.yaml", "mode": "100644", "source": "BornEffectValuation.contract.score.yaml"}
+{"action": "reused", "blob": "8a24a1bb3f908021fbf47f48a5b6e46681969af3", "destination": "lean4/BornEffectValuation.lean", "mode": "100644", "source": "BornEffectValuation.lean"}
+{"action": "reused", "blob": "4c65ed6b10fbb475ec588b641a89889aa4251d72", "destination": "lean4/BornEffectValuation.lean.doc.yaml", "mode": "100644", "source": "BornEffectValuation.lean.doc.yaml"}
