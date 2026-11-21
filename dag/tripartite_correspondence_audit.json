@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3879 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 776 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3084 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3881 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 776 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3086 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 776 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 459 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2390 remaining open bridge obligations."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2378 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,31 +21,31 @@
     ]
   },
   "summary": {
-    "total_nodes": 3879,
+    "total_nodes": 3881,
     "perfected_count": 776,
     "conditionally_perfected_count": 19,
-    "non_perfected_count": 3084,
+    "non_perfected_count": 3086,
     "bucket_counts": {
-      "DERIVED": 1178,
+      "DERIVED": 1180,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 1079,
+      "lean_verified": 1081,
       "lean_partial": 5,
       "lean_missing": 2795,
       "checks_present": 1023,
-      "checks_missing": 2856,
+      "checks_missing": 2858,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
       "rust_mechanized": 459,
-      "prose_documented": 3879,
+      "prose_documented": 3881,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 1008
     },
-    "lean_formalized_total_theorems": 20438,
-    "lean_formalized_total_modules": 774,
+    "lean_formalized_total_theorems": 20449,
+    "lean_formalized_total_modules": 776,
     "unique_rust_checks": 658,
     "nodes_with_rust_checks_count": 1023,
     "rust_verified": true,
@@ -3935,7 +3935,9 @@
     "DER-16466",
     "DER-16467",
     "DER-16468",
-    "DER-16469"
+    "DER-16469",
+    "DER-16570",
+    "DER-16571"
   ],
   "nodes": [
     {
@@ -114781,14 +114783,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3610). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16418."
       ],
       "facets": {
         "lean_4": {
@@ -114822,9 +114822,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -115183,14 +115184,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "In the 1024-controller KindDesc category, every ordered pair has a simulation (constant to halted state) \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3616). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16412."
       ],
       "facets": {
         "lean_4": {
@@ -115224,9 +115223,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -115317,14 +115317,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "4 states, readout (0,0,1,1): with identity action future classes = 2 (1 bit); admitting permutation \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3618). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-10506."
       ],
       "facets": {
         "lean_4": {
@@ -115358,9 +115356,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -115451,14 +115450,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "appendChecked accepts old++fresh only if equal labels have equal answers; accepted archive is compatible \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3620). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-10502."
       ],
       "facets": {
         "lean_4": {
@@ -115492,9 +115489,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -115518,14 +115516,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "gated safe step x a runs step only if safe (step x a), else keeps x; from a safe start every finite gated \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3621). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-10505."
       ],
       "facets": {
         "lean_4": {
@@ -115559,9 +115555,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -115585,14 +115582,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3622). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-10504."
       ],
       "facets": {
         "lean_4": {
@@ -115626,9 +115621,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -115652,14 +115648,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "If memory (step x a) = update (memory x) a for all x a, then memory (runWord step x w) = runWord update \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3623). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-10503."
       ],
       "facets": {
         "lean_4": {
@@ -115693,9 +115687,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -115719,14 +115714,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "If budget(k+1)+cost k <= budget k for k<L then spent cost k + budget k <= budget 0 for k<=L; unit-cost \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3624). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-10500."
       ],
       "facets": {
         "lean_4": {
@@ -115760,9 +115753,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -115920,14 +115914,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Without an integrity hypothesis on the digest, the same pinned tip accepts histories of different lengths \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3627). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-10509."
       ],
       "facets": {
         "lean_4": {
@@ -115961,9 +115953,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -116054,14 +116047,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Every prefix of a verified hash-chained ledger verifies, so internal checks cannot detect a truncated \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3629). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-10509."
       ],
       "facets": {
         "lean_4": {
@@ -116095,9 +116086,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -267470,14 +267462,12 @@
       "bucket": "OWED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-11003). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16570."
       ],
       "facets": {
         "lean_4": {
@@ -267511,9 +267501,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13002_report_descent.md"
+            "dag/derivations/12_reasoning/der_13002_report_descent.md",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "N28"
@@ -267764,14 +267755,12 @@
       "bucket": "OWED",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-11004). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-16571."
       ],
       "facets": {
         "lean_4": {
@@ -267805,9 +267794,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/12_reasoning/der_13004_report_closure.md"
+            "dag/derivations/12_reasoning/der_13004_report_closure.md",
+            "dag/derivations/integration/encounter_and_replay/README.md"
           ],
           "research_map_refs": [
             "N28"
@@ -300446,6 +300436,153 @@
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-16570",
+      "code": "ENCOUNTER-11003",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Shared passage-clock calibration and finite reunion rates",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.EncounterClocks",
+          "source_file": "lean4/Reasoning/EncounterClocks.lean",
+          "receipt_file": "dag/derivations/integration/encounter_and_replay/EncounterClocks.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "calibrated_iff_forward_elapsed",
+            "twin_same_signals",
+            "twin_three_orderings",
+            "balanced_leg_agreement",
+            "twin_product_choice",
+            "twin_supplied_rate"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/encounter_and_replay/README.md",
+            "experiments/gerunds_reunion_astra/docs/tally_and_experience.md"
+          ],
+          "research_map_refs": [
+            "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-16571",
+      "code": "ENCOUNTER-11004",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Authenticated testimony and a four-trial report refinement",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.EncounterTestimony",
+          "source_file": "lean4/Reasoning/EncounterTestimony.lean",
+          "receipt_file": "dag/derivations/integration/encounter_and_replay/EncounterTestimony.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "account_controls",
+            "adding_pulse_identifies_delivery",
+            "flag_changes_on_same_trial",
+            "proxy_disagrees",
+            "sharing_answer_recovers"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/encounter_and_replay/README.md",
+            "experiments/gerunds_reunion_astra/docs/tally_and_experience.md"
+          ],
+          "research_map_refs": [
+            "N28"
           ],
           "all_docs_exist": true
         }

@@ -8163,6 +8163,26 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.EncounterClocks",
+      "source": "lean4/Reasoning/EncounterClocks.lean",
+      "receipt": "dag/derivations/integration/encounter_and_replay/EncounterClocks.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.EncounterTestimony",
+      "source": "lean4/Reasoning/EncounterTestimony.lean",
+      "receipt": "dag/derivations/integration/encounter_and_replay/EncounterTestimony.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -66529,10 +66549,10 @@
       "id": "OWE-3610",
       "code": "INTAKE-3610",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation \u2026",
-      "statement": "Recovered claim (medium value): For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation [i] is licensed and satisfies (i,j); budget and license are each needed. Legacy source: lean4/Derivation/Represented.lean:represented_progress,progress_needs_budget,progress_needs_license,repairFamily_sound,repairFamily_complete. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/represented-progress; main carries only a special case or weaker form (lean4/WitnessedDifference/PrimitivePassage.lean:repairFamily,two_rule,repair_exhausted). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16418. Recovered claim (medium value): For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation [i] is licensed and satisfies (i,j); budget and license are each needed. Legacy source: lean4/Derivation/Represented.lean:represented_progress,progress_needs_budget,progress_needs_license,repairFamily_sound,repairFamily_complete. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/represented-progress; main carries only a special case or weaker form (lean4/WitnessedDifference/PrimitivePassage.lean:repairFamily,two_rule,repair_exhausted). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66546,7 +66566,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -66679,10 +66700,10 @@
       "id": "OWE-3616",
       "code": "INTAKE-3616",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "In the 1024-controller KindDesc category, every ordered pair has a simulation (constant to halted state) \u2026",
-      "statement": "Recovered claim (medium value): In the 1024-controller KindDesc category, every ordered pair has a simulation (constant to halted state) and two distinct ones, so no controller is initial, in full or live subcategory. Legacy source: paper/primitive_controller_universality.md; lean4/Derivation/ControllerCategory.lean:every_pair_connected/no_initial_ctrl/sims_never_unique/no_initial_live_ctrl. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-initiality-refuted; main carries only a special case or weaker form (DER-16). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16412. Recovered claim (medium value): In the 1024-controller KindDesc category, every ordered pair has a simulation (constant to halted state) and two distinct ones, so no controller is initial, in full or live subcategory. Legacy source: paper/primitive_controller_universality.md; lean4/Derivation/ControllerCategory.lean:every_pair_connected/no_initial_ctrl/sims_never_unique/no_initial_live_ctrl. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-initiality-refuted; main carries only a special case or weaker form (DER-16). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66696,7 +66717,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -66729,10 +66751,10 @@
       "id": "OWE-3618",
       "code": "INTAKE-3618",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "4 states, readout (0,0,1,1): with identity action future classes = 2 (1 bit); admitting permutation \u2026",
-      "statement": "Recovered claim (medium value): 4 states, readout (0,0,1,1): with identity action future classes = 2 (1 bit); admitting permutation (0,2,1,3) gives 4 classes (2 bits); word [perm] separates states 0 and 1. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/code/finite_limits.py:memory_capacity, future_partition; papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_memory_extension_for_new_actions. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/action-extension-memory-1-to-2-bits; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10506. Recovered claim (medium value): 4 states, readout (0,0,1,1): with identity action future classes = 2 (1 bit); admitting permutation (0,2,1,3) gives 4 classes (2 bits); word [perm] separates states 0 and 1. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/code/finite_limits.py:memory_capacity, future_partition; papers/000_relational_reasoning_and_rsi_impossibility/code/tests/test_finite_limits.py:test_memory_extension_for_new_actions. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/action-extension-memory-1-to-2-bits; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66746,7 +66768,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -66779,10 +66802,10 @@
       "id": "OWE-3620",
       "code": "INTAKE-3620",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "appendChecked accepts old++fresh only if equal labels have equal answers; accepted archive is compatible \u2026",
-      "statement": "Recovered claim (medium value): appendChecked accepts old++fresh only if equal labels have equal answers; accepted archive is compatible and keeps old rows; recallChecked answers agree; conflicts and stale recall refused. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:accepted_append_compatible, accepted_append_retains, accepted_recall_sound, conflicting_append_refused, stale_recall_refused. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/checked-append-recall; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10502. Recovered claim (medium value): appendChecked accepts old++fresh only if equal labels have equal answers; accepted archive is compatible and keeps old rows; recallChecked answers agree; conflicts and stale recall refused. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:accepted_append_compatible, accepted_append_retains, accepted_recall_sound, conflicting_append_refused, stale_recall_refused. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/checked-append-recall; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66796,7 +66819,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -66804,10 +66828,10 @@
       "id": "OWE-3621",
       "code": "INTAKE-3621",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "gated safe step x a runs step only if safe (step x a), else keeps x; from a safe start every finite gated \u2026",
-      "statement": "Recovered claim (medium value): gated safe step x a runs step only if safe (step x a), else keeps x; from a safe start every finite gated run stays safe. Overwrite to (true,true) is blocked on Bool x Bool. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:gated_preserves, gated_run_preserves, unsafe_overwrite_is_blocked, concrete_gate_preserves_every_word. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/gated-run-preserves-invariant; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10505. Recovered claim (medium value): gated safe step x a runs step only if safe (step x a), else keeps x; from a safe start every finite gated run stays safe. Overwrite to (true,true) is blocked on Bool x Bool. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:gated_preserves, gated_run_preserves, unsafe_overwrite_is_blocked, concrete_gate_preserves_every_word. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/gated-run-preserves-invariant; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66821,7 +66845,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -66829,10 +66854,10 @@
       "id": "OWE-3622",
       "code": "INTAKE-3622",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd \u2026",
-      "statement": "Recovered claim (medium value): On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd slot gives the 1st world bit after every word; storing only the 1st bit fails after one swap. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:pair_memory_commutes, pair_memory_preserves_all_words, first_bit_memory_fails_after_swap. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/pair-swap-memory-fixture; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10504. Recovered claim (medium value): On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd slot gives the 1st world bit after every word; storing only the 1st bit fails after one swap. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:pair_memory_commutes, pair_memory_preserves_all_words, first_bit_memory_fails_after_swap. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/pair-swap-memory-fixture; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66846,7 +66871,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -66854,10 +66880,10 @@
       "id": "OWE-3623",
       "code": "INTAKE-3623",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "If memory (step x a) = update (memory x) a for all x a, then memory (runWord step x w) = runWord update \u2026",
-      "statement": "Recovered claim (medium value): If memory (step x a) = update (memory x) a for all x a, then memory (runWord step x w) = runWord update (memory x) w for every finite word w. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:run_updates_commute. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/run-updates-commute; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10503. Recovered claim (medium value): If memory (step x a) = update (memory x) a for all x a, then memory (runWord step x w) = runWord update (memory x) w for every finite word w. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:run_updates_commute. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/run-updates-commute; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66871,7 +66897,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -66879,10 +66906,10 @@
       "id": "OWE-3624",
       "code": "INTAKE-3624",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "If budget(k+1)+cost k <= budget k for k<L then spent cost k + budget k <= budget 0 for k<=L; unit-cost \u2026",
-      "statement": "Recovered claim (medium value): If budget(k+1)+cost k <= budget k for k<L then spent cost k + budget k <= budget 0 for k<=L; unit-cost refinement/lift bounds L <= n*n, L <= budget 0; interleaved charged lift events bounded. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/PrefixBounds.lean:spending_prefix_invariant, unit_spending, refinement_prefix_bound, lift_prefix_bound, interleaved_lift_event_bound. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/prefix-spending-invariant; main carries only a special case or weaker form (DER-154). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10500. Recovered claim (medium value): If budget(k+1)+cost k <= budget k for k<L then spent cost k + budget k <= budget 0 for k<=L; unit-cost refinement/lift bounds L <= n*n, L <= budget 0; interleaved charged lift events bounded. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/PrefixBounds.lean:spending_prefix_invariant, unit_spending, refinement_prefix_bound, lift_prefix_bound, interleaved_lift_event_bound. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/prefix-spending-invariant; main carries only a special case or weaker form (DER-154). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66896,7 +66923,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -66954,10 +66982,10 @@
       "id": "OWE-3627",
       "code": "INTAKE-3627",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Without an integrity hypothesis on the digest, the same pinned tip accepts histories of different lengths \u2026",
-      "statement": "Recovered claim (medium value): Without an integrity hypothesis on the digest, the same pinned tip accepts histories of different lengths ([] and [(7,0)] under h = 0). Legacy source: papers/001_contextual_prediction_and_self_certification/lean4/Bridge.lean:pinned_tip_can_collide. Listed in the legacy claim map legacy_2026-11-10/CW-02.map.json as CW-02/pinned-tip-collision; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10509. Recovered claim (medium value): Without an integrity hypothesis on the digest, the same pinned tip accepts histories of different lengths ([] and [(7,0)] under h = 0). Legacy source: papers/001_contextual_prediction_and_self_certification/lean4/Bridge.lean:pinned_tip_can_collide. Listed in the legacy claim map legacy_2026-11-10/CW-02.map.json as CW-02/pinned-tip-collision; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -66971,7 +66999,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -67004,10 +67033,10 @@
       "id": "OWE-3629",
       "code": "INTAKE-3629",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Every prefix of a verified hash-chained ledger verifies, so internal checks cannot detect a truncated \u2026",
-      "statement": "Recovered claim (medium value): Every prefix of a verified hash-chained ledger verifies, so internal checks cannot detect a truncated tail; a pinned external tip separates ledger from truncation; tampering fails. Legacy source: papers/001_contextual_prediction_and_self_certification/lean4/ResultIII.lean:prefix_verifies, truncation_is_invisible, pinned_tip_separates, tamper_detected, internal_verification_is_not_completeness. Listed in the legacy claim map legacy_2026-11-10/CW-02.map.json as CW-02/ledger-truncation-invisible; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-10509. Recovered claim (medium value): Every prefix of a verified hash-chained ledger verifies, so internal checks cannot detect a truncated tail; a pinned external tip separates ledger from truncation; tampering fails. Legacy source: papers/001_contextual_prediction_and_self_certification/lean4/ResultIII.lean:prefix_verifies, truncation_is_invisible, pinned_tip_separates, tamper_detected, internal_verification_is_not_completeness. Listed in the legacy claim map legacy_2026-11-10/CW-02.map.json as CW-02/ledger-truncation-invisible; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -67021,7 +67050,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -126989,10 +127019,10 @@
       "id": "OWE-11003",
       "code": "WALK-HOLONOMY-CALIBRATION",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Reading a passage tally as elapsed time: the calibration, the twin sign and the rate law as stated terms",
-      "statement": "DER-13003 compares integer tallies on passages. Owed: the terms under which a passage tally counts as elapsed time for a participant (a shared clock comparison), a finite twin instance showing that signal counts alone do not fix the sign of the comparison (min, mean and max rules disagree; a product rule is a chosen term), and a finite rate model with its gravitational law stated as an additional term, not derived.",
+      "statement": "Discharged by DER-16570. DER-13003 compares integer tallies on passages. Owed: the terms under which a passage tally counts as elapsed time for a participant (a shared clock comparison), a finite twin instance showing that signal counts alone do not fix the sign of the comparison (min, mean and max rules disagree; a product rule is a chosen term), and a finite rate model with its gravitational law stated as an additional term, not derived.",
       "research_map_refs": [
         "N28"
       ],
@@ -127007,7 +127037,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/12_reasoning/der_13002_report_descent.md"
+          "dag/derivations/12_reasoning/der_13002_report_descent.md",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -127123,10 +127154,10 @@
       "id": "OWE-11004",
       "code": "REPORT-CLOSURE-PHENOMENAL",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "5_INTERNAL_METATHEORY",
       "title": "Any phenomenal reading of a tally or predicate: what would have to hold between the parties for it to count",
-      "statement": "DER-13004 shows that a nonzero relative tally forces no private side: the tally is recoverable once suitable reports are shared, and a residue is relative to a declared family of reports. Owed: any reading of a tally, an ambiguity flag or a fresh predicate as experience, stated as terms both parties can check, with a test that distinguishes it from a residue that a further report removes. 'To know it, be him' is not a theorem and is not assumed.",
+      "statement": "Discharged by DER-16571. DER-13004 shows that a nonzero relative tally forces no private side: the tally is recoverable once suitable reports are shared, and a residue is relative to a declared family of reports. Owed: any reading of a tally, an ambiguity flag or a fresh predicate as experience, stated as terms both parties can check, with a test that distinguishes it from a residue that a further report removes. 'To know it, be him' is not a theorem and is not assumed.",
       "research_map_refs": [
         "N28"
       ],
@@ -127141,7 +127172,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/12_reasoning/der_13004_report_closure.md"
+          "dag/derivations/12_reasoning/der_13004_report_closure.md",
+          "dag/derivations/integration/encounter_and_replay/README.md"
         ]
       }
     },
@@ -142758,6 +142790,73 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/next_50_easy/results.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16570",
+      "code": "ENCOUNTER-11003",
+      "title": "Shared passage-clock calibration and finite reunion rates",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "For a positive shared rational tick, exact agreement with independent clock increments on every forward leg is equivalent to positive weights and agreement on every forward itinerary. Fixed signal records give traveler versus home totals of 4 versus 10 by minimum, 10 versus 10 by mean, and 16 versus 10 by maximum. Choosing the positive product interval gives 8 versus 10. Under the supplied static exterior Schwarzschild rate, ten-second coordinate legs yield 5 seconds at rest and 4 in motion at the inner radius, and 8 at rest at the outer radius.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/EncounterClocks.lean",
+        "lean_module": "Reasoning.EncounterClocks",
+        "receipt_json": "dag/derivations/integration/encounter_and_replay/EncounterClocks.json",
+        "lean_theorems": [
+          "calibrated_iff_forward_elapsed",
+          "twin_same_signals",
+          "twin_three_orderings",
+          "balanced_leg_agreement",
+          "twin_product_choice",
+          "twin_supplied_rate"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/encounter_and_replay/README.md",
+          "experiments/gerunds_reunion_astra/docs/tally_and_experience.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16571",
+      "code": "ENCOUNTER-11004",
+      "title": "Authenticated testimony and a four-trial report refinement",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "N28"
+      ],
+      "statement": "On the agreed self-report terms, matching the participant and original event, sealing before review, and confirmed readback make a definite answer usable as testimony. In four stipulated histories one shared pulse removes delivery ambiguity. Every prediction from the refined packet disagrees with at least one sealed answer. Appending the answer separates all four records. The test concerns an attribution under these terms and contains no participant observation.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/EncounterTestimony.lean",
+        "lean_module": "Reasoning.EncounterTestimony",
+        "receipt_json": "dag/derivations/integration/encounter_and_replay/EncounterTestimony.json",
+        "lean_theorems": [
+          "account_controls",
+          "adding_pulse_identifies_delivery",
+          "flag_changes_on_same_trial",
+          "proxy_disagrees",
+          "sharing_answer_recovers"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/encounter_and_replay/README.md",
+          "experiments/gerunds_reunion_astra/docs/tally_and_experience.md"
         ]
       }
     }
@@ -195616,6 +195715,108 @@
       "to": "OWE-3391",
       "kind": "extends_to",
       "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16570",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-13003",
+      "to": "DER-16570",
+      "kind": "derives",
+      "note": "Uses the signed walk tally and its forward legs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16571",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-13004",
+      "to": "DER-16571",
+      "kind": "derives",
+      "note": "Uses the report equivalence and finite ambiguity flag."
+    },
+    {
+      "from": "DER-15022",
+      "to": "DER-16571",
+      "kind": "derives",
+      "note": "Uses the refinement law for appending a report."
+    },
+    {
+      "from": "DER-16418",
+      "to": "OWE-3610",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-16412",
+      "to": "OWE-3616",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-10506",
+      "to": "OWE-3618",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-10502",
+      "to": "OWE-3620",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-10505",
+      "to": "OWE-3621",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-10504",
+      "to": "OWE-3622",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-10503",
+      "to": "OWE-3623",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-10500",
+      "to": "OWE-3624",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-10509",
+      "to": "OWE-3627",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-10509",
+      "to": "OWE-3629",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-16570",
+      "to": "OWE-11003",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "DER-16571",
+      "to": "OWE-11004",
+      "kind": "extends_to",
+      "note": "Discharges the target on its recorded terms."
     }
   ],
   "terms_catalog": {
@@ -195738,7 +195939,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1178,
+      "count": 1180,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -195751,9 +195952,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1178 derived results (checked by 20438 constructive Lean 4.33.0 theorems across 774 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2390 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3879-node derivation DAG is explicitly typed as DERIVED (1178), OWED (2691), or IMAGINED (10), all 20438 theorems across 774 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1180 derived results (checked by 20449 constructive Lean 4.33.0 theorems across 776 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2378 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 3881-node derivation DAG is explicitly typed as DERIVED (1180), OWED (2691), or IMAGINED (10), all 20449 theorems across 776 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

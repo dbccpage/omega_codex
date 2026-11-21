@@ -8641,6 +8641,30 @@
         "ConcretePromptRewrite"
       ],
       "receipt": "dag/derivations/integration/next_50_easy/ConcreteHintSteps.json"
+    },
+    {
+      "module": "Reasoning.EncounterClocks",
+      "namespace": "Reasoning.EncounterClocks.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.WalkHolonomy"
+      ],
+      "receipt": "dag/derivations/integration/encounter_and_replay/EncounterClocks.json"
+    },
+    {
+      "module": "Reasoning.EncounterTestimony",
+      "namespace": "Reasoning.EncounterTestimony.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ResidueRefinement"
+      ],
+      "receipt": "dag/derivations/integration/encounter_and_replay/EncounterTestimony.json"
     }
   ]
 }
