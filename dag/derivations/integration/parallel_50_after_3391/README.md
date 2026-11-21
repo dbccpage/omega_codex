@@ -1,5 +1,7 @@
 # Parallel assignment of 50 proof targets
 
+[Completed derivations, result owners and pinned Lean receipts](results.md).
+
 **Take OWE-3392–3402, OWE-3405–3421, OWE-3425–3426 and OWE-3442–3461.** These 50 IDs are open on main at `4464e94cd`. Every listed input is derived. The separate [first batch of 50](../next_50_easy/README.md) is already assigned.
 
 For each ID, compare the full DAG claim to the source, replay it with the pinned toolchain, then link a matching result or register a scoped proof. Several quotient and cochain statements recur on different IDs. An existing owner can discharge multiple IDs when the terms agree. The two finite matrix rows OWE-3425 and OWE-3426 cite a Mathlib archive and can be checked directly on the given rational matrices.

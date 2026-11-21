@@ -179,20 +179,23 @@ pub fn lean_imported_names(text: &str) -> Vec<String> {
     let mut out = Vec::new();
     for tail in lean_import_tails(text) {
         let code = tail.split("--").next().unwrap_or("");
-        for name in code.split_whitespace() {
-            // Lean quotes path components that begin with a digit.
-            let normalized = name
+        // A bare modifier is not a module. The quoted identifier «all» is.
+        for name in code.split_whitespace().filter(|&name| name != "all") {
+            let parts: Option<Vec<_>> = name
                 .split('.')
                 .map(|part| {
-                    part.strip_prefix('«')
-                        .and_then(|value| value.strip_suffix('»'))
-                        .filter(|value| !value.is_empty() && value.chars().all(is_word))
-                        .unwrap_or(part)
+                    if let Some(quoted) = part.strip_prefix('«').and_then(|s| s.strip_suffix('»')) {
+                        let valid = !quoted.is_empty() && quoted.chars().all(|c| is_word(c) || c == '\'');
+                        return valid.then_some(quoted);
+                    }
+                    let mut chars = part.chars();
+                    let valid = chars.next().is_some_and(|c| c.is_alphabetic() || c == '_')
+                        && chars.all(|c| is_word(c) || c == '\'');
+                    valid.then_some(part)
                 })
-                .collect::<Vec<_>>()
-                .join(".");
-            if is_ident(&normalized) {
-                out.push(normalized);
+                .collect();
+            if let Some(parts) = parts {
+                out.push(parts.join("."));
             }
         }
     }

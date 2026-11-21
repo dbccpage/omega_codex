@@ -8665,6 +8665,87 @@
         "WitnessedDifference.ResidueRefinement"
       ],
       "receipt": "dag/derivations/integration/encounter_and_replay/EncounterTestimony.json"
+    },
+    {
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "namespace": "Reasoning.TreeSubstitutionLaws.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "ConcretePromptRewrite",
+        "ExplicitGraftLaws",
+        "ExplicitInputAction",
+        "GateIdeal",
+        "PlanarTree",
+        "ProtectedRewrite",
+        "SlotSelection",
+        "SymmetricGateQuotient"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json"
+    },
+    {
+      "module": "Reasoning.CycleGaugeBounds",
+      "namespace": "Reasoning.CycleGaugeBounds.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "l1c_lp_strict_uniqueness",
+        "l1c_t02_quotient_norm"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.json"
+    },
+    {
+      "module": "Reasoning.FiniteReadoutLaws",
+      "namespace": "Reasoning.FiniteReadoutLaws.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "FiniteAuthority",
+        "DegreeSeparation",
+        "Proposal",
+        "ResidualNonCreation"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/FiniteReadoutLaws.json"
+    },
+    {
+      "module": "Reasoning.SetoidTransfers",
+      "namespace": "Reasoning.SetoidTransfers.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "LGGR.PrimitiveDifference"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/SetoidTransfers.json"
+    },
+    {
+      "module": "Reasoning.FlatProjection",
+      "namespace": "Reasoning.FlatProjection.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "ExactRat.Basic"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/FlatProjection.json"
+    },
+    {
+      "module": "Reasoning.BooleanDiagonal",
+      "namespace": "Reasoning.BooleanDiagonal.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/BooleanDiagonal.json"
     }
   ]
 }

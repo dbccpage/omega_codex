@@ -14,7 +14,7 @@ use std::{
 #[path = "../../../../../../dag/derivations/09_information/lggr_minimax_recovery/source/rust/minimax.rs"]
 mod source;
 const DIR: &str = "dag/derivations/09_information/lggr_minimax_recovery";
-const INPUTS_SHA: &str = "d207dd5351953ca21e828453c51543ed20fb0a634fb0d4d4c3b40f95dbf1e128";
+const INPUTS_SHA: &str = "a976e4745158548c5a396abbde030bf89cd0f358c94e8b2723e03d895a00ea70";
 fn q(n: i64, d: i64) -> Q {
     Q::new(n.into(), d.into())
 }
@@ -23,7 +23,7 @@ fn fraction(v: &Q) -> String {
 }
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/next_50_proofs/lggr_minimax_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("operations/cicd/receipts/parallel_50_after_3391/lggr_minimax_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");

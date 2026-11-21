@@ -51,13 +51,13 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3881);
+    assert_eq!(summary["total_nodes"], 3918);
     assert_eq!(summary["perfected_count"], 776);
     assert_eq!(summary["conditionally_perfected_count"], 19);
-    assert_eq!(summary["non_perfected_count"], 3086);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1180, "OWED": 2691, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 20449);
-    assert_eq!(summary["lean_formalized_total_modules"], 776);
+    assert_eq!(summary["non_perfected_count"], 3123);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1217, "OWED": 2691, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 20548);
+    assert_eq!(summary["lean_formalized_total_modules"], 782);
     assert_eq!(summary["unique_rust_checks"], 658);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 192);
@@ -83,7 +83,7 @@ fn node_set_parity_with_dag() {
 
     assert_eq!(perfected.len(), 776);
     assert_eq!(cond_perfected.len(), 19);
-    assert_eq!(non_perfected.len(), 3086);
+    assert_eq!(non_perfected.len(), 3123);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -533,6 +533,43 @@ fn non_perfected_derived_baseline() {
             "DER-16469",
             "DER-16570",
             "DER-16571",
+            "DER-16470",
+            "DER-16471",
+            "DER-16472",
+            "DER-16473",
+            "DER-16474",
+            "DER-16475",
+            "DER-16476",
+            "DER-16477",
+            "DER-16478",
+            "DER-16479",
+            "DER-16480",
+            "DER-16481",
+            "DER-16482",
+            "DER-16483",
+            "DER-16484",
+            "DER-16485",
+            "DER-16486",
+            "DER-16487",
+            "DER-16488",
+            "DER-16489",
+            "DER-16490",
+            "DER-16491",
+            "DER-16492",
+            "DER-16493",
+            "DER-16494",
+            "DER-16495",
+            "DER-16496",
+            "DER-16497",
+            "DER-16498",
+            "DER-16499",
+            "DER-16500",
+            "DER-16501",
+            "DER-16502",
+            "DER-16503",
+            "DER-16504",
+            "DER-16505",
+            "DER-16506",
         ]
     );
 }
