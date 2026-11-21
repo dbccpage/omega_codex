@@ -10294,6 +10294,47 @@
       ],
       "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
       "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.AgentTwo",
+      "namespace": "GradeTwo.AgentTwo.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "PrimitiveSpineSummary",
+        "Imported.LegacyTopLevel.FiniteConsequences",
+        "GradeTwo.NativeModelBridge"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+      "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.RecoveredContracts",
+      "namespace": "GradeTwo.RecoveredContracts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+      "standalone": true
+    },
+    {
+      "module": "GradeTwo.FiniteLedgers",
+      "namespace": "GradeTwo.FiniteLedgers.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
+      "standalone": true
     }
   ]
 }

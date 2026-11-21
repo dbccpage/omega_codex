@@ -22,6 +22,10 @@ pub fn repo_root() -> PathBuf {
 pub fn lean_module_source(module: &str) -> String {
     let suffix = format!("{}.lean", module.replace('.', "/"));
     let recovered_dir = match module {
+        "PointedObstructionClassifier" | "PrimitiveAdmissibleRepair" | "PrimitiveLiftCandidate" |
+        "PrimitiveLiftCertificate" | "PrimitiveObstructionPipeline" | "PrimitiveRepairBoundary" |
+        "PrimitiveRepairCertificate" | "PrimitiveRepairWitness" | "PrimitiveSpineSummary" |
+        "PrimitiveTerminalPacket" => Some("lean4/tfqm"),
         _ if module.starts_with("Imported.LegacyTopLevel.") => Some("lean4/tfqm"),
         "AnswerKeeping" | "BoundAxioms" | "BudgetedReleases" | "ConfirmedRuns" | "CycleWords" |
         "DualEndpoints" | "FaceProducts" | "HingeDeficits" | "IsolatedRoots" | "JointPayoffs" |

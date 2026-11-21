@@ -1,0 +1,52 @@
+{
+  "rerun_calls": {
+    "pos": "ACCEPT",
+    "own_neg": "FAILS:results_recomputed",
+    "near_tool": "FAILS:tools_known",
+    "near_args": "FAILS:arguments_valid",
+    "near_needle": "FAILS:arguments_valid",
+    "near_sum": "FAILS:results_recomputed",
+    "near_two_tools": "FAILS:one_tool",
+    "mut": "FAILS:results_recomputed"
+  },
+  "seeded_shrinks": {
+    "pos": "ACCEPT",
+    "own_neg": "FAILS:replayed,seeded",
+    "near_replay": "FAILS:replayed",
+    "near_holds": "FAILS:is_failure,shrink_steps",
+    "near_step": "FAILS:shrink_steps",
+    "near_unshrunk": "FAILS:shrunk",
+    "mut": "FAILS:replayed,shrink_steps"
+  },
+  "serial_receipts": {
+    "pos": "ACCEPT",
+    "own_neg": "FAILS:strict_writes",
+    "near_dirty": "FAILS:strict_writes",
+    "near_cycle": "FAILS:conflict_acyclic,serial_order",
+    "near_order": "FAILS:serial_order,states_exact",
+    "near_parent": "FAILS:parents_exact",
+    "near_state": "FAILS:states_exact",
+    "near_orphan": "FAILS:acts_given",
+    "mut": "FAILS:parents_exact,serial_order,states_exact"
+  },
+  "signed_chains": {
+    "pos": "ACCEPT",
+    "own_neg": "FAILS:digest_marked",
+    "near_body": "FAILS:digest_recomputed",
+    "near_mark": "FAILS:signatures_verify",
+    "near_self": "FAILS:signatures_verify",
+    "near_root": "FAILS:grants_hold,root_pinned,signatures_verify",
+    "near_grant": "FAILS:grants_hold,signatures_verify",
+    "near_two_powers": "FAILS:one_power",
+    "mut": "FAILS:signatures_verify"
+  },
+  "typed_queries": {
+    "pos": "ACCEPT",
+    "own_neg": "FAILS:columns_present,one_type",
+    "near_clash": "FAILS:constants_typed",
+    "near_unsafe": "FAILS:outputs_bound",
+    "near_row": "FAILS:cells_typed",
+    "mut": "FAILS:answers_exact",
+    "positive_with_all_column_types_removed": "ACCEPT"
+  }
+}
