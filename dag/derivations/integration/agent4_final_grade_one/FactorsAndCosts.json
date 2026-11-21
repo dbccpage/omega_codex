@@ -1,0 +1,64 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/AgentFour/FactorsAndCosts.lean",
+  "source_sha256": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "coarsening": [],
+    "image_composition": [],
+    "endpoint_margins": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "reconstruction_comparison": [],
+    "swap_names": [
+      "propext"
+    ],
+    "structural_unit": [],
+    "residual_vs_image": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cut_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cut_edge_residual": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "triangle_survivors": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "guard_break_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "constant_evaluator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wrong_dual_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
