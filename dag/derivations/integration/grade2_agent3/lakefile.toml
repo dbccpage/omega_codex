@@ -1,0 +1,8 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade2_agent3"
+
+[[lean_lib]]
+name = "GradeTwoAgentThree"
+srcDir = "lean4"
+roots = ["Reasoning.GradeTwo.RouteBridges", "Reasoning.GradeTwo.SourceChecks", "DerivationDagQMClosure", "tfqm.CoupledRelationalProjectors", "Reasoning.GradeOne.FiniteGraphs"]

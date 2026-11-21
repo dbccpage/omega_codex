@@ -10459,6 +10459,32 @@
       "receipt": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json"
     },
     {
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "namespace": "Reasoning.GradeTwo.RouteBridges.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "tfqm.CoupledRelationalProjectors",
+        "Reasoning.GradeOne.FiniteGraphs"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.SourceChecks",
+      "namespace": "Reasoning.GradeTwo.SourceChecks.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
       "namespace": "Reasoning.GradeOne.Remaining.ArchiveFacts.",
       "allowed_axioms": [

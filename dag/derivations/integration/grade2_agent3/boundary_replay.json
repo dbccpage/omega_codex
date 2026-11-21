@@ -1,0 +1,100 @@
+{
+  "C4-U": {
+    "points": 192,
+    "mu1": {
+      "cost": 1,
+      "classes": 1,
+      "winners": [
+        "withdraw_mark_permutations"
+      ]
+    },
+    "mu2": {
+      "cost": 2,
+      "classes": 1,
+      "winners": [
+        "withdraw_mark_permutations"
+      ]
+    }
+  },
+  "C4-O": {
+    "points": 192,
+    "mu1": {
+      "cost": 1,
+      "classes": 2,
+      "winners": [
+        "keep_labels",
+        "withdraw_mark_permutations"
+      ]
+    },
+    "mu2": {
+      "cost": 3,
+      "classes": 2,
+      "winners": [
+        "keep_labels",
+        "withdraw_mark_permutations"
+      ]
+    }
+  },
+  "C5-U": {
+    "points": 8,
+    "mu1": {
+      "cost": 1,
+      "classes": 2,
+      "winners": [
+        "opaque",
+        "discard"
+      ]
+    },
+    "mu2": {
+      "cost": 0,
+      "classes": 1,
+      "winners": [
+        "discard"
+      ]
+    },
+    "domain": {
+      "domain_size": 144,
+      "same_policy_on_the_domain": false,
+      "inscriptions_where_they_part": 95,
+      "first_inscriptions_where_they_part": [
+        "<|<|>>",
+        "<|<a|a>>",
+        "<|<a|b>>",
+        "<|<b|a>>"
+      ],
+      "part_at_the_caller_inscription": false,
+      "note": "the two one-step policies agree up to isomorphism at the caller's own inscription and are two policies nonetheless; the class key is read over the whole declared domain for exactly that reason"
+    }
+  },
+  "C5-O": {
+    "points": 8,
+    "mu1": {
+      "cost": 1,
+      "classes": 2,
+      "winners": [
+        "opaque",
+        "discard"
+      ]
+    },
+    "mu2": {
+      "cost": 1,
+      "classes": 1,
+      "winners": [
+        "discard"
+      ]
+    },
+    "domain": {
+      "domain_size": 144,
+      "same_policy_on_the_domain": false,
+      "inscriptions_where_they_part": 95,
+      "first_inscriptions_where_they_part": [
+        "<|<|>>",
+        "<|<a|a>>",
+        "<|<a|b>>",
+        "<|<b|a>>"
+      ],
+      "part_at_the_caller_inscription": false,
+      "note": "the two one-step policies agree up to isomorphism at the caller's own inscription and are two policies nonetheless; the class key is read over the whole declared domain for exactly that reason"
+    }
+  }
+}
