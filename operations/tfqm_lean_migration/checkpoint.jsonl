@@ -44,3 +44,8 @@
 {"action": "reused", "blob": "40c615bf138f614228c137a86c9dcaea8185b5f5", "destination": "lean4/AuthIncompleteness/Core.lean", "mode": "100644", "source": "AuthIncompleteness/Core.lean"}
 {"action": "reused", "blob": "32a396fa5a65c552abd8328069dbe2844dd4c16f", "destination": "lean4/AuthIncompleteness/Core.lean.doc.yaml", "mode": "100644", "source": "AuthIncompleteness/Core.lean.doc.yaml"}
 {"action": "reused", "blob": "f95456a78d85cebd3ecc5334e247bc2ddcbe5b15", "destination": "lean4/AuthIncompleteness/DirectTM.contract.score.yaml", "mode": "100644", "source": "AuthIncompleteness/DirectTM.contract.score.yaml"}
+{"action": "reused", "blob": "d4c5362a7ca74fa0b4ed8a89067a88e911efd3b2", "destination": "lean4/AuthIncompleteness/DirectTM.lean", "mode": "100644", "source": "AuthIncompleteness/DirectTM.lean"}
+{"action": "reused", "blob": "8e0fdf31623cea7e124dd2c0a5a857e7c2e230e7", "destination": "lean4/AuthIncompleteness/DirectTM.lean.doc.yaml", "mode": "100644", "source": "AuthIncompleteness/DirectTM.lean.doc.yaml"}
+{"action": "reused", "blob": "02d45e11ee0b326b17273a57eb1110d84a7dee22", "destination": "lean4/AuthIncompleteness/Externality.contract.score.yaml", "mode": "100644", "source": "AuthIncompleteness/Externality.contract.score.yaml"}
+{"action": "reused", "blob": "ce3496b011e05da8c717b61de15499150805e7c2", "destination": "lean4/AuthIncompleteness/Externality.lean", "mode": "100644", "source": "AuthIncompleteness/Externality.lean"}
+{"action": "reused", "blob": "c90fca8415b9f3e927cc82ac8770eee3fdf2f074", "destination": "lean4/AuthIncompleteness/Externality.lean.doc.yaml", "mode": "100644", "source": "AuthIncompleteness/Externality.lean.doc.yaml"}
