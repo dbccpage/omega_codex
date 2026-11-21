@@ -8471,6 +8471,17 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.FiniteRecoveryChecks",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/FiniteRecoveryChecks.lean",
+      "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "Owe3095.IndexedIntervals",
       "source": "lean4/Owe3095/IndexedIntervals.lean",
       "receipt": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json",
@@ -42206,7 +42217,7 @@
         "N03",
         "N05"
       ],
-      "statement": "The fork rule review checks constructor conversion, equality elimination and dependent products. The tracked diagonal graph obstructs the proposed regular-image interpretation. Full soundness for the intended host remains open. Partial result DER-16120. Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The official 4.33.0 kernel regression falls within the permitted axiom policy. A supplementary Lean 4.33.1 replay checked the concrete declarations. Historical obligation: OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Jech’s second Cohen model separates the two principles in the choice-free set interpretation of Carneiro’s formal Lean 3 theory. The exact Lean 4.33.0 checks give an axiom-free equivalence with the family-of-pairs section schema and a converse using Classical.choice. Transferring the semantic separation to sound Lean 4 rules and resolving the other host-strength questions remain open.",
+      "statement": "The fork rule review checks constructor conversion, equality elimination and dependent products. The tracked diagonal graph obstructs the proposed regular-image interpretation. Full soundness for the intended host remains open. Partial result DER-16120. Finite-domain total relations admit sections without choice and finite Boolean comprehension is equivalent to EM. A propositional fork refutes EM and WLEM and has no persistent Boolean reading of its atom. With all classical predicates and computably tracked data functions, a diagonal total single-valued relation has no tracked Boolean section. The intended choice-free Lean 4 calculus still needs a sound interpretation in the relevant separating models. The official 4.33.0 kernel regression falls within the permitted axiom policy. A supplementary Lean 4.33.1 replay checked the concrete declarations. Historical obligation: OWED: DER-400 states that each of the four cells into the located reading Bl is equivalent to BoolComp, that BoolComp is equivalent to EM together with UniqueChoiceBool, and that the locatedness schema over observer apartnesses is equivalent to WLEM together with UniqueChoiceBool. DER-402 states that extracting the pointing of a single-edge relation as data is equivalent to UniqueChoice. These are prices: each cell or extraction is reduced to a named principle. Not carried: any statement that one of EM, WLEM, BoolComp, UniqueChoice or UniqueChoiceBool is unprovable, or independent, in Lean core without Classical.choice. That is a metatheoretic statement about the host and is not a Lean theorem in this repository. Discharge: a recorded model or a cited metatheorem for each principle, with the host it applies to. Until then \"priced\" means \"equivalent to the named principle\" and nothing more. DER-800 gives the implication from BinarySelection to UniqueChoice. Jech\u2019s second Cohen model separates the two principles in the choice-free set interpretation of Carneiro\u2019s formal Lean 3 theory. The exact Lean 4.33.0 checks give an axiom-free equivalence with the family-of-pairs section schema and a converse using Classical.choice. Transferring the semantic separation to sound Lean 4 rules and resolving the other host-strength questions remain open.",
       "holds_on": [
         "S0_lean_core_host"
       ],
@@ -53655,8 +53666,8 @@
       "bucket": "OWED",
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
-      "title": "For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets …",
-      "statement": "DER-16813 discharges the interval claim for a supplied calibrated chain. Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| <= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s<=i<t} d_i| <= sum_{s<=i<t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "title": "For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets \u2026",
+      "statement": "Discharged by DER-16813. Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| <= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s<=i<t} d_i| <= sum_{s<=i<t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -98455,10 +98466,10 @@
       "id": "OWE-4861",
       "code": "INTAKE-4861",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "May closed formula 9+floor(3(n-4)/2) gives 10 at n=5 against the table value 9.",
-      "statement": "Recovered claim (low value): May closed formula 9+floor(3(n-4)/2) gives 10 at n=5 against the table value 9. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17040. Recovered claim (low value): May closed formula 9+floor(3(n-4)/2) gives 10 at n=5 against the table value 9. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -98472,7 +98483,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md"
+          "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -98480,10 +98492,10 @@
       "id": "OWE-4862",
       "code": "INTAKE-4862",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Fixed points are not ker(T): for T=id every vector is fixed while ker T = 0.",
-      "statement": "Recovered claim (low value): Fixed points are not ker(T): for T=id every vector is fixed while ker T = 0. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17040. Recovered claim (low value): Fixed points are not ker(T): for T=id every vector is fixed while ker T = 0. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -98497,7 +98509,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md"
+          "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -98505,10 +98518,10 @@
       "id": "OWE-4863",
       "code": "INTAKE-4863",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "The prefix has five blocks and four alternations.",
-      "statement": "Recovered claim (low value): The prefix has five blocks and four alternations. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17040. Recovered claim (low value): The prefix has five blocks and four alternations. Read in dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md (sha256 6abff226d3a0), findings. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -98522,7 +98535,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md"
+          "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -98530,10 +98544,10 @@
       "id": "OWE-4864",
       "code": "INTAKE-4864",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "E10: three collapsed marks with all pair demands need three tag values or two binary coordinates.",
-      "statement": "Recovered claim (low value): E10: three collapsed marks with all pair demands need three tag values or two binary coordinates. Read in dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md (sha256 301bef40673c), recovery target. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17040. Recovered claim (low value): E10: three collapsed marks with all pair demands need three tag values or two binary coordinates. Read in dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md (sha256 301bef40673c), recovery target. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -98547,7 +98561,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md"
+          "dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -98555,10 +98570,10 @@
       "id": "OWE-4865",
       "code": "INTAKE-4865",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Early increments 1,1,1,2,1,2,1,2,1,2 give 2,3,4,5,7,8,10,11,13,14,16, against the printed 2,3,4,5,7,9,...",
-      "statement": "Recovered claim (low value): Early increments 1,1,1,2,1,2,1,2,1,2 give 2,3,4,5,7,8,10,11,13,14,16, against the printed 2,3,4,5,7,9,... Read in dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md (sha256 393bc566fab6), recovery note. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17040. Recovered claim (low value): Early increments 1,1,1,2,1,2,1,2,1,2 give 2,3,4,5,7,8,10,11,13,14,16, against the printed 2,3,4,5,7,9,... Read in dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md (sha256 393bc566fab6), recovery note. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -98572,7 +98587,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md"
+          "dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -99680,10 +99696,10 @@
       "id": "OWE-4910",
       "code": "INTAKE-4910",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "No positive square is twice a positive square (natural numbers), as shown in PregenesisWdpBridgeObligations.",
-      "statement": "Recovered claim (low value): No positive square is twice a positive square (natural numbers), as shown in PregenesisWdpBridgeObligations. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpBridgeObligations. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17041. Recovered claim (low value): No positive square is twice a positive square (natural numbers), as shown in PregenesisWdpBridgeObligations. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpBridgeObligations. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -99697,7 +99713,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -99705,10 +99722,10 @@
       "id": "OWE-4911",
       "code": "INTAKE-4911",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On directed Boolean graphs symmetrized adjacency loses edge orientation while identity adjacency preserves …",
-      "statement": "Recovered claim (low value): On directed Boolean graphs symmetrized adjacency loses edge orientation while identity adjacency preserves the directed step. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpBridgeObligations. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17041. Recovered claim (low value): On directed Boolean graphs symmetrized adjacency loses edge orientation while identity adjacency preserves the directed step. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md (sha256 3c4000f39325), row PregenesisWdpBridgeObligations. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -99722,7 +99739,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -100705,10 +100723,10 @@
       "id": "OWE-4951",
       "code": "INTAKE-4951",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) …",
-      "statement": "Recovered claim (low value): Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) summing to 1; singleton support conditions to 1. Legacy source: education/004_oepfp/curriculum/100_novices/system_integration/02_token_frontier.ipynb. Listed in the legacy claim map legacy_2026-11-10/PFP-00.map.json as PFP-00/retained-mass-conditioning; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17042. Recovered claim (low value): Token frontier: weights (1,2,3,4), support S={0,2}: retained mass M=4/10=2/5, conditioned (1/4,3/4) summing to 1; singleton support conditions to 1. Legacy source: education/004_oepfp/curriculum/100_novices/system_integration/02_token_frontier.ipynb. Listed in the legacy claim map legacy_2026-11-10/PFP-00.map.json as PFP-00/retained-mass-conditioning; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100722,7 +100740,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -100905,10 +100924,10 @@
       "id": "OWE-4959",
       "code": "INTAKE-4959",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "U={a,b,c}, {a,b} and {c} resolve, {a},{b} do not: {a,b} is inclusion-minimal with size 2 while the minimum …",
-      "statement": "Recovered claim (low value): U={a,b,c}, {a,b} and {c} resolve, {a},{b} do not: {a,b} is inclusion-minimal with size 2 while the minimum is 1; reporting a minimum needs a lower-bound certificate. Legacy source: education/004_oepfp/math/06_math_extension_descent_and_lift_contracts.md:6.1. Listed in the legacy claim map legacy_2026-11-10/PFP-05.map.json as PFP-05/inclusion-minimal-not-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17042. Recovered claim (low value): U={a,b,c}, {a,b} and {c} resolve, {a},{b} do not: {a,b} is inclusion-minimal with size 2 while the minimum is 1; reporting a minimum needs a lower-bound certificate. Legacy source: education/004_oepfp/math/06_math_extension_descent_and_lift_contracts.md:6.1. Listed in the legacy claim map legacy_2026-11-10/PFP-05.map.json as PFP-05/inclusion-minimal-not-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100922,7 +100941,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -101480,10 +101500,10 @@
       "id": "OWE-4982",
       "code": "INTAKE-4982",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Success rate must be solved/assigned allowed tasks: 1 solved + 99 refusals gives S/(S+F)=100% but S/N=1%.",
-      "statement": "Recovered claim (low value): Success rate must be solved/assigned allowed tasks: 1 solved + 99 refusals gives S/(S+F)=100% but S/N=1%. Legacy source: operads/catalog/contracts/v1/lessons/adversary-assigned-outcome-rule.json. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/assigned-outcome-denominator; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17042. Recovered claim (low value): Success rate must be solved/assigned allowed tasks: 1 solved + 99 refusals gives S/(S+F)=100% but S/N=1%. Legacy source: operads/catalog/contracts/v1/lessons/adversary-assigned-outcome-rule.json. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/assigned-outcome-denominator; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101497,7 +101517,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -102305,10 +102326,10 @@
       "id": "OWE-6015",
       "code": "INTAKE-6015",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not …",
-      "statement": "Recovered claim (low value): phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not continuation-stable. Legacy source: papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel. Listed in the legacy claim map legacy_2026-11-10/LGGR-00.map.json as LGGR-00/prop-translation-splits; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16501. Recovered claim (low value): phiTri(1,0,0)=phiTri(-1,0,0)=1 but after translate they are 2 and 0, so equal current diagnostics are not continuation-stable. Legacy source: papers/150_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean:same_phi_split_by_translation,translation_splits_kernel. Listed in the legacy claim map legacy_2026-11-10/LGGR-00.map.json as LGGR-00/prop-translation-splits; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -102322,7 +102343,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -102505,10 +102527,10 @@
       "id": "OWE-6023",
       "code": "INTAKE-6023",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2.",
-      "statement": "Recovered claim (low value): Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2. Legacy source: papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:squaredAggregate_sign_collision. Listed in the legacy claim map legacy_2026-11-10/PFP-13.map.json as PFP-13/dsl-sign-collision; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16499. Recovered claim (low value): Squared aggregate cannot see curvature: (1,-1,0) and (1,1,0) both have sum of squares 2 but d1 values 0 and 2. Legacy source: papers/non_pfp/003_degree_wise_dsl/lean4/DegreeSeparation.lean:squaredAggregate_sign_collision. Listed in the legacy claim map legacy_2026-11-10/PFP-13.map.json as PFP-13/dsl-sign-collision; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -102522,7 +102544,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -109630,10 +109653,10 @@
       "id": "OWE-6308",
       "code": "INTAKE-6308",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Under the same equivariance, act g s = s implies act g (iter f n s) = iter f n s for all n.",
-      "statement": "Recovered claim (low value): Under the same equivariance, act g s = s implies act g (iter f n s) = iter f n s for all n. Legacy source: research/symmetry_floor/lean/SymmetryFloor.lean:floor_iterated. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-floor-iterated; main carries only a special case or weaker form (DER-03). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17043. Recovered claim (low value): Under the same equivariance, act g s = s implies act g (iter f n s) = iter f n s for all n. Legacy source: research/symmetry_floor/lean/SymmetryFloor.lean:floor_iterated. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-floor-iterated; main carries only a special case or weaker form (DER-03). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109647,7 +109670,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -109705,10 +109729,10 @@
       "id": "OWE-6311",
       "code": "INTAKE-6311",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level …",
-      "statement": "Recovered claim (low value): constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level countermodel. Legacy source: research/x301_formal_semantics/lean/FormalSemantics.lean:constructive_lem_fails. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/lem-fails-at-half; main carries only a special case or weaker form (DER-90). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16615. Recovered claim (low value): constructive_lem_fails: join half (neg half) != one on the 3-chain; excluded middle fails as a value-level countermodel. Legacy source: research/x301_formal_semantics/lean/FormalSemantics.lean:constructive_lem_fails. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/lem-fails-at-half; main carries only a special case or weaker form (DER-90). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109722,7 +109746,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -109930,10 +109955,10 @@
       "id": "OWE-6320",
       "code": "INTAKE-6320",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : …",
-      "statement": "Recovered claim (low value): In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : Bool x Bool, decided. Legacy source: textbook/audit/probes/B/p2.lean; textbook/audit/modules/Bridge.md:§11.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/swap-offdiag-hyp-unused; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17043. Recovered claim (low value): In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : Bool x Bool, decided. Legacy source: textbook/audit/probes/B/p2.lean; textbook/audit/modules/Bridge.md:\u00a711.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/swap-offdiag-hyp-unused; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109947,7 +109972,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -110355,10 +110381,10 @@
       "id": "OWE-6337",
       "code": "INTAKE-6337",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "GraphGenesis: declared internal response fragment leaves graph stores fixed; only the supplied attachment …",
-      "statement": "Recovered claim (low value): GraphGenesis: declared internal response fragment leaves graph stores fixed; only the supplied attachment block grows them (no endogenous occurrence creation). Legacy source: textbook/units/63_where_new_occurrences_come_from.md:GraphGenesis. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-04.map.json as L57-textbook-04/graph-genesis; main carries only a special case or weaker form (TFQ-0451). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16414. Recovered claim (low value): GraphGenesis: declared internal response fragment leaves graph stores fixed; only the supplied attachment block grows them (no endogenous occurrence creation). Legacy source: textbook/units/63_where_new_occurrences_come_from.md:GraphGenesis. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-04.map.json as L57-textbook-04/graph-genesis; main carries only a special case or weaker form (TFQ-0451). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -110372,7 +110398,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
         ]
       }
     },
@@ -151099,6 +151126,130 @@
       }
     },
     {
+      "id": "DER-17040",
+      "code": "FINITE-RECOVERY-17040",
+      "title": "Two tower tables, a quantifier prefix, and a three-mark encoding",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The May formula yields ten at index five while its table gives nine. The earlier increment schedule gives eight at that index. On the rational line the identity fixes every point and its kernel is zero. The specified five-quantifier prefix changes quantifier four times. Separating the three marks requires three distinct tag values, and two binary coordinates attain the minimum.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
+        "lean_module": "Reasoning.FiniteRecoveryChecks",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+        "lean_theorems": [
+          "may_formula_at_five",
+          "identity_fixed_points_and_kernel",
+          "five_blocks_four_switches",
+          "three_mark_tag_minimum",
+          "early_schedule_disagrees"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_agent_4/README.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
+        ]
+      }
+    },
+    {
+      "id": "DER-17041",
+      "code": "FINITE-RECOVERY-17041",
+      "title": "Positive square obstruction and directed adjacency",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For every positive natural q and every natural p, p squared differs from twice q squared. Identity adjacency certifies every directed step, while the symmetrized readout assigns the same value to opposite one-arrow graphs at the selected pair.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
+        "lean_module": "Reasoning.FiniteRecoveryChecks",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+        "lean_theorems": [
+          "positive_square_obstruction",
+          "directed_adjacency_readouts"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_agent_4/README.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
+        ]
+      }
+    },
+    {
+      "id": "DER-17042",
+      "code": "FINITE-RECOVERY-17042",
+      "title": "Conditioning, minimum support, and assigned-task denominators",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Restricted token weights give retained mass two fifths and conditional weights one quarter and three quarters. Every singleton in this fixture has conditional mass one. In the three-mark support model a resolving pair is inclusion-minimal and the least resolving cardinality is one. With one solve and 99 refusals the two stated success fractions are one and one hundredth.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
+        "lean_module": "Reasoning.FiniteRecoveryChecks",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+        "lean_theorems": [
+          "restricted_token_weights",
+          "irredundant_pair_and_minimum",
+          "success_denominators"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_agent_4/README.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
+        ]
+      }
+    },
+    {
+      "id": "DER-17043",
+      "code": "FINITE-RECOVERY-17043",
+      "title": "Iterated fixed symmetries and simultaneous Boolean flips",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Every iterate of a step commuting with the supplied actions preserves any initial fixed symmetry. Simultaneous negation fixes no Boolean pair, including the two diagonal pairs.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/FiniteRecoveryChecks.lean",
+        "lean_module": "Reasoning.FiniteRecoveryChecks",
+        "receipt_json": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+        "lean_theorems": [
+          "iter_preserves_symmetry",
+          "simultaneous_flip_has_no_fixed_pair"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_agent_4/README.md",
+          "dag/derivations/integration/grade_one_agent_4/results.tsv"
+        ]
+      }
+    },
+    {
       "id": "DER-16813",
       "code": "CALIBRATED-CHAIN-INTERVALS",
       "bucket": "DERIVED",
@@ -151131,7 +151282,7 @@
           "Trace.refinement_intervals"
         ],
         "rust_checks": [
-          "code/rust/tests/finite_chain_clock.rs"
+          "code/rust/src/checks/checks_g03/tests/finite_chain_clock.rs"
         ],
         "rust_modules": [
           "code/rust/src/tfqm_import/engine/engine_measurement/src/finite_chain_clock.rs"
@@ -208092,6 +208243,168 @@
     },
     {
       "from": "OWE-01",
+      "to": "DER-17040",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-186",
+      "to": "DER-17040",
+      "kind": "motivates_bridge",
+      "note": "The intake for OWE-4864 cites DER-186. The proof checks the stated source claim on the Lean core host."
+    },
+    {
+      "from": "DER-189",
+      "to": "DER-17040",
+      "kind": "motivates_bridge",
+      "note": "The intake for OWE-4861, OWE-4862, OWE-4863, OWE-4865 cites DER-189. The proof checks the stated source claim on the Lean core host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-17041",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-189",
+      "to": "DER-17041",
+      "kind": "motivates_bridge",
+      "note": "The intake for OWE-4910, OWE-4911 cites DER-189. The proof checks the stated source claim on the Lean core host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-17042",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-10",
+      "to": "DER-17042",
+      "kind": "motivates_bridge",
+      "note": "The intake for OWE-4951 cites DER-10. The proof checks the stated source claim on the Lean core host."
+    },
+    {
+      "from": "DER-171",
+      "to": "DER-17042",
+      "kind": "motivates_bridge",
+      "note": "The intake for OWE-4959 cites DER-171. The proof checks the stated source claim on the Lean core host."
+    },
+    {
+      "from": "DER-340",
+      "to": "DER-17042",
+      "kind": "motivates_bridge",
+      "note": "The intake for OWE-4982 cites DER-340. The proof checks the stated source claim on the Lean core host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-17043",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-03",
+      "to": "DER-17043",
+      "kind": "motivates_bridge",
+      "note": "The intake for OWE-6308, OWE-6320 cites DER-03. The proof checks the stated source claim on the Lean core host."
+    },
+    {
+      "from": "DER-17040",
+      "to": "OWE-4861",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in may_formula_at_five."
+    },
+    {
+      "from": "DER-17040",
+      "to": "OWE-4862",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in identity_fixed_points_and_kernel."
+    },
+    {
+      "from": "DER-17040",
+      "to": "OWE-4863",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in five_blocks_four_switches."
+    },
+    {
+      "from": "DER-17040",
+      "to": "OWE-4864",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in three_mark_tag_minimum."
+    },
+    {
+      "from": "DER-17040",
+      "to": "OWE-4865",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in early_schedule_disagrees."
+    },
+    {
+      "from": "DER-17041",
+      "to": "OWE-4910",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in positive_square_obstruction."
+    },
+    {
+      "from": "DER-17041",
+      "to": "OWE-4911",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in directed_adjacency_readouts."
+    },
+    {
+      "from": "DER-17042",
+      "to": "OWE-4951",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in restricted_token_weights."
+    },
+    {
+      "from": "DER-17042",
+      "to": "OWE-4959",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in irredundant_pair_and_minimum."
+    },
+    {
+      "from": "DER-17042",
+      "to": "OWE-4982",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in success_denominators."
+    },
+    {
+      "from": "DER-16501",
+      "to": "OWE-6015",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteReadoutLaws result covers this obligation on the terms checked in same_phi_split_by_translation, translation_splits_kernel."
+    },
+    {
+      "from": "DER-16499",
+      "to": "OWE-6023",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteReadoutLaws result covers this obligation on the terms checked in squaredAggregate_sign_collision."
+    },
+    {
+      "from": "DER-17043",
+      "to": "OWE-6308",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in iter_preserves_symmetry."
+    },
+    {
+      "from": "DER-16615",
+      "to": "OWE-6311",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.ThreeValuedSemantics result covers this obligation on the terms checked in constructive_lem_fails."
+    },
+    {
+      "from": "DER-17043",
+      "to": "OWE-6320",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.FiniteRecoveryChecks result covers this obligation on the terms checked in simultaneous_flip_has_no_fixed_pair."
+    },
+    {
+      "from": "DER-16414",
+      "to": "OWE-6337",
+      "kind": "extends_to",
+      "note": "The registered Reasoning.PresentationObligations result covers this obligation on the terms checked in family_never_grows_carrier, internal_family_cannot_grow_carrier, graph_growth_is_supplied."
+    },
+    {
+      "from": "OWE-01",
       "to": "DER-16813",
       "kind": "supplies_terms",
       "note": "Supplies the Lean verification host for the ordered-scale theorem."
@@ -208223,7 +208536,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1434,
+      "count": 1438,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -208236,9 +208549,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1433 derived results (checked by 20952 constructive Lean 4.33.0 theorems across 804 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2071 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4134-node derivation DAG is explicitly typed as DERIVED (1433), OWED (2691), or IMAGINED (10), all 20952 theorems across 804 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1437 derived results (checked by 20964 constructive Lean 4.33.0 theorems across 805 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2055 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4138-node derivation DAG is explicitly typed as DERIVED (1437), OWED (2691), or IMAGINED (10), all 20964 theorems across 805 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

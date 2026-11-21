@@ -9016,6 +9016,19 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.FiniteRecoveryChecks",
+      "namespace": "Reasoning.FiniteRecoveryChecks.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "tfqm.PregenesisWdpBridgeObligations"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+      "scoped_project": true
+    },
+    {
       "module": "Owe3095.IndexedIntervals",
       "namespace": "ClockCore",
       "allowed_axioms": [

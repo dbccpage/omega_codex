@@ -203,10 +203,6 @@ opt-level = 2
 opt-level = 2
 
 [[test]]
-name = "finite_chain_clock"
-path = "tests/finite_chain_clock.rs"
-
-[[test]]
 name = "spine_succession"
 path = "tests/spine/succession.rs"
 
