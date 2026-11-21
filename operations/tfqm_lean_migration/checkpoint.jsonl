@@ -659,3 +659,8 @@
 {"action": "reused", "blob": "71671d8feea5c807153967a4e02b614cfd9ed13b", "destination": "lean4/GenesisComputation.lean.doc.yaml", "mode": "100644", "source": "GenesisComputation.lean.doc.yaml"}
 {"action": "reused", "blob": "c7694c32ce25a9e37516ade33af39d7456ffebbc", "destination": "lean4/GenesisContextDecision.contract.score.yaml", "mode": "100644", "source": "GenesisContextDecision.contract.score.yaml"}
 {"action": "reused", "blob": "c9e34a5256d91759c5eb1f818bf73a1fc6e4a44d", "destination": "lean4/GenesisContextDecision.lean", "mode": "100644", "source": "GenesisContextDecision.lean"}
+{"action": "added", "blob": "68dbe5d8abb74f71ee46d8573efa336777f5870d", "destination": "lean4/tfqm/GenesisDemandPolicy.contract.score.yaml", "mode": "100644", "source": "GenesisDemandPolicy.contract.score.yaml"}
+{"action": "added", "blob": "89b833812a8788bee7c33b98d54000652323486c", "destination": "lean4/tfqm/GenesisDemandPolicy.lean", "mode": "100644", "source": "GenesisDemandPolicy.lean"}
+{"action": "added", "blob": "a3567febeb484110e924ce35f7ac89791e625366", "destination": "lean4/tfqm/GenesisFspBridge.contract.score.yaml", "mode": "100644", "source": "GenesisFspBridge.contract.score.yaml"}
+{"action": "added", "blob": "20a2f5d5be769142d4ace2c93c2697584954e7bc", "destination": "lean4/tfqm/GenesisFspBridge.lean", "mode": "100644", "source": "GenesisFspBridge.lean"}
+{"action": "added", "blob": "6465516d02f1255fa4fdf703500e7c0534cd626d", "destination": "lean4/tfqm/GenesisHottHorns.contract.score.yaml", "mode": "100644", "source": "GenesisHottHorns.contract.score.yaml"}
