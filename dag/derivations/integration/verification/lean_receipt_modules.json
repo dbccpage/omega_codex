@@ -10446,6 +10446,19 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.AgentFour.Remainder",
+      "namespace": "Reasoning.AgentFour.Remainder.",
+      "standalone": true,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json"
+    },
+    {
       "module": "Reasoning.GradeTwo.RouteBridges",
       "namespace": "Reasoning.GradeTwo.RouteBridges.",
       "allowed_axioms": [

@@ -1,0 +1,8 @@
+{
+  "heading": [
+    "# C053: Assignment Problems with Dual Potentials",
+    "",
+    "> Planned as C053; the package was built as C055."
+  ],
+  "method": "def run_self_test(self) -> EvaluationReport:\n    \"\"\"Run control self-test evaluating all 14 hypotheses against normative baseline controls.\"\"\"\n    p0_receipt = self.execute_p0_gate_controls()\n    v0 = self.evaluate_h0_gate_controls(p0_receipt.item_results)\n\n    verdicts: List[HypothesisVerdict] = [\n        v0,\n        self.evaluate_h1_cost_accuracy(0.40, 0.65, 0.04, 0.035, 30),\n        self.evaluate_h2_stage_saturation({1: 0.45, 3: 0.60, 5: 0.72, 8: 0.72}),\n        self.evaluate_h3_minor_rewrite_invariance(0.02),\n        self.evaluate_h4_antibody_transfer(False, 0.14),\n        self.evaluate_h5_refusal_bluffing(0.55, 0.20),\n        self.evaluate_h6_loss_ledger_conservation(0, 0),\n        self.evaluate_h7_licensed_context_lift(0, 0),\n        self.evaluate_h8_curvature_refusal(0, 0),\n        self.evaluate_h9_zero_float_law(0, 0),\n        self.evaluate_h10_deductive_solver_invariance(0.95, 0.95),\n        self.evaluate_h11_magma_witness(0),\n        self.evaluate_h12_semantic_mutant_kill({\"pilot_22\": 4, \"pilot_23\": 5, \"pilot_55\": 4}),\n        self.evaluate_h13_preflight_leak_free(0, 0),\n    ]\n    return build_evaluation_report(verdicts)"
+}
