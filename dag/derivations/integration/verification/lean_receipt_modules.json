@@ -8537,6 +8537,110 @@
       ],
       "imports": [],
       "receipt": "dag/derivations/integration/shortlist_44/ExactFixtures.json"
+    },
+    {
+      "module": "Reasoning.PacketQuotients",
+      "namespace": "Reasoning.PacketQuotients.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "LGGR.PrimitiveDifference"
+      ],
+      "receipt": "dag/derivations/integration/next_50_easy/PacketQuotients.json"
+    },
+    {
+      "module": "Reasoning.GuardedReadouts",
+      "namespace": "Reasoning.GuardedReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "ConfluenceFlip",
+        "Derivation.Initiality",
+        "Derivation.IsoCanon",
+        "FidelityAdequacy",
+        "NormalFormsCore",
+        "WitnessedDifference.LggrIGlobalFailure"
+      ],
+      "receipt": "dag/derivations/integration/next_50_easy/GuardedReadouts.json"
+    },
+    {
+      "module": "Reasoning.ProjectorSectors",
+      "namespace": "Reasoning.ProjectorSectors.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "C750Purity",
+        "CoupledRelationalProjectors"
+      ],
+      "receipt": "dag/derivations/integration/next_50_easy/ProjectorSectors.json"
+    },
+    {
+      "module": "Reasoning.FiniteGaugeIdentities",
+      "namespace": "Reasoning.FiniteGaugeIdentities.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_50_easy/FiniteGaugeIdentities.json"
+    },
+    {
+      "module": "Reasoning.CategoryWitnesses",
+      "namespace": "Reasoning.CategoryWitnesses.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DGCategory",
+        "DerivedCategory",
+        "Monoidal",
+        "Regression",
+        "TwoCategory"
+      ],
+      "receipt": "dag/derivations/integration/next_50_easy/CategoryWitnesses.json"
+    },
+    {
+      "module": "Reasoning.ExactMeasurementTables",
+      "namespace": "Reasoning.ExactMeasurementTables.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "ClassOperations",
+        "ClosedFaces",
+        "CommutingChecks",
+        "DistanceForm",
+        "FarBlind",
+        "FilteredPages",
+        "ForcedDifferences",
+        "JointRank",
+        "OrderedSplits",
+        "SideReduction",
+        "SplitWeights",
+        "SquareOne"
+      ],
+      "receipt": "dag/derivations/integration/next_50_easy/ExactMeasurementTables.json"
+    },
+    {
+      "module": "Reasoning.ConcreteHintSteps",
+      "namespace": "Reasoning.ConcreteHintSteps.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "ConcreteHintDPO",
+        "ConcretePromptRewrite"
+      ],
+      "receipt": "dag/derivations/integration/next_50_easy/ConcreteHintSteps.json"
     }
   ]
 }

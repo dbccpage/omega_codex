@@ -252,7 +252,7 @@ fn top_level_bucket_count_mismatch_fails_and_recovers() {
             saved
         },
         |d, saved| derived(d).set("count", saved),
-        &["Bucket count mismatch for DERIVED: declared=999, actual=1130"],
+        &["Bucket count mismatch for DERIVED: declared=999, actual=1178"],
     );
 }
 
@@ -341,15 +341,20 @@ fn all_admission_edges_come_from_owed_providers() {
     let data = canonical();
     let summary = validate(&data).unwrap();
     assert_canonical_counts(&summary);
-    let bucket = |id: &str| {
-        data.g("nodes").items().iter().find(|n| n.g("id").as_str() == Some(id)).unwrap().g("bucket").as_str().unwrap().to_string()
-    };
+    let nodes: std::collections::BTreeMap<_, _> =
+        data.g("nodes").items().iter().map(|node| (node.g("id").as_str().unwrap(), node)).collect();
+    let terms = data.g("terms_catalog");
     let admission_edges: Vec<&J> =
         data.g("edges").items().iter().filter(|e| e.g("kind").as_str() == Some("supplies_terms")).collect();
     assert_eq!(admission_edges.len(), summary.supplies_terms_edges);
     for e in admission_edges {
-        assert_eq!(bucket(e.g("from").as_str().unwrap()), "OWED");
-        assert!(["DERIVED", "OWED"].contains(&bucket(e.g("to").as_str().unwrap()).as_str()));
+        let from = e.g("from").as_str().unwrap();
+        let to = e.g("to").as_str().unwrap();
+        assert_eq!(nodes[from].g("bucket").as_str(), Some("OWED"));
+        assert!(
+            nodes[to].g("holds_on").items().iter().any(|term| terms.g(term.as_str().unwrap()).as_str() == Some(from)),
+            "{from} supplies no declared term to {to}"
+        );
     }
 }
 
