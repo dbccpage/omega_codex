@@ -2179,3 +2179,8 @@
 {"action": "added", "blob": "802ddee7bfbda983c19becfc30d4a3542ebaf28f", "destination": "lean4/tfqm/SurfaceCodeToricTopology.lean", "mode": "100644", "source": "SurfaceCodeToricTopology.lean"}
 {"action": "reused", "blob": "92ab39e183c3083e1ecc4c2c8d02de70d22cd467", "destination": "lean4/SwitchingNormalForm.contract.score.yaml", "mode": "100644", "source": "SwitchingNormalForm.contract.score.yaml"}
 {"action": "reused", "blob": "c2ee07c22c4f8788777167f38c199db71eb99841", "destination": "lean4/SwitchingNormalForm.lean", "mode": "100644", "source": "SwitchingNormalForm.lean"}
+{"action": "added", "blob": "c030f3c6b2484db68c587bebd28a42ccb82c8a42", "destination": "lean4/tfqm/SzollosiColumnGauge.contract.score.yaml", "mode": "100644", "source": "SzollosiColumnGauge.contract.score.yaml"}
+{"action": "added", "blob": "edb4d14bf2644391c8efb1648ee0c25ff8f6b8e3", "destination": "lean4/tfqm/SzollosiColumnGauge.lean", "mode": "100644", "source": "SzollosiColumnGauge.lean"}
+{"action": "added", "blob": "729c3c172b5b513c3d74e167c3093d7998b37b60", "destination": "lean4/tfqm/SzollosiCommonRays.contract.score.yaml", "mode": "100644", "source": "SzollosiCommonRays.contract.score.yaml"}
+{"action": "added", "blob": "31afcfebf19dbfee5878c5c3ee107fdb9ddad7cd", "destination": "lean4/tfqm/SzollosiCommonRays.lean", "mode": "100644", "source": "SzollosiCommonRays.lean"}
+{"action": "added", "blob": "be0be1fb75742c8d087f801d4f8623fbaf8c6115", "destination": "lean4/tfqm/SzollosiDeltoid.contract.score.yaml", "mode": "100644", "source": "SzollosiDeltoid.contract.score.yaml"}
