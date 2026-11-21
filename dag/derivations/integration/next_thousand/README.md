@@ -57,3 +57,10 @@ cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 \
   --bin check_primitive_difference -- --module Reasoning.FiniteTable \
   --verify-receipt dag/derivations/integration/next_thousand/FiniteTable.json
 ```
+
+The root project registers `LGGR.LggrVIII` from `lean4/LGGR/LggrVIII.lean` as the import for the 84 streaming-recovery declarations. From the repository root, run `lake build Reasoning.StreamingRecovery`, then replay the registered receipt.
+
+```sh
+cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 \
+  --bin check_primitive_difference -- --module Reasoning.StreamingRecovery --verify-receipt
+```
