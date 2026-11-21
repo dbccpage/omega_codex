@@ -1,0 +1,26 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade_two_agent_5"
+
+[[lean_lib]]
+name = "WitnessedDifference"
+srcDir = "lean4"
+
+[[lean_lib]]
+name = "TransportOwners"
+srcDir = "lean4"
+roots = ["ProjectionObstruction.Curvature.CurvedDerivation", "Reasoning.GradeTwo.FiniteEvidence", "Reasoning.GradeTwo.Gram","Reasoning.GradeTwo.Chains", "Reasoning.GradeTwo.Transport", "Reasoning.GradeTwo.SourceResults"]
+
+[[lean_lib]]
+name = "HornOwner"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
+roots = ["DendroidalSet","OperadicNerve","SimplicialSet","TwoCategory","Monoidal","Bicategory"]
+
+[[lean_lib]]
+name = "FixtureOwners"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+roots = ["UseOnceTerms","IsolatedRoots"]
+
+[[lean_lib]]
+name = "ExactRat"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
