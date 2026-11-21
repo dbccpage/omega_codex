@@ -384,3 +384,8 @@
 {"action": "added", "blob": "cfe16c9d5696949f51e6b34587197ce1d8cc32de", "destination": "lean4/tfqm/DressingFieldRelationalTimeFence.contract.score.yaml", "mode": "100644", "source": "DressingFieldRelationalTimeFence.contract.score.yaml"}
 {"action": "added", "blob": "a13ea1471891b86917a092fc910cded58679052f", "destination": "lean4/tfqm/DressingFieldRelationalTimeFence.lean", "mode": "100644", "source": "DressingFieldRelationalTimeFence.lean"}
 {"action": "added", "blob": "752b0307107a59dea45970437fd835a1a76b3710", "destination": "lean4/tfqm/DressingFieldSymanzikQedAeFence.contract.score.yaml", "mode": "100644", "source": "DressingFieldSymanzikQedAeFence.contract.score.yaml"}
+{"action": "added", "blob": "17b8acc56483f86bad87d0402050f30b84900235", "destination": "lean4/tfqm/DressingFieldSymanzikQedAeFence.lean", "mode": "100644", "source": "DressingFieldSymanzikQedAeFence.lean"}
+{"action": "added", "blob": "5ecb9ab0b24d251223d9d03fed207a3807a80cb6", "destination": "lean4/tfqm/DressingFieldZ1Z2CountertermFence.contract.score.yaml", "mode": "100644", "source": "DressingFieldZ1Z2CountertermFence.contract.score.yaml"}
+{"action": "added", "blob": "16bc48fdc8fb9e31cd2d5c8307c8e0ae3d67753b", "destination": "lean4/tfqm/DressingFieldZ1Z2CountertermFence.lean", "mode": "100644", "source": "DressingFieldZ1Z2CountertermFence.lean"}
+{"action": "reused", "blob": "68f7f01eb53bdf8a724acfa7a6cdac286b337f65", "destination": "lean4/DualWitness.contract.score.yaml", "mode": "100644", "source": "DualWitness.contract.score.yaml"}
+{"action": "reused", "blob": "d4a19dfdabeda80da04081e4ef84970f6b934eb6", "destination": "lean4/DualWitness.lean", "mode": "100644", "source": "DualWitness.lean"}
