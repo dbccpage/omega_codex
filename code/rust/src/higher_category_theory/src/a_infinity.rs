@@ -1,6 +1,4 @@
-#![cfg(any())]
-// TODO: Fix imports from legacy arithmos
-use crate::ascent::lambdas::l097::linear::Parity;
+use engine_kernel::parity::Parity;
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 use std::fmt;
@@ -885,8 +883,7 @@ impl<R: Ring> ExteriorElement<R> {
             return None;
         }
 
-        let _ = Self::fold_merge_and_swaps(k1, k2);
-        let (merged, swaps) = Self::proper_merge_and_swaps(k1, k2);
+        let (merged, swaps) = Self::loop_merge_and_swaps(k1, k2);
 
         let sign = if swaps % 2 == 0 {
             R::one()
@@ -896,62 +893,6 @@ impl<R: Ring> ExteriorElement<R> {
         let coeff = c1.mul(c2).mul(&sign);
 
         Some((merged, coeff))
-    }
-
-    fn fold_merge_and_swaps(k1: &[usize], k2: &[usize]) -> (Vec<usize>, usize) {
-        // Merge sorted lists and count swaps for sign
-        let (merged, swaps) = k1.iter().chain(k2.iter()).fold(
-            (Vec::with_capacity(k1.len() + k2.len()), 0usize),
-            |(mut acc, swaps), &val| {
-                let pos = acc.iter().take_while(|&&x| x < val).count();
-                let new_swaps = swaps + (acc.len() - pos);
-                acc.insert(pos, val);
-                (acc, new_swaps)
-            },
-        );
-        (merged, swaps)
-    }
-
-    fn proper_merge_and_swaps(k1: &[usize], k2: &[usize]) -> (Vec<usize>, usize) {
-        // Actually, the proper merge preserving order count:
-        Self::iter_merge_preview(k1, k2);
-        Self::loop_merge_and_swaps(k1, k2)
-    }
-
-    fn iter_merge_preview(k1: &[usize], k2: &[usize]) {
-        let mut merged: Vec<usize> = Vec::with_capacity(k1.len() + k2.len());
-        let mut swaps = 0usize;
-        let (mut i, mut j) = (0, 0);
-        let _ = (&mut merged, &mut i, &mut j);
-
-        // Use iterator-based merge
-        let mut k1_iter = k1.iter().copied().peekable();
-        let mut k2_iter = k2.iter().copied().peekable();
-        let mut k1_remaining = k1.len();
-
-        std::iter::from_fn(|| match (k1_iter.peek().copied(), k2_iter.peek().copied()) {
-            (Some(a), Some(b)) if a < b => {
-                k1_iter.next();
-                k1_remaining -= 1;
-                Some(a)
-            }
-            (Some(_), Some(b)) => {
-                k2_iter.next();
-                swaps += k1_remaining;
-                Some(b)
-            }
-            (Some(a), None) => {
-                k1_iter.next();
-                k1_remaining -= 1;
-                Some(a)
-            }
-            (None, Some(b)) => {
-                k2_iter.next();
-                Some(b)
-            }
-            (None, None) => None,
-        })
-        .collect::<Vec<_>>();
     }
 
     fn loop_merge_and_swaps(k1: &[usize], k2: &[usize]) -> (Vec<usize>, usize) {
@@ -1257,51 +1198,240 @@ mod tests {
     }
 
     // -------------------------------------------------------------------------
-    // Test: Massey Products
+    // Test: Massey Products (Concrete Finite DGA with non-trivial differential)
     // -------------------------------------------------------------------------
+
+    /// 14-basis finite DGA over `i64`:
+    /// - deg 0: `1` (idx 0)
+    /// - deg 1: `a` (1), `b` (2), `c` (3), `z` (4), `s` (5), `t` (6)
+    /// - deg 2: `ab` (7), `bc` (8), `sc` (9), `at` (10), `zc` (11), `az` (12)
+    /// - deg 3: `abc` (13)
+    /// Differential `m_1`: `d(s) = ab`, `d(t) = bc`, `d(sc) = abc`, `d(at) = -abc`, all other basis = 0.
+    /// Non-zero products of deg-1 elements: `a*b=ab`, `b*c=bc`, `s*c=sc`, `a*t=at`, `z*c=zc`, `a*z=az`.
+    /// Non-zero products of deg-1 & deg-2: `ab*c = a*bc = abc`.
+    #[derive(Debug, Clone, Default)]
+    struct MasseyTestDga;
+
+    #[derive(Debug, Clone, PartialEq)]
+    struct MasseyTestElem([i64; 14]);
+
+    impl MasseyTestDga {
+        const UNIT: usize = 0;
+        const A: usize = 1;
+        const B: usize = 2;
+        const C: usize = 3;
+        const Z: usize = 4;
+        const S: usize = 5;
+        const T: usize = 6;
+        const AB: usize = 7;
+        const BC: usize = 8;
+        const SC: usize = 9;
+        const AT: usize = 10;
+        const ZC: usize = 11;
+        const AZ: usize = 12;
+        const ABC: usize = 13;
+
+        const DEGREES: [i32; 14] = [0, 1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 3];
+
+        fn basis(idx: usize) -> MasseyTestElem {
+            let mut v = [0; 14];
+            v[idx] = 1;
+            MasseyTestElem(v)
+        }
+    }
+
+    impl AInfinityAlgebra<i64> for MasseyTestDga {
+        type Element = MasseyTestElem;
+
+        fn m1(&self, x: &Self::Element) -> Self::Element {
+            let mut out = [0i64; 14];
+            out[Self::AB] += x.0[Self::S];
+            out[Self::BC] += x.0[Self::T];
+            out[Self::ABC] += x.0[Self::SC];
+            out[Self::ABC] -= x.0[Self::AT];
+            MasseyTestElem(out)
+        }
+
+        fn m2(&self, x: &Self::Element, y: &Self::Element) -> Self::Element {
+            let mut out = [0i64; 14];
+            // Unit multiplication
+            for i in 0..14 {
+                out[i] += x.0[Self::UNIT] * y.0[i];
+                if i != Self::UNIT {
+                    out[i] += x.0[i] * y.0[Self::UNIT];
+                }
+            }
+            // Deg 1 x Deg 1 -> Deg 2
+            out[Self::AB] += x.0[Self::A] * y.0[Self::B];
+            out[Self::BC] += x.0[Self::B] * y.0[Self::C];
+            out[Self::SC] += x.0[Self::S] * y.0[Self::C];
+            out[Self::AT] += x.0[Self::A] * y.0[Self::T];
+            out[Self::ZC] += x.0[Self::Z] * y.0[Self::C];
+            out[Self::AZ] += x.0[Self::A] * y.0[Self::Z];
+            // Deg 2 x Deg 1 and Deg 1 x Deg 2 -> Deg 3
+            out[Self::ABC] += x.0[Self::AB] * y.0[Self::C];
+            out[Self::ABC] += x.0[Self::A] * y.0[Self::BC];
+            MasseyTestElem(out)
+        }
+
+        fn m3(&self, _a: &Self::Element, _b: &Self::Element, _c: &Self::Element) -> Self::Element {
+            self.zero()
+        }
+
+        fn m_n(&self, _n: usize, _elements: &[Self::Element]) -> Self::Element {
+            self.zero()
+        }
+
+        fn zero(&self) -> Self::Element {
+            MasseyTestElem([0; 14])
+        }
+
+        fn degree(&self, x: &Self::Element) -> i32 {
+            // Returns highest non-zero component degree (homogeneous elements have exact degree).
+            (0..14)
+                .rev()
+                .find(|&i| x.0[i] != 0)
+                .map(|i| Self::DEGREES[i])
+                .unwrap_or(0)
+        }
+
+        fn add(&self, x: &Self::Element, y: &Self::Element) -> Self::Element {
+            let mut out = [0i64; 14];
+            for i in 0..14 {
+                out[i] = x.0[i] + y.0[i];
+            }
+            MasseyTestElem(out)
+        }
+
+        fn neg(&self, x: &Self::Element) -> Self::Element {
+            let mut out = [0i64; 14];
+            for i in 0..14 {
+                out[i] = -x.0[i];
+            }
+            MasseyTestElem(out)
+        }
+
+        fn scale(&self, r: &i64, x: &Self::Element) -> Self::Element {
+            let mut out = [0i64; 14];
+            for i in 0..14 {
+                out[i] = r * x.0[i];
+            }
+            MasseyTestElem(out)
+        }
+
+        fn is_zero(&self, x: &Self::Element) -> bool {
+            x.0.iter().all(|&c| c == 0)
+        }
+    }
+
+    impl StrictAInfinity<i64> for MasseyTestDga {}
+
+    #[test]
+    fn test_massey_test_dga_satisfies_dga_laws() {
+        let alg = MasseyTestDga;
+        for i in 0..14 {
+            let ei = MasseyTestDga::basis(i);
+            assert!(AInfinityRelationChecker::check_n1(&alg, &ei));
+            for j in 0..14 {
+                let ej = MasseyTestDga::basis(j);
+                assert!(AInfinityRelationChecker::check_n2(&alg, &ei, &ej));
+                for k in 0..14 {
+                    let ek = MasseyTestDga::basis(k);
+                    assert!(alg.verify_associativity(&ei, &ej, &ek));
+                    assert!(AInfinityRelationChecker::check_n3(&alg, &ei, &ej, &ek));
+                }
+            }
+        }
+    }
 
     #[test]
     fn test_massey_product_computation() {
-        // Use exterior algebra with trivial differential
-        // Here [a]*[b] = a^b = 0 only if they share indices
-        // We need a more sophisticated example with actual exact sequences
+        let alg = MasseyTestDga;
+        let a = MasseyTestDga::basis(MasseyTestDga::A);
+        let b = MasseyTestDga::basis(MasseyTestDga::B);
+        let c = MasseyTestDga::basis(MasseyTestDga::C);
+        let s = MasseyTestDga::basis(MasseyTestDga::S);
+        let t = MasseyTestDga::basis(MasseyTestDga::T);
 
-        let algebra: ExteriorAlgebra<i64> = ExteriorAlgebra::new(4);
+        let massey = MasseyProductComputation::compute(&alg, &a, &b, &c, &s, &t)
+            .expect("valid Massey triple must compute");
 
-        // Create elements where products are exact
-        // For simplicity, use elements that multiply to zero in cohomology
-        // This is a simplified test case
-
-        let a = ExteriorElement::basis(0, 1); // e0
-        let b = ExteriorElement::basis(0, 1); // e0 (same as a)
-        let c = ExteriorElement::basis(1, 1); // e1
-
-        // a*b = e0^e0 = 0 (nilpotency)
-        // b*c = e0^e1 which is non-zero... so this isn't a valid Massey input
-
-        // For a valid test, we'd need a non-trivial differential
-        // Skip detailed Massey test for strict DGAs
+        // |a| = 1 => (-1)^{|a|+1} = +1, so <a, b, c> = sc + at
+        let expected = alg.add(
+            &MasseyTestDga::basis(MasseyTestDga::SC),
+            &MasseyTestDga::basis(MasseyTestDga::AT),
+        );
+        assert_eq!(massey.representative, expected);
+        // Representative must be a 2-cocycle (d(sc + at) = abc - abc = 0)
+        assert!(alg.is_zero(&alg.m1(&massey.representative)));
+        // Non-trivial in cohomology: not in im(d) = span{ab, bc, abc}
+        assert_ne!(massey.representative.0[MasseyTestDga::SC], 0);
+        assert_ne!(massey.representative.0[MasseyTestDga::AT], 0);
     }
 
     #[test]
-    fn test_massey_error_not_cocycle() {
-        // This test would require a non-trivial differential
-        // With trivial differential, everything is a cocycle
+    fn test_massey_error_not_cocycle_and_invalid_boundary() {
+        let alg = MasseyTestDga;
+        let a = MasseyTestDga::basis(MasseyTestDga::A);
+        let b = MasseyTestDga::basis(MasseyTestDga::B);
+        let c = MasseyTestDga::basis(MasseyTestDga::C);
+        let s = MasseyTestDga::basis(MasseyTestDga::S);
+        let t = MasseyTestDga::basis(MasseyTestDga::T);
+
+        // Non-cocycle in each slot (d(s) = ab != 0)
+        assert_eq!(
+            MasseyProductComputation::compute(&alg, &s, &b, &c, &s, &t).unwrap_err(),
+            MasseyError::NotCocycle("a".to_string())
+        );
+        assert_eq!(
+            MasseyProductComputation::compute(&alg, &a, &s, &c, &s, &t).unwrap_err(),
+            MasseyError::NotCocycle("b".to_string())
+        );
+        assert_eq!(
+            MasseyProductComputation::compute(&alg, &a, &b, &s, &s, &t).unwrap_err(),
+            MasseyError::NotCocycle("c".to_string())
+        );
+
+        // Wrong bounding cochain s (ds != a*b)
+        assert_eq!(
+            MasseyProductComputation::compute(&alg, &a, &b, &c, &t, &t).unwrap_err(),
+            MasseyError::InvalidBoundary("ds != a*b".to_string())
+        );
+        // Wrong bounding cochain t (dt != b*c)
+        assert_eq!(
+            MasseyProductComputation::compute(&alg, &a, &b, &c, &s, &s).unwrap_err(),
+            MasseyError::InvalidBoundary("dt != b*c".to_string())
+        );
     }
 
-    // -------------------------------------------------------------------------
-    // Test: Massey Product Indeterminacy
-    // -------------------------------------------------------------------------
-
     #[test]
-    fn test_massey_indeterminacy_concept() {
-        // Massey products are defined up to indeterminacy a*H + H*c
-        // where H is the cohomology. For a strict DGA with H = A,
-        // the indeterminacy is the full image of [a]H + H[c].
+    fn test_massey_indeterminacy_shift() {
+        let alg = MasseyTestDga;
+        let a = MasseyTestDga::basis(MasseyTestDga::A);
+        let b = MasseyTestDga::basis(MasseyTestDga::B);
+        let c = MasseyTestDga::basis(MasseyTestDga::C);
+        let z = MasseyTestDga::basis(MasseyTestDga::Z);
+        let s = MasseyTestDga::basis(MasseyTestDga::S);
+        let t = MasseyTestDga::basis(MasseyTestDga::T);
 
-        // This is a conceptual test - full implementation would track cosets
-        let _indeterminacy_explanation = "Massey product <a,b,c> is an element of H / (aH + Hc)";
-        assert!(true);
+        let base = MasseyProductComputation::compute(&alg, &a, &b, &c, &s, &t)
+            .expect("base Massey product");
+
+        // Shift s -> s' = s + z (dz = 0, so ds' = ab still holds)
+        let s_shifted = alg.add(&s, &z);
+        let shifted_left = MasseyProductComputation::compute(&alg, &a, &b, &c, &s_shifted, &t)
+            .expect("shifted s' Massey product");
+        let diff_left = alg.add(&shifted_left.representative, &alg.neg(&base.representative));
+        assert_eq!(diff_left, MasseyTestDga::basis(MasseyTestDga::ZC));
+        assert!(alg.is_zero(&alg.m1(&shifted_left.representative)));
+
+        // Shift t -> t' = t + z (dz = 0, so dt' = bc still holds), shifts by (-1)^{|a|+1} a*z = az
+        let t_shifted = alg.add(&t, &z);
+        let shifted_right = MasseyProductComputation::compute(&alg, &a, &b, &c, &s, &t_shifted)
+            .expect("shifted t' Massey product");
+        let diff_right = alg.add(&shifted_right.representative, &alg.neg(&base.representative));
+        assert_eq!(diff_right, MasseyTestDga::basis(MasseyTestDga::AZ));
+        assert!(alg.is_zero(&alg.m1(&shifted_right.representative)));
     }
 
     // -------------------------------------------------------------------------
@@ -1411,7 +1541,8 @@ mod tests {
         assert_eq!(compute_sign(1, 1, 1), 1);
         assert_eq!(compute_sign(2, 1, 0), 1);
         assert_eq!(compute_sign(0, 3, 0), 1);
-        assert_eq!(compute_sign(1, 2, 0), -1);
+        assert_eq!(compute_sign(1, 2, 0), 1);
+        assert_eq!(compute_sign(1, 1, 0), -1);
     }
 
     // -------------------------------------------------------------------------

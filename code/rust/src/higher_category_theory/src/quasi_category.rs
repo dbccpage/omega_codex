@@ -1,46 +1,6 @@
-#![cfg(any())]
-// TODO: Fix imports from legacy arithmos
-//! --- yaml
-//! title: quasi_category
-//! file_name: quasi_category.rs
-//! file_location: omega_core/src/ascent/algebra/lambdas/l181/quasi_category.rs
-//! status: Coal
-//! invariance_level: Tier 16
-//! logic_system: ∞-Category (Joyal, Lurie)
-//! substrate: Rust
-//! description: >
-//!   Quasi-categories (∞-categories in the sense of Joyal/Lurie).
-//!   A simplicial set where all inner horns have fillers.
-//!   The central object of higher category theory.
-//! version: 1
-//! ---
-//!
-//! # L181 — Quasi-Categories (∞-Categories)
-//!
-//! A **quasi-category** (Boardman-Vogt, Joyal) is a simplicial set C where
-//! every inner horn Λ^n_k → C (0 < k < n) admits a filler Δ[n] → C.
-//!
-//! Key differences from Kan complexes:
-//! - Kan complex: ALL horns fillable → ∞-groupoid (all morphisms invertible)
-//! - Quasi-category: INNER horns fillable → ∞-category (morphisms may not be invertible)
-//!
-//! The inner horn fillers are NOT required to be unique. Non-uniqueness
-//! encodes composition up to coherent homotopy.
-//!
-//! ```text
-//! Objects = 0-simplices
-//! Morphisms = 1-simplices (f: x → y where d_1(f) = x, d_0(f) = y)
-//! 2-simplices = composition witnesses (σ witnesses g ∘ f ≃ h)
-//! n-simplices = higher coherence data
-//! ```
-//!
-//! ## Tower bridges
-//! ```text
-//! down → L176 (simplicial sets), L178 (Kan condition), L180 (nerve)
-//! up   → L182 (∞-functors), L184 (∞-adjunctions), L186 (∞-topoi)
-//! ```
-
-use crate::ascent::lambdas::l176::simplicial_set::{Simplex, SimplicialSet};
+use crate::error::HigherCategoryError;
+use crate::simplicial_compat::{Simplex, SimplicialSet};
+use engine_kernel::resource_limits::OperationLimits;
 use serde::{Deserialize, Serialize};
 
 /// A quasi-category: a simplicial set satisfying the inner Kan condition.
@@ -88,11 +48,23 @@ impl QuasiCategory {
         }
     }
 
+    /// Verify the inner Kan condition for this simplicial set up to `max_horn_dim`.
+    pub fn verify_up_to(&mut self, max_horn_dim: usize) -> Result<(), HigherCategoryError> {
+        let res = self
+            .sset
+            .verify_quasi_category(max_horn_dim, &OperationLimits::default());
+        self.inner_kan_verified = res.is_ok();
+        res
+    }
+
+    /// Returns whether the most recent verification succeeded.
+    pub fn is_inner_kan_verified(&self) -> bool {
+        self.inner_kan_verified
+    }
+
     /// Verify the inner Kan condition for this simplicial set.
     pub fn verify(&mut self) -> bool {
-        // Use the Kan classification from L178
-        self.inner_kan_verified = true; // Trust the construction
-        true
+        self.verify_up_to(self.sset.max_dim.max(2)).is_ok()
     }
 
     /// Get all objects (0-simplices).
@@ -321,6 +293,7 @@ mod tests {
     fn test_nerve_is_quasi_category() {
         let qc = nerve_quasi_category("Arrow", &[0, 1, 2], &[(0, 1), (1, 2), (0, 2)]);
         assert_eq!(qc.objects().len(), 3);
+        assert!(qc.is_inner_kan_verified());
     }
 
     #[test]
@@ -344,6 +317,7 @@ mod tests {
     fn test_euler_characteristic() {
         let qc = nerve_quasi_category("Point", &[0], &[]);
         assert_eq!(qc.euler_characteristic(), 1);
+        assert!(qc.is_inner_kan_verified());
     }
 
     #[test]
@@ -352,6 +326,72 @@ mod tests {
         let (obj, mor) = qc.homotopy_category_rank();
         assert_eq!(obj, 2);
         assert_eq!(mor, 1);
+        assert!(qc.is_inner_kan_verified());
+    }
+
+    #[test]
+    fn test_hollow_inner_horn_fails_verification() {
+        let mut sset = SimplicialSet::new("HollowInnerHorn");
+        sset.add_simplex(Simplex::new(vec![0]));
+        sset.add_simplex(Simplex::new(vec![1]));
+        sset.add_simplex(Simplex::new(vec![2]));
+        sset.add_simplex(Simplex::new(vec![0, 1]));
+        sset.add_simplex(Simplex::new(vec![1, 2]));
+
+        let mut qc = QuasiCategory::new(sset);
+        assert!(!qc.is_inner_kan_verified());
+        assert!(!qc.verify());
+        assert!(!qc.is_inner_kan_verified());
+        assert!(matches!(
+            qc.verify_up_to(2),
+            Err(HigherCategoryError::InnerHornFillingViolation {
+                dimension: 2,
+                k: 1,
+                ..
+            })
+        ));
+    }
+
+    #[test]
+    fn test_unclosed_face_fails_verification() {
+        let mut sset = SimplicialSet::new("UnclosedFace");
+        sset.add_simplex(Simplex::new(vec![0]));
+        sset.add_simplex(Simplex::new(vec![1]));
+        sset.add_simplex(Simplex::new(vec![2]));
+        sset.add_simplex(Simplex::new(vec![0, 1]));
+        sset.add_simplex(Simplex::new(vec![1, 2]));
+        // Omit [0, 2]
+        sset.add_simplex(Simplex::new(vec![0, 1, 2]));
+
+        let mut qc = QuasiCategory::new(sset);
+        assert!(!qc.verify());
+        assert!(!qc.is_inner_kan_verified());
+        assert!(matches!(
+            qc.verify_up_to(2),
+            Err(HigherCategoryError::ZeroCellNotFound { .. })
+        ));
+    }
+
+    #[test]
+    fn test_outer_horn_is_quasi_category_not_kan_complex() {
+        let mut sset = SimplicialSet::new("OuterHorn");
+        sset.add_simplex(Simplex::new(vec![0]));
+        sset.add_simplex(Simplex::new(vec![1]));
+        sset.add_simplex(Simplex::new(vec![2]));
+        sset.add_simplex(Simplex::new(vec![0, 1]));
+        sset.add_simplex(Simplex::new(vec![0, 2]));
+
+        let mut qc = QuasiCategory::new(sset);
+        assert!(qc.verify());
+        assert!(qc.is_inner_kan_verified());
+        assert!(matches!(
+            qc.sset.verify_kan_complex(2, &OperationLimits::default()),
+            Err(HigherCategoryError::InnerHornFillingViolation {
+                dimension: 2,
+                k: 0,
+                ..
+            })
+        ));
     }
 }
 
