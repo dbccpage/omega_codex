@@ -394,3 +394,8 @@
 {"action": "added", "blob": "901c037ebd79286c0038f50bbc082a890725d5c7", "destination": "lean4/tfqm/DynamicsDichotomy.contract.score.yaml", "mode": "100644", "source": "DynamicsDichotomy.contract.score.yaml"}
 {"action": "added", "blob": "c815390a62405d8c7a2acd50f4a8481bb63a0390", "destination": "lean4/tfqm/DynamicsDichotomy.lean", "mode": "100644", "source": "DynamicsDichotomy.lean"}
 {"action": "added", "blob": "f51eab8fc231905a812cfa74f052394c709187ce", "destination": "lean4/tfqm/EffectFrameBusch.contract.score.yaml", "mode": "100644", "source": "EffectFrameBusch.contract.score.yaml"}
+{"action": "added", "blob": "e6d8eeddacf2365963ff36a77353ac22c2556bc8", "destination": "lean4/tfqm/EffectFrameBusch.lean", "mode": "100644", "source": "EffectFrameBusch.lean"}
+{"action": "added", "blob": "16f7fa20a4985c64837137a98626c649f31cf00e", "destination": "lean4/tfqm/EmbeddingRelativity.contract.score.yaml", "mode": "100644", "source": "EmbeddingRelativity.contract.score.yaml"}
+{"action": "added", "blob": "e6255027c7d8b468a967957a9c912661b507a1b7", "destination": "lean4/tfqm/EmbeddingRelativity.lean", "mode": "100644", "source": "EmbeddingRelativity.lean"}
+{"action": "added", "blob": "447197f6bd76889fdc5ea2b9bb877c35663b6033", "destination": "lean4/tfqm/Entanglement.contract.score.yaml", "mode": "100644", "source": "Entanglement.contract.score.yaml"}
+{"action": "reused", "blob": "387fd1eee985d7084c831d346f41830de84b0c0f", "destination": "lean4/Entanglement.lean", "mode": "100644", "source": "Entanglement.lean"}
