@@ -4,3 +4,8 @@
 {"action": "added", "blob": "84241f852cb1c2fa3459682f07ca7f87d0e1a833", "destination": "lean4/tfqm/AdditiveCharacter.lean", "mode": "100644", "source": "AdditiveCharacter.lean"}
 {"action": "added", "blob": "18ff360522c6cbf3ef169eebe76674e1a1c30039", "destination": "lean4/tfqm/AdmissionFloor.contract.score.yaml", "mode": "100644", "source": "AdmissionFloor.contract.score.yaml"}
 {"action": "added", "blob": "5a4089143d386b17d29f54eab018b3a27a3ebde1", "destination": "lean4/tfqm/AdmissionFloor.lean", "mode": "100644", "source": "AdmissionFloor.lean"}
+{"action": "added", "blob": "f8be8737cb686da0797a689f517f83c35d4d668f", "destination": "lean4/tfqm/AdmissionFloor.lean.doc.yaml", "mode": "100644", "source": "AdmissionFloor.lean.doc.yaml"}
+{"action": "added", "blob": "6130edb66432d436461363e9965c532ffdee12d8", "destination": "lean4/tfqm/AdmitCore.contract.score.yaml", "mode": "100644", "source": "AdmitCore.contract.score.yaml"}
+{"action": "added", "blob": "a211d1739111067607d618ed3a5471577a579260", "destination": "lean4/tfqm/AdmitCore.lean", "mode": "100644", "source": "AdmitCore.lean"}
+{"action": "added", "blob": "70349932cac13dbb5e5ff05b89be7a786ee5e557", "destination": "lean4/tfqm/AdmitImport.contract.score.yaml", "mode": "100644", "source": "AdmitImport.contract.score.yaml"}
+{"action": "added", "blob": "941c3bded694344ab73fd3557d05da92ed6a99f5", "destination": "lean4/tfqm/AdmitImport.lean", "mode": "100644", "source": "AdmitImport.lean"}
