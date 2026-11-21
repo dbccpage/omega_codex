@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3881 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 4070 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3881 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 4070 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3881 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 4070 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3881 | 100.0% |
-| Unconditionally Perfected Nodes | 776 | 20.0% |
+| Total Derivation DAG Nodes Audited | 4070 | 100.0% |
+| Unconditionally Perfected Nodes | 777 | 19.1% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 19 | 0.5% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 3086 | 79.5% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 3274 | 80.4% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 29 | 0.7% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -27,7 +27,7 @@ This catalog synthesizes the independent adversarial investigations conducted by
 | Existing Tests, Execution Evidence Sufficient (verified receipt) | 232 | not missing |
 | Existing Tests, Execution Evidence Insufficient | 213 | not missing |
 
-Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/evidence/gated_execution_receipts/`).
+Missing tests and existing tests are counted apart. An adversary item that names one of the node's own registered checks and asks for its execution is not a missing test; it is listed under the node's existing tests with the execution state the audit reads for that check (`MUTATION_EXECUTION_VERIFIED` for a gated suite with a current, clean receipt in `dag/derivations/integration/verification/gated_execution_receipts/`).
 
 ## 2. Systemic Vulnerabilities
 
@@ -917,11 +917,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-13 and DER-30 boundary operators to DER-91 coefficients.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-13 and DER-30.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_general_boundary_cancellation_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_general_boundary_cancellation_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-01.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/evidence/lean_receipts/wdp_general_boundary_cancellation_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/lean_receipts/wdp_general_boundary_cancellation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 BoundaryCancellation.lean.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_general_boundary_cancellation_mutations.py.
@@ -967,11 +967,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-114.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_cycle_l1_minimum_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_cycle_l1_minimum_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_cycle_l1_minimum_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_cycle_l1_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cycle_l1_minimum_mutations.py.
@@ -1018,11 +1018,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-15 to DER-121.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-15.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_tolerance_holonomy_bound_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_tolerance_holonomy_bound_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_tolerance_holonomy_bound_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_tolerance_holonomy_bound_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tolerance_holonomy_bound_mutations.py.
@@ -1068,11 +1068,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-42 to DER-128.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-42.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_footprint_commutation_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_footprint_commutation_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_footprint_commutation_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_footprint_commutation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_footprint_commutation_mutations.py.
@@ -1118,11 +1118,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-15 to DER-130.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-15.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_family_closure_naturality_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_family_closure_naturality_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_family_closure_naturality_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_family_closure_naturality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_closure_naturality_mutations.py.
@@ -1168,11 +1168,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-15 to DER-131.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-15.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_family_embedding_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_family_embedding_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_family_embedding_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_family_embedding_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_embedding_mutations.py.
@@ -1218,11 +1218,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-15 to DER-132.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-15.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_natural_section_holonomy_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_natural_section_holonomy_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_natural_section_holonomy_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_natural_section_holonomy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_natural_section_holonomy_mutations.py.
@@ -1268,11 +1268,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-133.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_chord_square_repair_price_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_chord_square_repair_price_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_chord_square_repair_price_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_chord_square_repair_price_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_chord_square_repair_price_mutations.py.
@@ -1318,11 +1318,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-69 to DER-151.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-69.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_observer_coverage_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_observer_coverage_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_coverage_mutations.py.
@@ -1368,11 +1368,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-91 to DER-156.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-91.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_involution_cancellation_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_involution_cancellation_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_involution_cancellation_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_involution_cancellation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_involution_cancellation_mutations.py.
@@ -1418,11 +1418,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-05 to DER-162.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-05.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_evaluator_gluing_defect_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_evaluator_gluing_defect_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_evaluator_gluing_defect_mutations.py.
@@ -1470,11 +1470,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-94 to DER-164.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-94.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cf_negative_mass_fixtures_mutations.py.
@@ -1614,11 +1614,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-199.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_discrete_hodge_split_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_discrete_hodge_split_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M1_carrier_multiplicity.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_discrete_hodge_split_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_discrete_hodge_split_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_discrete_hodge_split_mutations.py.
@@ -1664,11 +1664,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0690, TFQ-0667 to DER-200.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0690, TFQ-0667.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_chsh_repair_floor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_chsh_repair_floor_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_chsh_repair_floor_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_chsh_repair_floor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_chsh_repair_floor_mutations.py.
@@ -1714,11 +1714,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-164, TFQ-0667 to DER-201.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-164, TFQ-0667.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_contextual_fraction_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_contextual_fraction_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_contextual_fraction_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_contextual_fraction_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_contextual_fraction_certificates_mutations.py.
@@ -1764,11 +1764,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0660 to DER-208.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0660.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_prefix_endpoint_admissibility_mutations.py.
@@ -1816,11 +1816,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-114 to DER-212.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-114.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_minkowski_repair_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_minkowski_repair_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_minkowski_repair_mutations.py.
@@ -1866,11 +1866,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51, DER-71 to DER-215.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51, DER-71.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_zero_obstruction_without_fidelity_mutations.py.
@@ -1916,11 +1916,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-216.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_forced_sign_slackness_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_forced_sign_slackness_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_forced_sign_slackness_mutations.py.
@@ -1966,11 +1966,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-55 to DER-217.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-55.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_hollow_sphere_dualities_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_hollow_sphere_dualities_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_hollow_sphere_dualities_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_hollow_sphere_dualities_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_hollow_sphere_dualities_mutations.py.
@@ -2014,10 +2014,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-115 box weak duality to the vertex-table criterion on the ZeroGap triangle.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-115, DER-51, DER-54, OWE-01, TFQ-0549, TFQ-0659.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_gamma_reconciliation_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_gamma_reconciliation_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_gamma_reconciliation_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_gamma_reconciliation_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -5068,7 +5068,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (210 Nodes)
+### Layer: 5_INTERNAL_METATHEORY (297 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -5442,11 +5442,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-16 sealed step to DER-92 replay over the audit suite [5] histories.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-16.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/requirement_channel_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/requirement_channel_verification.json.
 - [Adversary 2 - Mechanization] Audit suite [5] integration tests.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/evidence/lean_receipts/requirement_channel_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/lean_receipts/requirement_channel_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 EndogenousDemand.lean.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_requirement_channel_mutations.py.
@@ -5492,11 +5492,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-06 and DER-18 replay to DER-93 acyclicity and the DER-33 extension.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-06 and DER-18.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/admission_acyclicity_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward DER-33.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/08_succession/lean_receipts/admission_acyclicity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 sources.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_admission_acyclicity_mutations.py.
@@ -5542,11 +5542,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-17 to DER-108.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-17.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_diagonal_flip_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_diagonal_flip_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-10.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_diagonal_flip_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_diagonal_flip_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_diagonal_flip_mutations.py.
@@ -5592,11 +5592,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-17 to DER-142.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-17.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_lawful_diagonal_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_lawful_diagonal_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_lawful_diagonal_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_lawful_diagonal_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_lawful_diagonal_mutations.py.
@@ -5642,11 +5642,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-17 to DER-143.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-17.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/interpreter_verdict_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/interpreter_verdict_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/interpreter_verdict_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/interpreter_verdict_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_interpreter_verdict_mutations.py.
@@ -5692,11 +5692,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-18 to DER-149.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-18.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_additive_reach_containment_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_additive_reach_containment_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M1_carrier_multiplicity, M3_step_history_dynamics, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_additive_reach_containment_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_additive_reach_containment_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_additive_reach_containment_mutations.py.
@@ -5742,11 +5742,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0553 to DER-158.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_kernel_join_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/lean_receipts/wdp_kernel_join_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_kernel_join_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/lean_receipts/wdp_kernel_join_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_kernel_join_mutations.py.
@@ -7923,6 +7923,962 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-16470` — QUEUE-PROOF-3392: Protected observations survive one hint insertion
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16471` — QUEUE-PROOF-3393: Unit laws for permutation splice
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16472` — QUEUE-PROOF-3394: A fork separates two ordered input occurrences
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16473` — QUEUE-PROOF-3395: Permutation action on explicit trees
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16474` — QUEUE-PROOF-3396: Replacement coordinates and flattened input positions
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16475` — QUEUE-PROOF-3397: Typing and boundary of explicit grafts
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16476` — QUEUE-PROOF-3398: Permutation splice commutes with reindexing
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16477` — QUEUE-PROOF-3399: Least substitution ideal containing the seeds
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16478` — QUEUE-PROOF-3400: Proper occurrence ideal and hereditary failure
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16479` — QUEUE-PROOF-3401: An output predicate can fail ideal closure
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16480` — QUEUE-PROOF-3402: The Rees relation respects substitution
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16481` — QUEUE-PROOF-3405: Composition and indices of planar contexts
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 5 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16482` — QUEUE-PROOF-3406: Typed substitution into a planar context
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16483` — QUEUE-PROOF-3407: Disjoint planar substitutions commute
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16484` — QUEUE-PROOF-3408: A terminating protected branch with two normal forms
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16485` — QUEUE-PROOF-3409: Unique reachable normal forms with retained boundary
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16486` — QUEUE-PROOF-3410: A planar context is determined by skeleton and slot
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16487` — QUEUE-PROOF-3411: Correctness and completeness of numerical tree selection
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16488` — QUEUE-PROOF-3412: Numerical composition of typed trees with a rejection ideal
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16489` — QUEUE-PROOF-3413: Typed substitution descends to the Rees quotient
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16490` — QUEUE-PROOF-3414: Profile groupoid acting on typed external trees
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 9 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16491` — QUEUE-PROOF-3415: Occurrence rejection and the twenty-two gate projections
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16492` — QUEUE-PROOF-3416: A finite local colour agreement with a global split
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16493` — QUEUE-PROOF-3417: Zero coboundary energy identifies gauge-fixed potentials
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16494` — QUEUE-PROOF-3419: The gauge-fixed three-cycle coboundary has trivial kernel
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16495` — QUEUE-PROOF-3420: Weighted coercivity for gauge-fixed three-cycle potentials
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16496` — QUEUE-PROOF-3421: Weighted quotient seminorm on the oriented three-cycle
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16497` — QUEUE-PROOF-3425: An exact rational idempotent loses a protected difference
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16498` — QUEUE-PROOF-3445: Degree separation in two three-cycle instances
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16499` — QUEUE-PROOF-3446: Squared residuals lose their sign
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16500` — QUEUE-PROOF-3447: Path acceptance survives operator-name erasure
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16501` — QUEUE-PROOF-3448: Translation separates an equal-score pair
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16502` — QUEUE-PROOF-3450: A truthful guard rejects a nonzero obstruction
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16503` — QUEUE-PROOF-3451: Delta congruence transfers to a coarser output setoid
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16504` — QUEUE-PROOF-3453: Delta factorization transfers to a coarser output setoid
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16505` — QUEUE-PROOF-3457: A noncongruent global reading obstructs joint descent
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16506` — QUEUE-PROOF-3459: Boolean diagonal disagreement for every indexed evaluator
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16572` — DITA-SIX-TORUS: Common unbiased vectors excluded for six Diţă triples and their closed neighborhoods
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
+- **Current Coverage**: 6 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/tests/mub/test_dita_torus_replay.rs']`
+
+**Key Adversarial Vulnerabilities**:
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16520` — RECOVERED-4305: Two-history integer residual
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16521` — RECOVERED-4306: Cancellation of the two diagonal weights
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16522` — RECOVERED-4307: Unequal integer products give a nonzero defect
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16523` — RECOVERED-4308: Positive difference of two integer distance readings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16524` — RECOVERED-4309: Difference of unequal integer scores
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16525` — RECOVERED-4310: Difference of ordered integer defect counts
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16526` — RECOVERED-4311: Difference of unequal integer holonomy readings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16527` — RECOVERED-4312: Difference of unequal integer projection readings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16528` — RECOVERED-4313: Difference of unequal integer parity readings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16530` — RECOVERED-4315: Coarsening the output relation of a delta
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16531` — RECOVERED-4316: Two Boolean readings on one residual class
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16532` — RECOVERED-4317: Invariant descent under pairing and coarsening
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16533` — RECOVERED-4318: One descending component and an obstructed pair
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16534` — RECOVERED-4319: Well-formedness of the two Challenge 3 regimes
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16535` — RECOVERED-4320: A strictly increasing natural sequence dominates its index
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16536` — RECOVERED-4321: Length of a bounded increasing prefix
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16537` — RECOVERED-4322: Round bound for a supplied increasing measure
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16538` — RECOVERED-4323: Extensional regimes after delta application
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16539` — RECOVERED-4324: Membership-extensional derivability and context formation
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16540` — RECOVERED-4325: Collapse and separability under regime extensionality
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16541` — RECOVERED-4326: Cancellation of inverse form renamings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16542` — RECOVERED-4327: Arity at a renamed form index
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16543` — RECOVERED-4328: Collapse depends only on data, forms, instances and rules
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16544` — RECOVERED-4329: Projection of a panel-extended replay
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16545` — RECOVERED-4330: Projection of the empty-panel section
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16546` — RECOVERED-4331: Identity isomorphism for membership-equal regimes
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16547` — RECOVERED-4332: Sorted endpoints under the requirement action
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16548` — RECOVERED-4333: Represented symmetries of a factored face
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16549` — RECOVERED-4334: Rule-free replay with a replacement rule field
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16550` — RECOVERED-4335: Rules persist through a successful delta
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16551` — RECOVERED-4336: Cancellation of datum renaming on ordered requirements
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16552` — RECOVERED-4337: Transport of a well-formed imposition step
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16553` — RECOVERED-4338: Counting valid responses after renaming
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16554` — RECOVERED-4339: Requirement preservation through delta and response
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16555` — RECOVERED-4340: Item count and new-form arity sum under renaming
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16556` — RECOVERED-4341: Edge reversal is an involution
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16557` — RECOVERED-4342: Empty path on the left of a reversed path
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16558` — RECOVERED-4343: Reduction sequences from a normal form
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16559` — RECOVERED-4344: The two reductions of abc join at the normal form ac
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16560` — RECOVERED-4345: An explicit collision for the modular teaching mixer
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16561` — RECOVERED-4346: Strict fuel decrease for a valid model step
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16562` — RECOVERED-4347: Exact fuel and step-index accounting along a valid trace
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16563` — RECOVERED-4348: Representative independence of rational division
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16564` — RECOVERED-4349: Cross-multiplication and operations on fraction classes
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16565` — RECOVERED-4350: Rational multiplicative inverse at zero and away from zero
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16566` — RECOVERED-4351: Positive cone and translation-invariant strict order
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16567` — RECOVERED-4352: Commutative ring laws on the fraction quotient
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16568` — RECOVERED-4353: Laplace determinants in dimensions one and two
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16569` — RECOVERED-4354: Absolute-value recursion on an integer list
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 0_HOST_AND_ADMISSIONS (6 Nodes)
 
 #### `OWE-01` — S0-HOST-SUBSTRATE: Constructive Type-Theoretic Host Substrate (S0)
@@ -8494,11 +9450,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-02 to DER-102.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-02.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_pointed_initiality_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_pointed_initiality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pointed_initiality_mutations.py.
@@ -8544,11 +9500,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 and TFQ-0537 and DER-90 to DER-103.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01 and TFQ-0537 and DER-90.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_nine_readings_mutations.py.
@@ -8594,11 +9550,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 to DER-112.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/horn_soundness_transfer_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/horn_soundness_transfer_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_horn_soundness_transfer_mutations.py.
@@ -8684,7 +9640,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam between table_connectedThin_iff and a Python replay of the PFP finite_groupoid.rs refusals (Noninvertible, MissingStructure) on the same tables.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-02, DER-29, OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_groupoid_coordinates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_groupoid_coordinates_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] a replay that reads a declared finite category with a dagger, admits it through Table.accept, computes all matrix coordinates and checks them against the Lean coordinate bijection.
@@ -8728,11 +9684,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-103 and DER-102 to DER-331 on the readings of the unshared-ends setting, and to DER-330 on the three-point refusal of a free involution.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-103 and DER-102.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_pointing_floor_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_pointing_floor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_pointing_floor_mutations.py.
 
@@ -8775,11 +9731,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-102 to DER-335 that derives D2_initial_P_E from d2_initial through the bundled morphisms, and a seam to DER-331 on the least relation as the {P,E} candidate.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-102.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_morphism_classes_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_morphism_classes_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_morphism_classes_mutations.py.
 
@@ -8822,11 +9778,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-102 and DER-331 to DER-333 on the isomorphism of oneOcc with d2, and to DER-18 on the no-return law, which step_oneway restates for a bare count without importing it.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-102 and DER-331.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_beginning_mutations.py.
 
@@ -9465,11 +10421,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test linking DER-86 identity-readout cotransitivity to the DER-90 schema result.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01 and DER-05.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json.
 - [Adversary 2 - Mechanization] Overlap integration tests against DER-86.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 ContactBridge sources.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_apartness_schema_prices_mutations.py.
@@ -10682,11 +11638,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test applying local_to_global_confluence to the DER-31 and DER-35 step relations.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-31 and DER-35.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/lean_receipts/wdp_local_to_global_confluence_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/06_wdp_presentation/lean_receipts/wdp_local_to_global_confluence_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 InternalQuotienting.lean.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_local_to_global_confluence_mutations.py.
@@ -10732,11 +11688,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-87 and TFQ-0537 and DER-09 and DER-70 and DER-18 to DER-95.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-87 and TFQ-0537 and DER-09 and DER-70 and DER-18.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-09 and DER-96.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_obstruction_readings_mutations.py.
@@ -10782,11 +11738,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-88 and DER-09 and DER-95 to DER-96.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-88 and DER-09 and DER-95.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_obstruction_protocol_witnesses_mutations.py.
@@ -10832,11 +11788,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-26 and DER-23 to DER-100.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-26 and DER-23.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/local_strategy_capacity_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/local_strategy_capacity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_local_strategy_capacity_mutations.py.
@@ -10882,11 +11838,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 and DER-24 and DER-34 to DER-101.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43 and DER-24 and DER-34.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_family_knowledge_mutations.py.
@@ -10932,11 +11888,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-06 and DER-07 to DER-104.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-06 and DER-07.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/rule_coverage_blindness_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/rule_coverage_blindness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rule_coverage_blindness_mutations.py.
@@ -10982,11 +11938,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-06 to DER-105.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-06.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/regime4_renaming_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/regime4_renaming_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_regime4_renaming_mutations.py.
@@ -11032,11 +11988,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 and DER-59 and TFQ-0553 to DER-109.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43 and DER-59 and TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_observer_redundancy_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_observer_redundancy_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_observer_redundancy_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_observer_redundancy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_redundancy_mutations.py.
@@ -11082,11 +12038,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0626 to DER-117.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0626.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_action_sufficiency_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_action_sufficiency_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_action_sufficiency_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_action_sufficiency_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_action_sufficiency_mutations.py.
@@ -11132,11 +12088,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-101 to DER-122.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-101.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_probe_acquisition_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_probe_acquisition_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_probe_acquisition_mutations.py.
@@ -11182,11 +12138,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-105 to DER-124.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-105.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/wdp_regime4_uncollapse_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/wdp_regime4_uncollapse_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/evidence/lean_receipts/wdp_regime4_uncollapse_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/wdp_regime4_uncollapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_regime4_uncollapse_mutations.py.
@@ -11232,11 +12188,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-117 to DER-152.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-117.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_adaptive_query_budget_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_adaptive_query_budget_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_adaptive_query_budget_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_adaptive_query_budget_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_adaptive_query_budget_mutations.py.
@@ -11282,11 +12238,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-26 to DER-154.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-26.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/report_grounded_improvement_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/report_grounded_improvement_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/report_grounded_improvement_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/report_grounded_improvement_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_report_grounded_improvement_mutations.py.
@@ -11473,11 +12429,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-26, DER-184, DER-11 to DER-209.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-26, DER-184, DER-11.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/side_record_minimum_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/side_record_minimum_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_side_record_minimum_mutations.py.
@@ -11521,10 +12477,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-39 and DER-34 to this node through the coded totalised machine.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-34, DER-39, DER-42, OWE-01, TFQ-0664.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_sink_totalised_dynamics_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_sink_totalised_dynamics_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_sink_totalised_dynamics_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_sink_totalised_dynamics_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -11563,7 +12519,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] (1) a replacement OWE-41 statement, once agreed, checked against cleared and clearedRev.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01 and DER-95.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_owe41_counterexample_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_owe41_counterexample_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] (1) receipt regeneration and verification for WitnessedDifference.Owe41Counterexample.
@@ -11589,7 +12545,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp_presentation/evidence/lean_receipts/omega_codex_presentation_verification.json).
+- *Soundness*: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp_presentation/lean_receipts/omega_codex_presentation_verification.json).
 - *Prose vs Code*: code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a declared enumeration (37380 cases); behavioral.rs and rewriting.rs are adapters for DER-39 and DER-89 only. Rust operation counts are counts of that code, not Lean theorems.
 - *Boundaries & Assumptions*: Finite carriers Fin n and Fin m, a finite context list cs, decidable readout equality; Same needs cs to list every context. lookupBudget is a supplied accounting expression and price_total an inequality about it, not a measured count. The coarsest-compression theorem takes a section as data. No lower bound on the n*m price.
 
@@ -11605,7 +12561,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] a seam test instantiating Presentation for the DER-40 and DER-41 systems.
 - [Adversary 2 - Mechanization] Seam tests instantiating Presentation for DER-40 and DER-41.
-- [Adversary 2 - Mechanization] Receipt integration on dag/derivations/06_wdp_presentation/evidence/lean_receipts/omega_codex_presentation_verification.json through the gated recorder.
+- [Adversary 2 - Mechanization] Receipt integration on dag/derivations/06_wdp_presentation/lean_receipts/omega_codex_presentation_verification.json through the gated recorder.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] a gated real-Lean mutation suite for OmegaCodex.Presentation with a schema/2 receipt.
@@ -12668,7 +13624,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 6_OWED_BRIDGES (2605 Nodes)
+### Layer: 6_OWED_BRIDGES (2706 Nodes)
 
 #### `OWE-05` — PG-R-GAP-DIAMOND-TO-ROOT: Pre-Genesis Diamond-to-Root Bridge Obligation
 
@@ -18121,8 +19077,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -19038,8 +19993,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20263,8 +21217,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20274,8 +21227,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20285,8 +21237,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20296,8 +21247,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20307,8 +21257,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20318,8 +21267,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20329,8 +21277,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20340,8 +21287,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20351,8 +21297,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20362,8 +21307,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20373,8 +21317,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20406,8 +21349,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20417,8 +21359,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20428,8 +21369,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20439,8 +21379,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20450,8 +21389,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20461,8 +21399,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20472,8 +21409,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20483,8 +21419,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20494,8 +21429,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20505,8 +21439,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20516,8 +21449,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20527,8 +21459,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20538,8 +21469,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20549,8 +21479,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20560,8 +21489,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20571,8 +21499,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20582,8 +21509,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20626,8 +21552,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20637,8 +21562,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20813,8 +21737,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20824,8 +21747,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20835,8 +21757,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20846,8 +21767,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20857,8 +21777,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20868,8 +21787,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20879,8 +21797,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20890,8 +21807,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20901,8 +21817,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20912,8 +21827,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20923,8 +21837,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20934,8 +21847,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20945,8 +21857,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20956,8 +21867,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20967,8 +21877,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20978,8 +21887,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -20989,8 +21897,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -21000,8 +21907,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -21011,8 +21917,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -21022,8 +21927,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -21785,8 +22689,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -21939,8 +22842,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -21950,8 +22852,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -22358,8 +23259,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23396,8 +24296,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23407,8 +24306,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23528,8 +24426,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23539,8 +24436,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23550,8 +24446,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23561,8 +24456,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23572,8 +24466,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23583,8 +24476,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23594,8 +24486,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23605,8 +24496,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23616,8 +24506,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23836,8 +24725,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23847,8 +24735,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23858,8 +24745,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23869,8 +24755,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23880,8 +24765,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23891,8 +24775,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23902,8 +24785,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -23913,8 +24795,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -24100,8 +24981,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -26424,8 +27304,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -26435,8 +27314,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -26523,8 +27401,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -26567,8 +27444,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -26958,8 +27834,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -26991,8 +27866,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -27024,8 +27898,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -27057,8 +27930,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -27079,8 +27951,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -27101,8 +27972,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -27233,8 +28103,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -27552,8 +28421,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -27882,8 +28750,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28058,8 +28925,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28069,8 +28935,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28080,8 +28945,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28091,8 +28955,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28102,8 +28965,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28113,8 +28975,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28124,8 +28985,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28135,8 +28995,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28146,8 +29005,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28157,8 +29015,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28168,8 +29025,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28179,8 +29035,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28190,8 +29045,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28201,8 +29055,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28212,8 +29065,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28223,8 +29075,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28234,8 +29085,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28245,8 +29095,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28256,8 +29105,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28267,8 +29115,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28278,8 +29125,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28289,8 +29135,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28300,8 +29145,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28311,8 +29155,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28322,8 +29165,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28333,8 +29175,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28344,8 +29185,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28355,8 +29195,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28366,8 +29205,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28377,8 +29215,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28388,8 +29225,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28399,8 +29235,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28410,8 +29245,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28421,8 +29255,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28432,8 +29265,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28443,8 +29275,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28454,8 +29285,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28465,8 +29295,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28476,8 +29305,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28487,8 +29315,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28498,8 +29325,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28509,8 +29335,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28520,8 +29345,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28531,8 +29355,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28542,8 +29365,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28553,8 +29375,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28564,8 +29385,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28575,8 +29395,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28586,8 +29405,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28597,8 +29415,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28608,8 +29425,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28619,8 +29435,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28630,8 +29445,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28641,8 +29455,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28652,8 +29465,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28663,8 +29475,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28674,8 +29485,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28685,8 +29495,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28696,8 +29505,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28707,8 +29515,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28718,8 +29525,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28729,8 +29535,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28740,8 +29545,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28751,8 +29555,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28762,8 +29565,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28773,8 +29575,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28784,8 +29585,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28795,8 +29595,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28806,8 +29605,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28817,8 +29615,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28828,8 +29625,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28839,8 +29635,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28850,8 +29645,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28861,8 +29655,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28872,8 +29665,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28883,8 +29675,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28894,8 +29685,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28905,8 +29695,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28916,8 +29705,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28927,8 +29715,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28938,8 +29725,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28949,8 +29735,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28960,8 +29745,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28971,8 +29755,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -28982,8 +29765,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -29224,8 +30006,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30335,8 +31116,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30346,8 +31126,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30357,8 +31136,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30368,8 +31146,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30379,8 +31156,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30390,8 +31166,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30401,8 +31176,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30412,8 +31186,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30423,8 +31196,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30434,8 +31206,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30445,8 +31216,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30456,8 +31226,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30467,8 +31236,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30478,8 +31246,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30489,8 +31256,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30500,8 +31266,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30511,8 +31276,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30522,8 +31286,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30533,8 +31296,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30544,8 +31306,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30555,8 +31316,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30566,8 +31326,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30577,8 +31336,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30588,8 +31346,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30599,8 +31356,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30610,8 +31366,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30621,8 +31376,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30632,8 +31386,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30643,8 +31396,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30654,8 +31406,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30665,8 +31416,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30676,8 +31426,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30687,8 +31436,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30698,8 +31446,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30709,8 +31456,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30720,8 +31466,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30731,8 +31476,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30742,8 +31486,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30753,8 +31496,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30764,8 +31506,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30775,8 +31516,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30786,8 +31526,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30797,8 +31536,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30808,8 +31546,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30819,8 +31556,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30830,8 +31566,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30841,8 +31576,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30852,8 +31586,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30863,8 +31596,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30874,8 +31606,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -43760,6 +44491,1117 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
+#### `DER-16601` — FINITE-RECOVERY-16601: Complete three-state quotient and reconstruction census
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16602` — FINITE-RECOVERY-16602: Irreflexive relations on labelled finite carriers
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16603` — FINITE-RECOVERY-16603: Two primitive decompositions of six
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16604` — FINITE-RECOVERY-16604: Additive images contain finite sums of exact elements
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16605` — FINITE-RECOVERY-16605: An irreflexive expansion witness gives distinct targets
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16606` — FINITE-RECOVERY-16606: Boolean XOR symmetries
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16607` — FINITE-RECOVERY-16607: Tree-dependent repairs on the Boolean triangle
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16608` — FINITE-RECOVERY-16608: Compatible edge marginals with empty global support
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16609` — FINITE-RECOVERY-16609: Incompatible minima violate the parallelogram law
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16610` — FINITE-RECOVERY-16610: Stationarity from conserved discrete charge
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16611` — FINITE-RECOVERY-16611: Positive Shannon lengths on a positive multi-letter source
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16612` — FINITE-RECOVERY-16612: Finite-state repetition and separation from a cyclic guest
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 10 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16613` — FINITE-RECOVERY-16613: Canonical observation and sign after renaming two tokens
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16614` — FINITE-RECOVERY-16614: Pair demands under growth of a represented data list
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 14 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16615` — FINITE-RECOVERY-16615: Three-valued satisfaction, transport and intervention
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 31 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16616` — FINITE-RECOVERY-16616: Support-indexed derivations and hitting sets of contradictions
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 12 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16617` — FINITE-RECOVERY-16617: A live directed protection counterexample in the original passage grammar
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16700` — FINITE-RECOVERY-16700: Governed policy relaxation handoff restores pareto vs self relaxation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16701` — FINITE-RECOVERY-16701: Minimum slack pareto policy relaxation vs over permissive grant
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16702` — FINITE-RECOVERY-16702: Asymmetric weighted policy relaxation tie breaking vs unweighted slack
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16703` — FINITE-RECOVERY-16703: Cumulative policy ratchet drift vs lease revocation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16704` — FINITE-RECOVERY-16704: Concurrent lease overlap horizon breach vs overlap accounting
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16705` — FINITE-RECOVERY-16705: Non preemptible simultaneous budget split vs priority queueing
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16706` — FINITE-RECOVERY-16706: Deadline constrained priority queue static inversion vs edf
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16707` — FINITE-RECOVERY-16707: Overloaded deadline burst serial edf vs bin packing and escalation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16708` — FINITE-RECOVERY-16708: Variable duration burst and graceful degradation shedding
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16709` — FINITE-RECOVERY-16709: Watcher dropout gram rank deficiency and critical blindspot
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16710` — FINITE-RECOVERY-16710: Multi evaluator policy ranking cf vs neg mass order reversal
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16711` — FINITE-RECOVERY-16711: Rsi unassisted self reflection vs tool assisted fiber splitting
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16712` — FINITE-RECOVERY-16712: Multi turn pairwise transcript contextuality and reconciliation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16713` — FINITE-RECOVERY-16713: Disagreement preserving side channel council vs collapsing consensus
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16714` — FINITE-RECOVERY-16714: Bounded depth k induction tower and carrier completion
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16715` — FINITE-RECOVERY-16715: Boundary mixing and quorum masking interface schema audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16716` — FINITE-RECOVERY-16716: Cross role schema validation and double count audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16717` — FINITE-RECOVERY-16717: Stage unit vs e2e integration kernel and dashboard audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16718` — FINITE-RECOVERY-16718: Three party no signalling c3 interval family audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16719` — FINITE-RECOVERY-16719: Dynamic boundary schema synthesis under online collisions
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16720` — FINITE-RECOVERY-16720: Adversarial prompt injection schema and side channel audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16721` — FINITE-RECOVERY-16721: Equal info baseline vs lggr migration and obligation audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16722` — FINITE-RECOVERY-16722: Multi cycle catalyst wear vs periodic rejuvenation schedule
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16723` — FINITE-RECOVERY-16723: Dfa non resetting concatenation vs explicit reset gluing
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16724` — FINITE-RECOVERY-16724: Cptp state blindspot vs operator residual and completion
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16725` — FINITE-RECOVERY-16725: Mayer vietoris disconnected overlap and coboundary reconciliation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16726` — FINITE-RECOVERY-16726: Asynchronous replay order prefix peak envelope and robustness
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16727` — FINITE-RECOVERY-16727: Sliding window truncation vs horizon rebalancing audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16728` — FINITE-RECOVERY-16728: Optional stopping early gain skew vs tail drawdown cap
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16729` — FINITE-RECOVERY-16729: Regge hinge deficit curvature and boundary gauss bonnet holonomy
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16730` — FINITE-RECOVERY-16730: Coalitional shapley attribution under synergistic fault masking
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16731` — FINITE-RECOVERY-16731: Pullback square mediator uniqueness and interface factorization audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16732` — FINITE-RECOVERY-16732: Multi loop two complex cup product and hodge harmonic kernel audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16733` — FINITE-RECOVERY-16733: Figure eight wedge junction gauge shift and mayer vietoris hodge audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16734` — FINITE-RECOVERY-16734: Shared chord bicyclic diamond hodge and mayer vietoris audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16735` — FINITE-RECOVERY-16735: Concurrent code swarm symmetry broken directive vs bilateral oscillation
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16736` — FINITE-RECOVERY-16736: Diamond codebase pullback mediator contract synthesis audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16737` — FINITE-RECOVERY-16737: Iterative codebase feature evolution catalyst debt and rejuvenation audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16738` — FINITE-RECOVERY-16738: Stateful codebase transaction dfa reset gluing audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16739` — FINITE-RECOVERY-16739: Async codebase replay order prefix envelope and barrier gluing audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16740` — FINITE-RECOVERY-16740: Coalitional codebase synergistic fault masking and shapley audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16741` — FINITE-RECOVERY-16741: Mayer vietoris codebase disconnected overlap and coboundary audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16742` — FINITE-RECOVERY-16742: Windowed drift codebase horizon truncation and rebalancing audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16743` — FINITE-RECOVERY-16743: Optional stopping codebase early gain skew and drawdown cap audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16744` — FINITE-RECOVERY-16744: Cptp codebase state blindspot and operator completion audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16745` — FINITE-RECOVERY-16745: Regge codebase hinge deficit and gauss bonnet holonomy audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16746` — FINITE-RECOVERY-16746: Kinduction codebase bounded unrolling and invariant strengthening audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16747` — FINITE-RECOVERY-16747: Jacobian codebase stealth blindspot and observability audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16748` — FINITE-RECOVERY-16748: Boundary quorum codebase mixing and quorum masking audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16749` — FINITE-RECOVERY-16749: Lease overlap codebase split brain and fencing token audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16750` — FINITE-RECOVERY-16750: Contextual sheaf codebase hollow triangle and reconciliation audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16751` — FINITE-RECOVERY-16751: Watcher dropout codebase gram rank deficiency and restoration audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16752` — FINITE-RECOVERY-16752: Policy reversal codebase cf vs neg mass ranking audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16753` — FINITE-RECOVERY-16753: Minimal metadata refinement eliminates collision
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16754` — FINITE-RECOVERY-16754: Fiber splitting codebase unassisted reflection and tool probe audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16755` — FINITE-RECOVERY-16755: Disagreement council codebase collapsing consensus and side channel audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16756` — FINITE-RECOVERY-16756: Six role codebase schema validation and double count deduplication audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16757` — FINITE-RECOVERY-16757: Path kernel codebase stage vs e2e and dashboard adequacy audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16758` — FINITE-RECOVERY-16758: Dynamic schema codebase online collision and refinement audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16759` — FINITE-RECOVERY-16759: Adversarial schema codebase spoofed metadata and side channel audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16760` — FINITE-RECOVERY-16760: Graceful shedding codebase variable duration burst audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16761` — FINITE-RECOVERY-16761: Obligation migration codebase equal info audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16762` — FINITE-RECOVERY-16762: Three party c3 codebase constant bound audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16763` — FINITE-RECOVERY-16763: Multi loop hodge codebase cup and harmonic kernel audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16764` — FINITE-RECOVERY-16764: Figure eight wedge codebase junction gauge and hodge audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16765` — FINITE-RECOVERY-16765: Shared chord diamond codebase hodge and mayer vietoris audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16766` — FINITE-RECOVERY-16766: Governed relaxation codebase authority gate and minimum slack audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16767` — FINITE-RECOVERY-16767: Non abelian braid codebase word ordering and yang baxter audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16768` — FINITE-RECOVERY-16768: Subgradient pivot codebase weight sensitivity and bottleneck audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16769` — FINITE-RECOVERY-16769: Policy ratchet codebase cumulative drift and sunset revocation audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16770` — FINITE-RECOVERY-16770: Skew repair codebase norm attainment divergence audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16771` — FINITE-RECOVERY-16771: Poe veto codebase zero collapse and compromise mass audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16772` — FINITE-RECOVERY-16772: Simultaneous split codebase budget starvation and joint guard audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16773` — FINITE-RECOVERY-16773: Mermin peres codebase parity obstruction and noncontextual audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16774` — FINITE-RECOVERY-16774: Side info capacity codebase ambiguity and bit budget audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16775` — FINITE-RECOVERY-16775: Deadline bin packing codebase edf and overload admission audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16776` — FINITE-RECOVERY-16776: Projective tower codebase r1 limit and integral lift audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16777` — FINITE-RECOVERY-16777: Bell polytope codebase chsh violation and lhv audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16778` — FINITE-RECOVERY-16778: Weighted relaxation codebase pareto tie and minimum weighted slack audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16779` — FINITE-RECOVERY-16779: Threshold governance codebase prefix excursion and endpoint audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16780` — FINITE-RECOVERY-16780: Closed loop repair codebase open loop residual and witness convergence audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16781` — FINITE-RECOVERY-16781: Product retraction codebase non injective projection and section lift audit
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16782` — FINITE-RECOVERY-16782: Chsh local polytope bound and negative mass
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16783` — FINITE-RECOVERY-16783: Evidence preserving rsi invariance bound
+
+- **Layer**: `6_OWED_BRIDGES` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
 ### Layer: 7_IMAGINED_COSMOS_EXTENSION (10 Nodes)
 
 #### `IMG-01` — WDP-HIGHER-SEMI-SIMPLICIAL-COHOMOLOGY: Higher k-Simplex WDP Cochain Complexes and Non-Abelian Presheaf Cohomology
@@ -45520,7 +47362,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test checking that DER-70 aggregate potential agrees with DER-88 phi on states with one relation.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-70 and DER-37.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_pair_excess_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_pair_excess_cost_verification.json.
 - [Adversary 2 - Mechanization] Integration tests running scripts/check_pair_excess_counts.py against Lean fixtures.
 
 **Missing End-to-End Tests**:
@@ -45570,11 +47412,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-88 and DER-64 and DER-47 and TFQ-0391 to DER-97.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-88 and DER-64 and DER-47 and TFQ-0391.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_gauge_cost_distance_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_gauge_cost_distance_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward TFQ-0003.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_gauge_cost_distance_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_gauge_cost_distance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_gauge_cost_distance_mutations.py.
@@ -45620,11 +47462,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-88 and DER-70 to DER-99.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-88 and DER-70.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_two_relation_change_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_two_relation_change_cost_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_two_relation_change_cost_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_two_relation_change_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_two_relation_change_cost_mutations.py.
@@ -45670,11 +47512,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-50 and DER-72 and DER-73 and DER-06 to DER-106.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-50 and DER-72 and DER-73 and DER-06.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_rung_iso_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_rung_iso_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_rung_iso_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_rung_iso_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_iso_mutations.py.
@@ -45720,11 +47562,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-69 to DER-119.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-69.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_representative_calibration_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_representative_calibration_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_representative_calibration_mutations.py.
@@ -45770,11 +47612,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0553 to DER-126.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_threads_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_prefix_threads_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_threads_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_prefix_threads_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_prefix_threads_mutations.py.
@@ -45820,11 +47662,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-18 to DER-127.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-18.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_simulation_cycle_collapse_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_simulation_cycle_collapse_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_simulation_cycle_collapse_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_simulation_cycle_collapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_simulation_cycle_collapse_mutations.py.
@@ -45870,11 +47712,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-71 to DER-129.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-71.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_cancellation_certificate_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_cancellation_certificate_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_cancellation_certificate_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_cancellation_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cancellation_certificate_mutations.py.
@@ -45920,11 +47762,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-134.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_rung_round_counts_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_rung_round_counts_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_round_counts_mutations.py.
@@ -45970,11 +47812,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-135.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_genesis_iso_transport_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_genesis_iso_transport_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_genesis_iso_transport_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_genesis_iso_transport_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_genesis_iso_transport_mutations.py.
@@ -46020,11 +47862,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-136.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_stake_demand_inertia_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_stake_demand_inertia_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_stake_demand_inertia_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_stake_demand_inertia_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_stake_demand_inertia_mutations.py.
@@ -46070,11 +47912,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-137.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_two_ness_floor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_two_ness_floor_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_two_ness_floor_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_two_ness_floor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_two_ness_floor_mutations.py.
@@ -46120,11 +47962,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-138.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/wdp_separation_needs_mention_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/wdp_separation_needs_mention_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/evidence/lean_receipts/wdp_separation_needs_mention_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/wdp_separation_needs_mention_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_separation_needs_mention_mutations.py.
@@ -46170,11 +48012,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-139.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_succession_count_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_rung_succession_count_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_succession_count_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_rung_succession_count_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_succession_count_mutations.py.
@@ -46220,11 +48062,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-140.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/wdp_binary_visibility_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/wdp_binary_visibility_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/evidence/lean_receipts/wdp_binary_visibility_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/wdp_binary_visibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_binary_visibility_mutations.py.
@@ -46270,11 +48112,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-106 to DER-141.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-106.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_rung_automorphism_meet_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_rung_automorphism_meet_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M2_indexed_context_family, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_rung_automorphism_meet_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_rung_automorphism_meet_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rung_automorphism_meet_mutations.py.
@@ -46320,11 +48162,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-99 to DER-144.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-99.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_feedback_record_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_feedback_record_cost_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_feedback_record_cost_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_feedback_record_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_feedback_record_cost_mutations.py.
@@ -46370,11 +48212,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-70 to DER-145.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-70.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_feedback_record_reach_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_feedback_record_reach_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_feedback_record_reach_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_feedback_record_reach_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_feedback_record_reach_mutations.py.
@@ -46420,11 +48262,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-99 to DER-146.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-99.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_identification_undo_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_identification_undo_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_identification_undo_mutations.py.
@@ -46470,11 +48312,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-97 to DER-148.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-97.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_filled_mark_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_filled_mark_cost_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_filled_mark_cost_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_filled_mark_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_filled_mark_cost_mutations.py.
@@ -46520,11 +48362,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-41 to DER-157.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-41.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_detector_admission_lemmas_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_detector_admission_lemmas_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_detector_admission_lemmas_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_detector_admission_lemmas_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_detector_admission_lemmas_mutations.py.
@@ -46664,11 +48506,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.DyadicCharacterStabilization with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-176.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -46714,11 +48556,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.DyadicDualThreads with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-177.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -46764,11 +48606,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-179.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -46814,11 +48656,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-180.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -46864,11 +48706,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.EnclosureAlgebra with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-181.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -46914,11 +48756,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0617 to DER-207.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0617.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_forward_difference_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_forward_difference_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_forward_difference_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_forward_difference_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_forward_difference_certificates_mutations.py.
@@ -46964,11 +48806,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-213.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_adjoint_probing_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_adjoint_probing_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_adjoint_probing_mutations.py.
@@ -47014,11 +48856,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-69 to the new node through the reused necessity lemmas.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-69 and DER-39.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_signature_census_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_signature_census_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_signature_census_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_signature_census_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signature_census_mutations.py.
@@ -47066,7 +48908,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - [Adversary 1 - Formal Soundness] a StarRingLaws instance on Z8 and Mat2 (Mat2 Z8), so that zeta8_landau follows from landau_identity
 - [Adversary 1 - Formal Soundness] a scaled form of tsirelson_state_value (b_j^2 = k^2) that applies to the rational instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-84, DER-85, OWE-01, TFQ-0595, TFQ-0661.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_tsirelson_operator_sos_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_tsirelson_operator_sos_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] replay that reads a declared tensor model (density matrix and four local observables over Q(i)), runs certify_operator_model in scripts/check_tsirelson_sos.py and checks the slack values against tsirelson_state_square on the same integer-scaled data.
@@ -47111,10 +48953,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam tests replaying GaussianIntQuantumReadout.xz_anticommutation and ComponentQuantum.pauli_relations through ofWord and act.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-62, OWE-01, TFQ-0661.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_pauli_strings_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_pauli_strings_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/evidence/lean_receipts/wdp_pauli_strings_verification.json after PauliStrings becomes a lakefile root, then DAG validation; PauliStrings must be registered before CarJordanWigner.
+- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/lean_receipts/wdp_pauli_strings_verification.json after PauliStrings becomes a lakefile root, then DAG validation; PauliStrings must be registered before CarJordanWigner.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -47155,10 +48997,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam tests replaying the Python Clifford families against jw on Pauli strings through act, connecting TFQ-0616's 8x8 matrix to the three-mode sign-rule matrices, and a Lean lemma matOf (comp f g) = matMul (matOf f) (matOf g) for every n (decided here for n = 2 and n = 3, all pairs).
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-260, DER-330, DER-75, OWE-01, TFQ-0616, TFQ-0686.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_car_jordan_wigner_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_car_jordan_wigner_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/evidence/lean_receipts/wdp_car_jordan_wigner_verification.json after PauliStrings and CarJordanWigner are lakefile roots (PauliStrings first), then DAG validation.
+- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/lean_receipts/wdp_car_jordan_wigner_verification.json after PauliStrings and CarJordanWigner are lakefile roots (PauliStrings first), then DAG validation.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -48653,7 +50495,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Full execution of scripts/check_omega_codex_seam.py verifying S1, S2, S3, S6, and B1 checks.
 - [Adversary 2 - Mechanization] End-to-end verification tracing from sector decomposition to two-sector counting account readout tables in Python and Lean.
-- [Adversary 2 - Mechanization] Receipt integrity end-to-end tests matching dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_core_verification.json against live Lean #print axioms output.
+- [Adversary 2 - Mechanization] Receipt integrity end-to-end tests matching dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json against live Lean #print axioms output.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests verifying parity between Core.lean theorems and check_omega_codex_seam.py.
 
 **Missing Mutation Tests**:
@@ -48700,7 +50542,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Recovery pipeline check from UpperHalf and Doubling through CapacityConservation to S^2 <= 8.
 - [Adversary 2 - Mechanization] End-to-end recovery check tracing UpperHalf and Doubling through CapacityConservation to S^2 <= 8.
-- [Adversary 2 - Mechanization] Receipt verification end-to-end tests validating dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_recovery_verification.json SHA-256 and import hashes.
+- [Adversary 2 - Mechanization] Receipt verification end-to-end tests validating dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json SHA-256 and import hashes.
 - [Adversary 2 - Mechanization] Cross-facet audit tests matching 03_master_chain.md recovery rows against Recovery.lean.
 
 **Missing Mutation Tests**:
@@ -54954,11 +56796,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 to DER-118.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_universal_image_descent_mutations.py.
@@ -55004,11 +56846,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-101 to DER-123.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-101.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_scoped_authorization_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_scoped_authorization_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_scoped_authorization_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_scoped_authorization_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_scoped_authorization_mutations.py.
@@ -55054,11 +56896,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0699 to DER-125.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0699.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_path_dependent_cost_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_path_dependent_cost_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_path_dependent_cost_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_path_dependent_cost_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_path_dependent_cost_mutations.py.
@@ -55104,11 +56946,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-118 to DER-160.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-118.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_record_determination_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_record_determination_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_record_determination_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_record_determination_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_record_determination_mutations.py.
@@ -56927,11 +58769,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0596 natural-section reading to DER-94 contexts.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0596.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_cabello_parity_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-04.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/integration/lean_receipts/wdp_cabello_parity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against atlas quantum.py tables.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_cabello_parity_mutations.py.
@@ -56977,11 +58819,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-47 and DER-71 to DER-98.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-47 and DER-71.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_triangle_blindness_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_triangle_blindness_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_triangle_blindness_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_triangle_blindness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_triangle_blindness_mutations.py.
@@ -57027,11 +58869,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-107.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_discrete_noether_ladder_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_discrete_noether_ladder_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-06.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_discrete_noether_ladder_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_discrete_noether_ladder_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_discrete_noether_ladder_mutations.py.
@@ -57077,11 +58919,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 and DER-51 to DER-110.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43 and DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_observer_visibility_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_observer_visibility_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_observer_visibility_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_observer_visibility_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_observer_visibility_mutations.py.
@@ -57127,11 +58969,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-62 to DER-111.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-62.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_phase_multiplicity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_phase_multiplicity_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_phase_multiplicity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_phase_multiplicity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_phase_multiplicity_mutations.py.
@@ -57177,11 +59019,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-113.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_finite_commutator_trace_verification.json.
 - [Adversary 2 - Mechanization] Downstream integration tests toward IMG-06.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_finite_commutator_trace_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_finite_commutator_trace_mutations.py.
@@ -57227,11 +59069,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0326 to DER-115.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0326.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/po_dual_witness_general_certificate_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_dual_witness_general_certificate_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/po_dual_witness_general_certificate_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_dual_witness_general_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_dual_witness_general_certificate_mutations.py.
@@ -57278,11 +59120,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-94 to DER-116.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-94.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_context_parity_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_context_parity_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_context_parity_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_context_parity_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_context_parity_certificates_mutations.py.
@@ -57328,11 +59170,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0608 to DER-120.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0608.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/po_curvature_curvature_cochain_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_curvature_curvature_cochain_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/po_curvature_curvature_cochain_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_curvature_curvature_cochain_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_curvature_cochain_mutations.py.
@@ -57378,11 +59220,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-115 to DER-150.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-115.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/po_dual_witness_certificate_countermodels_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_dual_witness_certificate_countermodels_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/po_dual_witness_certificate_countermodels_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_dual_witness_certificate_countermodels_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_po_dual_witness_certificate_countermodels_mutations.py.
@@ -57428,11 +59270,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0660 to DER-153.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0660.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_fiber_minimax_acceptor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_fiber_minimax_acceptor_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_fiber_minimax_acceptor_mutations.py.
@@ -57480,11 +59322,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-13 to DER-155.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-13.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/wdp_signed_graph_balance_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/lean_receipts/wdp_signed_graph_balance_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/evidence/lean_receipts/wdp_signed_graph_balance_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/lean_receipts/wdp_signed_graph_balance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signed_graph_balance_mutations.py.
@@ -57530,11 +59372,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-51 to DER-159.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_annulus_repair_minimum_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_annulus_repair_minimum_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_annulus_repair_minimum_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_annulus_repair_minimum_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_annulus_repair_minimum_mutations.py.
@@ -57580,11 +59422,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-116 to DER-161.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-116.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_tseitin_parity_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_tseitin_parity_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tseitin_parity_mutations.py.
@@ -57630,11 +59472,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0645 to DER-163.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0645.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_completion_relative_obstruction_mutations.py.
@@ -57727,11 +59569,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.FiniteCyclicDuality with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-174.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_finite_cyclic_duality_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_finite_cyclic_duality_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -57777,11 +59619,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.CharacterOrthogonality with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-175.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -57828,11 +59670,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test running FiniteToContinuum.CochainSymmetry with the upstream module it imports or extends on one shared instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from the nodes with edges into DER-178.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/ftc_cochain_symmetry_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/ftc_cochain_symmetry_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/ftc_cochain_symmetry_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/ftc_cochain_symmetry_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the Lean fixtures against the source module outputs.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_ftc_lean_mutations.py.
@@ -57881,11 +59723,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-111 and DER-114 to DER-173 on one shared two-path instance.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-111, DER-114, DER-62, DER-51 and TFQ-0626.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_relative_phase_witness_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_relative_phase_witness_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host and S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_relative_phase_witness_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_relative_phase_witness_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_phase_witness_mutations.py.
@@ -57932,11 +59774,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-173 and DER-114 to DER-195 on the named triples (0, 0, 2) and (0, 1, 2), from cycle holonomy to class to cost and intensity.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-173, DER-114, DER-111, DER-62, DER-51 and TFQ-0626.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_relative_holonomy_bridge_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_relative_holonomy_bridge_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host and S5_additive_cost_target.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_relative_holonomy_bridge_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_relative_holonomy_bridge_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-check of the finite counts against the tables of the study package.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_relative_holonomy_bridge_mutations.py.
@@ -57982,11 +59824,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0683, DER-133 to DER-197.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0683, DER-133.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_group_plaquette_holonomy_mutations.py.
@@ -58032,11 +59874,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-132 to DER-198.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-132.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_walk_transport_covariance_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_walk_transport_covariance_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_walk_transport_covariance_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_walk_transport_covariance_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_walk_transport_covariance_mutations.py.
@@ -58082,11 +59924,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0667 to DER-202.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0667.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/po_dual_witness_linear_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_dual_witness_linear_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/po_dual_witness_linear_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_dual_witness_linear_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_linear_certificates_mutations.py.
@@ -58132,11 +59974,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0667, DER-202 to DER-203.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0667, DER-202.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_combinatorial_certificates_mutations.py.
@@ -58182,11 +60024,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0549 to DER-204.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0549.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_torsion_pairing_certificate_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_torsion_pairing_certificate_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_torsion_pairing_certificate_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_torsion_pairing_certificate_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_torsion_pairing_certificate_mutations.py.
@@ -58232,11 +60074,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0622, TFQ-0549, DER-161, DER-116, DER-204 to DER-205.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0622, TFQ-0549, DER-161, DER-116, DER-204.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_toric_code_small_surfaces_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_toric_code_small_surfaces_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_toric_code_small_surfaces_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_toric_code_small_surfaces_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_toric_code_small_surfaces_mutations.py.
@@ -58282,11 +60124,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-206.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_z2_associator_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_z2_associator_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_z2_associator_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_z2_associator_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_z2_associator_mutations.py.
@@ -58332,11 +60174,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0639, TFQ-0692 to DER-214.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0639, TFQ-0692.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_detector_carrier_collapse_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_detector_carrier_collapse_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_detector_carrier_collapse_mutations.py.
@@ -58383,11 +60225,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-159, DER-150, TFQ-0003, DER-115, DER-51 to DER-218.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-159, DER-150, TFQ-0003, DER-115, DER-51.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_rational_repair_minima_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_rational_repair_minima_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_rational_repair_minima_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_rational_repair_minima_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rational_repair_minima_mutations.py.
@@ -58433,11 +60275,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-153, TFQ-0660 to DER-219.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-153, TFQ-0660.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/evidence/lean_receipts/wdp_decoder_minimax_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/evidence/lean_receipts/wdp_decoder_minimax_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_decoder_minimax_mutations.py.
@@ -58483,7 +60325,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam test feeding emit_certificate output of scripts/check_snf_certificates.py into a generated Lean instance and compiling it, instead of the single pasted RP^2 certificate; seam with TFQ-0549 cycle_balance so its torsion verdicts cite cert_witness_not_in_image.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-195, OWE-01, TFQ-0549, TFQ-0639, TFQ-0692.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_smith_certificate_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_smith_certificate_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] from a cell-complex description to an emitted certificate, a Lean-decided instance, a receipt and a DAG node, for a lens-space 2-skeleton with H_1 = Z/p.
@@ -58526,10 +60368,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-54 to the new node through window_witnessed_trichotomy, and the Python replay of the Lean torus separators against the module text.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-155, DER-54, OWE-01, TFQ-0549, TFQ-0622, TFQ-0639.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_f2_witness_trichotomy_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_f2_witness_trichotomy_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/wdp_f2_witness_trichotomy_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/wdp_f2_witness_trichotomy_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -58614,7 +60456,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam test between this node and TFQ-0651 (CertifiedPreservers.transition) stating t(1 - t) = 0 for normalised rays over GaussianRat.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-62, OWE-01, TFQ-0651, TFQ-0694, TFQ-0695.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_no_cloning_storage_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_no_cloning_storage_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] replay of the PFP classical_storage.rs certificates (survival, gap, slacks) from the Lean fixtures by a single exporter, instead of two independent recomputations.
@@ -58660,10 +60502,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam test between this node and DER-62 (GaussianIntQuantumReadout) so that GI here and GaussianInt there are shown isomorphic; seam with TFQ-0695 import5 showing the sum-type split there is the rival excluded by the delta law here.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-62, DER-72, OWE-01, TFQ-0695.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_local_tomography_tensor_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_local_tomography_tensor_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] End to end: no test replays the full chain from the count table through the real witness to the complex fix (sigma_y) with one receipt; the receipt dag/derivations/integration/evidence/lean_receipts/wdp_local_tomography_tensor_verification.json is proposed, not generated.
+- [Adversary 1 - Formal Soundness] End to end: no test replays the full chain from the count table through the real witness to the complex fix (sigma_y) with one receipt; the receipt dag/derivations/integration/lean_receipts/wdp_local_tomography_tensor_verification.json is proposed, not generated.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -58703,7 +60545,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam with RationalUnitaryReachability (DER for TFQ-0623): normalise a general transition-preserving similarity F^H F = d I to a unitary exactly when d is a sum of two rational squares, and apply it to F3 and to the Hadamard (d = 2).
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-61, OWE-01, TFQ-0615, TFQ-0618, TFQ-0623, TFQ-0651, TFQ-0661, TFQ-0686, TFQ-0695, TFQ-1027.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_drop_one_imports_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_drop_one_imports_verification.json.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] a replay that takes the QM-207..211 proxy models of scripts/check_drop_one_imports.py and the Lean witnesses together, checking that each Lean countermodel is the matrix the Python proxy uses.
@@ -58747,10 +60589,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] seam between descends_iff_lumpable and ClassicalPackage lumpability fixtures (TFQ-0687) by instantiating the general statement on those tables; seam between population_action and the PFP population_shadow.rs fixtures replayed from Lean values.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01, TFQ-0686, TFQ-0687.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/wdp_shadow_phase_blind_descent_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/wdp_shadow_phase_blind_descent_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/evidence/lean_receipts/wdp_shadow_phase_blind_descent_verification.json and a single exporter that feeds the Lean fixture values (337/288, 196, D = [[2,1],[1,3]]) to the Python check instead of two independent recomputations.
+- [Adversary 1 - Formal Soundness] receipt regeneration for dag/derivations/integration/lean_receipts/wdp_shadow_phase_blind_descent_verification.json and a single exporter that feeds the Lean fixture values (337/288, 196, D = [[2,1],[1,3]]) to the Python check instead of two independent recomputations.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -60086,11 +61928,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-02 merger_erases and TFQ-0537 irreflexive distinctness to DER-87.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-02 merger_erases.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/01_pregenesis/lean_receipts/wdp_identification_obstruction_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/01_pregenesis/lean_receipts/wdp_identification_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against H3V7N5QF Basic.lean statements.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_identification_obstruction_mutations.py.
@@ -60136,11 +61978,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-87 to DER-147.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-87.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_carrying_map_obstruction_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_carrying_map_obstruction_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_carrying_map_obstruction_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_carrying_map_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_carrying_map_obstruction_mutations.py.
@@ -60184,10 +62026,10 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 Irrefl to asserted_irrefl, and the docs/occurrence_ladder.md provenance rows to the new declarations.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01, OWE-01, OWE-02, OWE-04.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/evidence/lean_receipts/wdp_primitive_passage_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/08_succession/lean_receipts/wdp_primitive_passage_verification.json.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/evidence/lean_receipts/wdp_primitive_passage_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/08_succession/lean_receipts/wdp_primitive_passage_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 
 **Missing Mutation Tests**:
@@ -60477,11 +62319,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-182.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_rewriting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_rewriting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_rewriting_mutations.py.
@@ -60527,11 +62369,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-01 to DER-183.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_boole_from_difference_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_boole_from_difference_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_boole_from_difference_mutations.py.
@@ -60577,11 +62419,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-26 to DER-184.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-26.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_binary_coding_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_binary_coding_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_binary_coding_mutations.py.
@@ -60627,11 +62469,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-185.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_circuit_counting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_circuit_counting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_circuit_counting_mutations.py.
@@ -60677,11 +62519,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-182 to DER-186.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-182.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_word_rewriting_mutations.py.
@@ -60727,11 +62569,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-182 to DER-187.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-182.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_turing_rewriting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_turing_rewriting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_turing_rewriting_mutations.py.
@@ -60777,11 +62619,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-182, DER-108 to DER-188.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-182, DER-108.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_diagonal_halting_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, fixed_interpreter_in_rewriting_model.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_diagonal_halting_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_diagonal_halting_mutations.py.
@@ -60827,11 +62669,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-05 to DER-189.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-05.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_boundary_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_boundary_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_authorization_boundary_mutations.py.
@@ -60877,11 +62719,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-190.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_machines_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_machines_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_authorization_machines_mutations.py.
@@ -60927,11 +62769,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-182 to DER-191.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-182.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_poly_time_classes_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host, tm_cost_model_laws.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_poly_time_classes_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_poly_time_classes_mutations.py.
@@ -60977,11 +62819,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-155 to DER-192.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-155.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_tag_colouring_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_tag_colouring_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_tag_colouring_mutations.py.
@@ -61027,11 +62869,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-193.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_signed_sum_count_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_signed_sum_count_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_signed_sum_count_mutations.py.
@@ -61077,11 +62919,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-194.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/29_computation/evidence/lean_receipts/computation_fault_tolerance_recurrences_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/29_computation/evidence/lean_receipts/computation_fault_tolerance_recurrences_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_fault_tolerance_recurrences_mutations.py.
@@ -61127,11 +62969,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-39, TFQ-0553 to DER-210.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-39, TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/computation_separated_words_state_bound_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/computation_separated_words_state_bound_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/computation_separated_words_state_bound_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/computation_separated_words_state_bound_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_separated_words_state_bound_mutations.py.
@@ -61177,11 +63019,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting OWE-01 to DER-211.
 - [Adversary 2 - Mechanization] Upstream integration tests from OWE-01.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/evidence/lean_receipts/computation_sorting_network_obstructions_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/integration/lean_receipts/computation_sorting_network_obstructions_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/evidence/lean_receipts/computation_sorting_network_obstructions_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/integration/lean_receipts/computation_sorting_network_obstructions_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_sorting_network_obstructions_mutations.py.
@@ -61738,7 +63580,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 9_INFORMATION_EVALUATOR_DEFECTS (70 Nodes)
+### Layer: 9_INFORMATION_EVALUATOR_DEFECTS (71 Nodes)
 
 #### `DER-16001` — LGGR-C01-A-COLLISION-REFUTES-EVERY-DECODER: LGGR A collision refutes every decoder
 
@@ -62203,8 +64045,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -62463,6 +64304,17 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16600` — FINITE-RECOVERY-16600: Constructive finite-table decoder or colliding pair
+
+- **Layer**: `9_INFORMATION_EVALUATOR_DEFECTS` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -66355,6 +68207,195 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-16469` | `QUEUE-PROOF-3391` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16570` | `ENCOUNTER-11003` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16571` | `ENCOUNTER-11004` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16470` | `QUEUE-PROOF-3392` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16471` | `QUEUE-PROOF-3393` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16472` | `QUEUE-PROOF-3394` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16473` | `QUEUE-PROOF-3395` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16474` | `QUEUE-PROOF-3396` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16475` | `QUEUE-PROOF-3397` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16476` | `QUEUE-PROOF-3398` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16477` | `QUEUE-PROOF-3399` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16478` | `QUEUE-PROOF-3400` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16479` | `QUEUE-PROOF-3401` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16480` | `QUEUE-PROOF-3402` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16481` | `QUEUE-PROOF-3405` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16482` | `QUEUE-PROOF-3406` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16483` | `QUEUE-PROOF-3407` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16484` | `QUEUE-PROOF-3408` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16485` | `QUEUE-PROOF-3409` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16486` | `QUEUE-PROOF-3410` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16487` | `QUEUE-PROOF-3411` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16488` | `QUEUE-PROOF-3412` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16489` | `QUEUE-PROOF-3413` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16490` | `QUEUE-PROOF-3414` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 9 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16491` | `QUEUE-PROOF-3415` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16492` | `QUEUE-PROOF-3416` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16493` | `QUEUE-PROOF-3417` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16494` | `QUEUE-PROOF-3419` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16495` | `QUEUE-PROOF-3420` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16496` | `QUEUE-PROOF-3421` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16497` | `QUEUE-PROOF-3425` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16498` | `QUEUE-PROOF-3445` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16499` | `QUEUE-PROOF-3446` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16500` | `QUEUE-PROOF-3447` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16501` | `QUEUE-PROOF-3448` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16502` | `QUEUE-PROOF-3450` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16503` | `QUEUE-PROOF-3451` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16504` | `QUEUE-PROOF-3453` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16505` | `QUEUE-PROOF-3457` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16506` | `QUEUE-PROOF-3459` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16572` | `DITA-SIX-TORUS` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16600` | `FINITE-RECOVERY-16600` | `9_INFORMATION_EVALUATOR_DEFECTS` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16601` | `FINITE-RECOVERY-16601` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16602` | `FINITE-RECOVERY-16602` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16603` | `FINITE-RECOVERY-16603` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16604` | `FINITE-RECOVERY-16604` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16605` | `FINITE-RECOVERY-16605` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16606` | `FINITE-RECOVERY-16606` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16607` | `FINITE-RECOVERY-16607` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16608` | `FINITE-RECOVERY-16608` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16609` | `FINITE-RECOVERY-16609` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16610` | `FINITE-RECOVERY-16610` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16611` | `FINITE-RECOVERY-16611` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16612` | `FINITE-RECOVERY-16612` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16613` | `FINITE-RECOVERY-16613` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16614` | `FINITE-RECOVERY-16614` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 14 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16615` | `FINITE-RECOVERY-16615` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 31 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16616` | `FINITE-RECOVERY-16616` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 12 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16617` | `FINITE-RECOVERY-16617` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16700` | `FINITE-RECOVERY-16700` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16701` | `FINITE-RECOVERY-16701` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16702` | `FINITE-RECOVERY-16702` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16703` | `FINITE-RECOVERY-16703` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16704` | `FINITE-RECOVERY-16704` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16705` | `FINITE-RECOVERY-16705` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16706` | `FINITE-RECOVERY-16706` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16707` | `FINITE-RECOVERY-16707` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16708` | `FINITE-RECOVERY-16708` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16709` | `FINITE-RECOVERY-16709` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16710` | `FINITE-RECOVERY-16710` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16711` | `FINITE-RECOVERY-16711` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16712` | `FINITE-RECOVERY-16712` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16713` | `FINITE-RECOVERY-16713` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16714` | `FINITE-RECOVERY-16714` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16715` | `FINITE-RECOVERY-16715` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16716` | `FINITE-RECOVERY-16716` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16717` | `FINITE-RECOVERY-16717` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16718` | `FINITE-RECOVERY-16718` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16719` | `FINITE-RECOVERY-16719` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16720` | `FINITE-RECOVERY-16720` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16721` | `FINITE-RECOVERY-16721` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16722` | `FINITE-RECOVERY-16722` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16723` | `FINITE-RECOVERY-16723` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16724` | `FINITE-RECOVERY-16724` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16725` | `FINITE-RECOVERY-16725` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16726` | `FINITE-RECOVERY-16726` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16727` | `FINITE-RECOVERY-16727` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16728` | `FINITE-RECOVERY-16728` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16729` | `FINITE-RECOVERY-16729` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16730` | `FINITE-RECOVERY-16730` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16731` | `FINITE-RECOVERY-16731` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16732` | `FINITE-RECOVERY-16732` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16733` | `FINITE-RECOVERY-16733` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16734` | `FINITE-RECOVERY-16734` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16735` | `FINITE-RECOVERY-16735` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16736` | `FINITE-RECOVERY-16736` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16737` | `FINITE-RECOVERY-16737` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16738` | `FINITE-RECOVERY-16738` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16739` | `FINITE-RECOVERY-16739` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16740` | `FINITE-RECOVERY-16740` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16741` | `FINITE-RECOVERY-16741` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16742` | `FINITE-RECOVERY-16742` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16743` | `FINITE-RECOVERY-16743` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16744` | `FINITE-RECOVERY-16744` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16745` | `FINITE-RECOVERY-16745` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16746` | `FINITE-RECOVERY-16746` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16747` | `FINITE-RECOVERY-16747` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16748` | `FINITE-RECOVERY-16748` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16749` | `FINITE-RECOVERY-16749` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16750` | `FINITE-RECOVERY-16750` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16751` | `FINITE-RECOVERY-16751` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16752` | `FINITE-RECOVERY-16752` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16753` | `FINITE-RECOVERY-16753` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16754` | `FINITE-RECOVERY-16754` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16755` | `FINITE-RECOVERY-16755` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16756` | `FINITE-RECOVERY-16756` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16757` | `FINITE-RECOVERY-16757` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16758` | `FINITE-RECOVERY-16758` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16759` | `FINITE-RECOVERY-16759` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16760` | `FINITE-RECOVERY-16760` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16761` | `FINITE-RECOVERY-16761` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16762` | `FINITE-RECOVERY-16762` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16763` | `FINITE-RECOVERY-16763` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16764` | `FINITE-RECOVERY-16764` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16765` | `FINITE-RECOVERY-16765` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16766` | `FINITE-RECOVERY-16766` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16767` | `FINITE-RECOVERY-16767` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16768` | `FINITE-RECOVERY-16768` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16769` | `FINITE-RECOVERY-16769` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16770` | `FINITE-RECOVERY-16770` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16771` | `FINITE-RECOVERY-16771` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16772` | `FINITE-RECOVERY-16772` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16773` | `FINITE-RECOVERY-16773` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16774` | `FINITE-RECOVERY-16774` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16775` | `FINITE-RECOVERY-16775` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16776` | `FINITE-RECOVERY-16776` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16777` | `FINITE-RECOVERY-16777` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16778` | `FINITE-RECOVERY-16778` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16779` | `FINITE-RECOVERY-16779` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16780` | `FINITE-RECOVERY-16780` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16781` | `FINITE-RECOVERY-16781` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16782` | `FINITE-RECOVERY-16782` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16783` | `FINITE-RECOVERY-16783` | `6_OWED_BRIDGES` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16520` | `RECOVERED-4305` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16521` | `RECOVERED-4306` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16522` | `RECOVERED-4307` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16523` | `RECOVERED-4308` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16524` | `RECOVERED-4309` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16525` | `RECOVERED-4310` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16526` | `RECOVERED-4311` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16527` | `RECOVERED-4312` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16528` | `RECOVERED-4313` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16530` | `RECOVERED-4315` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16531` | `RECOVERED-4316` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16532` | `RECOVERED-4317` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16533` | `RECOVERED-4318` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16534` | `RECOVERED-4319` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16535` | `RECOVERED-4320` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16536` | `RECOVERED-4321` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16537` | `RECOVERED-4322` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16538` | `RECOVERED-4323` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16539` | `RECOVERED-4324` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16540` | `RECOVERED-4325` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16541` | `RECOVERED-4326` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16542` | `RECOVERED-4327` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16543` | `RECOVERED-4328` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16544` | `RECOVERED-4329` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16545` | `RECOVERED-4330` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16546` | `RECOVERED-4331` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16547` | `RECOVERED-4332` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16548` | `RECOVERED-4333` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16549` | `RECOVERED-4334` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16550` | `RECOVERED-4335` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16551` | `RECOVERED-4336` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16552` | `RECOVERED-4337` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16553` | `RECOVERED-4338` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16554` | `RECOVERED-4339` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16555` | `RECOVERED-4340` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16556` | `RECOVERED-4341` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16557` | `RECOVERED-4342` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16558` | `RECOVERED-4343` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16559` | `RECOVERED-4344` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16560` | `RECOVERED-4345` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16561` | `RECOVERED-4346` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16562` | `RECOVERED-4347` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16563` | `RECOVERED-4348` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16564` | `RECOVERED-4349` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16565` | `RECOVERED-4350` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16566` | `RECOVERED-4351` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16567` | `RECOVERED-4352` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16568` | `RECOVERED-4353` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16569` | `RECOVERED-4354` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

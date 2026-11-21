@@ -1,25 +1,30 @@
 """Check the landed TFQM source trees, source graph and four integrated Atlas texts."""
-import functools
 import hashlib
 import json
-import os
 from pathlib import Path
-import posixpath
 import re
 import subprocess
-from urllib.parse import quote, unquote, urlsplit
+from urllib.parse import unquote, urlsplit
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[4]
 ATLAS = ROOT / "atlas"
 DAG = ROOT / "dag/derivations/tfqm"
 PIN = "be848a5c3858ec1babe9201464bfc3cb66a2413a"
-# Git blob of atlas/tfqm/source_map.rust-workspace.json from the reviewed migration.
+# Git blob of the historical source map from the reviewed migration.
 REVIEWED_MAP_BLOB = "64a37a2f97c8045b04cb56b0f9517d4249482ca9"
 SOURCE = "dbccpage/theory_of_finite_quantum_mechanics"
 TREE_IDS = {"atlas": "b2202c5d16c48752ef61abed2a719f0251581c08",
             "dag": "ef0d1ebdc89e7e82b899b518edfa77a00e067cfe"}
 DOCS = ("README.md", "atlas.md", "atlas_claim_ledger.md", "atlas_change_log.md")
+# SHA-256 of each complete integrated section in UTF-8 with LF line endings.
+# Verified against both text editions before consolidating their relative links.
+INTEGRATED_SHA256 = {
+    "README.md": "42193b5ba2b1a2a28911974299037302025c5cd65bdac870bb7c6cd652f1094e",
+    "atlas.md": "b9d7f30276514fd0ca1d6411de5be5c303dd72de6a7859d74d6e5465655b17cd",
+    "atlas_claim_ledger.md": "ddef28a87d2cf7c9844d7d6a2f765bbe32ced871726f2e3dae92967f9cf93aed",
+    "atlas_change_log.md": "b8d2b4a9e5937a2cfb26c40f74a068fa6a699f63be8a42631fa5612490f326eb"
+}
 BORN_COMPANION = "archive/finite_carriers_to_born/references.md"
 EDITIONS = json.loads((HERE / "archive_editions.json").read_bytes())
 START = '<!-- TFQM integrated edition begins -->\n<a id="tfqm-edition"></a>\n'
@@ -66,6 +71,15 @@ def tree_id(entries):
     return digest(tree)
 
 
+def source_documents():
+    data = (ATLAS / "archive/tfqm/source_map.rust-workspace.json").read_bytes()
+    require(blob(data) == REVIEWED_MAP_BLOB, "reviewed Atlas source map differs from its pinned blob")
+    source_map = json.loads(data)
+    require(source_map["source_repository"] == SOURCE and source_map["source_revision"] == PIN,
+            "wrong source revision in reviewed Atlas map")
+    return {row["source"]: row["source_blob"] for row in source_map["documents"]}
+
+
 def verify_trees():
     tracked = {}
     for row in git("ls-files", "--stage", "-z", "--", "atlas", "dag/derivations/tfqm").split(b"\0"):
@@ -78,7 +92,6 @@ def verify_trees():
     archive = (HERE / "archive_paths.txt").read_text().splitlines()
     require(len(archive) == len(set(archive)), "duplicate archive path")
     atlas_paths = {"archive/" + p: EDITIONS.get("atlas/archive/" + p, "atlas/archive/" + p) for p in archive}
-    atlas_paths.update({name: "atlas/tfqm/original/" + name for name in DOCS})
     atlas_paths["PROVENANCE.json"] = "atlas/PROVENANCE.json"
     prefix = DAG.relative_to(ROOT).as_posix() + "/"
     dag_paths = {p[len(prefix):]: p for p in tracked if p.startswith(prefix)}
@@ -89,59 +102,20 @@ def verify_trees():
             mode, oid = tracked[dest]
             require(blob((ROOT / dest).read_bytes()) == oid, f"working bytes differ from index: {dest}")
             entries[source] = mode, oid
+        if domain == "atlas":
+            # The canonical books have adapted links. Use the source identities recorded
+            # before integration when reconstructing the original TFQM tree.
+            originals = source_documents()
+            require(set(originals) == {"atlas/" + name for name in DOCS}, "incomplete original Atlas inventory")
+            for name in DOCS:
+                archive = "atlas/archive/tfqm/original/" + name
+                mode, oid = tracked[archive]
+                require(oid == originals["atlas/" + name] and blob((ROOT / archive).read_bytes()) == oid,
+                        f"archived original Atlas document differs from the pinned source: {name}")
+                entries[name] = mode, oid
         require(tree_id(entries) == TREE_IDS[domain], f"{domain} differs from its pinned source tree")
         counts[domain] = len(entries)
     return counts
-
-
-@functools.lru_cache(maxsize=None)
-def destination(name, original, adapted):
-    if original in LITERALS:
-        require(original == adapted, f"changed literal: {original}")
-        return original
-    link = urlsplit(original)
-    if not link.scheme and not link.netloc:
-        path = posixpath.normpath(posixpath.join("atlas", unquote(link.path or name)))
-        fragment = link.fragment
-        if path in {"atlas/" + entry for entry in DOCS}:
-            dest = posixpath.basename(path)
-            anchor = "tfqm-" + fragment if fragment else "tfqm-edition"
-            return ("" if dest == name else dest) + "#" + anchor
-        if path.startswith("dag/"):
-            candidate = DAG / path[4:]
-        elif path == "atlas/" + BORN_COMPANION:
-            # The Omega companion links to local records. EDITIONS locates the original bytes.
-            candidate = ROOT / path
-            require(candidate.is_file(), f"missing Born-readout companion: {path}")
-        else:
-            candidate = ROOT / EDITIONS.get(path, path)
-        if (path.startswith(("atlas/archive/", "dag/")) or path in ("atlas/archive", "atlas/PROVENANCE.json")) and candidate.exists():
-            href = quote(os.path.relpath(candidate, ATLAS).replace(os.sep, "/"), safe="/-._~")
-            return href + ("#" + fragment if fragment else "")
-
-    # Keep the earlier migration's reviewed bindings to Rust, Lean and external editions.
-    fallback = urlsplit(adapted)
-    if fallback.scheme or fallback.netloc:
-        return adapted
-    dest = ATLAS / "tfqm" / unquote(fallback.path)
-    require(dest.exists(), f"missing reviewed target: {name} -> {adapted}")
-    return "tfqm/" + adapted
-
-
-def integrated_text(name, reviewed_sha256):
-    original = (ATLAS / "tfqm/original" / name).read_text(encoding="utf-8")
-    reviewed_bytes = (ATLAS / "tfqm" / name).read_bytes()
-    require(hashlib.sha256(reviewed_bytes).hexdigest() == reviewed_sha256,
-            f"reviewed Atlas digest differs: {name}")
-    reviewed = reviewed_bytes.decode("utf-8").replace("\r\n", "\n").replace("\r", "\n")
-    require(LINK.sub("", original) == LINK.sub("", reviewed), f"reviewed prose differs: {name}")
-    targets = iter(LINK.findall(reviewed))
-    rendered = LINK.sub(lambda m: destination(name, m[0], next(targets)), original)
-    rendered = ID.sub(lambda m: f'<a id="tfqm-{m[1]}">', rendered)
-    # Reserve Omega's existing generation markers for its native index.
-    rendered = rendered.replace("<!-- atlas index:", "<!-- tfqm atlas index:")
-    rendered = rendered.replace("<!-- end atlas index -->", "<!-- end tfqm atlas index -->")
-    return rendered
 
 
 def verify_graph():
@@ -189,15 +163,6 @@ def verify_born_claim_links(navigator):
 
 
 def verify_atlas():
-    map_bytes = (ATLAS / "tfqm/source_map.rust-workspace.json").read_bytes()
-    require(blob(map_bytes) == REVIEWED_MAP_BLOB, "reviewed Atlas source map differs from its pinned blob")
-    source_map = json.loads(map_bytes)
-    require(source_map["source_repository"] == SOURCE and source_map["source_revision"] == PIN,
-            "wrong source revision in reviewed Atlas map")
-    digests = {doc["destination"]: doc["destination_sha256"] for doc in source_map["documents"]}
-    require(len(source_map["documents"]) == len(DOCS)
-            and set(digests) == {"atlas/tfqm/" + name for name in DOCS},
-            "incomplete reviewed Atlas inventory")
     counts = {}
     anchors = {}
     links = {}
@@ -205,7 +170,8 @@ def verify_atlas():
         text = (ATLAS / name).read_text(encoding="utf-8")
         require(text.count(START) == text.count(END) == 1, f"missing or duplicate edition: {name}")
         actual = text.split(START, 1)[1].split(END, 1)[0]
-        require(actual == integrated_text(name, digests["atlas/tfqm/" + name]), f"line or link drift in {name}")
+        require(hashlib.sha256(actual.encode("utf-8")).hexdigest() == INTEGRATED_SHA256[name],
+                f"line or link drift in {name}")
         if name == "README.md":
             verify_born_claim_links(actual)
         ids = ID.findall(actual)
@@ -216,7 +182,10 @@ def verify_atlas():
     for name, hrefs in links.items():
         for href in set(hrefs):
             link = urlsplit(href)
-            dest = link.path or name
+            if href in LITERALS or link.scheme or link.netloc:
+                continue
+            dest = unquote(link.path) or name
+            require((ATLAS / dest).exists(), f"missing local target: {name} -> {href}")
             if dest in DOCS and link.fragment.startswith("tfqm-"):
                 require(link.fragment in anchors[dest], f"unresolved section: {name} -> {href}")
     return counts

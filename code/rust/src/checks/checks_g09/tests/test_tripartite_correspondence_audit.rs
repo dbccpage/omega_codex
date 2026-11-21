@@ -51,21 +51,21 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 3881);
-    assert_eq!(summary["perfected_count"], 776);
+    assert_eq!(summary["total_nodes"], 4070);
+    assert_eq!(summary["perfected_count"], 777);
     assert_eq!(summary["conditionally_perfected_count"], 19);
-    assert_eq!(summary["non_perfected_count"], 3086);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1180, "OWED": 2691, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 20449);
-    assert_eq!(summary["lean_formalized_total_modules"], 776);
-    assert_eq!(summary["unique_rust_checks"], 658);
+    assert_eq!(summary["non_perfected_count"], 3274);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1369, "OWED": 2691, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 20864);
+    assert_eq!(summary["lean_formalized_total_modules"], 796);
+    assert_eq!(summary["unique_rust_checks"], 659);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 192);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
     assert_eq!(summary["rust_verified"], true);
     // Source inventory at regeneration, including the imported Rust modules and standalone tests.
-    assert_eq!(summary["rust_files_present"], 4370);
-    assert_eq!(summary["rust_mechanized_nodes_count"], 459);
+    assert_eq!(summary["rust_files_present"], 4372);
+    assert_eq!(summary["rust_mechanized_nodes_count"], 460);
 }
 
 #[test]
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 776);
+    assert_eq!(perfected.len(), 777);
     assert_eq!(cond_perfected.len(), 19);
-    assert_eq!(non_perfected.len(), 3086);
+    assert_eq!(non_perfected.len(), 3274);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -533,6 +533,194 @@ fn non_perfected_derived_baseline() {
             "DER-16469",
             "DER-16570",
             "DER-16571",
+            "DER-16470",
+            "DER-16471",
+            "DER-16472",
+            "DER-16473",
+            "DER-16474",
+            "DER-16475",
+            "DER-16476",
+            "DER-16477",
+            "DER-16478",
+            "DER-16479",
+            "DER-16480",
+            "DER-16481",
+            "DER-16482",
+            "DER-16483",
+            "DER-16484",
+            "DER-16485",
+            "DER-16486",
+            "DER-16487",
+            "DER-16488",
+            "DER-16489",
+            "DER-16490",
+            "DER-16491",
+            "DER-16492",
+            "DER-16493",
+            "DER-16494",
+            "DER-16495",
+            "DER-16496",
+            "DER-16497",
+            "DER-16498",
+            "DER-16499",
+            "DER-16500",
+            "DER-16501",
+            "DER-16502",
+            "DER-16503",
+            "DER-16504",
+            "DER-16505",
+            "DER-16506",
+            "DER-16600",
+            "DER-16601",
+            "DER-16602",
+            "DER-16603",
+            "DER-16604",
+            "DER-16605",
+            "DER-16606",
+            "DER-16607",
+            "DER-16608",
+            "DER-16609",
+            "DER-16610",
+            "DER-16611",
+            "DER-16612",
+            "DER-16613",
+            "DER-16614",
+            "DER-16615",
+            "DER-16616",
+            "DER-16617",
+            "DER-16700",
+            "DER-16701",
+            "DER-16702",
+            "DER-16703",
+            "DER-16704",
+            "DER-16705",
+            "DER-16706",
+            "DER-16707",
+            "DER-16708",
+            "DER-16709",
+            "DER-16710",
+            "DER-16711",
+            "DER-16712",
+            "DER-16713",
+            "DER-16714",
+            "DER-16715",
+            "DER-16716",
+            "DER-16717",
+            "DER-16718",
+            "DER-16719",
+            "DER-16720",
+            "DER-16721",
+            "DER-16722",
+            "DER-16723",
+            "DER-16724",
+            "DER-16725",
+            "DER-16726",
+            "DER-16727",
+            "DER-16728",
+            "DER-16729",
+            "DER-16730",
+            "DER-16731",
+            "DER-16732",
+            "DER-16733",
+            "DER-16734",
+            "DER-16735",
+            "DER-16736",
+            "DER-16737",
+            "DER-16738",
+            "DER-16739",
+            "DER-16740",
+            "DER-16741",
+            "DER-16742",
+            "DER-16743",
+            "DER-16744",
+            "DER-16745",
+            "DER-16746",
+            "DER-16747",
+            "DER-16748",
+            "DER-16749",
+            "DER-16750",
+            "DER-16751",
+            "DER-16752",
+            "DER-16753",
+            "DER-16754",
+            "DER-16755",
+            "DER-16756",
+            "DER-16757",
+            "DER-16758",
+            "DER-16759",
+            "DER-16760",
+            "DER-16761",
+            "DER-16762",
+            "DER-16763",
+            "DER-16764",
+            "DER-16765",
+            "DER-16766",
+            "DER-16767",
+            "DER-16768",
+            "DER-16769",
+            "DER-16770",
+            "DER-16771",
+            "DER-16772",
+            "DER-16773",
+            "DER-16774",
+            "DER-16775",
+            "DER-16776",
+            "DER-16777",
+            "DER-16778",
+            "DER-16779",
+            "DER-16780",
+            "DER-16781",
+            "DER-16782",
+            "DER-16783",
+            "DER-16520",
+            "DER-16521",
+            "DER-16522",
+            "DER-16523",
+            "DER-16524",
+            "DER-16525",
+            "DER-16526",
+            "DER-16527",
+            "DER-16528",
+            "DER-16530",
+            "DER-16531",
+            "DER-16532",
+            "DER-16533",
+            "DER-16534",
+            "DER-16535",
+            "DER-16536",
+            "DER-16537",
+            "DER-16538",
+            "DER-16539",
+            "DER-16540",
+            "DER-16541",
+            "DER-16542",
+            "DER-16543",
+            "DER-16544",
+            "DER-16545",
+            "DER-16546",
+            "DER-16547",
+            "DER-16548",
+            "DER-16549",
+            "DER-16550",
+            "DER-16551",
+            "DER-16552",
+            "DER-16553",
+            "DER-16554",
+            "DER-16555",
+            "DER-16556",
+            "DER-16557",
+            "DER-16558",
+            "DER-16559",
+            "DER-16560",
+            "DER-16561",
+            "DER-16562",
+            "DER-16563",
+            "DER-16564",
+            "DER-16565",
+            "DER-16566",
+            "DER-16567",
+            "DER-16568",
+            "DER-16569",
         ]
     );
 }

@@ -8665,6 +8665,252 @@
         "WitnessedDifference.ResidueRefinement"
       ],
       "receipt": "dag/derivations/integration/encounter_and_replay/evidence/EncounterTestimony.json"
+    },
+    {
+      "module": "Reasoning.TreeSubstitutionLaws",
+      "namespace": "Reasoning.TreeSubstitutionLaws.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "ConcretePromptRewrite",
+        "ExplicitGraftLaws",
+        "ExplicitInputAction",
+        "GateIdeal",
+        "PlanarTree",
+        "ProtectedRewrite",
+        "SlotSelection",
+        "SymmetricGateQuotient"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/TreeSubstitutionLaws.json"
+    },
+    {
+      "module": "Reasoning.CycleGaugeBounds",
+      "namespace": "Reasoning.CycleGaugeBounds.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "l1c_lp_strict_uniqueness",
+        "l1c_t02_quotient_norm"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/CycleGaugeBounds.json"
+    },
+    {
+      "module": "Reasoning.FiniteReadoutLaws",
+      "namespace": "Reasoning.FiniteReadoutLaws.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "FiniteAuthority",
+        "DegreeSeparation",
+        "Proposal",
+        "ResidualNonCreation"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/FiniteReadoutLaws.json"
+    },
+    {
+      "module": "Reasoning.SetoidTransfers",
+      "namespace": "Reasoning.SetoidTransfers.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "LGGR.PrimitiveDifference"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/SetoidTransfers.json"
+    },
+    {
+      "module": "Reasoning.FlatProjection",
+      "namespace": "Reasoning.FlatProjection.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "ExactRat.Basic"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/FlatProjection.json"
+    },
+    {
+      "module": "Reasoning.BooleanDiagonal",
+      "namespace": "Reasoning.BooleanDiagonal.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/parallel_50_after_3391/BooleanDiagonal.json"
+    },
+    {
+      "module": "DitaTorus",
+      "namespace": "DitaTorus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DitaTorus.Cover",
+        "DitaTorus.Seeds"
+      ],
+      "receipt": "dag/derivations/integration/dita_torus_replay/DitaTorus.json"
+    },
+    {
+      "module": "Reasoning.DirectedStability",
+      "namespace": "Reasoning.DirectedStability.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Derivation.StableContent"
+      ],
+      "receipt": "dag/derivations/integration/next_thousand/DirectedStability.json"
+    },
+    {
+      "module": "Reasoning.FiniteMachineCapacity",
+      "namespace": "Reasoning.FiniteMachineCapacity.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/FiniteMachineCapacity.json"
+    },
+    {
+      "module": "Reasoning.FiniteTable",
+      "namespace": "Reasoning.FiniteTable.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/FiniteTable.json"
+    },
+    {
+      "module": "Reasoning.ObservableCarrier",
+      "namespace": "Reasoning.ObservableCarrier.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/ObservableCarrier.json"
+    },
+    {
+      "module": "Reasoning.QuotientCensus",
+      "namespace": "Reasoning.QuotientCensus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/QuotientCensus.json"
+    },
+    {
+      "module": "Reasoning.RegisterCorollaries",
+      "namespace": "Reasoning.RegisterCorollaries.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Computation.SourceCoding",
+        "WitnessedDifference.RelabelNoether"
+      ],
+      "receipt": "dag/derivations/integration/next_thousand/RegisterCorollaries.json"
+    },
+    {
+      "module": "Reasoning.RelationCensus",
+      "namespace": "Reasoning.RelationCensus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/RelationCensus.json"
+    },
+    {
+      "module": "Reasoning.SmallObstructions",
+      "namespace": "Reasoning.SmallObstructions.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/SmallObstructions.json"
+    },
+    {
+      "module": "Reasoning.StandingDemands",
+      "namespace": "Reasoning.StandingDemands.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/StandingDemands.json"
+    },
+    {
+      "module": "Reasoning.StreamingRecovery",
+      "namespace": "Reasoning.StreamingRecovery.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "LGGR.LggrVIII"
+      ],
+      "receipt": "dag/derivations/integration/next_thousand/StreamingRecovery.json"
+    },
+    {
+      "module": "Reasoning.SupportedDerivations",
+      "namespace": "Reasoning.SupportedDerivations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/SupportedDerivations.json"
+    },
+    {
+      "module": "Reasoning.ThreeValuedSemantics",
+      "namespace": "Reasoning.ThreeValuedSemantics.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/next_thousand/ThreeValuedSemantics.json"
+    },
+    {
+      "module": "Reasoning.RecoveredStructures",
+      "namespace": "Reasoning.RecoveredStructures.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.QuotientFactors",
+        "Derivation.Counting",
+        "Derivation.Ext",
+        "Derivation.FormTransport",
+        "Derivation.Initiality",
+        "Derivation.IsoBridge",
+        "Derivation.ResidualClosure",
+        "Derivation.RuleBridge",
+        "AntimorphicInvolution",
+        "ConfluenceFlip",
+        "Demo3ProtocolInvariants",
+        "ExactRat.Linear",
+        "Expressivity"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+      "scoped_project": true
     }
   ]
 }

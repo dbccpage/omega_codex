@@ -6,6 +6,7 @@ To rebuild this edition and its offline ZIP from the repository root, run
 `python3 -B ops/atlas/refresh_wall_atlas.py --zip omega-codex-wall-atlas.zip`.
 Use `--revision COMMIT` to select another committed DAG edition. The build uses Python, Git, Playwright with Chromium, and Inkscape.
 
+The [cognitive-warfare archive](archive/100_cognitive_warfare/README.md) holds the paper library and its source editions. The [TFQM source guide](archive/tfqm/source_guide.md) links the integrated books to their provenance.
 
 Run the transfer verifier from the Omega Codex root to check the landing and all 105 Born-readout claim links.
 

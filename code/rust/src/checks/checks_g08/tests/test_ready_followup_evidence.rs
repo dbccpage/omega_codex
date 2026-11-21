@@ -10,7 +10,11 @@ use std::fs;
 const LEDGER: &str = "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json";
 
 fn read(path: &str) -> Vec<u8> {
-    fs::read(repo_root().join(path)).unwrap_or_else(|e| panic!("{path}: {e}"))
+    let source = match path.strip_prefix("atlas/sources/cognitive_warfare/") {
+        Some(relative) => repo_root().join("atlas/archive/100_cognitive_warfare").join(relative),
+        None => repo_root().join(path),
+    };
+    fs::read(source).unwrap_or_else(|e| panic!("{path}: {e}"))
 }
 fn json(path: &str) -> Value {
     serde_json::from_slice(&read(path)).unwrap()

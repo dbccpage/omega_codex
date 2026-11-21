@@ -75,6 +75,10 @@ name = "mub_normalized_triples"
 path = "../../tests/mub/test_target_3_normalized_triples.rs"
 
 [[test]]
+name = "dita_torus_replay"
+path = "../../tests/mub/test_dita_torus_replay.rs"
+
+[[test]]
 name = "c500_archive"
 path = "../../tests/tfqm_fqm_archive/c500.rs"
 

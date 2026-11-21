@@ -1,0 +1,36 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/ObservableCarrier.lean",
+  "source_sha256": "431af98a80e0d64c8d245f9139155b9046bcace07ffb0c401381cd0038fdf2ba",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 8,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "canonical_orbit_invariance": [],
+    "observable_orbit_invariance": [],
+    "carrier_parity_blind": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witness_projected_out": [],
+    "rigid_witness_inverts": [
+      "propext"
+    ],
+    "rigid_witness_sign_inverts": [
+      "propext"
+    ],
+    "symm_witness_preserved": [
+      "propext"
+    ],
+    "symm_witness_sign_product": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

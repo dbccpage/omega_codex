@@ -7,8 +7,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-EDITIONS = ROOT / "atlas/sources/cognitive_warfare"
-ORIGINAL = Path("atlas/archive/100_cognitive_warfare")
+EDITIONS = ROOT / "atlas/archive/100_cognitive_warfare"
 
 
 def main():
@@ -25,15 +24,6 @@ def main():
     actual = archive.verification(args.paper, parent)
     receipt = EDITIONS / archive.PAPERS[args.paper] / "receipts/reading_edition.json"
     expected = json.loads(receipt.read_bytes())
-    hashes = {}
-    for name, digest in expected["input_sha256"].items():
-        path = Path(name)
-        if path.is_relative_to(ORIGINAL):
-            path = EDITIONS.relative_to(ROOT) / path.relative_to(ORIGINAL)
-        if path.as_posix() in hashes:
-            raise ValueError(f"duplicate relocated input {path}")
-        hashes[path.as_posix()] = digest
-    expected["input_sha256"] = hashes
     if actual != expected:
         raise SystemExit(f"Replay differs from {receipt}")
     print(f"PASS Paper {args.paper}: all receipt fields and input hashes agree")
