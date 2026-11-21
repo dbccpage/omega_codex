@@ -1,0 +1,186 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/ObserverResolution.lean",
+  "source_sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 55,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "bool_eq_of_iff": [
+      "propext"
+    ],
+    "sigEq_iff_sigList": [],
+    "pick_cons": [],
+    "pick_mem": [],
+    "pick_holds": [],
+    "pick_some_of_mem": [
+      "Quot.sound"
+    ],
+    "pQ_spec": [
+      "Quot.sound"
+    ],
+    "pQ_exact": [
+      "Quot.sound"
+    ],
+    "memB_cons": [],
+    "memB_iff": [],
+    "dedupL_cons": [],
+    "encode_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "encode_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "viewQ_eq_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepB_eq_false_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdictB_eq_false_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdictB_false_iff_sigEq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sigList_questions_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sigList_questions_bounded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sigCode_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "verdict_false_of_sigCode_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_head": [],
+    "nodup_tail": [],
+    "length_filter_split": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_eq_nil_of_none": [
+      "propext"
+    ],
+    "filter_nodup": [
+      "propext"
+    ],
+    "nodup_filter_eq_le_one": [
+      "propext"
+    ],
+    "nodup_length_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "upto_length": [],
+    "upto_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "map_nodup_of_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pigeonhole": [
+      "propext",
+      "Quot.sound"
+    ],
+    "resolution_ceiling": [
+      "propext",
+      "Quot.sound"
+    ],
+    "not_sharp_of_many_fibers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_bitView": [
+      "propext"
+    ],
+    "bitObserver_kernel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bitObserver_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "posOf_cons": [],
+    "posOf_lt": [],
+    "posOf_inj": [],
+    "mem_dedupL": [
+      "propext"
+    ],
+    "sigList_single": [],
+    "mem_classList_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fiberIdx_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fiberIdx_eq_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "actor_consistent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "markOne_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "markOne_separates": [
+      "propext",
+      "Quot.sound"
+    ],
+    "markOne_consistent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "observer_cannot_read_resolution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sharp_fixes_partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sharpObserver_sharp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "posOf_dedupL_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fiberIdx_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sharpObserver_congr": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

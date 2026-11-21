@@ -1,0 +1,32 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/BudgetAndCountEvidence.lean",
+  "source_sha256": "173df17f71fef93992cf5f6eea4efc7e29e2d03718ac8e230cbc32fdcba4c4ca",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "total_budget": [],
+    "bounded_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "indexed_steps": [],
+    "half_turn": [],
+    "sign_tails": [],
+    "small_rounds": [],
+    "bernoulli_cutoff": [],
+    "alternation_changes_value": [],
+    "fin11_square": [
+      "propext"
+    ],
+    "uart_time": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
