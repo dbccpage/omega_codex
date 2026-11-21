@@ -9619,6 +9619,28 @@
         "propext"
       ],
       "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "source": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+      "receipt": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+      "theorems_checked": 28,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.SourceChecks",
+      "source": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+      "receipt": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+      "theorems_checked": 11,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
     }
   ],
   "nodes": [
@@ -88417,10 +88439,10 @@
       "id": "OWE-4406",
       "code": "INTAKE-4406",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stage 1: Genesis S(0..6) survivor vector (0,1,1,1,0,1,1), D2 support floor 2, retraction left-inverse …",
-      "statement": "Recovered claim (low value): Stage 1: Genesis S(0..6) survivor vector (0,1,1,1,0,1,1), D2 support floor 2, retraction left-inverse defect 0, cumulative ledger (0,1,2,3,3,4,5) (stage1_survivor_tower_and_retraction_eq, rfl) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 149-184. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33000. Historical intake. Recovered claim (low value): Stage 1: Genesis S(0..6) survivor vector (0,1,1,1,0,1,1), D2 support floor 2, retraction left-inverse defect 0, cumulative ledger (0,1,2,3,3,4,5) (stage1_survivor_tower_and_retraction_eq, rfl) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 149-184. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88434,7 +88456,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88442,10 +88465,10 @@
       "id": "OWE-4407",
       "code": "INTAKE-4407",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Stage 3: diamond graph (V,E,b1)=(4,5,2), 8 spanning trees, vertex-potential cochains have zero cycle sums, …",
-      "statement": "Recovered claim (low value): Stage 3: diamond graph (V,E,b1)=(4,5,2), 8 spanning trees, vertex-potential cochains have zero cycle sums, the non-exact cochain has fundamental cycle holonomies (1,-1) (stage3_..., decide) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 208-232. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33001. Historical intake. Recovered claim (low value): Stage 3: diamond graph (V,E,b1)=(4,5,2), 8 spanning trees, vertex-potential cochains have zero cycle sums, the non-exact cochain has fundamental cycle holonomies (1,-1) (stage3_..., decide) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 208-232. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88459,7 +88482,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88467,10 +88491,10 @@
       "id": "OWE-4408",
       "code": "INTAKE-4408",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Real_0 coproduct channel orthogonality; MSS-0 admits only stage 0 …",
-      "statement": "Recovered claim (low value): Real_0 coproduct channel orthogonality; MSS-0 admits only stage 0 (pg_root_coproduct_inert_diamond_and_six_operation_separation) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 15. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33002. Historical intake. Recovered claim (low value): Real_0 coproduct channel orthogonality; MSS-0 admits only stage 0 (pg_root_coproduct_inert_diamond_and_six_operation_separation) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 15. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88484,7 +88508,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88492,10 +88517,10 @@
       "id": "OWE-4409",
       "code": "INTAKE-4409",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "H1-H5 drop-one countermodels (max, quadratic, anisotropic); non-flat d1d0=1 breaks quotient; witness mass …",
-      "statement": "Recovered claim (low value): H1-H5 drop-one countermodels (max, quadratic, anisotropic); non-flat d1d0=1 breaks quotient; witness mass inclusion-exclusion; real 2x2 commutes with J iff a=d and b=-c (l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 15. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33003. Historical intake. Recovered claim (low value): H1-H5 drop-one countermodels (max, quadratic, anisotropic); non-flat d1d0=1 breaks quotient; witness mass inclusion-exclusion; real 2x2 commutes with J iff a=d and b=-c (l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 15. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88509,7 +88534,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88517,10 +88543,10 @@
       "id": "OWE-4410",
       "code": "INTAKE-4410",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Field/circle/CPTP/time import boundaries: 1+i not invertible in Z[i]; sign group exponent 2 vs Z4, Z3; …",
-      "statement": "Recovered claim (low value): Field/circle/CPTP/time import boundaries: 1+i not invertible in Z[i]; sign group exponent 2 vs Z4, Z3; 2!*2!=4 reversible dilations of reset; det X = -1 so no real square root, Gaussian V^2 = 4X (gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 15. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33004. Historical intake. Recovered claim (low value): Field/circle/CPTP/time import boundaries: 1+i not invertible in Z[i]; sign group exponent 2 vs Z4, Z3; 2!*2!=4 reversible dilations of reset; det X = -1 so no real square root, Gaussian V^2 = 4X (gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 15. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88534,7 +88560,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88567,10 +88594,10 @@
       "id": "OWE-4412",
       "code": "INTAKE-4412",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Collapse barrier: constant projection makes true/false indistinguishable to any downstream g; swap on Fin …",
-      "statement": "Recovered claim (low value): Collapse barrier: constant projection makes true/false indistinguishable to any downstream g; swap on Fin 2 has no fixed point; C3 dual pairing = 3 invariant under gauge (pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 16. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33005. Historical intake. Recovered claim (low value): Collapse barrier: constant projection makes true/false indistinguishable to any downstream g; swap on Fin 2 has no fixed point; C3 dual pairing = 3 invariant under gauge (pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 16. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88584,7 +88611,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88592,10 +88620,10 @@
       "id": "OWE-4413",
       "code": "INTAKE-4413",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Phase-averaged shadow over 4 Gaussian phases; |+>,|-> same input diagonal but Hadamard outputs (4,0) vs …",
-      "statement": "Recovered claim (low value): Phase-averaged shadow over 4 Gaussian phases; |+>,|-> same input diagonal but Hadamard outputs (4,0) vs (0,4); ladder rungs 2-6 (l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 16. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33006. Historical intake. Recovered claim (low value): Phase-averaged shadow over 4 Gaussian phases; |+>,|-> same input diagonal but Hadamard outputs (4,0) vs (0,4); ladder rungs 2-6 (l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 16. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88609,7 +88637,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88617,10 +88646,10 @@
       "id": "OWE-4414",
       "code": "INTAKE-4414",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "(3+4i)/5 and its square have unit norm; realification det = p^2+q^2, trace 2p; full matrix algebra over …",
-      "statement": "Recovered claim (low value): (3+4i)/5 and its square have unit norm; realification det = p^2+q^2, trace 2p; full matrix algebra over Z[i] of size n has rank n^2 / real rank 2n^2 (fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 16. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33007. Historical intake. Recovered claim (low value): (3+4i)/5 and its square have unit norm; realification det = p^2+q^2, trace 2p; full matrix algebra over Z[i] of size n has rank n^2 / real rank 2n^2 (fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 16. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88634,7 +88663,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88642,10 +88672,10 @@
       "id": "OWE-4415",
       "code": "INTAKE-4415",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "2-step graded path sum equals matrix product entry; ungraded overcount 3 != 1; Feynman coherent 0 vs …",
-      "statement": "Recovered claim (low value): 2-step graded path sum equals matrix product entry; ungraded overcount 3 != 1; Feynman coherent 0 vs stochastic 2 (ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 17. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33008. Historical intake. Recovered claim (low value): 2-step graded path sum equals matrix product entry; ungraded overcount 3 != 1; Feynman coherent 0 vs stochastic 2 (ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 17. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88659,7 +88689,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88667,10 +88698,10 @@
       "id": "OWE-4416",
       "code": "INTAKE-4416",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Heisenberg picture: Schrodinger and Heisenberg traces agree under swap unitary for every 2x2 A, rho; …",
-      "statement": "Recovered claim (low value): Heisenberg picture: Schrodinger and Heisenberg traces agree under swap unitary for every 2x2 A, rho; off-diagonal global weight 2*d12; conditioning idempotent (ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 17. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33009. Historical intake. Recovered claim (low value): Heisenberg picture: Schrodinger and Heisenberg traces agree under swap unitary for every 2x2 A, rho; off-diagonal global weight 2*d12; conditioning idempotent (ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 17. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88684,7 +88715,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88692,10 +88724,10 @@
       "id": "OWE-4417",
       "code": "INTAKE-4417",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Averaging kernel maps (1,-1) to 0; identity vs phase-flip channels share diagonal action but differ on …",
-      "statement": "Recovered claim (low value): Averaging kernel maps (1,-1) to 0; identity vs phase-flip channels share diagonal action but differ on coherence; authority firewall; diagonal of [Z,A] is 0 (ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 17. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33010. Historical intake. Recovered claim (low value): Averaging kernel maps (1,-1) to 0; identity vs phase-flip channels share diagonal action but differ on coherence; authority firewall; diagonal of [Z,A] is 0 (ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 17. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88709,7 +88741,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88717,10 +88750,10 @@
       "id": "OWE-4418",
       "code": "INTAKE-4418",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "PG to S(n) to WDP route chain: two admissions to separate, monotone counts prevent return, free trace …",
-      "statement": "Recovered claim (low value): PG to S(n) to WDP route chain: two admissions to separate, monotone counts prevent return, free trace non-commutative vs abelian Parikh counts (pg_to_sn_and_wdp_route_chain_composition) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 18. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33011. Historical intake. Recovered claim (low value): PG to S(n) to WDP route chain: two admissions to separate, monotone counts prevent return, free trace non-commutative vs abelian Parikh counts (pg_to_sn_and_wdp_route_chain_composition) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 18. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88734,7 +88767,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88742,10 +88776,10 @@
       "id": "OWE-4419",
       "code": "INTAKE-4419",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "L1 to L2 route: L1 additivity defect vanishes iff cross term vanishes; Gram forms diag(1,1) vs diag(1,2) …",
-      "statement": "Recovered claim (low value): L1 to L2 route: L1 additivity defect vanishes iff cross term vanishes; Gram forms diag(1,1) vs diag(1,2) differ; 7-import drop-one table (l1_to_l2_and_cross_fragment_route_composition) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 18. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33012. Historical intake. Recovered claim (low value): L1 to L2 route: L1 additivity defect vanishes iff cross term vanishes; Gram forms diag(1,1) vs diag(1,2) differ; 7-import drop-one table (l1_to_l2_and_cross_fragment_route_composition) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 18. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88759,7 +88793,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88792,10 +88827,10 @@
       "id": "OWE-4421",
       "code": "INTAKE-4421",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Conditional route bridge discharges iff shadow verified and import supplied; 16-bridge drop-one table …",
-      "statement": "Recovered claim (low value): Conditional route bridge discharges iff shadow verified and import supplied; 16-bridge drop-one table (conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 19. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33013. Historical intake. Recovered claim (low value): Conditional route bridge discharges iff shadow verified and import supplied; 16-bridge drop-one table (conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 19. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88809,7 +88844,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -88842,10 +88878,10 @@
       "id": "OWE-4423",
       "code": "INTAKE-4423",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Z pinching annihilates off-diagonals for all b,c; Hadamard branches share pinched shadow but X traces 2 vs …",
-      "statement": "Recovered claim (low value): Z pinching annihilates off-diagonals for all b,c; Hadamard branches share pinched shadow but X traces 2 vs -2; dihedral symmetry selects w0=m on C4 (l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 21. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33014. Historical intake. Recovered claim (low value): Z pinching annihilates off-diagonals for all b,c; Hadamard branches share pinched shadow but X traces 2 vs -2; dihedral symmetry selects w0=m on C4 (l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 21. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88859,7 +88895,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -99186,10 +99223,10 @@
       "id": "OWE-4825",
       "code": "INTAKE-4825",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Cross-ratio exponent spectra of Tao (45/93/87) and the 2-circulant {1,i,-1} 'Haagerup' matrix …",
-      "statement": "Recovered claim (low value): Cross-ratio exponent spectra of Tao (45/93/87) and the 2-circulant {1,i,-1} 'Haagerup' matrix (30/75/60/60) computed exactly Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md (sha256 7943d902007a), rows mub6_orbit_exhaustiveness.rs, mub6_haagerup.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33015. Historical intake. Recovered claim (low value): Cross-ratio exponent spectra of Tao (45/93/87) and the 2-circulant {1,i,-1} 'Haagerup' matrix (30/75/60/60) computed exactly Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md (sha256 7943d902007a), rows mub6_orbit_exhaustiveness.rs, mub6_haagerup.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -99203,7 +99240,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -99211,10 +99249,10 @@
       "id": "OWE-4826",
       "code": "INTAKE-4826",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "S3 sector split of the difference sector; commutator K = R - R^-1 of the 3-cycle with K^3 + 3K computed; …",
-      "statement": "Recovered claim (low value): S3 sector split of the difference sector; commutator K = R - R^-1 of the 3-cycle with K^3 + 3K computed; projector Kronecker sector ranks by trace Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md (sha256 461b745a90d7), row coupled_relational_operad.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16438 together with DER-16435, DER-16436 and DER-16437. Historical intake. Recovered claim (low value): S3 sector split of the difference sector; commutator K = R - R^-1 of the 3-cycle with K^3 + 3K computed; projector Kronecker sector ranks by trace Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md (sha256 461b745a90d7), row coupled_relational_operad.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -99228,7 +99266,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -100312,7 +100351,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: C4 minima.",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: C4 minima. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Open. OWE-07 is a priced proof obligation. The OWE-07 link supplies motivation. The finite replay still requires a selection rule. For internal separation of the two retained wholes, the seven-coordinate search has 192 points per reading. Among satisfying one-step points, cost 1 under U selects withdrawing mark permutations alone. Under O the same cost ties withdrawing permutations and keeping labels, two classes. The grouping-and-whole-naming bundle costs 2 and neither coordinate suffices alone. The replay reconstructs both readings. An endogenous rule supplying or choosing such a declaration change remains missing. Historical intake. Recovered claim (low value): 19L57G1 legacy result not carried: C4 minima. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100320,13 +100359,16 @@
         "recovered_claim_intake_2026_11_16"
       ],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
+        "lean_file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+        "lean_module": "Reasoning.GradeTwo.SourceChecks",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+        "lean_theorems": [
+          "exchanged_wholes"
+        ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -100337,7 +100379,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: C5 policy tie.",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: C5 policy tie. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Open. OWE-07 is a priced proof obligation. The OWE-07 link supplies motivation. The finite replay still requires a selection rule. With the inward naming coordinate off, refuse/opaque/discard/record cost 0/1/1/2 capabilities. Among one-step policies accepting the caller’s inscription, opaque and discard tie at 1. They agree there and differ on 95 of 144 inscriptions in both readings. Collateral cost selects discard (0 under U, 1 under O). These are choices in a declared policy space. An endogenous source for the policy and the cost ordering remains missing. Historical intake. Recovered claim (low value): 19L57G1 legacy result not carried: C5 policy tie. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100345,13 +100387,16 @@
         "recovered_claim_intake_2026_11_16"
       ],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
+        "lean_file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+        "lean_module": "Reasoning.GradeTwo.SourceChecks",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+        "lean_theorems": [
+          "policies_separate_elsewhere"
+        ],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -112260,7 +112305,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "d = min wt over N(S)\\S; judge-checked values [[5,1,3]], [[7,1,3]], degenerate Shor [[9,1,3]] (weight-2 …",
-      "statement": "Recovered claim (low value): d = min wt over N(S)\\S; judge-checked values [[5,1,3]], [[7,1,3]], degenerate Shor [[9,1,3]] (weight-2 stabilizers excluded), toric [[8,2,2]]. Legacy source: workflows/tasks/certified_challenges/c022_stabilizer_code_distance/CHALLENGE.md:§3; judge_packet/checkers/exact_checker.py, independent_checker.py; participant_packet/examples/c022_ex0[1-4]*.json. Listed in the legacy claim map legacy_2026-11-10/PFP-45.map.json as PFP-45/stabilizer-distance-reference-codes; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Open. Counterexample and partial result at DER-33016. Both PFP judges accept distances 3,3,3,2. Phase-free stabilizer subgroups have 16,64,256,32 elements on 5,7,9,8 qubits, giving logical dimensions k=1,1,1,3. A weight-two Shor stabilizer commutes but is excluded from the logical minimum. The supplied fourth example is [[8,3,2]]. To attribute [[8,2,2]] to a judge-checked example requires the actual rank-six input and a matching receipt. Historical intake. Recovered claim (low value): d = min wt over N(S)\\S; judge-checked values [[5,1,3]], [[7,1,3]], degenerate Shor [[9,1,3]] (weight-2 stabilizers excluded), toric [[8,2,2]]. Legacy source: workflows/tasks/certified_challenges/c022_stabilizer_code_distance/CHALLENGE.md:§3; judge_packet/checkers/exact_checker.py, independent_checker.py; participant_packet/examples/c022_ex0[1-4]*.json. Listed in the legacy claim map legacy_2026-11-10/PFP-45.map.json as PFP-45/stabilizer-distance-reference-codes; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -112274,7 +112319,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -112282,10 +112328,10 @@
       "id": "OWE-6343",
       "code": "INTAKE-6343",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Spec promises Bouchet/Van den Nest F2 linear-system certificates; code has only cut-rank, BFS orbit …",
-      "statement": "Recovered claim (low value): Spec promises Bouchet/Van den Nest F2 linear-system certificates; code has only cut-rank, BFS orbit exhaustion (<=25000 states) or UNKNOWN. All 14 hidden non-equivalent cases are cut-rank separated. Legacy source: workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/CHALLENGE.md:26,63; reference_solver/orbit_search.py:decide_local_equivalence; judge_packet/checkers/independent_checker.py. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-bouchet-certificate-missing; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-33017. Historical intake. Recovered claim (low value): Spec promises Bouchet/Van den Nest F2 linear-system certificates; code has only cut-rank, BFS orbit exhaustion (<=25000 states) or UNKNOWN. All 14 hidden non-equivalent cases are cut-rank separated. Legacy source: workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence/CHALLENGE.md:26,63; reference_solver/orbit_search.py:decide_local_equivalence; judge_packet/checkers/independent_checker.py. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-bouchet-certificate-missing; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -112299,7 +112345,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -112512,7 +112559,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "C027 independent checker raises IndependentVerificationUnavailable above 20 merged rays, so 6 of 32 hidden …",
-      "statement": "Recovered claim (low value): C027 independent checker raises IndependentVerificationUnavailable above 20 merged rays, so 6 of 32 hidden cases (Peres 33-60 rays) cannot pass both checkers; gate 24/24 unreachable. Legacy source: workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/judge_packet/checkers/independent_checker.py:MAX_ENUMERATION_RAYS=20. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c027-second-checker-20-ray-cap; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Open. Counterexample and partial result at DER-33018. The 20-merged-ray limit applies to non-parity refutations. All 32 reference answers pass the exact checker. Six dimension-three Peres refutations (three base-labelled, three controls) return IndependentVerificationUnavailable at 33 or 60 merged rays. In dimension three an odd number of triple contexts has odd incidence count and cannot give all even degrees. A 32-ray colouring and a 59-ray parity refutation both pass the independent checker. The required perfect gate fails on the actual reference replay. A blanket rejection over 20 rays is false. Historical intake. Recovered claim (low value): C027 independent checker raises IndependentVerificationUnavailable above 20 merged rays, so 6 of 32 hidden cases (Peres 33-60 rays) cannot pass both checkers; gate 24/24 unreachable. Legacy source: workflows/tasks/certified_challenges/c027_kochen_specker_contextuality/judge_packet/checkers/independent_checker.py:MAX_ENUMERATION_RAYS=20. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c027-second-checker-20-ray-cap; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -112526,7 +112573,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent3/README.md"
         ]
       }
     },
@@ -169013,6 +169061,587 @@
           "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
           "dag/derivations/integration/agent4_grade_one_remainder/README.md",
           "dag/derivations/integration/agent4_grade_one_remainder/replay.py"
+        ]
+      }
+    },
+    {
+      "id": "DER-33000",
+      "code": "G2-A3-4406",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Genesis survivor and retraction ledger",
+      "statement": "The seven supplied survivor bits give (0,1,1,1,0,1,1) and prefix sums (0,1,2,3,3,4,5). The D2 list has two slots. Restricting the retraction to 0 and 1 and refusing 2 gives zero defect on the three tests. The source supplies the bits and the support list. It does not construct them from the inert inscription.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "stage1_survivor_tower_and_retraction_eq"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33001",
+      "code": "G2-A3-4407",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Diamond trees and chord obstruction",
+      "statement": "On the declared four vertices and five edges, b₁ = 5−4+1 = 2. Enumerating the three-edge subsets gives eight spanning trees. Both fundamental cycle sums telescope for every integer vertex potential. The supplied cochain has sums (1,−1), so it cannot be a gradient.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "stage3_diamond_coboundary_vs_chord_holonomy_eq",
+          "diamond_trees_and_gradients"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33002",
+      "code": "G2-A3-4408",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Two tagged channels and the MSS-0 stage rule",
+      "statement": "The root supplies distinct coproduct constructors. The two channel constructors differ for every pair of payloads. The integer coordinate projections reconstruct the supplied pair. With the six coded operations, only index 3 increments the ledger. The specified stage test accepts 0 and rejects every successor. Supplying the tag and stage rule is part of the construction.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "pg_root_coproduct_inert_diamond_and_six_operation_separation",
+          "tagged_channels_disjoint"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33003",
+      "code": "G2-A3-4409",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Observer laws, flatness and the complex commutant",
+      "statement": "The source tests three of the H1–H5 laws: max loses disjoint additivity (1 versus 2), squaring loses degree-one homogeneity (4 versus 2), and weights (2,1) lose permutation symmetry. A unit d₁d₀ defect changes every integer residual by one. Weights 2,3,5 give union mass 10 after subtracting overlap 3. Multiplication with J on both sides of a general integer 2×2 matrix gives exactly a=d and b=−c. The same entry equations apply over the reals. The archive supplies no five-way independence theorem.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
+          "complex_commutant",
+          "scalar_commutant"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33004",
+      "code": "G2-A3-4410",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Field, phase group, reset and time imports",
+      "statement": "The Gaussian norm equation for an inverse of 1+i requires an even integer to equal 1. The sign group has exponent 2, whereas generators of the cyclic groups of orders 3 and 4 defeat a unique phase-group inference. For the initialized ancilla, exactly four bijections on four labelled states realize reset. The four matrix entries of B²=X imply det(B)²=−1, contradicting nonnegativity of squares over a linearly ordered commutative ring. Both conjugate Gaussian matrices with diagonal 1±i and off-diagonal 1∓i square to 4X. Field inverses, continuous phases and time interpolation are additional terms.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries",
+          "four_reset_dilations",
+          "gaussian_swap_roots",
+          "swap_has_no_ordered_square_root"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33005",
+      "code": "G2-A3-4412",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Constant readout and gauge-invariant pairing",
+      "statement": "A constant projection of Bool followed by any g has equal outputs. The swap of two points has no fixed point, while the reflection of three fixes the middle. Three unit defects paired with the directed cycle sum to 3 after subtracting any integer vertex gradient. The cancellation uses the closed cycle and the supplied signs.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33006",
+      "code": "G2-A3-4413",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Four-phase diagonal average and the mixing countermodel",
+      "statement": "For two integer amplitudes the four Gaussian phases cancel the cross term in the summed intensity, giving four times the diagonal intensity. Inputs (1,1) and (1,−1) agree on squared entries and yield unnormalized Hadamard intensities (4,0) and (0,4). The supplied rungs 2–6 are finite readout, composition, interference, cancellation and fourth-power witnesses. Averaging or observing only the input diagonal discards the sign needed by the mixer.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33007",
+      "code": "G2-A3-4414",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Gaussian unit, realification and coefficient count",
+      "statement": "(3+4i)/5 and (−7+24i)/25 have unit norm. Multiplication by p+iq gives the realification block with determinant p²+q² and trace 2p. All n² matrix positions are independent Gaussian coefficients. Splitting each into two integer coordinates is invertible and gives 2n² independent integer coordinates, or real dimension 2n² after scalar extension. The preserved 3–4–5 example separates the squared norm from the first and third powers.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra",
+          "gaussian_coordinates",
+          "coordinate_inverses"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33008",
+      "code": "G2-A3-4415",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Graded two-step paths and coherent addition",
+      "statement": "For any two integer 2×2 transfer matrices, each product entry sums exactly the paths through the two intermediate labels. The ungraded source fixture counts three descriptions of one event. With amplitudes +1 and −1 the coherent square is 0 while summing individual squares gives 2.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow",
+          "graded_paths"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33009",
+      "code": "G2-A3-4416",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Swap pictures, interference weight and conditioning",
+      "statement": "For every pair of 2×2 matrices over a commutative ring the swap-conjugated state and the swap-conjugated observable give equal paired traces. On the source two-path symmetric form, the total minus diagonal mass equals 2d₁₂. Pinching to the diagonal is idempotent. The source includes a nonzero commutator and an order-sensitive update.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning",
+          "swap_pictures",
+          "pinching_idempotent"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33010",
+      "code": "G2-A3-4417",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Channels with a shared diagonal",
+      "statement": "The equal-weight average kills (1,−1). Conjugation by Z and the identity have exactly the same pinched output on every integer 2×2 matrix and disagree on the off-diagonal swap. The diagonal entries of [Z,A] vanish. The separate Boolean authority gate requires its supplied flags; agreement of channel shadows supplies none of them.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain",
+          "channel_shadows"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33011",
+      "code": "G2-A3-4418",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "The marked trace and its commutative ledger",
+      "statement": "On the given accounting rules two term additions give two sites. Strictly increasing counts cannot return to the initial count. The free words [0,1] and [1,0] are distinct and have the same two letter counts. Thus the Parikh ledger loses order. Realizing the S(n) and WDP reading still uses the supplied separation and trace rules.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "pg_to_sn_and_wdp_route_chain_composition"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33012",
+      "code": "G2-A3-4419",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Additivity, Gram choice and seven import flags",
+      "statement": "The squared-intensity expansion adds the two weights exactly iff twice the real cross term vanishes, equivalently the integer cross term is zero. On (1,1) the two Gram choices yield 2 and 3. For each of seven import indices there is a mask omitting just that index. This is independence of input flags in the finite gate.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "l1_to_l2_and_cross_fragment_route_composition"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33013",
+      "code": "G2-A3-4421",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Sixteen conditional routes",
+      "statement": "For every pair of Boolean inputs the route passes iff both its shadow and its import pass. A verified shadow with the import false fails. For each of the 16 positions the source constructs a mask omitting that position alone. The result checks the supplied gate rule. Physical import requires its own terms.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33014",
+      "code": "G2-A3-4423",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Pinching and the residual selector",
+      "statement": "Z pinching cancels both off-diagonal entries for arbitrary b,c. The two unnormalized branches have the same pinched shadow and opposite X traces +2 and −2. If dihedral invariance equates the four sector weights and their total is 4m, each equals m. A concentrated allocation (4m,0,0,0) meets the total alone.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/RouteBridges.lean",
+        "lean_module": "Reasoning.GradeTwo.RouteBridges",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+        "lean_theorems": [
+          "l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure",
+          "pinching_idempotent"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-33015",
+      "code": "G2-A3-4825",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "Oriented cross-ratio spectra",
+      "statement": "Enumerate the 225 rectangles using increasing row and column pairs. At exponents (0,8,16) modulo 24 Tao has counts (45,93,87). For the labelled two-circulant fixture the counts at (0,6,12,18) are (30,60,75,60). Thus 75 belongs to −1. Reversing the orientation would exchange conjugate bins. These are results for two explicit matrices.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+        "lean_module": "Reasoning.GradeTwo.SourceChecks",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+        "lean_theorems": [
+          "tao_spectrum",
+          "two_circulant_spectrum"
+        ],
+        "rust_checks": [
+          "code/rust/tests/mub/test_target_3_normalized_triples.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33016",
+      "code": "G2-A3-6342",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "A reference distance with a mismatched logical dimension",
+      "statement": "Both PFP judges accept distances 3,3,3,2. Phase-free stabilizer subgroups have 16,64,256,32 elements on 5,7,9,8 qubits, giving logical dimensions k=1,1,1,3. A weight-two Shor stabilizer commutes but is excluded from the logical minimum. The supplied fourth example is [[8,3,2]]. To attribute [[8,2,2]] to a judge-checked example requires the actual rank-six input and a matching receipt.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+        "lean_module": "Reasoning.GradeTwo.SourceChecks",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+        "lean_theorems": [
+          "fiveQubit_certificate",
+          "steane_certificate",
+          "shor_certificate",
+          "eightQubit_certificate",
+          "shor_weight_two_stabilizer"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g05/tests/test_grade2_agent3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/legacy_2026-11-10/units/PFP-45.map.json",
+          "dag/derivations/integration/grade2_agent3/challenge_replay.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-33017",
+      "code": "G2-A3-6343",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "C024 certificates the judge can replay",
+      "statement": "The specification promises a Bouchet/Van den Nest F₂ system. The pinned implementation verifies local-complementation sequences, unequal labelled cut ranks and bounded exhaustive orbit witnesses. The default search budget is 25,000 states; budget exhaustion without separation can return UNKNOWN. All 14 negative cases have explicit unequal cut ranks. Both original checkers accepted them. The native proof recomputes all 28 cut-block image sizes. The finite coverage does not implement the promised general linear-system certificate.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+        "lean_module": "Reasoning.GradeTwo.SourceChecks",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+        "lean_theorems": [
+          "fourteen_labelled_separations"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g05/tests/test_grade2_agent3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
+          "dag/derivations/integration/grade2_agent3/challenge_replay.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-33018",
+      "code": "G2-A3-6352",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "title": "C027 branch-specific independent verification limit",
+      "statement": "The 20-merged-ray limit applies to non-parity refutations. All 32 reference answers pass the exact checker. Six dimension-three Peres refutations (three base-labelled, three controls) return IndependentVerificationUnavailable at 33 or 60 merged rays. In dimension three an odd number of triple contexts has odd incidence count and cannot give all even degrees. A 32-ray colouring and a 59-ray parity refutation both pass the independent checker. The required perfect gate fails on the actual reference replay. A blanket rejection over 20 rays is false.",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
+        "lean_module": "Reasoning.GradeTwo.SourceChecks",
+        "receipt_json": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+        "lean_theorems": [
+          "odd_triples_cannot_have_even_degrees"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g05/tests/test_grade2_agent3.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent3/README.md",
+          "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
+          "dag/derivations/integration/grade2_agent3/challenge_replay.json"
         ]
       }
     }
@@ -234015,6 +234644,258 @@
       "to": "OWE-7603",
       "kind": "extends_to",
       "note": "DER-37603 supplies maximal_op_prefix."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33000",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33000",
+      "to": "OWE-4406",
+      "kind": "extends_to",
+      "note": "The seven supplied survivor bits give (0,1,1,1,0,1,1) and prefix sums (0,1,2,3,3,4,5). The D2 list has two slots. Restricting the retraction to 0 and 1 and refusing 2 gives zero defect on the three tests. The source supplies the bits and the support list. It does not construct them from the inert inscription."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33001",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33001",
+      "to": "OWE-4407",
+      "kind": "extends_to",
+      "note": "On the declared four vertices and five edges, b₁ = 5−4+1 = 2. Enumerating the three-edge subsets gives eight spanning trees. Both fundamental cycle sums telescope for every integer vertex potential. The supplied cochain has sums (1,−1), so it cannot be a gradient."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33002",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33002",
+      "to": "OWE-4408",
+      "kind": "extends_to",
+      "note": "The root supplies distinct coproduct constructors. The two channel constructors differ for every pair of payloads. The integer coordinate projections reconstruct the supplied pair. With the six coded operations, only index 3 increments the ledger. The specified stage test accepts 0 and rejects every successor. Supplying the tag and stage rule is part of the construction."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33003",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33003",
+      "to": "OWE-4409",
+      "kind": "extends_to",
+      "note": "The source tests three of the H1–H5 laws: max loses disjoint additivity (1 versus 2), squaring loses degree-one homogeneity (4 versus 2), and weights (2,1) lose permutation symmetry. A unit d₁d₀ defect changes every integer residual by one. Weights 2,3,5 give union mass 10 after subtracting overlap 3. Multiplication with J on both sides of a general integer 2×2 matrix gives exactly a=d and b=−c. The same entry equations apply over the reals. The archive supplies no five-way independence theorem."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33004",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33004",
+      "to": "OWE-4410",
+      "kind": "extends_to",
+      "note": "The Gaussian norm equation for an inverse of 1+i requires an even integer to equal 1. The sign group has exponent 2, whereas generators of the cyclic groups of orders 3 and 4 defeat a unique phase-group inference. For the initialized ancilla, exactly four bijections on four labelled states realize reset. The four matrix entries of B²=X imply det(B)²=−1, contradicting nonnegativity of squares over a linearly ordered commutative ring. Both conjugate Gaussian matrices with diagonal 1±i and off-diagonal 1∓i square to 4X. Field inverses, continuous phases and time interpolation are additional terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33005",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33005",
+      "to": "OWE-4412",
+      "kind": "extends_to",
+      "note": "A constant projection of Bool followed by any g has equal outputs. The swap of two points has no fixed point, while the reflection of three fixes the middle. Three unit defects paired with the directed cycle sum to 3 after subtracting any integer vertex gradient. The cancellation uses the closed cycle and the supplied signs."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33006",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33006",
+      "to": "OWE-4413",
+      "kind": "extends_to",
+      "note": "For two integer amplitudes the four Gaussian phases cancel the cross term in the summed intensity, giving four times the diagonal intensity. Inputs (1,1) and (1,−1) agree on squared entries and yield unnormalized Hadamard intensities (4,0) and (0,4). The supplied rungs 2–6 are finite readout, composition, interference, cancellation and fourth-power witnesses. Averaging or observing only the input diagonal discards the sign needed by the mixer."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33007",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33007",
+      "to": "OWE-4414",
+      "kind": "extends_to",
+      "note": "(3+4i)/5 and (−7+24i)/25 have unit norm. Multiplication by p+iq gives the realification block with determinant p²+q² and trace 2p. All n² matrix positions are independent Gaussian coefficients. Splitting each into two integer coordinates is invertible and gives 2n² independent integer coordinates, or real dimension 2n² after scalar extension. The preserved 3–4–5 example separates the squared norm from the first and third powers."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33008",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33008",
+      "to": "OWE-4415",
+      "kind": "extends_to",
+      "note": "For any two integer 2×2 transfer matrices, each product entry sums exactly the paths through the two intermediate labels. The ungraded source fixture counts three descriptions of one event. With amplitudes +1 and −1 the coherent square is 0 while summing individual squares gives 2."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33009",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33009",
+      "to": "OWE-4416",
+      "kind": "extends_to",
+      "note": "For every pair of 2×2 matrices over a commutative ring the swap-conjugated state and the swap-conjugated observable give equal paired traces. On the source two-path symmetric form, the total minus diagonal mass equals 2d₁₂. Pinching to the diagonal is idempotent. The source includes a nonzero commutator and an order-sensitive update."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33010",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33010",
+      "to": "OWE-4417",
+      "kind": "extends_to",
+      "note": "The equal-weight average kills (1,−1). Conjugation by Z and the identity have exactly the same pinched output on every integer 2×2 matrix and disagree on the off-diagonal swap. The diagonal entries of [Z,A] vanish. The separate Boolean authority gate requires its supplied flags; agreement of channel shadows supplies none of them."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33011",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33011",
+      "to": "OWE-4418",
+      "kind": "extends_to",
+      "note": "On the given accounting rules two term additions give two sites. Strictly increasing counts cannot return to the initial count. The free words [0,1] and [1,0] are distinct and have the same two letter counts. Thus the Parikh ledger loses order. Realizing the S(n) and WDP reading still uses the supplied separation and trace rules."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33012",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33012",
+      "to": "OWE-4419",
+      "kind": "extends_to",
+      "note": "The squared-intensity expansion adds the two weights exactly iff twice the real cross term vanishes, equivalently the integer cross term is zero. On (1,1) the two Gram choices yield 2 and 3. For each of seven import indices there is a mask omitting just that index. This is independence of input flags in the finite gate."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33013",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33013",
+      "to": "OWE-4421",
+      "kind": "extends_to",
+      "note": "For every pair of Boolean inputs the route passes iff both its shadow and its import pass. A verified shadow with the import false fails. For each of the 16 positions the source constructs a mask omitting that position alone. The result checks the supplied gate rule. Physical import requires its own terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33014",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33014",
+      "to": "OWE-4423",
+      "kind": "extends_to",
+      "note": "Z pinching cancels both off-diagonal entries for arbitrary b,c. The two unnormalized branches have the same pinched shadow and opposite X traces +2 and −2. If dihedral invariance equates the four sector weights and their total is 4m, each equals m. A concentrated allocation (4m,0,0,0) meets the total alone."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33015",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33015",
+      "to": "OWE-4825",
+      "kind": "extends_to",
+      "note": "Enumerate the 225 rectangles using increasing row and column pairs. At exponents (0,8,16) modulo 24 Tao has counts (45,93,87). For the labelled two-circulant fixture the counts at (0,6,12,18) are (30,60,75,60). Thus 75 belongs to −1. Reversing the orientation would exchange conjugate bins. These are results for two explicit matrices."
+    },
+    {
+      "from": "DER-16435",
+      "to": "OWE-4826",
+      "kind": "extends_to",
+      "note": "Three-point commutator and its annihilating polynomials."
+    },
+    {
+      "from": "DER-16436",
+      "to": "OWE-4826",
+      "kind": "extends_to",
+      "note": "Spanning trees, holonomy and four projectors on the triangular prism."
+    },
+    {
+      "from": "DER-16437",
+      "to": "OWE-4826",
+      "kind": "extends_to",
+      "note": "Five sectors and a singlet minor on the nine-point product."
+    },
+    {
+      "from": "DER-16438",
+      "to": "OWE-4826",
+      "kind": "extends_to",
+      "note": "Binomial and permutation ranks on the 27-point carrier."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33016",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33016",
+      "to": "OWE-6342",
+      "kind": "motivates_bridge",
+      "note": "Both PFP judges accept distances 3,3,3,2. Phase-free stabilizer subgroups have 16,64,256,32 elements on 5,7,9,8 qubits, giving logical dimensions k=1,1,1,3. A weight-two Shor stabilizer commutes but is excluded from the logical minimum. The supplied fourth example is [[8,3,2]]. To attribute [[8,2,2]] to a judge-checked example requires the actual rank-six input and a matching receipt."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33017",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33017",
+      "to": "OWE-6343",
+      "kind": "extends_to",
+      "note": "The specification promises a Bouchet/Van den Nest F₂ system. The pinned implementation verifies local-complementation sequences, unequal labelled cut ranks and bounded exhaustive orbit witnesses. The default search budget is 25,000 states; budget exhaustion without separation can return UNKNOWN. All 14 negative cases have explicit unequal cut ranks. Both original checkers accepted them. The native proof recomputes all 28 cut-block image sizes. The finite coverage does not implement the promised general linear-system certificate."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33018",
+      "kind": "supplies_terms",
+      "note": "Supplies the constructive Lean host used by this proof."
+    },
+    {
+      "from": "DER-33018",
+      "to": "OWE-6352",
+      "kind": "motivates_bridge",
+      "note": "The 20-merged-ray limit applies to non-parity refutations. All 32 reference answers pass the exact checker. Six dimension-three Peres refutations (three base-labelled, three controls) return IndependentVerificationUnavailable at 33 or 60 merged rays. In dimension three an odd number of triple contexts has odd incidence count and cannot give all even degrees. A 32-ray colouring and a 59-ray parity refutation both pass the independent checker. The required perfect gate fails on the actual reference replay. A blanket rejection over 20 rays is false."
     }
   ],
   "terms_catalog": {
@@ -234137,7 +235018,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1954,
+      "count": 1973,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -234150,9 +235031,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1954 derived results (checked by 21889 constructive Lean 4.33.0 theorems across 909 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1462 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4655-node derivation DAG is explicitly typed as DERIVED (1954), OWED (2691), or IMAGINED (10), all 21889 theorems across 909 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1973 derived results (checked by 21928 constructive Lean 4.33.0 theorems across 911 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1444 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4674-node derivation DAG is explicitly typed as DERIVED (1973), OWED (2691), or IMAGINED (10), all 21928 theorems across 911 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

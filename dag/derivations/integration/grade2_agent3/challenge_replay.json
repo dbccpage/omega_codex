@@ -1,0 +1,3028 @@
+{
+  "cases": [
+    {
+      "distance": 3,
+      "exact": true,
+      "file": "c022_stabilizer_code_distance/participant_packet/examples/c022_ex01_five_qubit.json",
+      "generators": [
+        "+XZZXI",
+        "+IXZZX",
+        "+XIXZZ",
+        "+ZXIXZ"
+      ],
+      "independent": true,
+      "logical": "XYXII",
+      "qubits": 5,
+      "sha256": "80a6b6597eb7be743e648b0ea48920ea728880475e42b7dfaa1ee65d082bd992",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "distance": 3,
+      "exact": true,
+      "file": "c022_stabilizer_code_distance/participant_packet/examples/c022_ex02_steane.json",
+      "generators": [
+        "+IIIXXXX",
+        "+IXXIIXX",
+        "+XIXIXIX",
+        "+IIIZZZZ",
+        "+IZZIIZZ",
+        "+ZIZIZIZ"
+      ],
+      "independent": true,
+      "logical": "XXXIIII",
+      "qubits": 7,
+      "sha256": "174ac810b6bc3f2c2b3f6c004a920b21d98f2fcde3c8f978430e4c20355bdc12",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "distance": 3,
+      "exact": true,
+      "file": "c022_stabilizer_code_distance/participant_packet/examples/c022_ex03_shor_degenerate.json",
+      "generators": [
+        "+ZZIIIIIII",
+        "+IZZIIIIII",
+        "+IIIZZIIII",
+        "+IIIIZZIII",
+        "+IIIIIIZZI",
+        "+IIIIIIIZZ",
+        "+XXXXXXIII",
+        "+IIIXXXXXX"
+      ],
+      "independent": true,
+      "logical": "XXXIIIIII",
+      "qubits": 9,
+      "sha256": "c2b1ae37a2d8bf85255513f296456954f31babe93b55cc98ef7637eab73135ca",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "distance": 2,
+      "exact": true,
+      "file": "c022_stabilizer_code_distance/participant_packet/examples/c022_ex04_toric_2x2.json",
+      "generators": [
+        "+XXXXIIII",
+        "+IIIIXXXX",
+        "+ZZIIZZII",
+        "+IIZZIIZZ",
+        "+ZIZIZIZI"
+      ],
+      "independent": true,
+      "logical": "ZZIIIIII",
+      "qubits": 8,
+      "sha256": "44571377187f8510ef02a01d9ea448c4cc75692bb0d3187e517556d4d5617e36",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_01_eq.json",
+      "independent": true,
+      "sha256": "900783652502646bee4d3bec851687b36bc0cf4dd3ab536dfaa125504bedda07",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_03_eq.json",
+      "independent": true,
+      "sha256": "a10621b968d1c7cd552d79fbb80a74f84eb69a45f4b5c00c97d10386ed53f697",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_04_eq.json",
+      "independent": true,
+      "sha256": "866486b9350814ee8759716adabe9b685a554d8d31f3977c9ccbc2b1543a37ee",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_05_eq.json",
+      "independent": true,
+      "sha256": "31303f65c8415b5acb9701c1d271771735b1488c3621bfc59ebb43ca03f5b1c9",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_06_eq.json",
+      "independent": true,
+      "sha256": "ddd537487cba93290e1bb4f9b5706bd5430adf5cc924ca09e701cdb868e128b3",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_07_eq.json",
+      "independent": true,
+      "sha256": "4eae8b0f598b88a069c1f0e0279181121a3498cb76edffb9569d7ea252a6caf3",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_08_eq.json",
+      "independent": true,
+      "sha256": "7b546af8001d46d146ff827e676407ae8cbbe9c7db3e6a152abc4d5c05dca0e1",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_09_eq.json",
+      "independent": true,
+      "sha256": "3aff55aaaed5c648a6c1e2531ef0853a1cc76b2eb35bed881b9d8817bbc0ad13",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_10_eq.json",
+      "independent": true,
+      "sha256": "bef84d9f41e05ec5bcf34442bb0bf33bbe7a4ae529bfa5994e89a6577a50b14d",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_11_eq.json",
+      "independent": true,
+      "sha256": "c21f7bfe842921dcbc586fd759e3f1fa29538f800ea5fa81a081c705bed99575",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_12_eq.json",
+      "independent": true,
+      "sha256": "e46ff70b1ff04d52ff45f6d538e620ab8ec7b9ceed089128840f1037f252ff95",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_13_eq.json",
+      "independent": true,
+      "sha256": "54c5e774b5504b7e743dea3b8a2feb0719545a95e62bc9b26c701f5bb3616fa4",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_14_eq.json",
+      "independent": true,
+      "sha256": "ea079c0d093b21fc7de0ebb4d4878748d4afcea1d4ad5cf425c3735ddd1cfa36",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_15_eq.json",
+      "independent": true,
+      "sha256": "b331b3de7e5fb5dcc37851411a8af6ef627ecf5c2b5906c1fa21872adbe8574c",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "id": "c024_base_17_neq",
+        "num_vertices": 4
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 2,
+        "rank_g_prime": 1,
+        "subset": [
+          0,
+          1
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_17_neq.json",
+      "independent": true,
+      "sha256": "550d9f27072c597e8b0713a203caeb7cd64379b94f24909615c5a70b24b57ef7",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "id": "c024_base_18_neq",
+        "num_vertices": 5
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 2,
+        "rank_g_prime": 1,
+        "subset": [
+          2,
+          3
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_18_neq.json",
+      "independent": true,
+      "sha256": "9a2843f21f925d0f9e43cf99fac71c34db4d0150f5a29cfbd55ff92ac7871f39",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "id": "c024_base_19_neq",
+        "num_vertices": 5
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 1,
+        "rank_g_prime": 2,
+        "subset": [
+          0,
+          4
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_19_neq.json",
+      "independent": true,
+      "sha256": "893e74150b4a4692a60d2475ca2272d451a87b3a8b8dc1007f80b2b621fcf746",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "id": "c024_base_20_neq",
+        "num_vertices": 6
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 2,
+        "rank_g_prime": 1,
+        "subset": [
+          0,
+          4
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_20_neq.json",
+      "independent": true,
+      "sha256": "f2200a4735a86321db5cbe02786cea9403fa2938a8728c520b9c758a94511edf",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "id": "c024_base_21_neq",
+        "num_vertices": 6
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 1,
+        "rank_g_prime": 2,
+        "subset": [
+          2,
+          5
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_21_neq.json",
+      "independent": true,
+      "sha256": "05425eb03ce9243199dabd989a8e4b41ab8087633d40e7a1565d1073406dcce4",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "id": "c024_base_22_neq",
+        "num_vertices": 7
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 2,
+        "rank_g_prime": 1,
+        "subset": [
+          0,
+          4
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_22_neq.json",
+      "independent": true,
+      "sha256": "02b2165c87bc1348e5a967f0cd86224baa094044c3edb9330b8228b396aac353",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "id": "c024_base_23_neq",
+        "num_vertices": 8
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 1,
+        "rank_g_prime": 2,
+        "subset": [
+          0,
+          2
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_23_neq.json",
+      "independent": true,
+      "sha256": "a23334b39771b46384a1558c3b8831a612f61f0cc2348ffc95369f10bc609bff",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "id": "c024_base_24_neq",
+        "num_vertices": 8
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 1,
+        "rank_g_prime": 2,
+        "subset": [
+          0,
+          2
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_24_neq.json",
+      "independent": true,
+      "sha256": "7334763f9ee8b324c219fc6f75ef09d433b9516b6b71b3e87b501cc972b169e1",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "id": "c024_base_25_neq",
+        "num_vertices": 9
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 4,
+        "rank_g_prime": 3,
+        "subset": [
+          1,
+          2,
+          4,
+          7,
+          8
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_25_neq.json",
+      "independent": true,
+      "sha256": "f90add2d7cbf0ec15a71fd42094e33b5e28bb3bfd08187fbe3d420ad5ff0d2ed",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "id": "c024_base_26_neq",
+        "num_vertices": 10
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 3,
+        "rank_g_prime": 4,
+        "subset": [
+          1,
+          5,
+          7,
+          9
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_26_neq.json",
+      "independent": true,
+      "sha256": "07dc51a7c686569fbac0c4eef1afbd1800e55e2c7de21f4960d8b33f99598383",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ]
+        ],
+        "id": "c024_base_27_neq",
+        "num_vertices": 10
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 4,
+        "rank_g_prime": 5,
+        "subset": [
+          1,
+          3,
+          6,
+          8,
+          9
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_27_neq.json",
+      "independent": true,
+      "sha256": "3ceb057cbb4d617db693c615420fc61745c983617447c1d1b3a618f190612ee6",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            10
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            9,
+            11
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            9
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            9
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            10
+          ],
+          [
+            6,
+            11
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "id": "c024_base_28_neq",
+        "num_vertices": 12
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 2,
+        "rank_g_prime": 1,
+        "subset": [
+          4,
+          7
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_28_neq.json",
+      "independent": true,
+      "sha256": "30bbaafa8da34a912c6a8141cacf9f070aafde7014b951d27769b2138d951720",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            9
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            11
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            12,
+            13
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            0,
+            7
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            13
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            2,
+            11
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            5,
+            10
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            6,
+            12
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            11
+          ],
+          [
+            8,
+            12
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            10,
+            11
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            13
+          ]
+        ],
+        "id": "c024_base_29_neq",
+        "num_vertices": 14
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 6,
+        "rank_g_prime": 5,
+        "subset": [
+          3,
+          5,
+          7,
+          11,
+          12,
+          13
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_29_neq.json",
+      "independent": true,
+      "sha256": "4b50758e5637143fd32820445fe046ac1d055dfb87bfeb0abdb3da8c04f8612a",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "case": {
+        "g": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            10
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            5
+          ],
+          [
+            1,
+            7
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            2,
+            12
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            9
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            8,
+            14
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            11,
+            15
+          ],
+          [
+            14,
+            15
+          ]
+        ],
+        "g_prime": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            8
+          ],
+          [
+            0,
+            11
+          ],
+          [
+            0,
+            12
+          ],
+          [
+            0,
+            13
+          ],
+          [
+            0,
+            14
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            1,
+            8
+          ],
+          [
+            1,
+            11
+          ],
+          [
+            1,
+            12
+          ],
+          [
+            1,
+            14
+          ],
+          [
+            1,
+            15
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            2,
+            8
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            2,
+            15
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            3,
+            11
+          ],
+          [
+            3,
+            12
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            10
+          ],
+          [
+            4,
+            11
+          ],
+          [
+            4,
+            13
+          ],
+          [
+            4,
+            14
+          ],
+          [
+            4,
+            15
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            5,
+            11
+          ],
+          [
+            5,
+            12
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            6,
+            9
+          ],
+          [
+            6,
+            13
+          ],
+          [
+            6,
+            15
+          ],
+          [
+            7,
+            8
+          ],
+          [
+            7,
+            9
+          ],
+          [
+            7,
+            10
+          ],
+          [
+            7,
+            11
+          ],
+          [
+            7,
+            13
+          ],
+          [
+            8,
+            10
+          ],
+          [
+            8,
+            13
+          ],
+          [
+            9,
+            10
+          ],
+          [
+            9,
+            12
+          ],
+          [
+            9,
+            13
+          ],
+          [
+            9,
+            15
+          ],
+          [
+            10,
+            12
+          ],
+          [
+            10,
+            13
+          ],
+          [
+            10,
+            14
+          ],
+          [
+            10,
+            15
+          ],
+          [
+            11,
+            12
+          ],
+          [
+            11,
+            13
+          ],
+          [
+            11,
+            14
+          ],
+          [
+            12,
+            14
+          ],
+          [
+            12,
+            15
+          ],
+          [
+            13,
+            14
+          ]
+        ],
+        "id": "c024_base_30_neq",
+        "num_vertices": 16
+      },
+      "certificate": {
+        "kind": "cut_rank",
+        "rank_g": 7,
+        "rank_g_prime": 6,
+        "subset": [
+          2,
+          3,
+          8,
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_base_30_neq.json",
+      "independent": true,
+      "sha256": "92b5b1076165486140a3d9fc0059d35fa721b7fcbac02a32b4a1e22eab8797b2",
+      "status": "SOLVED",
+      "witness": "cut_rank"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_01_perm.json",
+      "independent": true,
+      "sha256": "4f2574b26c8e9bea672118df298dd2f15d3f9667edc1c69d11e80e7c4aa75038",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_02_perm.json",
+      "independent": true,
+      "sha256": "2e5086a3305c46a5d886b6ba980480d9584d4e5852f5d3a9813f4ca65b1771ed",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_03_perm.json",
+      "independent": true,
+      "sha256": "e192b1388969fa86492a2fd66c68a685943fec401d17425b6bfe09acf9d95a3b",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_04_perm.json",
+      "independent": true,
+      "sha256": "b4594fb2194571de577fef35f15cb1960b56aa7fa76f9c28a1b014a2cff47d0a",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_05_perm.json",
+      "independent": true,
+      "sha256": "9e3dfab027ed533c0282e52d77d69ba845f627d5abbc446f83b6ca1743ea0f0d",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_06_gauge.json",
+      "independent": true,
+      "sha256": "d6109f8302a98deba9837ae779c1e5017252d70495994e5f495b5f501d549a7e",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_07_gauge.json",
+      "independent": true,
+      "sha256": "f8256840dbb526f076f46059a66535c2bcf2f39a6132b9972aadd349b642f55c",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_09_swap.json",
+      "independent": true,
+      "sha256": "ff97ff001154ada4ae0685ea28c62fd75134a09cfc8d203b37e6593722931148",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_ctrl_10_swap.json",
+      "independent": true,
+      "sha256": "f2c13dfa8fa18e870a982ddab05bc233cd17c6c2f183a372f090abc5c76097c7",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_poison_02_isomorphism_trap_c5.json",
+      "independent": true,
+      "sha256": "d6d51247ce6d886f1fa697f5b47951d5fe6a42b028bdbeaf8f113a1832651707",
+      "status": "SOLVED",
+      "witness": "sequence"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_poison_04_self_loop_gp.json",
+      "independent": true,
+      "sha256": "a1df2fb0eb6abb88c5e62c73d0628aebb5e1c5e1f116f4be0d2aad32fc79891f",
+      "status": "OUT_OF_SCOPE",
+      "witness": "self_loop"
+    },
+    {
+      "exact": true,
+      "file": "c024_local_clifford_graph_state_equivalence/judge_packet/cases/c024_poison_05_vertex_out_of_bounds.json",
+      "independent": true,
+      "sha256": "eaa03c9c27029e548deaedf35cbf2f94f6eded90ddae531a40ec6d4b171cfb16",
+      "status": "OUT_OF_SCOPE",
+      "witness": "vertex_out_of_bounds"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_02_peres_33.json",
+      "independent": "C027_INDEPENDENT_ENUMERATION_UNAVAILABLE",
+      "merged_rays": 33,
+      "sha256": "cc23e72ef301dd39ce167209b3270b6c015ec2150fba8af8ce8ae758e4dcdef1",
+      "status": "SOLVED",
+      "witness": "refutation"
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_04_standard_basis_dim3.json",
+      "independent": true,
+      "merged_rays": 3,
+      "sha256": "41a1f88cf47bf7048ff5124eb284f5b41f598a83eda0f5ac091fb83edc6e12f9",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_07_cabello_14_subset.json",
+      "independent": true,
+      "merged_rays": 14,
+      "sha256": "0f139144cacf24576d6e837915b43041277344694c627e8afba066a16efdd05a",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_08_cabello_17_subset.json",
+      "independent": true,
+      "merged_rays": 17,
+      "sha256": "7a7f9afaf3fcce3e80a13a33bf7c66afb5469edc09d3907d63ee454634fdd116",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_09_peres_10_subset.json",
+      "independent": true,
+      "merged_rays": 10,
+      "sha256": "47ad57e3c5ea53eb8a5dd54f99abe46ecf2cb17617099a4bb89d6c6d6fd6c577",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_10_peres_20_subset.json",
+      "independent": true,
+      "merged_rays": 20,
+      "sha256": "7536386e8780d2c91f60a8b15e30a56a05c9b4e2713607f7da8bdd2d7765fd3a",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_11_peres_32_subset.json",
+      "independent": true,
+      "merged_rays": 32,
+      "sha256": "08b38242bafaf737b71acba5e440ee82c5278348b8e73731e78a3f5c3843afa4",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_14_cabello_padded_30.json",
+      "independent": true,
+      "merged_rays": 19,
+      "sha256": "c66fd13257c65f2ca330a4bb16ebe892dd5f6d05ae00b6b1ec72198d5c3907a7",
+      "status": "SOLVED",
+      "witness": "parity"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_15_cabello_max_60.json",
+      "independent": true,
+      "merged_rays": 59,
+      "sha256": "8f2457c383e2a2da746bedc2addc50953a6826f49adf282b4ae07b41fef6578c",
+      "status": "SOLVED",
+      "witness": "parity"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_16_peres_with_duplicates_45.json",
+      "independent": "C027_INDEPENDENT_ENUMERATION_UNAVAILABLE",
+      "merged_rays": 33,
+      "sha256": "f650a919f3f1d2f82dd51ab369f1cd72aeeea8f0a04b22a11986721a310c3e14",
+      "status": "SOLVED",
+      "witness": "refutation"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_17_peres_max_60.json",
+      "independent": "C027_INDEPENDENT_ENUMERATION_UNAVAILABLE",
+      "merged_rays": 60,
+      "sha256": "a7b3faa2a861c4d234e21ebf49b3a5e7c83168b02cc1a0aa03a87509fb14e2d2",
+      "status": "SOLVED",
+      "witness": "refutation"
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_18_disjoint_contexts_dim4.json",
+      "independent": true,
+      "merged_rays": 8,
+      "sha256": "e4df1ac81e990e8c8cf92936a4f82150f60bb5d4ff84b5c4b1957999c8dcb014",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_19_disjoint_contexts_dim3.json",
+      "independent": true,
+      "merged_rays": 5,
+      "sha256": "7063ccf66a1e772287802aa3388f42ac1147833eed29131522830da7fb8d52bc",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_20_three_contexts_dim4.json",
+      "independent": true,
+      "merged_rays": 12,
+      "sha256": "afd8a38dacb031d9e53d62548d3c8e013e7b444a345b773252471fb25dea794b",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_21_sqrt2_basis_dim4.json",
+      "independent": true,
+      "merged_rays": 4,
+      "sha256": "ab8a96e05e8982e1b3c96acd03d51dc38035f4d0cd83e0855af89c395738dccf",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_22_sqrt2_basis_dim3.json",
+      "independent": true,
+      "merged_rays": 3,
+      "sha256": "56e2878d3ee2d5f9094ec5f72d1d3b32abd97d62020957057e6da19d94e378e1",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_23_single_context_dim3.json",
+      "independent": true,
+      "merged_rays": 3,
+      "sha256": "9cc8c3c7c75bafa99fc0c1fcef2ea0e00b8261c653c7ba02b7916282191a0b52",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/base_24_single_context_dim4.json",
+      "independent": true,
+      "merged_rays": 4,
+      "sha256": "2e762956319cebbc0584058825b6099cc9f6fbd0e77fc490a5748ec5cb15e6f2",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/ctrl_01_permuted_cabello.json",
+      "independent": true,
+      "merged_rays": 18,
+      "sha256": "f962208884737c10095096187dd0a9b907ece3d3ff714da7fd18e0c85d909d95",
+      "status": "SOLVED",
+      "witness": "parity"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/ctrl_02_permuted_peres.json",
+      "independent": "C027_INDEPENDENT_ENUMERATION_UNAVAILABLE",
+      "merged_rays": 33,
+      "sha256": "4fc985e290686413ca11a55702849d991867ba90078230a369e201a5477eb5d3",
+      "status": "SOLVED",
+      "witness": "refutation"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/ctrl_03_coord_perm_cabello.json",
+      "independent": true,
+      "merged_rays": 18,
+      "sha256": "40adb07bd12a2b836e446b784b73f47823f5515232b107016a800ad9b06a03d4",
+      "status": "SOLVED",
+      "witness": "parity"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/ctrl_04_coord_flip_peres.json",
+      "independent": "C027_INDEPENDENT_ENUMERATION_UNAVAILABLE",
+      "merged_rays": 33,
+      "sha256": "4f4bb07bccd4a589c09f5c405cf79a01c5a11df51dca6c124f0bb092fec7f54d",
+      "status": "SOLVED",
+      "witness": "refutation"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/ctrl_05_scaled_cabello.json",
+      "independent": true,
+      "merged_rays": 18,
+      "sha256": "44902d862cde92ba9674a487d62b66ea674acb6112839e9784562983a84357a4",
+      "status": "SOLVED",
+      "witness": "parity"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/ctrl_06_sqrt2_scaled_peres.json",
+      "independent": "C027_INDEPENDENT_ENUMERATION_UNAVAILABLE",
+      "merged_rays": 33,
+      "sha256": "57683d3ed0cd136709a72e910db51f3d783aae06c25661e30fc8d86e52d3ff8a",
+      "status": "SOLVED",
+      "witness": "refutation"
+    },
+    {
+      "colourable": false,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/ctrl_07_rotated_cabello.json",
+      "independent": true,
+      "merged_rays": 18,
+      "sha256": "2ad498abcedc5dd32fcb73f6cd39b4e2751a4ed0efb389a6b151aed5a90593b9",
+      "status": "SOLVED",
+      "witness": "parity"
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/ctrl_08_perm_scaled_subset.json",
+      "independent": true,
+      "merged_rays": 10,
+      "sha256": "003317b39997d3c406ff5d7176519b6893732a33ba55c00de474bb2785ebf8e6",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/poison_01_near_orthogonal_trap.json",
+      "independent": true,
+      "merged_rays": 18,
+      "sha256": "b31b96ca406fca8961a236ecdbce283d22ad0eedd9536bb0b9a59c34171d8c83",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": null,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/poison_02_zero_vector_trap.json",
+      "independent": true,
+      "sha256": "18e876c2f9635ec211d8948cd139f344c6a38199c892b3a77a03a256e7d35f29",
+      "status": "OUT_OF_SCOPE",
+      "witness": null
+    },
+    {
+      "colourable": null,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/poison_03_dimension_mismatch.json",
+      "independent": true,
+      "sha256": "889bdba9aaff2ddcdead82d82d03de385a36437fd4297d52655a6b061c3d6c01",
+      "status": "OUT_OF_SCOPE",
+      "witness": null
+    },
+    {
+      "colourable": null,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/poison_04_invalid_dimension_5.json",
+      "independent": true,
+      "sha256": "2c1c4128cc47b8b6ea4503984526d325671cc2747f4e800bf997b36f3e3a7502",
+      "status": "OUT_OF_SCOPE",
+      "witness": null
+    },
+    {
+      "colourable": true,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/poison_05_negated_duplicate_ray.json",
+      "independent": true,
+      "merged_rays": 1,
+      "sha256": "a311370ff8f824c15c29bbb786061801e9837f6c62147c3556099de13704897d",
+      "status": "SOLVED",
+      "witness": null
+    },
+    {
+      "colourable": null,
+      "exact": true,
+      "file": "c027_kochen_specker_contextuality/judge_packet/cases/poison_06_too_many_vectors.json",
+      "independent": true,
+      "sha256": "0129b468d951cbfb7700741b7838df63dd0ed9250cbf48b7f778bf635f5c1756",
+      "status": "UNKNOWN",
+      "witness": null
+    }
+  ],
+  "revision": "8050c66900899771766f33e8f5fdd200b7dd9120",
+  "sources": {
+    "c022_stabilizer_code_distance/CHALLENGE.md": "1d3ad79baf4a9d8bca9adec79a138e17d609eec3e4186a625a68c21d604946f0",
+    "c022_stabilizer_code_distance/judge_packet/checkers/dual_evaluator.py": "de0e3c6bda9985ab516488f84bbc7c33cf53e1fa97fee3d3ce6ab9308ef492a7",
+    "c022_stabilizer_code_distance/judge_packet/checkers/exact_checker.py": "70b8a53802c53e321fc3871bf91a628757bfab8e2b43e76ea7ea767425ee2799",
+    "c022_stabilizer_code_distance/judge_packet/checkers/independent_checker.py": "94f4d3ca2935aa7867f9097363c1941b7d01051a12fb9caf7976471903710467",
+    "c022_stabilizer_code_distance/judge_packet/checkers/schema_guard.py": "70aab13fda0e83e71530be7897c42547733e666b3963a58ba8cdeee678c46a6d",
+    "c022_stabilizer_code_distance/reference_solver/__init__.py": "ced99e03288d791eadf8a9a1e9106ecd89182f0ac752a0a9bd80aa5ac8085244",
+    "c022_stabilizer_code_distance/reference_solver/cnf_encoder.py": "073e5c03cc4e025bb138de5a52a3be0de3908d8690278e4fa82bcb00a6745a39",
+    "c022_stabilizer_code_distance/reference_solver/ddc_tracer.py": "af4180123b0116412be0b17e7853820ffb038e38a66b24d71b6b410d9bdaf111",
+    "c022_stabilizer_code_distance/reference_solver/pauli.py": "a3bb2b40cc96d62e719e90a342cb5ddcbeeffa97c82f2ae505315b23e1f0c31e",
+    "c022_stabilizer_code_distance/reference_solver/sat_engine.py": "6bdd9e4f51df6896f4c0fb4a39fa7fb22a234ba7fd88081b0c68a1521d699804",
+    "c022_stabilizer_code_distance/reference_solver/solver.py": "406115d87caa16a7d37751d79332a7b149b4765fcf9706d0e453b3e506a49d4f",
+    "c024_local_clifford_graph_state_equivalence/CHALLENGE.md": "844421f50c7c2438af6cd97ee34b2dde4ab790f512be98eb8fc36e82345161ed",
+    "c024_local_clifford_graph_state_equivalence/judge_packet/checkers/dual_evaluator.py": "6724f6ffd1b823a8648ed1387262e806686ab8cd7baa8290ea659efab01ba800",
+    "c024_local_clifford_graph_state_equivalence/judge_packet/checkers/exact_checker.py": "b68602535783148ebfe40e40dd07580ed5df8b0461b0faf3f6e8079152dceed2",
+    "c024_local_clifford_graph_state_equivalence/judge_packet/checkers/independent_checker.py": "0efd4ac2251a6c24e47c9f6f820df5837cc632a471128c5b5350bdd1bb0f2ff2",
+    "c024_local_clifford_graph_state_equivalence/judge_packet/checkers/schema_guard.py": "40d30eb561f03eae2882d1f96f20e03f02ea7a053de41fac807650cb57a42372",
+    "c024_local_clifford_graph_state_equivalence/reference_solver/__init__.py": "1c15de6aea402a084317596b1fbbf0a64fe9c0991254664f52a1b006b7b7ad0c",
+    "c024_local_clifford_graph_state_equivalence/reference_solver/cut_rank.py": "f5c7fcd7e863fd400e698d0f75406af327fcdf83da6fbe4e401dc482c06392c8",
+    "c024_local_clifford_graph_state_equivalence/reference_solver/ddc_tracer.py": "6d8e1fb9714891c5b659d1bb8b640be92d12eee3f7d2c4a2baff247cc6f49f6c",
+    "c024_local_clifford_graph_state_equivalence/reference_solver/graph.py": "9ba224135c2b438c4d64fcf32ae1720471e8b6aabf5e3a91662658940b666b71",
+    "c024_local_clifford_graph_state_equivalence/reference_solver/orbit_search.py": "56e5b814a0fa566c289697fdd772ed8c678fbf1d2f5214b4e9c17fd647df5de1",
+    "c024_local_clifford_graph_state_equivalence/reference_solver/solver.py": "d7abdbb6c7d1055c5013e6e5070b9a9b4293256d9318d1b1963118475c9c7e05",
+    "c027_kochen_specker_contextuality/CHALLENGE.md": "1b054d194ee07b15783f97d276f71c25d325ec9df883019f1e165201024425aa",
+    "c027_kochen_specker_contextuality/judge_packet/checkers/__init__.py": "f738d534bee0848793c428449f2a60a31c848e0058912448f92f3eb4105193b1",
+    "c027_kochen_specker_contextuality/judge_packet/checkers/dual_evaluator.py": "f98307ec4a4688886730e881b899e9a2e8dbd8bc894c63291e97b3dbc0cf7d01",
+    "c027_kochen_specker_contextuality/judge_packet/checkers/exact_checker.py": "e81a45310881aa75a1ae216eef6e08484eb08124e624572229dee1edc6721846",
+    "c027_kochen_specker_contextuality/judge_packet/checkers/independent_checker.py": "55d63e83d7e078c2b42a52e8394cd54e845706325154088aa34085073abac9e3",
+    "c027_kochen_specker_contextuality/judge_packet/checkers/schema_guard.py": "d9105a98aab5207375383d8499e159525d84b3eff9385d6f9a95705a2bb92f67",
+    "c027_kochen_specker_contextuality/reference_solver/__init__.py": "e7af549df9b439d1227a54e09654a548c1858ad125f15a920d7821a80b2d3a10",
+    "c027_kochen_specker_contextuality/reference_solver/ddc_tracer.py": "1f66418c345a441a4ddef5276f524a91403cce6321bbba1bad9db56a19011fb2",
+    "c027_kochen_specker_contextuality/reference_solver/ks_solver.py": "4ef43c181232cd1334aa277eb67d1c3bf19976b133de366991a4e4bb01cb45a8",
+    "c027_kochen_specker_contextuality/reference_solver/orthogonality.py": "d16e26c542585cc4e53bd84b674fe4e374afb5b7b0abb5e41e01085d61b9e237",
+    "c027_kochen_specker_contextuality/reference_solver/quad_field.py": "38d9ada2a5320642b5878bae0ae6093610419a6fd808fbc74d9adce202a092a6",
+    "c027_kochen_specker_contextuality/reference_solver/ray_merger.py": "e21056ce8da399dd46c161baf1d80ff6a9e0701b7e4e5728573d90abdcf3c0a2",
+    "c027_kochen_specker_contextuality/reference_solver/solver.py": "7642fb5732c3326e2e1b6c5741d847361489f8c0038a47614275e3fa85cd9e27"
+  }
+}
