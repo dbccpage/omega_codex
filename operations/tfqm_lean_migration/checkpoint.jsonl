@@ -1729,3 +1729,8 @@
 {"action": "added", "blob": "b5ad3af9227102aeb5d0deb364b42309dbc554ab", "destination": "lean4/tfqm/MubTaoLaurent.contract.score.yaml", "mode": "100644", "source": "MubTaoLaurent.contract.score.yaml"}
 {"action": "added", "blob": "f11faa53190e7dcbd550db1190ce0ed719e2026f", "destination": "lean4/tfqm/MubTaoLaurent.lean", "mode": "100644", "source": "MubTaoLaurent.lean"}
 {"action": "added", "blob": "befcfd142188169e53e6b65f7b09f24361cfa542", "destination": "lean4/tfqm/MubTomographyInversion.contract.score.yaml", "mode": "100644", "source": "MubTomographyInversion.contract.score.yaml"}
+{"action": "added", "blob": "eb132f2887d2fe111f1186d9feb9432d21c2302b", "destination": "lean4/tfqm/MubTomographyInversion.lean", "mode": "100644", "source": "MubTomographyInversion.lean"}
+{"action": "added", "blob": "d8c541634bb82c2af9d66f220bd9f754b78ff580", "destination": "lean4/tfqm/MultiChartTransitionCocycle.contract.score.yaml", "mode": "100644", "source": "MultiChartTransitionCocycle.contract.score.yaml"}
+{"action": "added", "blob": "9c72d4ad9b395cd27fef1ff1536e4db7488e6e29", "destination": "lean4/tfqm/MultiChartTransitionCocycle.lean", "mode": "100644", "source": "MultiChartTransitionCocycle.lean"}
+{"action": "added", "blob": "2be975f8a1fc7c44c28cd252052b00537847be08", "destination": "lean4/tfqm/NativeHistoryCost.contract.score.yaml", "mode": "100644", "source": "NativeHistoryCost.contract.score.yaml"}
+{"action": "added", "blob": "6c8cb24ee1820830130e3528652d9820ee7b54cb", "destination": "lean4/tfqm/NativeHistoryCost.lean", "mode": "100644", "source": "NativeHistoryCost.lean"}
