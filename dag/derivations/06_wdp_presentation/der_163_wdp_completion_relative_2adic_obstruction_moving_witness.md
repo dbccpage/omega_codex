@@ -65,7 +65,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: `Int` for the thread; arbitrary `X Y : Type` with a complete list of `X` for the descent statements; `Fin 4` with `finStates`, and `Nat` with the list `[0]`, for the fixtures.
 
 ### 1.4 Governing Obligation
-Keep the 22 theorems of `WitnessedDifference.CompletionRelativeObstruction` (`lean4/WitnessedDifference/CompletionRelativeObstruction.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 22 theorems of `WitnessedDifference.CompletionRelativeObstruction` (`lean4/WitnessedDifference/CompletionRelativeObstruction.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Structural obstruction, as named in the Lean header and the node statement: every finite stage is solvable and the stage solutions are compatible, yet no single integer solves all stages; and a defect descends through no stage exactly when every stage has a collision. The header states that the module is not a statement about the 2-adic limit, not an operational specification and not a performed witnessing.
@@ -82,7 +82,7 @@ Keep the 22 theorems of `WitnessedDifference.CompletionRelativeObstruction` (`le
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.CompletionRelativeObstruction`
 - **Source File**: `lean4/WitnessedDifference/CompletionRelativeObstruction.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json` (`verified`: true; `theorems_checked`: 22; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d`)
+- **Verification Receipt**: `dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json` (`verified`: true; `theorems_checked`: 22; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `d2c5087293025eb677055099af1f7089313644670890fab055615f0e3b40e80d`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: LGGR at revision `0b026fac77076df047bcc77f2dfd6533d9e91f11`, `papers/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean`. Differences recorded in the Lean header: written from the statements, not a copy; a bounded-stage form `moving_witness_below` is added to the legacy form over every `i : Nat`; the thread compatibility is stated as `2^n | x (n+1) - x n`; `stage_collision_witness` is carried as `collision_blocks_factor`.
 
@@ -139,7 +139,7 @@ All 22 theorems bound to this node, with the axiom dependencies the receipt reco
 - `incomplete_list_needs_complete`: `propext`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 22 theorems: Quot.sound, propext: 8; none: 3; propext: 11. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. The argument recorded for `no_integral_solution` is that `3 z + 1` is nonzero and `2^n > n`. The decoder `decode` of `stage_factors_iff` is built by search over the complete list.
+The receipt `dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 22 theorems: Quot.sound, propext: 8; none: 3; propext: 11. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. The argument recorded for `no_integral_solution` is that `3 z + 1` is nonzero and `2^n > n`. The decoder `decode` of `stage_factors_iff` is built by search over the complete list.
 
 ---
 

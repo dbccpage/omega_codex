@@ -43,7 +43,7 @@ Scoped pass on the declared domain; it says nothing about walks.
 ## Checks
 
 - Lean: [RationalBoostGroup.lean](../../../../lean4/WitnessedDifference/RationalBoostGroup.lean),
-  receipt [lean.json](lean.json): 28 theorems, axioms `propext` and `Quot.sound` only.
+  receipt [lean.json](evidence/lean.json): 28 theorems, axioms `propext` and `Quot.sound` only.
 - Rust: [rational_boost_group.rs](../../../../code/rust/checks/checks_g02/src/rational_boost_group.rs)
   and [test_rational_boost_group.rs](../../../../code/rust/checks/checks_g02/tests/test_rational_boost_group.rs)
   (7 tests). The census of normalized pairs in lowest terms (denominator ≤ 24, numerators

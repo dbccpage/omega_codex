@@ -6,7 +6,7 @@ In lean4/WitnessedDifference/CornerHolonomy.lean (new core-only derivation; no i
 
 ## Axiom dependencies
 
-From the receipt `dag/derivations/03_finite_obstruction/floor_and_joints/corner_holonomy_lean.json`, toolchain leanprover/lean4:v4.33.0. `fold_transports`, `corner_holonomy_turns`, `fold_holonomy_trivial`, `among_mem`, `fold_rule`, `ccw_corner_loops_on_face`, `every_corner_loop`, `clockwise_loop_inverse`, `cubeTurns_closed`, `face_stabiliser`, `xTurns_commute`, `word_mem_cubeTurns`, `fixing_ex_is_x_turn`, `face_holonomies_commute`, `corner_words`, `hinges_do_not_commute`, `two_hinge_product_axis`, `cube_turn_count`, `deficit_as_turn` use no axioms.
+From the receipt `dag/derivations/03_finite_obstruction/floor_and_joints/evidence/corner_holonomy_lean.json`, toolchain leanprover/lean4:v4.33.0. `fold_transports`, `corner_holonomy_turns`, `fold_holonomy_trivial`, `among_mem`, `fold_rule`, `ccw_corner_loops_on_face`, `every_corner_loop`, `clockwise_loop_inverse`, `cubeTurns_closed`, `face_stabiliser`, `xTurns_commute`, `word_mem_cubeTurns`, `fixing_ex_is_x_turn`, `face_holonomies_commute`, `corner_words`, `hinges_do_not_commute`, `two_hinge_product_axis`, `cube_turn_count`, `deficit_as_turn` use no axioms.
 
 ## Finite check
 

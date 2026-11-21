@@ -472,7 +472,7 @@ Take a nonempty compatible-model family and collect the truth values of admissib
 
 Suppose a successful plan of length at most h in the true model begins with u. Its remaining path is a continuation witness for u in that compatible model. This contradicts the pruning premise that every compatible model lacks any such continuation. The quantifier order is essential: different models can have different successful plans.
 
-Native owner `DER-16376`. [QueueTerms.lean](../../../../lean4/Reasoning/QueueTerms.lean) · [QueueTerms.json](QueueTerms.json)
+Native owner `DER-16376`. [QueueTerms.lean](../../../../lean4/Reasoning/QueueTerms.lean) · [QueueTerms.json](evidence/QueueTerms.json)
 
 ## OWE-3179 · One impossible transition cannot prune an action
 
@@ -568,7 +568,7 @@ Already in the displayed starting regime, the single-hole context F(x,2) succeed
 
 Substitute d(a)=0 and d(p)=1 into 0≠1. Congruence now rules out a=p. Dropping the first equality lets a=p have common value 1; dropping the second lets them have common value 0. Dropping distinctness admits a singleton codomain and a singleton source with both names equal. Each deletion has a model falsifying both conclusions.
 
-Native owner `DER-16377`. [QueueTerms.lean](../../../../lean4/Reasoning/QueueTerms.lean) · [QueueTerms.json](QueueTerms.json)
+Native owner `DER-16377`. [QueueTerms.lean](../../../../lean4/Reasoning/QueueTerms.lean) · [QueueTerms.json](evidence/QueueTerms.json)
 
 ## OWE-3195 · Asymmetric protected separation
 
@@ -616,13 +616,13 @@ Let σ permute endpoints by the selected local swaps. For each link (u,v), f(u)=
 
 Let a≠b cover X. A fixed-point-free map must take a to b, since its only alternatives are a,b, and likewise b to a. Apply the cover to any x and substitute. Thus two such swaps agree at every x without a choice of ordering on the unordered pair.
 
-Native owner `DER-16378`. [QueueTerms.lean](../../../../lean4/Reasoning/QueueTerms.lean) · [QueueTerms.json](QueueTerms.json)
+Native owner `DER-16378`. [QueueTerms.lean](../../../../lean4/Reasoning/QueueTerms.lean) · [QueueTerms.json](evidence/QueueTerms.json)
 
 ## OWE-3223 · Constructive point comparison
 
 Given two covering points a,b and a proof a≠b, split the supplied alternatives x=a or x=b, then y=a or y=b. Equal cases give equality by substitution and the two mixed cases give inequality by the supplied proof or its symmetry. This constructs the proposition x=y ∨ x≠y from the cover, without installing decidable equality as data.
 
-Native owner `DER-16379`. [QueueTerms.lean](../../../../lean4/Reasoning/QueueTerms.lean) · [QueueTerms.json](QueueTerms.json)
+Native owner `DER-16379`. [QueueTerms.lean](../../../../lean4/Reasoning/QueueTerms.lean) · [QueueTerms.json](evidence/QueueTerms.json)
 
 ## OWE-3224 · Transport of comparison declarations
 

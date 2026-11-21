@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "6_WDP_CANONICAL_REPLAY_AND_BRIDGE"
 lean_module: "WitnessedDifference.FeedbackRecordReach"
 lean_file: "lean4/WitnessedDifference/FeedbackRecordReach.lean"
-receipt: "dag/derivations/08_succession/lean_receipts/wdp_feedback_record_reach_verification.json"
+receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_feedback_record_reach_verification.json"
 parents:
   - "DER-70"
   - "DER-144"
@@ -85,7 +85,7 @@ result iff it is well formed is `result16_iff` of DER-144's module, cited.
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.FeedbackRecordReach` in `lean4/WitnessedDifference/FeedbackRecordReach.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_feedback_record_reach_verification.json`: 31 theorems, axiom tally Quot.sound, propext: 20; none: 7; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.FeedbackRecordReach` in `lean4/WitnessedDifference/FeedbackRecordReach.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_feedback_record_reach_verification.json`: 31 theorems, axiom tally Quot.sound, propext: 20; none: 7; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 31 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

@@ -3,1199 +3,1199 @@
   "receipts": [
     [
       "OccurrenceLadder",
-      "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/occurrence_ladder_verification.json"
     ],
     [
       "PrimitiveDifference",
-      "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json"
     ],
     [
       "MirrorNonIdentification",
-      "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/mirror_non_identification_verification.json"
     ],
     [
       "ZeroEquivalence",
-      "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/zero_equivalence_verification.json"
     ],
     [
       "TorsorAndOperations",
-      "dag/derivations/01_pregenesis/lean_receipts/torsor_and_operations_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json"
     ],
     [
       "MinimalSeparation",
-      "dag/derivations/01_pregenesis/lean_receipts/minimal_separation_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json"
     ],
     [
       "RetentionAndRefusal",
-      "dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json"
     ],
     [
       "LocalGlobalObstruction",
-      "dag/derivations/01_pregenesis/lean_receipts/local_global_obstruction_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json"
     ],
     [
       "InternalMetatheory",
-      "dag/derivations/01_pregenesis/lean_receipts/internal_metatheory_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json"
     ],
     [
       "ProfilePreorderAndGenerator",
-      "dag/derivations/01_pregenesis/lean_receipts/profile_preorder_and_generator_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json"
     ],
     [
       "WitnessedDifference.GenerativeHistoryCompression",
-      "dag/derivations/06_wdp/lean_receipts/wdp_generative_history_compression_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_generative_history_compression_verification.json"
     ],
     [
       "WitnessedDifference.GenesisConstruction",
-      "dag/derivations/06_wdp/lean_receipts/wdp_genesis_construction_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_construction_verification.json"
     ],
     [
       "AdmissionReplay",
-      "dag/derivations/06_wdp/lean_receipts/admission_replay_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json"
     ],
     [
       "WitnessedDifference.FiniteDistinction",
-      "dag/derivations/06_wdp/lean_receipts/wdp_finite_distinction_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_distinction_verification.json"
     ],
     [
       "WitnessedDifference.RelationalRetention",
-      "dag/derivations/06_wdp/lean_receipts/wdp_relational_retention_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_relational_retention_verification.json"
     ],
     [
       "WitnessedDifference.RetentionChoices",
-      "dag/derivations/06_wdp/lean_receipts/wdp_retention_choices_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_retention_choices_verification.json"
     ],
     [
       "WitnessedDifference.Source25PairTransport",
-      "dag/derivations/06_wdp/lean_receipts/wdp_source25_pair_transport_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_source25_pair_transport_verification.json"
     ],
     [
       "WitnessedDifference.CochainTransport",
-      "dag/derivations/06_wdp/lean_receipts/wdp_cochain_transport_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_cochain_transport_verification.json"
     ],
     [
       "WitnessedDifference.BehavioralQuotient",
-      "dag/derivations/06_wdp/lean_receipts/wdp_behavioral_quotient_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_behavioral_quotient_verification.json"
     ],
     [
       "WitnessedDifference.ContextReflection",
-      "dag/derivations/06_wdp/lean_receipts/wdp_context_reflection_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_context_reflection_verification.json"
     ],
     [
       "WitnessedDifference.FaithfulRepresentation",
-      "dag/derivations/06_wdp/lean_receipts/wdp_faithful_representation_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_faithful_representation_verification.json"
     ],
     [
       "WitnessedDifference.GuardedHistoryCoherence",
-      "dag/derivations/06_wdp/lean_receipts/wdp_guarded_history_coherence_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_history_coherence_verification.json"
     ],
     [
       "WitnessedDifference.ObserverDescent",
-      "dag/derivations/06_wdp/lean_receipts/wdp_observer_descent_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_descent_verification.json"
     ],
     [
       "WitnessedDifference.OriginalGenesisObserver",
-      "dag/derivations/06_wdp/lean_receipts/wdp_original_genesis_observer_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_original_genesis_observer_verification.json"
     ],
     [
       "WitnessedDifference.PrimitiveTermsFloor",
-      "dag/derivations/06_wdp/lean_receipts/wdp_primitive_terms_floor_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_terms_floor_verification.json"
     ],
     [
       "WitnessedDifference.PrimitiveContextFloor",
-      "dag/derivations/06_wdp/lean_receipts/wdp_primitive_context_floor_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_context_floor_verification.json"
     ],
     [
       "WitnessedDifference.RootGaugeNormalization",
-      "dag/derivations/06_wdp/lean_receipts/wdp_root_gauge_normalization_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_root_gauge_normalization_verification.json"
     ],
     [
       "WitnessedDifference.SparseChainTransportBounds",
-      "dag/derivations/06_wdp/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json"
     ],
     [
       "WitnessedDifference.TrotterCharPoly",
-      "dag/derivations/06_wdp/lean_receipts/wdp_trotter_char_poly_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_char_poly_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch9",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch9_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch9_verification.json"
     ],
     [
       "WitnessedDifference.Obstruction",
-      "dag/derivations/06_wdp/lean_receipts/wdp_obstruction_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_obstruction_verification.json"
     ],
     [
       "WitnessedDifference.LocalCompatibility",
-      "dag/derivations/06_wdp/lean_receipts/wdp_local_compatibility_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json"
     ],
     [
       "WitnessedDifference.DiscreteGaussBonnet",
-      "dag/derivations/06_wdp/lean_receipts/wdp_discrete_gauss_bonnet_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_discrete_gauss_bonnet_verification.json"
     ],
     [
       "WitnessedDifference.FiniteWindowObstruction",
-      "dag/derivations/06_wdp/lean_receipts/wdp_finite_window_obstruction_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_window_obstruction_verification.json"
     ],
     [
       "WitnessedDifference.HigherSimplicialCohomology",
-      "dag/derivations/06_wdp/lean_receipts/wdp_higher_simplicial_cohomology_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_higher_simplicial_cohomology_verification.json"
     ],
     [
       "WitnessedDifference.BridgeObligationReductions",
-      "dag/derivations/06_wdp/lean_receipts/wdp_bridge_obligation_reductions_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_bridge_obligation_reductions_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch13",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch13_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch13_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch12",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch12_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch12_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch11",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch11_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch11_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch10",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch10_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch10_verification.json"
     ],
     [
       "WitnessedDifference.BalancePreservingEdits",
-      "dag/derivations/06_wdp/lean_receipts/wdp_balance_preserving_edits_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_balance_preserving_edits_verification.json"
     ],
     [
       "WitnessedDifference.AdmissionCount",
-      "dag/derivations/06_wdp/lean_receipts/wdp_admission_count_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_admission_count_verification.json"
     ],
     [
       "WitnessedDifference.FunctionalClassification",
-      "dag/derivations/06_wdp/lean_receipts/wdp_functional_classification_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_functional_classification_verification.json"
     ],
     [
       "WitnessedDifference.SelfReferenceBridges",
-      "dag/derivations/06_wdp/lean_receipts/wdp_self_reference_bridges_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_self_reference_bridges_verification.json"
     ],
     [
       "WitnessedDifference.DyadicPresentation",
-      "dag/derivations/06_wdp/lean_receipts/wdp_dyadic_presentation_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_dyadic_presentation_verification.json"
     ],
     [
       "WitnessedDifference.FiniteConstraintRepresentation",
-      "dag/derivations/06_wdp/lean_receipts/wdp_finite_constraint_representation_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_constraint_representation_verification.json"
     ],
     [
       "WitnessedDifference.MeronThermoLimitConstants",
-      "dag/derivations/06_wdp/lean_receipts/wdp_meron_thermo_limit_constants_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_meron_thermo_limit_constants_verification.json"
     ],
     [
       "WitnessedDifference.MarkedGaugeTransport",
-      "dag/derivations/06_wdp/lean_receipts/wdp_marked_gauge_transport_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_marked_gauge_transport_verification.json"
     ],
     [
       "WitnessedDifference.ComplexTensorBalancing",
-      "dag/derivations/06_wdp/lean_receipts/wdp_complex_tensor_balancing_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_complex_tensor_balancing_verification.json"
     ],
     [
       "WitnessedDifference.GaussianIntQuantumReadout",
-      "dag/derivations/06_wdp/lean_receipts/wdp_gaussian_int_quantum_readout_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_int_quantum_readout_verification.json"
     ],
     [
       "WitnessedDifference.DaggerObserverPairing",
-      "dag/derivations/06_wdp/lean_receipts/wdp_dagger_observer_pairing_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_dagger_observer_pairing_verification.json"
     ],
     [
       "WitnessedDifference.AdditiveTensorCompletion",
-      "dag/derivations/06_wdp/lean_receipts/wdp_additive_tensor_completion_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_additive_tensor_completion_verification.json"
     ],
     [
       "WitnessedDifference.ObserverAdapterCompleteness",
-      "dag/derivations/06_wdp/lean_receipts/wdp_observer_adapter_completeness_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_adapter_completeness_verification.json"
     ],
     [
       "WitnessedDifference.FoundationalBridges",
-      "dag/derivations/06_wdp/lean_receipts/wdp_foundational_bridges_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_foundational_bridges_verification.json"
     ],
     [
       "WitnessedDifference.GuardedScheduleTopology",
-      "dag/derivations/06_wdp/lean_receipts/wdp_guarded_schedule_topology_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_schedule_topology_verification.json"
     ],
     [
       "WitnessedDifference.CountingCost",
-      "dag/derivations/06_wdp/lean_receipts/wdp_counting_cost_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json"
     ],
     [
       "WitnessedDifference.CountingFailure",
-      "dag/derivations/06_wdp/lean_receipts/wdp_counting_failure_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json"
     ],
     [
       "WitnessedDifference.ReadoutPlurality",
-      "dag/derivations/06_wdp/lean_receipts/wdp_readout_plurality_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_readout_plurality_verification.json"
     ],
     [
       "WitnessedDifference.BookkeepingObstruction",
-      "dag/derivations/06_wdp/lean_receipts/wdp_bookkeeping_obstruction_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_bookkeeping_obstruction_verification.json"
     ],
     [
       "WitnessedDifference.TwoMoves",
-      "dag/derivations/06_wdp/lean_receipts/wdp_two_moves_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_two_moves_verification.json"
     ],
     [
       "WitnessedDifference.Descent",
-      "dag/derivations/06_wdp/lean_receipts/wdp_descent_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_descent_verification.json"
     ],
     [
       "WitnessedDifference.Difference",
-      "dag/derivations/06_wdp/lean_receipts/wdp_difference_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_difference_verification.json"
     ],
     [
       "WitnessedDifference.Measurement",
-      "dag/derivations/06_wdp/lean_receipts/wdp_measurement_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_measurement_verification.json"
     ],
     [
       "WitnessedDifference.Observer",
-      "dag/derivations/06_wdp/lean_receipts/wdp_observer_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_verification.json"
     ],
     [
       "WitnessedDifference.ObserverResolution",
-      "dag/derivations/06_wdp/lean_receipts/wdp_observer_resolution_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_resolution_verification.json"
     ],
     [
       "WitnessedDifference.PacketAdapter",
-      "dag/derivations/06_wdp/lean_receipts/wdp_packet_adapter_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_packet_adapter_verification.json"
     ],
     [
       "WitnessedDifference.PointedRelation",
-      "dag/derivations/06_wdp/lean_receipts/wdp_pointed_relation_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_pointed_relation_verification.json"
     ],
     [
       "WitnessedDifference.Probability",
-      "dag/derivations/06_wdp/lean_receipts/wdp_probability_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_probability_verification.json"
     ],
     [
       "WitnessedDifference.ReconstructionClassification",
-      "dag/derivations/06_wdp/lean_receipts/wdp_reconstruction_classification_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_reconstruction_classification_verification.json"
     ],
     [
       "WitnessedDifference.SemiringCoarseGraining",
-      "dag/derivations/06_wdp/lean_receipts/wdp_semiring_coarse_graining_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_semiring_coarse_graining_verification.json"
     ],
     [
       "WitnessedDifference.Succession",
-      "dag/derivations/06_wdp/lean_receipts/wdp_succession_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_succession_verification.json"
     ],
     [
       "WitnessedDifference.Symmetry",
-      "dag/derivations/06_wdp/lean_receipts/wdp_symmetry_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_symmetry_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch6",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch6_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json"
     ],
     [
       "ProjectionObstruction.CAQD.Core",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_caqd_core_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_core_verification.json"
     ],
     [
       "ProjectionObstruction.CAQD.Duhamel",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_caqd_duhamel_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_duhamel_verification.json"
     ],
     [
       "ProjectionObstruction.Curvature.CurvedDerivation",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_curvature_curved_derivation_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_curved_derivation_verification.json"
     ],
     [
       "ProjectionObstruction.DualWitness.WeakDuality",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_dual_witness_weak_duality_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_weak_duality_verification.json"
     ],
     [
       "ProjectionObstruction.DualWitness.ZeroGap",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_dual_witness_zero_gap_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json"
     ],
     [
       "ProjectionObstruction.Factorization.AuthorizationBoundary",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_authorization_boundary_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_authorization_boundary_verification.json"
     ],
     [
       "ProjectionObstruction.Factorization.ProjectionFactor",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_projection_factor_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_projection_factor_verification.json"
     ],
     [
       "ProjectionObstruction.Factorization.ShortTimeJets",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_short_time_jets_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_short_time_jets_verification.json"
     ],
     [
       "ProjectionObstruction.GaugeRigidity.CycleQuotient",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_gauge_rigidity_cycle_quotient_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_cycle_quotient_verification.json"
     ],
     [
       "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_gauge_rigidity_discrete_coordinate_l1_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_gauge_rigidity_discrete_coordinate_l1_verification.json"
     ],
     [
       "ProjectionObstruction.HigherCell.Theorem41_Idempotence",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_higher_cell_theorem41_idempotence_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem41_idempotence_verification.json"
     ],
     [
       "ProjectionObstruction.OperatorNorm.SchattenOrthogonal",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_operator_norm_schatten_orthogonal_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_operator_norm_schatten_orthogonal_verification.json"
     ],
     [
       "ProjectionObstruction.Presheaf.PrimeTriadRouter",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_presheaf_prime_triad_router_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_prime_triad_router_verification.json"
     ],
     [
       "ProjectionObstruction.Presheaf.SheafContextuality",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_presheaf_sheaf_contextuality_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_sheaf_contextuality_verification.json"
     ],
     [
       "ProjectionObstruction.Presheaf.StrictCompletion",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_presheaf_strict_completion_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_presheaf_strict_completion_verification.json"
     ],
     [
       "ProjectionObstruction.CAQD.ErrorBound",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_caqd_error_bound_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_error_bound_verification.json"
     ],
     [
       "ProjectionObstruction.CAQD.LocalDecomposition",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_caqd_local_decomposition_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_local_decomposition_verification.json"
     ],
     [
       "ProjectionObstruction.CAQD.ShortTimeRate",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_caqd_short_time_rate_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_caqd_short_time_rate_verification.json"
     ],
     [
       "ProjectionObstruction.Curvature.ReggeBianchi",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_curvature_regge_bianchi_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json"
     ],
     [
       "ProjectionObstruction.Curvature.SU2Curvature",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_curvature_su2_curvature_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_su2_curvature_verification.json"
     ],
     [
       "ProjectionObstruction.Factorization.EvalAuthFactor",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_eval_auth_factor_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_eval_auth_factor_verification.json"
     ],
     [
       "ProjectionObstruction.HigherCell.Theorem42_Isolation",
-      "dag/derivations/03_finite_obstruction/lean_receipts/po_higher_cell_theorem42_isolation_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.json"
     ],
     [
       "WitnessedDifference.AmplitudeBridge",
-      "dag/derivations/06_wdp/lean_receipts/wdp_amplitude_bridge_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_amplitude_bridge_verification.json"
     ],
     [
       "WitnessedDifference.BeliefGameQuotient",
-      "dag/derivations/06_wdp/lean_receipts/wdp_belief_game_quotient_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_belief_game_quotient_verification.json"
     ],
     [
       "WitnessedDifference.CARResponseWitness",
-      "dag/derivations/06_wdp/lean_receipts/wdp_car_response_witness_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_car_response_witness_verification.json"
     ],
     [
       "WitnessedDifference.CertifiedPreservers",
-      "dag/derivations/06_wdp/lean_receipts/wdp_certified_preservers_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_certified_preservers_verification.json"
     ],
     [
       "WitnessedDifference.CertifiedProgress",
-      "dag/derivations/06_wdp/lean_receipts/wdp_certified_progress_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_certified_progress_verification.json"
     ],
     [
       "WitnessedDifference.ClassicalCorner",
-      "dag/derivations/06_wdp/lean_receipts/wdp_classical_corner_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_classical_corner_verification.json"
     ],
     [
       "WitnessedDifference.ClassicalPackage",
-      "dag/derivations/06_wdp/lean_receipts/wdp_classical_package_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_classical_package_verification.json"
     ],
     [
       "WitnessedDifference.ComplexGrowth",
-      "dag/derivations/06_wdp/lean_receipts/wdp_complex_growth_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_complex_growth_verification.json"
     ],
     [
       "WitnessedDifference.ComponentCompletion",
-      "dag/derivations/06_wdp/lean_receipts/wdp_component_completion_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_component_completion_verification.json"
     ],
     [
       "WitnessedDifference.ComponentQuantum",
-      "dag/derivations/06_wdp/lean_receipts/wdp_component_quantum_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_component_quantum_verification.json"
     ],
     [
       "WitnessedDifference.ComponentRepair",
-      "dag/derivations/06_wdp/lean_receipts/wdp_component_repair_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_component_repair_verification.json"
     ],
     [
       "WitnessedDifference.ComponentReports",
-      "dag/derivations/06_wdp/lean_receipts/wdp_component_reports_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_component_reports_verification.json"
     ],
     [
       "WitnessedDifference.Composition",
-      "dag/derivations/06_wdp/lean_receipts/wdp_composition_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_composition_verification.json"
     ],
     [
       "WitnessedDifference.Core",
-      "dag/derivations/06_wdp/lean_receipts/wdp_core_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_core_verification.json"
     ],
     [
       "WitnessedDifference.DistinctImageCompletion",
-      "dag/derivations/06_wdp/lean_receipts/wdp_distinct_image_completion_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_distinct_image_completion_verification.json"
     ],
     [
       "WitnessedDifference.DyadicCompactOpen",
-      "dag/derivations/06_wdp/lean_receipts/wdp_dyadic_compact_open_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_dyadic_compact_open_verification.json"
     ],
     [
       "WitnessedDifference.EmpiricalModel",
-      "dag/derivations/06_wdp/lean_receipts/wdp_empirical_model_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_model_verification.json"
     ],
     [
       "WitnessedDifference.EmpiricalRepair",
-      "dag/derivations/06_wdp/lean_receipts/wdp_empirical_repair_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_repair_verification.json"
     ],
     [
       "WitnessedDifference.ExactProgressQuotient",
-      "dag/derivations/06_wdp/lean_receipts/wdp_exact_progress_quotient_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_exact_progress_quotient_verification.json"
     ],
     [
       "WitnessedDifference.ExecutableReasoning",
-      "dag/derivations/06_wdp/lean_receipts/wdp_executable_reasoning_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_executable_reasoning_verification.json"
     ],
     [
       "WitnessedDifference.FiniteHermitianization",
-      "dag/derivations/06_wdp/lean_receipts/wdp_finite_hermitianization_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_hermitianization_verification.json"
     ],
     [
       "WitnessedDifference.FiniteProcessComposition",
-      "dag/derivations/06_wdp/lean_receipts/wdp_finite_process_composition_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_process_composition_verification.json"
     ],
     [
       "WitnessedDifference.FiniteRouting",
-      "dag/derivations/06_wdp/lean_receipts/wdp_finite_routing_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_routing_verification.json"
     ],
     [
       "WitnessedDifference.FiniteStateEffectReadout",
-      "dag/derivations/06_wdp/lean_receipts/wdp_finite_state_effect_readout_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_state_effect_readout_verification.json"
     ],
     [
       "WitnessedDifference.GenesisIncidence",
-      "dag/derivations/06_wdp/lean_receipts/wdp_genesis_incidence_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_incidence_verification.json"
     ],
     [
       "WitnessedDifference.GuardedChainTransport",
-      "dag/derivations/06_wdp/lean_receipts/wdp_guarded_chain_transport_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_guarded_chain_transport_verification.json"
     ],
     [
       "WitnessedDifference.History",
-      "dag/derivations/06_wdp/lean_receipts/wdp_history_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_history_verification.json"
     ],
     [
       "WitnessedDifference.InstrumentAdapter",
-      "dag/derivations/06_wdp/lean_receipts/wdp_instrument_adapter_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_instrument_adapter_verification.json"
     ],
     [
       "WitnessedDifference.InstrumentRepeatability",
-      "dag/derivations/06_wdp/lean_receipts/wdp_instrument_repeatability_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_instrument_repeatability_verification.json"
     ],
     [
       "WitnessedDifference.Interference",
-      "dag/derivations/06_wdp/lean_receipts/wdp_interference_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_interference_verification.json"
     ],
     [
       "WitnessedDifference.LegacyObserverAdapters",
-      "dag/derivations/06_wdp/lean_receipts/wdp_legacy_observer_adapters_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_legacy_observer_adapters_verification.json"
     ],
     [
       "WitnessedDifference.LocalObservationCompletion",
-      "dag/derivations/06_wdp/lean_receipts/wdp_local_observation_completion_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_observation_completion_verification.json"
     ],
     [
       "WitnessedDifference.NativeFutureCompression",
-      "dag/derivations/06_wdp/lean_receipts/wdp_native_future_compression_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_native_future_compression_verification.json"
     ],
     [
       "WitnessedDifference.PolicyObserverAdapter",
-      "dag/derivations/06_wdp/lean_receipts/wdp_policy_observer_adapter_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_policy_observer_adapter_verification.json"
     ],
     [
       "WitnessedDifference.PresentationCompletion",
-      "dag/derivations/06_wdp/lean_receipts/wdp_presentation_completion_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_presentation_completion_verification.json"
     ],
     [
       "WitnessedDifference.PresentationDuality",
-      "dag/derivations/06_wdp/lean_receipts/wdp_presentation_duality_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_presentation_duality_verification.json"
     ],
     [
       "WitnessedDifference.ProjectiveFrameRigidity",
-      "dag/derivations/06_wdp/lean_receipts/wdp_projective_frame_rigidity_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_projective_frame_rigidity_verification.json"
     ],
     [
       "WitnessedDifference.ProposalAdmissionBridge",
-      "dag/derivations/06_wdp/lean_receipts/wdp_proposal_admission_bridge_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_proposal_admission_bridge_verification.json"
     ],
     [
       "WitnessedDifference.ProtectedCharacterQuotient",
-      "dag/derivations/06_wdp/lean_receipts/wdp_protected_character_quotient_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_protected_character_quotient_verification.json"
     ],
     [
       "WitnessedDifference.QuantumImports",
-      "dag/derivations/06_wdp/lean_receipts/wdp_quantum_imports_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_quantum_imports_verification.json"
     ],
     [
       "WitnessedDifference.RationalPhaseBoundary",
-      "dag/derivations/06_wdp/lean_receipts/wdp_rational_phase_boundary_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_rational_phase_boundary_verification.json"
     ],
     [
       "WitnessedDifference.RationalUnitaryReachability",
-      "dag/derivations/06_wdp/lean_receipts/wdp_rational_unitary_reachability_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_rational_unitary_reachability_verification.json"
     ],
     [
       "WitnessedDifference.RefinementFactorization",
-      "dag/derivations/06_wdp/lean_receipts/wdp_refinement_factorization_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_refinement_factorization_verification.json"
     ],
     [
       "WitnessedDifference.RejectionReuse",
-      "dag/derivations/06_wdp/lean_receipts/wdp_rejection_reuse_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_rejection_reuse_verification.json"
     ],
     [
       "WitnessedDifference.RelationLaws",
-      "dag/derivations/06_wdp/lean_receipts/wdp_relation_laws_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_relation_laws_verification.json"
     ],
     [
       "WitnessedDifference.Routing",
-      "dag/derivations/06_wdp/lean_receipts/wdp_routing_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_routing_verification.json"
     ],
     [
       "WitnessedDifference.SemiringTransport",
-      "dag/derivations/06_wdp/lean_receipts/wdp_semiring_transport_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_semiring_transport_verification.json"
     ],
     [
       "WitnessedDifference.ToleranceAdapter",
-      "dag/derivations/06_wdp/lean_receipts/wdp_tolerance_adapter_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_tolerance_adapter_verification.json"
     ],
     [
       "WitnessedDifference.ToricSyndromeCorrespondence",
-      "dag/derivations/06_wdp/lean_receipts/wdp_toric_syndrome_correspondence_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_toric_syndrome_correspondence_verification.json"
     ],
     [
       "WitnessedDifference.TransferLaws",
-      "dag/derivations/06_wdp/lean_receipts/wdp_transfer_laws_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_transfer_laws_verification.json"
     ],
     [
       "WitnessedDifference.TrotterObservableFiltering",
-      "dag/derivations/06_wdp/lean_receipts/wdp_trotter_observable_filtering_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_observable_filtering_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch2",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch2_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch2_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch3",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch3_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch3_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch4",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch4_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch4_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch5",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch5_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch5_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch7",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch7_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch7_verification.json"
     ],
     [
       "WitnessedDifference.WdpBatch8",
-      "dag/derivations/06_wdp/lean_receipts/wdp_batch8_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch8_verification.json"
     ],
     [
       "WitnessedDifference.WitnessedReasoning",
-      "dag/derivations/06_wdp/lean_receipts/wdp_witnessed_reasoning_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_witnessed_reasoning_verification.json"
     ],
     [
       "OmegaCodex.Core",
-      "dag/derivations/06_wdp/lean_receipts/omega_codex_core_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_core_verification.json"
     ],
     [
       "OmegaCodex.Recovery",
-      "dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_recovery_verification.json"
     ],
     [
       "OmegaCodex.Bridge",
-      "dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_bridge_verification.json"
     ],
     [
       "WitnessedDifference.IdentificationObstruction",
-      "dag/derivations/01_pregenesis/lean_receipts/wdp_identification_obstruction_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json"
     ],
     [
       "WitnessedDifference.PairExcessCost",
-      "dag/derivations/09_information/lean_receipts/wdp_pair_excess_cost_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_pair_excess_cost_verification.json"
     ],
     [
       "WitnessedDifference.LocalToGlobalConfluence",
-      "dag/derivations/06_wdp_presentation/lean_receipts/wdp_local_to_global_confluence_verification.json"
+      "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json"
     ],
     [
       "WitnessedDifference.ApartnessSchemaPrices",
-      "dag/derivations/01_pregenesis/lean_receipts/wdp_apartness_schema_prices_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json"
     ],
     [
       "WitnessedDifference.GeneralBoundaryCancellation",
-      "dag/derivations/integration/lean_receipts/wdp_general_boundary_cancellation_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_general_boundary_cancellation_verification.json"
     ],
     [
       "RequirementChannel",
-      "dag/derivations/integration/lean_receipts/requirement_channel_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/requirement_channel_verification.json"
     ],
     [
       "AdmissionAcyclicity",
-      "dag/derivations/08_succession/lean_receipts/admission_acyclicity_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json"
     ],
     [
       "WitnessedDifference.CabelloParity",
-      "dag/derivations/integration/lean_receipts/wdp_cabello_parity_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_cabello_parity_verification.json"
     ],
     [
       "WitnessedDifference.ObstructionReadings",
-      "dag/derivations/08_succession/lean_receipts/wdp_obstruction_readings_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json"
     ],
     [
       "WitnessedDifference.ObstructionProtocolWitnesses",
-      "dag/derivations/08_succession/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_protocol_witnesses_verification.json"
     ],
     [
       "WitnessedDifference.GaugeCostDistance",
-      "dag/derivations/09_information/lean_receipts/wdp_gauge_cost_distance_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_gauge_cost_distance_verification.json"
     ],
     [
       "WitnessedDifference.TriangleBlindness",
-      "dag/derivations/09_information/lean_receipts/wdp_triangle_blindness_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_triangle_blindness_verification.json"
     ],
     [
       "WitnessedDifference.TwoRelationChangeCost",
-      "dag/derivations/09_information/lean_receipts/wdp_two_relation_change_cost_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_two_relation_change_cost_verification.json"
     ],
     [
       "LocalStrategyCapacity",
-      "dag/derivations/09_information/lean_receipts/local_strategy_capacity_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/local_strategy_capacity_verification.json"
     ],
     [
       "WitnessedDifference.FamilyKnowledge",
-      "dag/derivations/09_information/lean_receipts/wdp_family_knowledge_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json"
     ],
     [
       "WitnessedDifference.PointedInitiality",
-      "dag/derivations/01_pregenesis/lean_receipts/wdp_pointed_initiality_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json"
     ],
     [
       "WitnessedDifference.NineReadings",
-      "dag/derivations/01_pregenesis/lean_receipts/wdp_nine_readings_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json"
     ],
     [
       "RuleCoverageBlindness",
-      "dag/derivations/06_wdp/lean_receipts/rule_coverage_blindness_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json"
     ],
     [
       "Regime4Renaming",
-      "dag/derivations/integration/lean_receipts/regime4_renaming_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json"
     ],
     [
       "WitnessedDifference.RungIso",
-      "dag/derivations/integration/lean_receipts/wdp_rung_iso_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_rung_iso_verification.json"
     ],
     [
       "WitnessedDifference.DiscreteNoetherLadder",
-      "dag/derivations/integration/lean_receipts/wdp_discrete_noether_ladder_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_discrete_noether_ladder_verification.json"
     ],
     [
       "WitnessedDifference.DiagonalFlip",
-      "dag/derivations/integration/lean_receipts/wdp_diagonal_flip_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_diagonal_flip_verification.json"
     ],
     [
       "WitnessedDifference.ObserverRedundancy",
-      "dag/derivations/09_information/lean_receipts/wdp_observer_redundancy_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_observer_redundancy_verification.json"
     ],
     [
       "WitnessedDifference.ObserverVisibility",
-      "dag/derivations/09_information/lean_receipts/wdp_observer_visibility_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_observer_visibility_verification.json"
     ],
     [
       "WitnessedDifference.PhaseMultiplicity",
-      "dag/derivations/09_information/lean_receipts/wdp_phase_multiplicity_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_phase_multiplicity_verification.json"
     ],
     [
       "HornSoundnessTransfer",
-      "dag/derivations/01_pregenesis/lean_receipts/horn_soundness_transfer_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json"
     ],
     [
       "WitnessedDifference.FiniteCommutatorTrace",
-      "dag/derivations/integration/lean_receipts/wdp_finite_commutator_trace_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_finite_commutator_trace_verification.json"
     ],
     [
       "WitnessedDifference.CycleL1Minimum",
-      "dag/derivations/integration/lean_receipts/wdp_cycle_l1_minimum_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_cycle_l1_minimum_verification.json"
     ],
     [
       "ProjectionObstruction.DualWitness.GeneralCertificate",
-      "dag/derivations/integration/lean_receipts/po_dual_witness_general_certificate_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_general_certificate_verification.json"
     ],
     [
       "WitnessedDifference.ContextParityCertificates",
-      "dag/derivations/integration/lean_receipts/wdp_context_parity_certificates_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_context_parity_certificates_verification.json"
     ],
     [
       "WitnessedDifference.ActionSufficiency",
-      "dag/derivations/09_information/lean_receipts/wdp_action_sufficiency_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_action_sufficiency_verification.json"
     ],
     [
       "WitnessedDifference.UniversalImageDescent",
-      "dag/derivations/06_wdp_presentation/lean_receipts/wdp_universal_image_descent_verification.json"
+      "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json"
     ],
     [
       "WitnessedDifference.RepresentativeCalibration",
-      "dag/derivations/09_information/lean_receipts/wdp_representative_calibration_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_representative_calibration_verification.json"
     ],
     [
       "ProjectionObstruction.Curvature.CurvatureCochain",
-      "dag/derivations/integration/lean_receipts/po_curvature_curvature_cochain_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/po_curvature_curvature_cochain_verification.json"
     ],
     [
       "WitnessedDifference.ToleranceHolonomyBound",
-      "dag/derivations/integration/lean_receipts/wdp_tolerance_holonomy_bound_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_tolerance_holonomy_bound_verification.json"
     ],
     [
       "PricedObservation",
-      "dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json"
+      "dag/derivations/03_finite_obstruction/evidence/lean_receipts/priced_observation_verification.json"
     ],
     [
       "WitnessedDifference.ProbeAcquisition",
-      "dag/derivations/09_information/lean_receipts/wdp_probe_acquisition_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_probe_acquisition_verification.json"
     ],
     [
       "WitnessedDifference.ScopedAuthorization",
-      "dag/derivations/integration/lean_receipts/wdp_scoped_authorization_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_scoped_authorization_verification.json"
     ],
     [
       "WitnessedDifference.Regime4Uncollapse",
-      "dag/derivations/06_wdp/lean_receipts/wdp_regime4_uncollapse_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_regime4_uncollapse_verification.json"
     ],
     [
       "WitnessedDifference.PathDependentCost",
-      "dag/derivations/09_information/lean_receipts/wdp_path_dependent_cost_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_path_dependent_cost_verification.json"
     ],
     [
       "WitnessedDifference.PrefixThreads",
-      "dag/derivations/08_succession/lean_receipts/wdp_prefix_threads_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_threads_verification.json"
     ],
     [
       "WitnessedDifference.SimulationCycleCollapse",
-      "dag/derivations/08_succession/lean_receipts/wdp_simulation_cycle_collapse_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_simulation_cycle_collapse_verification.json"
     ],
     [
       "WitnessedDifference.FootprintCommutation",
-      "dag/derivations/integration/lean_receipts/wdp_footprint_commutation_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_footprint_commutation_verification.json"
     ],
     [
       "WitnessedDifference.CancellationCertificate",
-      "dag/derivations/08_succession/lean_receipts/wdp_cancellation_certificate_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_cancellation_certificate_verification.json"
     ],
     [
       "WitnessedDifference.FamilyClosureNaturality",
-      "dag/derivations/integration/lean_receipts/wdp_family_closure_naturality_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_family_closure_naturality_verification.json"
     ],
     [
       "WitnessedDifference.FamilyEmbedding",
-      "dag/derivations/integration/lean_receipts/wdp_family_embedding_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_family_embedding_verification.json"
     ],
     [
       "WitnessedDifference.NaturalSectionHolonomy",
-      "dag/derivations/integration/lean_receipts/wdp_natural_section_holonomy_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_natural_section_holonomy_verification.json"
     ],
     [
       "WitnessedDifference.ChordSquareRepairPrice",
-      "dag/derivations/integration/lean_receipts/wdp_chord_square_repair_price_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_chord_square_repair_price_verification.json"
     ],
     [
       "WitnessedDifference.RungRoundCounts",
-      "dag/derivations/08_succession/lean_receipts/wdp_rung_round_counts_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json"
     ],
     [
       "WitnessedDifference.GenesisIsoTransport",
-      "dag/derivations/integration/lean_receipts/wdp_genesis_iso_transport_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_genesis_iso_transport_verification.json"
     ],
     [
       "WitnessedDifference.StakeDemandInertia",
-      "dag/derivations/08_succession/lean_receipts/wdp_stake_demand_inertia_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_stake_demand_inertia_verification.json"
     ],
     [
       "WitnessedDifference.TwoNessFloor",
-      "dag/derivations/08_succession/lean_receipts/wdp_two_ness_floor_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_two_ness_floor_verification.json"
     ],
     [
       "WitnessedDifference.SeparationNeedsMention",
-      "dag/derivations/06_wdp/lean_receipts/wdp_separation_needs_mention_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_separation_needs_mention_verification.json"
     ],
     [
       "WitnessedDifference.RungSuccessionCount",
-      "dag/derivations/08_succession/lean_receipts/wdp_rung_succession_count_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_succession_count_verification.json"
     ],
     [
       "WitnessedDifference.BinaryVisibility",
-      "dag/derivations/06_wdp/lean_receipts/wdp_binary_visibility_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_binary_visibility_verification.json"
     ],
     [
       "WitnessedDifference.RungAutomorphismMeet",
-      "dag/derivations/integration/lean_receipts/wdp_rung_automorphism_meet_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_rung_automorphism_meet_verification.json"
     ],
     [
       "WitnessedDifference.LawfulDiagonal",
-      "dag/derivations/integration/lean_receipts/wdp_lawful_diagonal_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_lawful_diagonal_verification.json"
     ],
     [
       "InterpreterVerdict",
-      "dag/derivations/integration/lean_receipts/interpreter_verdict_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/interpreter_verdict_verification.json"
     ],
     [
       "WitnessedDifference.FeedbackRecordCost",
-      "dag/derivations/09_information/lean_receipts/wdp_feedback_record_cost_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_feedback_record_cost_verification.json"
     ],
     [
       "WitnessedDifference.FeedbackRecordReach",
-      "dag/derivations/08_succession/lean_receipts/wdp_feedback_record_reach_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_feedback_record_reach_verification.json"
     ],
     [
       "WitnessedDifference.IdentificationUndo",
-      "dag/derivations/08_succession/lean_receipts/wdp_identification_undo_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json"
     ],
     [
       "WitnessedDifference.CarryingMapObstruction",
-      "dag/derivations/08_succession/lean_receipts/wdp_carrying_map_obstruction_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_carrying_map_obstruction_verification.json"
     ],
     [
       "WitnessedDifference.FilledMarkCost",
-      "dag/derivations/09_information/lean_receipts/wdp_filled_mark_cost_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_filled_mark_cost_verification.json"
     ],
     [
       "WitnessedDifference.AdditiveReachContainment",
-      "dag/derivations/08_succession/lean_receipts/wdp_additive_reach_containment_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_additive_reach_containment_verification.json"
     ],
     [
       "ProjectionObstruction.DualWitness.CertificateCountermodels",
-      "dag/derivations/integration/lean_receipts/po_dual_witness_certificate_countermodels_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_certificate_countermodels_verification.json"
     ],
     [
       "WitnessedDifference.ObserverCoverage",
-      "dag/derivations/09_information/lean_receipts/wdp_observer_coverage_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_observer_coverage_verification.json"
     ],
     [
       "WitnessedDifference.AdaptiveQueryBudget",
-      "dag/derivations/09_information/lean_receipts/wdp_adaptive_query_budget_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_adaptive_query_budget_verification.json"
     ],
     [
       "WitnessedDifference.FiberMinimaxAcceptor",
-      "dag/derivations/09_information/lean_receipts/wdp_fiber_minimax_acceptor_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_fiber_minimax_acceptor_verification.json"
     ],
     [
       "ReportGroundedImprovement",
-      "dag/derivations/09_information/lean_receipts/report_grounded_improvement_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/report_grounded_improvement_verification.json"
     ],
     [
       "WitnessedDifference.SignedGraphBalance",
-      "dag/derivations/06_wdp/lean_receipts/wdp_signed_graph_balance_verification.json"
+      "dag/derivations/06_wdp/evidence/lean_receipts/wdp_signed_graph_balance_verification.json"
     ],
     [
       "WitnessedDifference.InvolutionCancellation",
-      "dag/derivations/08_succession/lean_receipts/wdp_involution_cancellation_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_involution_cancellation_verification.json"
     ],
     [
       "WitnessedDifference.DetectorAdmissionLemmas",
-      "dag/derivations/09_information/lean_receipts/wdp_detector_admission_lemmas_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_detector_admission_lemmas_verification.json"
     ],
     [
       "WitnessedDifference.KernelJoin",
-      "dag/derivations/06_wdp_presentation/lean_receipts/wdp_kernel_join_verification.json"
+      "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_kernel_join_verification.json"
     ],
     [
       "WitnessedDifference.AnnulusRepairMinimum",
-      "dag/derivations/integration/lean_receipts/wdp_annulus_repair_minimum_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_annulus_repair_minimum_verification.json"
     ],
     [
       "WitnessedDifference.RecordDetermination",
-      "dag/derivations/09_information/lean_receipts/wdp_record_determination_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_record_determination_verification.json"
     ],
     [
       "WitnessedDifference.TseitinParity",
-      "dag/derivations/integration/lean_receipts/wdp_tseitin_parity_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_tseitin_parity_verification.json"
     ],
     [
       "WitnessedDifference.EvaluatorGluingDefect",
-      "dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_evaluator_gluing_defect_verification.json"
     ],
     [
       "WitnessedDifference.CompletionRelativeObstruction",
-      "dag/derivations/06_wdp_presentation/lean_receipts/wdp_completion_relative_obstruction_verification.json"
+      "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json"
     ],
     [
       "WitnessedDifference.CfNegativeMassFixtures",
-      "dag/derivations/integration/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_cf_negative_mass_fixtures_verification.json"
     ],
     [
       "FiniteToContinuum.FiniteCyclicDuality",
-      "dag/derivations/08_finite_to_continuum/lean_receipts/ftc_finite_cyclic_duality_verification.json"
+      "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_finite_cyclic_duality_verification.json"
     ],
     [
       "FiniteToContinuum.CharacterOrthogonality",
-      "dag/derivations/08_finite_to_continuum/lean_receipts/ftc_character_orthogonality_verification.json"
+      "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json"
     ],
     [
       "FiniteToContinuum.DyadicCharacterStabilization",
-      "dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_character_stabilization_verification.json"
+      "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json"
     ],
     [
       "FiniteToContinuum.DyadicDualThreads",
-      "dag/derivations/08_finite_to_continuum/lean_receipts/ftc_dyadic_dual_threads_verification.json"
+      "dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json"
     ],
     [
       "FiniteToContinuum.CochainSymmetry",
-      "dag/derivations/integration/lean_receipts/ftc_cochain_symmetry_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/ftc_cochain_symmetry_verification.json"
     ],
     [
       "FiniteToContinuum.EnclosureAlgebra",
-      "dag/derivations/integration/lean_receipts/ftc_enclosure_algebra_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json"
     ],
     [
       "Computation.Rewriting",
-      "dag/derivations/07_computation/lean_receipts/computation_rewriting_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_rewriting_verification.json"
     ],
     [
       "Computation.BooleFromDifference",
-      "dag/derivations/07_computation/lean_receipts/computation_boole_from_difference_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_boole_from_difference_verification.json"
     ],
     [
       "Computation.BinaryCoding",
-      "dag/derivations/07_computation/lean_receipts/computation_binary_coding_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_binary_coding_verification.json"
     ],
     [
       "Computation.CircuitCounting",
-      "dag/derivations/07_computation/lean_receipts/computation_circuit_counting_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_circuit_counting_verification.json"
     ],
     [
       "Computation.WordRewriting",
-      "dag/derivations/07_computation/lean_receipts/computation_word_rewriting_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_word_rewriting_verification.json"
     ],
     [
       "Computation.TuringRewriting",
-      "dag/derivations/07_computation/lean_receipts/computation_turing_rewriting_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_turing_rewriting_verification.json"
     ],
     [
       "Computation.DiagonalHalting",
-      "dag/derivations/07_computation/lean_receipts/computation_diagonal_halting_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_diagonal_halting_verification.json"
     ],
     [
       "Computation.AuthorizationBoundary",
-      "dag/derivations/07_computation/lean_receipts/computation_authorization_boundary_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_boundary_verification.json"
     ],
     [
       "Computation.AuthorizationMachines",
-      "dag/derivations/07_computation/lean_receipts/computation_authorization_machines_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_machines_verification.json"
     ],
     [
       "Computation.PolyTimeClasses",
-      "dag/derivations/07_computation/lean_receipts/computation_poly_time_classes_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_poly_time_classes_verification.json"
     ],
     [
       "Computation.TagColouring",
-      "dag/derivations/07_computation/lean_receipts/computation_tag_colouring_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_tag_colouring_verification.json"
     ],
     [
       "Computation.SignedSumCount",
-      "dag/derivations/07_computation/lean_receipts/computation_signed_sum_count_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_signed_sum_count_verification.json"
     ],
     [
       "Computation.FaultToleranceRecurrences",
-      "dag/derivations/07_computation/lean_receipts/computation_fault_tolerance_recurrences_verification.json"
+      "dag/derivations/29_computation/evidence/lean_receipts/computation_fault_tolerance_recurrences_verification.json"
     ],
     [
       "WitnessedDifference.RelativePhaseWitness",
-      "dag/derivations/integration/lean_receipts/wdp_relative_phase_witness_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_relative_phase_witness_verification.json"
     ],
     [
       "WitnessedDifference.RelativeHolonomyBridge",
-      "dag/derivations/integration/lean_receipts/wdp_relative_holonomy_bridge_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_relative_holonomy_bridge_verification.json"
     ],
     [
       "WitnessedDifference.LeibnizianGraph",
-      "dag/derivations/integration/lean_receipts/wdp_leibnizian_graph_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_leibnizian_graph_verification.json"
     ],
     [
       "WitnessedDifference.DiscreteFisher",
-      "dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_discrete_fisher_verification.json"
     ],
     [
       "WitnessedDifference.ExchangeSignCharacter",
-      "dag/derivations/01_pregenesis/lean_receipts/wdp_exchange_sign_character_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json"
     ],
     [
       "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy",
-      "dag/derivations/integration/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/po_curvature_group_plaquette_holonomy_verification.json"
     ],
     [
       "WitnessedDifference.WalkTransportCovariance",
-      "dag/derivations/integration/lean_receipts/wdp_walk_transport_covariance_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_walk_transport_covariance_verification.json"
     ],
     [
       "WitnessedDifference.DiscreteHodgeSplit",
-      "dag/derivations/integration/lean_receipts/wdp_discrete_hodge_split_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_discrete_hodge_split_verification.json"
     ],
     [
       "WitnessedDifference.ChshRepairFloor",
-      "dag/derivations/integration/lean_receipts/wdp_chsh_repair_floor_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_chsh_repair_floor_verification.json"
     ],
     [
       "WitnessedDifference.ContextualFractionCertificates",
-      "dag/derivations/integration/lean_receipts/wdp_contextual_fraction_certificates_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_contextual_fraction_certificates_verification.json"
     ],
     [
       "ProjectionObstruction.DualWitness.LinearCertificates",
-      "dag/derivations/integration/lean_receipts/po_dual_witness_linear_certificates_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_linear_certificates_verification.json"
     ],
     [
       "ProjectionObstruction.DualWitness.CombinatorialCertificates",
-      "dag/derivations/integration/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json"
     ],
     [
       "WitnessedDifference.TorsionPairingCertificate",
-      "dag/derivations/integration/lean_receipts/wdp_torsion_pairing_certificate_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_torsion_pairing_certificate_verification.json"
     ],
     [
       "WitnessedDifference.ToricCodeSmallSurfaces",
-      "dag/derivations/integration/lean_receipts/wdp_toric_code_small_surfaces_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_toric_code_small_surfaces_verification.json"
     ],
     [
       "WitnessedDifference.Z2Associator",
-      "dag/derivations/integration/lean_receipts/wdp_z2_associator_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_z2_associator_verification.json"
     ],
     [
       "WitnessedDifference.ForwardDifferenceCertificates",
-      "dag/derivations/integration/lean_receipts/wdp_forward_difference_certificates_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_forward_difference_certificates_verification.json"
     ],
     [
       "WitnessedDifference.PrefixEndpointAdmissibility",
-      "dag/derivations/08_succession/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_prefix_endpoint_admissibility_verification.json"
     ],
     [
       "SideRecordMinimum",
-      "dag/derivations/09_information/lean_receipts/side_record_minimum_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/side_record_minimum_verification.json"
     ],
     [
       "Computation.SeparatedWordsStateBound",
-      "dag/derivations/integration/lean_receipts/computation_separated_words_state_bound_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/computation_separated_words_state_bound_verification.json"
     ],
     [
       "Computation.SortingNetworkObstructions",
-      "dag/derivations/integration/lean_receipts/computation_sorting_network_obstructions_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/computation_sorting_network_obstructions_verification.json"
     ],
     [
       "WitnessedDifference.MinkowskiRepair",
-      "dag/derivations/integration/lean_receipts/wdp_minkowski_repair_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_minkowski_repair_verification.json"
     ],
     [
       "WitnessedDifference.AdjointProbing",
-      "dag/derivations/09_information/lean_receipts/wdp_adjoint_probing_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_adjoint_probing_verification.json"
     ],
     [
       "WitnessedDifference.DetectorCarrierCollapse",
-      "dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_detector_carrier_collapse_verification.json"
     ],
     [
       "WitnessedDifference.ZeroObstructionWithoutFidelity",
-      "dag/derivations/integration/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json"
     ],
     [
       "WitnessedDifference.ForcedSignSlackness",
-      "dag/derivations/integration/lean_receipts/wdp_forced_sign_slackness_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_forced_sign_slackness_verification.json"
     ],
     [
       "WitnessedDifference.HollowSphereDualities",
-      "dag/derivations/integration/lean_receipts/wdp_hollow_sphere_dualities_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_hollow_sphere_dualities_verification.json"
     ],
     [
       "WitnessedDifference.RationalRepairMinima",
-      "dag/derivations/integration/lean_receipts/wdp_rational_repair_minima_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_rational_repair_minima_verification.json"
     ],
     [
       "WitnessedDifference.DecoderMinimax",
-      "dag/derivations/09_information/lean_receipts/wdp_decoder_minimax_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_decoder_minimax_verification.json"
     ],
     [
       "WitnessedDifference.PrimitivePassage",
-      "dag/derivations/08_succession/lean_receipts/wdp_primitive_passage_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_primitive_passage_verification.json"
     ],
     [
       "WitnessedDifference.SinkTotalisedDynamics",
-      "dag/derivations/08_succession/lean_receipts/wdp_sink_totalised_dynamics_verification.json"
+      "dag/derivations/08_succession/evidence/lean_receipts/wdp_sink_totalised_dynamics_verification.json"
     ],
     [
       "WitnessedDifference.SignatureCensus",
-      "dag/derivations/09_information/lean_receipts/wdp_signature_census_verification.json"
+      "dag/derivations/09_information/evidence/lean_receipts/wdp_signature_census_verification.json"
     ],
     [
       "WitnessedDifference.SmithCertificate",
-      "dag/derivations/integration/lean_receipts/wdp_smith_certificate_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_smith_certificate_verification.json"
     ],
     [
       "WitnessedDifference.F2WitnessTrichotomy",
-      "dag/derivations/integration/lean_receipts/wdp_f2_witness_trichotomy_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_f2_witness_trichotomy_verification.json"
     ],
     [
       "WitnessedDifference.GammaReconciliation",
-      "dag/derivations/integration/lean_receipts/wdp_gamma_reconciliation_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_gamma_reconciliation_verification.json"
     ],
     [
       "WitnessedDifference.GroupoidCoordinates",
-      "dag/derivations/integration/lean_receipts/wdp_groupoid_coordinates_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_groupoid_coordinates_verification.json"
     ],
     [
       "WitnessedDifference.PointingFloor",
-      "dag/derivations/01_pregenesis/lean_receipts/wdp_pointing_floor_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json"
     ],
     [
       "WitnessedDifference.MorphismClasses",
-      "dag/derivations/01_pregenesis/lean_receipts/wdp_morphism_classes_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json"
     ],
     [
       "WitnessedDifference.Beginning",
-      "dag/derivations/01_pregenesis/lean_receipts/wdp_beginning_verification.json"
+      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json"
     ],
     [
       "WitnessedDifference.TsirelsonOperatorSOS",
-      "dag/derivations/integration/lean_receipts/wdp_tsirelson_operator_sos_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_tsirelson_operator_sos_verification.json"
     ],
     [
       "WitnessedDifference.NoCloningStorage",
-      "dag/derivations/integration/lean_receipts/wdp_no_cloning_storage_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_no_cloning_storage_verification.json"
     ],
     [
       "WitnessedDifference.LocalTomographyTensor",
-      "dag/derivations/integration/lean_receipts/wdp_local_tomography_tensor_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_local_tomography_tensor_verification.json"
     ],
     [
       "WitnessedDifference.PauliStrings",
-      "dag/derivations/integration/lean_receipts/wdp_pauli_strings_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_pauli_strings_verification.json"
     ],
     [
       "WitnessedDifference.CarJordanWigner",
-      "dag/derivations/integration/lean_receipts/wdp_car_jordan_wigner_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_car_jordan_wigner_verification.json"
     ],
     [
       "WitnessedDifference.DropOneImports",
-      "dag/derivations/integration/lean_receipts/wdp_drop_one_imports_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_drop_one_imports_verification.json"
     ],
     [
       "WitnessedDifference.ShadowPhaseBlindDescent",
-      "dag/derivations/integration/lean_receipts/wdp_shadow_phase_blind_descent_verification.json"
+      "dag/derivations/integration/evidence/lean_receipts/wdp_shadow_phase_blind_descent_verification.json"
     ]
   ],
   "new_terms_catalog": [
@@ -1327,7 +1327,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CountingCost.lean",
         "lean_module": "WitnessedDifference.CountingCost",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_counting_cost_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",
         "lean_theorems": [
           "iabs_nonneg",
           "iabs_of_nonneg",
@@ -1366,7 +1366,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_counting_failure_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
         "lean_theorems": [
           "tbl_nonneg",
           "tbl_normalised",
@@ -1405,7 +1405,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_counting_failure_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
         "lean_theorems": [
           "independent_of_probe",
           "independence_not_symmetric"
@@ -1440,7 +1440,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/CountingFailure.lean",
         "lean_module": "WitnessedDifference.CountingFailure",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_counting_failure_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_failure_verification.json",
         "lean_theorems": [
           "ceiling_table_violates_capacity",
           "all_agree_table_respects_capacity",
@@ -1480,7 +1480,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/ReadoutPlurality.lean",
         "lean_module": "WitnessedDifference.ReadoutPlurality",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_readout_plurality_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_readout_plurality_verification.json",
         "lean_theorems": [
           "quadratic_conserved_two_sector",
           "quartic_not_conserved_two_sector",
@@ -1523,7 +1523,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/BookkeepingObstruction.lean",
         "lean_module": "WitnessedDifference.BookkeepingObstruction",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_bookkeeping_obstruction_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_bookkeeping_obstruction_verification.json",
         "lean_theorems": [
           "nonneg_pairs_self_dual",
           "nonneg_splits_with_zero_pairing",
@@ -1563,7 +1563,7 @@
       "artifacts": {
         "lean_file": "lean4/WitnessedDifference/TwoMoves.lean",
         "lean_module": "WitnessedDifference.TwoMoves",
-        "receipt_json": "dag/derivations/06_wdp/lean_receipts/wdp_two_moves_verification.json",
+        "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_two_moves_verification.json",
         "lean_theorems": [
           "upper_implies_law",
           "polar_additive",

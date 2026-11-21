@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.TwoRelationChangeCost"
 lean_file: "lean4/WitnessedDifference/TwoRelationChangeCost.lean"
-receipt: "dag/derivations/09_information/lean_receipts/wdp_two_relation_change_cost_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_two_relation_change_cost_verification.json"
 parents:
   - "OWE-01"
   - "OWE-03"
@@ -68,7 +68,7 @@ Step 6 (reachability and fixtures). `reach_exact_iff` (hypotheses `G.WF`, `H.WF`
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.TwoRelationChangeCost` in `lean4/WitnessedDifference/TwoRelationChangeCost.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_two_relation_change_cost_verification.json`: the receipt records 39 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 26; none: 9; propext: 4. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.TwoRelationChangeCost` in `lean4/WitnessedDifference/TwoRelationChangeCost.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_two_relation_change_cost_verification.json`: the receipt records 39 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 26; none: 9; propext: 4. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 39 theorems of the receipt are bound to this node.
 

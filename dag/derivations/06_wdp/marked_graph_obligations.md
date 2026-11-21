@@ -28,4 +28,4 @@ The OWE-112 mutation proposed replacing the bound on a first distinguishing radi
 
 The original test list also requested a twelve-vertex example in Lean. DER-16041 proves the forward behavioral implication in Lean and checks the twelve-vertex converse example in Rust. For OWE-115, the catalogue comparison of the first variety covers powers one and two. The order-seven extremum concerns the second variety, V′.
 
-[Lean statements](../../../lean4/WitnessedDifference/MarkedGraphBounds.lean) · [Lean receipt](lean_receipts/marked_graph_bounds_verification.json) · [Rust replay](../../../code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs) · [Barbour and Smolin, §§4–5](https://arxiv.org/pdf/hep-th/9203041)
+[Lean statements](../../../lean4/WitnessedDifference/MarkedGraphBounds.lean) · [Lean receipt](evidence/lean_receipts/marked_graph_bounds_verification.json) · [Rust replay](../../../code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs) · [Barbour and Smolin, §§4–5](https://arxiv.org/pdf/hep-th/9203041)

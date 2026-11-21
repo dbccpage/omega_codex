@@ -21,15 +21,15 @@ use std::sync::OnceLock;
 const NOTE: &str = "dag/derivations/10_snf_retirement/m9_bqnf_slice.md";
 const TEST_RS: &str = "code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs";
 const RUST_MODULE: &str = "code/rust/src/checks/checks_g03/src/bqnf_slice.rs";
-const AXIOMS_REPORT: &str = "dag/derivations/10_snf_retirement/axioms_report.txt";
+const AXIOMS_REPORT: &str = "dag/derivations/10_snf_retirement/evidence/axioms_report.txt";
 const SLICE_HASH: &str = "2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341";
 const SLICE_COMMIT: &str = "eae17dd09e441288aaea7ace9d5f1c1859abb0ee";
 const EXT_HASH: &str = "655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e";
 const EXT_COMMIT: &str = "73d3df71801edd9119c75c4ff7b744254c79ec04";
 const WORK_SLICE: &str = "lean4/SnfRetirement/BqnfSlice.lean";
 const WORK_EXT: &str = "lean4/SnfRetirement/ExternalBqnf.lean";
-const SLICE_RECEIPT: &str = "dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json";
-const EXT_RECEIPT: &str = "dag/derivations/10_snf_retirement/lean_receipts/external_bqnf_verification.json";
+const SLICE_RECEIPT: &str = "dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json";
+const EXT_RECEIPT: &str = "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json";
 
 /// One m9 node: its theorems, and the historical obligation it discharges.
 struct Spec {

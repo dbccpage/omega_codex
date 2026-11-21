@@ -2,7 +2,7 @@
 
 Module: `lean4/WitnessedDifference/ExternalWitness.lean`, DAG node DER-337. The admission it
 tests, and the open question it raises, are recorded as OWE-117.
-Receipt: `dag/derivations/integration/lean_receipts/wdp_external_witness_verification.json` (32 theorems; 26 use no axiom, 3 use
+Receipt: `dag/derivations/integration/evidence/lean_receipts/wdp_external_witness_verification.json` (32 theorems; 26 use no axiom, 3 use
 `propext` only, 3 use `Quot.sound` only; no `Classical.choice`). The only import is DER-102
 (`WitnessedDifference.PointedInitiality`).
 

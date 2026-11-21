@@ -40,7 +40,7 @@ Thirty-two corrupted tables test map identity/image, class counts, both class-la
 - [Lean](../../../lean4/WitnessedDifference/LggrICarrierKernel.lean), [receipt](der_9121/evidence/lean.json), [types and axioms](der_9121/evidence/theorem_types.txt).
 - [Source custody](der_9121/evidence/source_custody.json), [historical replay](der_9121/evidence/LegacyProofAudit.lean), [historical log](der_9121/evidence/legacy_proof_audit.txt), [legacy checker reference](der_9121/evidence/legacy_checker_reference.json).
 - [Rust](../../../code/rust/src/spine/information/lggr_carrier_kernel.rs), [mutation/custody checks](../../../code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs), [comparison](der_9121/evidence/comparison.tsv), [Lean oracle](der_9121/evidence/E17Oracle.lean).
-- [Numerical execution](der_9121/evidence/numerical_execution.json), [validation](der_9121/evidence/validation.json), [author review](der_9121/evidence/author_review.md), [gated execution](../integration/verification/gated_execution_receipts/test_lggr_carrier_kernel.json).
+- [Numerical execution](der_9121/evidence/numerical_execution.json), [validation](der_9121/evidence/validation.json), [author review](der_9121/evidence/author_review.md), [gated execution](../integration/verification/evidence/gated_execution_receipts/test_lggr_carrier_kernel.json).
 - [Atlas](../../../atlas/atlas.md), [ledger](../../../atlas/atlas_claim_ledger.md#der-9121), [DAG](../../derivation_dag.json), [spine](../../codex_spine.json).
 
 Parent E16 PR #154 is at ebe4d9d5aab1e299f72753921dfb80a0da710e3d. Remote branch verification is separate from main integration. Published paper bytes and historical receipts remain unchanged; LGGR deletion remains disabled.

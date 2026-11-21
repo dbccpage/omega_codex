@@ -96,7 +96,7 @@ Establish and check the invariant declarations in `TorsorAndOperations` (`lean4/
 ### 2.1 Lean 4 Module
 - **Module**: `TorsorAndOperations`
 - **Source File**: `lean4/TorsorAndOperations.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/lean_receipts/torsor_and_operations_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `offdiag_nonempty_iff`
@@ -149,7 +149,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `TorsorAndOperations` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/lean_receipts/torsor_and_operations_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `TorsorAndOperations` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

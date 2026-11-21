@@ -243,7 +243,7 @@ mod gated_execution {
         let mut fx = Fixture::new();
         let receipt = fx.record(Suite::Clean);
         let old = "docs/fake_verification.json";
-        let new = "dag/derivations/01_pregenesis/lean_receipts/fake_verification.json";
+        let new = "dag/derivations/01_pregenesis/evidence/lean_receipts/fake_verification.json";
         let dest = fx.root().join(new);
         std::fs::create_dir_all(dest.parent().unwrap()).unwrap();
         std::fs::rename(fx.root().join(old), &dest).unwrap();
@@ -683,7 +683,7 @@ mod repository_audit {
         let audit = audit();
         let node = audit["nodes"].as_array().unwrap().iter().find(|n| n["id"] == json!("DER-330")).unwrap();
         assert_eq!(node["facets"]["mechanization"]["gated_execution_status"], json!("VERIFIED"));
-        let rec = read_json("dag/derivations/integration/verification/gated_execution_receipts/test_exchange_sign_character_mutations.json").unwrap();
+        let rec = read_json("dag/derivations/integration/verification/evidence/gated_execution_receipts/test_exchange_sign_character_mutations.json").unwrap();
         assert_eq!(rec["environment"], json!({"OMEGA_TEST_LEAN_MUTATIONS": "1"}));
         assert!(rec["tests_run"].as_i64().unwrap() > 0);
         assert_eq!((&rec["skipped"], &rec["failures"], &rec["errors"]), (&json!(0), &json!(0), &json!(0)));

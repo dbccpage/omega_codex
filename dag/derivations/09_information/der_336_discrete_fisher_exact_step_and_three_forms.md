@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.DiscreteFisher"
 lean_file: "lean4/WitnessedDifference/DiscreteFisher.lean"
-receipt: "dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_discrete_fisher_verification.json"
 parents:
   - "OWE-01"
 children:
@@ -75,7 +75,7 @@ Six supporting lemmas write `2x`, `3x`, `4x` as sums for the term-by-term compar
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.DiscreteFisher` in `lean4/WitnessedDifference/DiscreteFisher.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json`: the current receipt records 32 theorems on `leanprover/lean4:v4.33.0`, with dependencies within `propext` and `Quot.sound`. The integration review builds and verifies this source-bound receipt. No `Classical.choice`, `sorry`, or Mathlib is used.
+Module `WitnessedDifference.DiscreteFisher` in `lean4/WitnessedDifference/DiscreteFisher.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_discrete_fisher_verification.json`: the current receipt records 32 theorems on `leanprover/lean4:v4.33.0`, with dependencies within `propext` and `Quot.sound`. The integration review builds and verifies this source-bound receipt. No `Classical.choice`, `sorry`, or Mathlib is used.
 
 All 32 theorems of the current receipt are bound to this node. The six density-coefficient declarations added by PR #76 are included below.
 
@@ -143,4 +143,4 @@ The following paragraphs describe the earlier 26-theorem/Python-only paper state
 
 **Finite computation, run for this paper.** `scripts/check_discrete_fisher.py` (exact fractions) was run once from the clone with the repository's Python environment and ended with `"verdict": "PASS"`. Over the 1080 rings of 3 to 6 points with entries 1, 2, 3 it reported: ring form of the step, 29970 cases, 0 failures; mid form differs from four times the sum on 0 rings; forward remainder positive on 925 rings, negative on 143, zero on 12; mean remainder positive on 0; 12 flat rings, all constant; first-order change per unit of `rho_j` equal to the target at 666 of 5994 sites for the forward form and at 666 for the mean form; relative differences 7111/532400, 6105601/41212040000 and 6010506001/4012012004000000 on the three rings `(M, M+1, M, M−1)` with `M = 10, 100, 1000`; five negative cases refused. The DAG statement also gives 5994 of 5994 for the mid form; that line was outside the part of the output read for this paper. The Lean module was not rebuilt and the test files were not run.
 
-Module `WitnessedDifference.DiscreteFisher` in `lean4/WitnessedDifference/DiscreteFisher.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_discrete_fisher_verification.json`: the receipt records 26 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 20; none: 2; propext: 4. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.DiscreteFisher` in `lean4/WitnessedDifference/DiscreteFisher.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_discrete_fisher_verification.json`: the receipt records 26 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 20; none: 2; propext: 4. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.

@@ -14,7 +14,7 @@ DER-117 supplies the common-action terminal condition and compares two objective
 | A candidate row chooses a common action, a splitting observation, or impossibility. Every splitting observation with finite child values participates in the minimum. | `ExactRows.choice`, `common_zero`, `least`. | The reference verifier checks all nonempty rows, the empty-mask sentinel, lexicographic ties, request digest, status, and authority field. |
 | Lean's core host checks the proof. The Rust bridge uses the same finite tables in both Rust solvers. | `S0_lean_core_host` from OWE-01. The theorem reasons about a supplied row table. | The adapter changes field names and restricts the model, action, and outcome columns by mask. The same state order and prices are retained. |
 
-[Lean source](../../../lean4/WitnessedDifference/CommonActionBellman.lean) · [Lean receipt](lean_receipts/common_action_bellman_verification.json) · [Codex minimax solver](../../../code/rust/src/checks/checks_g06/src/acquisition_minimax.rs) · [Rust comparison](../../../code/rust/src/tools/der117_bridge/main.rs).
+[Lean source](../../../lean4/WitnessedDifference/CommonActionBellman.lean) · [Lean receipt](evidence/lean_receipts/common_action_bellman_verification.json) · [Codex minimax solver](../../../code/rust/src/checks/checks_g06/src/acquisition_minimax.rs) · [Rust comparison](../../../code/rust/src/tools/der117_bridge/main.rs).
 
 ## Derivation
 
@@ -38,7 +38,7 @@ For each request the reference produces and verifies its full certificate. Codex
 | Three-way fixture at two budgets, three-way fixture without instruments, and a three-outcome read | 4 | 28 |
 | Total | 16,388 | 147,484 |
 
-All comparisons agreed. The reference verifier rejected eight changes to the named certificate covering value, selected read, terminal action, empty row, row coverage, request digest, budget status, and authority field. A modified reference source file was refused by the build-time hash check. The receipt preserves the four named inputs with all of their certificate rows. [Rust replay](der_9135/rust_replay.json).
+All comparisons agreed. The reference verifier rejected eight changes to the named certificate covering value, selected read, terminal action, empty row, row coverage, request digest, budget status, and authority field. A modified reference source file was refused by the build-time hash check. The receipt preserves the four named inputs with all of their certificate rows. [Rust replay](der_9135/evidence/rust_replay.json).
 
 Run from the Codex root with the environment variable pointing at the exact Anomalon source file.
 

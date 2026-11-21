@@ -20,7 +20,7 @@ ledger_rows:
   - "N04"
 lean_module: "WitnessedDifference.LocatedCellPrices"
 lean_file: "lean4/WitnessedDifference/LocatedCellPrices.lean"
-receipt: "dag/derivations/06_wdp/lean_receipts/wdp_located_cell_prices_verification.json"
+receipt: "dag/derivations/06_wdp/evidence/lean_receipts/wdp_located_cell_prices_verification.json"
 lean_theorems:
   - "boolComp_em"
   - "boolComp_uniqueChoice"
@@ -140,7 +140,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.LocatedCellPrices`, file `lean4/WitnessedDifference/LocatedCellPrices.lean`.
 - **Imports**: `WitnessedDifference.PointingFloor`. No Mathlib.
-- **Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_located_cell_prices_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
+- **Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_located_cell_prices_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`. Generated and then checked with `--verify-receipt` on 2026-11-12.
 - **Source hash in the receipt**: `2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 37 theorems of the module; all 37 are listed in the front matter.
 

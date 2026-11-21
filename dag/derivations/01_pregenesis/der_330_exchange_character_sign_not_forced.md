@@ -21,7 +21,7 @@ ledger_rows:
   - "N08"
 lean_module: "WitnessedDifference.ExchangeSignCharacter"
 lean_file: "lean4/WitnessedDifference/ExchangeSignCharacter.lean"
-receipt: "dag/derivations/01_pregenesis/lean_receipts/wdp_exchange_sign_character_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json"
 lean_theorems:
   - "toInt_mul"
   - "character_classification"
@@ -142,7 +142,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.ExchangeSignCharacter`, file `lean4/WitnessedDifference/ExchangeSignCharacter.lean`.
 - **Imports**: `TorsorAndOperations`, `FiniteToContinuum.FiniteCyclicDuality`. No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/wdp_exchange_sign_character_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `7347957bfa1f1397c21a7e3343966423d48ec41464186de305dd7859672eaed2` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 31 theorems of the module; 31 are bound to this node in the DAG.
 

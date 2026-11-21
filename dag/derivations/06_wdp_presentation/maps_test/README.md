@@ -37,13 +37,13 @@ check DER-600's squares (surjective, action, observer); existence is exhaustive 
 
 ## What the run found
 
-Run 001 (`zmod_run_001.json`), the packet as first written: 5,146 claims, 0 disagreements,
+Run 001 (`evidence/zmod_run_001.json`), the packet as first written: 5,146 claims, 0 disagreements,
 259 retained counterexamples on the terms. Off the terms, 917 descents held and 216 of them
 had `d` not dividing `m`. All 216 had `m = n`: the report is injective there. That led to
 `mod_descends_iff_general`, so the `d | n` term of `mod_descends_iff` was stronger than the
 descent needs (`mod_descends_without_dvd_N` keeps the control `n = m = 4, d = 3`).
 
-Run 002 (`zmod_run_002.json`): every descent predicted by the general theorem: 5,673 claims,
+Run 002 (`evidence/zmod_run_002.json`): every descent predicted by the general theorem: 5,673 claims,
 1,120 descents hold, 3,780 refuted, 0 disagreements. Existence searched off the terms
 (`n <= 12`): 43 compressions found, all the identity at `m = n`; 484 refuted. The general
 existence statement is DER-12202, which discharges OWE-10201.
@@ -81,7 +81,7 @@ descent question.
 
 ## What run 003 found
 
-`histogram_run_003.json`: 933 claims, 0 disagreements. `ev mod l` factors through `nf` in all
+`evidence/histogram_run_003.json`: 933 claims, 0 disagreements. `ev mod l` factors through `nf` in all
 36 cases with the root relation and in none of the 858 without. With the root relation,
 `Flat` failed to descend along `ev mod l` in 28 of 36 cases, each with a retained pair. The 8
 where it held are `p = 3` with `l` in 19, 31, 37, 43: there counts up to 4 are too small
@@ -111,7 +111,7 @@ now counts 20 theorems.
 
 ## What run 004 found
 
-`zmod_run_004.json`: 4,900 claims, 0 disagreements, for `n <= 24` with existence searched at
+`evidence/zmod_run_004.json`: 4,900 claims, 0 disagreements, for `n <= 24` with existence searched at
 `n <= 12`. 216 compressions where `m = n` and `d` does not divide `m`, each the identity;
 3,704 refuted where `m` does not divide `n`; 777 refuted where `m` divides `n`, `m < n` and
 `d` does not divide `m`; 203 where `m | n` and `d | m`.

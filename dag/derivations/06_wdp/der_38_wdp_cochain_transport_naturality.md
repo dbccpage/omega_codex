@@ -61,7 +61,7 @@ The [C19/C20 recovery](lggr_transport_recovery/README.md) gives an exact-image s
 
 The [native check](../../../code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs) exercises exact rational matrix operations, original JSON fixtures, unchanged source Rust, actual Lean statements and executions, and rejected mutations. Matrix verification checks a stronger contract than the minimal reflection theorem: both commuting squares and both degreewise left inverses. Shape failures never produce evidence. This finite check does not certify arbitrary Rust execution, formalize the rational rank criterion, or cover all generic DER-38 theorems.
 
-The [execution summary](lggr_transport_recovery/execution/summary.json), [source custody](lggr_transport_recovery/source_custody.json), and [bound inputs](lggr_transport_recovery/inputs.json) state the exact scope and replay. The [earlier canonical receipt](lean_receipts/wdp_cochain_transport_verification.json) is preserved as historical evidence; its contents are not replaced by current execution.
+The [execution summary](lggr_transport_recovery/execution/summary.json), [source custody](lggr_transport_recovery/source_custody.json), and [bound inputs](lggr_transport_recovery/inputs.json) state the exact scope and replay. The [earlier canonical receipt](evidence/lean_receipts/wdp_cochain_transport_verification.json) is preserved as historical evidence; its contents are not replaced by current execution.
 
 ## §4. Falsification Criteria / Negative Controls
 

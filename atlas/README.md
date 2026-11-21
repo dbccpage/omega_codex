@@ -1,5 +1,7 @@
 # Omega Codex Atlas
 
+Open the [wall overview](reconstruction_wall.svg), the [interactive reconstruction](reconstruction_map.html), or the [searchable DAG files](derivation_files.html). The [file table](derivation_files.tsv) includes earlier paths and byte-identical copies.
+
 Run the transfer verifier from the Omega Codex root to check the landing and all 105 Born-readout claim links.
 
 ```sh

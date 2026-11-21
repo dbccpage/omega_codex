@@ -77,7 +77,7 @@ Check idempotence and the possibility of an ambient change that the retraction d
 - `ProjectionObstruction.Factorization.leftover_with_still_picture`
 
 ### 2.3 Axiom Audit & Proof Tactics
-Both primary declarations are axiom-free. The [source-bound receipt](lean_receipts/po_factorization_projection_factor_verification.json) also records the remaining six declarations and their axiom dependencies.
+Both primary declarations are axiom-free. The [source-bound receipt](evidence/lean_receipts/po_factorization_projection_factor_verification.json) also records the remaining six declarations and their axiom dependencies.
 
 ---
 

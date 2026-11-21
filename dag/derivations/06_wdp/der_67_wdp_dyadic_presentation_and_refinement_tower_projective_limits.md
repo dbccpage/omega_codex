@@ -76,7 +76,7 @@ Establish and check the invariant declarations in `WitnessedDifference.DyadicPre
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.DyadicPresentation`
 - **Source File**: `lean4/WitnessedDifference/DyadicPresentation.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_dyadic_presentation_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_dyadic_presentation_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `order_positive`
@@ -117,7 +117,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.DyadicPresentation` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/dyadic_presentation.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/wdp_dyadic_presentation_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `WitnessedDifference.DyadicPresentation` for which the target invariant fails in `code/python/src/wdp/standalone_calculi/dyadic_presentation.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/evidence/lean_receipts/wdp_dyadic_presentation_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

@@ -9,7 +9,7 @@ status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "4_LOCAL_GLOBAL_AND_L1_GEOMETRY"
 lean_module: "WitnessedDifference.InvolutionCancellation"
 lean_file: "lean4/WitnessedDifference/InvolutionCancellation.lean"
-receipt: "dag/derivations/08_succession/lean_receipts/wdp_involution_cancellation_verification.json"
+receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_involution_cancellation_verification.json"
 parents:
   - "OWE-01"
   - "DER-91"
@@ -87,7 +87,7 @@ Negative fixtures, each stating all the other hypotheses: `needs_closed`, `needs
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.InvolutionCancellation` in `lean4/WitnessedDifference/InvolutionCancellation.lean`, receipt `dag/derivations/08_succession/lean_receipts/wdp_involution_cancellation_verification.json`: 25 theorems, axiom tally Quot.sound, propext: 17; none: 2; propext: 6. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `WitnessedDifference.InvolutionCancellation` in `lean4/WitnessedDifference/InvolutionCancellation.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_involution_cancellation_verification.json`: 25 theorems, axiom tally Quot.sound, propext: 17; none: 2; propext: 6. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 25 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 

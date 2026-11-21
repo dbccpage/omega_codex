@@ -20,7 +20,7 @@ ledger_rows:
   - "N05"
 lean_module: "WitnessedDifference.PointedInitiality"
 lean_file: "lean4/WitnessedDifference/PointedInitiality.lean"
-receipt: "dag/derivations/01_pregenesis/lean_receipts/wdp_pointed_initiality_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json"
 lean_theorems:
   - "hom_ext"
   - "d2_initial"
@@ -131,7 +131,7 @@ The cardinality statement of item 6 is stated with its frame, as the DAG stateme
 
 - **Module**: `WitnessedDifference.PointedInitiality`, file `lean4/WitnessedDifference/PointedInitiality.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/lean_receipts/wdp_pointed_initiality_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 24 theorems of the module; 24 are bound to this node in the DAG.
 

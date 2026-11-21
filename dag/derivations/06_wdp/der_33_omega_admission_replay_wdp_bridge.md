@@ -105,7 +105,7 @@ Establish and check the invariant declarations in `AdmissionReplay` (`lean4/Admi
 ### 2.1 Lean 4 Module
 - **Module**: `AdmissionReplay`
 - **Source File**: `lean4/AdmissionReplay.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/admission_replay_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `replay_eq_applyDelta`
@@ -172,7 +172,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `AdmissionReplay` for which the target invariant fails in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/lean_receipts/admission_replay_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `AdmissionReplay` for which the target invariant fails in `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`, or by a receipt hash mismatch in `dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

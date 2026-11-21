@@ -16,8 +16,8 @@ pub const BUDGET: u64 = 1_000_000;
 /// Run 001 (as first executed: descent predicted only on the terms m | n, d | n) and run 002
 /// (descent predicted everywhere by `mod_descends_iff_general`; existence searched off terms).
 pub const RECEIPTS: [(&str, bool); 2] = [
-    ("dag/derivations/06_wdp_presentation/maps_test/zmod_run_001.json", false),
-    ("dag/derivations/06_wdp_presentation/maps_test/zmod_run_002.json", true),
+    ("dag/derivations/06_wdp_presentation/maps_test/evidence/zmod_run_001.json", false),
+    ("dag/derivations/06_wdp_presentation/maps_test/evidence/zmod_run_002.json", true),
 ];
 
 fn kind_name(k: &ClaimKind) -> &'static str {
@@ -168,7 +168,7 @@ pub fn main() {
 }
 
 /// Run 003: the histogram packet (DER-12201).
-pub const HIST_RECEIPT: &str = "dag/derivations/06_wdp_presentation/maps_test/histogram_run_003.json";
+pub const HIST_RECEIPT: &str = "dag/derivations/06_wdp_presentation/maps_test/evidence/histogram_run_003.json";
 pub const HIST_L_MAX: u64 = 50;
 
 pub fn hist_receipt() -> Value {
@@ -236,7 +236,7 @@ pub fn hist_receipt() -> Value {
 }
 
 /// Run 004: existence of a compression off the terms (OWE-10201, `compression_exists_iff_general`).
-pub const EXISTS_RECEIPT: &str = "dag/derivations/06_wdp_presentation/maps_test/zmod_run_004.json";
+pub const EXISTS_RECEIPT: &str = "dag/derivations/06_wdp_presentation/maps_test/evidence/zmod_run_004.json";
 pub const EXISTS_N_MAX: usize = 24;
 
 pub fn exists_receipt() -> Value {

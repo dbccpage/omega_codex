@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.RelabelNoether"
 lean_file: "lean4/WitnessedDifference/RelabelNoether.lean"
-receipt: "dag/derivations/08_succession/lean_receipts/wdp_relabel_noether_verification.json"
+receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_relabel_noether_verification.json"
 parents:
   - "OWE-01"
   - "OWE-03"
@@ -75,7 +75,7 @@ Step 4 (fixture). `shift_symmetry` is `(y + 1) − (x + 1) = y − x`. `quad_cha
 | Quadratic cost and the shift | `quad`, `shift_symmetry`, `quad_charge`, `quad_stationary_has_equal_steps` |
 | The symmetry is needed | `needs_symmetry` |
 
-All 10 theorems are in namespace `WitnessedDifference.RelabelNoether`; their axioms are within `propext` and `Quot.sound` (receipt `dag/derivations/08_succession/lean_receipts/wdp_relabel_noether_verification.json`).
+All 10 theorems are in namespace `WitnessedDifference.RelabelNoether`; their axioms are within `propext` and `Quot.sound` (receipt `dag/derivations/08_succession/evidence/lean_receipts/wdp_relabel_noether_verification.json`).
 
 ## §4. Admissions and Neighbours
 

@@ -3,7 +3,7 @@
 Referee answer to `WIR_PRIMITIVE_PROMPT.md`, 2026-11-11, against omega_codex f74d69d.
 Every PROVED or COUNTERMODEL line with a Lean name compiles in `WirPrimitiveChecks.lean`
 (same folder) under Lean 4.33.0 core, no Mathlib, no `Classical`; the axiom report
-(`WirPrimitiveChecks.axioms.txt`) shows `propext` and `Quot.sound` only. E1 to E12 are
+(`evidence/WirPrimitiveChecks.axioms.txt`) shows `propext` and `Quot.sound` only. E1 to E12 are
 cited, not re-derived.
 
 ## Verdict

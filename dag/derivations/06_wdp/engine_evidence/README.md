@@ -27,4 +27,4 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_engine_evidence
 ```
 
-The [Lean receipt](lean_receipts/engine_evidence.json) reports all 12 theorem dependencies. The [Rust receipt](rust_verification.json) records the finite controls and binds the sources used to run them. The Rust target is an independent finite model check of the stated results.
+The [Lean receipt](evidence/lean_receipts/engine_evidence.json) reports all 12 theorem dependencies. The [Rust receipt](evidence/rust_verification.json) records the finite controls and binds the sources used to run them. The Rust target is an independent finite model check of the stated results.

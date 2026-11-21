@@ -4,7 +4,7 @@ Woland reports the first mismatched binding field. Current acceptance uses CHECK
 
 Checker and task IDs are abstract tokens. Commands are compared as ordered lists. A receipt with a missing or empty source mismatches a bound nonempty action source. A supplied receipt source is ignored when the action source is unbound. This slice refines the diagnostic step of [DER-371](../woland_selected_recheck_verdict/README.md). It assumes replay has already supplied the bindings. AuthorityEffect: None. [Acceptance rule](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L111) · [Receipt rule](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L84)
 
-All six Lean theorems use only propext. Rust checks all 128 combinations for each diagnostic and six additional source-rule assertions. Replay the [Lean receipt](lean_receipts/woland_first_binding_mismatch_verification.json) and the [Rust run](rust_verification.json) from the repository root.
+All six Lean theorems use only propext. Rust checks all 128 combinations for each diagnostic and six additional source-rule assertions. Replay the [Lean receipt](evidence/lean_receipts/woland_first_binding_mismatch_verification.json) and the [Rust run](evidence/rust_verification.json) from the repository root.
 
     cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.WolandFirstBindingMismatch --verify-receipt
     cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_woland_first_binding_mismatch

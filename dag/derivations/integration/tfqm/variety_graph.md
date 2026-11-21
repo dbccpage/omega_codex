@@ -40,7 +40,7 @@ vertex neighbourhoods, with radius as the cost. The largest of the least
 radii from vertex 0 to another vertex is `R₀ = 2`. The port leaves the sharp
 general radius bound and the disconnected-graph equivalence outside its scope.
 The source module blob is `cdd989f3c397e5606d7279f62f49ec2b9b44d662`.
-The [Lean receipt](variety_graph_verification.json) binds the adapted module
+The [Lean receipt](evidence/variety_graph_verification.json) binds the adapted module
 and its DER-332 dependency to their source hashes.
 
 ## Rust

@@ -22,7 +22,7 @@ In lean4/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of 
 
 ## §2. Formal Proof Correspondence
 
-From the receipt `dag/derivations/01_pregenesis/lean_receipts/wdp_rebuild_oneway_verification.json`, toolchain leanprover/lean4:v4.33.0. `o_iff_oneway` and `rebuild_o_iff` use no axioms. No `propext`, no `Quot.sound`, and no `Classical.choice`.
+From the receipt `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_rebuild_oneway_verification.json`, toolchain leanprover/lean4:v4.33.0. `o_iff_oneway` and `rebuild_o_iff` use no axioms. No `propext`, no `Quot.sound`, and no `Classical.choice`.
 
 ## §3. Computational Complexity / Mechanics
 

@@ -32,7 +32,7 @@ The rooted criterion includes a decision procedure as a hypothesis. It does
 not give witness an internal observation or decision procedure.
 
 Lean checks three public theorems in [IncidenceBudgets.lean](../../../lean4/IncidenceBudgets.lean).
-The [receipt](../integration/lean_receipts/incidence_budgets_verification.json) records the axiom dependencies.
+The [receipt](../integration/evidence/lean_receipts/incidence_budgets_verification.json) records the axiom dependencies.
 The [Rust spine tests](../../../code/rust/tests/spine/distinction.rs) compare quotient colourings
 and parity reachability against direct enumeration of locally distinct partitions on
 all 4,096 subsets of the 12 unordered cross-incidence links on three incidences.

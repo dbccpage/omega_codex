@@ -80,13 +80,13 @@ Registered 18 core-only Lean 4.33.0 modules (503 theorems, host dependencies wit
 
 ## A counted certificate check as an NP verifier (Milestone 9)
 
-[DER-12902](atlas_claim_ledger.md#der-12902), with [OWE-10900](atlas_claim_ledger.md#owe-10900). [Derivation](../dag/derivations/07_computation/der_12902_counted_np_verifier.md).
+[DER-12902](atlas_claim_ledger.md#der-12902), with [OWE-10900](atlas_claim_ledger.md#owe-10900). [Derivation](../dag/derivations/29_computation/der_12902_counted_np_verifier.md).
 
 Registered `lean4/Computation/CertificateVerifier.lean` (45 theorems, core only, dependencies within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/certificate_verifier.rs`. On one declared cost model the counted checker of DER-12900 is a polynomial verifier, and a language whose accepted instances have a witness inside that cubic budget is in NP of the model, by the definition in DER-191. The composition token `[true]` is accepted and is not a certificate encoding. The swap fixture checks at cost 29. A polynomial bound on certificate length for every reachable target is OWE-10900 and stays open, so unbounded reach is not placed in NP of this model. P versus NP (OWE-51), Cook-Levin (OWE-52), agreement with the standard classes (OWE-62) and a Turing-machine model (OWE-54) are not answered. Nothing was deleted.
 
 ## Gaussian-integer pair readouts, inner bookkeeping, and non-complex operational inner splitting (Milestone 3.6)
 
-[DER-12306](atlas_claim_ledger.md#der-12306), [DER-12307](atlas_claim_ledger.md#der-12307), and [DER-12308](atlas_claim_ledger.md#der-12308), with [OWE-10310](atlas_claim_ledger.md#owe-10310); bears on [OWE-10300](atlas_claim_ledger.md#owe-10300) and [IMG-03](atlas_claim_ledger.md#img-03). Derivations: [der_12306_gaussian_readout.md](../dag/derivations/12_l1_to_l2/der_12306_gaussian_readout.md), [der_12307_inner_bookkeeping.md](../dag/derivations/12_l1_to_l2/der_12307_inner_bookkeeping.md), and [der_12308_operational_inner_splitting.md](../dag/derivations/12_l1_to_l2/der_12308_operational_inner_splitting.md).
+[DER-12306](atlas_claim_ledger.md#der-12306), [DER-12307](atlas_claim_ledger.md#der-12307), and [DER-12308](atlas_claim_ledger.md#der-12308), with [OWE-10310](atlas_claim_ledger.md#owe-10310); bears on [OWE-10300](atlas_claim_ledger.md#owe-10300) and [IMG-03](atlas_claim_ledger.md#img-03). Derivations: [der_12306_gaussian_readout.md](../dag/derivations/08_l1_to_l2/der_12306_gaussian_readout.md), [der_12307_inner_bookkeeping.md](../dag/derivations/08_l1_to_l2/der_12307_inner_bookkeeping.md), and [der_12308_operational_inner_splitting.md](../dag/derivations/08_l1_to_l2/der_12308_operational_inner_splitting.md).
 
 Registered `lean4/WitnessedDifference/GaussianReadout.lean` (179 theorems), `lean4/WitnessedDifference/InnerBookkeeping.lean` (41 theorems), and `lean4/WitnessedDifference/OperationalInnerSplitting.lean` (25 theorems), all core only with dependencies within propext and Quot.sound, together with Rust mirrors `gaussian_readout.rs`, `inner_bookkeeping.rs`, and `operational_inner_splitting.rs`, 9 finite checks, and 24 statement mutations. On Z[i]^2 over constructive rationals, DER-12306 classifies M-ray orbits via n(s) = v_2(s) + v_2(M s), Mix + Swap readouts, 4-slot rational Lagrange square peeling, and Mix + Swap + Par (as well as Mix + AddAxes), and replaces classical decidability in cutNorm with bounded search on n <= |a_1| + |a_2| + |b_1| + |b_2|. DER-12307 classifies M vs M' inner conventions, the integral partial-inverse quarter-turn walk, the 3-value certificate q(1, 1) = 2 q(1, 0) and q(1, 1) = q(1, 0) + q(0, 1), single-probe insufficiency, depth-k trees, and lifted Z[i]^2 isotropic selectors. DER-12308 tests OWE-10300, DER-11040, OWE-14, and OWE-15: q_*(m, n) = 3 m^2 + 2 m n + n^2 satisfies outer Mix(2), inner M-covariance, Par, and TwoMoves Reciprocity while failing q(1, 1) = q(1, 0) + q(0, 1), whereas five non-complex operational record conditions (unit inner split, DER-11040 support-disjoint additivity without axis homogeneity, single-slot sign reversal, polar orthogonality, and one-sided ProbeIndep) are mutually equivalent to B = 0, with inner-slot independence booked as OWE-10310. Nothing was deleted.
 
@@ -104,13 +104,13 @@ Registered `lean4/Reasoning/ReportDescent.lean` (16 theorems), `lean4/Reasoning/
 
 ## Mixing classification on Gaussian integers, weight keeping not forced, more sectors (Milestone 3)
 
-[DER-12301](atlas_claim_ledger.md#der-12301), [DER-12302](atlas_claim_ledger.md#der-12302) and [DER-12303](atlas_claim_ledger.md#der-12303), with [OWE-10301](atlas_claim_ledger.md#owe-10301), [OWE-10302](atlas_claim_ledger.md#owe-10302) and [OWE-10303](atlas_claim_ledger.md#owe-10303); updates [OWE-10300](atlas_claim_ledger.md#owe-10300) and the scope of [DER-12300](atlas_claim_ledger.md#der-12300). Derivations: [12301](../dag/derivations/12_l1_to_l2/der_12301_mixing_classification.md), [12302](../dag/derivations/12_l1_to_l2/der_12302_weight_keeping_not_forced.md), [12303](../dag/derivations/12_l1_to_l2/der_12303_sign_matrix_mixing.md).
+[DER-12301](atlas_claim_ledger.md#der-12301), [DER-12302](atlas_claim_ledger.md#der-12302) and [DER-12303](atlas_claim_ledger.md#der-12303), with [OWE-10301](atlas_claim_ledger.md#owe-10301), [OWE-10302](atlas_claim_ledger.md#owe-10302) and [OWE-10303](atlas_claim_ledger.md#owe-10303); updates [OWE-10300](atlas_claim_ledger.md#owe-10300) and the scope of [DER-12300](atlas_claim_ledger.md#der-12300). Derivations: [12301](../dag/derivations/08_l1_to_l2/der_12301_mixing_classification.md), [12302](../dag/derivations/08_l1_to_l2/der_12302_weight_keeping_not_forced.md), [12303](../dag/derivations/08_l1_to_l2/der_12303_sign_matrix_mixing.md).
 
 Registered three core-only Lean modules (MixingClassification 43 theorems, WeightKeepingNotForced 18, SignMatrixMixing 10; axioms within propext and Quot.sound) and the Rust replay `code/rust/src/spine/information/mixing_classification.rs`. Two-sector mixing on Gaussian integers keeps exactly the PSD quadratic forms at scale 2, so the square of the modulus needs quarter-turn invariance as a further term (OWE-10301); this narrows the reading of DER-12300 to integer sectors. Finite carriers, disjoint additivity, reversible recoding and normalisation do not force weight keeping (|a| + |b| needs scale 2 and 1 on C 1), so OWE-10300 is an independent term. H4 keeps every PSD form at scale 4, cyclic N = 3 and 4 keep only zero. Inner separability q(m, n) = q(m, 0) + q(0, n) with weight keeping forces w(m^2 + n^2) with no quadratic shape assumed ([DER-12304](atlas_claim_ledger.md#der-12304), 10 theorems, with [OWE-10304](atlas_claim_ledger.md#owe-10304) and [OWE-10305](atlas_claim_ledger.md#owe-10305)); the M' law is the quarter-turn term. No rescaling-invariant law fixes the weight w; coprime counting or one-atom agreement with the mark count fixes w = 1 ([DER-12305](atlas_claim_ledger.md#der-12305), 15 theorems, with chosen terms [OWE-10306](atlas_claim_ledger.md#owe-10306), [OWE-10307](atlas_claim_ledger.md#owe-10307), [OWE-10308](atlas_claim_ledger.md#owe-10308) and owed [OWE-10309](atlas_claim_ledger.md#owe-10309)). Sources: external model runs (GPT-6 Astra Pro, GPT-6.2 Astra), rewritten and checked here.
 
 ## Which power chart keeps weight under two-sector mixing (Milestone 3.6)
 
-[DER-12300](atlas_claim_ledger.md#der-12300), with [OWE-10300](atlas_claim_ledger.md#owe-10300); bears on [IMG-03](atlas_claim_ledger.md#img-03). [Derivation](../dag/derivations/12_l1_to_l2/der_12300_power_chart_selector.md).
+[DER-12300](atlas_claim_ledger.md#der-12300), with [OWE-10300](atlas_claim_ledger.md#owe-10300); bears on [IMG-03](atlas_claim_ledger.md#img-03). [Derivation](../dag/derivations/08_l1_to_l2/der_12300_power_chart_selector.md).
 
 Registered `lean4/WitnessedDifference/PowerChartSelector.lean` (27 theorems, core only, imports WitnessedDifference.TwoMoves, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/power_chart_selector.rs`. For exponent p >= 1 and positive weights, the chart w0 |a|^p + w1 |b|^p keeps weight under (a, b) to (a + b, a - b) exactly when the weights are equal and p = 2, at scale 2. L1, unequal weights, exponent 0, zero weights and the swap are recorded as countermodels. Inside this class the laws OWE-15 and OWE-14 name hold; OWE-16 does not follow. Four-point Parseval on Gaussian integers is checked. The term the selector rests on, `mixing_weight_keeping_terms`, is owed by OWE-10300, which bears on IMG-03. No obligation is discharged.
 
@@ -195,13 +195,13 @@ An external review at fd79b734 named statements that say something other than th
 
 ## Milestone 9 slice 2: sign cancellation by a sign-reversing involution
 
-[DER-12901](atlas_claim_ledger.md#der-12901). [Derivation](../dag/derivations/07_computation/der_12901_sign_reversing_involution.md).
+[DER-12901](atlas_claim_ledger.md#der-12901). [Derivation](../dag/derivations/29_computation/der_12901_sign_reversing_involution.md).
 
 Registered `lean4/Computation/SignCancellation.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/sign_cancellation.rs`. A signed sum under a supplied sign-reversing involution equals the sum over its fixed points; with weight 1 there, it is a sign-free count. Fixture: the cubic x0 x1 x2 on Bool triples has signed sum 6 = the 6 triples with x0 x1 false (DER-193's S = 6). Finding such an involution is not addressed; OWE-51 stays open.
 
 ## Milestone 9 slice 1: checking against blind search
 
-[DER-12900](atlas_claim_ledger.md#der-12900). [Derivation](../dag/derivations/07_computation/der_12900_check_against_blind_search.md).
+[DER-12900](atlas_claim_ledger.md#der-12900). [Derivation](../dag/derivations/29_computation/der_12900_check_against_blind_search.md).
 
 Registered `lean4/Computation/CheckSearchCost.lean` (38 theorems, core only, axioms within propext and Quot.sound) and the Rust kernel `code/rust/src/spine/check_search_cost.rs`. On a declared unit-cost model, checking a reach certificate of DER-702 costs at most 5 (N + 1)^3 when N bounds the rule count, side length, word lengths and certificate length; blind enumeration of certificates of length n makes at most, and on a refusal exactly, (R (B + 1))^n checks. Fixture: one 1 past five 2s checks at cost 62, and blind search finds it on try 311 of 7776. One algorithm only; no lower bound for search, and P versus NP (OWE-51) stays open.
 
@@ -259,7 +259,7 @@ OWE-3977 named `oLoop_o`, `d2Bare_o`, `d2Merged_o`, `s2_back` and `uhom_ext` and
 
 ## Peel one form: correction to one line of the check table
 
-The check table in the [DER-11000 note](../dag/derivations/07_computation/der_11000_peel_one_form.md) said the elementary symmetric cubic on 4 variables has 7 one-form maps, none of them a factor. One of the seven, the sum of the four variables, divides the cubic (over F2 the cubic is that sum times the elementary symmetric quadratic); the other six do not. The line and the name of the test in `checks_g07/tests/test_peel_one_form.rs` now say so. The test body already asserted this. No statement in the DAG, the ledger or Lean changes. Found while porting the search to the Omega Engine solver crate.
+The check table in the [DER-11000 note](../dag/derivations/29_computation/der_11000_peel_one_form.md) said the elementary symmetric cubic on 4 variables has 7 one-form maps, none of them a factor. One of the seven, the sum of the four variables, divides the cubic (over F2 the cubic is that sum times the elementary symmetric quadratic); the other six do not. The line and the name of the test in `checks_g07/tests/test_peel_one_form.rs` now say so. The test body already asserted this. No statement in the DAG, the ledger or Lean changes. Found while porting the search to the Omega Engine solver crate.
 
 ## Simplex normal forms retirement
 
@@ -320,7 +320,7 @@ Registered `lean4/WitnessedDifference/SequentialRetention.lean` (19 theorems, co
 
 ## Peel one form: maps that make every fibre of a cubic quadratic
 
-[DER-11000](atlas_claim_ledger.md#der-11000), with [OWE-9000](atlas_claim_ledger.md#owe-9000). [Derivation](../dag/derivations/07_computation/der_11000_peel_one_form.md).
+[DER-11000](atlas_claim_ledger.md#der-11000), with [OWE-9000](atlas_claim_ledger.md#owe-9000). [Derivation](../dag/derivations/29_computation/der_11000_peel_one_form.md).
 
 Registered `lean4/Computation/PeelOneForm.lean` (18 theorems, core only, axioms within propext and Quot.sound) and the Rust search `code/rust/src/spine/information/peel_one_form.rs`. Lean checks that a null set cut out by at most k additive forms is reached by peeling k rows of the trilinear form, and conversely. The Rust search decides, for a cubic Boolean polynomial on up to 64 variables and a fixed k, whether a linear map of rank at most k makes every fibre quadratic, and returns the map or none; it agrees with exhaustive search on 6 to 8 variables and each answer is checked by evaluation. The count that bounds the search (9, 945, 893025 branches for k = 1, 2, 3) is written by hand and stays owed. The third-difference criterion of DER-9808 is the starting point; the one-form and two-form examples agree with DER-9807 and DER-9809. No search of the literature has been made.
 
@@ -583,11 +583,11 @@ Moved the 324 active Lean receipts next to their derivation stages or into the s
 
 ## Fixed-basis fit review and integration
 
-PR #94 adds DER-363 (two exact rational Rust fixtures, no Lean) and the open presentation-search question OWE-119. The [worked example](../dag/derivations/07_computation/der_363/evidence/fixed_basis_fit_worked_example.md) lives beside DER-363's evidence and retains its original status table. Review corrected the rank-bound counterexample, the constrained/unconstrained normal-equation distinction and the interpretation of local fit values. The Atlas and ledger now cover 529 nodes, including OWE-120 and the receipt relocations through main at `a608dbcc`.
+PR #94 adds DER-363 (two exact rational Rust fixtures, no Lean) and the open presentation-search question OWE-119. The [worked example](../dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md) lives beside DER-363's evidence and retains its original status table. Review corrected the rank-bound counterexample, the constrained/unconstrained normal-equation distinction and the interpretation of local fit values. The Atlas and ledger now cover 529 nodes, including OWE-120 and the receipt relocations through main at `a608dbcc`.
 
 ## Finite observer checks
 
-[DER-366](atlas_claim_ledger.md#der-366) registers the four Lean observer declarations from PR #111 at main revision `c4e436bb`. The [receipt](../dag/derivations/06_wdp/observer_readout/observer_readout_verification.json) binds the module and its local import. The Atlas and ledger cover 532 nodes.
+[DER-366](atlas_claim_ledger.md#der-366) registers the four Lean observer declarations from PR #111 at main revision `c4e436bb`. The [receipt](../dag/derivations/06_wdp/observer_readout/evidence/observer_readout_verification.json) binds the module and its local import. The Atlas and ledger cover 532 nodes.
 
 ## Accountability instances
 

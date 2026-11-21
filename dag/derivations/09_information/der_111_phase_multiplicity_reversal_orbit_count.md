@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "WitnessedDifference.PhaseMultiplicity"
 lean_file: "lean4/WitnessedDifference/PhaseMultiplicity.lean"
-receipt: "dag/derivations/09_information/lean_receipts/wdp_phase_multiplicity_verification.json"
+receipt: "dag/derivations/09_information/evidence/lean_receipts/wdp_phase_multiplicity_verification.json"
 parents:
   - "OWE-01"
   - "DER-62"
@@ -58,7 +58,7 @@ Step 7 (negative fixtures). `invariance_needed`: the identity readout is not inv
 
 ## §3. Lean Correspondence
 
-Module `WitnessedDifference.PhaseMultiplicity` in `lean4/WitnessedDifference/PhaseMultiplicity.lean`, receipt `dag/derivations/09_information/lean_receipts/wdp_phase_multiplicity_verification.json`: the receipt records 28 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 19; none: 9. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
+Module `WitnessedDifference.PhaseMultiplicity` in `lean4/WitnessedDifference/PhaseMultiplicity.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/wdp_phase_multiplicity_verification.json`: the receipt records 28 theorems on toolchain `leanprover/lean4:v4.33.0`, axiom tally Quot.sound, propext: 19; none: 9. Allowed axioms are `propext` and `Quot.sound`; no `Classical.choice`, no `sorry`, no Mathlib. The receipt was read for this paper; it was not regenerated and no build was run.
 
 All 28 theorems of the receipt are bound to this node.
 

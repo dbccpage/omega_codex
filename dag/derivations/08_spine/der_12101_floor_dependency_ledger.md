@@ -2,7 +2,7 @@
 
 ## Source and Scope
 
-- Lean module: `lean4/WitnessedDifference/FloorDependencyLedger.lean` (`WitnessedDifference.FloorDependencyLedger`, receipt `dag/derivations/06_wdp/lean_receipts/wdp_floor_dependency_ledger_verification.json`).
+- Lean module: `lean4/WitnessedDifference/FloorDependencyLedger.lean` (`WitnessedDifference.FloorDependencyLedger`, receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.json`).
 - Elaborated-expression census receipt: `dag/derivations/06_wdp/floor_dependency_ledger/elaborated_expr_census.json`.
 - Rust kernel and check: `code/rust/src/spine/floor_dependency_ledger.rs`, `code/rust/checks/checks_g07/tests/test_floor_dependency_ledger.rs`.
 

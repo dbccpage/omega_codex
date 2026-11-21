@@ -126,7 +126,7 @@ The price has three kinds of result, kept apart. Task: decide `SameOn cs` for tw
 ## §2. Formal Proof Correspondence
 
 ### 2.1 Lean 4 Module
-`OmegaCodex.Presentation`, lake target `OmegaCodexPresentation`, receipt `dag/derivations/06_wdp_presentation/lean_receipts/omega_codex_presentation_verification.json` (66 theorems, allowed axioms `propext`, `Quot.sound`).
+`OmegaCodex.Presentation`, lake target `OmegaCodexPresentation`, receipt `dag/derivations/06_wdp_presentation/evidence/lean_receipts/omega_codex_presentation_verification.json` (66 theorems, allowed axioms `propext`, `Quot.sound`).
 
 ### 2.2 Primary Declarations & Theorems
 - Definitions: `Presentation`, `Pointed`, `run`, `emit`, `Same`, `Compression`, `quotient`, `quotientMap`, `Normaliser`, `rewritePresentation`, `FinPresentation`, `rel`, `refineRel`, `decideSame`, `rounds`, `readoutComparisons`, `lookupBudget`.

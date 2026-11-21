@@ -60,7 +60,7 @@ use std::time::Instant;
 
 pub type Rat = BigRational;
 pub const LABEL: &str = "FINITE_COMPUTATION";
-pub const FIXTURE_REL: &str = "dag/derivations/08_finite_to_continuum/cf_negative_mass_fixture.json";
+pub const FIXTURE_REL: &str = "dag/derivations/08_finite_to_continuum/evidence/cf_negative_mass_fixture.json";
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum CfError {

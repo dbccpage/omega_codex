@@ -1,6 +1,6 @@
 # First nontrivial difference: zero-equivalence, descent, and refusal
 
-This implements the approved quotient bridge on Omega Codex baseline `b8acbe0ccef33a83f41cafd37b9fe943a3414e5e`. The [Lean module](../../../../lean4/ZeroEquivalence.lean) contains 62 checked theorem declarations under `OmegaCodex.ZeroEquivalence`; the [dependency receipt](../lean_receipts/zero_equivalence_verification.json) binds every declaration to its source and direct import. No legacy project was built or bulk-imported.
+This implements the approved quotient bridge on Omega Codex baseline `b8acbe0ccef33a83f41cafd37b9fe943a3414e5e`. The [Lean module](../../../../lean4/ZeroEquivalence.lean) contains 62 checked theorem declarations under `OmegaCodex.ZeroEquivalence`; the [dependency receipt](../evidence/lean_receipts/zero_equivalence_verification.json) binds every declaration to its source and direct import. No legacy project was built or bulk-imported.
 
 The central result is task-specific: **E is the largest equivalence relation on the given carrier through whose quotient the declared zero-status descends.** Exact values and separately named readouts can require finer identifications. At the level of E, this is a reformulation of equivalence and inequality of quotient classes. It is not a derivation of nontriviality from fewer assumptions, nor a universal weakest structure joining all existing developments.
 

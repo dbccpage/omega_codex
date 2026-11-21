@@ -94,7 +94,7 @@ For T6, any readout-preserving, update-invariant setoid on one machine admits a 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.FiniteDistinction`
 - **Source File**: `lean4/WitnessedDifference/FiniteDistinction.lean`
-- **Verification Receipt**: `dag/derivations/06_wdp/lean_receipts/wdp_finite_distinction_verification.json`
+- **Verification Receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_distinction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `list_all_true`
@@ -133,7 +133,7 @@ For T6, any readout-preserving, update-invariant setoid on one machine admits a 
 - `minimal_deterministic_quotient_factorization`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The [Lean verification receipt](lean_receipts/wdp_finite_distinction_verification.json) records Lean 4.33.0 and 34 checked declarations. The general count bound, sharp separating-word witness and quotient factorization use `propext` and `Quot.sound`. The greatest-congruence theorem and five-state witness are axiom-free.
+The [Lean verification receipt](evidence/lean_receipts/wdp_finite_distinction_verification.json) records Lean 4.33.0 and 34 checked declarations. The general count bound, sharp separating-word witness and quotient factorization use `propext` and `Quot.sound`. The greatest-congruence theorem and five-state witness are axiom-free.
 
 ---
 

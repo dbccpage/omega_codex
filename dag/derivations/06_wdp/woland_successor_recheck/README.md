@@ -6,7 +6,7 @@ The finite model takes the original and any successor recheck as already validat
 
 [DER-368](../woland_acceptance_successor/README.md) covers the interval before that new check. [Pinned verdict rule](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/use_cases/teamwork/verdict.py#L66) · [Pinned successor fixture](https://github.com/dbccpage/anomalon/blob/063b897e8bd41368c808b0ea7af3033c87079144/omega_engine_woland/tests/test_teamwork_verdict.py#L206)
 
-Replay the [Lean receipt](lean_receipts/woland_successor_recheck_verification.json) and [Rust run](rust_verification.json) from the repository root.
+Replay the [Lean receipt](evidence/lean_receipts/woland_successor_recheck_verification.json) and [Rust run](evidence/rust_verification.json) from the repository root.
 
     cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.WolandSuccessorRecheck --verify-receipt
     cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g08 --test test_woland_successor_recheck

@@ -63,7 +63,7 @@ cheapest read price plus one.
    completion has minimum edit cost one in the same unit.
 
 The [Lean module](../../../lean4/WitnessedDifference/PricedHiddenChordSquare.lean)
-and [receipt](../../../dag/derivations/03_finite_obstruction/lean_receipts/PricedHiddenChordSquare.verification.json)
+and [receipt](evidence/lean_receipts/PricedHiddenChordSquare.verification.json)
 contain nine public theorems, each using `propext` and `Quot.sound`.
 
 ## §3. Computational Complexity / Mechanics

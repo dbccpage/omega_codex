@@ -1288,8 +1288,8 @@ fn group_c_sha256_nist_vectors_and_dual_engine_agreement() {
 #[test]
 fn group_c_der384_lean_and_rust_receipt_custody_audit() {
     let root = repo_root();
-    let lean_receipt_rel = "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json";
-    let rust_receipt_rel = "dag/derivations/06_wdp/clock_comparison/rust_verification.json";
+    let lean_receipt_rel = "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json";
+    let rust_receipt_rel = "dag/derivations/06_wdp/clock_comparison/evidence/rust_verification.json";
 
     let lean_bytes = verify_file_digest(
         &root,
@@ -1454,11 +1454,11 @@ fn group_c_pr197_rational_lorentz_boost_custody_audit() {
 fn group_c_custody_mutation_and_json_parser_negative_controls() {
     let root = repo_root();
     let lean_receipt_bytes = fs::read(
-        root.join("dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json"),
+        root.join("dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json"),
     )
     .unwrap();
     let rust_receipt_bytes =
-        fs::read(root.join("dag/derivations/06_wdp/clock_comparison/rust_verification.json"))
+        fs::read(root.join("dag/derivations/06_wdp/clock_comparison/evidence/rust_verification.json"))
             .unwrap();
     let Value::Map(lm) =
         JsonParser::parse_all(std::str::from_utf8(&lean_receipt_bytes).unwrap()).unwrap()
@@ -1629,47 +1629,47 @@ fn group_d_upstream_chain_lean_receipts_and_curvature_controls() {
             7,
         ),
         (
-            "dag/derivations/integration/lean_receipts/incidence_identity_verification.json",
+            "dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json",
             17,
         ),
         (
-            "dag/derivations/06_wdp/lean_receipts/wdp_succession_verification.json",
+            "dag/derivations/06_wdp/evidence/lean_receipts/wdp_succession_verification.json",
             17,
         ),
         (
-            "dag/derivations/08_succession/lean_receipts/wdp_path_action_verification.json",
+            "dag/derivations/08_succession/evidence/lean_receipts/wdp_path_action_verification.json",
             29,
         ),
         (
-            "dag/derivations/06_wdp/lean_receipts/wdp_observer_verification.json",
+            "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_verification.json",
             8,
         ),
         (
-            "dag/derivations/06_wdp/lean_receipts/wdp_finite_hermitianization_verification.json",
+            "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_hermitianization_verification.json",
             131,
         ),
         (
-            "dag/derivations/06_wdp/lean_receipts/wdp_observer_descent_verification.json",
+            "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_descent_verification.json",
             6,
         ),
         (
-            "dag/derivations/integration/lean_receipts/wdp_natural_section_holonomy_verification.json",
+            "dag/derivations/integration/evidence/lean_receipts/wdp_natural_section_holonomy_verification.json",
             49,
         ),
         (
-            "dag/derivations/06_wdp/lean_receipts/wdp_root_gauge_normalization_verification.json",
+            "dag/derivations/06_wdp/evidence/lean_receipts/wdp_root_gauge_normalization_verification.json",
             16,
         ),
         (
-            "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json",
+            "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json",
             28,
         ),
         (
-            "dag/derivations/06_wdp/lean_receipts/wdp_discrete_gauss_bonnet_verification.json",
+            "dag/derivations/06_wdp/evidence/lean_receipts/wdp_discrete_gauss_bonnet_verification.json",
             15,
         ),
         (
-            "dag/derivations/03_finite_obstruction/lean_receipts/po_curvature_regge_bianchi_verification.json",
+            "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json",
             2,
         ),
     ];
@@ -1868,7 +1868,7 @@ fn group_d_dag_and_atlas_alignment_for_target_nodes() {
     let incidence = by_id["DER-9140"].get("artifacts").unwrap();
     assert_eq!(
         incidence.get("receipt_json").and_then(Json::as_str),
-        Some("dag/derivations/integration/lean_receipts/incidence_identity_verification.json")
+        Some("dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json")
     );
     assert!(incidence
         .get("rust_checks")
@@ -2089,8 +2089,8 @@ const REQUIRED_BOUND_FILES: [&str; 12] = [
     "lean4/WitnessedDifference/RationalLorentzBoost.lean",
     "code/rust/tests/rational_lorentz_boost.rs",
     "docs/rational_lorentz_boost.md",
-    "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json",
-    "dag/derivations/06_wdp/clock_comparison/rust_verification.json",
+    "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json",
+    "dag/derivations/06_wdp/clock_comparison/evidence/rust_verification.json",
     "lean-toolchain",
     "lakefile.toml",
     "code/rust/Cargo.toml",
@@ -2835,10 +2835,10 @@ fn group_d_live_lean_axiom_and_type_audit_matches_receipt() {
 
     // 1. Check `.olean` freshness on key compiled chain receipts.
     for rel in [
-        "dag/derivations/06_wdp/clock_comparison/lean_receipts/clock_comparison.json",
-        "dag/derivations/06_wdp/lean_receipts/wdp_discrete_gauss_bonnet_verification.json",
-        "dag/derivations/03_finite_obstruction/lean_receipts/po_curvature_regge_bianchi_verification.json",
-        "dag/derivations/integration/lean_receipts/incidence_identity_verification.json",
+        "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json",
+        "dag/derivations/06_wdp/evidence/lean_receipts/wdp_discrete_gauss_bonnet_verification.json",
+        "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json",
+        "dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json",
     ] {
         verify_lean_receipt_file(&root.join(rel), &root, true)
             .unwrap_or_else(|e| panic!("compiled .olean check failed for {rel}: {}", e.message));

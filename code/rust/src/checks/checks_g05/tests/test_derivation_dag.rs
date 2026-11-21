@@ -362,7 +362,7 @@ fn tfq_0609_conditional_short_time_bound_binding() {
 fn interval_registration_binds_transitive_imports() {
     let data = canonical();
     let src = Source::repo();
-    let receipt_path = "dag/derivations/09_information/f2_interval_registration/lean.json";
+    let receipt_path = "dag/derivations/09_information/f2_interval_registration/evidence/lean.json";
     let transitive = "lean4/WitnessedDifference/ConstructiveOrderedField.lean";
     assert!(validate_dag_data(&data, &src, Options::default()).unwrap().valid);
     let mut receipt = J::parse(&src.read_text(receipt_path).unwrap()).unwrap();

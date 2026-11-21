@@ -27,7 +27,7 @@ Source: section 1 of `dag/derivations/01_pregenesis/owe_05/evidence/der_9150/rou
 
 ## §2. Formal Proof Correspondence
 
-From the receipt `dag/derivations/01_pregenesis/lean_receipts/tagged_carrier_verification.json`, toolchain leanprover/lean4:v4.33.0. `section_law`, `onePerBit_read`, `scopes_agree`, `carriers_distinct`, `iso_is_sb_ra`, `iso_preserves`, and `unique_readout_map` use no axioms. The module allowlist is empty.
+From the receipt `dag/derivations/01_pregenesis/evidence/lean_receipts/tagged_carrier_verification.json`, toolchain leanprover/lean4:v4.33.0. `section_law`, `onePerBit_read`, `scopes_agree`, `carriers_distinct`, `iso_is_sb_ra`, `iso_preserves`, and `unique_readout_map` use no axioms. The module allowlist is empty.
 
 ## §3. Computational Complexity / Mechanics
 

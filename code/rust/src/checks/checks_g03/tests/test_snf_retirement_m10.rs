@@ -165,7 +165,7 @@ fn check_global(w: &World) {
     assert!(cited.g("statement").as_str().unwrap_or("").contains("nonzero_circulation_rules_out_potential"));
     assert_eq!(cited.g("bucket").as_str(), Some("DERIVED"));
     assert_eq!(cited.g("status_detail").as_str(), Some("LEAN4_AND_RUST_VERIFIED"));
-    let rec = parsed("dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json");
+    let rec = parsed("dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json");
     assert!(matches!(rec.g("verified"), &J::Bool(true)));
     assert_eq!(rec.g("toolchain").as_str(), Some("leanprover/lean4:v4.33.0"));
     assert_eq!(strings(rec.g("dependencies").g("nonzero_circulation_rules_out_potential")), vec!["propext".to_string(), "Quot.sound".to_string()]);

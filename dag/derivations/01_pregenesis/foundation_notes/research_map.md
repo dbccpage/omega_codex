@@ -10,7 +10,7 @@ Our target remains: account for a nontrivial internally supported distinction wh
 
 ## Implemented quotient bridge
 
-The approved [zero-equivalence, descent, and refusal slice](zero_equivalence.md) adds `lean4/ZeroEquivalence.lean` and its [source-bound receipt](../lean_receipts/zero_equivalence_verification.json). Omega Codex now has three Lean modules with 26, 19, and 62 checked theorem declarations, respectively. Only the new quotient module permits `Quot.sound` alongside `propext`; the previous modules retain their stricter allowance. No preserved evidence or earlier mathematical source changed.
+The approved [zero-equivalence, descent, and refusal slice](zero_equivalence.md) adds `lean4/ZeroEquivalence.lean` and its [source-bound receipt](../evidence/lean_receipts/zero_equivalence_verification.json). Omega Codex now has three Lean modules with 26, 19, and 62 checked theorem declarations, respectively. Only the new quotient module permits `Quot.sound` alongside `propext`; the previous modules retain their stricter allowance. No preserved evidence or earlier mathematical source changed.
 
 The new checked path starts by supplying carrier/value types, a difference function, a zero predicate, and equivalence laws. E is the largest identification relation preserving the declared zero-status. Exact values and named readouts can require finer identifications. Four finite fixtures separate quotient subsingleton status from exact descent. A symmetric edge with an isolated third position defeats a general reverse bridge from symmetric irreflexive relations. Supplied bijective relabeling preserves the quotient and descent judgments; a static quotient does not select a continuation rule.
 
@@ -338,7 +338,7 @@ After incorporating the follow-up torsor review, both existing Lean modules were
 
 ### Quotient implementation validation
 
-The three Lean libraries build under Lean 4.33.0. The fresh censuses cover 26 + 19 + 62 = 107 theorem declarations. The existing ten Python tests and the 76-file anchored archive verifier passed. The new [receipt](../lean_receipts/zero_equivalence_verification.json) lists every quotient theorem and its actual dependencies; no `Classical.choice` occurs. The updated conceptual graph has 34 nodes and 48 edges. These are local checks of the approved slice, separate from the historical hosted-CI records above.
+The three Lean libraries build under Lean 4.33.0. The fresh censuses cover 26 + 19 + 62 = 107 theorem declarations. The existing ten Python tests and the 76-file anchored archive verifier passed. The new [receipt](../evidence/lean_receipts/zero_equivalence_verification.json) lists every quotient theorem and its actual dependencies; no `Classical.choice` occurs. The updated conceptual graph has 34 nodes and 48 edges. These are local checks of the approved slice, separate from the historical hosted-CI records above.
 
 ### Symmetry-review follow-up
 

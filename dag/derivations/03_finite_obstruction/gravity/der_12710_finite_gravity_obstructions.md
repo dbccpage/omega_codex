@@ -2,7 +2,7 @@
 
 ## Source and Scope
 
-- Lean module: `lean4/WitnessedDifference/FiniteGravityObstructions.lean` (`WitnessedDifference.FiniteGravityObstructions`, receipt `dag/derivations/03_finite_obstruction/gravity/finite_gravity_obstructions_lean.json`).
+- Lean module: `lean4/WitnessedDifference/FiniteGravityObstructions.lean` (`WitnessedDifference.FiniteGravityObstructions`, receipt `dag/derivations/03_finite_obstruction/gravity/evidence/finite_gravity_obstructions_lean.json`).
 - Rust kernel and check: `code/rust/src/spine/information/finite_gravity_obstructions.rs`, `code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs`.
 
 ## Exact Accounting of What Box Regge Action Lacks for Discrete Einstein Equations

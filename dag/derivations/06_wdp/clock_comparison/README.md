@@ -129,9 +129,9 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_wdp clock_comparison::
 ```
 
-The [Lean receipt](lean_receipts/clock_comparison.json) binds the
+The [Lean receipt](evidence/lean_receipts/clock_comparison.json) binds the
 [module](../../../../lean4/WitnessedDifference/ClockComparison.lean), its project
-imports and theorem axioms. The [Rust receipt](rust_verification.json) binds
+imports and theorem axioms. The [Rust receipt](evidence/rust_verification.json) binds
 the [exact witness](../../../../code/rust/tests/port/wdp/clock_comparison.rs) and its inputs.
 The clock uses Omega Codex's existing rational quotient of integer fractions
 with positive denominators. The Lean axiom census records dependencies within

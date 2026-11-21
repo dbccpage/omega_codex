@@ -20,7 +20,7 @@ In lean4/WitnessedDifference/BoxReggeAction.lean (new core-only derivation; no i
 
 ## Axiom dependencies
 
-From the receipt `dag/derivations/03_finite_obstruction/gravity/box_regge_action_lean.json`, toolchain leanprover/lean4:v4.33.0: 23 theorems; `box_normals_orthogonal` uses no axioms, the rest use at most `propext` and `Quot.sound`.
+From the receipt `dag/derivations/03_finite_obstruction/gravity/evidence/box_regge_action_lean.json`, toolchain leanprover/lean4:v4.33.0: 23 theorems; `box_normals_orthogonal` uses no axioms, the rest use at most `propext` and `Quot.sound`.
 
 ## Finite check
 

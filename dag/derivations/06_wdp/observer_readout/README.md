@@ -122,13 +122,13 @@
 
 ## Lean checks
 
-**Witnessed.** [DER-366](../../../../atlas/atlas_claim_ledger.md#der-366) records the four declarations from PR #111 at revision `c4e436bb`. The [source-bound receipt](observer_readout_verification.json) records the module hash, its direct and transitive local import hashes, the Lean toolchain, and the axiom census. Verify it from the checkout root:
+**Witnessed.** [DER-366](../../../../atlas/atlas_claim_ledger.md#der-366) records the four declarations from PR #111 at revision `c4e436bb`. The [source-bound receipt](evidence/observer_readout_verification.json) records the module hash, its direct and transitive local import hashes, the Lean toolchain, and the axiom census. Verify it from the checkout root:
 
 ```powershell
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.ObserverReadout --verify-receipt
 ```
 
-**Witnessed.** Existing [ProposalAdmissionBridge](../../../../lean4/WitnessedDifference/ProposalAdmissionBridge.lean) proves that equal successful evaluations can have different permission decisions. Its [receipt](../lean_receipts/wdp_proposal_admission_bridge_verification.json) records no axioms for `evaluation_does_not_determine_authorization`. It records `propext` for `unpermitted_proposal_noop`, which proves that the declared step leaves the state unchanged when its permission check returns false.
+**Witnessed.** Existing [ProposalAdmissionBridge](../../../../lean4/WitnessedDifference/ProposalAdmissionBridge.lean) proves that equal successful evaluations can have different permission decisions. Its [receipt](../evidence/lean_receipts/wdp_proposal_admission_bridge_verification.json) records no axioms for `evaluation_does_not_determine_authorization`. It records `propext` for `unpermitted_proposal_noop`, which proves that the declared step leaves the state unchanged when its permission check returns false.
 
 **Derived.** The separate Mathlib-free [ObserverReadout module](../../../../lean4/WitnessedDifference/ObserverReadout.lean) uses finite messages and actions. Lean checks these statements:
 

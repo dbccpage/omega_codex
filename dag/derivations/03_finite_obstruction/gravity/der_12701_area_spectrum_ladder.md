@@ -8,7 +8,7 @@ In lean4/WitnessedDifference/AreaSpectrumLadder.lean (new core-only derivation; 
 
 ## Axiom dependencies
 
-From the receipt `dag/derivations/03_finite_obstruction/gravity/area_spectrum_ladder_lean.json`, toolchain leanprover/lean4:v4.33.0: 9 theorems; `area2_values` uses no axioms, the rest use at most `propext` and `Quot.sound`.
+From the receipt `dag/derivations/03_finite_obstruction/gravity/evidence/area_spectrum_ladder_lean.json`, toolchain leanprover/lean4:v4.33.0: 9 theorems; `area2_values` uses no axioms, the rest use at most `propext` and `Quot.sound`.
 
 ## Finite check
 

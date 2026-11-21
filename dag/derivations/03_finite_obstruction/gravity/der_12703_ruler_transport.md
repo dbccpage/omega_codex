@@ -8,7 +8,7 @@ In lean4/WitnessedDifference/RulerTransport.lean (new core-only derivation; no i
 
 ## Axiom dependencies
 
-From the receipt `dag/derivations/03_finite_obstruction/gravity/ruler_transport_lean.json`, toolchain leanprover/lean4:v4.33.0: 6 theorems; `plaq_relabel` uses no axioms, `z3_all_affine` and `z5_witness_not_affine` use `propext`, the rest use `propext` and `Quot.sound`.
+From the receipt `dag/derivations/03_finite_obstruction/gravity/evidence/ruler_transport_lean.json`, toolchain leanprover/lean4:v4.33.0: 6 theorems; `plaq_relabel` uses no axioms, `z3_all_affine` and `z5_witness_not_affine` use `propext`, the rest use `propext` and `Quot.sound`.
 
 ## Finite check
 

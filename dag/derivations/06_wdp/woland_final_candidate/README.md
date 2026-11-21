@@ -9,7 +9,7 @@ The host recheck completed with exit zero and matching task, checker, command an
 
 The proof applies DER-153's collision result to the two endings. It also shows that any sound decoder of the recheck report withholds a pass on both endings. The granted decoder computes the target verdict in both states. The withheld observation leaves both states open in this model. The model's unobserved reason describes the grant boundary. The live host rule supplies the manifest comparison and returns a check verdict under host custody. AuthorityEffect: None.
 
-The Lean receipt records all four theorem names and empty axiom sets, and binds the source and its local imports. The Rust receipt binds the four passing cases to the merged test source and Cargo inputs. [Lean receipt](lean_receipts/woland_final_candidate_verification.json) · [Rust receipt](rust_verification.json)
+The Lean receipt records all four theorem names and empty axiom sets, and binds the source and its local imports. The Rust receipt binds the four passing cases to the merged test source and Cargo inputs. [Lean receipt](evidence/lean_receipts/woland_final_candidate_verification.json) · [Rust receipt](evidence/rust_verification.json)
 
 Run the Lean verifier and Rust fixture from the repository root.
 

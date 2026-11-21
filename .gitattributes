@@ -37,7 +37,7 @@ dag/derivations/09_information/f2_fundamental_calculus/execution/*.txt whitespac
 
 # Keep M1 evidence inputs byte-exact.
 /dag/derivations/06_wdp/clock_comparison/README.md text eol=lf
-/dag/derivations/06_wdp/clock_comparison/rust_verification.json text eol=lf
+/dag/derivations/06_wdp/clock_comparison/evidence/rust_verification.json text eol=lf
 /dag/derivations/09_information/incidence_identity.md -text
 /dag/derivations/09_information/rational_lorentz_boost.md -text
 dag/derivation_dag.json -text
@@ -66,23 +66,23 @@ dag/derivations/09_information/der_364/evidence/b2_comparison.tsv -text
 dag/derivations/09_information/der_364/evidence/SOURCE_LICENSE -text
 
 # Preserve the Lean observer receipt bytes.
-dag/derivations/06_wdp/observer_readout/observer_readout_verification.json -text
+dag/derivations/06_wdp/observer_readout/evidence/observer_readout_verification.json -text
 dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json -text
 
 # Preserve the recorded SHA-256 of the architecture review artifacts.
 dag/derivations/architecture_review/2026-11-13/** -text
 
 # Preserve the Woland execution receipt bytes.
-dag/derivations/06_wdp/woland_final_candidate/rust_verification.json -text
-dag/derivations/06_wdp/woland_acceptance_successor/rust_verification.json -text
-dag/derivations/06_wdp/woland_successor_recheck/rust_verification.json -text
+dag/derivations/06_wdp/woland_final_candidate/evidence/rust_verification.json -text
+dag/derivations/06_wdp/woland_acceptance_successor/evidence/rust_verification.json -text
+dag/derivations/06_wdp/woland_successor_recheck/evidence/rust_verification.json -text
 
 # Preserve the recorded C1 numerical execution output verbatim.
 dag/derivations/09_information/der_9101/evidence/numerical_execution.txt -text -whitespace
 
 # Preserve the exact LGGR D4 source edition; the older archive remains unchanged.
 dag/derivations/09_information/der_9104/evidence/source/*.lean -text -whitespace
-dag/derivations/06_wdp/woland_newest_recheck/rust_verification.json -text
+dag/derivations/06_wdp/woland_newest_recheck/evidence/rust_verification.json -text
 
 # Keep these raw-byte-bound execution inputs unchanged on Windows checkouts.
 dag/derivations/09_information/der_364/evidence/lean_adapter.json -text -whitespace
@@ -110,8 +110,8 @@ dag/derivations/09_information/der_9120/evidence/lean.json -text -whitespace
 dag/derivations/09_information/der_9121/evidence/lean.json -text -whitespace
 dag/derivations/09_information/der_9122/evidence/lean.json -text -whitespace
 
-dag/derivations/06_wdp/woland_selected_recheck_verdict/rust_verification.json -text
-dag/derivations/06_wdp/woland_first_binding_mismatch/rust_verification.json -text
+dag/derivations/06_wdp/woland_selected_recheck_verdict/evidence/rust_verification.json -text
+dag/derivations/06_wdp/woland_first_binding_mismatch/evidence/rust_verification.json -text
 
 # Raw-byte-bound LGGR comparison fixtures.
 dag/derivations/09_information/der_9106/evidence/comparison.tsv -text -whitespace
@@ -269,7 +269,7 @@ lean4/WitnessedDifference/EnergySlopeExperiment.lean -text whitespace=cr-at-eol
 dag/derivations/integration/verification/**/*.json -text
 dag/derivations/architecture_review/2026-11-13/evidence/m1_starting_point_receipt.json -text
 dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md -text
-dag/derivations/08_finite_to_continuum/cf_negative_mass_fixture.json -text
+dag/derivations/08_finite_to_continuum/evidence/cf_negative_mass_fixture.json -text
 dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation_statement_digests.json -text
 dag/derivations/03_finite_obstruction/evidence/action_projection_research/*.md -text -whitespace
 dag/derivations/03_finite_obstruction/evidence/action_projection_research/sources/*.md -text -whitespace
@@ -553,6 +553,55 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /dag/derivations/16_finite_qm_structure/sources/qm_060_superposition_as_the_quotient_fiber.md -text
 /dag/derivations/integration/legacy_2026-11-10/units/CW-05.map.json -text
 /dag/derivations/integration/legacy_2026-11-10/units/PFP-44.map.json -text
-/dag/derivations/integration/ready_intake_100/QueueTerms.json -text
+/dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json -text
 /dag/derivations/integration/ready_intake_100/replay.py -text
 /dag/derivations/integration/tfqm_pfprust_2026-11-11/units/pfp_quantum-1.map.json -text
+
+# Carry the original checkout and whitespace rules to relocated evidence.
+/dag/derivations/09_information/f2_real_host_audit/evidence/probe_output.txt whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f2_real_host_audit/evidence/rust_f2_output.txt whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f2_reconciliation/evidence/activation_receipt_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f2_reconciliation/evidence/atlas_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f2_reconciliation/evidence/calculus_receipt_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f2_reconciliation/evidence/dag_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f2_reconciliation/evidence/lean_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f2_reconciliation/evidence/rust_lean_replay_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f2_reconciliation/evidence/spine_execution.txt -text whitespace=cr-at-eol,-blank-at-eof
+/dag/derivations/09_information/f3_main_integration/evidence/execution/documentation-atlas.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-atlas-generate.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-atlas.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-audit.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-catalog.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-ftc-replay.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-regressions-finish.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-regressions-fixed.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-regressions.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-audit-retry-spine.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-integration-atlas-generate.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-integration-full-lake.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-integration-regressions.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-integration-s1.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-integration-s2.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-integration-s3.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-integration-s4.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-main-refresh-audit.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-main-refresh-dag.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-main-refresh-f2-registration.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-main-refresh-fisher-compile.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-main-refresh-registered-f3.txt -text -whitespace
+/dag/derivations/09_information/f3_main_integration/evidence/execution/pr174-main-refresh-rust-build.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/checkpoint-atlas.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/checkpoint-dag.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-activation-density.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-atlas-generate.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-atlas.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-audit.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-catalog.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-dag.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-fisher-compile.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-regressions.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-rust-build.txt -text -whitespace
+/dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-spine.txt -text -whitespace
+
+# Empty final fields in the live TSV are significant.
+/dag/derivations/FILE_RECEIPTS.tsv whitespace=-blank-at-eol

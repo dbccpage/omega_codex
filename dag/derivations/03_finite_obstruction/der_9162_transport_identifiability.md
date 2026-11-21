@@ -34,4 +34,4 @@ One domain-specific Rust target contains the unit arithmetic, integrated represe
 
 ## §4. Falsification Criteria / Negative Controls
 
-The [source manifest](transport_identifiability/sources/manifest.json), [Lean receipt](transport_identifiability/lean.json) and [validation](transport_identifiability/validation.json) separate supplied source evidence from native execution. No physical preparation, calibration, detector, Born rule or carrier selection is obtained. A passive reflection carries the references; no absolute orientation is selected. The broader phase-to-probability bridge remains outside this slice.
+The [source manifest](transport_identifiability/sources/manifest.json), [Lean receipt](transport_identifiability/evidence/lean.json) and [validation](transport_identifiability/evidence/validation.json) separate supplied source evidence from native execution. No physical preparation, calibration, detector, Born rule or carrier selection is obtained. A passive reflection carries the references; no absolute orientation is selected. The broader phase-to-probability bridge remains outside this slice.

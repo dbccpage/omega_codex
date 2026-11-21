@@ -45,7 +45,7 @@ In lean4/WitnessedDifference/OneWayReading.lean (section B of lean4/Handoffs/Inv
 
 ## §2. Formal Proof Correspondence
 
-From the receipt `dag/derivations/01_pregenesis/lean_receipts/wdp_one_way_reading_verification.json`, toolchain leanprover/lean4:v4.33.0. `imp_o_w`, `imp_o_d` and `o_excludes_bs` use no axioms. The other 22 theorems use `propext`. No `Quot.sound` and no `Classical.choice`.
+From the receipt `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_one_way_reading_verification.json`, toolchain leanprover/lean4:v4.33.0. `imp_o_w`, `imp_o_d` and `o_excludes_bs` use no axioms. The other 22 theorems use `propext`. No `Quot.sound` and no `Classical.choice`.
 
 ## §3. Computational Complexity / Mechanics
 

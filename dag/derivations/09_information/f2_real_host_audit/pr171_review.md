@@ -14,7 +14,7 @@ adapter premises on the same carrier; the example inhabits only the rational
 host. The guarded errors test the current import closure, not impossibility of
 future constructions. The source search remains a bounded negative finding.
 
-The original `validation.json` integration note overstates source provenance:
+The original `evidence/validation.json` integration note overstates source provenance:
 "all other inputs match the initial audit base" includes two newly authored
 fixtures. The README now clarifies that only reused sources are meant; the two
 fixture hashes bind the PR versions. Historical source manifests, validation

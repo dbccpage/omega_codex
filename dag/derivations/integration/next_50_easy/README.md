@@ -6,7 +6,7 @@ At revision `4464e94cd`, the DAG contains 3,831 nodes and 2,440 open proof oblig
 
 The scan resumes after OWE-3237 in the supplied ready list. Positions 205–350 contain 146 IDs. Thirty were already discharged, 50 have source proofs selected below, and 66 remain for another pass. All 50 were open at the shortlist revision. Each has an existing Lean declaration or construction that can be compared directly with its target. Each linked source matches the SHA-256 prefix recorded in the DAG. The table follows queue order. [Previous batch](../ready_intake_100/README.md) · [Previous shortlist results](../shortlist_44/README.md)
 
-OWE-3265 and OWE-3322 are good first registrations. The former has the proposal-weighted kernel theorem used for DER-16389. The latter has the context-fingerprint obstruction used for DER-16403. Compare each target’s terms to its existing owner before adding a discharge edge. The six adjacent projector targets OWE-3340 through OWE-3345 can share one module replay. [Weighted kernel receipt](../shortlist_44/WeightedKernels.json) · [Quotient receipt](../shortlist_44/QuotientFactors.json)
+OWE-3265 and OWE-3322 are good first registrations. The former has the proposal-weighted kernel theorem used for DER-16389. The latter has the context-fingerprint obstruction used for DER-16403. Compare each target’s terms to its existing owner before adding a discharge edge. The six adjacent projector targets OWE-3340 through OWE-3345 can share one module replay. [Weighted kernel receipt](../shortlist_44/evidence/WeightedKernels.json) · [Quotient receipt](../shortlist_44/evidence/QuotientFactors.json)
 
 ## Candidates
 

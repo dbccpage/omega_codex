@@ -62,7 +62,7 @@ The record covers the greatest relation. [DER-39](der_39_wdp_behavioral_quotient
 - `WitnessedDifference.BehavioralQuotient.greatest_invariant_relation`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The [Lean verification receipt](lean_receipts/wdp_behavioral_quotient_verification.json) records the elaborated module in Lean 4.33.0 and its axiom dependencies. Both the greatest-relation theorem and the conditional stabilization theorem are axiom-free. The comparison-map uniqueness and surjectivity theorems use `Quot.sound`.
+The [Lean verification receipt](evidence/lean_receipts/wdp_behavioral_quotient_verification.json) records the elaborated module in Lean 4.33.0 and its axiom dependencies. Both the greatest-relation theorem and the conditional stabilization theorem are axiom-free. The comparison-map uniqueness and surjectivity theorems use `Quot.sound`.
 
 ---
 

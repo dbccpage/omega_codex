@@ -83,7 +83,7 @@ lake env lean lean4/WitnessedDifference/ReturnPairingBridge.lean
 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_return_pairing_bridge
 ```
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9153) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/ReturnPairingBridge.lean) · [Lean receipt](lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs).
+[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9153) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/ReturnPairingBridge.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs).
 
 ## Model review
 

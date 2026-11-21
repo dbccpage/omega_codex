@@ -30,9 +30,9 @@ adversarial review remains pending.
 The commands reuse the existing Cargo cache, with `OMEGA_CODEX_ROOT` set to this
 checkout, `CARGO_BUILD_JOBS=1`, `LEAN_NUM_THREADS=2`, a writable temporary
 directory and `OMEGA_TEST_LEAN_MUTATIONS=1`. The transcript in
-[review_execution.txt](review_execution.txt) includes the executed commands and
+[review_execution.txt](evidence/review_execution.txt) includes the executed commands and
 outputs; the large default Lean build output is represented by its final lines.
-[review.json](review.json) binds the repaired inputs and transcript.
+[review.json](evidence/review.json) binds the repaired inputs and transcript.
 
 | Check | Result |
 | --- | --- |

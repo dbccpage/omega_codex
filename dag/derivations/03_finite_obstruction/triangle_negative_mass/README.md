@@ -24,7 +24,7 @@ The lower bound uses only the total and the three disagreement counts; uniform s
 
 ## Exact Lean and Rust correspondence
 
-[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9166) · [DAG DER-9166](../../../derivation_dag.json) · [Lean module](../../../../lean4/WitnessedDifference/TriangleNegativeMass.lean) · [Lean receipt](lean.json) · [Rust check](../../../../code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs).
+[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9166) · [DAG DER-9166](../../../derivation_dag.json) · [Lean module](../../../../lean4/WitnessedDifference/TriangleNegativeMass.lean) · [Lean receipt](evidence/lean.json) · [Rust check](../../../../code/rust/checks/checks_g09/tests/test_triangle_negative_mass.rs).
 
 The Lean statements use DER-9160's integer units: weights at total 4d, mismatch counts 4p, 4q, 4r, and `bound d p q r` = 2·(sum of the negative parts of the four class numerators).
 

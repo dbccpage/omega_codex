@@ -14,7 +14,7 @@ The toy stops matching in one place. A real family tree records who was born fro
 2. Open [OWE-01](../../../atlas/atlas_claim_ledger.md#owe-01). Find what the project supplies from outside: the Lean host.
 3. Open [IMG-01](../../../atlas/atlas_claim_ledger.md#img-01). Find what the project plans to build.
 4. Compare [DER-12](../../../atlas/atlas_claim_ledger.md#der-12) with DER-01. What does the conditional result still need? Follow its `requires_admission` edges in the [DAG JSON](../../../dag/derivation_dag.json).
-5. Open the [DER-01 receipt](../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json). Find the source fingerprint, toolchain, declarations, and allowed axioms.
+5. Open the [DER-01 receipt](../../../dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json). Find the source fingerprint, toolchain, declarations, and allowed axioms.
 
 ## What you just noticed
 
@@ -62,7 +62,7 @@ The project works one small slice at a time (`CONTRIBUTING.md`, `AGENTS.md`):
 
 ## Try this next
 
-Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge to the OWED node it leans on. Write down in one sentence what would have to be supplied to make the conditional node unconditional. For a harder one, open `dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json` and compare its `import_closure` with the empty one in the `PrimitiveDifference` receipt. Why does a module that imports another need the other's fingerprint too?
+Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge to the OWED node it leans on. Write down in one sentence what would have to be supplied to make the conditional node unconditional. For a harder one, open `dag/derivations/01_pregenesis/evidence/lean_receipts/zero_equivalence_verification.json` and compare its `import_closure` with the empty one in the `PrimitiveDifference` receipt. Why does a module that imports another need the other's fingerprint too?
 
 ## Words used here
 
@@ -82,7 +82,7 @@ Pick any `DERIVED_CONDITIONALLY` node and follow its `requires_admission` edge t
 - [Tripartite correspondence audit](../../../dag/tripartite_correspondence_audit.md)
 - [CONTRIBUTING.md](../../../CONTRIBUTING.md) and [AGENTS.md](../../../AGENTS.md)
 - [Lean receipt checker](../../../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
-- [Example receipt](../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json)
-- [Import-closure receipt](../../../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json)
+- [Example receipt](../../../dag/derivations/01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json)
+- [Import-closure receipt](../../../dag/derivations/01_pregenesis/evidence/lean_receipts/zero_equivalence_verification.json)
 - [Graph validator](../../../code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs)
 - [Example mutation test](../../../code/rust/checks/checks_g09/tests/test_occurrence_ladder_mutations.rs)

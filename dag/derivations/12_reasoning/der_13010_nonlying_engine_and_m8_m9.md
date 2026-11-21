@@ -3,11 +3,11 @@
 ## Source and Scope
 
 - Lean modules and receipts:
-  - `lean4/BlackHoles/FibreSizeInvariance.lean` (`dag/derivations/12_black_holes/lean_receipts/fibre_size_invariance_verification.json`)
-  - `lean4/Computation/PhiOneDichotomyFixtures.lean` (`dag/derivations/07_computation/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json`)
-  - `lean4/Reasoning/SummarySufficiency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_summary_sufficiency_verification.json`)
-  - `lean4/Reasoning/ContextualInconsistency.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_contextual_inconsistency_verification.json`)
-  - `lean4/Reasoning/JointErrorLineage.lean` (`dag/derivations/12_reasoning/lean_receipts/reasoning_joint_error_lineage_verification.json`)
+  - `lean4/BlackHoles/FibreSizeInvariance.lean` (`dag/derivations/12_black_holes/evidence/lean_receipts/fibre_size_invariance_verification.json`)
+  - `lean4/Computation/PhiOneDichotomyFixtures.lean` (`dag/derivations/29_computation/evidence/lean_receipts/computation_phi_one_dichotomy_fixtures_verification.json`)
+  - `lean4/Reasoning/SummarySufficiency.lean` (`dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_summary_sufficiency_verification.json`)
+  - `lean4/Reasoning/ContextualInconsistency.lean` (`dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_contextual_inconsistency_verification.json`)
+  - `lean4/Reasoning/JointErrorLineage.lean` (`dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_joint_error_lineage_verification.json`)
 - Rust kernels and checks in `omega_codex`:
   - `code/rust/src/spine/information/{fibre_size_invariance,phi_one_dichotomy_fixtures,summary_sufficiency,contextual_inconsistency,joint_error_lineage,omega_solvers_terms_gate_bench}.rs`
   - `code/rust/checks/checks_g07/tests/{test_black_holes_and_phi1_m8_m9,test_reasoning_m10_gates}.rs`

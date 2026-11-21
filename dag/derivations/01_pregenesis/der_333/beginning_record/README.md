@@ -10,7 +10,7 @@ The rest is a research record and is not in the DAG.
 |---|---|
 | `FIRST_50_STEPS.md` | The note. Revised from the draft of 2026-11-11 for this repository: Lean names are those of the registered module, the header states what is registered, and sections 6 to 8 were rewritten. The table of 50 steps, its tags and its citations are as drafted. |
 | [CosmosBeginningChecks.lean](../../../../../lean4/Handoffs/CosmosBeginning/CosmosBeginningChecks.lean) | The check file of the draft, byte for byte. 30 theorems, namespace `CosmosBeginning`. Imports `WitnessedDifference.PointedInitiality` (DER-102). It is not in `lakefile.toml` and has no receipt; DER-333 is its registered form. |
-| `CosmosBeginningChecks.axioms.txt` | The axiom report recorded with the draft: 24 with no axioms, 6 with `Quot.sound`. |
+| `evidence/CosmosBeginningChecks.axioms.txt` | The axiom report recorded with the draft: 24 with no axioms, 6 with `Quot.sound`. |
 | `SLICE_PROPOSAL.md` | The proposal for the slice, byte for byte, agreed as proposed on 2026-11-11. It was written before registration and says "next unused id"; the id taken is DER-333. |
 | `slice/beginning_register.py` | The registration script that was run for DER-333. A record, not a template. |
 

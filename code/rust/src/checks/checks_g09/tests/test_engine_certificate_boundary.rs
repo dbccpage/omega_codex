@@ -40,7 +40,7 @@ fn original_campaign_paths_and_open_obligations_remain_registered() {
     let read = |path: &str| -> serde_json::Value {
         serde_json::from_str(&std::fs::read_to_string(root.join(path)).unwrap()).unwrap()
     };
-    let manifest = read("dag/derivations/08_spine/hypothesis_h_review/campaign_manifest.json");
+    let manifest = read("dag/derivations/08_spine/hypothesis_h_review/evidence/campaign_manifest.json");
     let source = std::fs::read(
         root.join("dag/derivations/08_spine/hypothesis_h_review/gemini_inventory_original.md"),
     )
@@ -63,28 +63,28 @@ fn original_campaign_paths_and_open_obligations_remain_registered() {
     for id in expected {
         assert!(ids.contains(format!("DER-{id}").as_str()));
     }
+    let receipt_locations = read("dag/derivations/lean_receipt_relocations.json");
     for entry in original {
         let node = nodes.iter().find(|n| n["id"] == entry["id"]).unwrap();
         assert_eq!(node["holds_on"], entry["holds_on"]);
-        for key in [
-            "lean_file",
-            "lean_module",
-            "receipt_json",
-            "rust_modules",
-            "rust_checks",
-            "doc_refs",
-        ] {
-            assert_eq!(node["artifacts"][key], entry[key], "{}: {key}", entry["id"]);
+        let current = &node["artifacts"];
+        for key in ["lean_file", "lean_module", "rust_modules", "doc_refs"] {
+            assert_eq!(current[key], entry[key], "{}: {key}", entry["id"]);
         }
+        let original_receipt = entry["receipt_json"].as_str().unwrap();
+        let receipt = receipt_locations[original_receipt].as_str().unwrap_or(original_receipt);
+        assert_eq!(current["receipt_json"], receipt);
+        // The campaign was recorded before the Rust check crates moved under src/.
+        let checks: Vec<_> = entry["rust_checks"].as_array().unwrap().iter().map(|path| {
+            path.as_str().unwrap().replacen("code/rust/checks/", "code/rust/src/checks/", 1)
+        }).collect();
+        assert_eq!(current["rust_checks"], serde_json::json!(checks));
         for key in ["lean_file", "receipt_json"] {
-            assert!(root.join(entry[key].as_str().unwrap()).is_file());
+            assert!(root.join(current[key].as_str().unwrap()).is_file());
         }
         for key in ["rust_modules", "rust_checks", "doc_refs"] {
-            for path in entry[key].as_array().unwrap() {
-                assert!(
-                    root.join(path.as_str().unwrap()).is_file(),
-                    "missing {path}"
-                );
+            for path in current[key].as_array().unwrap() {
+                assert!(root.join(path.as_str().unwrap()).is_file(), "missing {path}");
             }
         }
         assert!(dag["edges"]

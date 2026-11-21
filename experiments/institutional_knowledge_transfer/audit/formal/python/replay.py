@@ -25,19 +25,19 @@ BELL = ARCHIVE / "040_bell_positive_extensions_and_projection_residuals"
 DAG = Path("dag/derivations")
 CW = DAG / "cw_migration"
 CENSUS = {
-    "PrimitiveDifference": DAG / "01_pregenesis/lean_receipts/primitive_difference_verification.json",
-    "RetentionAndRefusal": DAG / "integration/lean_receipts/retention_and_refusal_verification.json",
-    "Reasoning.ReportDescent": DAG / "12_reasoning/lean_receipts/reasoning_report_descent_verification.json",
-    "Reasoning.ReportClosure": DAG / "12_reasoning/lean_receipts/reasoning_report_closure_verification.json",
-    "SideRecordMinimum": DAG / "09_information/lean_receipts/side_record_minimum_verification.json",
-    "WitnessedDifference.SequentialRetention": DAG / "09_information/lean_receipts/wdp_sequential_retention_verification.json",
-    "CognitiveWarfare.ObserverCompletion": CW / "lean_receipts/observer_completion_verification.json",
-    "CognitiveWarfare.BenchmarkWarrant": CW / "lean_receipts/benchmark_warrant_verification.json",
-    "CognitiveWarfare.Source.InstitutionsCore": CW / "lean_receipts/institutions_core_verification.json",
-    "CognitiveWarfare.Source.MinimumRSI": CW / "lean_receipts/minimum_rsi_verification.json",
-    "CognitiveWarfare.Source.PairwiseGlobalObstruction": CW / "lean_receipts/pairwise_global_obstruction_verification.json",
-    "CognitiveWarfare.Source.AdaptiveQueries": CW / "lean_receipts/adaptive_queries_verification.json",
-    "CognitiveWarfare.Paper003Bell": CW / "paper003_bell_verification.json",
+    "PrimitiveDifference": DAG / "01_pregenesis/evidence/lean_receipts/primitive_difference_verification.json",
+    "RetentionAndRefusal": DAG / "integration/evidence/lean_receipts/retention_and_refusal_verification.json",
+    "Reasoning.ReportDescent": DAG / "12_reasoning/evidence/lean_receipts/reasoning_report_descent_verification.json",
+    "Reasoning.ReportClosure": DAG / "12_reasoning/evidence/lean_receipts/reasoning_report_closure_verification.json",
+    "SideRecordMinimum": DAG / "09_information/evidence/lean_receipts/side_record_minimum_verification.json",
+    "WitnessedDifference.SequentialRetention": DAG / "09_information/evidence/lean_receipts/wdp_sequential_retention_verification.json",
+    "CognitiveWarfare.ObserverCompletion": CW / "evidence/lean_receipts/observer_completion_verification.json",
+    "CognitiveWarfare.BenchmarkWarrant": CW / "evidence/lean_receipts/benchmark_warrant_verification.json",
+    "CognitiveWarfare.Source.InstitutionsCore": CW / "evidence/lean_receipts/institutions_core_verification.json",
+    "CognitiveWarfare.Source.MinimumRSI": CW / "evidence/lean_receipts/minimum_rsi_verification.json",
+    "CognitiveWarfare.Source.PairwiseGlobalObstruction": CW / "evidence/lean_receipts/pairwise_global_obstruction_verification.json",
+    "CognitiveWarfare.Source.AdaptiveQueries": CW / "evidence/lean_receipts/adaptive_queries_verification.json",
+    "CognitiveWarfare.Paper003Bell": CW / "evidence/paper003_bell_verification.json",
 }
 EXPECTED_PIN = "leanprover/lean4:v4.33.0"
 EXPECTED_COMMIT = "d8b18978322de05a8f3dba51ef03cf5461676c17"

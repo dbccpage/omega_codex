@@ -1,5 +1,32 @@
 # Evidence relocation map
 
+## Numbered folders and replay evidence
+
+The active L1-to-L2, finite-QM structure, Majorana, and computation derivations live under
+`08_l1_to_l2`, `16_finite_qm_structure`, `28_majorana`, and `29_computation`.
+The [path table](derivation_layout.tsv) maps names from Omega revision
+`714354738eb95173dda0672fcc150c34e061dfdf` to the current files and records their original Git blob IDs.
+A search for an earlier path in the [file index](../atlas/derivation_files.html) locates its current edition.
+
+The 43 Majorana entries with identical content share a current path. In four other Majorana entries the
+two versions differ. One finite-QM pair differs in its line endings. For each of those five pairs, the table
+locates the original bytes in the [pinned TFQM tree](derivations/tfqm/) and the active edition lives in the
+numbered folder. Run transcripts, source editions, manifests, and program fixtures can require
+distinct physical names even when they have the same Git blob. Expand a file in the index to see those names.
+
+Derivation Markdown lives in its topic or named dossier. Native receipts and run outputs are grouped in
+the owning topic's or dossier's `evidence/` folder. Five interdependent F2 replay packages retain their
+bound paths. These are `f2_interval_domain`, `f2_fundamental_calculus`, `f2_dyadic_schedules`,
+`f2_minimum_polynomial`, and `f2_score_bounds`. Source archives and recorded package structures keep
+their original relative paths. The file index includes the contents of all of these folders.
+
+The [live receipt table](derivations/FILE_RECEIPTS.tsv) checks paths and LF-normalized SHA-256.
+At the starting revision, 5,023 tracked files had no row and 63 included rows had a different digest.
+New inventory entries record a file hash only. Where a prior digest changed, its original review can
+be read at the revision and path named in the finding. The [file TSV](../atlas/derivation_files.tsv)
+also records byte-exact Git blob IDs, modes, current aliases, earlier names, and explicit native DAG artifact owners.
+
+
 ## Root documentation directory retired
 
 The remaining 256 files from the root documentation directory have moved into the derivation tree. The active DAG and claim ledger link to the new locations. The original directory and historical path strings remain identifiable in Git history and in the receipt relocation map.
@@ -42,7 +69,7 @@ For DER-345 and DER-346, the DAG identifies the owners of `docs/wdp_path_sum_ext
 
 | Source | Derivation or destination | What must be checked |
 | --- | --- | --- |
-| Active Lean receipts | Relocated beside the associated derivations. Modules shared across stages, and modules without a mapped derivation page, use [shared Lean receipts](derivations/integration/lean_receipts/). | The module registry and DAG paths point to the relocated receipts. The [path map](derivations/lean_receipt_relocations.json) lets gated execution verify historical receipt paths at the recorded commit and the identical bytes at the new path. |
+| Active Lean receipts | Relocated beside the associated derivations. Modules shared across stages, and modules without a mapped derivation page, use [shared Lean receipts](derivations/integration/evidence/lean_receipts/). | The module registry and DAG paths point to the relocated receipts. The [path map](derivations/lean_receipt_relocations.json) lets gated execution verify historical receipt paths at the recorded commit and the identical bytes at the new path. |
 | `docs/gated_execution_receipts/` | The nodes named in each receipt | The Rust gate reads the directory as a unit. Keep it in place until the reader, writer, and tests support the proposed layout. Preserve the bytes and the Git commits and files each receipt binds. |
 | Receipt history directories under `docs/` | Historical receipt custody | Review each historical manifest and pinned path before moving the collection. The original records remain evidence for the revision at which they were written. |
 | `research/route/` | Shared by DER-31, DER-32 and DER-33. Moved as one package to [06_wdp/route](derivations/06_wdp/route/README.md). | All seven original files match their prior Git blobs. The Rust checker reads the relocated source-custody manifest. The package index links to the current Lean receipt and explains how to read the historical reports at their recorded paths. |

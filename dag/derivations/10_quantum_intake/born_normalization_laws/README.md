@@ -8,7 +8,7 @@ natural-power identity and witness-root strict step, the parametric Hadamard wit
 Frobenius trace form on Herm₂ over the Gaussian rationals. It imports DER-9154 and DER-263. It
 does not derive the Born rule, the Hilbert lift or Theorem 2b.
 
-- Receipt: [lean.json](lean.json) (63 theorems, `propext` and `Quot.sound`).
+- Receipt: [lean.json](evidence/lean.json) (63 theorems, `propext` and `Quot.sound`).
 - Rust: `code/rust/checks/checks_g07/tests/test_born_normalization_laws.rs` and the statement
   mutations `code/rust/checks/checks_g09/tests/test_born_normalization_laws_mutations.rs`
   (run with `OMEGA_TEST_LEAN_MUTATIONS=1`).

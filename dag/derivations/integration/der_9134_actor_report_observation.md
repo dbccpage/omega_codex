@@ -25,7 +25,7 @@ The report rule specializes the fibre obstruction of **TFQ-0626** and the justif
 3. For any correct plan, an immediate answer would have to equal both distinct actions. A repeated report retains the same problem and adds a nonnegative charge. An inspection incurs its price before running the selected continuation. Induction on the plan gives `correct_plan_pays_for_inspection` on each situation. Taking the maximum gives the lower bound matched by the single inspection in `inspect_once_is_optimal`.
 4. `resolved_action_has_no_permission_decoder` compares the same situation under a grant and under a denial. The recommendation is equal and permission differs. `dispatch_iff_granted` then proves the modeled dispatch rule for any supplied permission and action.
 
-The two lower-bound declarations and `dispatch_iff_granted` use `propext`. The other five declarations use no axioms. [Lean verification receipt](lean_receipts/wdp_actor_report_verification.json).
+The two lower-bound declarations and `dispatch_iff_granted` use `propext`. The other five declarations use no axioms. [Lean verification receipt](evidence/lean_receipts/wdp_actor_report_verification.json).
 
 ## Executed comparison
 
