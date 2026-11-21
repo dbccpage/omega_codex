@@ -5,7 +5,7 @@
     "supports": "A strict, deterministic audit of all 4070 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 777 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3274 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 777 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 460 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2152 remaining open bridge obligations."
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2147 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -44951,7 +44951,7 @@
             "code/rust/src/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/src/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/src/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/src/checks/checks_g03/src/snf_retirement.rs": "8e80eea7d5f5dc90a882e3f13ecf8abc0ff2c1fd56a2b1f9b316a54867a7fb63",
+            "code/rust/src/checks/checks_g03/src/snf_retirement.rs": "4a396c56820ea7ad88d5cd1ff33cb88a620f704fac56277a021096b3c363d214",
             "code/rust/src/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/src/checks/checks_g03/src/terms_ledger.rs": "528eee971317f7fb809f0d0d1b674aa14881eb8d802dbd7f5ce24ab549249291",
             "code/rust/src/checks/checks_g03/src/textscan.rs": "2c1f396903f0162e87f47202428da5da05386ac58a328cb51e52a13cb9d0dd6f",
@@ -45082,7 +45082,7 @@
             "code/rust/src/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/src/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/src/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/src/checks/checks_g03/src/snf_retirement.rs": "8e80eea7d5f5dc90a882e3f13ecf8abc0ff2c1fd56a2b1f9b316a54867a7fb63",
+            "code/rust/src/checks/checks_g03/src/snf_retirement.rs": "4a396c56820ea7ad88d5cd1ff33cb88a620f704fac56277a021096b3c363d214",
             "code/rust/src/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/src/checks/checks_g03/src/terms_ledger.rs": "528eee971317f7fb809f0d0d1b674aa14881eb8d802dbd7f5ce24ab549249291",
             "code/rust/src/checks/checks_g03/src/textscan.rs": "2c1f396903f0162e87f47202428da5da05386ac58a328cb51e52a13cb9d0dd6f",
@@ -45113,7 +45113,7 @@
             "code/rust/src/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/src/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/src/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/src/checks/checks_g03/src/snf_retirement.rs": "8e80eea7d5f5dc90a882e3f13ecf8abc0ff2c1fd56a2b1f9b316a54867a7fb63",
+            "code/rust/src/checks/checks_g03/src/snf_retirement.rs": "4a396c56820ea7ad88d5cd1ff33cb88a620f704fac56277a021096b3c363d214",
             "code/rust/src/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/src/checks/checks_g03/src/terms_ledger.rs": "528eee971317f7fb809f0d0d1b674aa14881eb8d802dbd7f5ce24ab549249291",
             "code/rust/src/checks/checks_g03/src/textscan.rs": "2c1f396903f0162e87f47202428da5da05386ac58a328cb51e52a13cb9d0dd6f",
@@ -45276,7 +45276,7 @@
             "code/rust/src/checks/checks_g03/src/next_owed.rs": "429c56a8e3eda49a320a65631a2af52c0f3ac4d365b77408a731fb79b4b7e084",
             "code/rust/src/checks/checks_g03/src/owe12.rs": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31",
             "code/rust/src/checks/checks_g03/src/pyjson.rs": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2",
-            "code/rust/src/checks/checks_g03/src/snf_retirement.rs": "8e80eea7d5f5dc90a882e3f13ecf8abc0ff2c1fd56a2b1f9b316a54867a7fb63",
+            "code/rust/src/checks/checks_g03/src/snf_retirement.rs": "4a396c56820ea7ad88d5cd1ff33cb88a620f704fac56277a021096b3c363d214",
             "code/rust/src/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/src/checks/checks_g03/src/terms_ledger.rs": "528eee971317f7fb809f0d0d1b674aa14881eb8d802dbd7f5ce24ab549249291",
             "code/rust/src/checks/checks_g03/src/textscan.rs": "2c1f396903f0162e87f47202428da5da05386ac58a328cb51e52a13cb9d0dd6f",
@@ -246891,13 +246891,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Open AONF obligation on the two-rule at an active obstruction",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-7100). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization."
+        "Historical proof obligation. Checked discharge: DER-250."
       ],
       "facets": {
         "lean_4": {
@@ -246935,10 +246934,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-            "dag/derivations/10_snf_retirement/source_file_receipts.md"
+            "dag/derivations/10_snf_retirement/source_file_receipts.md",
+            "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -246962,13 +246962,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Open AONF obligation on a proposal that is not execution",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-7101). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization."
+        "Historical proof obligation. Checked discharge: DER-250."
       ],
       "facets": {
         "lean_4": {
@@ -247006,10 +247005,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-            "dag/derivations/10_snf_retirement/source_file_receipts.md"
+            "dag/derivations/10_snf_retirement/source_file_receipts.md",
+            "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -247033,13 +247033,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Open AONF obligation on extension resolution",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-7102). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization."
+        "Historical proof obligation. Checked discharge: DER-250."
       ],
       "facets": {
         "lean_4": {
@@ -247077,10 +247076,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-            "dag/derivations/10_snf_retirement/source_file_receipts.md"
+            "dag/derivations/10_snf_retirement/source_file_receipts.md",
+            "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -247104,13 +247104,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Open AONF obligation on an inert refusal",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-7103). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization."
+        "Historical proof obligation. Checked discharge: DER-250."
       ],
       "facets": {
         "lean_4": {
@@ -247148,10 +247147,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-            "dag/derivations/10_snf_retirement/source_file_receipts.md"
+            "dag/derivations/10_snf_retirement/source_file_receipts.md",
+            "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -248666,13 +248666,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Open MSSN boundary-quotient obligation on nilpotence",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-7302). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization."
+        "Historical proof obligation. Checked discharge: DER-10003."
       ],
       "facets": {
         "lean_4": {
@@ -248710,10 +248709,11 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 2,
+          "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
-            "dag/derivations/10_snf_retirement/source_file_receipts.md"
+            "dag/derivations/10_snf_retirement/source_file_receipts.md",
+            "dag/derivations/10_snf_retirement/passage_and_face_matches.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"

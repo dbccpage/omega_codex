@@ -43567,7 +43567,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -43577,7 +43577,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -43587,7 +43587,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -43597,7 +43597,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -43817,7 +43817,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Admissions dependency: Relies on unpriced inputs ['snf_retirement_intake_2026_11_17'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
