@@ -544,3 +544,8 @@
 {"action": "added", "blob": "e848b6570fe043a9e5455cf3e8ff07f276b57668", "destination": "lean4/tfqm/FramePotentialObstruction.lean", "mode": "100644", "source": "FramePotentialObstruction.lean"}
 {"action": "reused", "blob": "ccb43ef99ecee476b9b8572ea3e6d4fa4e9e5d36", "destination": "lean4/FreeLinearization.contract.score.yaml", "mode": "100644", "source": "FreeLinearization.contract.score.yaml"}
 {"action": "reused", "blob": "b4713bfd389e1a65eb57bc69625c2dbf8c8f528e", "destination": "lean4/FreeLinearization.lean", "mode": "100644", "source": "FreeLinearization.lean"}
+{"action": "added", "blob": "eb16256bf112f136a4d56fbfe46454b1050d420c", "destination": "lean4/tfqm/FreeMonoidNoniso.contract.score.yaml", "mode": "100644", "source": "FreeMonoidNoniso.contract.score.yaml"}
+{"action": "added", "blob": "bfacb3de92ed8f8a1748cd93cb935d94e8a9eb5b", "destination": "lean4/tfqm/FreeMonoidNoniso.lean", "mode": "100644", "source": "FreeMonoidNoniso.lean"}
+{"action": "added", "blob": "ab4fe8d893e3a668ccdf153d11c5a57840fd7d90", "destination": "lean4/tfqm/FreeMonoidNoniso.lean.doc.yaml", "mode": "100644", "source": "FreeMonoidNoniso.lean.doc.yaml"}
+{"action": "added", "blob": "cc5fbec444f2d61168e680fbdb2168ed2c970904", "destination": "lean4/tfqm/FreshLetterRecoveryContracts.contract.score.yaml", "mode": "100644", "source": "FreshLetterRecoveryContracts.contract.score.yaml"}
+{"action": "added", "blob": "59520c3768195c93a2d9c6d168d620a92ba46dae", "destination": "lean4/tfqm/FreshLetterRecoveryContracts.lean", "mode": "100644", "source": "FreshLetterRecoveryContracts.lean"}
