@@ -344,3 +344,8 @@
 {"action": "added", "blob": "b86d0cc9d39444884db29daa49a23ceaf102351a", "destination": "lean4/tfqm/DiquarkAntitripletChannel.lean", "mode": "100644", "source": "DiquarkAntitripletChannel.lean"}
 {"action": "added", "blob": "87c88d4cde7b7579a777245090ae2b3a0053b788", "destination": "lean4/tfqm/Discrete4DBianchiSpectralContraction.contract.score.yaml", "mode": "100644", "source": "Discrete4DBianchiSpectralContraction.contract.score.yaml"}
 {"action": "reused", "blob": "df997743da1aba1664fe5ab850d7192f34e00154", "destination": "lean4/Discrete4DBianchiSpectralContraction.lean", "mode": "100644", "source": "Discrete4DBianchiSpectralContraction.lean"}
+{"action": "added", "blob": "8f34ab8ffed882331229e6c671daec1b1ffb0e04", "destination": "lean4/tfqm/DiscreteCliffordSymplectic.contract.score.yaml", "mode": "100644", "source": "DiscreteCliffordSymplectic.contract.score.yaml"}
+{"action": "added", "blob": "2a144fcfaa3142460db33c3572da20a6485eccd0", "destination": "lean4/tfqm/DiscreteCliffordSymplectic.lean", "mode": "100644", "source": "DiscreteCliffordSymplectic.lean"}
+{"action": "added", "blob": "48248d44c4f4b36202bac261e39e874aa3f4cbaa", "destination": "lean4/tfqm/DiscreteDynamicsStone.contract.score.yaml", "mode": "100644", "source": "DiscreteDynamicsStone.contract.score.yaml"}
+{"action": "added", "blob": "cdb87a222764e844996fc935ec544eed3b9a5748", "destination": "lean4/tfqm/DiscreteDynamicsStone.lean", "mode": "100644", "source": "DiscreteDynamicsStone.lean"}
+{"action": "added", "blob": "2268b38edbad09709968bc74922d6ea3f4e58764", "destination": "lean4/tfqm/DiscreteGroverSearch.contract.score.yaml", "mode": "100644", "source": "DiscreteGroverSearch.contract.score.yaml"}
