@@ -54,13 +54,13 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 4413);
-    assert_eq!(summary.total_edges, 10218);
-    assert_eq!(summary.supplies_terms_edges, 4587);
+    assert_eq!(summary.total_nodes, 4491);
+    assert_eq!(summary.total_edges, 10394);
+    assert_eq!(summary.supplies_terms_edges, 4665);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 1712), ("IMAGINED", 10), ("OWED", 2691)]);
-    assert_eq!(summary.lean_modules_verified, 870);
-    assert_eq!(summary.total_lean_theorems, 21462);
+    assert_eq!(counts, vec![("DERIVED", 1790), ("IMAGINED", 10), ("OWED", 2691)]);
+    assert_eq!(summary.lean_modules_verified, 881);
+    assert_eq!(summary.total_lean_theorems, 21547);
 }
 
 #[test]
@@ -427,5 +427,39 @@ fn agent4_grade_one_rows_link_to_their_registered_proofs() {
     }
     let expected = [4861, 4862, 4863, 4864, 4865, 4910, 4911, 4951, 4959, 4982, 6015, 6023, 6308, 6311, 6320, 6337]
         .map(|i| format!("OWE-{i}"));
+    assert_eq!(seen, expected.iter().map(String::as_str).collect());
+}
+
+#[test]
+fn source_readout_table_matches_each_discharge() {
+    use std::collections::{BTreeMap, BTreeSet};
+
+    let source = Source::repo();
+    let table = source.read_text("dag/derivations/integration/agent4_source_readouts/results.tsv").unwrap();
+    let data = canonical();
+    let nodes: BTreeMap<_, _> = data.g("nodes").items().iter()
+        .map(|n| (n.g("id").as_str().unwrap(), n)).collect();
+    let mut seen = BTreeSet::new();
+    for row in table.lines().skip(1) {
+        let columns: Vec<_> = row.split('\t').collect();
+        let [target, owner, theorem, path, result] = columns[..] else { panic!("malformed row {row}") };
+        assert!(seen.insert(target), "duplicate {target}");
+        assert_eq!(nodes[target].g("status_detail").as_str(), Some("DISCHARGED_PROOF_OBLIGATION"));
+        let proof = nodes[owner];
+        assert_eq!(proof.g("statement").as_str(), Some(result), "{owner}");
+        let artifacts = proof.g("artifacts");
+        assert_eq!(artifacts.g("lean_module").as_str(), Some("Reasoning.SourceReadouts"));
+        assert_eq!(artifacts.g("lean_theorems").items().len(), 1);
+        assert_eq!(artifacts.g("lean_theorems").items()[0].as_str(), Some(theorem), "{target}");
+        assert!(artifacts.g("doc_refs").items().iter().any(|r| r.as_str() == Some(path)),
+            "{owner} does not cite {path}");
+        assert!(source.read_text(path).is_ok(), "missing source for {target}");
+        assert!(data.g("edges").items().iter().any(|e| {
+            e.g("from").as_str() == Some(owner) && e.g("to").as_str() == Some(target)
+                && e.g("kind").as_str() == Some("extends_to")
+        }), "missing discharge from {owner} to {target}");
+    }
+    let expected = [4853, 4855, 4856, 4912, 4913, 4920, 4924, 4929, 4930, 4931,
+        4932, 4933, 4939, 4940, 4941, 4942, 4945, 4947, 4962, 4973].map(|n| format!("OWE-{n}"));
     assert_eq!(seen, expected.iter().map(String::as_str).collect());
 }
