@@ -59,7 +59,7 @@
     {
       "path": "lakefile.toml",
       "raw": false,
-      "sha256": "e4edb39907fd01d28cc19d94ec99988b13b4d7c1d5ce74cba347f2848e0b8d89"
+      "sha256": "2c455a78df5960f1bd108565695b5793d012cb7ad0f54fb2ed6102b496fef207"
     },
     {
       "path": "lean-toolchain",
@@ -118,7 +118,7 @@
     }
   ],
   "current_source_review": {
-    "base_commit": "627234206a1feaca3ccd065262e6a8729733832d",
+    "base_commit": "1ed9aed2233eadcf674df266de6cc157a70bb14b",
     "previous_manifest": "operations/cicd/receipts/hypothesis_h_review/lggr_rational_duality_inputs.json",
     "previous_manifest_lf_sha256": "8f11dfb96d56d5a961073396b36860609cfacbb4b505a1ed41ba3ba872e18e35",
     "changes": [
@@ -144,7 +144,7 @@
         "previous_path": "lakefile.toml",
         "path": "lakefile.toml",
         "previous_sha256": "264f06d2e01780b937f7b97fefbaa84f711a962f24af73941b952b6f001a5c19",
-        "current_sha256": "e4edb39907fd01d28cc19d94ec99988b13b4d7c1d5ce74cba347f2848e0b8d89"
+        "current_sha256": "2c455a78df5960f1bd108565695b5793d012cb7ad0f54fb2ed6102b496fef207"
       }
     ],
     "scope": "Source bindings for the LGGR recovery checks in the consolidated workspace. The source revision and original fixture digests are retained."

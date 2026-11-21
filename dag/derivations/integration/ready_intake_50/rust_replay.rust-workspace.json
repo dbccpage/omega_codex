@@ -30,15 +30,14 @@
     "code/rust/src/tfqm_import/qm/discrete_time_stone.rs": "ef82e159783288894401f0be81f20f5a5ffc7ba95c9eac538984303126e3f210",
     "code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_all_m_inertia.rs": "5140c3b3b54c3ff0fd9402fbe61e5547dc8c10dbc4043215c87836508116f762",
     "code/rust/src/tfqm_import/wdp/po000_exact.rs": "21242144cb39439a423e02b5cde18599c675883b2a1174c7ebdb15afec548685",
-    "code/rust/Cargo.lock": "57b364a0d622b75cba587ff532767324cfe040b358f2610a4479c0d0b99bd9d6",
-    "code/rust/src/tfqm_import/Cargo.toml": "1e8f4e8ec757d4878c320f32d90b54455cc36b0743ea819f727fd01070b56b24",
+    "code/rust/Cargo.lock": "645e373f7e77637330bcf52c454982b3eef9e481af1052ac9c006be78d1cd544",
+    "code/rust/src/tfqm_import/Cargo.toml": "c6474096cd0748179582f4b42c4e163810024a1d97227b412a5c4a89306981fb",
     "code/rust/tests/ready_intake.rs": "bbe9bcabb56f37849ec89a492ec9e63f43aa024d32120dbddd471b06a1c088d8",
-    "code/rust/Cargo.toml": "35f74cf7724667febcb0998291be03b1fa1591fc7630879c1c3b992aa7575ca5"
+    "code/rust/Cargo.toml": "17bdd820032cc712d6ee6b49309278c8c2df4a74497add4c5f44ed3e4f482f4c"
   },
   "supersedes": {
-    "revision": "627234206a1feaca3ccd065262e6a8729733832d",
-    "path": "dag/derivations/integration/ready_intake_50/rust_replay.rust-workspace.json",
-    "sha256": "cb22a7868cea5e37c9a6b78c659be1a9b4ef8b931b39eb51b8dad3044ac079aa",
-    "archived_copy": "dag/derivations/integration/ready_intake_50/rust_replay.tfqm-workspace.json"
+    "revision": "baa9189d723e55ff8b00efa06a7b5df61474644f",
+    "path": "dag/derivations/integration/ready_intake_50/rust_replay.json",
+    "sha256": "654779da00fe8647086c668f3c7c9eb4e8f600fbceaab126f5dabda45101aebe"
   }
 }

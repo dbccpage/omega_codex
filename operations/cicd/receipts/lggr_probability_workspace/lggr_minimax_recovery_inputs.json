@@ -18,7 +18,7 @@
     },
     {
       "path": "code/rust/src/checks/common/src/lib.rs",
-      "sha256": "01868a4da36d8a23885c693e17d1bfa538f42ef47abea613b57eb2b4b0831a65",
+      "sha256": "f17e85ced43eb54f7378753b622fb47e6a57da3ef077cf1ef6af95683af9a082",
       "raw": false
     },
     {
@@ -78,7 +78,7 @@
     },
     {
       "path": "lakefile.toml",
-      "sha256": "e4edb39907fd01d28cc19d94ec99988b13b4d7c1d5ce74cba347f2848e0b8d89",
+      "sha256": "2c455a78df5960f1bd108565695b5793d012cb7ad0f54fb2ed6102b496fef207",
       "raw": false
     },
     {
@@ -133,7 +133,7 @@
     }
   ],
   "current_source_review": {
-    "base_commit": "627234206a1feaca3ccd065262e6a8729733832d",
+    "base_commit": "1ed9aed2233eadcf674df266de6cc157a70bb14b",
     "previous_manifest": "operations/cicd/receipts/hypothesis_h_review/lggr_minimax_recovery_inputs.json",
     "previous_manifest_lf_sha256": "8c97c4315270b574d46ace676c2c4c465230ac35dce66fb5940e23b641eee6d2",
     "changes": [
@@ -159,7 +159,7 @@
         "previous_path": "code/rust/checks/common/src/lib.rs",
         "path": "code/rust/src/checks/common/src/lib.rs",
         "previous_sha256": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550",
-        "current_sha256": "01868a4da36d8a23885c693e17d1bfa538f42ef47abea613b57eb2b4b0831a65"
+        "current_sha256": "f17e85ced43eb54f7378753b622fb47e6a57da3ef077cf1ef6af95683af9a082"
       },
       {
         "previous_path": "code/rust/src/spine/information.rs",
@@ -171,7 +171,7 @@
         "previous_path": "lakefile.toml",
         "path": "lakefile.toml",
         "previous_sha256": "264f06d2e01780b937f7b97fefbaa84f711a962f24af73941b952b6f001a5c19",
-        "current_sha256": "e4edb39907fd01d28cc19d94ec99988b13b4d7c1d5ce74cba347f2848e0b8d89"
+        "current_sha256": "2c455a78df5960f1bd108565695b5793d012cb7ad0f54fb2ed6102b496fef207"
       }
     ],
     "scope": "Source bindings for the LGGR recovery checks in the consolidated workspace. The source revision and original fixture digests are retained."

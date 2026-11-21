@@ -542,7 +542,7 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # Preserve the raw SHA-256 of the superseded workspace receipts.
 /dag/derivations/integration/ready_intake_25/verified_results.tfqm-workspace.json -text
-/dag/derivations/integration/ready_intake_50/rust_replay.tfqm-workspace.json -text
+/dag/derivations/integration/ready_intake_50/rust_replay.queue-terms.json -text
 /dag/derivations/integration/verification/rust_kernels_lggr_probability_workspace/previous_receipt.json -text
 
 # Preserve the source bytes verified by the 100-result queue ledger.
