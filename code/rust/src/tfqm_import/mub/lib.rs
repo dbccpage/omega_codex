@@ -1,6 +1,7 @@
 
 extern crate self as tfqm_mub;
 pub mod deep_run;
+pub mod dita_torus_replay;
 pub mod native;
 pub mod primitive_map;
 pub mod runtime_adapter;

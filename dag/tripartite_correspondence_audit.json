@@ -2,9 +2,9 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 3881 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 776 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3086 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 3882 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 776 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3087 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 776 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 459 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "narrowest_defensible_claim": "All 776 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 460 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 2378 remaining open bridge obligations."
   },
   "perfected_scope": {
@@ -21,36 +21,36 @@
     ]
   },
   "summary": {
-    "total_nodes": 3881,
+    "total_nodes": 3882,
     "perfected_count": 776,
     "conditionally_perfected_count": 19,
-    "non_perfected_count": 3086,
+    "non_perfected_count": 3087,
     "bucket_counts": {
-      "DERIVED": 1180,
+      "DERIVED": 1181,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
       "lean_verified": 1081,
       "lean_partial": 5,
-      "lean_missing": 2795,
-      "checks_present": 1023,
+      "lean_missing": 2796,
+      "checks_present": 1024,
       "checks_missing": 2858,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
-      "rust_mechanized": 459,
-      "prose_documented": 3881,
+      "rust_mechanized": 460,
+      "prose_documented": 3882,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 1008
+      "nodes_with_ungated_checks": 1009
     },
     "lean_formalized_total_theorems": 20449,
     "lean_formalized_total_modules": 776,
-    "unique_rust_checks": 658,
-    "nodes_with_rust_checks_count": 1023,
+    "unique_rust_checks": 659,
+    "nodes_with_rust_checks_count": 1024,
     "rust_verified": true,
-    "rust_files_present": 4370,
-    "rust_mechanized_nodes_count": 459
+    "rust_files_present": 4372,
+    "rust_mechanized_nodes_count": 460
   },
   "perfected_nodes": [
     "DER-52",
@@ -3937,7 +3937,8 @@
     "DER-16468",
     "DER-16469",
     "DER-16570",
-    "DER-16571"
+    "DER-16571",
+    "DER-16572"
   ],
   "nodes": [
     {
@@ -109339,9 +109340,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md"
+            "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
+            "dag/derivations/integration/dita_torus_replay/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -300583,6 +300585,79 @@
           ],
           "research_map_refs": [
             "N28"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-16572",
+      "code": "DITA-SIX-TORUS",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Common unbiased vectors excluded for six Di\u0163\u0103 triples and their closed neighborhoods",
+      "status_detail": "RUST_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Rust-only evidence (DER-16572); no Lean formalization. The audit records registered Rust checks, not their execution or correspondence with general statements in the prose.",
+        "Lacks Lean 4 formalization."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "MISSING",
+          "module": null,
+          "source_file": null,
+          "receipt_file": null,
+          "receipt_verified": false,
+          "theorems_count": 0,
+          "theorems": [],
+          "allowed_axioms": [],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": false,
+          "receipt_file_exists": false
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/tests/mub/test_dita_torus_replay.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/tests/mub/test_dita_torus_replay.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": {
+            "rust_modules": [
+              "code/rust/src/tfqm_import/mub/dita_torus_replay.rs"
+            ]
+          }
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 2,
+          "doc_files": [
+            "dag/derivations/integration/dita_torus_replay/README.md",
+            "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
           ],
           "all_docs_exist": true
         }

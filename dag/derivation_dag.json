@@ -64489,7 +64489,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Full gauge-fixed torus covers for six seed triples (1,035,821 certified, 858,895 pruned; delta=1/1000 \u2026",
-      "statement": "Recovered claim (medium value): Full gauge-fixed torus covers for six seed triples (1,035,821 certified, 858,895 pruned; delta=1/1000 variant) show no vector unbiased to all three bases - asserted only from stored JSON artifacts Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md (sha256 7943d902007a), row mub6_dita_seed_cover.rs. The reader could not decide whether a node carries it (tests read counts from tests/mub/artifacts, not recomputed). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Exact Rust cover registered at DER-16572. Native Lean discharge remains open. Recovered claim (medium value): Full gauge-fixed torus covers for six seed triples (1,035,821 certified, 858,895 pruned; delta=1/1000 variant) show no vector unbiased to all three bases - asserted only from stored JSON artifacts Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md (sha256 7943d902007a), row mub6_dita_seed_cover.rs. The reader could not decide whether a node carries it (tests read counts from tests/mub/artifacts, not recomputed). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -64503,7 +64503,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
+          "dag/derivations/integration/dita_torus_replay/README.md"
         ]
       }
     },
@@ -142859,6 +142860,34 @@
           "experiments/gerunds_reunion_astra/docs/tally_and_experience.md"
         ]
       }
+    },
+    {
+      "id": "DER-16572",
+      "code": "DITA-SIX-TORUS",
+      "title": "Common unbiased vectors excluded for six Di\u0163\u0103 triples and their closed neighborhoods",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "In \u2102\u2076 no unit vector is unbiased to all three bases I, F\u2086(dx,dy) and Y\u2082 \u2297 Q\u2090 at (0,8), (8,0), (16,16) for a=1 or (0,16), (8,8), (16,0) for a=2. The exclusion holds when each real and imaginary entry of the two latter matrices varies independently by at most 1/1000. For every vector unbiased to the first basis, at least one of the twelve squared overlaps differs from 1/6 by at least 1/40000. Per seed the exact integer replay certifies 1035821 leaves and prunes 858895 off the gauge-fixed torus at the center, and certifies 1138055 and prunes 954386 in the neighborhood. Each of the twelve covers includes all 64 chunks and has zero unresolved leaves.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "doc_refs": [
+          "dag/derivations/integration/dita_torus_replay/README.md",
+          "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json"
+        ],
+        "rust_checks": [
+          "code/rust/tests/mub/test_dita_torus_replay.rs"
+        ],
+        "rust_modules": [
+          "code/rust/src/tfqm_import/mub/dita_torus_replay.rs"
+        ]
+      }
     }
   ],
   "edges": [
@@ -195817,6 +195846,18 @@
       "to": "OWE-11004",
       "kind": "extends_to",
       "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16572",
+      "kind": "supplies_terms",
+      "note": "Supplies the core host terms declared by derived nodes. The finite cover is checked in Rust."
+    },
+    {
+      "from": "DER-16572",
+      "to": "OWE-3528",
+      "kind": "extends_to",
+      "note": "Replays every gauge-fixed chunk at the six centers and in their stated neighborhoods."
     }
   ],
   "terms_catalog": {
@@ -195939,7 +195980,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1180,
+      "count": 1181,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -195952,9 +195993,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1180 derived results (checked by 20449 constructive Lean 4.33.0 theorems across 776 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1181 derived results (checked by 20449 constructive Lean 4.33.0 theorems across 776 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
     "does_not_support": "Any claim that the 2378 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 3881-node derivation DAG is explicitly typed as DERIVED (1180), OWED (2691), or IMAGINED (10), all 20449 theorems across 776 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "narrowest_defensible_claim": "Every node in the 3882-node derivation DAG is explicitly typed as DERIVED (1181), OWED (2691), or IMAGINED (10), all 20449 theorems across 776 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

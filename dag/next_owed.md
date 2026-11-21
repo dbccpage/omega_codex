@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2378. Ready now: 2020. Second wave: 1. Still blocked: 357.
+Open obligations: 2378. Ready now: 2021. Second wave: 1. Still blocked: 356.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Open obligations: 2378. Ready now: 2020. Second wave: 1. Still blocked: 357.
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 62 | 0 |
-| B-INTAKE | 1949 | 1 |
+| B-INTAKE | 1950 | 1 |
 
 ## R2
 
@@ -112,6 +112,7 @@ Open obligations: 2378. Ready now: 2020. Second wave: 1. Still blocked: 357.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
+| OWE-3528 | 1 | 1 | Full gauge-fixed torus covers for six seed triples (1,035,821 certified, 858,895 pruned; delta=1/1000 … |
 | OWE-3003 | 0 | 2 | Let F be a finite field with 2 != 0, R a commutative domain with involution, and psi: F -> R a nontrivial … |
 | OWE-3006 | 0 | 2 | QM_020 Theorem 2b: for real p > 1 the l^p power sum is strictly subadditive on vectors with overlapping … |
 | OWE-3019 | 0 | 2 | Upstream (R): norm conservation on three sectors forces an additive (quadratic) readout … |
@@ -136,6 +137,5 @@ Open obligations: 2378. Ready now: 2020. Second wave: 1. Still blocked: 357.
 | OWE-3058 | 0 | 2 | Stabilizer distance from commuting Pauli generators computed by search with logical witness: [[9,1,3]], … |
 | OWE-3059 | 0 | 2 | Gradient descent under vertex push-forward: T(dg)(a,b) = m_b s_a - m_a s_b; every gradient maps to a … |
 | OWE-3061 | 0 | 2 | Two-valued function 'third coordinate odd' on rational rays (box side 5) sums to 1 on every orthogonal … |
-| OWE-3062 | 0 | 2 | Peres 33 rays: 72 orthogonal pairs, 16 triads, no Kochen-Specker 0/1 colouring |
 
-1924 more ready in B-INTAKE.
+1925 more ready in B-INTAKE.
