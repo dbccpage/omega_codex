@@ -1,0 +1,96 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+  "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
+  "direct_imports": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/CoupledRelationalProjectors.lean": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 23,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "diamond_and_gate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "observer_ranks": [
+      "propext"
+    ],
+    "minkowski_trace_and_reported_counts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sqrt_two_bounded_denominator": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extended_registry_minimum": [],
+    "c500_scoped_blocks": [],
+    "cycle_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cycle_orbits": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rotation_and_norm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rational_roots": [
+      "propext",
+      "Quot.sound"
+    ],
+    "finite_carrier_dimension": [
+      "propext",
+      "Quot.sound"
+    ],
+    "carrier_projector_ranks": [],
+    "sector_idempotence": [
+      "propext"
+    ],
+    "three_site_order": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_membership": [
+      "propext"
+    ],
+    "renamed_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_divides_square_root": [
+      "propext"
+    ],
+    "no_rational_square_five": [
+      "propext",
+      "Quot.sound"
+    ],
+    "import_boundary": [],
+    "dynamics": [
+      "propext",
+      "Quot.sound"
+    ],
+    "conjugation_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eight_kraus_censuses": [
+      "propext"
+    ],
+    "split_weight_outer": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "5d91967c84b6ec170642811442fc3fa8a210c74ea487ef57f21ac78fbb42f669"
+}

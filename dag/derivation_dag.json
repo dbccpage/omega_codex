@@ -9459,6 +9459,50 @@
       ]
     },
     {
+      "module": "Reasoning.GradeTwo.Colourings",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/Colourings.lean",
+      "receipt": "dag/derivations/integration/grade2_agent4/Colourings.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.ProjectorKernels",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+      "receipt": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+      "theorems_checked": 15,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+      "receipt": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+      "theorems_checked": 23,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.StochasticRows",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/StochasticRows.lean",
+      "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+      "theorems_checked": 9,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
       "module": "GradeTwo.AgentTwo",
       "source": "lean4/GradeTwo/AgentTwo.lean",
       "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
@@ -88865,10 +88909,10 @@
       "id": "OWE-4429",
       "code": "INTAKE-4429",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Genesis-WDP bridge: hidden defect fibre dimension 6-3=3; diamond price curl zero iff path sums agree, …",
-      "statement": "Recovered claim (low value): Genesis-WDP bridge: hidden defect fibre dimension 6-3=3; diamond price curl zero iff path sums agree, assertion fee gives curl 1; p^2 != 2q^2 small range; five-obligation gate (pg_wdp_genesis_bridge_o01_o05_observer_completion_and_diamond_curl) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 25. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24429. Recovered claim (low value): Genesis-WDP bridge: hidden defect fibre dimension 6-3=3; diamond price curl zero iff path sums agree, assertion fee gives curl 1; p^2 != 2q^2 small range; five-obligation gate (pg_wdp_genesis_bridge_o01_o05_observer_completion_and_diamond_curl) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), Section 25. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -88882,7 +88926,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89074,7 +89119,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Minkowski 2ab>0 strict subadditivity, sqrt2 irrational for q<20, decoherence trace partition, custody …",
-      "statement": "Recovered claim (low value): Minkowski 2ab>0 strict subadditivity, sqrt2 irrational for q<20, decoherence trace partition, custody counts (l1_minkowski_sqrt_decoherence_and_scoped_custody_witness) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1055. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Independent result at DER-24437. Every signed numerator is excluded for 0<q<20 in p²=2q². Positive-input Minkowski, trace partition and the 48-row recount hold. Historical custody coverage remains unresolved. Recovered claim (low value): Minkowski 2ab>0 strict subadditivity, sqrt2 irrational for q<20, decoherence trace partition, custody counts (l1_minkowski_sqrt_decoherence_and_scoped_custody_witness) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1055. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89088,7 +89133,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89122,10 +89168,10 @@
       "id": "OWE-4439",
       "code": "INTAKE-4439",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "O022 seven-row capability registry: only row 6 (complex Hilbert CPTP) admits all 4 columns; unsealed …",
-      "statement": "Recovered claim (low value): O022 seven-row capability registry: only row 6 (complex Hilbert CPTP) admits all 4 columns; unsealed weight 5 < 7 breaks minimality transfer (ds_qm090_093_o022_seven_row_registry_relative_minimality; Section 22) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1111; Section 22. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24439. Recovered claim (low value): O022 seven-row capability registry: only row 6 (complex Hilbert CPTP) admits all 4 columns; unsealed weight 5 < 7 breaks minimality transfer (ds_qm090_093_o022_seven_row_registry_relative_minimality; Section 22) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1111; Section 22. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89139,7 +89185,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89176,7 +89223,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "C500 ten blocks and 22<53 custody audit counts (fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate)",
-      "statement": "Recovered claim (low value): C500 ten blocks and 22<53 custody audit counts (fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1161. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Independent result at DER-24441. All ten scoped block flags and the arithmetic 22<53 replay. The dated custody report gives 22/52 and the intake gives 22/53; the common file inventory remains unresolved. Recovered claim (low value): C500 ten blocks and 22<53 custody audit counts (fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1161. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89190,7 +89237,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89224,10 +89272,10 @@
       "id": "OWE-4443",
       "code": "INTAKE-4443",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "C4 symmetry-orbit sum of the two L1 minimizers is (1,1,1,1), shift-invariant, weight 2*Phi_1; Section 25: …",
-      "statement": "Recovered claim (low value): C4 symmetry-orbit sum of the two L1 minimizers is (1,1,1,1), shift-invariant, weight 2*Phi_1; Section 25: selector collapses (2,0) vs (0,2) to (4,4) (l1_even_cycle_symmetry_orbit_canonical_sector_weights; l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1197; Section 25. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24443. Recovered claim (low value): C4 symmetry-orbit sum of the two L1 minimizers is (1,1,1,1), shift-invariant, weight 2*Phi_1; Section 25: selector collapses (2,0) vs (0,2) to (4,4) (l1_even_cycle_symmetry_orbit_canonical_sector_weights; l1_residual_sector_weights_minimizer_nonuniqueness_and_dihedral_selector) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1197; Section 25. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89241,7 +89289,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89301,10 +89350,10 @@
       "id": "OWE-4446",
       "code": "INTAKE-4446",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "(3+4i)^n has nonzero imaginary part for n=1..4; Z[i] has no element of norm 1/2 (2(a^2+b^2) != 1); …",
-      "statement": "Recovered claim (low value): (3+4i)^n has nonzero imaginary part for n=1..4; Z[i] has no element of norm 1/2 (2(a^2+b^2) != 1); x^2-3x+1 has no rational root with q<20 (fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1280. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24446. Recovered claim (low value): (3+4i)^n has nonzero imaginary part for n=1..4; Z[i] has no element of norm 1/2 (2(a^2+b^2) != 1); x^2-3x+1 has no rational root with q<20 (fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1280. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89318,7 +89367,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89352,10 +89402,10 @@
       "id": "OWE-4448",
       "code": "INTAKE-4448",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Finite carrier projector ranks sum to carrier size (2,3,6,9,27); d-1 < d^2-1 for d>=2 …",
-      "statement": "Recovered claim (low value): Finite carrier projector ranks sum to carrier size (2,3,6,9,27); d-1 < d^2-1 for d>=2 (fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1360. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24448. Recovered claim (low value): Finite carrier projector ranks sum to carrier size (2,3,6,9,27); d-1 < d^2-1 for d>=2 (fq_prim_to_qm_selection_finite_quotient_vs_continuum_gap) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.1360. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89369,7 +89419,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89556,10 +89607,10 @@
       "id": "OWE-4456",
       "code": "INTAKE-4456",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Sector conditioning is idempotent and project-then-mix differs from mix-then-project on (1,0,1) …",
-      "statement": "Recovered claim (low value): Sector conditioning is idempotent and project-then-mix differs from mix-then-project on (1,0,1) (qm021_idempotent_conditioning_and_order_sensitivity) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.399. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24456. Recovered claim (low value): Sector conditioning is idempotent and project-then-mix differs from mix-then-project on (1,0,1) (qm021_idempotent_conditioning_and_order_sensitivity) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.399. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89573,7 +89624,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89737,10 +89789,10 @@
       "id": "OWE-4463",
       "code": "INTAKE-4463",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Injective renaming preserves pair membership and obstruction persists under rewriting …",
-      "statement": "Recovered claim (low value): Injective renaming preserves pair membership and obstruction persists under rewriting (pairInList_cons_preserved, pg_gen_rewriting_commutation_and_obstruction_persistence) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.556-580. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24463. Recovered claim (low value): Injective renaming preserves pair membership and obstruction persists under rewriting (pairInList_cons_preserved, pg_gen_rewriting_commutation_and_obstruction_persistence) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.556-580. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89754,7 +89806,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89866,10 +89919,10 @@
       "id": "OWE-4468",
       "code": "INTAKE-4468",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Import boundary certificates: rho+/rho- share the diagonal; 10<14<20; [[2,1],[1,1]] discriminant 5 is not …",
-      "statement": "Recovered claim (low value): Import boundary certificates: rho+/rho- share the diagonal; 10<14<20; [[2,1],[1,1]] discriminant 5 is not a rational square (ds_qm072_073_090_and_fq_import_boundary_certificates) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.782. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24468. Recovered claim (low value): Import boundary certificates: rho+/rho- share the diagonal; 10<14<20; [[2,1],[1,1]] discriminant 5 is not a rational square (ds_qm072_073_090_and_fq_import_boundary_certificates) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.782. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89883,7 +89936,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -89943,10 +89997,10 @@
       "id": "OWE-4471",
       "code": "INTAKE-4471",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Dynamics bundle: 2x2 associativity, Euler 1 < 1+e^2, trace cyclicity Tr(U A U^-1)=Tr A (Heisenberg …",
-      "statement": "Recovered claim (low value): Dynamics bundle: 2x2 associativity, Euler 1 < 1+e^2, trace cyclicity Tr(U A U^-1)=Tr A (Heisenberg duality), off-diagonal cross-term identity (ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.863. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24471. Recovered claim (low value): Dynamics bundle: 2x2 associativity, Euler 1 < 1+e^2, trace cyclicity Tr(U A U^-1)=Tr A (Heisenberg duality), off-diagonal cross-term identity (ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.863. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -89960,7 +90014,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -95651,10 +95706,10 @@
       "id": "OWE-4691",
       "code": "INTAKE-4691",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Ray-set counts: Cabello 18 rays, 63 orthogonal pairs, 9 frames, 0 colourings; Peres 33 rays, 72 pairs, 16 …",
-      "statement": "Recovered claim (low value): Ray-set counts: Cabello 18 rays, 63 orthogonal pairs, 9 frames, 0 colourings; Peres 33 rays, 72 pairs, 16 frames; E8 120 rays, 2025 frames, each ray in 135 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md (sha256 be86d405307b), row finite_geometry.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24691. Recovered claim (low value): Ray-set counts: Cabello 18 rays, 63 orthogonal pairs, 9 frames, 0 colourings; Peres 33 rays, 72 pairs, 16 frames; E8 120 rays, 2025 frames, each ray in 135 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md (sha256 be86d405307b), row finite_geometry.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -95668,7 +95723,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -96028,10 +96084,10 @@
       "id": "OWE-4706",
       "code": "INTAKE-4706",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic …",
-      "statement": "Recovered claim (low value): Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic embedding det=1-alpha-beta>0 criterion (untested). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md (sha256 ad72fa69cdde), stochastic_unitary_boundary.rs row. The reader could not decide whether a node carries it (TFQ-0595). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24706. Recovered claim (low value): Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic embedding det=1-alpha-beta>0 criterion (untested). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md (sha256 ad72fa69cdde), stochastic_unitary_boundary.rs row. The reader could not decide whether a node carries it (TFQ-0595). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -96045,7 +96101,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -97566,10 +97623,10 @@
       "id": "OWE-4767",
       "code": "INTAKE-4767",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures",
-      "statement": "Recovered claim (low value): Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md (sha256 d420865fda68), kraus row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24767. Recovered claim (low value): Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md (sha256 d420865fda68), kraus row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -97583,7 +97640,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -98400,10 +98458,10 @@
       "id": "OWE-4800",
       "code": "INTAKE-4800",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Density matrix recovered from an additive frame function evaluated on a basis of effects (assumes …",
-      "statement": "Recovered claim (low value): Density matrix recovered from an additive frame function evaluated on a basis of effects (assumes additivity; not Busch's theorem) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row busch_effects.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24800. Recovered claim (low value): Density matrix recovered from an additive frame function evaluated on a basis of effects (assumes additivity; not Busch's theorem) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md (sha256 eeff58f2f099), row busch_effects.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -98417,7 +98475,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -99179,10 +99238,10 @@
       "id": "OWE-4831",
       "code": "INTAKE-4831",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k …",
-      "statement": "Recovered claim (low value): Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k generator sign assignments of sum w(1 - target*lambda)/2, degeneracy 2^(n-k) times number of minimisers Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md (sha256 461b745a90d7), row stabilizer/solver.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24831. Recovered claim (low value): Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k generator sign assignments of sum w(1 - target*lambda)/2, degeneracy 2^(n-k) times number of minimisers Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md (sha256 461b745a90d7), row stabilizer/solver.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -99196,7 +99255,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -99640,7 +99700,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1))",
-      "statement": "Recovered claim (low value): Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1)) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md (sha256 f5ab181e1933), row tfqm:finite_probability/entropy_exact.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Independent result at DER-24849. Original-host Lean bounds every later rational truncation of the atanh series. Rust replays the rational entropy endpoints and zero-mass case. The written integral argument gives 2/3<ln 2≤25/36, and a native real-logarithm correspondence remains open. Recovered claim (low value): Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1)) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md (sha256 f5ab181e1933), row tfqm:finite_probability/entropy_exact.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -99654,7 +99714,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md"
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -100679,7 +100740,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: QOne receiver group laws.",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: QOne receiver group laws. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Independent result at DER-24890. On the supplied QOne quotient, group laws, layer coverage and a nonzero half of order two replay independently of the priced acquisition step. Recovered claim (low value): 19L57G1 legacy result not carried: QOne receiver group laws. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100693,7 +100754,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -100704,7 +100766,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: fresh-rep balance (Moebius, phi), ruled classical.",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: fresh-rep balance (Moebius, phi), ruled classical. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Independent result at DER-24891. The supplied quotient has unique fresh representatives. The divisor recurrence identifies Möbius μ and the coprime residue count identifies Euler φ on positive integers, preserving the historical classical nonclaim. Recovered claim (low value): 19L57G1 legacy result not carried: fresh-rep balance (Moebius, phi), ruled classical. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100718,7 +100780,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -112194,10 +112257,10 @@
       "id": "OWE-6349",
       "code": "INTAKE-6349",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give …",
-      "statement": "Recovered claim (low value): Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give K=0: integer left inverse (6L)(2S)=12*I_8 with |6L|<=5. Triangle: 9L also integral. Legacy source: workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/judge_packet/cases/poison_02_pairwise_satisfiable_frustrated.json; participant_packet/examples/example_03_triplet_triangle_frustrated.json. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c026-triplet-frustration-at-pair-level; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-26349. Recovered claim (low value): Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give K=0: integer left inverse (6L)(2S)=12*I_8 with |6L|<=5. Triangle: 9L also integral. Legacy source: workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/judge_packet/cases/poison_02_pairwise_satisfiable_frustrated.json; participant_packet/examples/example_03_triplet_triangle_frustrated.json. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c026-triplet-frustration-at-pair-level; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -112211,7 +112274,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -112219,10 +112283,10 @@
       "id": "OWE-6350",
       "code": "INTAKE-6350",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0); …",
-      "statement": "Recovered claim (low value): poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0); poison_01 \"entangled_only_kernel\" has K=span{|100>,|010>}, both product states. Legacy source: workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/judge_packet/generate_cases.py:534-554; judge_packet/cases/poison_01_entangled_only_kernel.json, poison_02_pairwise_satisfiable_frustrated.json. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c026-poison-labels-wrong; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-26350. Recovered claim (low value): poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0); poison_01 \"entangled_only_kernel\" has K=span{|100>,|010>}, both product states. Legacy source: workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/judge_packet/generate_cases.py:534-554; judge_packet/cases/poison_01_entangled_only_kernel.json, poison_02_pairwise_satisfiable_frustrated.json. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c026-poison-labels-wrong; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -112236,7 +112300,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -112594,10 +112659,10 @@
       "id": "OWE-6365",
       "code": "INTAKE-6365",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g",
-      "statement": "Recovered claim (low value): W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g. 00110011); n=9 refuted by DRAT (poison_04). Legacy source: workflows/tasks/certified_challenges/c043_ramsey_vdw_constructions/judge_packet/cases/c043_poison_04.json. Listed in the legacy claim map legacy_2026-11-10/PFP-48.map.json as PFP-48/vdw-w23-threshold; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-26365. Recovered claim (low value): W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g. 00110011); n=9 refuted by DRAT (poison_04). Legacy source: workflows/tasks/certified_challenges/c043_ramsey_vdw_constructions/judge_packet/cases/c043_poison_04.json. Listed in the legacy claim map legacy_2026-11-10/PFP-48.map.json as PFP-48/vdw-w23-threshold; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -112611,7 +112676,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade2_agent4/RESULTS.md"
         ]
       }
     },
@@ -164482,6 +164548,739 @@
           "dag/derivations/integration/grade_two_agent_5/README.md",
           "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
           "dag/derivations/integration/grade_two_agent_5/finite_inputs.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-24429",
+      "code": "INTAKE-RESULT-4429",
+      "title": "Genesis-WDP bridge: hidden defect fibre dimension 6-3=3; diamond price curl zero iff path sums agree,",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The two boundary maps and three-patch observer have (dim H,dim K)=(0,2) and (3,6). The diamond price condition and five-obligation gate hold on the supplied window.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "diamond_and_gate",
+          "observer_ranks"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24437",
+      "code": "INTAKE-RESULT-4437",
+      "title": "Minkowski 2ab>0 strict subadditivity, sqrt2 irrational for q<20, decoherence trace partition, custody",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Every signed numerator is excluded for 0<q<20 in p²=2q². Positive-input Minkowski, trace partition and the 48-row recount hold. Historical custody coverage remains unresolved.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "minkowski_trace_and_reported_counts",
+          "sqrt_two_bounded_denominator"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24439",
+      "code": "INTAKE-RESULT-4439",
+      "title": "O022 seven-row capability registry: only row 6 (complex Hilbert CPTP) admits all 4 columns; unsealed",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Only row 6 of the seven-row capability registry admits all four predicates. The unsealed extension changes the minimum from seven to five.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "extended_registry_minimum"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24441",
+      "code": "INTAKE-RESULT-4441",
+      "title": "C500 ten blocks and 22<53 custody audit counts (fq_gap_c500_ten_blocks_and_custody_axiom_audit_certificate)",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "All ten scoped block flags and the arithmetic 22<53 replay. The dated custody report gives 22/52 and the intake gives 22/53; the common file inventory remains unresolved.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "c500_scoped_blocks"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24443",
+      "code": "INTAKE-RESULT-4443",
+      "title": "C4 symmetry-orbit sum of the two L1 minimizers is (1,1,1,1), shift-invariant, weight 2*Phi_1; Section 25:",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The two alternating C4 representatives attain the period-two L1 minimum. Their orbit sum is shift invariant and the adjacent-pair sector selectors both give (4,4).",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "cycle_minimum",
+          "cycle_orbits"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24446",
+      "code": "INTAKE-RESULT-4446",
+      "title": "(3+4i)^n has nonzero imaginary part for n=1..4; Z[i] has no element of norm 1/2 (2(a^2+b^2) != 1);",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Four Gaussian powers have imaginary parts 4,24,44,−336, twice an integer norm cannot equal one, and the quadratic has no rational root with positive denominator below twenty.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "rotation_and_norm",
+          "rational_roots"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24448",
+      "code": "INTAKE-RESULT-4448",
+      "title": "Finite carrier projector ranks sum to carrier size (2,3,6,9,27); d-1 < d^2-1 for d>=2",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Exact projector traces give the five finite carrier rank decompositions; the dimension inequality holds for every d≥2.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "finite_carrier_dimension",
+          "carrier_projector_ranks"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24456",
+      "code": "INTAKE-RESULT-4456",
+      "title": "Sector conditioning is idempotent and project-then-mix differs from mix-then-project on (1,0,1)",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Sector projection is idempotent and the normalized first-two-site conditioning and an equal mixture of identity and last-two-site swap disagree in opposite orders at (1,0,1).",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "sector_idempotence",
+          "three_site_order"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24463",
+      "code": "INTAKE-RESULT-4463",
+      "title": "Injective renaming preserves pair membership and obstruction persists under rewriting",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Injective renaming preserves and reflects pair membership, maintains distinct endpoints and preserves the obstruction under arbitrary prefix insertion.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "pair_membership",
+          "renamed_obstruction"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24468",
+      "code": "INTAKE-RESULT-4468",
+      "title": "Import boundary certificates: rho+/rho- share the diagonal; 10<14<20; [[2,1],[1,1]] discriminant 5 is not",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The two matrices have common diagonal, the thresholds satisfy 10<14<20, and discriminant five is not the square of any rational number.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "five_divides_square_root",
+          "no_rational_square_five",
+          "import_boundary"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24471",
+      "code": "INTAKE-RESULT-4471",
+      "title": "Dynamics bundle: 2x2 associativity, Euler 1 < 1+e^2, trace cyclicity Tr(U A U^-1)=Tr A (Heisenberg",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Integer 2×2 conjugation with VU=I preserves trace; associativity, Euler strictness and the cross term hold for arbitrary admissible entries.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "dynamics",
+          "conjugation_trace"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "lean4/DerivationDagQMClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-24691",
+      "code": "INTAKE-RESULT-4691",
+      "title": "Ray-set counts: Cabello 18 rays, 63 orthogonal pairs, 9 frames, 0 colourings; Peres 33 rays, 72 pairs, 16",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Cabello has 18 rays, 63 orthogonal pairs, nine frames and zero colourings; Peres has 33,72,16; each of 120 E8 rays occurs in 135 of 2025 frames.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Colourings.lean",
+        "lean_module": "Reasoning.GradeTwo.Colourings",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/Colourings.json",
+        "lean_theorems": [
+          "cabello_census",
+          "peres_census",
+          "e8_completions",
+          "e8_incidence_totals"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_04.md",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24706",
+      "code": "INTAKE-RESULT-4706",
+      "title": "Row-stochastic rational matrix with T*T=I is a permutation (isometric_permutation); two-state stochastic",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Every nonnegative rational isometric stochastic square matrix has permutation support; a two-state step embeds precisely at positive determinant, including identity.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/StochasticRows.lean",
+        "lean_module": "Reasoning.GradeTwo.StochasticRows",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+        "lean_theorems": [
+          "square_bound",
+          "member_le_sum",
+          "isometric_row",
+          "binary_squares",
+          "permutation_support",
+          "embedding_iff"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
+          "code/rust/src/quantum_physics/src/stochastic_unitary_boundary.rs",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24767",
+      "code": "INTAKE-RESULT-4767",
+      "title": "Rational Kraus dilation via four-squares, ranks 1,2,2,2,4,4,2,2 on fixtures",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Four-square splitting preserves each Choi outer product. Exact ranks for the eight rational channel fixtures are 1,2,2,2,4,4,2,2.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/QuantumReadouts.lean",
+        "lean_module": "Reasoning.GradeTwo.QuantumReadouts",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+        "lean_theorems": [
+          "eight_kraus_censuses",
+          "split_weight_outer"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
+          "code/rust/src/tfqm_import/qm/campaigns/channel_census.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24800",
+      "code": "INTAKE-RESULT-4800",
+      "title": "Density matrix recovered from an additive frame function evaluated on a basis of effects (assumes",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Normalized positive additive effect valuations with their supplied linear extension determine the Hermitian state by trace-dual basis reconstruction; the exact recovery checks enforce trace one and positivity.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/StochasticRows.lean",
+        "lean_module": "Reasoning.GradeTwo.StochasticRows",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+        "lean_theorems": [
+          "gram_recovery",
+          "linear_basis_reconstruction",
+          "normalized_positive_recovery"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
+          "code/rust/src/quantum_physics/src/busch_effects.rs",
+          "code/rust/src/tfqm_import/qm/campaigns/busch_effects.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24831",
+      "code": "INTAKE-RESULT-4831",
+      "title": "Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For commuting Hermitian Pauli penalties each generator-sign sector has dimension 2^(n−k); minimization and multiplicity follow. The output carrier can refuse a mathematically valid exact energy.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+        "lean_module": "Reasoning.GradeTwo.ProjectorKernels",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+        "lean_theorems": [
+          "nontrivial_diagonal_trace",
+          "identity_diagonal_trace",
+          "independent_word_trace",
+          "generator_sector_dimension",
+          "minimizing_sector_multiplicity",
+          "involution_splits",
+          "commuting_split_preserves_eigenvalue",
+          "disjoint_signs",
+          "word_on_eigenvector",
+          "penalty_on_sector"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
+          "code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/stabilizer/solver.rs",
+          "code/rust/src/quantum_physics/examples/grade_two_pauli.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24849",
+      "code": "INTAKE-RESULT-4849",
+      "title": "Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1))",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Original-host Lean bounds every later rational truncation of the atanh series. Rust replays the rational entropy endpoints and zero-mass case. The written integral argument gives 2/3<ln 2≤25/36, and a native real-logarithm correspondence remains open.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs",
+          "code/rust/src/checks/checks_g02/src/bin/check_grade_two_entropy.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
+          "code/rust/src/finite_probability/entropy_exact.rs",
+          "lean4/Reasoning/GradeTwo/RationalEntropy.lean",
+          "dag/derivations/integration/grade2_agent4/RationalEntropy.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-26349",
+      "code": "INTAKE-RESULT-6349",
+      "title": "Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Each triplet projector has kernel dimension two. All three two-projector stacks have bounded integral 6L and the full triangle integral 9L, giving exact left inverses.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+        "lean_module": "Reasoning.GradeTwo.ProjectorKernels",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+        "lean_theorems": [
+          "triplet_projectors",
+          "integer_left_inverses",
+          "pair_entry_bound"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
+          "dag/derivations/integration/grade2_agent4/fixtures/poison_02_pairwise_satisfiable_frustrated.json",
+          "dag/derivations/integration/grade2_agent4/fixtures/example_03_triplet_triangle_frustrated.json",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-26350",
+      "code": "INTAKE-RESULT-6350",
+      "title": "poison_02 \"pairwise_satisfiable\" has every pair of terms already frustrated (pair kernels dim 0);",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Every pair in poison_02 has zero common kernel; poison_01 has kernel spanned by the product vectors |010> and |100>.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+        "lean_module": "Reasoning.GradeTwo.ProjectorKernels",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+        "lean_theorems": [
+          "surviving_products",
+          "all_pairs_injective_certificate"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
+          "dag/derivations/integration/grade2_agent4/fixtures/poison_01_entangled_only_kernel.json",
+          "dag/derivations/integration/grade2_agent4/fixtures/poison_02_pairwise_satisfiable_frustrated.json",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-26365",
+      "code": "INTAKE-RESULT-6365",
+      "title": "W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "W(2,3)=9 by six avoiding words of length eight and none of length nine, with the pinned binary CNF independently refuted by a checked DRAT trace.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Colourings.lean",
+        "lean_module": "Reasoning.GradeTwo.Colourings",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/Colourings.json",
+        "lean_theorems": [
+          "threshold"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/legacy_2026-11-10/units/PFP-48.map.json",
+          "dag/derivations/integration/grade2_agent4/fixtures/c043_poison_04.json",
+          "dag/derivations/integration/grade2_agent4/fixtures/w23.cnf",
+          "dag/derivations/integration/grade2_agent4/fixtures/w23.drat",
+          "code/rust/src/quantum_physics/examples/grade_two_readouts.rs"
+        ]
+      }
+    },
+    {
+      "id": "DER-24890",
+      "code": "INTAKE-RESULT-4890",
+      "title": "19L57G1 legacy result not carried: QOne receiver group laws.",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the supplied QOne quotient, group laws, layer coverage and a nonzero half of order two replay independently of the priced acquisition step.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "lean4/Reasoning/GradeTwo/ReceiverReplay.lean",
+          "dag/derivations/integration/grade2_agent4/receiver_sources.tsv"
+        ]
+      }
+    },
+    {
+      "id": "DER-24891",
+      "code": "INTAKE-RESULT-4891",
+      "title": "19L57G1 legacy result not carried: fresh-rep balance (Moebius, phi), ruled classical.",
+      "bucket": "DERIVED",
+      "status_detail": "RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The supplied quotient has unique fresh representatives. The divisor recurrence identifies Möbius μ and the coprime residue count identifies Euler φ on positive integers, preserving the historical classical nonclaim.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": null,
+        "lean_module": null,
+        "receipt_json": null,
+        "lean_theorems": [],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/grade2_agent4/RESULTS.md",
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "lean4/Reasoning/GradeTwo/ReceiverReplay.lean",
+          "dag/derivations/integration/grade2_agent4/receiver_sources.tsv"
         ]
       }
     },
@@ -228144,6 +228943,270 @@
       "from": "DER-24886"
     },
     {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24429",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24429",
+      "to": "OWE-4429",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24437",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24437",
+      "to": "OWE-4437",
+      "note": "Registers independent evidence and the precise outstanding qualification."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24439",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24439",
+      "to": "OWE-4439",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24441",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24441",
+      "to": "OWE-4441",
+      "note": "Registers independent evidence and the precise outstanding qualification."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24443",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24443",
+      "to": "OWE-4443",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24446",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24446",
+      "to": "OWE-4446",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24448",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24448",
+      "to": "OWE-4448",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24456",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24456",
+      "to": "OWE-4456",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24463",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24463",
+      "to": "OWE-4463",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24468",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24468",
+      "to": "OWE-4468",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24471",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24471",
+      "to": "OWE-4471",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24691",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24691",
+      "to": "OWE-4691",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24706",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24706",
+      "to": "OWE-4706",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24767",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24767",
+      "to": "OWE-4767",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24800",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24800",
+      "to": "OWE-4800",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24831",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24831",
+      "to": "OWE-4831",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24849",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24849",
+      "to": "OWE-4849",
+      "note": "Registers independent evidence and the precise outstanding qualification."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-26349",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-26349",
+      "to": "OWE-6349",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-26350",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-26350",
+      "to": "OWE-6350",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-26365",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-26365",
+      "to": "OWE-6365",
+      "note": "Discharges the recovered obligation on the supplied terms."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24890",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24890",
+      "to": "OWE-4890",
+      "note": "Registers independent evidence and the precise outstanding qualification."
+    },
+    {
+      "kind": "supplies_terms",
+      "from": "OWE-01",
+      "to": "DER-24891",
+      "note": "Supplies the verification host."
+    },
+    {
+      "kind": "extends_to",
+      "from": "DER-24891",
+      "to": "OWE-4891",
+      "note": "Registers independent evidence and the precise outstanding qualification."
+    },
+    {
       "from": "OWE-01",
       "to": "DER-24295",
       "kind": "supplies_terms",
@@ -228546,7 +229609,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1844,
+      "count": 1866,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -228559,9 +229622,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1821 derived results (checked by 21647 constructive Lean 4.33.0 theorems across 894 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1594 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4522-node derivation DAG is explicitly typed as DERIVED (1821), OWED (2691), or IMAGINED (10), all 21647 theorems across 894 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1843 derived results (checked by 21699 constructive Lean 4.33.0 theorems across 898 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1577 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4544-node derivation DAG is explicitly typed as DERIVED (1843), OWED (2691), or IMAGINED (10), all 21699 theorems across 898 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {
