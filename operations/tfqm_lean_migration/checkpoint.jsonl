@@ -684,3 +684,8 @@
 {"action": "added", "blob": "d5daf217bf1a5adbf73823416d0d8beb161778c8", "destination": "lean4/tfqm/GenesisToHigherLangCore.contract.score.yaml", "mode": "100644", "source": "GenesisToHigherLangCore.contract.score.yaml"}
 {"action": "added", "blob": "02445ab0609ccc0ce8e907771c35538286c4b3a5", "destination": "lean4/tfqm/GenesisToHigherLangCore.lean", "mode": "100644", "source": "GenesisToHigherLangCore.lean"}
 {"action": "added", "blob": "9462a4103f50596d40a1f0a5866608b4eb4747dc", "destination": "lean4/tfqm/GenesisToHigherShadow.contract.score.yaml", "mode": "100644", "source": "GenesisToHigherShadow.contract.score.yaml"}
+{"action": "added", "blob": "3d98770f37d659a7d242092cfab57dbb2280c178", "destination": "lean4/tfqm/GenesisToHigherShadow.lean", "mode": "100644", "source": "GenesisToHigherShadow.lean"}
+{"action": "reused", "blob": "a60536ba11ed59fac94d95c4da729de9a86f5cb1", "destination": "lean4/GleasonBornCompletion.contract.score.yaml", "mode": "100644", "source": "GleasonBornCompletion.contract.score.yaml"}
+{"action": "reused", "blob": "2722fbebe1154b52de055be87f58aca579496ed1", "destination": "lean4/GleasonBornCompletion.lean", "mode": "100644", "source": "GleasonBornCompletion.lean"}
+{"action": "added", "blob": "ca718b878b3fe77e59e27e67fe65214fd3622155", "destination": "lean4/tfqm/GleasonBoundaryWitnesses.contract.score.yaml", "mode": "100644", "source": "GleasonBoundaryWitnesses.contract.score.yaml"}
+{"action": "added", "blob": "414dd3f593c171381e6eedf923beefdd134fcbc5", "destination": "lean4/tfqm/GleasonBoundaryWitnesses.lean", "mode": "100644", "source": "GleasonBoundaryWitnesses.lean"}
