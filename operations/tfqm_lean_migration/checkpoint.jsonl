@@ -529,3 +529,8 @@
 {"action": "added", "blob": "db6e5992bffb6df5d861d90626c2783d2c9235f8", "destination": "lean4/tfqm/FlatMomentProjectorExtraction.contract.score.yaml", "mode": "100644", "source": "FlatMomentProjectorExtraction.contract.score.yaml"}
 {"action": "added", "blob": "29002849b254c62b291803920719648257a5978a", "destination": "lean4/tfqm/FlatMomentProjectorExtraction.lean", "mode": "100644", "source": "FlatMomentProjectorExtraction.lean"}
 {"action": "reused", "blob": "d59feeca6ab6c52bfeecc9b4a5edb0f258ef1675", "destination": "lean4/FoliatedFracton2Gauge.contract.score.yaml", "mode": "100644", "source": "FoliatedFracton2Gauge.contract.score.yaml"}
+{"action": "reused", "blob": "6e4a7f401a527ae6e9d5377d6839fb0a7e37fa07", "destination": "lean4/FoliatedFracton2Gauge.lean", "mode": "100644", "source": "FoliatedFracton2Gauge.lean"}
+{"action": "added", "blob": "f6ede4aac059d572dac42c4a2813f3e7189f9ff5", "destination": "lean4/tfqm/FourQubitCssSurfaceCode.contract.score.yaml", "mode": "100644", "source": "FourQubitCssSurfaceCode.contract.score.yaml"}
+{"action": "added", "blob": "e9cae8d50044eea6da00cb567b46ae0e26e68b61", "destination": "lean4/tfqm/FourQubitCssSurfaceCode.lean", "mode": "100644", "source": "FourQubitCssSurfaceCode.lean"}
+{"action": "added", "blob": "0e0c34043e3044d3949193f198c5c90f41078de9", "destination": "lean4/tfqm/FourSimplexSpinfoamS4.contract.score.yaml", "mode": "100644", "source": "FourSimplexSpinfoamS4.contract.score.yaml"}
+{"action": "added", "blob": "1aa0b051bc9c820919f4eb642ee7772d5ea80a55", "destination": "lean4/tfqm/FourSimplexSpinfoamS4.lean", "mode": "100644", "source": "FourSimplexSpinfoamS4.lean"}
