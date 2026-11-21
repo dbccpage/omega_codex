@@ -2124,3 +2124,8 @@
 {"action": "reused", "blob": "426581c93cfda75b1d601364af481cc69898ce43", "destination": "lean4/RotationGroups.lean", "mode": "100644", "source": "RotationGroups.lean"}
 {"action": "added", "blob": "9f00724185b6b86964a82f3c96d062d67f283fd4", "destination": "lean4/tfqm/RouteCFourierLandingBypass.contract.score.yaml", "mode": "100644", "source": "RouteCFourierLandingBypass.contract.score.yaml"}
 {"action": "added", "blob": "26a5e08f0875ed9bf04badfa870ff1f61315db76", "destination": "lean4/tfqm/RouteCFourierLandingBypass.lean", "mode": "100644", "source": "RouteCFourierLandingBypass.lean"}
+{"action": "added", "blob": "203f5e8cb75e62e35c784fb680879586748f859d", "destination": "lean4/tfqm/ScopeFirebreak.contract.score.yaml", "mode": "100644", "source": "ScopeFirebreak.contract.score.yaml"}
+{"action": "added", "blob": "fdbedb062b1f011fea0aefe91cccf74d4546f9f6", "destination": "lean4/tfqm/ScopeFirebreak.lean", "mode": "100644", "source": "ScopeFirebreak.lean"}
+{"action": "reused", "blob": "23aab5b2e9764d967af67ea4c916b62e5f276b89", "destination": "lean4/SectorFormHermitian.contract.score.yaml", "mode": "100644", "source": "SectorFormHermitian.contract.score.yaml"}
+{"action": "reused", "blob": "7ce727bb6f1b62411592dcb55dd6ff5306f6c005", "destination": "lean4/SectorFormHermitian.lean", "mode": "100644", "source": "SectorFormHermitian.lean"}
+{"action": "reused", "blob": "8666964128d07bafa819a1782b750783300cb8e3", "destination": "lean4/SectorFormHermitian.lean.doc.yaml", "mode": "100644", "source": "SectorFormHermitian.lean.doc.yaml"}
