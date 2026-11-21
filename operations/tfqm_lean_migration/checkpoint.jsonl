@@ -2104,3 +2104,8 @@
 {"action": "added", "blob": "794b51788804c5765a11b3cc1396bbb3baa2fad9", "destination": "lean4/tfqm/ReportDynamics.lean", "mode": "100644", "source": "ReportDynamics.lean"}
 {"action": "reused", "blob": "390c6c86b155b80c7b9cdc0b8359cb1b886234ce", "destination": "lean4/ReportFiberDescent.contract.score.yaml", "mode": "100644", "source": "ReportFiberDescent.contract.score.yaml"}
 {"action": "reused", "blob": "066b9323c21c3826d0b2bda75c18c40bb4f28ccd", "destination": "lean4/ReportFiberDescent.lean", "mode": "100644", "source": "ReportFiberDescent.lean"}
+{"action": "added", "blob": "b1e17397f22f93473c0f0ea794a60f37964322c0", "destination": "lean4/tfqm/ResidualDensityBridge.contract.score.yaml", "mode": "100644", "source": "ResidualDensityBridge.contract.score.yaml"}
+{"action": "added", "blob": "62eea211906f73909b59b66b5f5dde2ce8148c11", "destination": "lean4/tfqm/ResidualDensityBridge.lean", "mode": "100644", "source": "ResidualDensityBridge.lean"}
+{"action": "added", "blob": "995af3b2e1dc00228b77d91113ad4827788d8c80", "destination": "lean4/tfqm/ResidualSectorWeights.contract.score.yaml", "mode": "100644", "source": "ResidualSectorWeights.contract.score.yaml"}
+{"action": "added", "blob": "c1023295b11d671343a650e55de6ba6df4be5d9f", "destination": "lean4/tfqm/ResidualSectorWeights.lean", "mode": "100644", "source": "ResidualSectorWeights.lean"}
+{"action": "added", "blob": "eaf7db090613f8e69a1c751468dc89ec784ad870", "destination": "lean4/tfqm/ResidualSectorWeights.lean.doc.yaml", "mode": "100644", "source": "ResidualSectorWeights.lean.doc.yaml"}
