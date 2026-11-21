@@ -349,3 +349,8 @@
 {"action": "added", "blob": "48248d44c4f4b36202bac261e39e874aa3f4cbaa", "destination": "lean4/tfqm/DiscreteDynamicsStone.contract.score.yaml", "mode": "100644", "source": "DiscreteDynamicsStone.contract.score.yaml"}
 {"action": "added", "blob": "cdb87a222764e844996fc935ec544eed3b9a5748", "destination": "lean4/tfqm/DiscreteDynamicsStone.lean", "mode": "100644", "source": "DiscreteDynamicsStone.lean"}
 {"action": "added", "blob": "2268b38edbad09709968bc74922d6ea3f4e58764", "destination": "lean4/tfqm/DiscreteGroverSearch.contract.score.yaml", "mode": "100644", "source": "DiscreteGroverSearch.contract.score.yaml"}
+{"action": "added", "blob": "c56cc3a15e2153f8db2f39285548884d8089a5f8", "destination": "lean4/tfqm/DiscreteGroverSearch.lean", "mode": "100644", "source": "DiscreteGroverSearch.lean"}
+{"action": "added", "blob": "3ccfb59c2935a5d1eb72c663313b29b966c20ce9", "destination": "lean4/tfqm/DiscretePhaseEstimation.contract.score.yaml", "mode": "100644", "source": "DiscretePhaseEstimation.contract.score.yaml"}
+{"action": "added", "blob": "0b8838b518cfa161ba1ad9c2a1b0bac2d656a0d7", "destination": "lean4/tfqm/DiscretePhaseEstimation.lean", "mode": "100644", "source": "DiscretePhaseEstimation.lean"}
+{"action": "added", "blob": "4955814206fd94d62c6d646d09799c79219f81b4", "destination": "lean4/tfqm/DiscretePythagoreanBellChsh.contract.score.yaml", "mode": "100644", "source": "DiscretePythagoreanBellChsh.contract.score.yaml"}
+{"action": "added", "blob": "27abf04a3c47410ba2570c57d271cb39c0131004", "destination": "lean4/tfqm/DiscretePythagoreanBellChsh.lean", "mode": "100644", "source": "DiscretePythagoreanBellChsh.lean"}
