@@ -3094,3 +3094,8 @@
 {"action": "added", "blob": "63d209f4bec81c5c4383e799065eefb107cc4c8c", "destination": "lean4/tfqm/qm_continuum_non_promotion.md", "mode": "100644", "source": "qm_continuum_non_promotion.md"}
 {"action": "added", "blob": "1db8c04a7a2778e1d84d18b08065c505ff9bb326", "destination": "lean4/tfqm/qm_gellmann_decoherence_matrix.md", "mode": "100644", "source": "qm_gellmann_decoherence_matrix.md"}
 {"action": "added", "blob": "65fc695a8d0a5ae368d85df9a59290ecc5256186", "destination": "lean4/tfqm/qm_gellmann_matrix_projections.md", "mode": "100644", "source": "qm_gellmann_matrix_projections.md"}
+{"action": "added", "blob": "5437af11c6c1ded97071fc2323b379749d71a397", "destination": "lean4/tfqm/qm_import_completeness_audit.md", "mode": "100644", "source": "qm_import_completeness_audit.md"}
+{"action": "added", "blob": "100084d0480fa387194226e694443fd091802788", "destination": "lean4/tfqm/qm_import_independence.md", "mode": "100644", "source": "qm_import_independence.md"}
+{"action": "added", "blob": "ea889fd3e9bbce196a4d0d82d13557b3c1ecfc11", "destination": "lean4/tfqm/qm_lift_classification_boundary_axiom_audit.md", "mode": "100644", "source": "qm_lift_classification_boundary_axiom_audit.md"}
+{"action": "added", "blob": "be870c1363446352b90e98819f4228180aaa5664", "destination": "lean4/tfqm/qm_schrodinger_discrete_cochain.md", "mode": "100644", "source": "qm_schrodinger_discrete_cochain.md"}
+{"action": "added", "blob": "be5c342995a2f055aa2b75f5c33b03dfcd7636cb", "destination": "lean4/tfqm/qm_stage_import_map_audit.md", "mode": "100644", "source": "qm_stage_import_map_audit.md"}
