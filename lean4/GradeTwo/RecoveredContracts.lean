@@ -33,21 +33,46 @@ theorem controller_priority :
 
 /- The typed call is produced after the unique tool and exact argument names, sorts
 and arities have been checked. The digest term is canonical JSON SHA-256. -/
+structure Fraction where
+  numerator : Int
+  denominatorPred : Nat
+  deriving DecidableEq
+
+def sumFraction (x y : Fraction) : Fraction :=
+  let a := x.denominatorPred + 1
+  let b := y.denominatorPred + 1
+  let n := x.numerator * b + y.numerator * a
+  let d := a * b
+  let g := n.natAbs.gcd d
+  ⟨n / (g : Int), d / g - 1⟩
+
 inductive Call where
-  | gcd (a b : Nat) | sort (items : List Nat) | sum (terms : List Rat)
-  | count (text needle : String)
+  | gcd (a b : Nat) | sort (items : List Nat) | sum (terms : List Fraction)
+  | count (text needle : List Char)
 
 inductive Result where
-  | natural (n : Nat) | sorted (ns : List Nat) | rational (q : Rat)
+  | natural (n : Nat) | sorted (ns : List Nat) | rational (q : Fraction)
   deriving DecidableEq
+
+def insertNat (x : Nat) : List Nat → List Nat
+  | [] => [x]
+  | y :: ys => if x ≤ y then x :: y :: ys else y :: insertNat x ys
+
+def sortNats (xs : List Nat) := xs.foldr insertNat []
+
+def countOccurrences (needle : List Char) : Nat → List Char → Nat
+  | 0, _ | _, [] => 0
+  | k+1, c::cs => if needle.isPrefixOf (c::cs) then
+      1 + countOccurrences needle k ((c::cs).drop needle.length)
+    else countOccurrences needle k cs
 
 def runCall : Call → Option Result
   | .gcd 0 0 => none
   | .gcd a b => some (.natural (Nat.gcd a b))
-  | .sort items => some (.sorted items.mergeSort)
-  | .sum terms => some (.rational terms.sum)
+  | .sort items => some (.sorted (sortNats items))
+  | .sum terms => some (.rational (terms.foldl sumFraction ⟨0,0⟩))
   | .count text needle =>
-    if needle.isEmpty then none else some (.natural ((text.splitOn needle).length - 1))
+    if needle.isEmpty then none else some (.natural (countOccurrences needle text.length text))
 
 def callAccepts (digest : Result → ByteArray) (parsed : Option Call) (claimed : Option ByteArray) : Prop :=
   ∃ got, parsed.bind runCall = some got ∧ claimed = some (digest got)
@@ -60,6 +85,12 @@ theorem call_replay_iff (digest : Result → ByteArray) (parsed : Option Call) (
 theorem guesses_refused (d : Result → ByteArray) (wrong : ByteArray)
     (h : wrong ≠ d (.natural 6)) : ¬ callAccepts d (some (.gcd 12 18)) (some wrong) := by
   simpa [callAccepts, runCall, Nat.gcd] using h
+
+theorem pinned_tool_controls :
+    runCall (.sum [⟨1,1⟩,⟨1,2⟩]) = some (.rational ⟨5,5⟩) ∧
+    runCall (.sort [3,1]) = some (.sorted [1,3]) ∧
+    runCall (.count ['a','a','a'] ['a','a']) = some (.natural 1) ∧
+    runCall (.gcd 0 0) = none ∧ runCall (.count [] []) = none := by decide
 
 def draw (state : Nat) := (1664525 * state + 1013904223) % 4294967296
 
@@ -164,7 +195,7 @@ def serialAccepts {D : Type} [BEq D] (hash : Store → D) (s : Store) (ops : Lis
     (receipts : List (Nat × D × D)) : Bool :=
   let order := receipts.map Prod.fst
   let committed := ops.filterMap fun (t,a) => if a = .commit then some t else none
-  strictSchedule [] (fun _ => none) ops && order.mergeSort == committed.mergeSort &&
+  strictSchedule [] (fun _ => none) ops && sortNats order == sortNats committed &&
     respectsSchedule order ops && replayReceipts hash (applyWrites ops) s receipts
 
 theorem open_writer_blocks (t u k value : Nat) (different : u ≠ t) :
@@ -174,7 +205,7 @@ theorem open_writer_blocks (t u k value : Nat) (different : u ≠ t) :
 theorem receipt_replay_example :
     serialAccepts (fun s => s 0) (fun _ => none) [(0,.write 0 9),(0,.commit)] [(0,none,some 9)] = true ∧
     serialAccepts (fun s => s 0) (fun _ => none) [(0,.write 0 9),(0,.commit)] [(0,none,some 8)] = false := by
-  simp [serialAccepts, strictSchedule, touches, respectsSchedule, replayReceipts, applyWrites, isWrite, List.mergeSort]
+  decide +kernel
 
 def pinnedKey : Nat × Nat := (75109708789963778472059308396135863269,65537)
 

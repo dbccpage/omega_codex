@@ -14,16 +14,30 @@ occurrence coordinates describe the whole structural tree, not a claim that
 every node executed. The runtime separately checks inventory, plan, task,
 candidate, checker and native-source bindings before using a negative finding.
 
-The proofs concern this exact JSON codec and its construction of the existing
+The proofs concern canonical JSON fields and their construction of the existing
 `ExplicitTree`. They do not prove Rust/compiler correctness, SHA injectivity,
 receipt authentication, identifier admission or the truth of a gate finding.
-The standard-library JSON object functions import `Classical.choice`; the
-finite permutation reconstruction and occurrence quotient proofs do not use it.
+The standard-library parser supplies canonical object fields in GradeTwo.JsonReplay. The
+wire decoder, finite permutation reconstruction and occurrence quotient use constructive definitions.
 -/
 
 namespace Woland.NativeModelBridge
 
 open Lean PlanarTree InputAction SymmetricGateQuotient
+
+/-- Canonically ordered JSON object fields at the wire boundary. Number, string,
+boolean and array constructors preserve the data used by the archived decoder.
+The historical Lean.Json object map enumerates keys in this order. -/
+inductive WireJson where
+  | null
+  | bool (value : Bool)
+  | num (value : Lean.JsonNumber)
+  | str (value : String)
+  | arr (values : Array WireJson)
+  | obj (fields : List (String × WireJson))
+  deriving Inhabited
+
+private def WireJson.mkObj := WireJson.obj
 
 def modelProfile : String := "omega.oewas.native-model.v1"
 def reindexedProfileName : String := "omega.oewas.operation-term.reindexed.v1"
@@ -38,15 +52,15 @@ abbrev Colour := String × String
 
 def PortWire.type (port : PortWire) : Colour := (port.colourId, port.schemaRef)
 
-private def fields : Json → List (String × Json)
-  | .obj object => object.toList
+private def fields : WireJson → List (String × WireJson)
+  | .obj object => object
   | _ => []
 
-def encodePort (port : PortWire) : Json := Json.mkObj [
+def encodePort (port : PortWire) : WireJson := WireJson.mkObj [
   ("colour_id", .str port.colourId), ("port_id", .str port.portId),
   ("schema_ref", .str port.schemaRef)]
 
-def decodePort (value : Json) : Option PortWire :=
+def decodePort (value : WireJson) : Option PortWire :=
   match fields value with
   | [("colour_id", .str colour), ("port_id", .str port), ("schema_ref", .str schema)] =>
       some ⟨port, colour, schema⟩
@@ -55,33 +69,33 @@ def decodePort (value : Json) : Option PortWire :=
 theorem decodePort_encode (port : PortWire) : decodePort (encodePort port) = some port := by
   rfl
 
-private def decodeList {α : Type} (read : Json → Option α) : List Json → Option (List α)
+private def decodeList {α : Type} (read : WireJson → Option α) : List WireJson → Option (List α)
   | [] => some []
   | value :: rest => do
       let first ← read value
       let tail ← decodeList read rest
       pure (first :: tail)
 
-private theorem decodeList_map {α : Type} (read : Json → Option α) (write : α → Json)
+private theorem decodeList_map {α : Type} (read : WireJson → Option α) (write : α → WireJson)
     (roundtrip : ∀ value, read (write value) = some value) :
     ∀ values, decodeList read (values.map write) = some values
   | [] => rfl
   | value :: rest => by simp [decodeList, roundtrip, decodeList_map read write roundtrip rest]
 
-private def decodeArray {α : Type} (read : Json → Option α) : Json → Option (List α)
+private def decodeArray {α : Type} (read : WireJson → Option α) : WireJson → Option (List α)
   | .arr values => decodeList read values.toList
   | _ => none
 
-private def encodeArray {α : Type} (write : α → Json) (values : List α) : Json :=
+private def encodeArray {α : Type} (write : α → WireJson) (values : List α) : WireJson :=
   .arr (values.map write).toArray
 
-private theorem decodeArray_encode {α : Type} (read : Json → Option α) (write : α → Json)
+private theorem decodeArray_encode {α : Type} (read : WireJson → Option α) (write : α → WireJson)
     (roundtrip : ∀ value, read (write value) = some value) (values : List α) :
     decodeArray read (encodeArray write values) = some values := by
   simp only [decodeArray, encodeArray]
   exact decodeList_map read write roundtrip values
 
-private def decodeString : Json → Option String
+private def decodeString : WireJson → Option String
   | .str value => some value
   | _ => none
 
@@ -93,7 +107,7 @@ def InvocationGrade.text : InvocationGrade → String
   | .entry => "entry"
   | .discipline => "discipline"
 
-private def decodeGrade : Json → Option InvocationGrade
+private def decodeGrade : WireJson → Option InvocationGrade
   | .str "entry" => some .entry
   | .str "discipline" => some .discipline
   | _ => none
@@ -111,7 +125,7 @@ def AuthorityEffect.text : AuthorityEffect → String
   | .factOnly => "FactOnly"
   | .stateTransition => "StateTransition"
 
-private def decodeAuthority : Json → Option AuthorityEffect
+private def decodeAuthority : WireJson → Option AuthorityEffect
   | .str "None" => some .none
   | .str "EvidenceOnly" => some .evidenceOnly
   | .str "FactOnly" => some .factOnly
@@ -135,20 +149,20 @@ structure OperationWire where
   authorityCeiling : AuthorityEffect
   deriving DecidableEq, Repr
 
-def encodeOperation (operation : OperationWire) : Json := Json.mkObj [
+def encodeOperation (operation : OperationWire) : WireJson := WireJson.mkObj [
   ("authority_ceiling", .str operation.authorityCeiling.text),
   ("authority_effect", .str operation.authorityEffect.text),
-  ("effects", encodeArray Json.str operation.effects),
+  ("effects", encodeArray WireJson.str operation.effects),
   ("executor_digest", .str operation.executorDigest),
   ("executor_ref", .str operation.executorRef),
   ("input_ports", encodeArray encodePort operation.inputPorts),
   ("invocation_grade", .str operation.invocationGrade.text),
   ("operation_id", .str operation.operationId),
   ("output_port", encodePort operation.outputPort),
-  ("tool_refs", encodeArray Json.str operation.toolRefs),
+  ("tool_refs", encodeArray WireJson.str operation.toolRefs),
   ("version", .str operation.version)]
 
-def decodeOperation (value : Json) : Option OperationWire :=
+def decodeOperation (value : WireJson) : Option OperationWire :=
   match fields value with
   | [("authority_ceiling", ceiling), ("authority_effect", effect), ("effects", effects),
       ("executor_digest", .str digest), ("executor_ref", .str executor),
@@ -168,19 +182,19 @@ def decodeOperation (value : Json) : Option OperationWire :=
 private theorem operation_fields (operation : OperationWire) : fields (encodeOperation operation) = [
     ("authority_ceiling", .str operation.authorityCeiling.text),
     ("authority_effect", .str operation.authorityEffect.text),
-    ("effects", encodeArray Json.str operation.effects),
+    ("effects", encodeArray WireJson.str operation.effects),
     ("executor_digest", .str operation.executorDigest), ("executor_ref", .str operation.executorRef),
     ("input_ports", encodeArray encodePort operation.inputPorts),
     ("invocation_grade", .str operation.invocationGrade.text),
     ("operation_id", .str operation.operationId), ("output_port", encodePort operation.outputPort),
-    ("tool_refs", encodeArray Json.str operation.toolRefs), ("version", .str operation.version)] := by
+    ("tool_refs", encodeArray WireJson.str operation.toolRefs), ("version", .str operation.version)] := by
   rfl
 
 theorem decodeOperation_encode (operation : OperationWire) :
     decodeOperation (encodeOperation operation) = some operation := by
   simp only [decodeOperation, operation_fields, decodeAuthority_text, decodeGrade_text,
     decodePort_encode, decodeArray_encode decodePort encodePort decodePort_encode,
-    decodeArray_encode decodeString Json.str (fun _ => rfl)]
+    decodeArray_encode decodeString WireJson.str (fun _ => rfl)]
   rfl
 
 structure BoundaryWire where
@@ -188,10 +202,10 @@ structure BoundaryWire where
   output : PortWire
   deriving DecidableEq, Repr
 
-def encodeBoundary (boundary : BoundaryWire) : Json := Json.mkObj [
+def encodeBoundary (boundary : BoundaryWire) : WireJson := WireJson.mkObj [
   ("inputs", encodeArray encodePort boundary.inputs), ("output", encodePort boundary.output)]
 
-def decodeBoundary (value : Json) : Option BoundaryWire :=
+def decodeBoundary (value : WireJson) : Option BoundaryWire :=
   match fields value with
   | [("inputs", inputs), ("output", output)] => do
       let inputs ← decodeArray decodePort inputs
@@ -213,18 +227,18 @@ abbrev RawTree := Tree PortWire OperationWire
 abbrev RawForest := Forest PortWire OperationWire
 
 mutual
-  def encodeTree (root : Bool) : RawTree → Json
-    | .input port => Json.mkObj [(if root then "identity" else "input", encodePort port)]
-    | .node operation children => Json.mkObj [
+  def encodeTree (root : Bool) : RawTree → WireJson
+    | .input port => WireJson.mkObj [(if root then "identity" else "input", encodePort port)]
+    | .node operation children => WireJson.mkObj [
         ("children", .arr (encodeForest children).toArray), ("operation", encodeOperation operation)]
 
-  def encodeForest : RawForest → List Json
+  def encodeForest : RawForest → List WireJson
     | .nil => []
     | .cons tree rest => encodeTree false tree :: encodeForest rest
 end
 
 mutual
-  def decodeTree : Nat → Bool → Json → Option RawTree
+  def decodeTree : Nat → Bool → WireJson → Option RawTree
     | 0, _, _ => none
     | fuel + 1, root, value =>
       match fields value with
@@ -236,7 +250,7 @@ mutual
           pure (.node operation children)
       | _ => none
 
-  def decodeForest : Nat → List Json → Option RawForest
+  def decodeForest : Nat → List WireJson → Option RawForest
     | _, [] => some .nil
     | 0, _ :: _ => none
     | fuel + 1, value :: rest => do
@@ -431,10 +445,10 @@ def planarBoundary (tree : RawTree) : BoundaryWire :=
 def externalBoundary (tree : RawTree) (order : List Nat) : BoundaryWire :=
   ⟨order.filterMap (fun index => tree.inputs[index]?), tree.output rawSignature⟩
 
-def encodePlanar (tree : RawTree) : Json := Json.mkObj [
+def encodePlanar (tree : RawTree) : WireJson := WireJson.mkObj [
   ("boundary", encodeBoundary (planarBoundary tree)), ("tree", encodeTree true tree)]
 
-def decodePlanar (fuel : Nat) (value : Json) : Option RawTree :=
+def decodePlanar (fuel : Nat) (value : WireJson) : Option RawTree :=
   match fields value with
   | [("boundary", boundary), ("tree", tree)] => do
       let tree ← decodeTree fuel true tree
@@ -449,26 +463,26 @@ theorem decodePlanar_encode (tree : RawTree) (fuel : Nat) (enough : treeFuel tre
     decodePlanar fuel (encodePlanar tree) = some tree := by
   simp [decodePlanar, planar_fields, decodeTree_encode tree fuel true enough, decodeBoundary_encode]
 
-private def decodeNat : Json → Option Nat
+private def decodeNat : WireJson → Option Nat
   | .num ⟨.ofNat number, 0⟩ => some number
   | _ => none
 
-private def encodeNat (number : Nat) : Json := .num ⟨.ofNat number, 0⟩
+private def encodeNat (number : Nat) : WireJson := .num ⟨.ofNat number, 0⟩
 
 structure ParsedNormalForm where
   tree : RawTree
   externalToPlanar : List Nat
   explicitOrder : Bool
 
-def encodeNormalForm (value : ParsedNormalForm) : Json :=
-  if value.explicitOrder then Json.mkObj [
+def encodeNormalForm (value : ParsedNormalForm) : WireJson :=
+  if value.explicitOrder then WireJson.mkObj [
     ("boundary", encodeBoundary (externalBoundary value.tree value.externalToPlanar)),
     ("external_to_planar", encodeArray encodeNat value.externalToPlanar),
     ("planar", encodePlanar value.tree),
     ("schema_version", .str reindexedProfileName)]
   else encodePlanar value.tree
 
-def decodeParsedNormalForm (fuel : Nat) (value : Json) : Option ParsedNormalForm :=
+def decodeParsedNormalForm (fuel : Nat) (value : WireJson) : Option ParsedNormalForm :=
   match fields value with
   | [("boundary", _), ("tree", _)] => do
       let tree ← decodePlanar fuel value
@@ -516,7 +530,7 @@ instance (value : ParsedNormalForm) : Decidable (ModelConditions value) := by
 
 abbrev DecodedModel := {value : ParsedNormalForm // ModelConditions value}
 
-def decodeNormalForm (fuel : Nat) (value : Json) : Option DecodedModel := do
+def decodeNormalForm (fuel : Nat) (value : WireJson) : Option DecodedModel := do
   let parsed ← decodeParsedNormalForm fuel value
   if valid : ModelConditions parsed then pure ⟨parsed, valid⟩ else none
 
@@ -528,7 +542,7 @@ theorem decodeNormalForm_roundtrip (value : DecodedModel) (fuel : Nat)
   change (if valid : ModelConditions value.val then some (⟨value.val, valid⟩ : DecodedModel) else none) = some value
   simp [value.property]
 
-theorem decodeNormalForm_source {fuel : Nat} {value : Json} {decoded : DecodedModel}
+theorem decodeNormalForm_source {fuel : Nat} {value : WireJson} {decoded : DecodedModel}
     (accepted : decodeNormalForm fuel value = some decoded) :
     decodeParsedNormalForm fuel value = some decoded.val := by
   unfold decodeNormalForm at accepted
@@ -550,15 +564,15 @@ def DecodedModel.explicitTree (value : DecodedModel) :
   input_length := by simp only [labelTree_inputs, List.length_map]
   order := checkedPermutation value.val.externalToPlanar value.val.tree.inputs.length value.property.1
 
-theorem decodeNormalForm_wellTyped {fuel : Nat} {json : Json} {value : DecodedModel}
+theorem decodeNormalForm_wellTyped {fuel : Nat} {json : WireJson} {value : DecodedModel}
     (_accepted : decodeNormalForm fuel json = some value) : value.explicitTree.tree.WellTyped signature :=
   value.property.2.1
 
-theorem decodeNormalForm_order {fuel : Nat} {json : Json} {value : DecodedModel}
+theorem decodeNormalForm_order {fuel : Nat} {json : WireJson} {value : DecodedModel}
     (_accepted : decodeNormalForm fuel json = some value) (index : Fin value.val.tree.inputs.length) :
     (value.explicitTree.order.toFun index).val = lookup value.val.externalToPlanar index.val := rfl
 
-theorem decodeNormalForm_portProvenance {fuel : Nat} {json : Json} {value : DecodedModel}
+theorem decodeNormalForm_portProvenance {fuel : Nat} {json : WireJson} {value : DecodedModel}
     (_accepted : decodeNormalForm fuel json = some value) :
     value.explicitTree.tree.inputs = value.val.tree.inputs.map PortWire.type :=
   labelTree_inputs value.val.tree 0
@@ -718,14 +732,14 @@ def preserves (wire : Transport) : Bool :=
   decide (wire.originBytes = wire.receivedBytes) &&
   decide (wire.droppedCoordinates = []) && coordinatesPreserved wire
 
-private def decodeByte (value : Json) : Option UInt8 := do
+private def decodeByte (value : WireJson) : Option UInt8 := do
   let number ← decodeNat value
   if number < 256 then some (UInt8.ofNat number) else none
 
 /-- This is a projection of retained native fields, not another execution wire.
     Checksum/authentication, nonempty native strings and source selection remain
     obligations of the host that produces it. The decoder grants no trust. -/
-def decodeProjection (value : Json) : Option Transport :=
+def decodeProjection (value : WireJson) : Option Transport :=
   match fields value with
   | [("dropped_coordinates", dropped), ("origin_bytes", origin),
       ("origin_coordinates", coordinates), ("received_bytes", received),
@@ -741,12 +755,12 @@ def decodeProjection (value : Json) : Option Transport :=
         pure ⟨profile, snapshot, origin, received, coordinates, retained, dropped⟩
   | _ => none
 
-def encodeProjection (wire : Transport) : Json := Json.mkObj [
-  ("dropped_coordinates", encodeArray Json.str wire.droppedCoordinates),
+def encodeProjection (wire : Transport) : WireJson := WireJson.mkObj [
+  ("dropped_coordinates", encodeArray WireJson.str wire.droppedCoordinates),
   ("origin_bytes", encodeArray (fun byte => encodeNat byte.toNat) wire.originBytes),
-  ("origin_coordinates", encodeArray Json.str wire.originCoordinates),
+  ("origin_coordinates", encodeArray WireJson.str wire.originCoordinates),
   ("received_bytes", encodeArray (fun byte => encodeNat byte.toNat) wire.receivedBytes),
-  ("retained_coordinates", encodeArray Json.str wire.retainedCoordinates),
+  ("retained_coordinates", encodeArray WireJson.str wire.retainedCoordinates),
   ("schema_version", .str projectionProfile), ("snapshot_id", .str wire.snapshotId),
   ("transport_profile", .str wire.transportProfile)]
 
@@ -787,37 +801,37 @@ structure TrustBoundary where
   modelBindingFaithful : Scope → DecodedModel → Prop
 
 def checkedFailure (trust : TrustBoundary) (model : DecodedModel)
-    (expected observed : Scope) (projectionJson : Json) (wire : Transport) (label : OccurrenceLabel) : Prop :=
+    (expected observed : Scope) (projectionWireJson : WireJson) (wire : Transport) (label : OccurrenceLabel) : Prop :=
   observed = expected ∧ observed.ordinal = label.ordinal ∧
   observed.operationId = label.operation.operationId ∧
   observed.sourceProfile = "woland.native-checked-occurrence.v2" ∧
-  decodeProjection projectionJson = some wire ∧
+  decodeProjection projectionWireJson = some wire ∧
   trust.nativeReplayTrusted observed ∧ trust.projectionFaithful observed wire ∧
   trust.modelBindingFaithful observed model ∧ preserves wire = false
 
 def family (trust : TrustBoundary) (model : DecodedModel)
-    (expected observed : Scope) (projectionJson : Json) (wire : Transport) : GateFamily22 OccurrenceLabel :=
-  fun gate label => gate.val = 13 ∧ checkedFailure trust model expected observed projectionJson wire label
+    (expected observed : Scope) (projectionWireJson : WireJson) (wire : Transport) : GateFamily22 OccurrenceLabel :=
+  fun gate label => gate.val = 13 ∧ checkedFailure trust model expected observed projectionWireJson wire label
 
 /-- A concrete byte counterexample supplies the finite negative. No arbitrary
     `gates gate label` or claimed REFUSE is assumed. The actual decoded lookup,
     complete scope and named external replay/projection/model premises remain. -/
 theorem byte_mismatch_projects_to_bottom (model : DecodedModel)
-    (trust : TrustBoundary) (expected observed : Scope) (projectionJson : Json) (wire : Transport)
+    (trust : TrustBoundary) (expected observed : Scope) (projectionWireJson : WireJson) (wire : Transport)
     (ordinal : Nat) (label : OccurrenceLabel)
     (found : model.occurrence ordinal = some label)
     (scopeBound : observed = expected) (ordinalBound : observed.ordinal = ordinal)
     (operationBound : observed.operationId = label.operation.operationId)
     (sourceProfile : observed.sourceProfile = "woland.native-checked-occurrence.v2")
-    (decodedProjection : decodeProjection projectionJson = some wire)
+    (decodedProjection : decodeProjection projectionWireJson = some wire)
     (nativeReplay : trust.nativeReplayTrusted observed)
     (projection : trust.projectionFaithful observed wire)
     (modelBinding : trust.modelBindingFaithful observed model)
     (changed : wire.originBytes ≠ wire.receivedBytes) :
-    GateIdeal.project (gateIdeal22 signature (family trust model expected observed projectionJson wire)) model.typed =
-      GateIdeal.bottom (gateIdeal22 signature (family trust model expected observed projectionJson wire)) model.profile := by
+    GateIdeal.project (gateIdeal22 signature (family trust model expected observed projectionWireJson wire)) model.typed =
+      GateIdeal.bottom (gateIdeal22 signature (family trust model expected observed projectionWireJson wire)) model.profile := by
   apply decoded_occurrence_projects_to_bottom model
-    (family trust model expected observed projectionJson wire) ⟨13, by decide⟩ ordinal label found
+    (family trust model expected observed projectionWireJson wire) ⟨13, by decide⟩ ordinal label found
   exact ⟨rfl, scopeBound,
     ordinalBound.trans (decoded_occurrence_ordinal model ordinal label found).symm,
     operationBound, sourceProfile, decodedProjection, nativeReplay, projection, modelBinding,
@@ -844,7 +858,7 @@ theorem omitted_coordinate_refuses :
 theorem dropped_coordinate_refuses :
     preserves { benign with droppedCoordinates := ["user"] } = false := by decide
 
-theorem unknown_projection_refuses : decodeProjection (Json.mkObj [
+theorem unknown_projection_refuses : decodeProjection (WireJson.mkObj [
     ("schema_version", .str "unknown.v9")]) = none := by decide
 
 end Controls
@@ -855,22 +869,22 @@ namespace Controls
 def codePort : PortWire := ⟨"slot0", "Code", "inventory:Code:v1"⟩
 def proofPort : PortWire := ⟨"slot1", "Proof", "inventory:Proof:v1"⟩
 
-def identityJson : Json := encodePlanar (.input codePort)
+def identityWireJson : WireJson := encodePlanar (.input codePort)
 
-theorem identity_decodes : (decodeNormalForm 8 identityJson).isSome = true := by decide
+theorem identity_decodes : (decodeNormalForm 8 identityWireJson).isSome = true := by decide
 
-theorem empty_fuel_refuses : decodeNormalForm 0 identityJson = none := by decide
+theorem empty_fuel_refuses : decodeNormalForm 0 identityWireJson = none := by decide
 
-theorem unknown_profile_refuses : decodeNormalForm 8 (Json.mkObj [
+theorem unknown_profile_refuses : decodeNormalForm 8 (WireJson.mkObj [
     ("boundary", encodeBoundary (planarBoundary (.input codePort))),
-    ("external_to_planar", .arr #[encodeNat 0]), ("planar", identityJson),
+    ("external_to_planar", .arr #[encodeNat 0]), ("planar", identityWireJson),
     ("schema_version", .str "omega.oewas.operation-term.reindexed.v9")]) = none := by decide
 
-theorem stale_boundary_refuses : decodeNormalForm 8 (Json.mkObj [
+theorem stale_boundary_refuses : decodeNormalForm 8 (WireJson.mkObj [
     ("boundary", encodeBoundary ⟨[proofPort], codePort⟩),
     ("tree", encodeTree true (.input codePort))]) = none := by decide
 
-theorem extra_port_field_refuses : decodePort (Json.mkObj [
+theorem extra_port_field_refuses : decodePort (WireJson.mkObj [
     ("colour_id", .str "Code"), ("port_id", .str "slot0"), ("schema_ref", .str "inventory:Code:v1"),
     ("ignored", .bool true)]) = none := by decide
 
@@ -906,7 +920,7 @@ theorem duplicate_permutation_refuses :
 theorem out_of_range_permutation_refuses :
     decodeNormalForm 16 (encodeNormalForm ⟨binary, [0, 2], true⟩) = none := by decide
 
-theorem boolean_permutation_refuses : decodeNormalForm 16 (Json.mkObj [
+theorem boolean_permutation_refuses : decodeNormalForm 16 (WireJson.mkObj [
     ("boundary", encodeBoundary (externalBoundary binary [0, 1])),
     ("external_to_planar", .arr #[.bool false, .bool true]), ("planar", encodePlanar binary),
     ("schema_version", .str reindexedProfileName)]) = none := by decide

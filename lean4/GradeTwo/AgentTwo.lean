@@ -280,62 +280,60 @@ theorem terminal_packet_controls {Q : Type} (C : ObstructionCore.ObstructionClas
     PacketReady (packetFor C q .repaired true) ∧
     PacketReady (packetFor C q .noRule false) ∧
     ¬ PacketReady (packetFor C q .repaired false) := by
-  exact ⟨Or.inl ⟨rfl,rfl⟩, Or.inr (by decide), by
+  exact ⟨Or.inl ⟨rfl,rfl⟩, Or.inr (by intro heq; cases heq), by
     intro h
     rcases h with h | h
     · cases h.2
     · exact h rfl⟩
 
-private abbrev StatementOf {statement : Prop} (_ : statement) : Prop := statement
+theorem missing_reduction : (type_of% @ObstructionCore.PrimitiveLiftCandidate.missing_reduction_blocks_lift) := @ObstructionCore.PrimitiveLiftCandidate.missing_reduction_blocks_lift
 
-theorem missing_reduction : StatementOf (@ObstructionCore.PrimitiveLiftCandidate.missing_reduction_blocks_lift) := @ObstructionCore.PrimitiveLiftCandidate.missing_reduction_blocks_lift
+theorem missing_closure : (type_of% @ObstructionCore.PrimitiveLiftCandidate.missing_closure_preservation_blocks_lift) := @ObstructionCore.PrimitiveLiftCandidate.missing_closure_preservation_blocks_lift
 
-theorem missing_closure : StatementOf (@ObstructionCore.PrimitiveLiftCandidate.missing_closure_preservation_blocks_lift) := @ObstructionCore.PrimitiveLiftCandidate.missing_closure_preservation_blocks_lift
+theorem packetization_contract_no_authority : (type_of% @SnPacketGame.packetization_contract_no_authority) := @SnPacketGame.packetization_contract_no_authority
 
-theorem packetization_contract_no_authority : StatementOf (@SnPacketGame.packetization_contract_no_authority) := @SnPacketGame.packetization_contract_no_authority
+theorem operation_tree_output_not_authority : (type_of% @SnPacketGame.operation_tree_output_not_authority) := @SnPacketGame.operation_tree_output_not_authority
 
-theorem operation_tree_output_not_authority : StatementOf (@SnPacketGame.operation_tree_output_not_authority) := @SnPacketGame.operation_tree_output_not_authority
+theorem local_sheaf_consistency_does_not_prove_epk_equivalence : (type_of% @SnPacketGame.local_sheaf_consistency_does_not_prove_epk_equivalence) := @SnPacketGame.local_sheaf_consistency_does_not_prove_epk_equivalence
 
-theorem local_sheaf_consistency_does_not_prove_epk_equivalence : StatementOf (@SnPacketGame.local_sheaf_consistency_does_not_prove_epk_equivalence) := @SnPacketGame.local_sheaf_consistency_does_not_prove_epk_equivalence
+theorem identity_decodes : (type_of% @Woland.NativeModelBridge.Controls.identity_decodes) := @Woland.NativeModelBridge.Controls.identity_decodes
 
-theorem identity_decodes : StatementOf (@Woland.NativeModelBridge.Controls.identity_decodes) := @Woland.NativeModelBridge.Controls.identity_decodes
+theorem empty_fuel_refuses : (type_of% @Woland.NativeModelBridge.Controls.empty_fuel_refuses) := @Woland.NativeModelBridge.Controls.empty_fuel_refuses
 
-theorem empty_fuel_refuses : StatementOf (@Woland.NativeModelBridge.Controls.empty_fuel_refuses) := @Woland.NativeModelBridge.Controls.empty_fuel_refuses
+theorem unknown_profile_refuses : (type_of% @Woland.NativeModelBridge.Controls.unknown_profile_refuses) := @Woland.NativeModelBridge.Controls.unknown_profile_refuses
 
-theorem unknown_profile_refuses : StatementOf (@Woland.NativeModelBridge.Controls.unknown_profile_refuses) := @Woland.NativeModelBridge.Controls.unknown_profile_refuses
+theorem stale_boundary_refuses : (type_of% @Woland.NativeModelBridge.Controls.stale_boundary_refuses) := @Woland.NativeModelBridge.Controls.stale_boundary_refuses
 
-theorem stale_boundary_refuses : StatementOf (@Woland.NativeModelBridge.Controls.stale_boundary_refuses) := @Woland.NativeModelBridge.Controls.stale_boundary_refuses
+theorem extra_port_field_refuses : (type_of% @Woland.NativeModelBridge.Controls.extra_port_field_refuses) := @Woland.NativeModelBridge.Controls.extra_port_field_refuses
 
-theorem extra_port_field_refuses : StatementOf (@Woland.NativeModelBridge.Controls.extra_port_field_refuses) := @Woland.NativeModelBridge.Controls.extra_port_field_refuses
+theorem repeated_decodes : (type_of% @Woland.NativeModelBridge.Controls.repeated_decodes) := @Woland.NativeModelBridge.Controls.repeated_decodes
 
-theorem repeated_decodes : StatementOf (@Woland.NativeModelBridge.Controls.repeated_decodes) := @Woland.NativeModelBridge.Controls.repeated_decodes
+theorem ill_typed_child_refuses : (type_of% @Woland.NativeModelBridge.Controls.ill_typed_child_refuses) := @Woland.NativeModelBridge.Controls.ill_typed_child_refuses
 
-theorem ill_typed_child_refuses : StatementOf (@Woland.NativeModelBridge.Controls.ill_typed_child_refuses) := @Woland.NativeModelBridge.Controls.ill_typed_child_refuses
+theorem nullary_decodes : (type_of% @Woland.NativeModelBridge.Controls.nullary_decodes) := @Woland.NativeModelBridge.Controls.nullary_decodes
 
-theorem nullary_decodes : StatementOf (@Woland.NativeModelBridge.Controls.nullary_decodes) := @Woland.NativeModelBridge.Controls.nullary_decodes
+theorem repeated_colour_swap_decodes : (type_of% @Woland.NativeModelBridge.Controls.repeated_colour_swap_decodes) := @Woland.NativeModelBridge.Controls.repeated_colour_swap_decodes
 
-theorem repeated_colour_swap_decodes : StatementOf (@Woland.NativeModelBridge.Controls.repeated_colour_swap_decodes) := @Woland.NativeModelBridge.Controls.repeated_colour_swap_decodes
+theorem duplicate_permutation_refuses : (type_of% @Woland.NativeModelBridge.Controls.duplicate_permutation_refuses) := @Woland.NativeModelBridge.Controls.duplicate_permutation_refuses
 
-theorem duplicate_permutation_refuses : StatementOf (@Woland.NativeModelBridge.Controls.duplicate_permutation_refuses) := @Woland.NativeModelBridge.Controls.duplicate_permutation_refuses
+theorem out_of_range_permutation_refuses : (type_of% @Woland.NativeModelBridge.Controls.out_of_range_permutation_refuses) := @Woland.NativeModelBridge.Controls.out_of_range_permutation_refuses
 
-theorem out_of_range_permutation_refuses : StatementOf (@Woland.NativeModelBridge.Controls.out_of_range_permutation_refuses) := @Woland.NativeModelBridge.Controls.out_of_range_permutation_refuses
+theorem boolean_permutation_refuses : (type_of% @Woland.NativeModelBridge.Controls.boolean_permutation_refuses) := @Woland.NativeModelBridge.Controls.boolean_permutation_refuses
 
-theorem boolean_permutation_refuses : StatementOf (@Woland.NativeModelBridge.Controls.boolean_permutation_refuses) := @Woland.NativeModelBridge.Controls.boolean_permutation_refuses
+theorem byte_mismatch_refuses : (type_of% @Woland.NativeModelBridge.Gate14.byte_mismatch_refuses) := @Woland.NativeModelBridge.Gate14.byte_mismatch_refuses
 
-theorem byte_mismatch_refuses : StatementOf (@Woland.NativeModelBridge.Gate14.byte_mismatch_refuses) := @Woland.NativeModelBridge.Gate14.byte_mismatch_refuses
+theorem dropped_coordinate_refuses : (type_of% @Woland.NativeModelBridge.Gate14.dropped_coordinate_refuses) := @Woland.NativeModelBridge.Gate14.dropped_coordinate_refuses
 
-theorem dropped_coordinate_refuses : StatementOf (@Woland.NativeModelBridge.Gate14.dropped_coordinate_refuses) := @Woland.NativeModelBridge.Gate14.dropped_coordinate_refuses
+theorem coordinate_mismatch_refuses : (type_of% @Woland.NativeModelBridge.Gate14.coordinate_mismatch_refuses) := @Woland.NativeModelBridge.Gate14.coordinate_mismatch_refuses
 
-theorem coordinate_mismatch_refuses : StatementOf (@Woland.NativeModelBridge.Gate14.coordinate_mismatch_refuses) := @Woland.NativeModelBridge.Gate14.coordinate_mismatch_refuses
+theorem byte_mismatch_projects_to_bottom : (type_of% @Woland.NativeModelBridge.Gate14.byte_mismatch_projects_to_bottom) := @Woland.NativeModelBridge.Gate14.byte_mismatch_projects_to_bottom
 
-theorem byte_mismatch_projects_to_bottom : StatementOf (@Woland.NativeModelBridge.Gate14.byte_mismatch_projects_to_bottom) := @Woland.NativeModelBridge.Gate14.byte_mismatch_projects_to_bottom
+theorem checkedPermutation_roundtrip : (type_of% @Woland.NativeModelBridge.checkedPermutation_roundtrip) := @Woland.NativeModelBridge.checkedPermutation_roundtrip
 
-theorem checkedPermutation_roundtrip : StatementOf (@Woland.NativeModelBridge.checkedPermutation_roundtrip) := @Woland.NativeModelBridge.checkedPermutation_roundtrip
+theorem checkedPermutation_vector : (type_of% @Woland.NativeModelBridge.checkedPermutation_vector) := @Woland.NativeModelBridge.checkedPermutation_vector
 
-theorem checkedPermutation_vector : StatementOf (@Woland.NativeModelBridge.checkedPermutation_vector) := @Woland.NativeModelBridge.checkedPermutation_vector
+theorem decoded_external_boundary : (type_of% @Woland.NativeModelBridge.decoded_external_boundary) := @Woland.NativeModelBridge.decoded_external_boundary
 
-theorem decoded_external_boundary : StatementOf (@Woland.NativeModelBridge.decoded_external_boundary) := @Woland.NativeModelBridge.decoded_external_boundary
-
-theorem decoded_postorder_ordinals : StatementOf (@Woland.NativeModelBridge.decoded_postorder_ordinals) := @Woland.NativeModelBridge.decoded_postorder_ordinals
+theorem decoded_postorder_ordinals : (type_of% @Woland.NativeModelBridge.decoded_postorder_ordinals) := @Woland.NativeModelBridge.decoded_postorder_ordinals
 
 end GradeTwo.AgentTwo

@@ -7,7 +7,13 @@ def charge (a b : Point) : Int := 2 * (a.1*b.2 - a.2*b.1)
 def advance (c : Int) (a b : Point) : Point := ((2-c)*b.1-a.1, (2-c)*b.2-a.2)
 
 theorem stationary_charge (c : Int) (a b : Point) :
-    charge b (advance c a b) = charge a b := by unfold charge advance; grind
+    charge b (advance c a b) = charge a b := by
+  apply congrArg (2 * ·)
+  change b.1 * ((2-c)*b.2-a.2) - b.2 * ((2-c)*b.1-a.1) = _
+  rw [Int.mul_sub, Int.mul_sub, ← Int.mul_assoc, ← Int.mul_assoc]
+  rw [show b.1 * (2-c) * b.2 = b.2 * (2-c) * b.1 by ac_rfl,
+    Int.mul_comm b.1 a.2, Int.mul_comm b.2 a.1]
+  omega
 
 theorem unrestricted_charge_moves :
     charge (1,0) (0,1) ≠ charge (0,1) (1,0) := by decide
