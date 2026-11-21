@@ -2284,3 +2284,8 @@
 {"action": "added", "blob": "9687b44d99dc125bdeb59d09c90f0319ae67c8d9", "destination": "lean4/tfqm/TargetQArchimedeanPositivstellensatz.contract.score.yaml", "mode": "100644", "source": "TargetQArchimedeanPositivstellensatz.contract.score.yaml"}
 {"action": "added", "blob": "ac0ec683b2b8ff10d8d69f2307682827440b4182", "destination": "lean4/tfqm/TargetQArchimedeanPositivstellensatz.lean", "mode": "100644", "source": "TargetQArchimedeanPositivstellensatz.lean"}
 {"action": "added", "blob": "f400b57fad451c5d607fda40f5d600862eee1d85", "destination": "lean4/tfqm/TensorCommutingCorrelationFrontier.contract.score.yaml", "mode": "100644", "source": "TensorCommutingCorrelationFrontier.contract.score.yaml"}
+{"action": "added", "blob": "9edecac17c483e6944df1c9780e49927a7f76c60", "destination": "lean4/tfqm/TensorCommutingCorrelationFrontier.lean", "mode": "100644", "source": "TensorCommutingCorrelationFrontier.lean"}
+{"action": "reused", "blob": "8747e054770f208b166d380995d023414765e527", "destination": "lean4/TensorComposition.contract.score.yaml", "mode": "100644", "source": "TensorComposition.contract.score.yaml"}
+{"action": "reused", "blob": "a148a3ab1beda81eb5bcf3746213dc7e176241de", "destination": "lean4/TensorComposition.lean", "mode": "100644", "source": "TensorComposition.lean"}
+{"action": "reused", "blob": "11c6438dd535b2a99dc8c50dc47eac242c6b1c36", "destination": "lean4/TensorCompositionBoundary.contract.score.yaml", "mode": "100644", "source": "TensorCompositionBoundary.contract.score.yaml"}
+{"action": "reused", "blob": "628b3e9ca2406cb2ff113581f164d0dee20a5e7b", "destination": "lean4/TensorCompositionBoundary.lean", "mode": "100644", "source": "TensorCompositionBoundary.lean"}
