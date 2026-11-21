@@ -1814,3 +1814,8 @@
 {"action": "added", "blob": "a0d13b61642a93cd84b8a1791374a54b00af3300", "destination": "lean4/tfqm/PointedObstructionClassifier.contract.score.yaml", "mode": "100644", "source": "PointedObstructionClassifier.contract.score.yaml"}
 {"action": "added", "blob": "041ec125646c831303f83427745c35b1542ad41c", "destination": "lean4/tfqm/PointedObstructionClassifier.lean", "mode": "100644", "source": "PointedObstructionClassifier.lean"}
 {"action": "added", "blob": "2bd115fe8769f94a436a777f1497f04360bd8d69", "destination": "lean4/tfqm/PolynomialEncoding.contract.score.yaml", "mode": "100644", "source": "PolynomialEncoding.contract.score.yaml"}
+{"action": "added", "blob": "2423e02912268965d6e11a0b0b5798b789d2e8ec", "destination": "lean4/tfqm/PolynomialEncoding.lean", "mode": "100644", "source": "PolynomialEncoding.lean"}
+{"action": "added", "blob": "37ae15d67bbb2d1ea970ba624e4189d7d1a62acb", "destination": "lean4/tfqm/PositivePairMass.contract.score.yaml", "mode": "100644", "source": "PositivePairMass.contract.score.yaml"}
+{"action": "added", "blob": "f58af0f9ffa0427140b3b90f63fc67a4cd683ecc", "destination": "lean4/tfqm/PositivePairMass.lean", "mode": "100644", "source": "PositivePairMass.lean"}
+{"action": "added", "blob": "9b07bec8f4d0b8cbe0ac49107744d7019443c033", "destination": "lean4/tfqm/PregenConstructive.contract.score.yaml", "mode": "100644", "source": "PregenConstructive.contract.score.yaml"}
+{"action": "added", "blob": "c7c15680735e20f265c12aaa4fefa973b5232e75", "destination": "lean4/tfqm/PregenConstructive.lean", "mode": "100644", "source": "PregenConstructive.lean"}
