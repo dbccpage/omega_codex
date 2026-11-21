@@ -1,0 +1,363 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/U1PowerMapInjectivity.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/U1PowerMapInjectivity.lean",
+      "sha256": "6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "lean4/U1PowerMapInjectivity.lean",
+        "sha256": "6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3",
+    "subject": "lean4/U1PowerMapInjectivity.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 1477,
+      "original_paths": [
+        "lean4/U1PowerMapInjectivity.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1PowerMapInjectivity.lean\nsource_sha256: 6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:u1-phase-completion:6c4960e3ea9a15b35439\nsymbols:\n- cconj\n- cconj_involutive\n- cmul\n- cmul_assoc\n- cmul_cconj_self_of_unit\n- cmul_one_left\n- cmul_one_right\n- gaussPow34\n- gaussPow34_add\n- gaussPow34_im_ne_zero_of_pos\n- gaussPow34_im_not_dvd_five_of_pos\n- gaussPow34_mod_five_of_pos\n- gaussPow34_norm\n- gaussPow34_norm_sq\n- gaussPow34_one\n- gaussPow34_re_ne_zero_of_pos\n- gaussPow34_re_not_dvd_five_of_pos\n- gaussPow34_succ_mod_five\n- gaussPow34_three\n- gaussPow34_two\n- gaussPow34_zero\n- gconj\n- gmul\n- u345IntPow\n- u345IntPow_eq_one_iff\n- u345IntPow_injective\n- u345IntPow_negSucc\n- u345IntPow_unit\n- u345IntPow_zero\n- u345NatPow\n- u345NatPow_add\n- u345NatPow_eq_of_le\n- u345NatPow_injective\n- u345NatPow_ne_negSucc\n- u345NatPow_ne_one_of_pos\n- u345NatPow_unit\n- u345Pow\n- u345_infinite_order\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Applies to the base u = (3/5, 4/5) in S^1(Q); general Niven-type classification of rational circle torsion\n  is not required.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Applies to the base u = (3/5, 4/5) in S^1(Q); general Niven-type classification of rational circle torsion is not required."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:u1-phase-completion:6c4960e3ea9a15b35439",
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3",
+        "subject": "lean4/U1PowerMapInjectivity.lean",
+        "symbols": [
+          "cconj",
+          "cconj_involutive",
+          "cmul",
+          "cmul_assoc",
+          "cmul_cconj_self_of_unit",
+          "cmul_one_left",
+          "cmul_one_right",
+          "gaussPow34",
+          "gaussPow34_add",
+          "gaussPow34_im_ne_zero_of_pos",
+          "gaussPow34_im_not_dvd_five_of_pos",
+          "gaussPow34_mod_five_of_pos",
+          "gaussPow34_norm",
+          "gaussPow34_norm_sq",
+          "gaussPow34_one",
+          "gaussPow34_re_ne_zero_of_pos",
+          "gaussPow34_re_not_dvd_five_of_pos",
+          "gaussPow34_succ_mod_five",
+          "gaussPow34_three",
+          "gaussPow34_two",
+          "gaussPow34_zero",
+          "gconj",
+          "gmul",
+          "u345IntPow",
+          "u345IntPow_eq_one_iff",
+          "u345IntPow_injective",
+          "u345IntPow_negSucc",
+          "u345IntPow_unit",
+          "u345IntPow_zero",
+          "u345NatPow",
+          "u345NatPow_add",
+          "u345NatPow_eq_of_le",
+          "u345NatPow_injective",
+          "u345NatPow_ne_negSucc",
+          "u345NatPow_ne_one_of_pos",
+          "u345NatPow_unit",
+          "u345Pow",
+          "u345_infinite_order"
+        ]
+      },
+      "sha256": "202035fe11c15166f053b5d8217b064653e329058c679ab850252529dbee61d0"
+    },
+    {
+      "bytes": 1591,
+      "original_paths": [
+        "lean4/U1PowerMapInjectivity.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1PowerMapInjectivity.lean\",\n    \"sha256\": \"6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1PowerMapInjectivity.lean\",\n      \"sha256\": \"6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\",\n  \"subject\": \"lean4/U1PowerMapInjectivity.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1PowerMapInjectivity.lean",
+          "sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/U1PowerMapInjectivity.lean",
+            "sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3",
+        "subject": "lean4/U1PowerMapInjectivity.lean"
+      },
+      "sha256": "341c741cd406811f5819359ae8adf0f38165fddad2d2b7a34be18f13819e414e"
+    },
+    {
+      "bytes": 1591,
+      "original_paths": [
+        "lean4/U1PowerMapInjectivity.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1PowerMapInjectivity.lean\",\n    \"sha256\": \"6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1PowerMapInjectivity.lean\",\n      \"sha256\": \"6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\",\n  \"subject\": \"lean4/U1PowerMapInjectivity.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1PowerMapInjectivity.lean",
+          "sha256": "6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/U1PowerMapInjectivity.lean",
+            "sha256": "6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3",
+        "subject": "lean4/U1PowerMapInjectivity.lean"
+      },
+      "sha256": "82081d6700c20bc38689cf5421fa707c3f04242fc89e0b7e079d898b41e7933d"
+    }
+  ],
+  "current_contract": "82081d6700c20bc38689cf5421fa707c3f04242fc89e0b7e079d898b41e7933d",
+  "current_scoring": "bcae11e398c7cca6cb6af05a00368fd759bdd9284b628e63af5f51d47b712ebd",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/U1PowerMapInjectivity.lean.contract.yaml": "202035fe11c15166f053b5d8217b064653e329058c679ab850252529dbee61d0",
+    "lean4/U1PowerMapInjectivity.lean.score.yaml": "3d507480c6b90c718fc19cc693c21d3e54a411d763f25296ec2eb130b061537f"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 914,
+      "original_paths": [
+        "lean4/U1PowerMapInjectivity.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1PowerMapInjectivity.lean\nsource_sha256: 6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3",
+        "subject": "lean4/U1PowerMapInjectivity.lean"
+      },
+      "sha256": "3d507480c6b90c718fc19cc693c21d3e54a411d763f25296ec2eb130b061537f"
+    },
+    {
+      "bytes": 1584,
+      "original_paths": [
+        "lean4/U1PowerMapInjectivity.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1PowerMapInjectivity.lean\",\n    \"sha256\": \"6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1PowerMapInjectivity.lean\",\n      \"sha256\": \"6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1PowerMapInjectivity.lean",
+          "sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/U1PowerMapInjectivity.lean",
+            "sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b3ca67d58f66747580f4a2c7d0c9e4a31f4ed2ce95130314a012719c004b01d4"
+    },
+    {
+      "bytes": 2018,
+      "original_paths": [
+        "lean4/U1PowerMapInjectivity.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1PowerMapInjectivity.lean\",\n    \"sha256\": \"6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1PowerMapInjectivity.lean\",\n      \"sha256\": \"6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/U1PowerMapInjectivity.lean\",\n    \"from_sha256\": \"6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1PowerMapInjectivity.lean",
+          "sha256": "6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/U1PowerMapInjectivity.lean",
+            "sha256": "6d85984de1c08becebf70cd45a9ba1999e446203dbc8a0f90f9039f18f8325b5"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/U1PowerMapInjectivity.lean",
+          "from_sha256": "6c4960e3ea9a15b3543991eaf10802a74665d2716731ff88875ebe7b641159c3",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "bcae11e398c7cca6cb6af05a00368fd759bdd9284b628e63af5f51d47b712ebd"
+    }
+  ]
+}

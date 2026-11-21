@@ -1,0 +1,493 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/U1PhaseSynthesis.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/U1PhaseSynthesis.lean",
+      "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "lean4/U1PhaseSynthesis.lean",
+        "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c",
+    "subject": "lean4/U1PhaseSynthesis.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 1012,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1PhaseSynthesis.lean\nsource_sha256: 742e0dc04bf0ae8cee0fcd956eade897a2000b2a62e7842b92c7ee64eeaaf7f2\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:u1-phase-completion:742e0dc04bf0ae8cee0f\nsymbols:\n- affine_cayley_puncture_and_projective_closure\n- algebraic_half_angle_and_precompact_cauchy_bridge\n- pythagorean_circle_divisibility_and_hom_obstruction\n- sign_carrier_exponent_two\n- split_complex_vs_elliptic_anisotropy\n- torsion_tower_vs_pythagorean_circle_duality\n- u1_phase_structure_master_synthesis\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Scope is the conjunction of the five constituent modules; DAG node FQ-GAP-U1-CIRCLE remains CONDITIONAL.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Scope is the conjunction of the five constituent modules; DAG node FQ-GAP-U1-CIRCLE remains CONDITIONAL."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:u1-phase-completion:742e0dc04bf0ae8cee0f",
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "742e0dc04bf0ae8cee0fcd956eade897a2000b2a62e7842b92c7ee64eeaaf7f2",
+        "subject": "lean4/U1PhaseSynthesis.lean",
+        "symbols": [
+          "affine_cayley_puncture_and_projective_closure",
+          "algebraic_half_angle_and_precompact_cauchy_bridge",
+          "pythagorean_circle_divisibility_and_hom_obstruction",
+          "sign_carrier_exponent_two",
+          "split_complex_vs_elliptic_anisotropy",
+          "torsion_tower_vs_pythagorean_circle_duality",
+          "u1_phase_structure_master_synthesis"
+        ]
+      },
+      "sha256": "2d661485681d2715c83d50cbea1bbd90b69c9a0c23ea98711b334113e52d301a"
+    },
+    {
+      "bytes": 1054,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1PhaseSynthesis.lean\nsource_sha256: 0ba24d14ca58fe0ea1cec1e4f960eb0dc64337d1417ec3d84d4803537e5b862b\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:u1-phase-completion:0ba24d14ca58fe0ea1ce\nsymbols:\n- affine_cayley_puncture_and_projective_closure\n- algebraic_half_angle_and_precompact_cauchy_bridge\n- chebyshev_taylor_and_hermitian_qi_bridge\n- pythagorean_circle_divisibility_and_hom_obstruction\n- sign_carrier_exponent_two\n- split_complex_vs_elliptic_anisotropy\n- torsion_tower_vs_pythagorean_circle_duality\n- u1_phase_structure_master_synthesis\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Scope is the conjunction of the six constituent modules; DAG node FQ-GAP-U1-CIRCLE remains CONDITIONAL.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Scope is the conjunction of the six constituent modules; DAG node FQ-GAP-U1-CIRCLE remains CONDITIONAL."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:u1-phase-completion:0ba24d14ca58fe0ea1ce",
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "0ba24d14ca58fe0ea1cec1e4f960eb0dc64337d1417ec3d84d4803537e5b862b",
+        "subject": "lean4/U1PhaseSynthesis.lean",
+        "symbols": [
+          "affine_cayley_puncture_and_projective_closure",
+          "algebraic_half_angle_and_precompact_cauchy_bridge",
+          "chebyshev_taylor_and_hermitian_qi_bridge",
+          "pythagorean_circle_divisibility_and_hom_obstruction",
+          "sign_carrier_exponent_two",
+          "split_complex_vs_elliptic_anisotropy",
+          "torsion_tower_vs_pythagorean_circle_duality",
+          "u1_phase_structure_master_synthesis"
+        ]
+      },
+      "sha256": "8e7882555ce65dc77faac050836f4206f3f1d677d59e350800c1653909f3e297"
+    },
+    {
+      "bytes": 1142,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1PhaseSynthesis.lean\nsource_sha256: 6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:u1-phase-completion:6b9c6fae68d1695cb84c\nsymbols:\n- affine_cayley_puncture_and_projective_closure\n- algebraic_half_angle_and_precompact_cauchy_bridge\n- chebyshev_taylor_and_hermitian_qi_bridge\n- iterated_quadratic_tower_and_cayley_stone_bridge\n- pythagorean_circle_divisibility_and_hom_obstruction\n- sign_carrier_exponent_two\n- split_complex_vs_elliptic_anisotropy\n- torsion_tower_vs_pythagorean_circle_duality\n- u1_phase_structure_master_synthesis\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Scope is the conjunction of the seven constituent modules; DAG nodes FQ-GAP-U1-CIRCLE and FQ-GAP-STONE-CONTINUOUS-TIME\n  remain CONDITIONAL.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Scope is the conjunction of the seven constituent modules; DAG nodes FQ-GAP-U1-CIRCLE and FQ-GAP-STONE-CONTINUOUS-TIME remain CONDITIONAL."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:u1-phase-completion:6b9c6fae68d1695cb84c",
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c",
+        "subject": "lean4/U1PhaseSynthesis.lean",
+        "symbols": [
+          "affine_cayley_puncture_and_projective_closure",
+          "algebraic_half_angle_and_precompact_cauchy_bridge",
+          "chebyshev_taylor_and_hermitian_qi_bridge",
+          "iterated_quadratic_tower_and_cayley_stone_bridge",
+          "pythagorean_circle_divisibility_and_hom_obstruction",
+          "sign_carrier_exponent_two",
+          "split_complex_vs_elliptic_anisotropy",
+          "torsion_tower_vs_pythagorean_circle_duality",
+          "u1_phase_structure_master_synthesis"
+        ]
+      },
+      "sha256": "bbb65355016f5c711d477fc5abdea7aa69a78fdf33cf66852403571a1b593731"
+    },
+    {
+      "bytes": 1576,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1PhaseSynthesis.lean\",\n    \"sha256\": \"6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1PhaseSynthesis.lean\",\n      \"sha256\": \"6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\",\n  \"subject\": \"lean4/U1PhaseSynthesis.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1PhaseSynthesis.lean",
+          "sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/U1PhaseSynthesis.lean",
+            "sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c",
+        "subject": "lean4/U1PhaseSynthesis.lean"
+      },
+      "sha256": "367e0f2fb9296f192759361318c84ce36c2d322ffca172f447ea6bb27ec63f93"
+    },
+    {
+      "bytes": 1576,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1PhaseSynthesis.lean\",\n    \"sha256\": \"5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1PhaseSynthesis.lean\",\n      \"sha256\": \"5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\",\n  \"subject\": \"lean4/U1PhaseSynthesis.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1PhaseSynthesis.lean",
+          "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/U1PhaseSynthesis.lean",
+            "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c",
+        "subject": "lean4/U1PhaseSynthesis.lean"
+      },
+      "sha256": "ac0890761add955a2db057f69ba3ea592f67dda72788d4c2c83874d97828f19f"
+    }
+  ],
+  "current_contract": "ac0890761add955a2db057f69ba3ea592f67dda72788d4c2c83874d97828f19f",
+  "current_scoring": "5d086db28d40559d7f19a8c5b229fd0040f9aaf91425fde3006d176adf37ab34",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/U1PhaseSynthesis.lean.contract.yaml": "bbb65355016f5c711d477fc5abdea7aa69a78fdf33cf66852403571a1b593731",
+    "lean4/U1PhaseSynthesis.lean.score.yaml": "36c771576792b93789b202b5bc029a0af85207c288ce93a1f6b6074d27271ea3"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 909,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1PhaseSynthesis.lean\nsource_sha256: 742e0dc04bf0ae8cee0fcd956eade897a2000b2a62e7842b92c7ee64eeaaf7f2\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "742e0dc04bf0ae8cee0fcd956eade897a2000b2a62e7842b92c7ee64eeaaf7f2",
+        "subject": "lean4/U1PhaseSynthesis.lean"
+      },
+      "sha256": "e9bc32a42621e3efc587d08d5453804cbf3a87570eaab33f64552340c05fe121"
+    },
+    {
+      "bytes": 909,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1PhaseSynthesis.lean\nsource_sha256: 0ba24d14ca58fe0ea1cec1e4f960eb0dc64337d1417ec3d84d4803537e5b862b\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "0ba24d14ca58fe0ea1cec1e4f960eb0dc64337d1417ec3d84d4803537e5b862b",
+        "subject": "lean4/U1PhaseSynthesis.lean"
+      },
+      "sha256": "2efa3493792050cbca71b66a7c8f3e4d5f52ee6defbd647d7555b99ed9242b12"
+    },
+    {
+      "bytes": 909,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1PhaseSynthesis.lean\nsource_sha256: 6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c",
+        "subject": "lean4/U1PhaseSynthesis.lean"
+      },
+      "sha256": "36c771576792b93789b202b5bc029a0af85207c288ce93a1f6b6074d27271ea3"
+    },
+    {
+      "bytes": 1574,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1PhaseSynthesis.lean\",\n    \"sha256\": \"6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1PhaseSynthesis.lean\",\n      \"sha256\": \"6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1PhaseSynthesis.lean",
+          "sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/U1PhaseSynthesis.lean",
+            "sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "03a85765f2c074128922881161b23729643841b78b953fb0f9350be685006af4"
+    },
+    {
+      "bytes": 2003,
+      "original_paths": [
+        "lean4/U1PhaseSynthesis.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1PhaseSynthesis.lean\",\n    \"sha256\": \"5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1PhaseSynthesis.lean\",\n      \"sha256\": \"5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/U1PhaseSynthesis.lean\",\n    \"from_sha256\": \"6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1PhaseSynthesis.lean",
+          "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/U1PhaseSynthesis.lean",
+            "sha256": "5e386655bfce8c9cfbe9a515fd9946f2bac8ce38a8d49f47f4a9c9e6de56c38a"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/U1PhaseSynthesis.lean",
+          "from_sha256": "6b9c6fae68d1695cb84ce8ae4622f357af51d8c5fa1a8747f11aaaf45a4afd2c",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "5d086db28d40559d7f19a8c5b229fd0040f9aaf91425fde3006d176adf37ab34"
+    }
+  ]
+}

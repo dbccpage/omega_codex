@@ -2369,3 +2369,8 @@
 {"action": "added", "blob": "4c6245a4e78269b3991c2dc37631bb2dec3a7ade", "destination": "lean4/tfqm/U1CyclotomicTorsionTower.contract.score.yaml", "mode": "100644", "source": "U1CyclotomicTorsionTower.contract.score.yaml"}
 {"action": "added", "blob": "7bba4e20801b79f3cb02388eb868866f89d11efd", "destination": "lean4/tfqm/U1CyclotomicTorsionTower.lean", "mode": "100644", "source": "U1CyclotomicTorsionTower.lean"}
 {"action": "added", "blob": "8fd74bf9cae9cfe0f638900732e7bb460589150a", "destination": "lean4/tfqm/U1CyclotomicTorsionTower.lean.doc.yaml", "mode": "100644", "source": "U1CyclotomicTorsionTower.lean.doc.yaml"}
+{"action": "added", "blob": "22b949c4ff03e4b54916365c008f41e422aa43fc", "destination": "lean4/tfqm/U1PhaseSynthesis.contract.score.yaml", "mode": "100644", "source": "U1PhaseSynthesis.contract.score.yaml"}
+{"action": "added", "blob": "c6cdae97d38ded52c3894fc30ba16ba036572f4d", "destination": "lean4/tfqm/U1PhaseSynthesis.lean", "mode": "100644", "source": "U1PhaseSynthesis.lean"}
+{"action": "added", "blob": "a0da29ce515d2d5a8a5f4e8cf23e05074eabc7bd", "destination": "lean4/tfqm/U1PhaseSynthesis.lean.doc.yaml", "mode": "100644", "source": "U1PhaseSynthesis.lean.doc.yaml"}
+{"action": "added", "blob": "7d9f4bbca1cd47453aeb4216387d26274e92f5c7", "destination": "lean4/tfqm/U1PowerMapInjectivity.contract.score.yaml", "mode": "100644", "source": "U1PowerMapInjectivity.contract.score.yaml"}
+{"action": "added", "blob": "d29ec8627ae5b0ca9b52ac052754422ee4f7e600", "destination": "lean4/tfqm/U1PowerMapInjectivity.lean", "mode": "100644", "source": "U1PowerMapInjectivity.lean"}
