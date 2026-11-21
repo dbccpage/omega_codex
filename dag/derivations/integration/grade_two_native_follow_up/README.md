@@ -46,11 +46,11 @@ For the spectral minimum, compare nonzero vectors by the quadratic energy of the
 
 ## OWE-4882
 
-**Historical replay reproduced.** Executing the pinned 19L57G1 generator rebuilt the 38 reading-R trees and the 288 accepted minimum edges, 208 with a changed third-party profile. The decompressed detailed JSON matched the archive byte for byte. The task and price comparison remain the supplied legal one- or two-item identification replies under the two sealed measures and canonical key. A native discharge still needs the sealed grammar, response search, and canonical-key transport in Lean. [Historical evidence and bounds](../grade_two_agent_6/README.md#owe-4882) · [Pinned generator](https://github.com/dbccpage/19L57G1/blob/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/identification_dual/run_dual.py)
+**Native discharge on the pinned trees.** Executing the 19L57G1 generator rebuilt the 38 reading-R trees and produced the archived detailed JSON byte for byte after decompression. The task is to identify the target pair. Compare the supplied legal one- or two-item replies, charging item count with the stated tie handling for each measure. The projection checks every tree key and the changed-profile lists on the accepted edges. Lean aligns the 38 counts with the accepted-edge totals in the existing census and checks 208 changed-profile edges out of 288. [Lean count](../../../../lean4/Reasoning/GradeThree/ThirdPartyCensus.lean) · [Projection](third_party/verify_projection.py) · [Source rules and bounds](../grade_three_identification/README.md)
 
 ## OWE-4883
 
-**Historical replay reproduced.** The same run regenerated the 38 reading-P single-root trees with zero edges. The native standing-separation argument covers any request that must preserve a difference of the very profiles it would identify. The remaining native term is exhaustive refusal for each original root under its supplied standing requirements and the two-item policy. [Historical evidence and reduced proof](../grade_two_agent_6/README.md#owe-4883)
+**Native discharge on the pinned trees.** The same run regenerated all 38 reading-P trees, each with one terminal root and zero edges. The upstream `DER-26213` proof already checks those exact inputs under the standing requirements and two-item policy. This row now shares that proof owner with OWE-6213. [Native census](../grade_three_identification/README.md#owe-6213) · [Historical replay and standing-separation reduction](../grade_two_agent_6/README.md#owe-4883)
 
 ## OWE-4887
 
@@ -72,4 +72,6 @@ The fresh historical replay was run from a Git archive of `code/derivation` and 
 
 Run `check_primitive_difference --module Reasoning.GradeTwo.<module> --verify-receipt` for `RationalRepair`, `Source25Future`, `IntervalBounds`, `MatrixSteps`, and `V6Census`. The two spectral receipts record their classical dependencies outside the native inventory. To build those two proofs, run `lake -f dag/derivations/integration/grade_two_native_follow_up/lakefile.toml build Reasoning.GradeTwo.CycleSpectrumExact`.
 
-The correspondence generator reused four successful computational executions and 673 inherited gate classifications after checking the source bindings, registered owners, and unchanged gate inputs. Lean rejected a changed lower bound of 5 on the minimum-4 fixture. The source-25 module checks the mass-five clipping collision explicitly.
+For the identification counts, run `python -X utf8 dag/derivations/integration/grade_three_identification/replay.py <19L57G1-checkout>` and `python -X utf8 dag/derivations/integration/grade_two_native_follow_up/third_party/verify_projection.py <19L57G1-checkout>`. Verify the receipt for `Reasoning.GradeThree.ThirdPartyCensus`. UTF-8 mode makes Windows read the inherited Lean table with the same encoding as its projection.
+
+The correspondence generator reused four successful computational executions and 675 inherited gate classifications after checking the source bindings, registered owners, and unchanged gate inputs. Lean rejected a changed lower bound of 5 on the minimum-4 fixture. The source-25 module checks the mass-five clipping collision explicitly.

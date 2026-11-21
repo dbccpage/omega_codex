@@ -2,6 +2,16 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.GradeThree.ThirdPartyCensus",
+      "namespace": "Reasoning.GradeThree.ThirdPartyCensus",
+      "allowed_axioms": [],
+      "imports": [
+        "Reasoning.GradeThree.Identification"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/third_party/ThirdPartyCensus.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.GradeTwo.RationalRepair",
       "namespace": "Reasoning.GradeTwo.RationalRepair",
       "allowed_axioms": [
@@ -10522,6 +10532,43 @@
         "Lean"
       ],
       "receipt": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json"
+    },
+    {
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "namespace": "Reasoning.GradeTwo.RouteBridges.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "tfqm.CoupledRelationalProjectors",
+        "Reasoning.GradeOne.FiniteGraphs"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.SourceChecks",
+      "namespace": "Reasoning.GradeTwo.SourceChecks.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeThree.Identification",
+      "namespace": "Reasoning.GradeThree.Identification.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "scoped_project": true
     }
   ]
 }
