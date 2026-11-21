@@ -2,6 +2,9 @@
 //!
 //! AuthorityEffect: None.
 
+#[path = "../../src/tfqm_import/tests/grade2_cross_ratios.rs"]
+mod grade2_cross_ratios;
+
 use num_traits::Zero;
 
 use tfqm_mub::native::exact::mub6_firewall::FIREWALL;

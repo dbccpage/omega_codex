@@ -71,10 +71,6 @@ governance = { workspace = true }
 toml_edit = { workspace = true, features = ["parse"] }
 
 [[test]]
-name = "grade2_cross_ratios"
-path = "tests/grade2_cross_ratios.rs"
-
-[[test]]
 name = "mub_normalized_triples"
 path = "../../tests/mub/test_target_3_normalized_triples.rs"
 
