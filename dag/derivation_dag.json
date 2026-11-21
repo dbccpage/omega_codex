@@ -8480,6 +8480,28 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.IncidenceCountermodels",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/IncidenceCountermodels.lean",
+      "receipt": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.BinaryReceiptControls",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/BinaryReceiptControls.lean",
+      "receipt": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -72207,10 +72229,10 @@
       "id": "OWE-3820",
       "code": "INTAKE-3820",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "For a faithful common descent (a quotient q with a section s such that q∘s = id on the image), the round …",
-      "statement": "Recovered claim (low value): For a faithful common descent (a quotient q with a section s such that q∘s = id on the image), the round trip s∘q is the identity on representatives exactly when the fibres are singletons. Otherwise it is a retraction onto chosen representatives (TFQ-0458; monograph section 1.6). Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-0.map.json as genesis_computation-0/faithful-descent-round-trip; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16784. Recovered claim (low value): For a faithful common descent (a quotient q with a section s such that q∘s = id on the image), the round trip s∘q is the identity on representatives exactly when the fibres are singletons. Otherwise it is a retraction onto chosen representatives (TFQ-0458; monograph section 1.6). Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-0.map.json as genesis_computation-0/faithful-descent-round-trip; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -72224,7 +72246,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -75789,10 +75812,10 @@
       "id": "OWE-3963",
       "code": "INTAKE-3963",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Binary receipt: a full reset merges histories (distinct histories become indistinguishable).",
-      "statement": "Recovered claim (low value): Binary receipt: a full reset merges histories (distinct histories become indistinguishable). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md (sha256 92cd6e5cc340), binary receipt section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16788. Recovered claim (low value): Binary receipt: a full reset merges histories (distinct histories become indistinguishable). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md (sha256 92cd6e5cc340), binary receipt section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -75806,7 +75829,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md"
+          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -75814,10 +75838,10 @@
       "id": "OWE-3964",
       "code": "INTAKE-3964",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Deletion countermodels for each of d(a)=0, d(p)=1, 0!=1 (Python check).",
-      "statement": "Recovered claim (low value): Deletion countermodels for each of d(a)=0, d(p)=1, 0!=1 (Python check). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py (sha256 37c7ed86ae0e), main. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16789. Recovered claim (low value): Deletion countermodels for each of d(a)=0, d(p)=1, 0!=1 (Python check). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py (sha256 37c7ed86ae0e), main. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -75831,7 +75855,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py"
+          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -75839,10 +75864,10 @@
       "id": "OWE-3965",
       "code": "INTAKE-3965",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "XOR swap invariance and reset merge (Python check).",
-      "statement": "Recovered claim (low value): XOR swap invariance and reset merge (Python check). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py (sha256 37c7ed86ae0e), main. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16788. Recovered claim (low value): XOR swap invariance and reset merge (Python check). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py (sha256 37c7ed86ae0e), main. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -75856,7 +75881,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py"
+          "dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -76241,10 +76267,10 @@
       "id": "OWE-3981",
       "code": "INTAKE-3981",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Link A0~B0 alone: readout descends, partner does not descend.",
-      "statement": "Recovered claim (low value): Link A0~B0 alone: readout descends, partner does not descend. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16785. Recovered claim (low value): Link A0~B0 alone: readout descends, partner does not descend. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -76258,7 +76284,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -76266,10 +76293,10 @@
       "id": "OWE-3982",
       "code": "INTAKE-3982",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Crossed links A0~B1, A1~B0: partner descends, supplied readout does not.",
-      "statement": "Recovered claim (low value): Crossed links A0~B1, A1~B0: partner descends, supplied readout does not. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16785. Recovered claim (low value): Crossed links A0~B1, A1~B0: partner descends, supplied readout does not. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -76283,7 +76310,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -76291,10 +76319,10 @@
       "id": "OWE-3983",
       "code": "INTAKE-3983",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Section alone without singleton fibres does not give involutivity: table [f,t,t], section [0,1], p(p(2))!=2.",
-      "statement": "Recovered claim (low value): Section alone without singleton fibres does not give involutivity: table [f,t,t], section [0,1], p(p(2))!=2. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16786. Recovered claim (low value): Section alone without singleton fibres does not give involutivity: table [f,t,t], section [0,1], p(p(2))!=2. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -76308,7 +76336,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -76366,10 +76395,10 @@
       "id": "OWE-3986",
       "code": "INTAKE-3986",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Section law alone is insufficient: X={a,b,c}, r(a)=false, r(b)=r(c)=true, s(false)=a, s(true)=b gives …",
-      "statement": "Recovered claim (low value): Section law alone is insufficient: X={a,b,c}, r(a)=false, r(b)=r(c)=true, s(false)=a, s(true)=b gives mate(mate c)=b != c; three elements is the smallest such example. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md (sha256 930d3a0f4f24), Section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16786. Recovered claim (low value): Section law alone is insufficient: X={a,b,c}, r(a)=false, r(b)=r(c)=true, s(false)=a, s(true)=b gives mate(mate c)=b != c; three elements is the smallest such example. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md (sha256 930d3a0f4f24), Section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -76383,7 +76412,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -76416,10 +76446,10 @@
       "id": "OWE-3988",
       "code": "INTAKE-3988",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Possibility is not closed under conjunction: two incidences, no links, 0L=1L and 0L=1R are each possible …",
-      "statement": "Recovered claim (low value): Possibility is not closed under conjunction: two incidences, no links, 0L=1L and 0L=1R are each possible but jointly not possible. Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md (sha256 c23996010254), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16787. Recovered claim (low value): Possibility is not closed under conjunction: two incidences, no links, 0L=1L and 0L=1R are each possible but jointly not possible. Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md (sha256 c23996010254), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -76433,7 +76463,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md"
+          "dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -78099,10 +78130,10 @@
       "id": "OWE-4055",
       "code": "INTAKE-4055",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w …",
-      "statement": "Recovered claim (low value): In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w forces b = r); three values suffice for both Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Worked claims, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16790. Recovered claim (low value): In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w forces b = r); three values suffice for both Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Worked claims, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78116,7 +78147,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/observer_readout/README.md"
+          "dag/derivations/06_wdp/observer_readout/README.md",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -78825,10 +78857,10 @@
       "id": "OWE-4084",
       "code": "INTAKE-4084",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "I6: post-composition cannot separate a carrier collision (chain (pi g) = chain (pi g') from pi g = pi g').",
-      "statement": "Recovered claim (low value): I6: post-composition cannot separate a carrier collision (chain (pi g) = chain (pi g') from pi g = pi g'). Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16791. Recovered claim (low value): I6: post-composition cannot separate a carrier collision (chain (pi g) = chain (pi g') from pi g = pi g'). Read in dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -78842,7 +78874,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean"
+          "dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean",
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     },
@@ -109931,7 +109964,7 @@
       "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : …",
-      "statement": "Discharged by DER-17043. Recovered claim (low value): In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : Bool x Bool, decided. Legacy source: textbook/audit/probes/B/p2.lean; textbook/audit/modules/Bridge.md:\u00a711.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/swap-offdiag-hyp-unused; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-17043. Recovered claim (low value): In no_swap_fixed_offdiag_pair the hypothesis x != y is unused: (not x, not y) != (x, y) for every (x, y) : Bool x Bool, decided. Legacy source: textbook/audit/probes/B/p2.lean; textbook/audit/modules/Bridge.md:§11.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/swap-offdiag-hyp-unused; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -151219,6 +151252,235 @@
         "doc_refs": [
           "dag/derivations/integration/grade_one_agent_4/README.md",
           "dag/derivations/integration/grade_one_agent_4/results.tsv"
+        ]
+      }
+    },
+    {
+      "id": "DER-16784",
+      "code": "GRADE-ONE-3820",
+      "title": "Section round trips and singleton fibres",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A section of a quotient onto its image gives an idempotent round trip fixing the chosen representatives. That round trip fixes all inputs exactly when every fibre is a singleton.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/IncidenceCountermodels.lean",
+        "lean_module": "Reasoning.IncidenceCountermodels",
+        "receipt_json": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+        "lean_theorems": [
+          "section_round_trip"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_receipts/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16785",
+      "code": "GRADE-ONE-3981",
+      "title": "Readout and partner descent on two link sets",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The single link A0 to B0 permits readout descent and separates the partners. The two crossed links permit partner descent and identify opposite readouts. Descent means factorization through the generated quotient.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/IncidenceCountermodels.lean",
+        "lean_module": "Reasoning.IncidenceCountermodels",
+        "receipt_json": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+        "lean_theorems": [
+          "factors_of_respects",
+          "equal_on_link",
+          "single_link_descent",
+          "crossed_link_descent"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_receipts/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16786",
+      "code": "GRADE-ONE-3983",
+      "title": "Smallest failure of the section-defined involution",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On three points with reports false, true, true and representatives 0 and 1, the double mate of 2 is 1. For any Boolean readout with a section, each failure supplies three pairwise distinct carrier points.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/IncidenceCountermodels.lean",
+        "lean_module": "Reasoning.IncidenceCountermodels",
+        "receipt_json": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+        "lean_theorems": [
+          "three_point_section",
+          "failed_involution_needs_three"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_receipts/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16787",
+      "code": "GRADE-ONE-3988",
+      "title": "Individually realizable equalities in two incidences",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "With no links the equalities A0 = B0 and A0 = B1 each have a locally distinct filling. Their conjunction contradicts local distinctness at B for every occupant type.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/IncidenceCountermodels.lean",
+        "lean_module": "Reasoning.IncidenceCountermodels",
+        "receipt_json": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+        "lean_theorems": [
+          "incompatible_possibilities"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_receipts/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16788",
+      "code": "GRADE-ONE-3963",
+      "title": "Swap and full reset of binary histories",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Swapping preserves the XOR of two bits. A constant reset merges two histories requiring different answers and rules out an XOR decoder. Retaining the result bit supplies a decoder.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/BinaryReceiptControls.lean",
+        "lean_module": "Reasoning.BinaryReceiptControls",
+        "receipt_json": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+        "lean_theorems": [
+          "full_reset_merges",
+          "swap_and_reset"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_receipts/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16789",
+      "code": "GRADE-ONE-3964",
+      "title": "Deletion controls for two endpoint equations",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For each of the two endpoint equations and the output inequality, a one-point input model with collapsed endpoints falsifies the selected condition and satisfies the other two.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/BinaryReceiptControls.lean",
+        "lean_module": "Reasoning.BinaryReceiptControls",
+        "receipt_json": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+        "lean_theorems": [
+          "deletion_countermodels"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_receipts/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16790",
+      "code": "GRADE-ONE-4055",
+      "title": "Binary and ternary error rows",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On error rows where the receiver misses the witness and the forecast equals memory, binary values exclude simultaneous memory and forecast faults. A three-valued row realizes both faults.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/BinaryReceiptControls.lean",
+        "lean_module": "Reasoning.BinaryReceiptControls",
+        "receipt_json": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+        "lean_theorems": [
+          "binary_and_ternary_faults"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_receipts/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-16791",
+      "code": "GRADE-ONE-4084",
+      "title": "Post-composition preserves carrier collisions",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For any carrier map and subsequent function, inputs with equal carrier reports have equal outputs under their composition.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/BinaryReceiptControls.lean",
+        "lean_module": "Reasoning.BinaryReceiptControls",
+        "receipt_json": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+        "lean_theorems": [
+          "no_downstream_refinement"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_one_receipts/README.md"
         ]
       }
     }
@@ -208331,6 +208593,174 @@
       "to": "OWE-6337",
       "kind": "extends_to",
       "note": "The registered Reasoning.PresentationObligations result covers this obligation on the terms checked in family_never_grows_carrier, internal_family_cannot_grow_carrier, graph_growth_is_supplied."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16784",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-52",
+      "to": "DER-16784",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-16784",
+      "to": "OWE-3820",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16785",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-9140",
+      "to": "DER-16785",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-9150",
+      "to": "DER-16785",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-16785",
+      "to": "OWE-3981",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "DER-16785",
+      "to": "OWE-3982",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16786",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-9150",
+      "to": "DER-16786",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-16786",
+      "to": "OWE-3983",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "DER-16786",
+      "to": "OWE-3986",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16787",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-9140",
+      "to": "DER-16787",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-16787",
+      "to": "OWE-3988",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16788",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-20",
+      "to": "DER-16788",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-16788",
+      "to": "OWE-3963",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "DER-16788",
+      "to": "OWE-3965",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16789",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-20",
+      "to": "DER-16789",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-16789",
+      "to": "OWE-3964",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16790",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-366",
+      "to": "DER-16790",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-16790",
+      "to": "OWE-4055",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16791",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-9121",
+      "to": "DER-16791",
+      "kind": "extends_to",
+      "note": "Extends this registered result with the stated theorem or finite control."
+    },
+    {
+      "from": "DER-16791",
+      "to": "OWE-4084",
+      "kind": "extends_to",
+      "note": "Discharges the target on the terms of the corresponding Lean declaration."
     }
   ],
   "terms_catalog": {
@@ -208453,7 +208883,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1437,
+      "count": 1445,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -208466,9 +208896,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1437 derived results (checked by 20964 constructive Lean 4.33.0 theorems across 805 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 2055 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4138-node derivation DAG is explicitly typed as DERIVED (1437), OWED (2691), or IMAGINED (10), all 20964 theorems across 805 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1445 derived results (checked by 20977 constructive Lean 4.33.0 theorems across 807 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 2044 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4146-node derivation DAG is explicitly typed as DERIVED (1445), OWED (2691), or IMAGINED (10), all 20977 theorems across 807 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

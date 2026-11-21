@@ -9027,6 +9027,30 @@
       ],
       "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.IncidenceCountermodels",
+      "namespace": "Reasoning.IncidenceCountermodels",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "IncidenceIdentity"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.BinaryReceiptControls",
+      "namespace": "Reasoning.BinaryReceiptControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+      "scoped_project": true
     }
   ]
 }
