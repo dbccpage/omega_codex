@@ -1,0 +1,54 @@
+{
+  "schema": "omega.atpu.c5.firmware-artifact.v1",
+  "physical_execution": "NOT_ATTEMPTED",
+  "source_base_commit": "627234206a1feaca3ccd065262e6a8729733832d",
+  "source_state": "Consolidated finite probability and LGGR packages on the recorded base, with the inputs hashed below.",
+  "fingerprint": "960e106a197bd8d95d669b18a54d9f59adfdbea4ebe40a33966b87f6a5fad9a7",
+  "wiring_revision": 1,
+  "compiler_stdout": "rustc 1.99.0 (b940084d7 2026-09-28)\n",
+  "build_environment": {
+    "TARGET": "thumbv8m.main-none-eabihf",
+    "PROFILE": "release",
+    "OPT_LEVEL": "3",
+    "CARGO_ENCODED_RUSTFLAGS": ""
+  },
+  "fingerprint_input_order": [
+    "src/main.rs",
+    "memory.x",
+    "build.rs",
+    "Cargo.toml",
+    "../atpu_c5_protocol/src/lib.rs",
+    "../atpu_c5_protocol/Cargo.toml",
+    "../../../Cargo.toml",
+    "../../../Cargo.lock"
+  ],
+  "source_hashes_lf_sha256": {
+    "src/main.rs": "2dee8e0b00c5bc0315b40abae363d0642784ad0c67b8e20e9959654ec373129b",
+    "memory.x": "f20b24037da8a2b0a12c4b50dc7b41e062382dd086185d83ecd11d903d078545",
+    "build.rs": "be1dccca7c72032ca8bc64f60ca0cf7c5ccfa5a54e43a9018aa6f5ba2b3da7d7",
+    "Cargo.toml": "1d71d9109c4ed0ef4d75f1ac34e224be64151810a00c7bb7eca43dd20e4cdb99",
+    "../atpu_c5_protocol/src/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
+    "../atpu_c5_protocol/Cargo.toml": "b9b784823ac5e8958f9183fd1349940cc4d0ba9e6ab0c62321195480d08e0608",
+    "../../../Cargo.toml": "d69646119160bfb1ce204b2d6b0f37476719b6ea87d588f5f83cb096b6e19169",
+    "../../../Cargo.lock": "57b364a0d622b75cba587ff532767324cfe040b358f2610a4479c0d0b99bd9d6"
+  },
+  "elf_sha256": "e5d3e254fb4c7125f867309fa858f37b8e7b8f3b906a385b718d0fb2b56d32ad",
+  "elf_bytes": 66624,
+  "uf2_sha256": "01ad423432f083d87234fe20932cb79c5c352d2ec8a8a005ab595c137ab6dd17",
+  "uf2_bytes": 70656,
+  "identity_sha256": "3eb9054d5f06f7d5b54c8166d6b2d9e46896f69141bd29e3407350363af8c7b6",
+  "converter": {
+    "version": "picotool v2.3.1 (Linux, GNU-11.4.0, Release)",
+    "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.3.1-0/picotool-2.3.1-x86_64-lin.tar.gz",
+    "archive_sha256": "878a1a1e7d8336b8be60300c7218f366d9790c0d3a211b181d6d172e80b1248e"
+  },
+  "build_command": "cargo build --offline --locked --manifest-path code/rust/Cargo.toml -p omega_atpu_c5_firmware --features device --target thumbv8m.main-none-eabihf --release",
+  "conversion_command": "picotool uf2 convert atpu-c5.elf -t elf atpu-c5.uf2 -t uf2",
+  "file_inspection": {
+    "format": "ELF32 little-endian ARM",
+    "entry": "0x10000125"
+  },
+  "fingerprint_recomputed_from_sources": true,
+  "generated_utc": "2026-11-21T00:55:33Z",
+  "scope": "Build consistency only. Binary correctness, device attestation and physical execution are outside this replay."
+}

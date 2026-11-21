@@ -7,6 +7,8 @@
 //! The modules are independent re-derivations of the finite mechanisms that the
 //! ledger cites. They do not call, wrap or import the Python `lggr` app.
 
+pub use tfqm_local_green_global_red_lggr as evaluation;
+pub use omega_codex_kernels::lggr_recovery as recovery;
 pub mod repo;
 pub mod bell;
 pub mod canon;
@@ -25,7 +27,7 @@ pub mod stopped_tree;
 pub mod transport;
 pub mod volume_i;
 
-pub use num_rational::BigRational as Q;
+pub use engine_number_theory::rational::{ri as q, Rational as Q};
 
 /// Parse an exact rational from a JSON integer or a rational string such as `"3/4"`.
 /// Floats and Booleans are rejected, matching the claim hygiene of the examples.
@@ -57,9 +59,4 @@ pub fn q_from_json(v: &serde_json::Value) -> Result<Q, String> {
         }
         _ => Err(format!("not an exact rational: {v}")),
     }
-}
-
-/// Integer shorthand for tests and kernels.
-pub fn q(i: i64) -> Q {
-    Q::from_integer(num_bigint::BigInt::from(i))
 }

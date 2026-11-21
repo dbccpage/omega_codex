@@ -264,15 +264,7 @@ dependencies = [
 name = "engine_finite_probability"
 version = "0.1.0"
 dependencies = [
- "engine_kernel",
- "engine_number_theory",
- "linear_algebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "thiserror",
+ "tfqm_finite_probability",
 ]
 
 [[package]]
@@ -638,6 +630,14 @@ dependencies = [
  "cfg-if",
  "libc",
  "r-efi",
+]
+
+[[package]]
+name = "governance"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
+ "sha2",
 ]
 
 [[package]]
@@ -1176,6 +1176,23 @@ dependencies = [
  "num-traits",
  "serde_json",
  "tempfile",
+]
+
+[[package]]
+name = "tfqm_finite_probability"
+version = "0.1.0"
+dependencies = [
+ "engine_combinatorics",
+ "engine_kernel",
+ "engine_number_theory",
+ "governance",
+ "linear_algebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "thiserror",
 ]
 
 [[package]]

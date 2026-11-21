@@ -9,52 +9,15 @@ use crate::{
     linear::{self, Matrix, Vector},
     q, Q,
 };
-use num_traits::{Signed, Zero};
+use num_traits::Signed;
 
 pub fn dot(a: &[Q], b: &[Q]) -> Result<Q, String> {
-    if a.len() != b.len() {
-        return Err("dot dimension mismatch".into());
-    }
-    Ok(a.iter().zip(b).map(|(x, y)| x * y).sum())
+    linear_algebra::exact_field::matrix::dot(a, b).map_err(|error| error.to_string())
 }
 
 pub fn nullspace(a: &Matrix) -> Result<Vec<Vector>, String> {
-    let (m, n) = linear::shape(a)?;
-    let mut w = a.clone();
-    let mut pivots = Vec::new();
-    for col in 0..n {
-        let row = pivots.len();
-        let Some(k) = (row..m).find(|i| !w[*i][col].is_zero()) else {
-            continue;
-        };
-        w.swap(row, k);
-        let scale = w[row][col].clone();
-        for v in &mut w[row] {
-            *v /= &scale;
-        }
-        for i in 0..m {
-            if i == row {
-                continue;
-            }
-            let factor = w[i][col].clone();
-            for j in 0..n {
-                let v = &factor * &w[row][j];
-                w[i][j] -= v;
-            }
-        }
-        pivots.push(col);
-    }
-    Ok((0..n)
-        .filter(|j| !pivots.contains(j))
-        .map(|j| {
-            let mut v = vec![q(0); n];
-            v[j] = q(1);
-            for (row, col) in pivots.iter().enumerate() {
-                v[*col] = -&w[row][j];
-            }
-            v
-        })
-        .collect())
+    linear_algebra::exact_field::elimination::kernel_basis(&linear::exact_matrix(a)?)
+        .map_err(|error| error.to_string())
 }
 
 #[derive(Debug)]

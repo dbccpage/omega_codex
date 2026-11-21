@@ -25,10 +25,10 @@ mod streaming;
 #[path="../../../../../../dag/derivations/08_succession/lggr_history_recovery/source/rust/history.rs"]
 mod source;
 const DIR: &str = "dag/derivations/08_succession/lggr_history_recovery";
-const INPUTS_SHA: &str = "f874d1f6de0ff78de0a3c1346d66ffaeb7cb88f2b19afd1d868210e584485772";
+const INPUTS_SHA: &str = "1db4e406dd650bba2089e0fbaa6fb98a7215ab3bb54dd57e0b2fd0c09718eee9";
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/hypothesis_h_review/lggr_history_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("operations/cicd/receipts/lggr_probability_workspace/lggr_history_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");

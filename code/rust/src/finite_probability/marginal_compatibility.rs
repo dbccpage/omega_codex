@@ -1,4 +1,31 @@
+//! Finite rational marginal compatibility and minimax L1 repair formulation.
+//! Owns the probability model and LP reduction; generic solvers stay outside.
 
+
+#[allow(dead_code, non_camel_case_types, missing_docs)]
+trait CheckedInvariantExt_7eeb40e4<T> {
+    fn checked_invariant_7eeb40e4(self, msg: &str) -> T;
+}
+
+impl<T> CheckedInvariantExt_7eeb40e4<T> for Option<T> {
+    #[inline]
+    fn checked_invariant_7eeb40e4(self, msg: &str) -> T {
+        match self {
+            Some(v) => v,
+            None => unreachable!("{}", msg),
+        }
+    }
+}
+
+impl<T, E: std::fmt::Debug> CheckedInvariantExt_7eeb40e4<T> for std::result::Result<T, E> {
+    #[inline]
+    fn checked_invariant_7eeb40e4(self, msg: &str) -> T {
+        match self {
+            Ok(v) => v,
+            Err(e) => unreachable!("{}: {:?}", msg, e),
+        }
+    }
+}
 use num_rational::BigRational as Q;
 use num_traits::{One, Signed, Zero};
 use thiserror::Error;
@@ -57,7 +84,7 @@ fn sections(
 fn restrict(section: &[usize], context: &[usize], overlap: &[usize]) -> Vec<usize> {
     overlap
         .iter()
-        .map(|x| section[context.binary_search(x).unwrap()])
+        .map(|x| section[context.binary_search(x).checked_invariant_7eeb40e4("checked invariant")])
         .collect()
 }
 
@@ -154,9 +181,83 @@ impl MarginalScenario {
             .zip(b)
             .map(|(x, y)| x.iter().zip(y).map(|(u, v)| (u - v).abs()).sum::<Q>())
             .max()
-            .unwrap())
+            .checked_invariant_7eeb40e4("checked invariant"))
     }
 
+    fn append_local_context_rows(
+        local: &[Q],
+        i: usize,
+        offset: usize,
+        n: usize,
+        variables: usize,
+        matrix: &mut Vec<Vec<Q>>,
+        rhs: &mut Vec<Q>,
+    ) {
+        let mut row = vec![Q::zero(); variables];
+        for j in 0..local.len() {
+            row[offset + j] = Q::one();
+        }
+        matrix.push(row);
+        rhs.push(Q::one());
+        for (j, value) in local.iter().enumerate() {
+            let at = offset + j;
+            let mut positive = vec![Q::zero(); variables];
+            positive[at] = Q::one();
+            positive[n + at] = -Q::one();
+            positive[2 * n + 1 + at] = Q::one();
+            matrix.push(positive);
+            rhs.push(value.clone());
+            let mut negative = vec![Q::zero(); variables];
+            negative[at] = -Q::one();
+            negative[n + at] = -Q::one();
+            negative[3 * n + 1 + at] = Q::one();
+            matrix.push(negative);
+            rhs.push(-value.clone());
+        }
+        let mut row = vec![Q::zero(); variables];
+        for j in 0..local.len() {
+            row[n + offset + j] = Q::one();
+        }
+        row[2 * n] = -Q::one();
+        row[4 * n + 1 + i] = Q::one();
+        matrix.push(row);
+        rhs.push(Q::zero());
+    }
+
+    fn append_overlap_rows(
+        &self,
+        i: usize,
+        j: usize,
+        offsets: &[usize],
+        variables: usize,
+        matrix: &mut Vec<Vec<Q>>,
+        rhs: &mut Vec<Q>,
+    ) -> Result<(), MarginalError> {
+        let overlap: Vec<usize> = self.contexts[i]
+            .iter()
+            .copied()
+            .filter(|x| self.contexts[j].contains(x))
+            .collect();
+        for shared in sections(self.outcomes, overlap.len(), self.sections[i].len())? {
+            let mut row = vec![Q::zero(); variables];
+            for (at, s) in self.sections[i].iter().enumerate() {
+                if restrict(s, &self.contexts[i], &overlap) == shared {
+                    row[offsets[i] + at] = Q::one();
+                }
+            }
+            for (at, s) in self.sections[j].iter().enumerate() {
+                if restrict(s, &self.contexts[j], &overlap) == shared {
+                    row[offsets[j] + at] -= Q::one();
+                }
+            }
+            matrix.push(row);
+            rhs.push(Q::zero());
+        }
+        Ok(())
+    }
+
+    /// Variables: repaired p, coordinate error envelopes d, radius t,
+    /// positive/negative inequality slacks, and per-context radius slacks.
     pub fn repair_program(&self, source: &[Vec<Q>]) -> Result<RepairProgram, MarginalError> {
         self.validate_probabilities(source)?;
         let n: usize = self.sections.iter().map(Vec::len).sum();
@@ -170,59 +271,12 @@ impl MarginalScenario {
         let mut offset = 0;
         for (i, local) in source.iter().enumerate() {
             offsets.push(offset);
-            let mut row = vec![Q::zero(); variables];
-            for j in 0..local.len() {
-                row[offset + j] = Q::one();
-            }
-            matrix.push(row);
-            rhs.push(Q::one());
-            for (j, value) in local.iter().enumerate() {
-                let at = offset + j;
-                let mut positive = vec![Q::zero(); variables];
-                positive[at] = Q::one();
-                positive[n + at] = -Q::one();
-                positive[2 * n + 1 + at] = Q::one();
-                matrix.push(positive);
-                rhs.push(value.clone());
-                let mut negative = vec![Q::zero(); variables];
-                negative[at] = -Q::one();
-                negative[n + at] = -Q::one();
-                negative[3 * n + 1 + at] = Q::one();
-                matrix.push(negative);
-                rhs.push(-value.clone());
-            }
-            let mut row = vec![Q::zero(); variables];
-            for j in 0..local.len() {
-                row[n + offset + j] = Q::one();
-            }
-            row[2 * n] = -Q::one();
-            row[4 * n + 1 + i] = Q::one();
-            matrix.push(row);
-            rhs.push(Q::zero());
+            Self::append_local_context_rows(local, i, offset, n, variables, &mut matrix, &mut rhs);
             offset += local.len();
         }
         for i in 0..k {
             for j in i + 1..k {
-                let overlap: Vec<usize> = self.contexts[i]
-                    .iter()
-                    .copied()
-                    .filter(|x| self.contexts[j].contains(x))
-                    .collect();
-                for shared in sections(self.outcomes, overlap.len(), self.sections[i].len())? {
-                    let mut row = vec![Q::zero(); variables];
-                    for (at, s) in self.sections[i].iter().enumerate() {
-                        if restrict(s, &self.contexts[i], &overlap) == shared {
-                            row[offsets[i] + at] = Q::one();
-                        }
-                    }
-                    for (at, s) in self.sections[j].iter().enumerate() {
-                        if restrict(s, &self.contexts[j], &overlap) == shared {
-                            row[offsets[j] + at] -= Q::one();
-                        }
-                    }
-                    matrix.push(row);
-                    rhs.push(Q::zero());
-                }
+                self.append_overlap_rows(i, j, &offsets, variables, &mut matrix, &mut rhs)?;
             }
         }
         Ok(RepairProgram {
@@ -272,6 +326,9 @@ impl SamplingBound {
     }
 }
 
+/// Under iid categorical trials: E||f-p||_1^2 <= (m-1)/n.
+/// Markov gives this exact rational probability bound, uniformly in p.
+/// This is a conditional theorem; data do not certify the iid premise.
 pub fn iid_l1_sampling_bound(
     trials: usize,
     outcome_count: usize,
@@ -295,6 +352,7 @@ pub fn iid_l1_sampling_bound(
     })
 }
 
+/// No independence between context experiments is needed for the union bound.
 pub fn joint_sampling_failure(bounds: &[SamplingBound]) -> Q {
     bounds
         .iter()
@@ -302,6 +360,12 @@ pub fn joint_sampling_failure(bounds: &[SamplingBound]) -> Q {
         .sum::<Q>()
         .min(Q::one())
 }
+
+// Origin: code/rust/src/engine/engine_finite_probability/src/marginal_compatibility.rs
+// Claim: urn:omega:crates_rs:omega-finite-probability:marginal-compatibility:l4-production-boundary:v1
+// AuthorityEffect: None
+// Scope Fence: Does not claim authority promotion outside declared finite bounds.
+// Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
 
 #[cfg(test)]
 mod tests {

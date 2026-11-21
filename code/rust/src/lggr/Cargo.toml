@@ -15,6 +15,11 @@ name = "lggr_derive"
 path = "bin/lggr_derive.rs"
 
 [dependencies]
+engine_number_theory = { path = "../number_theory" }
+omega_codex_kernels = { path = "../.." }
+engine_functional = { path = "../functional" }
+linear_algebra = { path = "../linear_algebra" }
+tfqm_local_green_global_red_lggr = { path = "evaluation" }
 num-bigint = "0.4"
 num-rational = "0.4"
 num-traits = "0.2"

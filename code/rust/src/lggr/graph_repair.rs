@@ -150,11 +150,11 @@ pub fn solve(n: usize, edges: &[Edge], pivot_limit: usize) -> Result<Repair, Str
         match dual_or_cut(n, edges, &residual) {
             Ok(z) => {
                 if !edges.is_empty() {
-                    let mut d = vec![vec![q(0); n]; edges.len()];
-                    for (i, e) in edges.iter().enumerate() {
-                        d[i][e.from] -= q(1);
-                        d[i][e.to] += q(1);
-                    }
+                    let endpoints: Vec<_> = edges.iter().map(|edge| (edge.from, edge.to)).collect();
+                    let incidence = linear_algebra::linear_algebra::incidence_matrix::multigraph_incidence_matrix(n, &endpoints)
+                        .map_err(|error| error.to_string())?;
+                    let d = linear_algebra::exact_field::matrix::to_rows(&incidence.map(|value| q(*value)))
+                        .map_err(|error| error.to_string())?;
                     let hv: Vec<_> = edges.iter().map(|e| e.value.clone()).collect();
                     let w: Vec<_> = edges.iter().map(|e| e.weight.clone()).collect();
                     let cert = linear::verify_l1(&d, &hv, &w, &x, &z)?;
