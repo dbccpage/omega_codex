@@ -1,17 +1,17 @@
 # Tri-Partite Correspondence Audit (`dag/tripartite_correspondence_audit.md`)
 
-This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 4395 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
+This audit provides an exhaustive, machine-checked tri-partite correspondence evaluation for all 4413 nodes in the Omega Codex derivation graph ([`derivation_dag.json`](derivation_dag.json)), assessing:
 
-1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (852 modules, 21292 theorems).
+1. **Facet 1: Lean 4 Formalization** — Constructive Lean 4.33.0 core proofs (`lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, `lean4/OmegaCodex/*.lean`), checked under `propext` and `Quot.sound` with zero `sorry` and zero `Classical.choice`, verified via SHA-256 receipts under `dag/derivations/` (870 modules, 21462 theorems).
 2. **Facet 2: Code Mechanization** — Rust check programs and test targets (`code/rust/src/checks/<crate>/src/bin/*.rs`, `code/rust/src/checks/<crate>/tests/*.rs`, `code/rust/tests/port/*.rs`; 1073 nodes) plus source-bound Rust kernels and 4-tier Cargo test suites (`code/rust/src/lib.rs`, `code/rust/tests/{unit,integration,e2e,mutation}/*.rs`; 4377 Rust source files covering 461 nodes), present on disk. The audit does not execute the checks; environment-gated checks (real-Lean mutation suites, 331 nodes) are read from execution receipts in `dag/derivations/integration/verification/evidence/gated_execution_receipts/` bound to the current bytes (192 nodes with every gated check verified by a receipt of its own run; 98 nodes whose gated checks have valid receipts recorded under Python, not yet re-recorded in Rust).
 3. **Facet 3: Mathematical Prose** — 4-section (`§1`–`§4`) derivation manuscripts in `dag/derivations/{01_pregenesis,03_finite_obstruction,06_wdp}/*.md` and research map bindings in `dag/derivations/`, `research/*.md`, and `dag/README.md` referencing research map tokens (`N00`–`N33`, `OQ-01`–`OQ-08`, `RT-01`–`RT-12`).
 
 ## Claim Hygiene Statement
 
-- **Supports**: A strict, deterministic audit of all 4395 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 821 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3555 nodes as non-perfected.
+- **Supports**: A strict, deterministic audit of all 4413 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 821 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3573 nodes as non-perfected.
 - **Does not support**: Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.
 - **Narrowest defensible claim**: All 821 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.
-- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1787 remaining open bridge obligations.
+- **Next test needed**: Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1702 remaining open bridge obligations.
 
 ---
 
@@ -19,24 +19,24 @@ This audit provides an exhaustive, machine-checked tri-partite correspondence ev
 
 | Metric | Count | Percentage | Description |
 |---|---:|---:|---|
-| **Total DAG Nodes** | **4395** | 100.0% | Complete node population in `derivation_dag.json` |
-| **Perfected Nodes** | **821** | 18.7% | All three facets verified, unconditionally derived, zero open bridge dependencies |
+| **Total DAG Nodes** | **4413** | 100.0% | Complete node population in `derivation_dag.json` |
+| **Perfected Nodes** | **821** | 18.6% | All three facets verified, unconditionally derived, zero open bridge dependencies |
 | **Conditionally Perfected** | **19** | 0.4% | All three facets verified for stepped models; conditional on open bridge obligations |
-| **Non-Perfected Nodes** | **3555** | 80.9% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
-| — *DERIVED (Non-Perfected)* | 854 | 19.4% | Derived nodes with an incomplete facet |
+| **Non-Perfected Nodes** | **3573** | 81.0% | Missing one or more facets, or records an admission, an obligation, or a prospective target |
+| — *DERIVED (Non-Perfected)* | 872 | 19.8% | Derived nodes with an incomplete facet |
 | — *OWED (Supplied Premises and Choices)* | 43 | 1.0% | Priced host substrate, supplied modelling premises, and unfreezing choices |
-| — *OWED (Open Bridge Obligations)* | 1787 | 40.7% | Questions awaiting a checked result |
+| — *OWED (Open Bridge Obligations)* | 1702 | 38.6% | Questions awaiting a checked result |
 | — *OWED (Checked Prices)* | 9 | 0.2% | Terms identified by receipt-backed derivations |
-| — *OWED (Discharged Historical Obligations)* | 852 | 19.4% | Historical records linked to checked results |
+| — *OWED (Discharged Historical Obligations)* | 937 | 21.2% | Historical records linked to checked results |
 | — *IMAGINED (Planned Stages)* | 10 | 0.2% | `IMG-01` through `IMG-10` (downstream Cosmos extensions) |
 
 ### Facet Verification Breakdown
 
 | Facet | Verified / Documented | Missing / Open | Total Theorems / Scripts |
 |---|---:|---:|---|
-| **Facet 1: Lean 4 Formalization** | 1590 derived + 5 partial | 2800 missing | 21292 theorems across 852 modules |
-| **Facet 2: Rust Mechanization** | 1694 derived + 82 owed (461 Rust-mechanized) | 3322 missing | 664 Rust checks + 4377 Rust kernel files (presence; 192/331 gated nodes with verified Rust execution receipts, 98 recorded under Python) |
-| **Facet 3: Mathematical Prose** | 4395 nodes (100%) | 0 missing | Pinned doc references across all nodes |
+| **Facet 1: Lean 4 Formalization** | 1608 derived + 5 partial | 2800 missing | 21462 theorems across 870 modules |
+| **Facet 2: Rust Mechanization** | 1712 derived + 82 owed (461 Rust-mechanized) | 3340 missing | 664 Rust checks + 4377 Rust kernel files (presence; 192/331 gated nodes with verified Rust execution receipts, 98 recorded under Python) |
+| **Facet 3: Mathematical Prose** | 4413 nodes (100%) | 0 missing | Pinned doc references across all nodes |
 
 ---
 
@@ -50,7 +50,7 @@ Each node in the derivation DAG is evaluated under three criteria:
 
 - **`PERFECTED` (821 nodes)**: Satisfies all three facets unconditionally. All Lean theorems are verified, Rust checks are present and every gated check has a verified execution receipt, prose is complete, and zero open bridge obligations are required.
 - **`CONDITIONALLY_PERFECTED` (19 nodes: `DER-12`, `DER-22`, `DER-23`, `DER-82`)**: All three facets are implemented and verified for simplified, stepped, or single-view models, but the node carries an explicit `supplies_terms` edge from an open bridge obligation (`OWE-07`, `OWE-08`, `OWE-12`, `OWE-13`, `OWE-14`, `OWE-15`, `OWE-16`).
-- **`NON_PERFECTED` (3555 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
+- **`NON_PERFECTED` (3573 nodes)**: Fails tri-partite correspondence due to missing formalization (`DER-20`), being an admitted substrate foundation (`OWE-01` through `OWE-04`), being an open bridge obligation (`OWE-05` through `OWE-10`, `OWE-12` through `OWE-17`), or being a prospective downstream stage (`IMG-01` through `IMG-10`).
 
 A classification records that each facet passes, not that the facets correspond to one another. Nodes may declare an `evidence_class`: `FORMALLY_CORRESPONDENT` (the node's claim is the Lean statement itself) or `LEAN_ANCHORED_COMPUTATIONAL_CHECK` (the Lean anchor holds the exact algebra a Rust check relies on; the Rust implementation is not shown correct in Lean, and its checks cover the sampled cases stated in the node). `LEAN_ANCHORED_COMPUTATIONAL_CHECK` nodes: `DER-179`, `DER-180`, `DER-181`.
 
@@ -955,11 +955,11 @@ These 19 nodes have complete Lean 4 formalizations, executable Rust checks, and 
 
 ---
 
-## Section 3: Non-Perfected Nodes (3555 Nodes)
+## Section 3: Non-Perfected Nodes (3573 Nodes)
 
-The 3555 non-perfected nodes include the following records.
+The 3573 non-perfected nodes include the following records.
 
-### Group 3.1: DERIVED Nodes with an Incomplete Facet (854 Nodes)
+### Group 3.1: DERIVED Nodes with an Incomplete Facet (872 Nodes)
 
 | Node ID | Code | Mechanization | Prose Ref | Non-Perfection Rationale |
 |---|---|---|---|---|
@@ -1817,6 +1817,24 @@ The 3555 non-perfected nodes include the following records.
 | `DER-24571` | `INTAKE-RESULT-4571` |  | `dag/derivations/integration/agent3_grade_one_completion/RESULTS.md`, `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Kernel.lean` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-24572` | `INTAKE-RESULT-4572` |  | `dag/derivations/integration/agent3_grade_one_completion/RESULTS.md`, `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Kernel.lean` | Lacks Rust mechanization: no Rust check is registered. |
 | `DER-24573` | `INTAKE-RESULT-4573` |  | `dag/derivations/integration/agent3_grade_one_completion/RESULTS.md`, `dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Semantics.lean` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31678` | `GRADE1-AGENT2-3678` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31701` | `GRADE1-AGENT2-3701` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31683` | `GRADE1-AGENT2-3683` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-32046` | `GRADE1-AGENT2-4046` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31730` | `GRADE1-AGENT2-3730` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31959` | `GRADE1-AGENT2-3959` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-32242` | `GRADE1-AGENT2-4242` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31746` | `GRADE1-AGENT2-3746` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-32062` | `GRADE1-AGENT2-4062` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31727` | `GRADE1-AGENT2-3727` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31708` | `GRADE1-AGENT2-3708` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31660` | `GRADE1-AGENT2-3660` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31772` | `GRADE1-AGENT2-3772` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31806` | `GRADE1-AGENT2-3806` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31829` | `GRADE1-AGENT2-3829` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31662` | `GRADE1-AGENT2-3662` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-31760` | `GRADE1-AGENT2-3760` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
+| `DER-32089` | `GRADE1-AGENT2-4089` |  | `dag/derivations/integration/agent2_grade_one_remaining/README.md` | Lacks Rust mechanization: no Rust check is registered. |
 
 ### Group 3.2: OWED Supplied Premises and Choices (43 Nodes)
 
@@ -1840,7 +1858,7 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-8113` | `LGGR-CHOICE-BEARING-LEAN-DECLARATIONS` | `SUPPLIED_HOST_TERMS` | None (0 thms) | None | Supplied host substrate admission (OWE-8113). Functions as an admitted foundation rather than a derived theorem. |
 | `OWE-8040` | `CW-AST06-FIXTURE-TERMS` | `SUPPLIED_HOST_TERMS` | None (0 thms) | None | Supplied host substrate admission (OWE-8040). Functions as an admitted foundation rather than a derived theorem. |
 
-### Group 3.3: OWED Open Bridge Obligations (1787 Nodes)
+### Group 3.3: OWED Open Bridge Obligations (1702 Nodes)
 
 | Node ID | Code | Layer | Lean Status | Rust Checks | Primary Open Bridge Problem |
 |---|---|---|---|---|---|
@@ -2242,9 +2260,7 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3657` | `INTAKE-3657` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3657). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3658` | `INTAKE-3658` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3658). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3659` | `INTAKE-3659` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3659). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3660` | `INTAKE-3660` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3660). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3661` | `INTAKE-3661` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3661). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3662` | `INTAKE-3662` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3662). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3663` | `INTAKE-3663` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3663). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3664` | `INTAKE-3664` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3664). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3665` | `INTAKE-3665` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3665). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2258,12 +2274,7 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3673` | `INTAKE-3673` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3673). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3676` | `INTAKE-3676` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3676). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3677` | `INTAKE-3677` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3677). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3678` | `INTAKE-3678` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3678). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3679` | `INTAKE-3679` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3679). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3680` | `INTAKE-3680` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3680). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3681` | `INTAKE-3681` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3681). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3682` | `INTAKE-3682` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3682). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3683` | `INTAKE-3683` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3683). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3684` | `INTAKE-3684` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3684). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3685` | `INTAKE-3685` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3685). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3695` | `INTAKE-3695` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3695). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2272,35 +2283,25 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3698` | `INTAKE-3698` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3698). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3699` | `INTAKE-3699` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3699). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3700` | `INTAKE-3700` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3700). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3701` | `INTAKE-3701` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3701). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3702` | `INTAKE-3702` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3702). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3703` | `INTAKE-3703` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3703). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3704` | `INTAKE-3704` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3704). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3705` | `INTAKE-3705` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3705). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3706` | `INTAKE-3706` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3706). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3707` | `INTAKE-3707` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3707). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3708` | `INTAKE-3708` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3708). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3709` | `INTAKE-3709` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3709). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3710` | `INTAKE-3710` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3710). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3711` | `INTAKE-3711` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3711). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3712` | `INTAKE-3712` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3712). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3713` | `INTAKE-3713` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3713). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3722` | `INTAKE-3722` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3722). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3723` | `INTAKE-3723` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3723). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3724` | `INTAKE-3724` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3724). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3725` | `INTAKE-3725` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3725). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3726` | `INTAKE-3726` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3726). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3727` | `INTAKE-3727` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3727). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3728` | `INTAKE-3728` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3728). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3729` | `INTAKE-3729` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3729). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3730` | `INTAKE-3730` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3730). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3731` | `INTAKE-3731` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3731). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3732` | `INTAKE-3732` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3732). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3733` | `INTAKE-3733` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3733). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3734` | `INTAKE-3734` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3734). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3735` | `INTAKE-3735` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3735). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3736` | `INTAKE-3736` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3736). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3737` | `INTAKE-3737` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3737). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3739` | `INTAKE-3739` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3739). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3740` | `INTAKE-3740` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3740). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3741` | `INTAKE-3741` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3741). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2308,9 +2309,7 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3743` | `INTAKE-3743` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3743). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3744` | `INTAKE-3744` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3744). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3745` | `INTAKE-3745` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3745). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3746` | `INTAKE-3746` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3746). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3747` | `INTAKE-3747` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3747). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3748` | `INTAKE-3748` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3748). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3749` | `INTAKE-3749` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3749). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3750` | `INTAKE-3750` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3750). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3751` | `INTAKE-3751` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3751). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2322,7 +2321,6 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3757` | `INTAKE-3757` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3757). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3758` | `INTAKE-3758` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3758). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3759` | `INTAKE-3759` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3759). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3760` | `INTAKE-3760` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3760). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3761` | `INTAKE-3761` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3761). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3762` | `INTAKE-3762` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3762). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3763` | `INTAKE-3763` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3763). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2334,7 +2332,6 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3769` | `INTAKE-3769` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3769). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3770` | `INTAKE-3770` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3770). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3771` | `INTAKE-3771` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3771). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3772` | `INTAKE-3772` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3772). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3773` | `INTAKE-3773` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3773). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3774` | `INTAKE-3774` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3774). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3775` | `INTAKE-3775` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3775). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2360,15 +2357,12 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3795` | `INTAKE-3795` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3795). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3796` | `INTAKE-3796` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3796). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3797` | `INTAKE-3797` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3797). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3798` | `INTAKE-3798` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3798). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3799` | `INTAKE-3799` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3799). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3800` | `INTAKE-3800` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3800). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3801` | `INTAKE-3801` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3801). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3802` | `INTAKE-3802` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3802). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3803` | `INTAKE-3803` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3803). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3804` | `INTAKE-3804` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3804). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3805` | `INTAKE-3805` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3805). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3806` | `INTAKE-3806` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3806). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3807` | `INTAKE-3807` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3807). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3808` | `INTAKE-3808` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3808). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3809` | `INTAKE-3809` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3809). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2383,14 +2377,12 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3818` | `INTAKE-3818` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3818). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3819` | `INTAKE-3819` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3819). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3821` | `INTAKE-3821` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3821). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3822` | `INTAKE-3822` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3822). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3823` | `INTAKE-3823` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3823). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3824` | `INTAKE-3824` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3824). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3825` | `INTAKE-3825` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3825). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3826` | `INTAKE-3826` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3826). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3827` | `INTAKE-3827` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3827). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3828` | `INTAKE-3828` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3828). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3829` | `INTAKE-3829` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3829). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3830` | `INTAKE-3830` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3830). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3831` | `INTAKE-3831` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3831). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3832` | `INTAKE-3832` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3832). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2460,15 +2452,12 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3896` | `INTAKE-3896` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3896). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3897` | `INTAKE-3897` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3897). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3898` | `INTAKE-3898` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3898). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3899` | `INTAKE-3899` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3899). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3900` | `INTAKE-3900` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3900). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3901` | `INTAKE-3901` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3901). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3902` | `INTAKE-3902` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3902). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3903` | `INTAKE-3903` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3903). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3904` | `INTAKE-3904` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3904). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3905` | `INTAKE-3905` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3905). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3906` | `INTAKE-3906` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3906). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3907` | `INTAKE-3907` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3907). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3908` | `INTAKE-3908` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3908). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3909` | `INTAKE-3909` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3909). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3910` | `INTAKE-3910` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3910). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2502,13 +2491,10 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3938` | `INTAKE-3938` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3938). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3939` | `INTAKE-3939` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3939). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3940` | `INTAKE-3940` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3940). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3941` | `INTAKE-3941` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3941). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3942` | `INTAKE-3942` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3942). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3943` | `INTAKE-3943` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3943). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3944` | `INTAKE-3944` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3944). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3945` | `INTAKE-3945` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3945). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3946` | `INTAKE-3946` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3946). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3947` | `INTAKE-3947` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3947). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3948` | `INTAKE-3948` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3948). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3951` | `INTAKE-3951` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3951). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3952` | `INTAKE-3952` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3952). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2517,19 +2503,10 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3955` | `INTAKE-3955` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3955). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3956` | `INTAKE-3956` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3956). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3957` | `INTAKE-3957` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3957). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3959` | `INTAKE-3959` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3959). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3960` | `INTAKE-3960` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3960). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3961` | `INTAKE-3961` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3961). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3966` | `INTAKE-3966` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3966). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3967` | `INTAKE-3967` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3967). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3968` | `INTAKE-3968` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3968). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3969` | `INTAKE-3969` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3969). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3970` | `INTAKE-3970` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3970). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3971` | `INTAKE-3971` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3971). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3972` | `INTAKE-3972` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3972). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3973` | `INTAKE-3973` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3973). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3974` | `INTAKE-3974` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3974). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-3975` | `INTAKE-3975` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3975). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3984` | `INTAKE-3984` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3984). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3985` | `INTAKE-3985` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3985). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-3987` | `INTAKE-3987` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3987). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2545,15 +2522,12 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3999` | `INTAKE-3999` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-3999). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4000` | `INTAKE-4000` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4000). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4002` | `INTAKE-4002` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4002). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4003` | `INTAKE-4003` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4003). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4005` | `INTAKE-4005` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4005). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4006` | `INTAKE-4006` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4006). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4008` | `INTAKE-4008` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4008). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4010` | `INTAKE-4010` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4010). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4012` | `INTAKE-4012` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4012). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4013` | `INTAKE-4013` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4013). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4014` | `INTAKE-4014` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4014). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4015` | `INTAKE-4015` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4015). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4016` | `INTAKE-4016` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4016). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4017` | `INTAKE-4017` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4017). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4018` | `INTAKE-4018` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4018). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2579,33 +2553,18 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4039` | `INTAKE-4039` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4039). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4040` | `INTAKE-4040` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4040). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4041` | `INTAKE-4041` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4041). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4042` | `INTAKE-4042` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4042). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4043` | `INTAKE-4043` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4043). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4044` | `INTAKE-4044` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4044). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4045` | `INTAKE-4045` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4045). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4046` | `INTAKE-4046` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4046). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4047` | `INTAKE-4047` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4047). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4048` | `INTAKE-4048` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4048). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4049` | `INTAKE-4049` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4049). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4050` | `INTAKE-4050` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4050). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4051` | `INTAKE-4051` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4051). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4053` | `INTAKE-4053` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4053). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4054` | `INTAKE-4054` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4054). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4056` | `INTAKE-4056` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4056). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4057` | `INTAKE-4057` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4057). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4058` | `INTAKE-4058` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4058). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4059` | `INTAKE-4059` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4059). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4060` | `INTAKE-4060` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4060). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4061` | `INTAKE-4061` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4061). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4062` | `INTAKE-4062` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4062). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4063` | `INTAKE-4063` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4063). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4064` | `INTAKE-4064` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4064). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4065` | `INTAKE-4065` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4065). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4066` | `INTAKE-4066` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4066). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4067` | `INTAKE-4067` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4067). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4068` | `INTAKE-4068` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4068). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4069` | `INTAKE-4069` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4069). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4070` | `INTAKE-4070` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4070). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4071` | `INTAKE-4071` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4071). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4072` | `INTAKE-4072` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4072). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4073` | `INTAKE-4073` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4073). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2614,31 +2573,19 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4076` | `INTAKE-4076` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4076). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4077` | `INTAKE-4077` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4077). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4078` | `INTAKE-4078` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4078). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4079` | `INTAKE-4079` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4079). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4080` | `INTAKE-4080` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4080). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4081` | `INTAKE-4081` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4081). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4083` | `INTAKE-4083` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4083). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4085` | `INTAKE-4085` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4085). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4086` | `INTAKE-4086` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4086). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4087` | `INTAKE-4087` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4087). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4088` | `INTAKE-4088` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4088). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4089` | `INTAKE-4089` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4089). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4090` | `INTAKE-4090` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4090). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4091` | `INTAKE-4091` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4091). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4092` | `INTAKE-4092` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4092). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4093` | `INTAKE-4093` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4093). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4094` | `INTAKE-4094` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4094). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4095` | `INTAKE-4095` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4095). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4096` | `INTAKE-4096` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4096). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4097` | `INTAKE-4097` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4097). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4183` | `INTAKE-4183` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4183). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4184` | `INTAKE-4184` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4184). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4185` | `INTAKE-4185` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4185). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4186` | `INTAKE-4186` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4186). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4187` | `INTAKE-4187` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4187). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4188` | `INTAKE-4188` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4188). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4189` | `INTAKE-4189` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4189). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4190` | `INTAKE-4190` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4190). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4191` | `INTAKE-4191` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4191). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4192` | `INTAKE-4192` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4192). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4193` | `INTAKE-4193` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4193). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2652,31 +2599,22 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4201` | `INTAKE-4201` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4201). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4202` | `INTAKE-4202` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4202). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4203` | `INTAKE-4203` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4203). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4205` | `INTAKE-4205` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4205). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4206` | `INTAKE-4206` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4206). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4207` | `INTAKE-4207` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4207). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4208` | `INTAKE-4208` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4208). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4209` | `INTAKE-4209` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4209). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4210` | `INTAKE-4210` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4210). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4211` | `INTAKE-4211` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4211). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4212` | `INTAKE-4212` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4212). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4213` | `INTAKE-4213` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4213). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4214` | `INTAKE-4214` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4214). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4215` | `INTAKE-4215` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4215). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4216` | `INTAKE-4216` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4216). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4217` | `INTAKE-4217` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4217). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4218` | `INTAKE-4218` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4218). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4219` | `INTAKE-4219` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4219). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4220` | `INTAKE-4220` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4220). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4221` | `INTAKE-4221` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4221). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4222` | `INTAKE-4222` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4222). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4223` | `INTAKE-4223` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4223). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4224` | `INTAKE-4224` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4224). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4225` | `INTAKE-4225` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4225). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4226` | `INTAKE-4226` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4226). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4227` | `INTAKE-4227` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4227). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4228` | `INTAKE-4228` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4228). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4229` | `INTAKE-4229` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4229). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4230` | `INTAKE-4230` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4230). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4231` | `INTAKE-4231` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4231). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4232` | `INTAKE-4232` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4232). Awaiting constructive discharge or minimal-premise reduction. |
@@ -2685,14 +2623,9 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4235` | `INTAKE-4235` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4235). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4236` | `INTAKE-4236` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4236). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4237` | `INTAKE-4237` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4237). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4238` | `INTAKE-4238` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4238). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4239` | `INTAKE-4239` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4239). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4240` | `INTAKE-4240` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4240). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4241` | `INTAKE-4241` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4241). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4242` | `INTAKE-4242` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4242). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4243` | `INTAKE-4243` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4243). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4244` | `INTAKE-4244` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4244). Awaiting constructive discharge or minimal-premise reduction. |
-| `OWE-4245` | `INTAKE-4245` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4245). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4246` | `INTAKE-4246` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4246). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4247` | `INTAKE-4247` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4247). Awaiting constructive discharge or minimal-premise reduction. |
 | `OWE-4251` | `INTAKE-4251` | `6_OWED_BRIDGES` | None | None | Open bridge proof obligation (OWE-4251). Awaiting constructive discharge or minimal-premise reduction. |
@@ -3646,7 +3579,7 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-47` | `DER-14703` | `not_isIntegerThread_thirdThread`, `thirdThread_prefix_indistinguishable`, `not_twoAdicContinuous_mod3Generator`, `discreteContinuous_all` |
 | `OWE-116` | `DER-16113` | `column_permutation`, `outside_horizon_correction`, `annulus_restriction_exact_iff`, `one_visible_one_outside` |
 
-### Group 3.4: OWED Discharged Historical Obligations (852 Nodes)
+### Group 3.4: OWED Discharged Historical Obligations (937 Nodes)
 
 | Node ID | Checked Discharge | Prose References |
 |---|---|---|
@@ -3980,8 +3913,15 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3641` | Historical proof obligation. Checked discharge: DER-16498. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/grade_one_agent_1/README.md` |
 | `OWE-3644` | Historical proof obligation. Checked discharge: DER-16836. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/grade_one_agent_1/paired/README.md` |
 | `OWE-3648` | Historical proof obligation. Checked discharge: DER-16831. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/grade_one_agent_1/paired/README.md` |
+| `OWE-3660` | Historical proof obligation. Checked discharge: DER-31660. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3662` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-3674` | Historical proof obligation. Checked discharge: DER-16612. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3675` | Historical proof obligation. Checked discharge: DER-16612. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-3678` | Historical proof obligation. Checked discharge: DER-31678. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3679` | Historical proof obligation. Checked discharge: DER-31678. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3680` | Historical proof obligation. Checked discharge: DER-31678. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3681` | Historical proof obligation. Checked discharge: DER-31678. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3683` | Historical proof obligation. Checked discharge: DER-31683. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-3686` | Historical proof obligation. Checked discharge: DER-16613. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3687` | Historical proof obligation. Checked discharge: DER-16613. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3688` | Historical proof obligation. Checked discharge: DER-16614. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
@@ -3991,6 +3931,11 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3692` | Historical proof obligation. Checked discharge: DER-16614. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3693` | Historical proof obligation. Checked discharge: DER-16614. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3694` | Historical proof obligation. Checked discharge: DER-16614. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-3701` | Historical proof obligation. Checked discharge: DER-31701. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3702` | Historical proof obligation. Checked discharge: DER-31701. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3708` | Historical proof obligation. Checked discharge: DER-31708. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3711` | Historical proof obligation. Checked discharge: DER-31708. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3712` | Historical proof obligation. Checked discharge: DER-31708. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-3714` | Historical proof obligation. Checked discharge: DER-16615. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3715` | Historical proof obligation. Checked discharge: DER-16615. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3716` | Historical proof obligation. Checked discharge: DER-16615. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
@@ -3999,15 +3944,44 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3719` | Historical proof obligation. Checked discharge: DER-16616. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3720` | Historical proof obligation. Checked discharge: DER-16616. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3721` | Historical proof obligation. Checked discharge: DER-16616. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-3727` | Historical proof obligation. Checked discharge: DER-31727. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3730` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3731` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3736` | Historical proof obligation. Checked discharge: DER-31701. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3737` | Historical proof obligation. Checked discharge: DER-31701. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-3738` | Historical proof obligation. Checked discharge: DER-16408. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-3746` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3748` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3760` | Historical proof obligation. Checked discharge: DER-31760. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3772` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3798` | Historical proof obligation. Checked discharge: DER-31760. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3800` | Historical proof obligation. Checked discharge: DER-31760. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3806` | Historical proof obligation. Checked discharge: DER-31806. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-3820` | Historical proof obligation. Checked discharge: DER-16784. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/grade_one_receipts/README.md` |
+| `OWE-3822` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3829` | Historical proof obligation. Checked discharge: DER-31829. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3899` | Historical proof obligation. Checked discharge: DER-31806. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3900` | Historical proof obligation. Checked discharge: DER-31806. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3907` | Historical proof obligation. Checked discharge: DER-31806. | `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3941` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3943` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3947` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-3949` | Historical proof obligation. Checked discharge: DER-16602. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3950` | Historical proof obligation. Checked discharge: DER-16602. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3958` | Historical proof obligation. Checked discharge: DER-16605. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04.lean`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-3959` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04.lean`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3960` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04.lean`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3961` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04.lean`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-3962` | Historical proof obligation. Checked discharge: DER-16606. | `dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-3963` | Historical proof obligation. Checked discharge: DER-16788. | `dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md`, `dag/derivations/integration/grade_one_receipts/README.md` |
 | `OWE-3964` | Historical proof obligation. Checked discharge: DER-16789. | `dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py`, `dag/derivations/integration/grade_one_receipts/README.md` |
 | `OWE-3965` | Historical proof obligation. Checked discharge: DER-16788. | `dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py`, `dag/derivations/integration/grade_one_receipts/README.md` |
+| `OWE-3966` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3967` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3968` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3970` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3972` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/01_pregenesis/foundation_notes/genesis_discussion.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-3975` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/01_pregenesis/foundation_notes/research_map.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-3976` | Historical proof obligation. Checked discharge: DER-706. | `dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` |
 | `OWE-3977` | Historical proof obligation. Checked discharge: DER-705, DER-704. | `dag/derivations/01_pregenesis/involution_primitive/evidence/WirPrimitiveChecks.axioms.txt`, `dag/derivations/01_pregenesis/der_704_unordered_pointing.md`, `dag/derivations/01_pregenesis/der_705_one_way_reading.md` |
 | `OWE-3978` | Historical proof obligation. Checked discharge: DER-707. | `dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md` |
@@ -4020,15 +3994,43 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3988` | Historical proof obligation. Checked discharge: DER-16787. | `dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md`, `dag/derivations/integration/grade_one_receipts/README.md` |
 | `OWE-3998` | Historical proof obligation. Checked discharge: DER-16601. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-4001` | Historical proof obligation. Checked discharge: DER-16601. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-4003` | Historical proof obligation. Checked discharge: DER-31806. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4004` | Historical proof obligation. Checked discharge: DER-16607. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-4007` | Historical proof obligation. Checked discharge: DER-16608. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-b.answer.md`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-4009` | Historical proof obligation. Checked discharge: DER-16601. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-a.answer.md`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-4010` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-a.answer.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4011` | Historical proof obligation. Checked discharge: DER-16601. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-4015` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r3-b.answer.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4023` | Historical proof obligation. Checked discharge: DER-16609. | `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-4042` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/06_wdp/four_return_repair/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4044` | Historical proof obligation. Checked discharge: DER-31829. | `dag/derivations/06_wdp/lggr_forest_handoff/forest_draft/draft_4.txt`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4046` | Historical proof obligation. Checked discharge: DER-32046. | `dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4052` | Historical proof obligation. Checked discharge: DER-16610. | `dag/derivations/06_wdp/notes/wdp_relabel_noether.md`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-4054` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/06_wdp/observer_readout/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4055` | Historical proof obligation. Checked discharge: DER-16790. | `dag/derivations/06_wdp/observer_readout/README.md`, `dag/derivations/integration/grade_one_receipts/README.md` |
+| `OWE-4057` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/06_wdp/resolved_repair_capacity/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4058` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/06_wdp/return_orbit/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4060` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4061` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4062` | Historical proof obligation. Checked discharge: DER-32062. | `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4063` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4064` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4065` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4068` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4069` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4070` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4079` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4081` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/08_succession/owe_36_leftover_classification_totality.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4082` | Historical proof obligation. Checked discharge: DER-16611. | `dag/derivations/09_information/der_502_integer_source_coding_bound.md`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-4083` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4084` | Historical proof obligation. Checked discharge: DER-16791. | `dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean`, `dag/derivations/integration/grade_one_receipts/README.md` |
+| `OWE-4085` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4087` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4088` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4089` | Historical proof obligation. Checked discharge: DER-32089. | `dag/derivations/09_information/der_9123_constructive_ordered_field.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4094` | Historical proof obligation. Checked discharge: DER-31746. | `dag/derivations/09_information/incidence_identity.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4096` | Historical proof obligation. Checked discharge: DER-32089. | `dag/derivations/09_information/lggr_carrier_recovery/execution/pinned-proof.txt`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4097` | Historical proof obligation. Checked discharge: DER-32062. | `dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4098` | Historical proof obligation. Checked discharge: DER-9714. | `dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-4099` | Historical proof obligation. Checked discharge: DER-16700. | `dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-4100` | Historical proof obligation. Checked discharge: DER-16701. | `dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean`, `dag/derivations/integration/next_thousand/results.tsv` |
@@ -4114,7 +4116,23 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4180` | Historical proof obligation. Checked discharge: DER-16781. | `dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-4181` | Historical proof obligation. Checked discharge: DER-16782. | `dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean`, `dag/derivations/integration/next_thousand/results.tsv` |
 | `OWE-4182` | Historical proof obligation. Checked discharge: DER-16783. | `dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-4184` | Historical proof obligation. Checked discharge: DER-31829. | `dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4190` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/architecture_review/2026-11-13/report/architecture_foundations_review_2026-11-13.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4204` | Historical proof obligation. Checked discharge: DER-16417. | `dag/derivations/integration/legacy_2026-11-09/PLAN.md`, `dag/derivations/integration/next_thousand/results.tsv` |
+| `OWE-4205` | Historical proof obligation. Checked discharge: DER-31959. | `dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4209` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4216` | Historical proof obligation. Checked discharge: DER-31660. | `dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4217` | Historical proof obligation. Checked discharge: DER-16501. | `dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4219` | Historical proof obligation. Checked discharge: DER-31662. | `dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4220` | Historical proof obligation. Checked discharge: DER-31772. | `dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4224` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4225` | Historical proof obligation. Checked discharge: DER-31760. | `dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4229` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4238` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4239` | Historical proof obligation. Checked discharge: DER-16429. | `dag/derivations/integration/legacy_2026-11-10/reporting_rules.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4240` | Historical proof obligation. Checked discharge: DER-31730. | `dag/derivations/integration/omega_products_2026-11-13/HARDWARE.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4242` | Historical proof obligation. Checked discharge: DER-32242. | `dag/derivations/integration/omega_products_2026-11-13/S4_PROPOSAL.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
+| `OWE-4245` | Historical proof obligation. Checked discharge: DER-32242. | `dag/derivations/integration/omega_products_2026-11-13/s1/review/REPORT.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md` |
 | `OWE-4248` | Historical proof obligation. Checked discharge: DER-24248. | `dag/derivations/integration/omega_products_2026-11-13/s2/review/REPORT.md`, `dag/derivations/integration/agent3_grade_one/RESULTS.md` |
 | `OWE-4249` | Historical proof obligation. Checked discharge: DER-24249. | `dag/derivations/integration/omega_products_2026-11-13/s3/README.md`, `dag/derivations/integration/agent3_grade_one/RESULTS.md` |
 | `OWE-4250` | Historical proof obligation. Checked discharge: DER-24250. | `dag/derivations/integration/omega_products_2026-11-13/s3/README.md`, `dag/derivations/integration/agent3_grade_one/RESULTS.md` |
@@ -4520,7 +4538,7 @@ The 3555 non-perfected nodes include the following records.
 
 ---
 
-## Section 4: Comprehensive Master Table of All 4395 DAG Nodes
+## Section 4: Comprehensive Master Table of All 4413 DAG Nodes
 
 | ID | Code | Bucket | Status Detail | Lean Module | Thms | Rust Checks | Classification |
 |---|---|---|---|---|---:|---|---|
@@ -5865,9 +5883,9 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3657` | `INTAKE-3657` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3658` | `INTAKE-3658` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3659` | `INTAKE-3659` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3660` | `INTAKE-3660` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3660` | `INTAKE-3660` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3661` | `INTAKE-3661` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3662` | `INTAKE-3662` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3662` | `INTAKE-3662` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3663` | `INTAKE-3663` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3664` | `INTAKE-3664` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3665` | `INTAKE-3665` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -5883,12 +5901,12 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3675` | `INTAKE-3675` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3676` | `INTAKE-3676` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3677` | `INTAKE-3677` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3678` | `INTAKE-3678` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3679` | `INTAKE-3679` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3680` | `INTAKE-3680` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3681` | `INTAKE-3681` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3678` | `INTAKE-3678` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3679` | `INTAKE-3679` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3680` | `INTAKE-3680` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3681` | `INTAKE-3681` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3682` | `INTAKE-3682` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3683` | `INTAKE-3683` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3683` | `INTAKE-3683` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3684` | `INTAKE-3684` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3685` | `INTAKE-3685` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3686` | `INTAKE-3686` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -5906,18 +5924,18 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3698` | `INTAKE-3698` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3699` | `INTAKE-3699` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3700` | `INTAKE-3700` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3701` | `INTAKE-3701` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3702` | `INTAKE-3702` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3701` | `INTAKE-3701` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3702` | `INTAKE-3702` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3703` | `INTAKE-3703` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3704` | `INTAKE-3704` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3705` | `INTAKE-3705` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3706` | `INTAKE-3706` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3707` | `INTAKE-3707` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3708` | `INTAKE-3708` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3708` | `INTAKE-3708` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3709` | `INTAKE-3709` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3710` | `INTAKE-3710` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3711` | `INTAKE-3711` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3712` | `INTAKE-3712` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3711` | `INTAKE-3711` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3712` | `INTAKE-3712` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3713` | `INTAKE-3713` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3714` | `INTAKE-3714` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3715` | `INTAKE-3715` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -5932,17 +5950,17 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3724` | `INTAKE-3724` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3725` | `INTAKE-3725` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3726` | `INTAKE-3726` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3727` | `INTAKE-3727` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3727` | `INTAKE-3727` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3728` | `INTAKE-3728` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3729` | `INTAKE-3729` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3730` | `INTAKE-3730` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3731` | `INTAKE-3731` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3730` | `INTAKE-3730` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3731` | `INTAKE-3731` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3732` | `INTAKE-3732` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3733` | `INTAKE-3733` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3734` | `INTAKE-3734` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3735` | `INTAKE-3735` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3736` | `INTAKE-3736` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3737` | `INTAKE-3737` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3736` | `INTAKE-3736` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3737` | `INTAKE-3737` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3738` | `INTAKE-3738` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3739` | `INTAKE-3739` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3740` | `INTAKE-3740` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -5951,9 +5969,9 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3743` | `INTAKE-3743` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3744` | `INTAKE-3744` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3745` | `INTAKE-3745` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3746` | `INTAKE-3746` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3746` | `INTAKE-3746` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3747` | `INTAKE-3747` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3748` | `INTAKE-3748` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3748` | `INTAKE-3748` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3749` | `INTAKE-3749` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3750` | `INTAKE-3750` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3751` | `INTAKE-3751` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -5965,7 +5983,7 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3757` | `INTAKE-3757` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3758` | `INTAKE-3758` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3759` | `INTAKE-3759` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3760` | `INTAKE-3760` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3760` | `INTAKE-3760` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3761` | `INTAKE-3761` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3762` | `INTAKE-3762` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3763` | `INTAKE-3763` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -5977,7 +5995,7 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3769` | `INTAKE-3769` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3770` | `INTAKE-3770` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3771` | `INTAKE-3771` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3772` | `INTAKE-3772` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3772` | `INTAKE-3772` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3773` | `INTAKE-3773` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3774` | `INTAKE-3774` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3775` | `INTAKE-3775` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6003,15 +6021,15 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3795` | `INTAKE-3795` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3796` | `INTAKE-3796` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3797` | `INTAKE-3797` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3798` | `INTAKE-3798` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3798` | `INTAKE-3798` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3799` | `INTAKE-3799` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3800` | `INTAKE-3800` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3800` | `INTAKE-3800` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3801` | `INTAKE-3801` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3802` | `INTAKE-3802` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3803` | `INTAKE-3803` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3804` | `INTAKE-3804` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3805` | `INTAKE-3805` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3806` | `INTAKE-3806` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3806` | `INTAKE-3806` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3807` | `INTAKE-3807` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3808` | `INTAKE-3808` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3809` | `INTAKE-3809` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6027,14 +6045,14 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3819` | `INTAKE-3819` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3820` | `INTAKE-3820` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3821` | `INTAKE-3821` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3822` | `INTAKE-3822` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3822` | `INTAKE-3822` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3823` | `INTAKE-3823` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3824` | `INTAKE-3824` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3825` | `INTAKE-3825` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3826` | `INTAKE-3826` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3827` | `INTAKE-3827` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3828` | `INTAKE-3828` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3829` | `INTAKE-3829` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3829` | `INTAKE-3829` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3830` | `INTAKE-3830` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3831` | `INTAKE-3831` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3832` | `INTAKE-3832` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6104,15 +6122,15 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3896` | `INTAKE-3896` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3897` | `INTAKE-3897` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3898` | `INTAKE-3898` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3899` | `INTAKE-3899` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3900` | `INTAKE-3900` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3899` | `INTAKE-3899` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3900` | `INTAKE-3900` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3901` | `INTAKE-3901` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3902` | `INTAKE-3902` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3903` | `INTAKE-3903` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3904` | `INTAKE-3904` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3905` | `INTAKE-3905` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3906` | `INTAKE-3906` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3907` | `INTAKE-3907` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3907` | `INTAKE-3907` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3908` | `INTAKE-3908` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3909` | `INTAKE-3909` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3910` | `INTAKE-3910` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6146,13 +6164,13 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3938` | `INTAKE-3938` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3939` | `INTAKE-3939` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3940` | `INTAKE-3940` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3941` | `INTAKE-3941` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3941` | `INTAKE-3941` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3942` | `INTAKE-3942` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3943` | `INTAKE-3943` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3943` | `INTAKE-3943` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3944` | `INTAKE-3944` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3945` | `INTAKE-3945` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3946` | `INTAKE-3946` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3947` | `INTAKE-3947` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3947` | `INTAKE-3947` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3948` | `INTAKE-3948` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3949` | `INTAKE-3949` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3950` | `INTAKE-3950` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6164,23 +6182,23 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-3956` | `INTAKE-3956` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3957` | `INTAKE-3957` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3958` | `INTAKE-3958` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3959` | `INTAKE-3959` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3960` | `INTAKE-3960` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3961` | `INTAKE-3961` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3959` | `INTAKE-3959` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3960` | `INTAKE-3960` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3961` | `INTAKE-3961` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3962` | `INTAKE-3962` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3963` | `INTAKE-3963` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3964` | `INTAKE-3964` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3965` | `INTAKE-3965` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3966` | `INTAKE-3966` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3967` | `INTAKE-3967` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3968` | `INTAKE-3968` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3966` | `INTAKE-3966` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3967` | `INTAKE-3967` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3968` | `INTAKE-3968` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3969` | `INTAKE-3969` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3970` | `INTAKE-3970` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3970` | `INTAKE-3970` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3971` | `INTAKE-3971` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3972` | `INTAKE-3972` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3972` | `INTAKE-3972` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3973` | `INTAKE-3973` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3974` | `INTAKE-3974` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-3975` | `INTAKE-3975` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-3975` | `INTAKE-3975` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3976` | `INTAKE-3976` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3977` | `INTAKE-3977` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-3978` | `INTAKE-3978` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6208,19 +6226,19 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4000` | `INTAKE-4000` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4001` | `INTAKE-4001` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4002` | `INTAKE-4002` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4003` | `INTAKE-4003` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4003` | `INTAKE-4003` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4004` | `INTAKE-4004` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4005` | `INTAKE-4005` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4006` | `INTAKE-4006` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4007` | `INTAKE-4007` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4008` | `INTAKE-4008` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4009` | `INTAKE-4009` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4010` | `INTAKE-4010` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4010` | `INTAKE-4010` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4011` | `INTAKE-4011` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4012` | `INTAKE-4012` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4013` | `INTAKE-4013` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4014` | `INTAKE-4014` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4015` | `INTAKE-4015` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4015` | `INTAKE-4015` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4016` | `INTAKE-4016` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4017` | `INTAKE-4017` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4018` | `INTAKE-4018` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6247,11 +6265,11 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4039` | `INTAKE-4039` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4040` | `INTAKE-4040` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4041` | `INTAKE-4041` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4042` | `INTAKE-4042` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4042` | `INTAKE-4042` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4043` | `INTAKE-4043` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4044` | `INTAKE-4044` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4044` | `INTAKE-4044` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4045` | `INTAKE-4045` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4046` | `INTAKE-4046` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4046` | `INTAKE-4046` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4047` | `INTAKE-4047` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4048` | `INTAKE-4048` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4049` | `INTAKE-4049` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6259,23 +6277,23 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4051` | `INTAKE-4051` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4052` | `INTAKE-4052` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4053` | `INTAKE-4053` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4054` | `INTAKE-4054` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4054` | `INTAKE-4054` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4055` | `INTAKE-4055` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4056` | `INTAKE-4056` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4057` | `INTAKE-4057` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4058` | `INTAKE-4058` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4057` | `INTAKE-4057` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4058` | `INTAKE-4058` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4059` | `INTAKE-4059` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4060` | `INTAKE-4060` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4061` | `INTAKE-4061` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4062` | `INTAKE-4062` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4063` | `INTAKE-4063` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4064` | `INTAKE-4064` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4065` | `INTAKE-4065` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4060` | `INTAKE-4060` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4061` | `INTAKE-4061` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4062` | `INTAKE-4062` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4063` | `INTAKE-4063` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4064` | `INTAKE-4064` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4065` | `INTAKE-4065` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4066` | `INTAKE-4066` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4067` | `INTAKE-4067` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4068` | `INTAKE-4068` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4069` | `INTAKE-4069` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4070` | `INTAKE-4070` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4068` | `INTAKE-4068` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4069` | `INTAKE-4069` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4070` | `INTAKE-4070` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4071` | `INTAKE-4071` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4072` | `INTAKE-4072` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4073` | `INTAKE-4073` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6284,25 +6302,25 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4076` | `INTAKE-4076` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4077` | `INTAKE-4077` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4078` | `INTAKE-4078` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4079` | `INTAKE-4079` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4079` | `INTAKE-4079` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4080` | `INTAKE-4080` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4081` | `INTAKE-4081` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4081` | `INTAKE-4081` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4082` | `INTAKE-4082` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4083` | `INTAKE-4083` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4083` | `INTAKE-4083` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4084` | `INTAKE-4084` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4085` | `INTAKE-4085` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4085` | `INTAKE-4085` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4086` | `INTAKE-4086` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4087` | `INTAKE-4087` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4088` | `INTAKE-4088` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4089` | `INTAKE-4089` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4087` | `INTAKE-4087` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4088` | `INTAKE-4088` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4089` | `INTAKE-4089` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4090` | `INTAKE-4090` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4091` | `INTAKE-4091` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4092` | `INTAKE-4092` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4093` | `INTAKE-4093` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4094` | `INTAKE-4094` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4094` | `INTAKE-4094` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4095` | `INTAKE-4095` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4096` | `INTAKE-4096` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4097` | `INTAKE-4097` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4096` | `INTAKE-4096` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4097` | `INTAKE-4097` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4098` | `INTAKE-4098` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4099` | `INTAKE-4099` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4100` | `INTAKE-4100` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6389,13 +6407,13 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4181` | `INTAKE-4181` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4182` | `INTAKE-4182` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4183` | `INTAKE-4183` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4184` | `INTAKE-4184` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4184` | `INTAKE-4184` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4185` | `INTAKE-4185` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4186` | `INTAKE-4186` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4187` | `INTAKE-4187` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4188` | `INTAKE-4188` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4189` | `INTAKE-4189` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4190` | `INTAKE-4190` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4190` | `INTAKE-4190` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4191` | `INTAKE-4191` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4192` | `INTAKE-4192` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4193` | `INTAKE-4193` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6410,31 +6428,31 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4202` | `INTAKE-4202` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4203` | `INTAKE-4203` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4204` | `INTAKE-4204` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4205` | `INTAKE-4205` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4205` | `INTAKE-4205` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4206` | `INTAKE-4206` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4207` | `INTAKE-4207` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4208` | `INTAKE-4208` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4209` | `INTAKE-4209` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4209` | `INTAKE-4209` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4210` | `INTAKE-4210` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4211` | `INTAKE-4211` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4212` | `INTAKE-4212` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4213` | `INTAKE-4213` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4214` | `INTAKE-4214` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4215` | `INTAKE-4215` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4216` | `INTAKE-4216` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4217` | `INTAKE-4217` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4216` | `INTAKE-4216` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4217` | `INTAKE-4217` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4218` | `INTAKE-4218` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4219` | `INTAKE-4219` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4220` | `INTAKE-4220` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4219` | `INTAKE-4219` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4220` | `INTAKE-4220` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4221` | `INTAKE-4221` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4222` | `INTAKE-4222` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4223` | `INTAKE-4223` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4224` | `INTAKE-4224` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4225` | `INTAKE-4225` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4224` | `INTAKE-4224` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4225` | `INTAKE-4225` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4226` | `INTAKE-4226` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4227` | `INTAKE-4227` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4228` | `INTAKE-4228` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4229` | `INTAKE-4229` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4229` | `INTAKE-4229` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4230` | `INTAKE-4230` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4231` | `INTAKE-4231` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4232` | `INTAKE-4232` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -6443,14 +6461,14 @@ The 3555 non-perfected nodes include the following records.
 | `OWE-4235` | `INTAKE-4235` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4236` | `INTAKE-4236` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4237` | `INTAKE-4237` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4238` | `INTAKE-4238` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4239` | `INTAKE-4239` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4240` | `INTAKE-4240` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4238` | `INTAKE-4238` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4239` | `INTAKE-4239` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4240` | `INTAKE-4240` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4241` | `INTAKE-4241` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4242` | `INTAKE-4242` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4242` | `INTAKE-4242` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4243` | `INTAKE-4243` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4244` | `INTAKE-4244` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
-| `OWE-4245` | `INTAKE-4245` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
+| `OWE-4245` | `INTAKE-4245` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4246` | `INTAKE-4246` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4247` | `INTAKE-4247` | `OWED` | `OPEN_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
 | `OWE-4248` | `INTAKE-4248` | `OWED` | `DISCHARGED_PROOF_OBLIGATION` | `-` | 0 | 0 scripts | `NON_PERFECTED` |
@@ -8919,26 +8937,44 @@ The 3555 non-perfected nodes include the following records.
 | `DER-16835` | `A1-OWE-3613-PAIRED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Reasoning.GradeOneFinite` | 1 | 1 scripts | `PERFECTED` |
 | `DER-16836` | `A1-OWE-3631-PAIRED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Reasoning.GradeOneFinite` | 2 | 1 scripts | `PERFECTED` |
 | `DER-16837` | `A1-OWE-3639-PAIRED` | `DERIVED` | `LEAN4_AND_RUST_VERIFIED` | `Reasoning.GradeOneCompletion` | 1 | 1 scripts | `PERFECTED` |
+| `DER-31678` | `GRADE1-AGENT2-3678` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.SwapCycleEvidence` | 13 | 0 scripts | `NON_PERFECTED` |
+| `DER-31701` | `GRADE1-AGENT2-3701` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.TapeAndProbeEvidence` | 9 | 0 scripts | `NON_PERFECTED` |
+| `DER-31683` | `GRADE1-AGENT2-3683` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.SideFreeExamples` | 6 | 0 scripts | `NON_PERFECTED` |
+| `DER-32046` | `GRADE1-AGENT2-4046` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.TriplePresentationEvidence` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-31730` | `GRADE1-AGENT2-3730` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.BudgetAndCountEvidence` | 10 | 0 scripts | `NON_PERFECTED` |
+| `DER-31959` | `GRADE1-AGENT2-3959` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.RegimeControls` | 8 | 0 scripts | `NON_PERFECTED` |
+| `DER-32242` | `GRADE1-AGENT2-4242` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.OperationalCensus` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-31746` | `GRADE1-AGENT2-3746` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.FiniteTableWitnesses` | 9 | 0 scripts | `NON_PERFECTED` |
+| `DER-32062` | `GRADE1-AGENT2-4062` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ClosedTriangleEvidence` | 8 | 0 scripts | `NON_PERFECTED` |
+| `DER-31727` | `GRADE1-AGENT2-3727` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.HigherStageCensus` | 1 | 0 scripts | `NON_PERFECTED` |
+| `DER-31708` | `GRADE1-AGENT2-3708` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ObserverResolution` | 55 | 0 scripts | `NON_PERFECTED` |
+| `DER-31660` | `GRADE1-AGENT2-3660` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.TriggerAndGuard` | 5 | 0 scripts | `NON_PERFECTED` |
+| `DER-31772` | `GRADE1-AGENT2-3772` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ElementaryGradeOne` | 14 | 0 scripts | `NON_PERFECTED` |
+| `DER-31806` | `GRADE1-AGENT2-3806` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ExactMatrixControls` | 5 | 0 scripts | `NON_PERFECTED` |
+| `DER-31829` | `GRADE1-AGENT2-3829` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.ArchivedGradeOne` | 7 | 0 scripts | `NON_PERFECTED` |
+| `DER-31662` | `GRADE1-AGENT2-3662` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.FiniteAuditControls` | 9 | 0 scripts | `NON_PERFECTED` |
+| `DER-31760` | `GRADE1-AGENT2-3760` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.SmallGroupTables` | 5 | 0 scripts | `NON_PERFECTED` |
+| `DER-32089` | `GRADE1-AGENT2-4089` | `DERIVED` | `LEAN4_VERIFIED` | `Reasoning.CarrierAndStationarity` | 4 | 0 scripts | `NON_PERFECTED` |
 
 ---
 
 ## Section 5: Facet-by-Facet Deep Audit Findings
 
 ### 5.1 Lean 4.33.0 Formalization Facet
-- **Total Modules Bound**: 852 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
-- **Total Theorems Audited**: 21292 theorems checked in constructive core Lean 4.33.0.
-- **Axiom Audit**: Verified `#print axioms` across all 852 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
+- **Total Modules Bound**: 870 Lean modules across `lean4/*.lean`, `lean4/WitnessedDifference/*.lean`, `lean4/ProjectionObstruction/*.lean`, and `lean4/OmegaCodex/*.lean`.
+- **Total Theorems Audited**: 21462 theorems checked in constructive core Lean 4.33.0.
+- **Axiom Audit**: Verified `#print axioms` across all 870 modules. Exactly 0 theorems invoke `Classical.choice` or `sorryAx`. All theorems depend strictly on allowed core axioms (`propext` and `Quot.sound`).
 - **Verification Receipts**: Every Lean module is paired with a machine-verifiable JSON receipt at its registered DAG artifact path matching the source file SHA-256 and direct import hashes.
-- **Coverage**: 1590 of 1694 DERIVED nodes bind to verified Lean theorems. 5 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 104 (`DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`, `DER-16303`, `DER-16307`, `DER-16308`, `DER-16309`, `DER-16310`, `DER-16328`, `DER-16329`, `DER-16330`, `DER-16331`, `DER-16332`, `DER-16333`, `DER-16334`, `DER-16335`, `DER-16336`, `DER-16337`, `DER-16338`, `DER-16339`, `DER-16340`, `DER-16341`, `DER-16342`, `DER-16343`, `DER-16344`, `DER-16345`, `DER-16346`, `DER-16347`, `DER-16348`, `DER-16349`, `DER-16351`, `DER-16352`, `DER-16353`, `DER-16354`, `DER-16355`, `DER-16356`, `DER-16357`, `DER-16358`, `DER-16360`, `DER-16361`, `DER-16362`, `DER-16363`, `DER-16364`, `DER-16365`, `DER-16366`, `DER-16367`, `DER-16370`, `DER-16371`, `DER-16372`, `DER-16373`, `DER-16374`, `DER-16375`, `DER-24246`, `DER-24247`, `DER-24253`, `DER-24254`, `DER-24260`).
+- **Coverage**: 1608 of 1712 DERIVED nodes bind to verified Lean theorems. 5 OWED nodes bind to partial boundary theorems. DERIVED nodes without Lean formalization: 104 (`DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`, `DER-16303`, `DER-16307`, `DER-16308`, `DER-16309`, `DER-16310`, `DER-16328`, `DER-16329`, `DER-16330`, `DER-16331`, `DER-16332`, `DER-16333`, `DER-16334`, `DER-16335`, `DER-16336`, `DER-16337`, `DER-16338`, `DER-16339`, `DER-16340`, `DER-16341`, `DER-16342`, `DER-16343`, `DER-16344`, `DER-16345`, `DER-16346`, `DER-16347`, `DER-16348`, `DER-16349`, `DER-16351`, `DER-16352`, `DER-16353`, `DER-16354`, `DER-16355`, `DER-16356`, `DER-16357`, `DER-16358`, `DER-16360`, `DER-16361`, `DER-16362`, `DER-16363`, `DER-16364`, `DER-16365`, `DER-16366`, `DER-16367`, `DER-16370`, `DER-16371`, `DER-16372`, `DER-16373`, `DER-16374`, `DER-16375`, `DER-24246`, `DER-24247`, `DER-24253`, `DER-24254`, `DER-24260`).
 
 ### 5.2 Rust Mechanization Facet
 - **Rust Checks**: 664 distinct Rust check programs and test targets in `code/rust/src/checks/` and `code/rust/tests/port/` are registered and present across 1073 nodes. The audit does not execute them; 1058 nodes have ungated checks with no execution evidence recorded here.
 - **Rust Mechanization**: High-performance Rust kernel crate at `code/rust/Cargo.toml` (`code/rust/src/lib.rs`) with 4-tier test suites in `code/rust/tests/{unit,integration,e2e,mutation}/*.rs` (4377 Rust files total, covering 461 nodes), verified via `dag/derivations/integration/verification/rust_kernels_verification.json` and `cargo test` in debug and release profiles.
 - **Execution Receipts**: Verified through `validate_derivation_dag --run-checks` (crate checks_g03) and `cargo test --workspace` in `code/rust`. The historical Python scripts under `audit/` that some nodes list as `legacy_audit_scripts` are records, not run and not counted here.
-- **Coverage**: 991 of 1694 DERIVED nodes list Rust checks (461 nodes also carry Rust kernel suites or `rust_modules`). 82 of 2691 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
+- **Coverage**: 991 of 1712 DERIVED nodes list Rust checks (461 nodes also carry Rust kernel suites or `rust_modules`). 82 of 2691 OWED nodes list Rust checks. 0 of 10 IMAGINED nodes possess mechanization.
 
 ### 5.3 Mathematical Prose Facet
-- **Documentation Coverage**: 4395 of 4395 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `research/*.md`, or `dag/README.md`.
+- **Documentation Coverage**: 4413 of 4413 nodes (100%) bind to existing, verified Markdown documentation in `dag/derivations/`, `research/*.md`, or `dag/README.md`.
 - **Research Map Alignment**: Every node declares non-empty `research_map_refs` matching tokens `N00`–`N33`, `OQ-01`–`OQ-08`, and `RT-01`–`RT-12`.
 
 ---
@@ -8953,7 +8989,7 @@ The 3555 non-perfected nodes include the following records.
 2. **Formalization of Empirical Baseline**:
    - Formalize the stated scope of each DERIVED node still without Lean: `DER-20`, `DER-363`, `DER-9130`, `DER-9131`, `DER-10050`, `DER-10051`, `DER-10052`, `DER-10053`, `DER-10054`, `DER-10055`, `DER-12702`, `DER-16001`, `DER-16002`, `DER-16003`, `DER-16004`, `DER-16005`, `DER-16006`, `DER-16007`, `DER-16008`, `DER-16009`, `DER-16010`, `DER-16011`, `DER-16012`, `DER-16013`, `DER-16014`, `DER-16015`, `DER-16016`, `DER-16017`, `DER-16018`, `DER-16019`, `DER-16020`, `DER-16021`, `DER-16022`, `DER-16023`, `DER-16024`, `DER-16025`, `DER-16026`, `DER-16027`, `DER-16028`, `DER-16029`, `DER-16030`, `DER-16031`, `DER-16032`, `DER-16033`, `DER-16034`, `DER-16035`, `DER-16036`, `DER-16037`, `DER-16038`, `DER-10606`, `DER-16303`, `DER-16307`, `DER-16308`, `DER-16309`, `DER-16310`, `DER-16328`, `DER-16329`, `DER-16330`, `DER-16331`, `DER-16332`, `DER-16333`, `DER-16334`, `DER-16335`, `DER-16336`, `DER-16337`, `DER-16338`, `DER-16339`, `DER-16340`, `DER-16341`, `DER-16342`, `DER-16343`, `DER-16344`, `DER-16345`, `DER-16346`, `DER-16347`, `DER-16348`, `DER-16349`, `DER-16351`, `DER-16352`, `DER-16353`, `DER-16354`, `DER-16355`, `DER-16356`, `DER-16357`, `DER-16358`, `DER-16360`, `DER-16361`, `DER-16362`, `DER-16363`, `DER-16364`, `DER-16365`, `DER-16366`, `DER-16367`, `DER-16370`, `DER-16371`, `DER-16372`, `DER-16373`, `DER-16374`, `DER-16375`, `DER-24246`, `DER-24247`, `DER-24253`, `DER-24254`, `DER-24260`. Closing one of these items alone does not establish full DERIVED-node Lean coverage.
 3. **Input to Adversarial Attack (Milestone 4)**:
-   - Provide this catalog of 821 perfected, 19 conditional, and 3555 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
+   - Provide this catalog of 821 perfected, 19 conditional, and 3573 non-perfected nodes to the two-person adversarial challenge team to catalog missing unit, integration, and mutation tests.
 
 ---
 
