@@ -17,11 +17,3 @@ num-rational = "0.4"
 num-bigint = "0.4"
 num-traits = "0.2"
 serde_json = { version = "1", features = ["preserve_order"] }
-
-# Keep the dossier's JSON ordering feature local to this replay.
-[workspace]
-resolver = "2"
-
-[[test]]
-name = "dossier"
-path = "../../tests/tfqm/ravera_dfm/dossier.rs"

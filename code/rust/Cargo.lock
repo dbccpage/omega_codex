@@ -622,6 +622,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "energy_slope_harness"
+version = "0.1.0"
+dependencies = [
+ "num-traits",
+ "omega_codex_kernels",
+ "serde_json",
+]
+
+[[package]]
 name = "engine_category_theory"
 version = "0.1.0"
 dependencies = [
@@ -1267,6 +1276,14 @@ name = "find-msvc-tools"
 version = "0.1.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48"
+
+[[package]]
+name = "first_things_review"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
+ "sha2",
+]
 
 [[package]]
 name = "fixedbitset"
@@ -2797,6 +2814,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "tfqm_auth_incompleteness"
+version = "0.1.0"
+dependencies = [
+ "governance",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tempfile",
+]
+
+[[package]]
 name = "tfqm_chsh_norm_admission"
 version = "0.1.0"
 dependencies = [
@@ -2963,6 +2991,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "tfqm_ravera_dfm"
+version = "0.1.0"
+dependencies = [
+ "num-bigint",
+ "num-rational",
+ "num-traits",
+ "serde_json",
+]
+
+[[package]]
 name = "tfqm_tensor_composition"
 version = "0.1.0"
 dependencies = [
@@ -2970,6 +3008,13 @@ dependencies = [
  "num-bigint",
  "num-rational",
  "num-traits",
+]
+
+[[package]]
+name = "tfqm_three_role_gate"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
 ]
 
 [[package]]

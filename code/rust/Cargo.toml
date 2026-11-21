@@ -43,6 +43,12 @@ members = [
     "src/core/kernel",
     "src/core/wire_primitives",
     "src/runtime/prompt_evolution",
+    "src/auth_incompleteness",
+    "src/fsp",
+    "src/ravera_dfm",
+    "src/three_role_gate",
+    "src/tools/energy_slope_harness",
+    "src/tools/first_things_review",
 ]
 # These imported crates were path dependencies of the standalone TFQM package.
 # Keep their independent test and binary targets outside workspace-wide commands.
@@ -56,7 +62,6 @@ exclude = [
     "src/tfqm_import/engine/engine_state",
     "src/tfqm_import/engine/engine_symbol_host_runtime",
     "src/tfqm_import/engine/engine_wdp",
-    "src/fsp",
     "src/tfqm_import/mub",
     "src/tfqm_import/wdp",
 ]

@@ -3,8 +3,6 @@ name = "energy_slope_harness"
 version = "0.1.0"
 edition = "2021"
 
-[workspace]
-
 [dependencies]
 omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
 num-traits = "0.2"
