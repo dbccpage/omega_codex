@@ -79,3 +79,8 @@
 {"action": "added", "blob": "fb9f54900c3251852de59517c001679b0436271b", "destination": "lean4/tfqm/B2SemidirectDressing.contract.score.yaml", "mode": "100644", "source": "B2SemidirectDressing.contract.score.yaml"}
 {"action": "added", "blob": "7d557fc6bfd67ca7bf572d44ac1839e388664a24", "destination": "lean4/tfqm/B2SemidirectDressing.lean", "mode": "100644", "source": "B2SemidirectDressing.lean"}
 {"action": "added", "blob": "818a0ab268d2e503dd9ef2cfa35b0f3d59abc640", "destination": "lean4/tfqm/BasisExtensionObstruction.contract.score.yaml", "mode": "100644", "source": "BasisExtensionObstruction.contract.score.yaml"}
+{"action": "added", "blob": "4cd5e619363a10565014fdc8f46ab4378dcd84ef", "destination": "lean4/tfqm/BasisExtensionObstruction.lean", "mode": "100644", "source": "BasisExtensionObstruction.lean"}
+{"action": "added", "blob": "84f3336e955e0998af7c836190b1c5be1f1c144e", "destination": "lean4/tfqm/BellClassicalJointExtension.contract.score.yaml", "mode": "100644", "source": "BellClassicalJointExtension.contract.score.yaml"}
+{"action": "reused", "blob": "974bc9d5e2daf8a8cb9ccbb7c2716ff0e2bd9fb2", "destination": "lean4/BellClassicalJointExtension.lean", "mode": "100644", "source": "BellClassicalJointExtension.lean"}
+{"action": "added", "blob": "12e7d1c6c4e73793542c0a511ec9ffee26e74713", "destination": "lean4/tfqm/BellOperad.contract.score.yaml", "mode": "100644", "source": "BellOperad.contract.score.yaml"}
+{"action": "added", "blob": "037a250390537859197b01c2810bd52b4ca3fe39", "destination": "lean4/tfqm/BellOperad.lean", "mode": "100644", "source": "BellOperad.lean"}
