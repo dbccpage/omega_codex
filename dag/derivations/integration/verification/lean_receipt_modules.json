@@ -2,6 +2,19 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.GradeTwoAgentSix",
+      "namespace": "Reasoning.GradeTwoAgentSix",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeOne.FiniteGraphs"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+      "scoped_project": true
+    },
+    {
       "module": "WitnessedDifference.ClockComparison",
       "namespace": "WitnessedDifference.ClockComparison",
       "allowed_axioms": [
@@ -10175,6 +10188,179 @@
       ],
       "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.json",
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Chains",
+      "namespace": "Reasoning.GradeTwo.Chains.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Chains.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.FiniteEvidence",
+      "namespace": "Reasoning.GradeTwo.FiniteEvidence.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Gram",
+      "namespace": "Reasoning.GradeTwo.Gram.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Gram.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.SourceResults",
+      "namespace": "Reasoning.GradeTwo.SourceResults.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DendroidalSet",
+        "UseOnceTerms",
+        "IsolatedRoots",
+        "WitnessedDifference.LocalToGlobalConfluence"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/SourceResults.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Transport",
+      "namespace": "Reasoning.GradeTwo.Transport.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "ProjectionObstruction.Curvature.CurvedDerivation"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Colourings",
+      "namespace": "Reasoning.GradeTwo.Colourings.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/Colourings.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.ProjectorKernels",
+      "namespace": "Reasoning.GradeTwo.ProjectorKernels.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "namespace": "Reasoning.GradeTwo.QuantumReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "CoupledRelationalProjectors"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.StochasticRows",
+      "namespace": "Reasoning.GradeTwo.StochasticRows.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+      "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.AgentTwo",
+      "namespace": "GradeTwo.AgentTwo.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "PrimitiveSpineSummary",
+        "Imported.LegacyTopLevel.FiniteConsequences",
+        "GradeTwo.NativeModelBridge"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+      "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.RecoveredContracts",
+      "namespace": "GradeTwo.RecoveredContracts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+      "standalone": true
+    },
+    {
+      "module": "GradeTwo.FiniteLedgers",
+      "namespace": "GradeTwo.FiniteLedgers.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
+      "standalone": true
+    },
+    {
+      "module": "GradeTwo.TypedQuery",
+      "namespace": "GradeTwo.TypedQuery.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
+      "standalone": true
     },
     {
       "module": "Reasoning.GradeTwo.RouteBridges",

@@ -1,0 +1,9 @@
+{
+  "no_demand": "NO_ACTIVE_OBSTRUCTION",
+  "incomplete": "INCOMPLETE_SEARCH_EVIDENCE",
+  "exhausted": "NO_ADMISSIBLE_RESPONSE",
+  "repair_priority": "SameLevelRepair",
+  "replayed_child": "ConservativeExtensionProposal",
+  "missing_same_level_exhaustion": "INCOMPLETE_SEARCH_EVIDENCE",
+  "different_outer_problem": "ConservativeExtensionProposal"
+}

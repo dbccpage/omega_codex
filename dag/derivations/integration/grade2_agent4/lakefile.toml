@@ -1,0 +1,12 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade2_agent4"
+
+[[lean_lib]]
+name = "GradeTwoReadouts"
+srcDir = "lean4"
+roots = ["Reasoning.GradeTwo.Colourings", "Reasoning.GradeTwo.ProjectorKernels", "Reasoning.GradeTwo.QuantumReadouts", "Reasoning.GradeTwo.StochasticRows", "DerivationDagQMClosure"]
+
+[[lean_lib]]
+name = "CoupledRelationalProjectors"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"

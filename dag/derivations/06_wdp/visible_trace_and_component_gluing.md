@@ -8,6 +8,8 @@ Even with every starting state and arbitrarily long histories of the visible bit
 
 For the stronger task of writing nine probe positions and an anchor independently, two logical positions sharing a slot fail on a Boolean labeling that distinguishes them. Conversely, an injective assignment realizes every labeling. On these terms the required capacity is at least ten. OWE-08 remains open for a mechanism that supplies this independence and the hidden two-step distinction from the original reconstruction.
 
+The [OWE-08 follow-up](owe_08_probe_and_lift_selection.md) tests the C4 shared-setting handoff on both lifts and one simultaneous endpoint specimen on the overlapping windows. It identifies the terms each test still needs upstream.
+
 ## OWE-28 — arbitrary families
 
 For an arbitrary setoid, take its elements as objects and related pairs as arrows. The fiber at an element contains Boolean-tagged representatives of its class. Transport keeps the representative and its tag. Choosing the element itself with both tags gives a local pair fixed by every loop. A global section selects representatives consistently. On the two-element setoid identifying the elements exactly when a proposition holds, comparing their selected representatives decides the proposition. Thus unrestricted gluing entails excluded middle.

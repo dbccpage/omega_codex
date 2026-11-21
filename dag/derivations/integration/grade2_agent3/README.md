@@ -104,11 +104,11 @@ Lean declarations and axiom dependencies. [ds_qm030_032_graded_pathsum_overcount
 
 **Discharged by DER-33009.** Swap pictures, interference weight and conditioning.
 
-For every pair of integer 2×2 matrices the swap-conjugated state and the swap-conjugated observable give equal paired traces. On the source two-path symmetric form, the total minus diagonal mass equals 2d₁₂. Pinching to the diagonal is idempotent. The source includes a nonzero commutator and an order-sensitive update.
+For every pair of 2×2 matrices over a commutative ring the swap-conjugated state and the swap-conjugated observable give equal paired traces. On the source two-path symmetric form, the total minus diagonal mass equals 2d₁₂. Pinching to the diagonal is idempotent. The source includes a nonzero commutator and an order-sensitive update.
 
 Sources. [DerivationDagQMClosure.lean](../recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L53) (propext, Quot.sound), [swap_pictures](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L208) (propext, Quot.sound), [pinching_idempotent](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L213) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L53) (propext, Quot.sound), [swap_pictures](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L216) (propext), [pinching_idempotent](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L222) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4417
 
@@ -118,7 +118,7 @@ The equal-weight average kills (1,−1). Conjugation by Z and the identity have 
 
 Sources. [DerivationDagQMClosure.lean](../recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L57) (propext, Quot.sound), [channel_shadows](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L215) (propext). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L57) (propext, Quot.sound), [channel_shadows](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L224) (propext). [Receipt](RouteBridges.json)
 
 ## OWE-4418
 
@@ -158,7 +158,7 @@ Z pinching cancels both off-diagonal entries for arbitrary b,c. The two unnormal
 
 Sources. [DerivationDagQMClosure.lean](../recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L73) (propext, Quot.sound), [pinching_idempotent](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L213) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L73) (propext, Quot.sound), [pinching_idempotent](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L222) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4825
 
@@ -256,6 +256,6 @@ Lean declarations and axiom dependencies. [policies_separate_elsewhere](../../..
 
 From the root, use the native `check_primitive_difference --module Reasoning.GradeTwo.RouteBridges --verify-receipt` and likewise for `Reasoning.GradeTwo.SourceChecks`. The registered scoped project and both source-bound receipts are in this directory.
 
-Run `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_grade2_agent3` and `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_mub --test grade2_cross_ratios`. The stabilizer test enumerates every phase-free Pauli for each supplied code. The graph test computes the ranks over F₂. The MUB test calls the imported matrix constructors.
+Run `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --test test_grade2_agent3` and `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p theory_of_finite_qm --test mub_normalized_triples`. The stabilizer test enumerates every phase-free Pauli for each supplied code. The graph test computes the ranks over F₂. The MUB test calls the imported matrix constructors.
 
 For historical replay, run `python3 dag/derivations/integration/grade2_agent3/replay_challenges.py /path/to/proposal_fidelity_protocol_pfp` and `python3 dag/derivations/integration/grade2_agent3/replay_boundary.py /path/to/19L57G1/research/boundary_seed` with the source revisions above. Each command compares its results with the adjacent JSON. The PFP replay also compares the four stabilizer generator lists, logical words, qubit counts and distances and all fourteen labelled graph pairs, cuts and ranks with the inputs in `SourceChecks.lean`.

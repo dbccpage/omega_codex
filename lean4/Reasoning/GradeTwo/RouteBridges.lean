@@ -205,10 +205,19 @@ theorem graded_paths (a b : Mat2Int) (i j : Bool) :
     entry (a.mul b) i j = entry a i false * entry b false j +
       entry a i true * entry b true j := by cases i <;> cases j <;> rfl
 
-theorem swap_pictures (rho a : Mat2Int) :
-    trace ((conjugate X rho).mul a) = trace (rho.mul (conjugate X a)) := by
-  simp [trace, conjugate, X, Mat2Int.mul]
-  omega
+/-- Conjugation by the swap exchanges both indices. The trace is the sum of
+the two diagonal entries of the product. -/
+def swapped {R : Type} (a : Bool → Bool → R) (i j : Bool) := a (!i) (!j)
+
+def traceProduct {R : Type} [Lean.Grind.CommRing R] (a b : Bool → Bool → R) :=
+  (a false false * b false false + a false true * b true false) +
+  (a true false * b false true + a true true * b true true)
+
+theorem swap_pictures {R : Type} [Lean.Grind.CommRing R] (rho a : Bool → Bool → R) :
+    traceProduct (swapped rho) a = traceProduct rho (swapped a) := by
+  simp only [traceProduct, swapped, Bool.not_false, Bool.not_true,
+    Lean.Grind.AddCommMonoid.add_assoc, Lean.Grind.AddCommMonoid.add_comm,
+    Lean.Grind.AddCommMonoid.add_left_comm]
 
 theorem pinching_idempotent (a : Mat2Int) : pinch (pinch a) = pinch a := rfl
 
