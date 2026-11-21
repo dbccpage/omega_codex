@@ -2069,3 +2069,8 @@
 {"action": "added", "blob": "1d230d4ac566458260f72e573f1330c4a3b341d6", "destination": "lean4/tfqm/QuantumWalkSymmetricCayley.contract.score.yaml", "mode": "100644", "source": "QuantumWalkSymmetricCayley.contract.score.yaml"}
 {"action": "added", "blob": "a2690c1b361b42c37a17675416124576b5e43649", "destination": "lean4/tfqm/QuantumWalkSymmetricCayley.lean", "mode": "100644", "source": "QuantumWalkSymmetricCayley.lean"}
 {"action": "added", "blob": "1c935e3c72561de57a826414f4610bb3ea9b2568", "destination": "lean4/tfqm/QuarticRivalSeparation.contract.score.yaml", "mode": "100644", "source": "QuarticRivalSeparation.contract.score.yaml"}
+{"action": "added", "blob": "6a497b64bb991f27911a450dbdd979df06aa308e", "destination": "lean4/tfqm/QuarticRivalSeparation.lean", "mode": "100644", "source": "QuarticRivalSeparation.lean"}
+{"action": "added", "blob": "bb6903818697f2ca812dd3613d50d12bc44a0ee3", "destination": "lean4/tfqm/QuaternionQ8GaugeShadow.contract.score.yaml", "mode": "100644", "source": "QuaternionQ8GaugeShadow.contract.score.yaml"}
+{"action": "added", "blob": "e6f9a83816d1a0d08fe3a0853330737a51de424c", "destination": "lean4/tfqm/QuaternionQ8GaugeShadow.lean", "mode": "100644", "source": "QuaternionQ8GaugeShadow.lean"}
+{"action": "added", "blob": "e6f2adef9713ec2c24b67bd12f56afbddf525cf4", "destination": "lean4/tfqm/QuaternionQ8InSU2.contract.score.yaml", "mode": "100644", "source": "QuaternionQ8InSU2.contract.score.yaml"}
+{"action": "added", "blob": "50eec648980195ff297ce268d7ea6dab15edc1c6", "destination": "lean4/tfqm/QuaternionQ8InSU2.lean", "mode": "100644", "source": "QuaternionQ8InSU2.lean"}
