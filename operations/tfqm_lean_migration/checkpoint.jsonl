@@ -489,3 +489,8 @@
 {"action": "added", "blob": "36ebe953ad1bccee185d5310ba7ffcbf66534048", "destination": "lean4/tfqm/FiniteGaugeCochainHolonomy.lean", "mode": "100644", "source": "FiniteGaugeCochainHolonomy.lean"}
 {"action": "added", "blob": "86491d09ee762b81cffbff18da6da5af1ac57e9c", "destination": "lean4/tfqm/FiniteGraphDressing.contract.score.yaml", "mode": "100644", "source": "FiniteGraphDressing.contract.score.yaml"}
 {"action": "added", "blob": "f93ac42bf4697ea47209b3f12a3ae91f218ab9fa", "destination": "lean4/tfqm/FiniteGraphDressing.lean", "mode": "100644", "source": "FiniteGraphDressing.lean"}
+{"action": "reused", "blob": "f6cdc3f9d8bc7d8173afaff65feb3d7765fe92d7", "destination": "lean4/FiniteGroupPachner.contract.score.yaml", "mode": "100644", "source": "FiniteGroupPachner.contract.score.yaml"}
+{"action": "reused", "blob": "d534c0f872b2f174bbb68885b0fc4af90158fd53", "destination": "lean4/FiniteGroupPachner.lean", "mode": "100644", "source": "FiniteGroupPachner.lean"}
+{"action": "added", "blob": "a3b1cc0e5b4cb0fe4595533067266eebab1461bd", "destination": "lean4/tfqm/FiniteGroupoidConvolutionAlgebra.contract.score.yaml", "mode": "100644", "source": "FiniteGroupoidConvolutionAlgebra.contract.score.yaml"}
+{"action": "added", "blob": "d08ee648251de42fb626935d37677d49311d66b0", "destination": "lean4/tfqm/FiniteGroupoidConvolutionAlgebra.lean", "mode": "100644", "source": "FiniteGroupoidConvolutionAlgebra.lean"}
+{"action": "reused", "blob": "d7b3c8f8382959358e6ae8e9e461ab8e54ce9f97", "destination": "lean4/FiniteHilbertBoundary.contract.score.yaml", "mode": "100644", "source": "FiniteHilbertBoundary.contract.score.yaml"}
