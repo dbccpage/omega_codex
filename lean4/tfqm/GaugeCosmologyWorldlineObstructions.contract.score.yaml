@@ -1,0 +1,340 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+      "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.",
+      "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+    ],
+    "contract_id": "gauge_cosmology_worldline_obstructions",
+    "evidence": [
+      {
+        "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+        "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/cosmology_worldline_lean_receipt.json",
+        "sha256": "01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+        "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+      }
+    ],
+    "operations": {
+      "baseVector_ne_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_ne_zero",
+      "baseVector_norm": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_norm",
+      "compact_real_map_not_surjective": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.compact_real_map_not_surjective",
+      "cosine_descent_requires_integer": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.cosine_descent_requires_integer",
+      "curvature_at_stated_radius": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius",
+      "curvature_at_stated_radius_bounds": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius_bounds",
+      "electric_maxwell_stress": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_maxwell_stress",
+      "electric_stress_not_isotropic": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_stress_not_isotropic",
+      "euclidean_pullback_cannot_be_lorentzian": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_cannot_be_lorentzian",
+      "euclidean_pullback_nonnegative": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_nonnegative",
+      "fiberOrbit_closes": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_closes",
+      "fiberOrbit_continuous": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_continuous",
+      "fiberOrbit_ne_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_ne_zero",
+      "fiberOrbit_nonconstant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_nonconstant",
+      "fiberOrbit_norm": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_norm",
+      "fiberOrbit_projective_constant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_projective_constant",
+      "hopfConnection_reproduces_generator": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.hopfConnection_reproduces_generator",
+      "maxwell_stress_trace_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.maxwell_stress_trace_zero",
+      "no_strictly_increasing_clock_on_closed_orbit": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.no_strictly_increasing_clock_on_closed_orbit",
+      "printedConnection_fails_generator": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedConnection_fails_generator",
+      "printedCurvature_not_horizontal": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedCurvature_not_horizontal",
+      "radiation_acceleration_negative": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radiation_acceleration_negative",
+      "radius_lower_bound_does_not_imply_flatness": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radius_lower_bound_does_not_imply_flatness",
+      "scaleFactor_changes_under_fiber_phase": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_changes_under_fiber_phase",
+      "scaleFactor_has_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_has_zero",
+      "scale_zero_degenerates_metric": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scale_zero_degenerates_metric",
+      "spatialMetric_determinant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.spatialMetric_determinant"
+    },
+    "owned_invariants": [
+      "The listed declarations compile with only the displayed standard axioms.",
+      "No admitted proof is present.",
+      "The stated mathematical scope is not extended to unformalized differential geometry."
+    ],
+    "purpose": "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3",
+    "subject": "lean4/GaugeCosmologyWorldlineObstructions.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 5949,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\",\n    \"sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.\",\n    \"Full engineering assessment and manuscript formalization remain incomplete.\"\n  ],\n  \"contract_id\": \"gauge_cosmology_worldline_obstructions\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\",\n      \"sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/cosmology_worldline_lean_receipt.json\",\n      \"sha256\": \"01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4\"\n    }\n  ],\n  \"operations\": {\n    \"baseVector_ne_zero\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_ne_zero\",\n    \"baseVector_norm\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_norm\",\n    \"compact_real_map_not_surjective\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.compact_real_map_not_surjective\",\n    \"cosine_descent_requires_integer\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.cosine_descent_requires_integer\",\n    \"curvature_at_stated_radius\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius\",\n    \"curvature_at_stated_radius_bounds\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius_bounds\",\n    \"electric_maxwell_stress\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_maxwell_stress\",\n    \"electric_stress_not_isotropic\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_stress_not_isotropic\",\n    \"euclidean_pullback_cannot_be_lorentzian\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_cannot_be_lorentzian\",\n    \"euclidean_pullback_nonnegative\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_nonnegative\",\n    \"fiberOrbit_closes\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_closes\",\n    \"fiberOrbit_continuous\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_continuous\",\n    \"fiberOrbit_ne_zero\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_ne_zero\",\n    \"fiberOrbit_nonconstant\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_nonconstant\",\n    \"fiberOrbit_norm\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_norm\",\n    \"fiberOrbit_projective_constant\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_projective_constant\",\n    \"hopfConnection_reproduces_generator\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.hopfConnection_reproduces_generator\",\n    \"maxwell_stress_trace_zero\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.maxwell_stress_trace_zero\",\n    \"no_strictly_increasing_clock_on_closed_orbit\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.no_strictly_increasing_clock_on_closed_orbit\",\n    \"printedConnection_fails_generator\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedConnection_fails_generator\",\n    \"printedCurvature_not_horizontal\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedCurvature_not_horizontal\",\n    \"radiation_acceleration_negative\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radiation_acceleration_negative\",\n    \"radius_lower_bound_does_not_imply_flatness\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radius_lower_bound_does_not_imply_flatness\",\n    \"scaleFactor_changes_under_fiber_phase\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_changes_under_fiber_phase\",\n    \"scaleFactor_has_zero\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_has_zero\",\n    \"scale_zero_degenerates_metric\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scale_zero_degenerates_metric\",\n    \"spatialMetric_determinant\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.spatialMetric_determinant\"\n  },\n  \"owned_invariants\": [\n    \"The listed declarations compile with only the displayed standard axioms.\",\n    \"No admitted proof is present.\",\n    \"The stated mathematical scope is not extended to unformalized differential geometry.\"\n  ],\n  \"purpose\": \"Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\",\n  \"subject\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+          "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.",
+          "Full engineering assessment and manuscript formalization remain incomplete."
+        ],
+        "contract_id": "gauge_cosmology_worldline_obstructions",
+        "evidence": [
+          {
+            "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+            "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/cosmology_worldline_lean_receipt.json",
+            "sha256": "01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4"
+          }
+        ],
+        "operations": {
+          "baseVector_ne_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_ne_zero",
+          "baseVector_norm": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_norm",
+          "compact_real_map_not_surjective": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.compact_real_map_not_surjective",
+          "cosine_descent_requires_integer": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.cosine_descent_requires_integer",
+          "curvature_at_stated_radius": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius",
+          "curvature_at_stated_radius_bounds": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius_bounds",
+          "electric_maxwell_stress": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_maxwell_stress",
+          "electric_stress_not_isotropic": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_stress_not_isotropic",
+          "euclidean_pullback_cannot_be_lorentzian": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_cannot_be_lorentzian",
+          "euclidean_pullback_nonnegative": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_nonnegative",
+          "fiberOrbit_closes": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_closes",
+          "fiberOrbit_continuous": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_continuous",
+          "fiberOrbit_ne_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_ne_zero",
+          "fiberOrbit_nonconstant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_nonconstant",
+          "fiberOrbit_norm": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_norm",
+          "fiberOrbit_projective_constant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_projective_constant",
+          "hopfConnection_reproduces_generator": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.hopfConnection_reproduces_generator",
+          "maxwell_stress_trace_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.maxwell_stress_trace_zero",
+          "no_strictly_increasing_clock_on_closed_orbit": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.no_strictly_increasing_clock_on_closed_orbit",
+          "printedConnection_fails_generator": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedConnection_fails_generator",
+          "printedCurvature_not_horizontal": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedCurvature_not_horizontal",
+          "radiation_acceleration_negative": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radiation_acceleration_negative",
+          "radius_lower_bound_does_not_imply_flatness": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radius_lower_bound_does_not_imply_flatness",
+          "scaleFactor_changes_under_fiber_phase": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_changes_under_fiber_phase",
+          "scaleFactor_has_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_has_zero",
+          "scale_zero_degenerates_metric": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scale_zero_degenerates_metric",
+          "spatialMetric_determinant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.spatialMetric_determinant"
+        },
+        "owned_invariants": [
+          "The listed declarations compile with only the displayed standard axioms.",
+          "No admitted proof is present.",
+          "The stated mathematical scope is not extended to unformalized differential geometry."
+        ],
+        "purpose": "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3",
+        "subject": "lean4/GaugeCosmologyWorldlineObstructions.lean"
+      },
+      "sha256": "79588601dd2080664190030f2f81df28bcb52ea66501a8184d5e2a8b260a22de"
+    },
+    {
+      "bytes": 6236,
+      "original_paths": [
+        "lean4/GaugeCosmologyWorldlineObstructions.contract.score.yaml#nielsen-checkpoint-20261114-GaugeCosmologyWorldlineObstructions"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\",\n    \"sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.\",\n    \"Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open.\"\n  ],\n  \"contract_id\": \"gauge_cosmology_worldline_obstructions\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\",\n      \"sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/cosmology_worldline_lean_receipt.json\",\n      \"sha256\": \"01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    }\n  ],\n  \"operations\": {\n    \"baseVector_ne_zero\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_ne_zero\",\n    \"baseVector_norm\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_norm\",\n    \"compact_real_map_not_surjective\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.compact_real_map_not_surjective\",\n    \"cosine_descent_requires_integer\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.cosine_descent_requires_integer\",\n    \"curvature_at_stated_radius\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius\",\n    \"curvature_at_stated_radius_bounds\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius_bounds\",\n    \"electric_maxwell_stress\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_maxwell_stress\",\n    \"electric_stress_not_isotropic\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_stress_not_isotropic\",\n    \"euclidean_pullback_cannot_be_lorentzian\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_cannot_be_lorentzian\",\n    \"euclidean_pullback_nonnegative\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_nonnegative\",\n    \"fiberOrbit_closes\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_closes\",\n    \"fiberOrbit_continuous\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_continuous\",\n    \"fiberOrbit_ne_zero\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_ne_zero\",\n    \"fiberOrbit_nonconstant\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_nonconstant\",\n    \"fiberOrbit_norm\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_norm\",\n    \"fiberOrbit_projective_constant\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_projective_constant\",\n    \"hopfConnection_reproduces_generator\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.hopfConnection_reproduces_generator\",\n    \"maxwell_stress_trace_zero\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.maxwell_stress_trace_zero\",\n    \"no_strictly_increasing_clock_on_closed_orbit\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.no_strictly_increasing_clock_on_closed_orbit\",\n    \"printedConnection_fails_generator\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedConnection_fails_generator\",\n    \"printedCurvature_not_horizontal\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedCurvature_not_horizontal\",\n    \"radiation_acceleration_negative\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radiation_acceleration_negative\",\n    \"radius_lower_bound_does_not_imply_flatness\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radius_lower_bound_does_not_imply_flatness\",\n    \"scaleFactor_changes_under_fiber_phase\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_changes_under_fiber_phase\",\n    \"scaleFactor_has_zero\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_has_zero\",\n    \"scale_zero_degenerates_metric\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scale_zero_degenerates_metric\",\n    \"spatialMetric_determinant\": \"Kernel-checked declaration GaugeCosmologyWorldlineObstructions.spatialMetric_determinant\"\n  },\n  \"owned_invariants\": [\n    \"The listed declarations compile with only the displayed standard axioms.\",\n    \"No admitted proof is present.\",\n    \"The stated mathematical scope is not extended to unformalized differential geometry.\"\n  ],\n  \"purpose\": \"Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\",\n  \"subject\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+          "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.",
+          "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+        ],
+        "contract_id": "gauge_cosmology_worldline_obstructions",
+        "evidence": [
+          {
+            "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+            "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/cosmology_worldline_lean_receipt.json",
+            "sha256": "01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          }
+        ],
+        "operations": {
+          "baseVector_ne_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_ne_zero",
+          "baseVector_norm": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.baseVector_norm",
+          "compact_real_map_not_surjective": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.compact_real_map_not_surjective",
+          "cosine_descent_requires_integer": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.cosine_descent_requires_integer",
+          "curvature_at_stated_radius": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius",
+          "curvature_at_stated_radius_bounds": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.curvature_at_stated_radius_bounds",
+          "electric_maxwell_stress": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_maxwell_stress",
+          "electric_stress_not_isotropic": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.electric_stress_not_isotropic",
+          "euclidean_pullback_cannot_be_lorentzian": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_cannot_be_lorentzian",
+          "euclidean_pullback_nonnegative": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.euclidean_pullback_nonnegative",
+          "fiberOrbit_closes": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_closes",
+          "fiberOrbit_continuous": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_continuous",
+          "fiberOrbit_ne_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_ne_zero",
+          "fiberOrbit_nonconstant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_nonconstant",
+          "fiberOrbit_norm": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_norm",
+          "fiberOrbit_projective_constant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.fiberOrbit_projective_constant",
+          "hopfConnection_reproduces_generator": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.hopfConnection_reproduces_generator",
+          "maxwell_stress_trace_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.maxwell_stress_trace_zero",
+          "no_strictly_increasing_clock_on_closed_orbit": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.no_strictly_increasing_clock_on_closed_orbit",
+          "printedConnection_fails_generator": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedConnection_fails_generator",
+          "printedCurvature_not_horizontal": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.printedCurvature_not_horizontal",
+          "radiation_acceleration_negative": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radiation_acceleration_negative",
+          "radius_lower_bound_does_not_imply_flatness": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.radius_lower_bound_does_not_imply_flatness",
+          "scaleFactor_changes_under_fiber_phase": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_changes_under_fiber_phase",
+          "scaleFactor_has_zero": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scaleFactor_has_zero",
+          "scale_zero_degenerates_metric": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.scale_zero_degenerates_metric",
+          "spatialMetric_determinant": "Kernel-checked declaration GaugeCosmologyWorldlineObstructions.spatialMetric_determinant"
+        },
+        "owned_invariants": [
+          "The listed declarations compile with only the displayed standard axioms.",
+          "No admitted proof is present.",
+          "The stated mathematical scope is not extended to unformalized differential geometry."
+        ],
+        "purpose": "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3",
+        "subject": "lean4/GaugeCosmologyWorldlineObstructions.lean"
+      },
+      "sha256": "9924a93f94b3b35920b5464295e103893d5170afad0d04262b03fb190377f526"
+    }
+  ],
+  "current_contract": "9924a93f94b3b35920b5464295e103893d5170afad0d04262b03fb190377f526",
+  "current_scoring": "78ec711edbb410670d987e8d5be675c5a4ec8046981d171b288329061a5e091f",
+  "history_order": "Append order; earlier records preserved.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1921,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\",\n    \"sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\"\n  },\n  \"assessment_id\": \"cosmology_worldline_kernel_replay\",\n  \"assessment_status\": \"incomplete_kernel_check_recorded\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-13T15:37:45.996343+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\",\n      \"sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/cosmology_worldline_lean_receipt.json\",\n      \"sha256\": \"01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Twenty-seven declarations have a source-bound kernel and axiom receipt. Global bundle geometry, physical imports, every manuscript claim and full engineering gates remain unassessed or incomplete.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+          "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+        },
+        "assessment_id": "cosmology_worldline_kernel_replay",
+        "assessment_status": "incomplete_kernel_check_recorded",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-13T15:37:45.996343+00:00",
+        "evidence": [
+          {
+            "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+            "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/cosmology_worldline_lean_receipt.json",
+            "sha256": "01796e22d5dd9c0597e76d1d2728525099eef5fb1bcc70cf3bb0b970b4cb8fa4"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Twenty-seven declarations have a source-bound kernel and axiom receipt. Global bundle geometry, physical imports, every manuscript claim and full engineering gates remain unassessed or incomplete.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "bcf219daaa79ad69eb26d497990c39ae144fbcb603f22172a49e204fad90b6e6"
+    },
+    {
+      "bytes": 3676,
+      "original_paths": [
+        "lean4/GaugeCosmologyWorldlineObstructions.contract.score.yaml#nielsen-checkpoint-20261114-GaugeCosmologyWorldlineObstructions"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\",\n    \"sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\"\n  },\n  \"assessment_id\": \"nielsen-checkpoint-20261114-GaugeCosmologyWorldlineObstructions\",\n  \"basis\": {\n    \"G1\": \"Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.\",\n    \"G2\": \"Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.\",\n    \"G3\": \"Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.\",\n    \"G4\": \"All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.\",\n    \"G5\": \"Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-14T05:27:10.886381+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeCosmologyWorldlineObstructions.lean\",\n      \"sha256\": \"889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_lean_validation.json\",\n      \"sha256\": \"2c1325a1b3f6f5d899d259cd14749ce4758c6529b55ec36f3de145842a2bda04\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations. Bounded review support, not production architecture.\",\n  \"open_higher_grade_findings\": [\n    \"Levels describe bounded utility/research scope; no L4 production qualification is asserted.\",\n    \"These are engineering assessments of helper sources, not ratings of the paper or author.\",\n    \"A completed assessment means each gate was assessed; it does not mean the scientific review is complete.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+          "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+        },
+        "assessment_id": "nielsen-checkpoint-20261114-GaugeCosmologyWorldlineObstructions",
+        "basis": {
+          "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+          "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+          "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+          "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+          "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-14T05:27:10.886381+00:00",
+        "evidence": [
+          {
+            "path": "lean4/GaugeCosmologyWorldlineObstructions.lean",
+            "sha256": "889dbe55c07e319ee7c3fb8752f2217ce1996de3581158d47e3ce7d14958b8d3"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_lean_validation.json",
+            "sha256": "2c1325a1b3f6f5d899d259cd14749ce4758c6529b55ec36f3de145842a2bda04"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Twenty-seven declarations: cosine phase descent and metric degeneracy; local connection and curvature tests; Euclidean pullback signature; compactness; an actual unit-circle orbit in complex Euclidean dimension five with constant projective image and no global increasing clock; curvature bounds using exact units and Mathlib pi bounds; the actual pure-electric Maxwell stress tensor and a conditional radiation-acceleration sign. Full bundle geometry, Einstein equations, physical interpretations and empirical inference remain explicit imports or open obligations. Bounded review support, not production architecture.",
+        "open_higher_grade_findings": [
+          "Levels describe bounded utility/research scope; no L4 production qualification is asserted.",
+          "These are engineering assessments of helper sources, not ratings of the paper or author.",
+          "A completed assessment means each gate was assessed; it does not mean the scientific review is complete."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "78ec711edbb410670d987e8d5be675c5a4ec8046981d171b288329061a5e091f"
+    }
+  ]
+}

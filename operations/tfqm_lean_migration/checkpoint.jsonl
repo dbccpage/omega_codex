@@ -594,3 +594,8 @@
 {"action": "added", "blob": "9c6dfa79fa50a4c77777acb2b285a6f63cfdd707", "destination": "lean4/tfqm/GaugeChargePhaseDescent.contract.score.yaml", "mode": "100644", "source": "GaugeChargePhaseDescent.contract.score.yaml"}
 {"action": "added", "blob": "bd06f3883445d14fccd86d57a15458bd652a2cc1", "destination": "lean4/tfqm/GaugeChargePhaseDescent.lean", "mode": "100644", "source": "GaugeChargePhaseDescent.lean"}
 {"action": "added", "blob": "c5d5db7b27674db391c2801e2679c0b90742b1ef", "destination": "lean4/tfqm/GaugeConnectionMetricChoices.contract.score.yaml", "mode": "100644", "source": "GaugeConnectionMetricChoices.contract.score.yaml"}
+{"action": "added", "blob": "99dea726da8726643e074858c2e4f81099048a5c", "destination": "lean4/tfqm/GaugeConnectionMetricChoices.lean", "mode": "100644", "source": "GaugeConnectionMetricChoices.lean"}
+{"action": "added", "blob": "a7d8ce8da960d66e0d091f31ae1c6544c271846d", "destination": "lean4/tfqm/GaugeCosmologyWorldlineObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeCosmologyWorldlineObstructions.contract.score.yaml"}
+{"action": "added", "blob": "98c9301c210906bade4f08b9bc24a45ebbd505ed", "destination": "lean4/tfqm/GaugeCosmologyWorldlineObstructions.lean", "mode": "100644", "source": "GaugeCosmologyWorldlineObstructions.lean"}
+{"action": "added", "blob": "727ab2b475e06b0cfa2cf5f8567b8eb02c772ccc", "destination": "lean4/tfqm/GaugeDarkSectorObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeDarkSectorObstructions.contract.score.yaml"}
+{"action": "added", "blob": "0ba1f6095f421e2302c5e7e19219223e1d4561ad", "destination": "lean4/tfqm/GaugeDarkSectorObstructions.lean", "mode": "100644", "source": "GaugeDarkSectorObstructions.lean"}
