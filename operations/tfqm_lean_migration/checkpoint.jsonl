@@ -2324,3 +2324,8 @@
 {"action": "added", "blob": "7ce663779a1b28fb8c85acd048acc1d34ea3fbe1", "destination": "lean4/tfqm/TerminalPriceList.contract.score.yaml", "mode": "100644", "source": "TerminalPriceList.contract.score.yaml"}
 {"action": "added", "blob": "0c16fc6a830e4eb4c827fc0f37eeb8d2045c0376", "destination": "lean4/tfqm/TerminalPriceList.lean", "mode": "100644", "source": "TerminalPriceList.lean"}
 {"action": "added", "blob": "7587e2bd40f95f2d2bf246f9056a193df99f693d", "destination": "lean4/tfqm/TetronFourModeCounts.contract.score.yaml", "mode": "100644", "source": "TetronFourModeCounts.contract.score.yaml"}
+{"action": "added", "blob": "2cf42c7bc905916adab5f70453a3f3c1022e5ffe", "destination": "lean4/tfqm/TetronFourModeCounts.lean", "mode": "100644", "source": "TetronFourModeCounts.lean"}
+{"action": "added", "blob": "000f228e9b91cef3ae081913821a8ad8493e3e41", "destination": "lean4/tfqm/TetronGf2Homology.contract.score.yaml", "mode": "100644", "source": "TetronGf2Homology.contract.score.yaml"}
+{"action": "added", "blob": "bdecc23fb6e0ea7bde87b52b99bfb16eb11221e2", "destination": "lean4/tfqm/TetronGf2Homology.lean", "mode": "100644", "source": "TetronGf2Homology.lean"}
+{"action": "added", "blob": "ebe8358ea816a6ba1cdc472cc4c88d6348b903f4", "destination": "lean4/tfqm/ThreeQubitCodeSyndromeRecovery.contract.score.yaml", "mode": "100644", "source": "ThreeQubitCodeSyndromeRecovery.contract.score.yaml"}
+{"action": "added", "blob": "0da69a98b707d6cd2582498779d4fa091bd3fe0f", "destination": "lean4/tfqm/ThreeQubitCodeSyndromeRecovery.lean", "mode": "100644", "source": "ThreeQubitCodeSyndromeRecovery.lean"}
