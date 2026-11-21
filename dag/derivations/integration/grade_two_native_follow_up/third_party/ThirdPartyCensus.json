@@ -1,0 +1,20 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeThree/ThirdPartyCensus.lean",
+  "source_sha256": "6cc28e4a0dbe14052152e13d7f7b7f50a9d7396c9eb162e69ba428d5327e8b58",
+  "direct_imports": {
+    "lean4/Reasoning/GradeThree/Identification.lean": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550"
+  },
+  "import_closure": {
+    "lean4/Reasoning/GradeThree/Identification.lean": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 1,
+  "allowed_axioms": [],
+  "dependencies": {
+    "third_party_census": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "2af1c1259c750a73f5d4f06440c35a08f20824b4203e06e8f91f9888675f3246"
+}

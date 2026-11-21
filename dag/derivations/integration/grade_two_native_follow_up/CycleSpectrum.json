@@ -1,0 +1,82 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeTwo/CycleSpectrum.lean",
+  "source_sha256": "d89637b2e9660f87e8dd81a49c57248c6a91bf4b35058f09250c60ad72a2580c",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 13,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "square_nonneg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "add_nonneg": [
+      "propext"
+    ],
+    "uniform_load_ground_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "scaled_concentrated_energy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "concentrated_load_ground_value": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "square_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "triangle_harmonic_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "triangle_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "named_cycle_residuals": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "le_absolute": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "c4_unit_minimisers_and_loads": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "triangle_harmonic_l1_minimum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "triangle_gap_and_load_expression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "33d97148e05651e1a6a73848d5d3c41e0a95ed0ba162f174678b3b92650691a7"
+}

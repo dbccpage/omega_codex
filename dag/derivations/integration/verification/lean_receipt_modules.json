@@ -2,6 +2,81 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.GradeThree.ThirdPartyCensus",
+      "namespace": "Reasoning.GradeThree.ThirdPartyCensus",
+      "allowed_axioms": [],
+      "imports": [
+        "Reasoning.GradeThree.Identification"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/third_party/ThirdPartyCensus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.RationalRepair",
+      "namespace": "Reasoning.GradeTwo.RationalRepair",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.DiscreteSchrodingerRefinement"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/RationalRepair.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Source25Future",
+      "namespace": "Reasoning.GradeTwo.Source25Future",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/Source25Future.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.IntervalBounds",
+      "namespace": "Reasoning.GradeTwo.IntervalBounds",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/IntervalBounds.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.MatrixSteps",
+      "namespace": "Reasoning.GradeTwo.MatrixSteps",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.RationalRepair"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/MatrixSteps.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.V6Census",
+      "namespace": "Reasoning.GradeTwo.V6Census",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/V6Census.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.GradeTwoAgentSix",
       "namespace": "Reasoning.GradeTwoAgentSix",
       "allowed_axioms": [
