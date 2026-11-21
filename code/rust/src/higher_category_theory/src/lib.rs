@@ -67,7 +67,9 @@ pub use operadic_nerve::{
     fill_inner_horn_2_1, ColouredOperad, InnerHorn2_1, MultiAryOp, OperadNerve0, OperadNerve1,
     OperadNerve2, OperadicNerve,
 };
-pub use quasi_category::{nerve_quasi_category, CompositionType, MappingSpace, QuasiCategory};
+pub use quasi_category::{
+    nerve_quasi_category, nerve_quasi_category_up_to, CompositionType, MappingSpace, QuasiCategory,
+};
 pub use simplicial_set::{
     Horn, KanComplexValidator, QuasiCategoryValidator, Simplex, SimplicialSet,
 };

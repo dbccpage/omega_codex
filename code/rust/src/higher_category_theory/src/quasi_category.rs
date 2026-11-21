@@ -2,6 +2,7 @@ use crate::error::HigherCategoryError;
 use crate::simplicial_compat::{Simplex, SimplicialSet};
 use engine_kernel::resource_limits::OperationLimits;
 use serde::{Deserialize, Serialize};
+use std::collections::{HashMap, HashSet};
 
 /// A quasi-category: a simplicial set satisfying the inner Kan condition.
 #[derive(Debug, Clone)]
@@ -159,6 +160,92 @@ impl QuasiCategory {
     }
 }
 
+/// Construct the quasi-category of a small category by taking its nerve up to `max_dim`.
+///
+/// Every composable `k`-chain `[v_0, v_1, ..., v_k]` (`k <= max_dim`) where each
+/// `(v_i, v_{i+1})` is in `morphisms` (deduplicated) is added via `Simplex::new(chain)`,
+/// bounded by `OperationLimits::default().max_cells` so cyclic morphism graphs remain bounded.
+pub fn nerve_quasi_category_up_to(
+    name: &str,
+    objects: &[usize],
+    morphisms: &[(usize, usize)],
+    max_dim: usize,
+) -> QuasiCategory {
+    let limits = OperationLimits::default();
+    let mut sset = SimplicialSet::new(name);
+    let mut cell_count = 0usize;
+
+    let mut seen_objects = HashSet::new();
+    for &obj in objects {
+        if cell_count >= limits.max_cells {
+            break;
+        }
+        if seen_objects.insert(obj) && sset.try_add_simplex(Simplex::new(vec![obj])).is_ok() {
+            cell_count += 1;
+        }
+    }
+
+    let mut seen_edges = HashSet::new();
+    let mut unique_edges = Vec::new();
+    let mut adj: HashMap<usize, Vec<usize>> = HashMap::new();
+    for &(s, t) in morphisms {
+        if seen_edges.insert((s, t)) {
+            unique_edges.push((s, t));
+            adj.entry(s).or_default().push(t);
+        }
+    }
+
+    if max_dim >= 1 {
+        for &(s, t) in &unique_edges {
+            if cell_count >= limits.max_cells {
+                break;
+            }
+            if sset.try_add_simplex(Simplex::new(vec![s, t])).is_ok() {
+                cell_count += 1;
+            }
+        }
+    }
+
+    for dim in 2..=max_dim {
+        if cell_count >= limits.max_cells {
+            break;
+        }
+        let prev_chains: Vec<Vec<usize>> = sset
+            .simplices_of_dim(dim - 1)
+            .iter()
+            .map(|s| s.vertices.clone())
+            .collect();
+        if prev_chains.is_empty() {
+            break;
+        }
+
+        for prefix in prev_chains {
+            if cell_count >= limits.max_cells {
+                break;
+            }
+            if let Some(&last) = prefix.last() {
+                if let Some(next_targets) = adj.get(&last) {
+                    for &next_v in next_targets {
+                        if cell_count >= limits.max_cells {
+                            break;
+                        }
+                        let mut chain = Vec::with_capacity(prefix.len() + 1);
+                        chain.extend_from_slice(&prefix);
+                        chain.push(next_v);
+                        if sset.try_add_simplex(Simplex::new(chain)).is_ok() {
+                            cell_count += 1;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    let mut qc = QuasiCategory::new(sset);
+    qc.verify();
+    qc
+}
+
 /// Construct the quasi-category of a small category by taking its nerve.
 ///
 /// The nerve of a category always satisfies the inner Kan condition
@@ -168,30 +255,8 @@ pub fn nerve_quasi_category(
     objects: &[usize],
     morphisms: &[(usize, usize)],
 ) -> QuasiCategory {
-    let mut sset = SimplicialSet::new(name);
-
-    // 0-simplices: objects
-    for &obj in objects {
-        sset.add_simplex(Simplex::new(vec![obj]));
-    }
-
-    // 1-simplices: morphisms
-    for &(s, t) in morphisms {
-        sset.add_simplex(Simplex::new(vec![s, t]));
-    }
-
-    // 2-simplices: composable pairs
-    for &(a, b) in morphisms {
-        for &(c, d) in morphisms {
-            if b == c {
-                sset.add_simplex(Simplex::new(vec![a, b, d]));
-            }
-        }
-    }
-
-    let mut qc = QuasiCategory::new(sset);
-    qc.verify();
-    qc
+    let target_dim = objects.len().saturating_sub(1).clamp(3, 4);
+    nerve_quasi_category_up_to(name, objects, morphisms, target_dim)
 }
 
 // Origin: code/rust/src/engine/engine_homotopy_type_theory/src/quasi_category.rs
@@ -392,6 +457,53 @@ mod tests {
                 ..
             })
         ));
+    }
+
+    #[test]
+    fn test_nerve_poset4_verifies_up_to_dim_3_with_euler_one() {
+        let mut qc = nerve_quasi_category(
+            "Poset4",
+            &[0, 1, 2, 3],
+            &[(0, 1), (1, 2), (2, 3), (0, 2), (1, 3), (0, 3)],
+        );
+        assert_eq!(qc.dimension(), 3);
+        assert_eq!(
+            qc.sset.simplices_of_dim(3),
+            &[Simplex::new(vec![0, 1, 2, 3])]
+        );
+        assert_eq!(qc.euler_characteristic(), 1);
+        assert!(qc.is_inner_kan_verified());
+        assert!(qc.verify());
+        assert_eq!(qc.verify_up_to(3), Ok(()));
+    }
+
+    #[test]
+    fn test_nerve_poset2_with_identities_verifies_up_to_dim_3() {
+        let mut qc = nerve_quasi_category("Poset2WithId", &[0, 1], &[(0, 0), (1, 1), (0, 1)]);
+        assert_eq!(qc.dimension(), 3);
+        assert_eq!(qc.sset.simplices_of_dim(2).len(), 4);
+        assert_eq!(qc.sset.simplices_of_dim(3).len(), 5);
+        assert!(qc.sset.simplices_of_dim(3).iter().all(|s| s.degenerate));
+        assert_eq!(qc.euler_characteristic(), 1);
+        assert!(qc.is_inner_kan_verified());
+        assert_eq!(qc.verify_up_to(3), Ok(()));
+    }
+
+    #[test]
+    fn test_nerve_cyclic_graph_is_bounded_by_max_cells() {
+        let objects: Vec<usize> = (0..12).collect();
+        let mut morphisms = Vec::new();
+        for &u in &objects {
+            for &v in &objects {
+                morphisms.push((u, v));
+            }
+        }
+        let qc = nerve_quasi_category_up_to("Cyclic12", &objects, &morphisms, 4);
+        let total_cells: usize = (0..=qc.dimension())
+            .map(|d| qc.sset.simplices_of_dim(d).len())
+            .sum();
+        assert!(total_cells <= OperationLimits::default().max_cells);
+        assert_eq!(total_cells, OperationLimits::default().max_cells);
     }
 }
 

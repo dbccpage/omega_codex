@@ -463,6 +463,8 @@ pub struct FormalityChecker<R: Ring, A: AInfinityAlgebra<R>> {
     _phantom: PhantomData<(R, A)>,
 }
 
+const MAX_FORMALITY_TUPLES_PER_ARITY: usize = 4096;
+
 impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
     /// Check if all higher multiplications vanish on cohomology.
     ///
@@ -477,47 +479,81 @@ impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
         cocycles: &[A::Element],
         max_n: usize,
     ) -> FormalityResult {
-        // Check m_3 on all triples using iterator combinatorics
-        if max_n >= 3 && cocycles.len() >= 3 {
-            let obstruction = (0..cocycles.len())
-                .flat_map(|i| {
-                    (0..cocycles.len()).flat_map(move |j| {
-                        (0..cocycles.len()).filter_map(move |k| {
-                            let m3_result = algebra.m3(&cocycles[i], &cocycles[j], &cocycles[k]);
-                            if !algebra.is_zero(&m3_result) {
-                                Some((i, j, k))
-                            } else {
-                                None
-                            }
-                        })
-                    })
-                })
-                .next();
+        if cocycles.is_empty() || max_n < 3 {
+            return FormalityResult::LikelyFormal {
+                checked_up_to: max_n,
+            };
+        }
 
-            if let Some((i, j, k)) = obstruction {
-                return FormalityResult::NotFormal {
-                    obstruction_level: 3,
-                    witness: format!("m_3 non-trivial on cocycle triple ({}, {}, {})", i, j, k),
-                };
+        let len = cocycles.len();
+
+        // Check m_3 across ordered triples (i, j, k) with repetition, up to deterministic cap.
+        if max_n >= 3 {
+            let mut checked = 0usize;
+            'outer_m3: for i in 0..len {
+                for j in 0..len {
+                    for k in 0..len {
+                        if checked >= MAX_FORMALITY_TUPLES_PER_ARITY {
+                            break 'outer_m3;
+                        }
+                        checked += 1;
+                        let m3_result = algebra.m3(&cocycles[i], &cocycles[j], &cocycles[k]);
+                        if !algebra.is_zero(&m3_result) {
+                            return FormalityResult::NotFormal {
+                                obstruction_level: 3,
+                                witness: format!(
+                                    "m_3 non-trivial on cocycle triple ({}, {}, {})",
+                                    i, j, k
+                                ),
+                            };
+                        }
+                    }
+                }
             }
         }
 
-        // Check higher m_n using iterator fold to find first obstruction
-        let higher_obstruction = (4..=max_n).filter(|&n| cocycles.len() >= n).find_map(|n| {
-            let elements: Vec<_> = cocycles.iter().take(n).cloned().collect();
-            let mn_result = algebra.m_n(n, &elements);
-            if !algebra.is_zero(&mn_result) {
-                Some(n)
-            } else {
-                None
-            }
-        });
+        // Check higher m_n (4..=max_n) over Cartesian tuples with repetition in lexicographic order.
+        for n in 4..=max_n {
+            let mut indices = vec![0usize; n];
+            let mut checked = 0usize;
+            loop {
+                if checked >= MAX_FORMALITY_TUPLES_PER_ARITY {
+                    break;
+                }
+                checked += 1;
 
-        if let Some(n) = higher_obstruction {
-            return FormalityResult::NotFormal {
-                obstruction_level: n,
-                witness: format!("m_{} non-trivial on cocycle tuple", n),
-            };
+                let elements: Vec<A::Element> =
+                    indices.iter().map(|&idx| cocycles[idx].clone()).collect();
+                let mn_result = algebra.m_n(n, &elements);
+                if !algebra.is_zero(&mn_result) {
+                    return FormalityResult::NotFormal {
+                        obstruction_level: n,
+                        witness: format!(
+                            "m_{} non-trivial on cocycle tuple {:?}",
+                            n, indices
+                        ),
+                    };
+                }
+
+                // Advance Cartesian odometer in lexicographic order.
+                let mut pos = n;
+                let mut wrapped = false;
+                while pos > 0 {
+                    pos -= 1;
+                    indices[pos] += 1;
+                    if indices[pos] < len {
+                        break;
+                    }
+                    indices[pos] = 0;
+                    if pos == 0 {
+                        wrapped = true;
+                        break;
+                    }
+                }
+                if wrapped {
+                    break;
+                }
+            }
         }
 
         FormalityResult::LikelyFormal {
@@ -1459,6 +1495,124 @@ mod tests {
                 panic!("Strict DGA should be formal");
             }
         }
+    }
+
+    #[derive(Clone, Default)]
+    struct CubicObstructionAlg;
+
+    impl AInfinityAlgebra<i64> for CubicObstructionAlg {
+        type Element = i64;
+
+        fn m1(&self, _a: &i64) -> i64 {
+            0
+        }
+        fn m2(&self, a: &i64, b: &i64) -> i64 {
+            a * b
+        }
+        fn m3(&self, a: &i64, b: &i64, c: &i64) -> i64 {
+            a * b * c
+        }
+        fn m_n(&self, _n: usize, _elements: &[i64]) -> i64 {
+            0
+        }
+        fn zero(&self) -> i64 {
+            0
+        }
+        fn degree(&self, _a: &i64) -> i32 {
+            0
+        }
+        fn add(&self, a: &i64, b: &i64) -> i64 {
+            a + b
+        }
+        fn neg(&self, a: &i64) -> i64 {
+            -a
+        }
+        fn scale(&self, r: &i64, a: &i64) -> i64 {
+            r * a
+        }
+        fn is_zero(&self, a: &i64) -> bool {
+            *a == 0
+        }
+    }
+
+    #[derive(Clone, Default)]
+    struct QuarticObstructionAlg;
+
+    impl AInfinityAlgebra<i64> for QuarticObstructionAlg {
+        type Element = (i64, i64);
+
+        fn m1(&self, _a: &(i64, i64)) -> (i64, i64) {
+            (0, 0)
+        }
+        fn m2(&self, _a: &(i64, i64), _b: &(i64, i64)) -> (i64, i64) {
+            (0, 0)
+        }
+        fn m3(&self, _a: &(i64, i64), _b: &(i64, i64), _c: &(i64, i64)) -> (i64, i64) {
+            (0, 0)
+        }
+        fn m_n(&self, n: usize, elements: &[(i64, i64)]) -> (i64, i64) {
+            if n == 4 && elements.len() == 4 {
+                (
+                    elements[0].0 * elements[1].0 * elements[2].1 * elements[3].1,
+                    0,
+                )
+            } else {
+                (0, 0)
+            }
+        }
+        fn zero(&self) -> (i64, i64) {
+            (0, 0)
+        }
+        fn degree(&self, _a: &(i64, i64)) -> i32 {
+            0
+        }
+        fn add(&self, a: &(i64, i64), b: &(i64, i64)) -> (i64, i64) {
+            (a.0 + b.0, a.1 + b.1)
+        }
+        fn neg(&self, a: &(i64, i64)) -> (i64, i64) {
+            (-a.0, -a.1)
+        }
+        fn scale(&self, r: &i64, a: &(i64, i64)) -> (i64, i64) {
+            (r * a.0, r * a.1)
+        }
+        fn is_zero(&self, a: &(i64, i64)) -> bool {
+            *a == (0, 0)
+        }
+    }
+
+    #[test]
+    fn test_formality_single_cocycle_detects_m3_obstruction() {
+        let alg = CubicObstructionAlg;
+        let result = FormalityChecker::check_vanishing_on_cohomology(&alg, &[1], 3);
+        assert!(matches!(
+            result,
+            FormalityResult::NotFormal {
+                obstruction_level: 3,
+                ..
+            }
+        ));
+    }
+
+    #[test]
+    fn test_formality_two_cocycles_detects_m4_aabb_obstruction() {
+        let alg = QuarticObstructionAlg;
+        let cocycles = vec![(1, 0), (0, 1)];
+        let result = FormalityChecker::check_vanishing_on_cohomology(&alg, &cocycles, 5);
+        assert!(matches!(
+            result,
+            FormalityResult::NotFormal {
+                obstruction_level: 4,
+                ..
+            }
+        ));
+    }
+
+    #[test]
+    fn test_formality_single_cocycle_formal_control() {
+        let algebra: TruncatedPolynomialAlgebra<i64> = TruncatedPolynomialAlgebra::new(4, 2);
+        let cocycles = vec![TruncatedPolynomial::monomial(1, 1, 4, 2)];
+        let result = FormalityChecker::check_vanishing_on_cohomology(&algebra, &cocycles, 5);
+        assert_eq!(result, FormalityResult::LikelyFormal { checked_up_to: 5 });
     }
 
     // -------------------------------------------------------------------------

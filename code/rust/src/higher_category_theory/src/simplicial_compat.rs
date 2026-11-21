@@ -274,11 +274,10 @@ impl SimplicialSet {
                         }
                     }
 
-                    // Identity 3: d_j s_j = id = d_{j+1} s_j (on vertex representation; exact on normal simplices)
+                    // Identity 3: d_j s_j = id = d_{j+1} s_j
                     let d_j_s_j = s_j_x.face(j)?;
                     let d_jp1_s_j = s_j_x.face(j + 1)?;
-                    let expected_norm = Simplex::new(simplex.vertices.clone());
-                    if d_j_s_j != expected_norm || d_jp1_s_j != expected_norm {
+                    if d_j_s_j != *simplex || d_jp1_s_j != *simplex {
                         return Err(HigherCategoryError::SimplicialIdentityViolation {
                             dimension: dim,
                             details: format!(
@@ -704,6 +703,42 @@ mod tests {
                 k: 1,
                 ..
             })
+        ));
+    }
+
+    #[test]
+    fn full_degeneracy_closure_delta_3_passes_identities_and_quasi_category() {
+        let mut sset = SimplicialSet::new("Delta[3]_<=3");
+        for v0 in 0..=3 {
+            sset.add_simplex(Simplex::new(vec![v0]));
+            for v1 in v0..=3 {
+                sset.add_simplex(Simplex::new(vec![v0, v1]));
+                for v2 in v1..=3 {
+                    sset.add_simplex(Simplex::new(vec![v0, v1, v2]));
+                    for v3 in v2..=3 {
+                        sset.add_simplex(Simplex::new(vec![v0, v1, v2, v3]));
+                    }
+                }
+            }
+        }
+
+        let limits = OperationLimits::default();
+        assert_eq!(sset.verify_face_closure(), Ok(()));
+        assert_eq!(sset.verify_all_simplicial_identities(), Ok(()));
+        assert_eq!(sset.euler_characteristic(), 1);
+        assert_eq!(sset.verify_quasi_category(3, &limits), Ok(()));
+    }
+
+    #[test]
+    fn explicit_degenerate_flag_without_repeated_vertex_fails_identity_3() {
+        let mut sset = SimplicialSet::new("MismatchedDegenerateFlag");
+        sset.add_simplex(Simplex::new(vec![0]));
+        sset.add_simplex(Simplex::new(vec![1]));
+        sset.add_simplex(Simplex::new_degenerate(vec![0, 1]));
+
+        assert!(matches!(
+            sset.verify_all_simplicial_identities(),
+            Err(HigherCategoryError::SimplicialIdentityViolation { dimension: 1, .. })
         ));
     }
 }
