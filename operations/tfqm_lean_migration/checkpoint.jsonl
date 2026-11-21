@@ -2769,3 +2769,8 @@
 {"action": "added", "blob": "4c5510dfb68a8687e2c0b6531909b874668293b5", "destination": "lean4/tfqm/contract/challenge/var_graph_no_connected_leibnizian_2_to_4_lean.lean", "mode": "100644", "source": "contract/challenge/var_graph_no_connected_leibnizian_2_to_4_lean.lean"}
 {"action": "added", "blob": "0d5df3614b820214cd6b5ca8ce94b976c7da9cce", "destination": "lean4/tfqm/contract/challenge/var_wave_exact_with_q_lean.lean", "mode": "100644", "source": "contract/challenge/var_wave_exact_with_q_lean.lean"}
 {"action": "added", "blob": "f449b6641891458c50242f7cd026e34044222f58", "destination": "lean4/tfqm/contract/group/challenge_0.lean", "mode": "100644", "source": "contract/group/challenge_0.lean"}
+{"action": "added", "blob": "d7996fc6a7f0e7e6b40f25938c291190a5c3b36a", "destination": "lean4/tfqm/contract/group/challenge_1.lean", "mode": "100644", "source": "contract/group/challenge_1.lean"}
+{"action": "added", "blob": "5864a5eb83edaaf0798a741f5ba84c3159b316a3", "destination": "lean4/tfqm/contract/group/challenge_2.lean", "mode": "100644", "source": "contract/group/challenge_2.lean"}
+{"action": "added", "blob": "44277b0762dca58d7e031fe2850d5e45b3bd88a3", "destination": "lean4/tfqm/contract/group/challenge_3.lean", "mode": "100644", "source": "contract/group/challenge_3.lean"}
+{"action": "added", "blob": "37534d72a9d684e1984b5a9f02570158d0f12dff", "destination": "lean4/tfqm/contract/group/challenge_4.lean", "mode": "100644", "source": "contract/group/challenge_4.lean"}
+{"action": "added", "blob": "45c08f53664226c22fb108c57139488874bc0084", "destination": "lean4/tfqm/contract/group/challenge_5.lean", "mode": "100644", "source": "contract/group/challenge_5.lean"}
