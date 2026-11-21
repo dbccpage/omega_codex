@@ -2444,3 +2444,8 @@
 {"action": "added", "blob": "ff21176d703af2d98c134211bf008bf38c97220a", "destination": "lean4/tfqm/WorldGateVacuity.lean", "mode": "100644", "source": "WorldGateVacuity.lean"}
 {"action": "added", "blob": "ac854b6e3021eb9a95913cf2094e341f177ac1e5", "destination": "lean4/tfqm/WorldLGGRWitness.contract.score.yaml", "mode": "100644", "source": "WorldLGGRWitness.contract.score.yaml"}
 {"action": "reused", "blob": "53d8ccd64bc6a82938b81d5a3c6c0f86a82f6dc5", "destination": "lean4/WorldLGGRWitness.lean", "mode": "100644", "source": "WorldLGGRWitness.lean"}
+{"action": "added", "blob": "f91769fc8b6b19394d1a91b2aeb7bd5ce36b9877", "destination": "lean4/tfqm/WorldLiftExhaustion.contract.score.yaml", "mode": "100644", "source": "WorldLiftExhaustion.contract.score.yaml"}
+{"action": "added", "blob": "5089b7dd5b11a305cbe58778862979862b6af6d0", "destination": "lean4/tfqm/WorldLiftExhaustion.lean", "mode": "100644", "source": "WorldLiftExhaustion.lean"}
+{"action": "added", "blob": "c2040e48244e8d54db404b6b63b90aee498991a3", "destination": "lean4/tfqm/WorldObserverDirectedColimitNoGo.contract.score.yaml", "mode": "100644", "source": "WorldObserverDirectedColimitNoGo.contract.score.yaml"}
+{"action": "reused", "blob": "440981e663a29b8e6722885a2cdf0c582a73289d", "destination": "lean4/WorldObserverDirectedColimitNoGo.lean", "mode": "100644", "source": "WorldObserverDirectedColimitNoGo.lean"}
+{"action": "added", "blob": "c4ca263c66b005d9c11061a5adfe13258f9c6c92", "destination": "lean4/tfqm/WorldObserverFunctoriality.contract.score.yaml", "mode": "100644", "source": "WorldObserverFunctoriality.contract.score.yaml"}
