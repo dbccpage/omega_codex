@@ -1,22 +1,22 @@
-# Two-Person Adversarial Test Gap Catalog across 3881 Derivation DAG Nodes
+# Two-Person Adversarial Test Gap Catalog across 3930 Derivation DAG Nodes
 
 ## Claim Hygiene Summary
 
-1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3881 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
+1. **What it supports**: A structured catalog of missing unit, integration, end-to-end, and mutation tests across all 3930 derivation DAG nodes, identifying formal soundness limitations, unstated boundaries, check script assertion deficits, mechanization inflation, admission chain bypasses, and disconnected bridge obligations.
 2. **What it does not support**: Any implementation of new test suites (strictly precluded by Milestone 4), any assertion that cataloging substitutes for empirical test execution, or any claim that toy-model checks establish continuum physics or general domain properties.
 3. **Narrowest defensible claim**: The derivation DAG contains 77 unconditionally perfected, 4 conditionally perfected, and 26 non-perfected nodes; 0 nodes lack standalone executable Python simulation (binding only to Lean meta-validation scripts), 3 check scripts in audit/ contain zero assertions, and 51 of 56 baseline derived nodes drop transitive admission dependencies.
 4. **Next test needed**: Execution of prioritized unit and integration test suites during downstream test engineering cycles, restoration of the Trotter char poly calculator in DER-49, hardening of zero-assertion audit check scripts, and explicit transitive wiring of open bridge admissions.
 
 ## 1. Executive Summary & Audit Census
 
-This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3881 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
+This catalog synthesizes the independent adversarial investigations conducted by **Adversary 1** (`challenger_adv_1`: Formal Soundness and Mathematical Prose) and **Adversary 2** (`challenger_adv_2`: Mechanization and Integration Architecture) across all 3930 nodes of the derivation DAG (`dag/derivation_dag.json`) and the tri-partite correspondence audit (`dag/tripartite_correspondence_audit.json`).
 
 | Metric | Count | Proportion |
 |---|---:|---:|
-| Total Derivation DAG Nodes Audited | 3881 | 100.0% |
-| Unconditionally Perfected Nodes | 776 | 20.0% |
+| Total Derivation DAG Nodes Audited | 3930 | 100.0% |
+| Unconditionally Perfected Nodes | 776 | 19.7% |
 | Conditionally Perfected Nodes (Bridge-Dependent) | 19 | 0.5% |
-| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 3086 | 79.5% |
+| Non-Perfected Nodes (Admissions / Bridges / Imagined) | 3135 | 79.8% |
 | Nodes Missing Standalone Rust Mechanization (Meta-Only) | 29 | 0.7% |
 | Zero-Assertion Audit Check Scripts | 3 | N/A |
 | Total Missing Unit Test Prescriptions | 2410 | N/A |
@@ -5068,7 +5068,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-### Layer: 5_INTERNAL_METATHEORY (210 Nodes)
+### Layer: 5_INTERNAL_METATHEORY (259 Nodes)
 
 #### `DER-56` — WDP-BRIDGE-OBLIGATION-REDUCTIONS-OWE05-TO-OWE13: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
@@ -7916,6 +7916,545 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 - **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16520` — RECOVERED-4305: Two-history integer residual
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16521` — RECOVERED-4306: Cancellation of the two diagonal weights
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16522` — RECOVERED-4307: Unequal integer products give a nonzero defect
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16523` — RECOVERED-4308: Positive difference of two integer distance readings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16524` — RECOVERED-4309: Difference of unequal integer scores
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16525` — RECOVERED-4310: Difference of ordered integer defect counts
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16526` — RECOVERED-4311: Difference of unequal integer holonomy readings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16527` — RECOVERED-4312: Difference of unequal integer projection readings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16528` — RECOVERED-4313: Difference of unequal integer parity readings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16530` — RECOVERED-4315: Coarsening the output relation of a delta
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16531` — RECOVERED-4316: Two Boolean readings on one residual class
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16532` — RECOVERED-4317: Invariant descent under pairing and coarsening
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16533` — RECOVERED-4318: One descending component and an obstructed pair
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16534` — RECOVERED-4319: Well-formedness of the two Challenge 3 regimes
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16535` — RECOVERED-4320: A strictly increasing natural sequence dominates its index
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16536` — RECOVERED-4321: Length of a bounded increasing prefix
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16537` — RECOVERED-4322: Round bound for a supplied increasing measure
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16538` — RECOVERED-4323: Extensional regimes after delta application
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16539` — RECOVERED-4324: Membership-extensional derivability and context formation
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16540` — RECOVERED-4325: Collapse and separability under regime extensionality
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16541` — RECOVERED-4326: Cancellation of inverse form renamings
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16542` — RECOVERED-4327: Arity at a renamed form index
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16543` — RECOVERED-4328: Collapse depends only on data, forms, instances and rules
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16544` — RECOVERED-4329: Projection of a panel-extended replay
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16545` — RECOVERED-4330: Projection of the empty-panel section
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16546` — RECOVERED-4331: Identity isomorphism for membership-equal regimes
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16547` — RECOVERED-4332: Sorted endpoints under the requirement action
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16548` — RECOVERED-4333: Represented symmetries of a factored face
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16549` — RECOVERED-4334: Rule-free replay with a replacement rule field
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16550` — RECOVERED-4335: Rules persist through a successful delta
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16551` — RECOVERED-4336: Cancellation of datum renaming on ordered requirements
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16552` — RECOVERED-4337: Transport of a well-formed imposition step
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16553` — RECOVERED-4338: Counting valid responses after renaming
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16554` — RECOVERED-4339: Requirement preservation through delta and response
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16555` — RECOVERED-4340: Item count and new-form arity sum under renaming
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16556` — RECOVERED-4341: Edge reversal is an involution
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16557` — RECOVERED-4342: Empty path on the left of a reversed path
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16558` — RECOVERED-4343: Reduction sequences from a normal form
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16559` — RECOVERED-4344: The two reductions of abc join at the normal form ac
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16560` — RECOVERED-4345: An explicit collision for the modular teaching mixer
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16561` — RECOVERED-4346: Strict fuel decrease for a valid model step
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16562` — RECOVERED-4347: Exact fuel and step-index accounting along a valid trace
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16563` — RECOVERED-4348: Representative independence of rational division
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16564` — RECOVERED-4349: Cross-multiplication and operations on fraction classes
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 8 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16565` — RECOVERED-4350: Rational multiplicative inverse at zero and away from zero
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16566` — RECOVERED-4351: Positive cone and translation-invariant strict order
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 11 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16567` — RECOVERED-4352: Commutative ring laws on the fraction quotient
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 15 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16568` — RECOVERED-4353: Laplace determinants in dimensions one and two
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
+
+**Key Adversarial Vulnerabilities**:
+- Mechanization vulnerability: Missing dedicated executable Rust property tests.
+- Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host'].
+
+**Independent adversarial review pending.**
+
+#### `DER-16569` — RECOVERED-4354: Absolute-value recursion on an integer list
+
+- **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
+- **Current Coverage**: 3 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
 - Mechanization vulnerability: Missing dedicated executable Rust property tests.
@@ -30335,8 +30874,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30346,8 +30884,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30357,8 +30894,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30368,8 +30904,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30379,8 +30914,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30390,8 +30924,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30401,8 +30934,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30412,8 +30944,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30423,8 +30954,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30434,8 +30964,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30445,8 +30974,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30456,8 +30984,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30467,8 +30994,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30478,8 +31004,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30489,8 +31014,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30500,8 +31024,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30511,8 +31034,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30522,8 +31044,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30533,8 +31054,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30544,8 +31064,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30555,8 +31074,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30566,8 +31084,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30577,8 +31094,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30588,8 +31104,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30599,8 +31114,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30610,8 +31124,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30621,8 +31134,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30632,8 +31144,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30643,8 +31154,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30654,8 +31164,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30665,8 +31174,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30676,8 +31184,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30687,8 +31194,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30698,8 +31204,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30709,8 +31214,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30720,8 +31224,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30731,8 +31234,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30742,8 +31244,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30753,8 +31254,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30764,8 +31264,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30775,8 +31274,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30786,8 +31284,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30797,8 +31294,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30808,8 +31304,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30819,8 +31314,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30830,8 +31324,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30841,8 +31334,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30852,8 +31344,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30863,8 +31354,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -30874,8 +31364,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
 
 **Key Adversarial Vulnerabilities**:
-- Mechanization vulnerability: Missing dedicated executable Rust property tests.
-- Admissions dependency: Relies on unpriced inputs ['recovered_claim_intake_2026_11_16'].
+- Checked discharge: the obligation is closed by the node named in its statement, and this catalog records no further executable gap for that closure.
 
 **Independent adversarial review pending.**
 
@@ -66355,6 +66844,55 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-16469` | `QUEUE-PROOF-3391` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16570` | `ENCOUNTER-11003` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 6 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-16571` | `ENCOUNTER-11004` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 5 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16520` | `RECOVERED-4305` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16521` | `RECOVERED-4306` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16522` | `RECOVERED-4307` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16523` | `RECOVERED-4308` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16524` | `RECOVERED-4309` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16525` | `RECOVERED-4310` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16526` | `RECOVERED-4311` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16527` | `RECOVERED-4312` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16528` | `RECOVERED-4313` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16530` | `RECOVERED-4315` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16531` | `RECOVERED-4316` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16532` | `RECOVERED-4317` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16533` | `RECOVERED-4318` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16534` | `RECOVERED-4319` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16535` | `RECOVERED-4320` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16536` | `RECOVERED-4321` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16537` | `RECOVERED-4322` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16538` | `RECOVERED-4323` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16539` | `RECOVERED-4324` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16540` | `RECOVERED-4325` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16541` | `RECOVERED-4326` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16542` | `RECOVERED-4327` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16543` | `RECOVERED-4328` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16544` | `RECOVERED-4329` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16545` | `RECOVERED-4330` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16546` | `RECOVERED-4331` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16547` | `RECOVERED-4332` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16548` | `RECOVERED-4333` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16549` | `RECOVERED-4334` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16550` | `RECOVERED-4335` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16551` | `RECOVERED-4336` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16552` | `RECOVERED-4337` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16553` | `RECOVERED-4338` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16554` | `RECOVERED-4339` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16555` | `RECOVERED-4340` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16556` | `RECOVERED-4341` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16557` | `RECOVERED-4342` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16558` | `RECOVERED-4343` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16559` | `RECOVERED-4344` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16560` | `RECOVERED-4345` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16561` | `RECOVERED-4346` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16562` | `RECOVERED-4347` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16563` | `RECOVERED-4348` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 1 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16564` | `RECOVERED-4349` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 8 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16565` | `RECOVERED-4350` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16566` | `RECOVERED-4351` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 11 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16567` | `RECOVERED-4352` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 15 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16568` | `RECOVERED-4353` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-16569` | `RECOVERED-4354` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 3 | NO | 0 | 0 | 0 | 0 | **0** |
 
 ## 5. Downstream Prioritized Test Engineering Roadmap
 

@@ -8183,6 +8183,17 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.RecoveredStructures",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/RecoveredStructures.lean",
+      "receipt": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+      "theorems_checked": 107,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -83939,10 +83950,10 @@
       "id": "OWE-4305",
       "code": "INTAKE-4305",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Gell-Mann-Hartle two-history integer residual (d11+d22+2 d12)-(d11+d22) = 2 d12, zero iff d12=0, nonzero \u2026",
-      "statement": "Recovered claim (low value): Gell-Mann-Hartle two-history integer residual (d11+d22+2 d12)-(d11+d22) = 2 d12, zero iff d12=0, nonzero iff d12 != 0 (gellMannDecoherencePrimitiveDifference_eq_offdiagonal, _eq_zero_iff, _ne_zero_iff) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_043 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16520. Recovered claim (low value): Gell-Mann-Hartle two-history integer residual (d11+d22+2 d12)-(d11+d22) = 2 d12, zero iff d12=0, nonzero iff d12 != 0 (gellMannDecoherencePrimitiveDifference_eq_offdiagonal, _eq_zero_iff, _ne_zero_iff) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_043 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -83956,7 +83967,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -83964,10 +83976,10 @@
       "id": "OWE-4306",
       "code": "INTAKE-4306",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "interferencePrimitiveDifference w1 w2 d = d; nonzero when d != 0 (interference_nonzero_of_delta_nonzero; \u2026",
-      "statement": "Recovered claim (low value): interferencePrimitiveDifference w1 w2 d = d; nonzero when d != 0 (interference_nonzero_of_delta_nonzero; integer subtraction only) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_060 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16521. Recovered claim (low value): interferencePrimitiveDifference w1 w2 d = d; nonzero when d != 0 (interference_nonzero_of_delta_nonzero; integer subtraction only) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_060 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -83981,7 +83993,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -83989,10 +84002,10 @@
       "id": "OWE-4307",
       "code": "INTAKE-4307",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "product defect w_ab*total - marg_a*marg_b nonzero when unequal (product_defect_nonzero_of_nonfactor; \u2026",
-      "statement": "Recovered claim (low value): product defect w_ab*total - marg_a*marg_b nonzero when unequal (product_defect_nonzero_of_nonfactor; integer arithmetic only) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_070 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16522. Recovered claim (low value): product defect w_ab*total - marg_a*marg_b nonzero when unequal (product_defect_nonzero_of_nonfactor; integer arithmetic only) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_070 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84006,7 +84019,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84014,10 +84028,10 @@
       "id": "OWE-4308",
       "code": "INTAKE-4308",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "cptp trace-norm residual dist_orig - dist_cptp nonzero when dist_orig > dist_cptp \u2026",
-      "statement": "Recovered claim (low value): cptp trace-norm residual dist_orig - dist_cptp nonzero when dist_orig > dist_cptp (cptp_trace_norm_nonzero_of_residual) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_080 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16523. Recovered claim (low value): cptp trace-norm residual dist_orig - dist_cptp nonzero when dist_orig > dist_cptp (cptp_trace_norm_nonzero_of_residual) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_080 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84031,7 +84045,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84039,10 +84054,10 @@
       "id": "OWE-4309",
       "code": "INTAKE-4309",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "authority non-promotion residual derived_score - auth_sealed nonzero when unequal \u2026",
-      "statement": "Recovered claim (low value): authority non-promotion residual derived_score - auth_sealed nonzero when unequal (authority_non_promotion_nonzero_of_unsealed) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_090 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16524. Recovered claim (low value): authority non-promotion residual derived_score - auth_sealed nonzero when unequal (authority_non_promotion_nonzero_of_unsealed) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_090 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84056,7 +84071,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84064,10 +84080,10 @@
       "id": "OWE-4310",
       "code": "INTAKE-4310",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "threshold repair residual physical_defects - repair_absorbed nonzero when > \u2026",
-      "statement": "Recovered claim (low value): threshold repair residual physical_defects - repair_absorbed nonzero when > (threshold_repair_nonzero_of_unabsorbed) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_100 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16525. Recovered claim (low value): threshold repair residual physical_defects - repair_absorbed nonzero when > (threshold_repair_nonzero_of_unabsorbed) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_100 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84081,7 +84097,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84089,10 +84106,10 @@
       "id": "OWE-4311",
       "code": "INTAKE-4311",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "holonomy residual flat_hol - nonabelian_hol nonzero when unequal (holonomy_curvature_nonzero_of_nonabelian)",
-      "statement": "Recovered claim (low value): holonomy residual flat_hol - nonabelian_hol nonzero when unequal (holonomy_curvature_nonzero_of_nonabelian) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_110 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16526. Recovered claim (low value): holonomy residual flat_hol - nonabelian_hol nonzero when unequal (holonomy_curvature_nonzero_of_nonabelian) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_110 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84106,7 +84123,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84114,10 +84132,10 @@
       "id": "OWE-4312",
       "code": "INTAKE-4312",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "classical limit residual phase_state - classical_proj nonzero when unequal \u2026",
-      "statement": "Recovered claim (low value): classical limit residual phase_state - classical_proj nonzero when unequal (classical_limit_nonzero_of_unprojected) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_112 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16527. Recovered claim (low value): classical limit residual phase_state - classical_proj nonzero when unequal (classical_limit_nonzero_of_unprojected) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_112 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84131,7 +84149,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84139,10 +84158,10 @@
       "id": "OWE-4313",
       "code": "INTAKE-4313",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "contextuality residual local_prod - global_target nonzero when unequal \u2026",
-      "statement": "Recovered claim (low value): contextuality residual local_prod - global_target nonzero when unequal (contextuality_nonzero_of_parity_failure) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_120 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16528. Recovered claim (low value): contextuality residual local_prod - global_target nonzero when unequal (contextuality_nonzero_of_parity_failure) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), QM_120 section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84156,7 +84175,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84164,10 +84184,10 @@
       "id": "OWE-4314",
       "code": "INTAKE-4314",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Setoid-valued delta descent: delta factors to Quotient S iff DeltaCongruentMod S \u2026",
-      "statement": "Recovered claim (low value): Setoid-valued delta descent: delta factors to Quotient S iff DeltaCongruentMod S (deltaFactorMod_exists_iff_deltaCongruentMod) with no-factor witnesses Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 145-219. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16400. Recovered claim (low value): Setoid-valued delta descent: delta factors to Quotient S iff DeltaCongruentMod S (deltaFactorMod_exists_iff_deltaCongruentMod) with no-factor witnesses Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 145-219. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84181,7 +84201,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84189,10 +84210,10 @@
       "id": "OWE-4315",
       "code": "INTAKE-4315",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Coarsening the output setoid S->T preserves DeltaCongruentMod and existence of the delta factor \u2026",
-      "statement": "Recovered claim (low value): Coarsening the output setoid S->T preserves DeltaCongruentMod and existence of the delta factor (deltaCongruentMod_of_setoid_imp, deltaFactorMod_exists_of_setoid_imp) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 221-263. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16530. Recovered claim (low value): Coarsening the output setoid S->T preserves DeltaCongruentMod and existence of the delta factor (deltaCongruentMod_of_setoid_imp, deltaFactorMod_exists_of_setoid_imp) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 221-263. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84206,7 +84227,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84214,10 +84236,10 @@
       "id": "OWE-4316",
       "code": "INTAKE-4316",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Counterexample boolAllZeroNonconstant (delta x y = x, all zero): not DeltaCongruent, delta and identity \u2026",
-      "statement": "Recovered claim (low value): Counterexample boolAllZeroNonconstant (delta x y = x, all zero): not DeltaCongruent, delta and identity classifier do not factor through the one-class quotient Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 265-295, 676-692. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16531. Recovered claim (low value): Counterexample boolAllZeroNonconstant (delta x y = x, all zero): not DeltaCongruent, delta and identity classifier do not factor through the one-class quotient Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 265-295, 676-692. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84231,7 +84253,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84239,10 +84262,10 @@
       "id": "OWE-4317",
       "code": "INTAKE-4317",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Setoid-valued invariant descent: phi factors to Quotient S iff InvariantCongruentMod; setoid coarsening \u2026",
-      "statement": "Recovered claim (low value): Setoid-valued invariant descent: phi factors to Quotient S iff InvariantCongruentMod; setoid coarsening preserves it; product-setoid pair iff componentwise (invariantFactorMod_exists_iff_..., invariantFactorMod_pair_exists_iff_component_factors) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 533-673. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16532. Recovered claim (low value): Setoid-valued invariant descent: phi factors to Quotient S iff InvariantCongruentMod; setoid coarsening preserves it; product-setoid pair iff componentwise (invariantFactorMod_exists_iff_..., invariantFactorMod_pair_exists_iff_component_factors) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 533-673. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84256,7 +84279,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84264,10 +84288,10 @@
       "id": "OWE-4318",
       "code": "INTAKE-4318",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Mod-setoid local green / global red: phi InvariantCongruentMod S but psi not mod T gives S-factor and no \u2026",
-      "statement": "Recovered claim (low value): Mod-setoid local green / global red: phi InvariantCongruentMod S but psi not mod T gives S-factor and no product-setoid factor (localGreenGlobalRed_pair_mod_obstruction[_of_witness]) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 645-673. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16533. Recovered claim (low value): Mod-setoid local green / global red: phi InvariantCongruentMod S but psi not mod T gives S-factor and no product-setoid factor (localGreenGlobalRed_pair_mod_obstruction[_of_witness]) Read in dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean (sha256 befd30cb8ff4), lines 645-673. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: dag/derivations/integration/recovered_sources/archive/short_kernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84281,7 +84305,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84289,10 +84314,10 @@
       "id": "OWE-4319",
       "code": "INTAKE-4319",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "R2L_wf, R2F_wf: the two Challenge 3 regimes are well formed.",
-      "statement": "Recovered claim (low value): R2L_wf, R2F_wf: the two Challenge 3 regimes are well formed. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean (sha256 bcd7c7f9bbc6), lines 211-215. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean:R2L_wf) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16534. Recovered claim (low value): R2L_wf, R2F_wf: the two Challenge 3 regimes are well formed. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean (sha256 bcd7c7f9bbc6), lines 211-215. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean:R2L_wf) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84306,7 +84331,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84314,10 +84340,10 @@
       "id": "OWE-4320",
       "code": "INTAKE-4320",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "index_le_strict_mono: a strictly increasing Nat sequence satisfies i <= f i.",
-      "statement": "Recovered claim (low value): index_le_strict_mono: a strictly increasing Nat sequence satisfies i <= f i. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean (sha256 66cb3367a331), line 15. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean:index_le_strict_mono) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16535. Recovered claim (low value): index_le_strict_mono: a strictly increasing Nat sequence satisfies i <= f i. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean (sha256 66cb3367a331), line 15. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean:index_le_strict_mono) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84331,7 +84357,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84339,10 +84366,10 @@
       "id": "OWE-4321",
       "code": "INTAKE-4321",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "strict_bounded_length: if f strictly increases on L rounds and stays <= B then L <= B + 1.",
-      "statement": "Recovered claim (low value): strict_bounded_length: if f strictly increases on L rounds and stays <= B then L <= B + 1. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean (sha256 66cb3367a331), line 30. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean:strict_bounded_length) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16536. Recovered claim (low value): strict_bounded_length: if f strictly increases on L rounds and stays <= B then L <= B + 1. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean (sha256 66cb3367a331), line 30. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean:strict_bounded_length) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84356,7 +84383,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84364,10 +84392,10 @@
       "id": "OWE-4322",
       "code": "INTAKE-4322",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "no_supply_round_bound: instance B = n(n-1)/2 gives L <= n(n-1)/2 + 1 (conditional on supplied measure \u2026",
-      "statement": "Recovered claim (low value): no_supply_round_bound: instance B = n(n-1)/2 gives L <= n(n-1)/2 + 1 (conditional on supplied measure hypotheses). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean (sha256 66cb3367a331), line 53. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean:no_supply_round_bound) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16537. Recovered claim (low value): no_supply_round_bound: instance B = n(n-1)/2 gives L <= n(n-1)/2 + 1 (conditional on supplied measure hypotheses). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean (sha256 66cb3367a331), line 53. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean:no_supply_round_bound) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84381,7 +84409,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84389,10 +84418,10 @@
       "id": "OWE-4323",
       "code": "INTAKE-4323",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "applyDelta_ext: delta application maps RegimeExt-related regimes to OptExt-related results.",
-      "statement": "Recovered claim (low value): applyDelta_ext: delta application maps RegimeExt-related regimes to OptExt-related results. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean (sha256 a076e389830e), line 129. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean:applyDelta_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16538. Recovered claim (low value): applyDelta_ext: delta application maps RegimeExt-related regimes to OptExt-related results. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean (sha256 a076e389830e), line 129. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean:applyDelta_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84406,7 +84435,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84414,10 +84444,10 @@
       "id": "OWE-4324",
       "code": "INTAKE-4324",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "derivable_ext and wfCtx_ext: derivability and context well-formedness are membership-extensional.",
-      "statement": "Recovered claim (low value): derivable_ext and wfCtx_ext: derivability and context well-formedness are membership-extensional. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean (sha256 a076e389830e), lines 50, 56. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean:derivable_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16539. Recovered claim (low value): derivable_ext and wfCtx_ext: derivability and context well-formedness are membership-extensional. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean (sha256 a076e389830e), lines 50, 56. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean:derivable_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84431,7 +84461,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84439,10 +84470,10 @@
       "id": "OWE-4325",
       "code": "INTAKE-4325",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "collapsed_ext / separable_ext: collapse and separability are invariant under RegimeExt (equal data, forms; \u2026",
-      "statement": "Recovered claim (low value): collapsed_ext / separable_ext: collapse and separability are invariant under RegimeExt (equal data, forms; insts, rules, reqs equal as sets). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean (sha256 a076e389830e), lines 62, 74. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean:collapsed_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16540. Recovered claim (low value): collapsed_ext / separable_ext: collapse and separability are invariant under RegimeExt (equal data, forms; insts, rules, reqs equal as sets). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean (sha256 a076e389830e), lines 62, 74. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean:collapsed_ext) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84456,7 +84487,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84464,10 +84496,10 @@
       "id": "OWE-4326",
       "code": "INTAKE-4326",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "renameForms_gf: acting by (sigma.g, sigma.f) after (sigma.f, sigma.g) is the identity on regimes with \u2026",
-      "statement": "Recovered claim (low value): renameForms_gf: acting by (sigma.g, sigma.f) after (sigma.f, sigma.g) is the identity on regimes with |forms| = n. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean (sha256 2d9942d47483), line 120. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean:renameForms_gf) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16541. Recovered claim (low value): renameForms_gf: acting by (sigma.g, sigma.f) after (sigma.f, sigma.g) is the identity on regimes with |forms| = n. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean (sha256 2d9942d47483), line 120. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean:renameForms_gf) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84481,7 +84513,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84489,10 +84522,10 @@
       "id": "OWE-4327",
       "code": "INTAKE-4327",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "renameForms_arity: a form at i keeps its arity at phi i when phi i is in range and g (phi i) = i.",
-      "statement": "Recovered claim (low value): renameForms_arity: a form at i keeps its arity at phi i when phi i is in range and g (phi i) = i. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean (sha256 2d9942d47483), line 90. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean:renameForms_arity) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16542. Recovered claim (low value): renameForms_arity: a form at i keeps its arity at phi i when phi i is in range and g (phi i) = i. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean (sha256 2d9942d47483), line 90. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean:renameForms_arity) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84506,7 +84539,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84514,10 +84548,10 @@
       "id": "OWE-4328",
       "code": "INTAKE-4328",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "collapsed_congr: regimes agreeing on forms, data, insts, rules collapse the same pairs (reqs irrelevant).",
-      "statement": "Recovered claim (low value): collapsed_congr: regimes agreeing on forms, data, insts, rules collapse the same pairs (reqs irrelevant). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormTransport.lean (sha256 00129c45c7d9), line 165. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormTransport.lean:collapsed_congr) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16543. Recovered claim (low value): collapsed_congr: regimes agreeing on forms, data, insts, rules collapse the same pairs (reqs irrelevant). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormTransport.lean (sha256 00129c45c7d9), line 165. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormTransport.lean:collapsed_congr) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84531,7 +84565,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormTransport.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormTransport.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84539,10 +84574,10 @@
       "id": "OWE-4329",
       "code": "INTAKE-4329",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "extension_retract_replay: projecting the panel-extended replay of base events equals sealed replay (Omega \u2026",
-      "statement": "Recovered claim (low value): extension_retract_replay: projecting the panel-extended replay of base events equals sealed replay (Omega extension_retract_to_U0 is for a different extension). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean (sha256 f59ab72fb947), line 157. The reader could not decide whether a node carries it (DER-16 partial (different CWorld extension)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16544. Recovered claim (low value): extension_retract_replay: projecting the panel-extended replay of base events equals sealed replay (Omega extension_retract_to_U0 is for a different extension). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean (sha256 f59ab72fb947), line 157. The reader could not decide whether a node carries it (DER-16 partial (different CWorld extension)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84556,7 +84591,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84564,10 +84600,10 @@
       "id": "OWE-4330",
       "code": "INTAKE-4330",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "retract_section: the empty-panel injection followed by projection is the identity.",
-      "statement": "Recovered claim (low value): retract_section: the empty-panel injection followed by projection is the identity. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean (sha256 f59ab72fb947), line 168. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean:retract_section) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16545. Recovered claim (low value): retract_section: the empty-panel injection followed by projection is the identity. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean (sha256 f59ab72fb947), line 168. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean:retract_section) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84581,7 +84617,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84589,10 +84626,10 @@
       "id": "OWE-4331",
       "code": "INTAKE-4331",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Iso.of_components: equal data and forms plus equal membership of insts, rules and ordered reqs gives an \u2026",
-      "statement": "Recovered claim (low value): Iso.of_components: equal data and forms plus equal membership of insts, rules and ordered reqs gives an Iso by identity maps (list-reorder step). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoBridge.lean (sha256 0966790644be), line 37. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoBridge.lean:Iso.of_components) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16546. Recovered claim (low value): Iso.of_components: equal data and forms plus equal membership of insts, rules and ordered reqs gives an Iso by identity maps (list-reorder step). Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoBridge.lean (sha256 0966790644be), line 37. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoBridge.lean:Iso.of_components) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84606,7 +84643,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoBridge.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoBridge.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84614,10 +84652,10 @@
       "id": "OWE-4332",
       "code": "INTAKE-4332",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "mapReq_eq_sortPair and sortPair_map_sortPair: the requirement action is sortPair of mapped endpoints; \u2026",
-      "statement": "Recovered claim (low value): mapReq_eq_sortPair and sortPair_map_sortPair: the requirement action is sortPair of mapped endpoints; sorting before mapping does not change the sorted image. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean (sha256 b164133df00c), lines 65, 70. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean:mapReq_eq_sortPair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16547. Recovered claim (low value): mapReq_eq_sortPair and sortPair_map_sortPair: the requirement action is sortPair of mapped endpoints; sorting before mapping does not change the sorted image. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean (sha256 b164133df00c), lines 65, 70. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean:mapReq_eq_sortPair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84631,7 +84669,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84639,10 +84678,10 @@
       "id": "OWE-4333",
       "code": "INTAKE-4333",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "factorization_preserves_invariance: a face factoring through a finer invariant face inherits every \u2026",
-      "statement": "Recovered claim (low value): factorization_preserves_invariance: a face factoring through a finer invariant face inherits every represented symmetry. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean (sha256 ed8dc6b74af7), line 35. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean:factorization_preserves_invariance) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16548. Recovered claim (low value): factorization_preserves_invariance: a face factoring through a finer invariant face inherits every represented symmetry. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean (sha256 ed8dc6b74af7), line 35. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean:factorization_preserves_invariance) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84656,7 +84695,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84664,10 +84704,10 @@
       "id": "OWE-4334",
       "code": "INTAKE-4334",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "applyDelta_dropRules: if applyDelta r delta = some s, then the rule-free delta over any replacement rule \u2026",
-      "statement": "Recovered claim (low value): applyDelta_dropRules: if applyDelta r delta = some s, then the rule-free delta over any replacement rule field rs gives s with rules := rs. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean (sha256 7c0a1c1eb729), line 100. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean:applyDelta_dropRules) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16549. Recovered claim (low value): applyDelta_dropRules: if applyDelta r delta = some s, then the rule-free delta over any replacement rule field rs gives s with rules := rs. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean (sha256 7c0a1c1eb729), line 100. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean:applyDelta_dropRules) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84681,7 +84721,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84689,10 +84730,10 @@
       "id": "OWE-4335",
       "code": "INTAKE-4335",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "applyDelta_rules_mono: delta application never removes a rule.",
-      "statement": "Recovered claim (low value): applyDelta_rules_mono: delta application never removes a rule. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean (sha256 7c0a1c1eb729), line 75. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean:applyDelta_rules_mono) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16550. Recovered claim (low value): applyDelta_rules_mono: delta application never removes a rule. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean (sha256 7c0a1c1eb729), line 75. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean:applyDelta_rules_mono) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84706,7 +84747,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84714,10 +84756,10 @@
       "id": "OWE-4336",
       "code": "INTAKE-4336",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "renameRegimeR_inv_pair: the reqs-carrying action is cancelled by a two-sided inverse on regimes with \u2026",
-      "statement": "Recovered claim (low value): renameRegimeR_inv_pair: the reqs-carrying action is cancelled by a two-sided inverse on regimes with ordered requirements. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), line 552. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:renameRegimeR_inv_pair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16551. Recovered claim (low value): renameRegimeR_inv_pair: the reqs-carrying action is cancelled by a two-sided inverse on regimes with ordered requirements. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), line 552. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:renameRegimeR_inv_pair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84731,7 +84773,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84739,10 +84782,10 @@
       "id": "OWE-4337",
       "code": "INTAKE-4337",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "stepE_impose_rename: the imposition step commutes with the reqs-carrying action on well-formed requirements.",
-      "statement": "Recovered claim (low value): stepE_impose_rename: the imposition step commutes with the reqs-carrying action on well-formed requirements. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), line 635. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:stepE_impose_rename) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16552. Recovered claim (low value): stepE_impose_rename: the imposition step commutes with the reqs-carrying action on well-formed requirements. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), line 635. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:stepE_impose_rename) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84756,7 +84799,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84764,10 +84808,10 @@
       "id": "OWE-4338",
       "code": "INTAKE-4338",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "validCount_rename: countP of valid responses over a caller-supplied list transports with caller-supplied \u2026",
-      "statement": "Recovered claim (low value): validCount_rename: countP of valid responses over a caller-supplied list transports with caller-supplied deciders. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), line 937. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:validCount_rename) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16553. Recovered claim (low value): validCount_rename: countP of valid responses over a caller-supplied list transports with caller-supplied deciders. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), line 937. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:validCount_rename) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84781,7 +84825,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84789,10 +84834,10 @@
       "id": "OWE-4339",
       "code": "INTAKE-4339",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "respond_reqs_ordered and applyDelta_reqs: no delta item touches reqs, so ordered requirements survive a round.",
-      "statement": "Recovered claim (low value): respond_reqs_ordered and applyDelta_reqs: no delta item touches reqs, so ordered requirements survive a round. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), lines 393, 682. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:respond_reqs_ordered) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16554. Recovered claim (low value): respond_reqs_ordered and applyDelta_reqs: no delta item touches reqs, so ordered requirements survive a round. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), lines 393, 682. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:respond_reqs_ordered) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84806,7 +84851,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84814,10 +84860,10 @@
       "id": "OWE-4340",
       "code": "INTAKE-4340",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "mapItem_length and formAritySum_map: the item action preserves item count and new-form arity sum.",
-      "statement": "Recovered claim (low value): mapItem_length and formAritySum_map: the item action preserves item count and new-form arity sum. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), lines 905, 918. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:formAritySum_map) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16555. Recovered claim (low value): mapItem_length and formAritySum_map: the item action preserves item count and new-form arity sum. Read in dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), lines 905, 918. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean:formAritySum_map) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84831,7 +84877,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84839,10 +84886,10 @@
       "id": "OWE-4341",
       "code": "INTAKE-4341",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "reverseEdge (reverseEdge e) = e (edge_involution_law)",
-      "statement": "Recovered claim (low value): reverseEdge (reverseEdge e) = e (edge_involution_law) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean (sha256 f9cc8da1bf68), line 27. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16556. Recovered claim (low value): reverseEdge (reverseEdge e) = e (edge_involution_law) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean (sha256 f9cc8da1bf68), line 27. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84856,7 +84903,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84864,10 +84912,10 @@
       "id": "OWE-4342",
       "code": "INTAKE-4342",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Nil case: concatPath (reversePath nil) (reversePath p) = reversePath p (path_concatenation_contravariant_nil)",
-      "statement": "Recovered claim (low value): Nil case: concatPath (reversePath nil) (reversePath p) = reversePath p (path_concatenation_contravariant_nil) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean (sha256 f9cc8da1bf68), line 47. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16557. Recovered claim (low value): Nil case: concatPath (reversePath nil) (reversePath p) = reversePath p (path_concatenation_contravariant_nil) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean (sha256 f9cc8da1bf68), line 47. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84881,7 +84929,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84889,10 +84938,10 @@
       "id": "OWE-4343",
       "code": "INTAKE-4343",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Star-reduction from a normal form is trivial (starStep_from_nf)",
-      "statement": "Recovered claim (low value): Star-reduction from a normal form is trivial (starStep_from_nf) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), line 190. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16558. Recovered claim (low value): Star-reduction from a normal form is trivial (starStep_from_nf) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), line 190. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84906,7 +84955,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84914,10 +84964,10 @@
       "id": "OWE-4344",
       "code": "INTAKE-4344",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Under R_mut={ab->a, bc->c}, both redexes of abc give ac, which is a normal form; the peak joins \u2026",
-      "statement": "Recovered claim (low value): Under R_mut={ab->a, bc->c}, both redexes of abc give ac, which is a normal form; the peak joins (adv_qm_h12_confluence_flip, confluence_flip_diamond) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 202-268. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16559. Recovered claim (low value): Under R_mut={ab->a, bc->c}, both redexes of abc give ac, which is a normal form; the peak joins (adv_qm_h12_confluence_flip, confluence_flip_diamond) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 202-268. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84931,7 +84981,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84939,10 +84990,10 @@
       "id": "OWE-4345",
       "code": "INTAKE-4345",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Toy mixer hashStep collides: hashStep 0 0 0 = hashStep 1000000007 0 0 (toy_hash_has_collision)",
-      "statement": "Recovered claim (low value): Toy mixer hashStep collides: hashStep 0 0 0 = hashStep 1000000007 0 0 (toy_hash_has_collision) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean (sha256 47f9674935d4), line 118. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16560. Recovered claim (low value): Toy mixer hashStep collides: hashStep 0 0 0 = hashStep 1000000007 0 0 (toy_hash_has_collision) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean (sha256 47f9674935d4), line 118. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84956,7 +85007,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84964,10 +85016,10 @@
       "id": "OWE-4346",
       "code": "INTAKE-4346",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "A valid step strictly decreases remaining fuel (fuel_strictly_decreases)",
-      "statement": "Recovered claim (low value): A valid step strictly decreases remaining fuel (fuel_strictly_decreases) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean (sha256 47f9674935d4), line 52. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16561. Recovered claim (low value): A valid step strictly decreases remaining fuel (fuel_strictly_decreases) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean (sha256 47f9674935d4), line 52. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -84981,7 +85033,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -84989,10 +85042,10 @@
       "id": "OWE-4347",
       "code": "INTAKE-4347",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "A ValidTrace of length n satisfies last.fuel + n = first.fuel, hence n <= initial fuel, stepIndex advances \u2026",
-      "statement": "Recovered claim (low value): A ValidTrace of length n satisfies last.fuel + n = first.fuel, hence n <= initial fuel, stepIndex advances by n, and no positive-length trace starts at zero fuel (trace_fuel_accounting, execution_bounded_by_fuel, valid_trace_step_index, no_step_from_zero_fuel) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean (sha256 47f9674935d4), lines 66-105. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16562. Recovered claim (low value): A ValidTrace of length n satisfies last.fuel + n = first.fuel, hence n <= initial fuel, stepIndex advances by n, and no positive-length trace starts at zero fuel (trace_fuel_accounting, execution_bounded_by_fuel, valid_trace_step_index, no_step_from_zero_fuel) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean (sha256 47f9674935d4), lines 66-105. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85006,7 +85059,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -85014,10 +85068,10 @@
       "id": "OWE-4348",
       "code": "INTAKE-4348",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Division respects equivalence on representatives (exact_rat_div_sound)",
-      "statement": "Recovered claim (low value): Division respects equivalence on representatives (exact_rat_div_sound) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean (sha256 0589343819d4), line 205. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16563. Recovered claim (low value): Division respects equivalence on representatives (exact_rat_div_sound) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean (sha256 0589343819d4), line 205. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85031,7 +85085,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -85039,10 +85094,10 @@
       "id": "OWE-4349",
       "code": "INTAKE-4349",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Cross-multiplication on Frac is an equivalence and add, neg, mul, inv (invPair, zero to zero) and \u2026",
-      "statement": "Recovered claim (low value): Cross-multiplication on Frac is an equivalence and add, neg, mul, inv (invPair, zero to zero) and positivity respect it, so QN = Quotient Frac.setoid carries well-defined field operations (eqv_trans, add_respects, mul_respects, inv_respects, pos_respects) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean (sha256 0589343819d4), lines 28-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16564. Recovered claim (low value): Cross-multiplication on Frac is an equivalence and add, neg, mul, inv (invPair, zero to zero) and positivity respect it, so QN = Quotient Frac.setoid carries well-defined field operations (eqv_trans, add_respects, mul_respects, inv_respects, pos_respects) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean (sha256 0589343819d4), lines 28-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85056,7 +85111,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -85064,10 +85120,10 @@
       "id": "OWE-4350",
       "code": "INTAKE-4350",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "QN field law: x != 0 implies x * x^-1 = 1, 0^-1 = 0 (mul_inv_cancel, inv_zero)",
-      "statement": "Recovered claim (low value): QN field law: x != 0 implies x * x^-1 = 1, 0^-1 = 0 (mul_inv_cancel, inv_zero) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean (sha256 f2a045283f58), lines 152-185. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16565. Recovered claim (low value): QN field law: x != 0 implies x * x^-1 = 1, 0^-1 = 0 (mul_inv_cancel, inv_zero) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean (sha256 f2a045283f58), lines 152-185. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85081,7 +85137,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -85089,10 +85146,10 @@
       "id": "OWE-4351",
       "code": "INTAKE-4351",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "QN positive cone: Pos closed under + and *, exactly one of Pos x, x=0, Pos(-x); lt irreflexive, \u2026",
-      "statement": "Recovered claim (low value): QN positive cone: Pos closed under + and *, exactly one of Pos x, x=0, Pos(-x); lt irreflexive, transitive, trichotomous, translation invariant; 0<x,0<y implies 0<xy (trichotomy, not_pos_and_pos_neg, lt_trans, lt_trichotomy, add_lt_add_right, mul_pos) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean (sha256 f2a045283f58), lines 187-290. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16566. Recovered claim (low value): QN positive cone: Pos closed under + and *, exactly one of Pos x, x=0, Pos(-x); lt irreflexive, transitive, trichotomous, translation invariant; 0<x,0<y implies 0<xy (trichotomy, not_pos_and_pos_neg, lt_trans, lt_trichotomy, add_lt_add_right, mul_pos) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean (sha256 f2a045283f58), lines 187-290. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85106,7 +85163,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -85114,10 +85172,10 @@
       "id": "OWE-4352",
       "code": "INTAKE-4352",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "QN is a commutative ring: add/mul comm, assoc, identities, additive inverse, distributivity, 0 != 1 \u2026",
-      "statement": "Recovered claim (low value): QN is a commutative ring: add/mul comm, assoc, identities, additive inverse, distributivity, 0 != 1 (add_comm ... zero_ne_one), propext and Quot.sound only Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean (sha256 f2a045283f58), lines 22-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16567. Recovered claim (low value): QN is a commutative ring: add/mul comm, assoc, identities, additive inverse, distributivity, 0 != 1 (add_comm ... zero_ne_one), propext and Quot.sound only Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean (sha256 f2a045283f58), lines 22-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85131,7 +85189,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -85139,10 +85198,10 @@
       "id": "OWE-4353",
       "code": "INTAKE-4353",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "det [[x]] = x and det [[a,b],[c,d]] = a*d - b*c for the Laplace-expansion det over QN (det_one_by_one, \u2026",
-      "statement": "Recovered claim (low value): det [[x]] = x and det [[a,b],[c,d]] = a*d - b*c for the Laplace-expansion det over QN (det_one_by_one, det_two_by_two) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Linear.lean (sha256 97c308cfdd71), lines 57-63. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16568. Recovered claim (low value): det [[x]] = x and det [[a,b],[c,d]] = a*d - b*c for the Laplace-expansion det over QN (det_one_by_one, det_two_by_two) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Linear.lean (sha256 97c308cfdd71), lines 57-63. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85156,7 +85215,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Linear.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Linear.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -85164,10 +85224,10 @@
       "id": "OWE-4354",
       "code": "INTAKE-4354",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "expressivityNorm [] = 0, cons law, nonnegativity (definitional)",
-      "statement": "Recovered claim (low value): expressivityNorm [] = 0, cons law, nonnegativity (definitional) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Expressivity.lean (sha256 cb6ea864c35a), lines 46-55. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16569. Recovered claim (low value): expressivityNorm [] = 0, cons law, nonnegativity (definitional) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Expressivity.lean (sha256 cb6ea864c35a), lines 46-55. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -85181,7 +85241,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Expressivity.lean"
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Expressivity.lean",
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md"
         ]
       }
     },
@@ -142859,6 +142920,1534 @@
           "experiments/gerunds_reunion_astra/docs/tally_and_experience.md"
         ]
       }
+    },
+    {
+      "id": "DER-16520",
+      "code": "RECOVERED-4305",
+      "title": "Two-history integer residual",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The two-history residual on integers equals twice the off-diagonal entry. It vanishes exactly when that entry vanishes and is nonzero exactly when the entry is nonzero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "gellMannDecoherencePrimitiveDifference_eq_offdiagonal",
+          "gellMannDecoherencePrimitiveDifference_eq_zero_iff",
+          "gellMannDecoherencePrimitiveDifference_ne_zero_iff"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16521",
+      "code": "RECOVERED-4306",
+      "title": "Cancellation of the two diagonal weights",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For integer weights w\u2081 and w\u2082, subtracting their sum from w\u2081+w\u2082+d gives d. A nonzero d gives a nonzero residual.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "interferencePrimitiveDifference_eq",
+          "interference_nonzero_of_delta_nonzero"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16522",
+      "code": "RECOVERED-4307",
+      "title": "Unequal integer products give a nonzero defect",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For integer inputs with w_ab\u00b7total \u2260 marg_a\u00b7marg_b, the difference of these products is nonzero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "product_defect_nonzero_of_nonfactor"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16523",
+      "code": "RECOVERED-4308",
+      "title": "Positive difference of two integer distance readings",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For integer readings dist_orig > dist_cptp, their difference is nonzero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "cptp_trace_norm_nonzero_of_residual"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16524",
+      "code": "RECOVERED-4309",
+      "title": "Difference of unequal integer scores",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For unequal integer readings derived_score and auth_sealed, their difference is nonzero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "authority_non_promotion_nonzero_of_unsealed"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16525",
+      "code": "RECOVERED-4310",
+      "title": "Difference of ordered integer defect counts",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For integer counts physical_defects > repair_absorbed, their difference is nonzero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "threshold_repair_nonzero_of_unabsorbed"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16526",
+      "code": "RECOVERED-4311",
+      "title": "Difference of unequal integer holonomy readings",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For unequal integer readings flat_hol and nonabelian_hol, their difference is nonzero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "holonomy_curvature_nonzero_of_nonabelian"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16527",
+      "code": "RECOVERED-4312",
+      "title": "Difference of unequal integer projection readings",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For unequal integer readings phase_state and classical_proj, their difference is nonzero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "classical_limit_nonzero_of_unprojected"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16528",
+      "code": "RECOVERED-4313",
+      "title": "Difference of unequal integer parity readings",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For unequal integer readings local_prod and global_target, their difference is nonzero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "contextuality_nonzero_of_parity_failure"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16530",
+      "code": "RECOVERED-4315",
+      "title": "Coarsening the output relation of a delta",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "If S.r implies T.r for every pair of outputs, congruence of delta modulo S implies congruence modulo T, and existence of an S-valued quotient factor implies existence of a T-valued quotient factor.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "deltaCongruentMod_of_setoid_imp",
+          "deltaFactorMod_exists_of_setoid_imp"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16531",
+      "code": "RECOVERED-4316",
+      "title": "Two Boolean readings on one residual class",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the Boolean delta returning its first input with every output declared zero, delta fails congruence. Neither delta nor the Boolean identity classifier factors through the resulting one-class quotient.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "boolAllZeroNonconstant_not_deltaCongruent",
+          "boolAllZeroNonconstant_no_factorization",
+          "boolAllZeroNonconstant_no_invariant_factorization"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16532",
+      "code": "RECOVERED-4317",
+      "title": "Invariant descent under pairing and coarsening",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "An invariant factors from the residual quotient to the quotient by S exactly when it respects S on zero-related pairs. Coarsening S preserves congruence and the factor. A pair factors modulo the product setoid exactly when both component factors exist.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "invariantFactorMod_exists_iff_invariantCongruentMod",
+          "invariantCongruentMod_of_setoid_imp",
+          "invariantFactorMod_exists_of_setoid_imp",
+          "invariantFactorMod_pair_exists_iff_component_factors"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16533",
+      "code": "RECOVERED-4318",
+      "title": "One descending component and an obstructed pair",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Congruence of the first readout modulo S gives a local quotient factor. Failure of congruence of the second modulo T excludes a factor modulo the product setoid. Two zero-related representatives with T-unrelated second readings suffice.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "localGreenGlobalRed_pair_mod_obstruction",
+          "localGreenGlobalRed_pair_mod_obstruction_of_witness"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/archive/shared_kernel/primitive_difference.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16534",
+      "code": "RECOVERED-4319",
+      "title": "Well-formedness of the two Challenge 3 regimes",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Both concrete Challenge 3 regimes, R2L and R2F, satisfy the four clauses of Regime.wf.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "R2L_wf",
+          "R2F_wf"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16535",
+      "code": "RECOVERED-4320",
+      "title": "A strictly increasing natural sequence dominates its index",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For a natural-valued sequence strictly increasing at adjacent indices below L, i \u2264 f i for i < L. With strict increase at every adjacent pair, the bound holds at every natural index.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "index_le_strict_mono",
+          "index_le_of_strict"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16536",
+      "code": "RECOVERED-4321",
+      "title": "Length of a bounded increasing prefix",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "If f increases strictly at successive indices below L and f i \u2264 B for every i < L, then L \u2264 B+1.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "strict_bounded_length"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16537",
+      "code": "RECOVERED-4322",
+      "title": "Round bound for a supplied increasing measure",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "If f increases strictly at successive indices below L and f i \u2264 n\u00b7(n\u22121)/2 for each i < L, then L \u2264 n\u00b7(n\u22121)/2+1, with natural-number arithmetic.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "no_supply_round_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16538",
+      "code": "RECOVERED-4323",
+      "title": "Extensional regimes after delta application",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For RegimeExt-related inputs, applying the same list of delta items yields either two failures or two successful RegimeExt-related results.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "applyDelta_ext"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16539",
+      "code": "RECOVERED-4324",
+      "title": "Membership-extensional derivability and context formation",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Equal data counts, equal form tables and equal membership of instances, rules and requirements preserve derivability of each instance and well-formedness of each context.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "derivable_ext",
+          "wfCtx_ext"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16540",
+      "code": "RECOVERED-4325",
+      "title": "Collapse and separability under regime extensionality",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Under RegimeExt, each pair of natural indices is collapsed in one regime exactly when it is collapsed in the other. The same equivalence holds for separability.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "collapsed_ext",
+          "separable_ext"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16541",
+      "code": "RECOVERED-4326",
+      "title": "Cancellation of inverse form renamings",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A DRen of the form-table length acts on a regime by its forward and inverse maps. Applying the action with the maps interchanged recovers the regime.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "renameForms_gf"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16542",
+      "code": "RECOVERED-4327",
+      "title": "Arity at a renamed form index",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "If \u03c6 i is within the form table and g (\u03c6 i)=i, the renamed table at \u03c6 i has the original getD arity at i, using default zero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "renameForms_arity"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16543",
+      "code": "RECOVERED-4328",
+      "title": "Collapse depends only on data, forms, instances and rules",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Regimes with equal forms, data counts, instance lists and rule lists collapse exactly the same pairs. Their requirement fields may differ.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "collapsed_congr"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormTransport.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16544",
+      "code": "RECOVERED-4329",
+      "title": "Projection of a panel-extended replay",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For every list of base events and every panel-extended world, replaying the lifted base events and projecting equals sealed replay on the projected world.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "extension_retract_replay"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16545",
+      "code": "RECOVERED-4330",
+      "title": "Projection of the empty-panel section",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Projecting the world constructed from w and an empty panel gives w.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "retract_section"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16546",
+      "code": "RECOVERED-4331",
+      "title": "Identity isomorphism for membership-equal regimes",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Equal data counts and form tables, equal membership of instances, rules and requirements, and ordered requirement endpoints in each regime give an isomorphism whose four data and form maps are the identity.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "identity_iso_of_components"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoBridge.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16547",
+      "code": "RECOVERED-4332",
+      "title": "Sorted endpoints under the requirement action",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The requirement action sorts the mapped endpoints. Sorting before mapping gives the same sorted image for every map on natural indices.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "mapReq_eq_sortPair",
+          "sortPair_map_sortPair"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16548",
+      "code": "RECOVERED-4333",
+      "title": "Represented symmetries of a factored face",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On a list of natural indices D, if q factors through r on D, a map \u03c3 preserves D, and r is invariant under \u03c3 on D, then q is invariant under \u03c3 on D.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "factorization_preserves_invariance"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16549",
+      "code": "RECOVERED-4334",
+      "title": "Rule-free replay with a replacement rule field",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "If applying \u03b4 to r yields s, replacing r\u2019s rule field by any list rs and dropping rule items from \u03b4 yields s with its rule field replaced by rs.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "applyDelta_dropRules"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16550",
+      "code": "RECOVERED-4335",
+      "title": "Rules persist through a successful delta",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A successful delta from r to s preserves membership of every rule of r in s.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "applyDelta_rules_mono"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16551",
+      "code": "RECOVERED-4336",
+      "title": "Cancellation of datum renaming on ordered requirements",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "If g is a left inverse of f everywhere and every requirement in r has strictly ordered endpoints, applying the requirement-carrying renaming by f and then by g recovers r.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "renameRegimeR_inv_pair"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16552",
+      "code": "RECOVERED-4337",
+      "title": "Transport of a well-formed imposition step",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For a DRen on the data count, in-range ordered requirements and i < j < r.data, imposing the sorted image of (i,j) after renaming equals mapping the renaming over the original optional result.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "stepE_impose_rename"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16553",
+      "code": "RECOVERED-4338",
+      "title": "Counting valid responses after renaming",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For a DRen on the data count, bounded instance arguments, well-formed requirements and in-range response endpoints, a supplied list of deltas has the same valid-response count after transport. Both Boolean predicates must decide their respective validity relations.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "validCount_rename"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16554",
+      "code": "RECOVERED-4339",
+      "title": "Requirement preservation through delta and response",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Successful delta application preserves the complete requirements list. A successful response starting with strictly ordered requirements yields strictly ordered requirements.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "respond_reqs_ordered",
+          "applyDelta_reqs"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16555",
+      "code": "RECOVERED-4340",
+      "title": "Item count and new-form arity sum under renaming",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For every natural-index map and list of items, mapping the items preserves the list length and the sum of arities of new forms.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "mapItem_length",
+          "formAritySum_map"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16556",
+      "code": "RECOVERED-4341",
+      "title": "Edge reversal is an involution",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Reversing an edge twice recovers the original edge.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "edge_involution_law"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16557",
+      "code": "RECOVERED-4342",
+      "title": "Empty path on the left of a reversed path",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Concatenating the reversal of the empty path at the destination with the reversed path yields the reversed path.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "path_concatenation_contravariant_nil"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/AntimorphicInvolution.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16558",
+      "code": "RECOVERED-4343",
+      "title": "Reduction sequences from a normal form",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For any rule list over an alphabet with decidable equality, a reflexive-transitive reduction starting at a normal form has the same source and target.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "starStep_from_nf"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16559",
+      "code": "RECOVERED-4344",
+      "title": "The two reductions of abc join at the normal form ac",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Under ab\u2192a and bc\u2192c, the reductions of abc at positions zero and one both give ac. The word ac is normal for these rules, and the two results are joinable.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "step_r_mut_branch1",
+          "step_r_mut_branch2",
+          "ac_is_nf_mut",
+          "confluence_flip_diamond"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16560",
+      "code": "RECOVERED-4345",
+      "title": "An explicit collision for the modular teaching mixer",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the natural-number mixer with modulus 1000000007, prior digests zero and 1000000007 give the same output with both other inputs zero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "toy_hash_has_collision"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16561",
+      "code": "RECOVERED-4346",
+      "title": "Strict fuel decrease for a valid model step",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A valid model transition starts with positive fuel, consumes one unit and advances the step index by one. Its final fuel is strictly smaller.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "fuel_strictly_decreases"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16562",
+      "code": "RECOVERED-4347",
+      "title": "Exact fuel and step-index accounting along a valid trace",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For every ValidTrace of length n, final fuel plus n equals initial fuel, n is bounded by initial fuel, and the step index advances by n. A trace starting with zero fuel has length zero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "trace_fuel_accounting",
+          "execution_bounded_by_fuel",
+          "valid_trace_step_index",
+          "no_step_from_zero_fuel"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Demo3ProtocolInvariants.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16563",
+      "code": "RECOVERED-4348",
+      "title": "Representative independence of rational division",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For any two pairs of equivalent fraction representatives, multiplying each numerator fraction by the inverse of its denominator fraction gives equivalent representatives of the division result.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "exact_rat_div_sound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16564",
+      "code": "RECOVERED-4349",
+      "title": "Cross-multiplication and operations on fraction classes",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On fractions with positive natural denominators, cross-multiplication is an equivalence. Addition, negation, multiplication, total inverse and positivity respect that equivalence and lift to the quotient QN.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "eqv_refl",
+          "eqv_symm",
+          "eqv_trans",
+          "add_respects",
+          "neg_respects",
+          "mul_respects",
+          "inv_respects",
+          "pos_respects"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16565",
+      "code": "RECOVERED-4350",
+      "title": "Rational multiplicative inverse at zero and away from zero",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For x \u2260 0 in QN, x\u00b7x\u207b\u00b9=1. The total inverse sends zero to zero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "mul_inv_cancel",
+          "inv_zero"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16566",
+      "code": "RECOVERED-4351",
+      "title": "Positive cone and translation-invariant strict order",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The positive cone of QN is closed under addition and multiplication. Exactly one of positivity, zero or positivity of the negation holds. Strict order is irreflexive, transitive, trichotomous and invariant under translation. Two strictly positive factors have strictly positive product.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "pos_add",
+          "pos_mul",
+          "trichotomy",
+          "not_pos_and_pos_neg",
+          "not_pos_zero",
+          "lt_irrefl",
+          "lt_trans",
+          "lt_trichotomy",
+          "mul_pos",
+          "add_lt_add_right_iff",
+          "cone_exclusive"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16567",
+      "code": "RECOVERED-4352",
+      "title": "Commutative ring laws on the fraction quotient",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Addition and multiplication on QN are associative and commutative with identities zero and one. Additive inverses, both distributive laws, absorption by zero and 0 \u2260 1 hold.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "add_comm",
+          "add_assoc",
+          "zero_add",
+          "add_zero",
+          "neg_add_cancel",
+          "add_neg_cancel",
+          "mul_comm",
+          "mul_assoc",
+          "one_mul",
+          "mul_one",
+          "zero_mul",
+          "mul_zero",
+          "mul_add",
+          "add_mul",
+          "zero_ne_one"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16568",
+      "code": "RECOVERED-4353",
+      "title": "Laplace determinants in dimensions one and two",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The recursive Laplace determinant over QN gives x on [[x]] and a\u00b7d\u2212b\u00b7c on [[a,b],[c,d]].",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "det_one_by_one",
+          "det_two_by_two"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ExactRat/Linear.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-16569",
+      "code": "RECOVERED-4354",
+      "title": "Absolute-value recursion on an integer list",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The natural-valued score of an empty integer list is zero. Consing x adds x.natAbs to the tail score, and every score is nonnegative.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/RecoveredStructures.lean",
+        "lean_module": "Reasoning.RecoveredStructures",
+        "receipt_json": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+        "lean_theorems": [
+          "expressivityNorm_nil",
+          "expressivityNorm_cons",
+          "expressivityNorm_nonneg"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
+          "dag/derivations/integration/parallel_50_4305_4354/Statements.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Expressivity.lean"
+        ]
+      }
     }
   ],
   "edges": [
@@ -195817,6 +197406,612 @@
       "to": "OWE-11004",
       "kind": "extends_to",
       "note": "Discharges the target on its recorded terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16520",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16520",
+      "to": "OWE-4305",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16521",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16521",
+      "to": "OWE-4306",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16522",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16522",
+      "to": "OWE-4307",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16523",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16523",
+      "to": "OWE-4308",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16524",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16524",
+      "to": "OWE-4309",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16525",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16525",
+      "to": "OWE-4310",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16526",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16526",
+      "to": "OWE-4311",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16527",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16527",
+      "to": "OWE-4312",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16528",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16528",
+      "to": "OWE-4313",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "DER-16400",
+      "to": "OWE-4314",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16530",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16530",
+      "to": "OWE-4315",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16531",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16531",
+      "to": "OWE-4316",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16532",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16401",
+      "to": "DER-16532",
+      "kind": "derives",
+      "note": "Provides the previously verified invariant and product-setoid descent results used here."
+    },
+    {
+      "from": "DER-16532",
+      "to": "OWE-4317",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16533",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16401",
+      "to": "DER-16533",
+      "kind": "derives",
+      "note": "Provides the previously verified invariant and product-setoid descent results used here."
+    },
+    {
+      "from": "DER-16533",
+      "to": "OWE-4318",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16534",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16534",
+      "to": "OWE-4319",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16535",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16535",
+      "to": "OWE-4320",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16536",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16536",
+      "to": "OWE-4321",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16537",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16537",
+      "to": "OWE-4322",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16538",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16538",
+      "to": "OWE-4323",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16539",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16539",
+      "to": "OWE-4324",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16540",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16540",
+      "to": "OWE-4325",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16541",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16541",
+      "to": "OWE-4326",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16542",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16542",
+      "to": "OWE-4327",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16543",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16543",
+      "to": "OWE-4328",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16544",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16544",
+      "to": "OWE-4329",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16545",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16545",
+      "to": "OWE-4330",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16546",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16546",
+      "to": "OWE-4331",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16547",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16547",
+      "to": "OWE-4332",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16548",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16548",
+      "to": "OWE-4333",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16549",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16549",
+      "to": "OWE-4334",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16550",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16550",
+      "to": "OWE-4335",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16551",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16551",
+      "to": "OWE-4336",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16552",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16552",
+      "to": "OWE-4337",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16553",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16553",
+      "to": "OWE-4338",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16554",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16554",
+      "to": "OWE-4339",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16555",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16555",
+      "to": "OWE-4340",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16556",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16556",
+      "to": "OWE-4341",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16557",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16557",
+      "to": "OWE-4342",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16558",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16558",
+      "to": "OWE-4343",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16559",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16559",
+      "to": "OWE-4344",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16560",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16560",
+      "to": "OWE-4345",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16561",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16561",
+      "to": "OWE-4346",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16562",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16562",
+      "to": "OWE-4347",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16563",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16563",
+      "to": "OWE-4348",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16564",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16564",
+      "to": "OWE-4349",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16565",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16565",
+      "to": "OWE-4350",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16566",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16566",
+      "to": "OWE-4351",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16567",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16567",
+      "to": "OWE-4352",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16568",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16568",
+      "to": "OWE-4353",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-16569",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core verification host."
+    },
+    {
+      "from": "DER-16569",
+      "to": "OWE-4354",
+      "kind": "extends_to",
+      "note": "Discharges the recovered obligation on the terms of the linked Lean declarations."
     }
   ],
   "terms_catalog": {
@@ -195939,7 +198134,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1180,
+      "count": 1229,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {

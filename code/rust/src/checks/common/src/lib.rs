@@ -36,7 +36,8 @@ pub fn lean_module_source(module: &str) -> String {
     let archive = "dag/derivations/integration/recovered_sources/external_sources";
     let directory = match module {
         _ if module.starts_with("Derivation.") => "19L57G1/lean4",
-        "ConfluenceFlip" | "FidelityAdequacy" | "NormalFormsCore" | "SLevel"
+        "AntimorphicInvolution" | "Demo3ProtocolInvariants" | "Expressivity"
+        | "ConfluenceFlip" | "FidelityAdequacy" | "NormalFormsCore" | "SLevel"
         | "ExactRat" | "ExactRat.Basic" | "ExactRat.Laws" | "ExactRat.Linear" | "ExactRat.Poly" => "anomalon/lean4",
         "ClassOperations" | "ClosedFaces" | "CommutingChecks" | "DistanceForm" | "FarBlind" | "FilteredPages"
         | "ForcedDifferences" | "JointRank" | "OrderedSplits" | "SideReduction" | "SplitWeights" | "SquareOne"

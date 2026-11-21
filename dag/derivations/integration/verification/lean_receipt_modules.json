@@ -8665,6 +8665,31 @@
         "WitnessedDifference.ResidueRefinement"
       ],
       "receipt": "dag/derivations/integration/encounter_and_replay/EncounterTestimony.json"
+    },
+    {
+      "module": "Reasoning.RecoveredStructures",
+      "namespace": "Reasoning.RecoveredStructures.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.QuotientFactors",
+        "Derivation.Counting",
+        "Derivation.Ext",
+        "Derivation.FormTransport",
+        "Derivation.Initiality",
+        "Derivation.IsoBridge",
+        "Derivation.ResidualClosure",
+        "Derivation.RuleBridge",
+        "AntimorphicInvolution",
+        "ConfluenceFlip",
+        "Demo3ProtocolInvariants",
+        "ExactRat.Linear",
+        "Expressivity"
+      ],
+      "receipt": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+      "scoped_project": true
     }
   ]
 }

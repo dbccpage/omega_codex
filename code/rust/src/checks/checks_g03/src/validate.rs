@@ -287,6 +287,16 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         if receipt.g("source_sha256").as_str() != Some(memo.sha256(src_rel)?.as_str()) {
             return Err(format!("Receipt SHA-256 mismatch for {src_rel}"));
         }
+        match (entry.get("scoped_project"), receipt.get("scoped_lakefile_sha256")) {
+            (None | Some(J::Bool(false)), None) => {}
+            (Some(J::Bool(true)), Some(digest)) => {
+                let lakefile = Path::new(rec_rel).with_file_name("lakefile.toml").to_string_lossy().replace('\\', "/");
+                if digest.as_str() != Some(memo.sha256(&lakefile)?.as_str()) {
+                    return Err(format!("Receipt scoped Lake configuration mismatch for {module}"));
+                }
+            }
+            _ => return Err(format!("Receipt scoped Lake configuration mismatch for {module}")),
+        }
         static EMPTY: J = J::Obj(Vec::new());
         let direct_imports = match receipt.get("direct_imports") {
             None => &EMPTY,
