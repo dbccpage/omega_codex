@@ -1,11 +1,19 @@
 //! Replay the published finite product fixtures through their original Cargo targets.
 // The product gate and this registration use the same TSV translator.
-#[allow(dead_code, reason = "the product also exports an independent endpoint oracle")]
+#[allow(
+    dead_code,
+    reason = "the product also exports an independent endpoint oracle"
+)]
 #[path = "../../../../atpu/atpu_c5/src/circuit.rs"]
 mod circuit;
 
 use codex_check_common::{repo_root, sha256_hex};
-use std::{env, path::Path, process::Command};
+use std::{
+    env,
+    io::Write,
+    path::Path,
+    process::{Command, Stdio},
+};
 
 fn replay(
     root: &Path,
@@ -52,6 +60,51 @@ fn replay(
     Ok(())
 }
 
+fn check_netlist(root: &Path, generated: &str) -> Result<(), String> {
+    let project = "dag/derivations/integration/agent3_grade_one/lakefile.toml";
+    let build = Command::new("lake")
+        .current_dir(root)
+        .args([
+            "-f",
+            project,
+            "build",
+            "+Reasoning.FiniteProductObligations:olean",
+        ])
+        .output()
+        .map_err(|err| err.to_string())?;
+    if !build.status.success() {
+        return Err(format!(
+            "scoped Lean build failed: {}{}",
+            String::from_utf8_lossy(&build.stdout),
+            String::from_utf8_lossy(&build.stderr)
+        ));
+    }
+    let probe = format!("import Reasoning.FiniteProductObligations\nopen AtpuC5Circuit WitnessedDifference.EditableChordSquare\nnamespace FixtureReplay\n{generated}\nexample : generated = Reasoning.FiniteProductObligations.generated := rfl\nexample (h : EdgeBits) (u : Labels) : generated h.e01 h.e13 h.e32 h.e20 h.e03 u.u0 u.u1 u.u2 u.u3 = bits (network h u) := Reasoning.FiniteProductObligations.netlist_matches h u\nend FixtureReplay\n");
+    let mut child = Command::new("lake")
+        .current_dir(root)
+        .args(["-f", project, "env", "lean", "--stdin"])
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .map_err(|err| err.to_string())?;
+    child
+        .stdin
+        .take()
+        .ok_or("could not open Lean stdin")?
+        .write_all(probe.as_bytes())
+        .map_err(|err| err.to_string())?;
+    let output = child.wait_with_output().map_err(|err| err.to_string())?;
+    if !output.status.success() {
+        return Err(format!(
+            "registered netlist equality failed: {}{}",
+            String::from_utf8_lossy(&output.stdout),
+            String::from_utf8_lossy(&output.stderr)
+        ));
+    }
+    Ok(())
+}
+
 fn main() -> Result<(), String> {
     let root = repo_root();
     // The resource tests use the configured limits. Pin their numeric values and
@@ -60,13 +113,13 @@ fn main() -> Result<(), String> {
         root.join("dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256"),
     )
     .map_err(|err| err.to_string())?;
-    if manifest.is_empty() {
-        return Err("empty fixture source manifest".into());
-    }
+    let mut paths = String::new();
     for line in manifest.lines() {
         let (expected, path) = line
             .split_once("  ")
             .ok_or("invalid fixture digest entry")?;
+        paths.push_str(path);
+        paths.push('\n');
         let source =
             std::fs::read_to_string(root.join(path)).map_err(|err| format!("{path}: {err}"))?;
         if sha256_hex(source.replace("\r\n", "\n").as_bytes()) != expected {
@@ -75,13 +128,13 @@ fn main() -> Result<(), String> {
             ));
         }
     }
-    let proof = std::fs::read_to_string(root.join("lean4/Reasoning/FiniteProductObligations.lean"))
-        .map_err(|err| err.to_string())?
-        .replace("\r\n", "\n");
-    let generated = circuit::lean_network(circuit::NETLIST)?;
-    if !proof.contains(&format!("\n{generated}\ntheorem netlist_matches ")) {
-        return Err("registered Lean definition differs from the TSV translation".into());
+    // Bind the ordered file list independently of the updateable content digests.
+    if sha256_hex(paths.as_bytes())
+        != "1951d707c8d47ba83a199a620dbf3f84c61edd1069ed13270720eed53d0243cf"
+    {
+        return Err("fixture source inventory differs from the reviewed list".into());
     }
+    check_netlist(&root, &circuit::lean_network(circuit::NETLIST)?)?;
     for (target, case) in [
         ("semantics", "exhaustive_independent_set_oracle"),
         ("resources", "bounded_join_stops_during_construction"),
