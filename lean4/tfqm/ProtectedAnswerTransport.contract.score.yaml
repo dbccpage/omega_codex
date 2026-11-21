@@ -1,0 +1,564 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ProtectedAnswerTransport.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/ProtectedAnswerTransport.lean",
+      "sha256": "8dffedb7cf1be35160e7ff6b9b230efdd40a9da12b2df55d6aac997abfb84338"
+    },
+    "boundaries": [
+      "Arbitrary user-supplied target transitions require case-by-case commuting-square verification.",
+      "External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.",
+      "Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor."
+    ],
+    "contract_id": "campaign-pgw-sn-protected-answer-transport",
+    "evidence": [
+      {
+        "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+        "sha256": "b230eeeb510c55d5ec570146bd691a3c6cc212c2a67f33855581b9b2322df0cb"
+      },
+      {
+        "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+        "sha256": "7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451"
+      },
+      {
+        "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+        "sha256": "29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6"
+      },
+      {
+        "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+        "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+      }
+    ],
+    "owned_invariants": [
+      "Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).",
+      "k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).",
+      "Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution."
+    ],
+    "purpose": "Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.",
+    "schema_id": "tfqm.source-contract.v1"
+  },
+  "contract_history": [
+    {
+      "bytes": 2453,
+      "original_paths": [
+        "lean4/CampaignSnProtectedAnswerTransport.contract.score.yaml#campaign-pgw-sn-protected-answer-transport"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignSnProtectedAnswerTransport.lean\",\n    \"sha256\": \"dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd\"\n  },\n  \"boundaries\": [\n    \"Arbitrary user-supplied target transitions require case-by-case commuting-square verification.\",\n    \"External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.\",\n    \"Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor.\"\n  ],\n  \"contract_id\": \"campaign-pgw-sn-protected-answer-transport\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json\",\n      \"sha256\": \"6950804692bde56a82acbeea6ac2544a2a60be73a4954df9e7f42cdd676faf87\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json\",\n      \"sha256\": \"7f7af17f09b091b87976d48a11dcc908e7c704bcc82c53dafaf7fe3e17faa40b\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_independent.json\",\n      \"sha256\": \"2edbc5b527b159c0254ee2512d9ec3cf59b89198d91e28f0ab64115fcc3eef82\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md\",\n      \"sha256\": \"d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).\",\n    \"k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).\",\n    \"Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution.\"\n  ],\n  \"purpose\": \"Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignSnProtectedAnswerTransport.lean",
+          "sha256": "dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd"
+        },
+        "boundaries": [
+          "Arbitrary user-supplied target transitions require case-by-case commuting-square verification.",
+          "External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.",
+          "Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor."
+        ],
+        "contract_id": "campaign-pgw-sn-protected-answer-transport",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+            "sha256": "6950804692bde56a82acbeea6ac2544a2a60be73a4954df9e7f42cdd676faf87"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+            "sha256": "7f7af17f09b091b87976d48a11dcc908e7c704bcc82c53dafaf7fe3e17faa40b"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+            "sha256": "2edbc5b527b159c0254ee2512d9ec3cf59b89198d91e28f0ab64115fcc3eef82"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+            "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).",
+          "k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).",
+          "Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution."
+        ],
+        "purpose": "Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "cdbccb61414c03652e5bf2655bce4d4ebe871aa704b1829825185df15d082e77"
+    },
+    {
+      "bytes": 2453,
+      "original_paths": [
+        "lean4/CampaignSnProtectedAnswerTransport.contract.score.yaml#protected-answer-receipt-repair-contract"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignSnProtectedAnswerTransport.lean\",\n    \"sha256\": \"dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd\"\n  },\n  \"boundaries\": [\n    \"Arbitrary user-supplied target transitions require case-by-case commuting-square verification.\",\n    \"External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.\",\n    \"Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor.\"\n  ],\n  \"contract_id\": \"campaign-pgw-sn-protected-answer-transport\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json\",\n      \"sha256\": \"6950804692bde56a82acbeea6ac2544a2a60be73a4954df9e7f42cdd676faf87\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json\",\n      \"sha256\": \"7f7af17f09b091b87976d48a11dcc908e7c704bcc82c53dafaf7fe3e17faa40b\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_independent.json\",\n      \"sha256\": \"29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md\",\n      \"sha256\": \"d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).\",\n    \"k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).\",\n    \"Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution.\"\n  ],\n  \"purpose\": \"Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignSnProtectedAnswerTransport.lean",
+          "sha256": "dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd"
+        },
+        "boundaries": [
+          "Arbitrary user-supplied target transitions require case-by-case commuting-square verification.",
+          "External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.",
+          "Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor."
+        ],
+        "contract_id": "campaign-pgw-sn-protected-answer-transport",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+            "sha256": "6950804692bde56a82acbeea6ac2544a2a60be73a4954df9e7f42cdd676faf87"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+            "sha256": "7f7af17f09b091b87976d48a11dcc908e7c704bcc82c53dafaf7fe3e17faa40b"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+            "sha256": "29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+            "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).",
+          "k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).",
+          "Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution."
+        ],
+        "purpose": "Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "e95ab469da8550e97c79ccc164485e2a77086ecf337779b372613ec89ed48ab0"
+    },
+    {
+      "bytes": 2443,
+      "original_paths": [
+        "lean4/ProtectedAnswerTransport.contract.score.yaml#campaign-pgw-sn-protected-answer-transport"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ProtectedAnswerTransport.lean\",\n    \"sha256\": \"e3af93f4699db79636693b753438e9f7007d05f6db50477bfd48da93de34668b\"\n  },\n  \"boundaries\": [\n    \"Arbitrary user-supplied target transitions require case-by-case commuting-square verification.\",\n    \"External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.\",\n    \"Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor.\"\n  ],\n  \"contract_id\": \"campaign-pgw-sn-protected-answer-transport\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json\",\n      \"sha256\": \"73447c82777208e0a1c3ce31f2bb46c86aa98100f501fb5f08570ae8b0617816\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json\",\n      \"sha256\": \"7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_independent.json\",\n      \"sha256\": \"29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md\",\n      \"sha256\": \"d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).\",\n    \"k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).\",\n    \"Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution.\"\n  ],\n  \"purpose\": \"Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ProtectedAnswerTransport.lean",
+          "sha256": "e3af93f4699db79636693b753438e9f7007d05f6db50477bfd48da93de34668b"
+        },
+        "boundaries": [
+          "Arbitrary user-supplied target transitions require case-by-case commuting-square verification.",
+          "External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.",
+          "Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor."
+        ],
+        "contract_id": "campaign-pgw-sn-protected-answer-transport",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+            "sha256": "73447c82777208e0a1c3ce31f2bb46c86aa98100f501fb5f08570ae8b0617816"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+            "sha256": "7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+            "sha256": "29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+            "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).",
+          "k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).",
+          "Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution."
+        ],
+        "purpose": "Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "7d946fa7ac191e918f768bbc7dc1035920f5cbdf39bc059d319fb8d3111d88cd"
+    },
+    {
+      "bytes": 2443,
+      "original_paths": [
+        "lean4/ProtectedAnswerTransport.contract.score.yaml#campaign-pgw-sn-protected-answer-transport"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ProtectedAnswerTransport.lean\",\n    \"sha256\": \"8dffedb7cf1be35160e7ff6b9b230efdd40a9da12b2df55d6aac997abfb84338\"\n  },\n  \"boundaries\": [\n    \"Arbitrary user-supplied target transitions require case-by-case commuting-square verification.\",\n    \"External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.\",\n    \"Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor.\"\n  ],\n  \"contract_id\": \"campaign-pgw-sn-protected-answer-transport\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json\",\n      \"sha256\": \"b230eeeb510c55d5ec570146bd691a3c6cc212c2a67f33855581b9b2322df0cb\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json\",\n      \"sha256\": \"7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_independent.json\",\n      \"sha256\": \"29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md\",\n      \"sha256\": \"d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).\",\n    \"k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).\",\n    \"Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution.\"\n  ],\n  \"purpose\": \"Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ProtectedAnswerTransport.lean",
+          "sha256": "8dffedb7cf1be35160e7ff6b9b230efdd40a9da12b2df55d6aac997abfb84338"
+        },
+        "boundaries": [
+          "Arbitrary user-supplied target transitions require case-by-case commuting-square verification.",
+          "External Python S6Descent in 002_oesn/code/sn_core.py is outside this checkout.",
+          "Exercise value s_6 = 1 records an issued descent-checking obligation, not a forced survivor."
+        ],
+        "contract_id": "campaign-pgw-sn-protected-answer-transport",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+            "sha256": "b230eeeb510c55d5ec570146bd691a3c6cc212c2a67f33855581b9b2322df0cb"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+            "sha256": "7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+            "sha256": "29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+            "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "owned_invariants": [
+          "Canonical retraction-induced answer transport (retraction_transport_law, typed_retraction_transport_law) and off-image counterpart count |Q|^(|B|-|A|) (transport_counterpart_card).",
+          "k-step commuting transition square preservation (commuting_square_preserves_transported_answer), canonical transition lifts (canonical_transition_lift_commutes), and Boolean answer characterization (commuting_square_iff_boolean_answers_preserved_on_image).",
+          "Concrete SnCarrier and S6Descent transport theorems and off-image transition counterexamples, plus non-implication fences for conservative extension, Galois adjunction, and demand resolution."
+        ],
+        "purpose": "Retraction-induced protected answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and S6Descent instances, and non-implication countermodels for TFQ-0519.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "da8bfae0503c923b46ca6a09be2cee800e53d18ba433f9879a8664009fc910d0"
+    }
+  ],
+  "current_contract": "da8bfae0503c923b46ca6a09be2cee800e53d18ba433f9879a8664009fc910d0",
+  "current_scoring": "457a5b04b042c4552dd10a3934e62c5253cd3e762e1bd9ead4c5982302171b76",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/CampaignSnProtectedAnswerTransport.contract.score.yaml#protected-answer-receipt-repair-contract": "e95ab469da8550e97c79ccc164485e2a77086ecf337779b372613ec89ed48ab0",
+    "lean4/CampaignSnProtectedAnswerTransport.contract.score.yaml#protected-answer-receipt-repair-scoring": "56026b0bc096e413723f631fb8e57116908736146ff6948e499cc36615a26a4e"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2835,
+      "original_paths": [
+        "lean4/CampaignSnProtectedAnswerTransport.contract.score.yaml#campaign-pgw-sn-protected-answer-transport"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignSnProtectedAnswerTransport.lean\",\n    \"sha256\": \"dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd\"\n  },\n  \"assessment_id\": \"campaign-pgw-sn-protected-answer-transport\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Explicit clause-by-clause mapping in pre-commit review covering every clause of TFQ-0519.\",\n    \"G2\": \"Scoped Lake build passes under Lean 4.35.0 with only propext, Classical.choice, and Quot.sound (14 theorems axiom-free).\",\n    \"G3\": \"Typed hypotheses (OldImageLaw, AnswerTransport, TransitionSquare); open scope boundaries explicitly documented.\",\n    \"G4\": \"6 of 6 one-ingredient Lean mutations killed; independent Python check passes 3,698 checks across finite counterparts, transition squares, SnCarrier, S6Descent, and non-implication fences.\",\n    \"G5\": \"Five modular sections with zero warnings.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T23:06:30+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json\",\n      \"sha256\": \"6950804692bde56a82acbeea6ac2544a2a60be73a4954df9e7f42cdd676faf87\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json\",\n      \"sha256\": \"7f7af17f09b091b87976d48a11dcc908e7c704bcc82c53dafaf7fe3e17faa40b\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_independent.json\",\n      \"sha256\": \"2edbc5b527b159c0254ee2512d9ec3cf59b89198d91e28f0ab64115fcc3eef82\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md\",\n      \"sha256\": \"d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Complete Lean 4 proof of canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and integer S6Descent instances/counterexamples, and non-implication fences.\",\n  \"open_higher_grade_findings\": [\n    \"External Python S6Descent in 002_oesn/code/sn_core.py remains outside this repository.\",\n    \"Future user-supplied target transitions require case-by-case commuting-square verification.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignSnProtectedAnswerTransport.lean",
+          "sha256": "dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd"
+        },
+        "assessment_id": "campaign-pgw-sn-protected-answer-transport",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Explicit clause-by-clause mapping in pre-commit review covering every clause of TFQ-0519.",
+          "G2": "Scoped Lake build passes under Lean 4.35.0 with only propext, Classical.choice, and Quot.sound (14 theorems axiom-free).",
+          "G3": "Typed hypotheses (OldImageLaw, AnswerTransport, TransitionSquare); open scope boundaries explicitly documented.",
+          "G4": "6 of 6 one-ingredient Lean mutations killed; independent Python check passes 3,698 checks across finite counterparts, transition squares, SnCarrier, S6Descent, and non-implication fences.",
+          "G5": "Five modular sections with zero warnings."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T23:06:30+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+            "sha256": "6950804692bde56a82acbeea6ac2544a2a60be73a4954df9e7f42cdd676faf87"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+            "sha256": "7f7af17f09b091b87976d48a11dcc908e7c704bcc82c53dafaf7fe3e17faa40b"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+            "sha256": "2edbc5b527b159c0254ee2512d9ec3cf59b89198d91e28f0ab64115fcc3eef82"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+            "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Complete Lean 4 proof of canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and integer S6Descent instances/counterexamples, and non-implication fences.",
+        "open_higher_grade_findings": [
+          "External Python S6Descent in 002_oesn/code/sn_core.py remains outside this repository.",
+          "Future user-supplied target transitions require case-by-case commuting-square verification."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "2696fbd56cee6bb5eb7ad04f375f1318cdd42df028010cbc6a7d3d628e7573d4"
+    },
+    {
+      "bytes": 2835,
+      "original_paths": [
+        "lean4/CampaignSnProtectedAnswerTransport.contract.score.yaml#protected-answer-receipt-repair-scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignSnProtectedAnswerTransport.lean\",\n    \"sha256\": \"dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd\"\n  },\n  \"assessment_id\": \"campaign-pgw-sn-protected-answer-transport\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Explicit clause-by-clause mapping in pre-commit review covering every clause of TFQ-0519.\",\n    \"G2\": \"Scoped Lake build passes under Lean 4.35.0 with only propext, Classical.choice, and Quot.sound (14 theorems axiom-free).\",\n    \"G3\": \"Typed hypotheses (OldImageLaw, AnswerTransport, TransitionSquare); open scope boundaries explicitly documented.\",\n    \"G4\": \"6 of 6 one-ingredient Lean mutations killed; independent Python check passes 3,697 checks across finite counterparts, transition squares, SnCarrier, S6Descent, and non-implication fences.\",\n    \"G5\": \"Five modular sections with zero warnings.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T23:06:30+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json\",\n      \"sha256\": \"6950804692bde56a82acbeea6ac2544a2a60be73a4954df9e7f42cdd676faf87\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json\",\n      \"sha256\": \"7f7af17f09b091b87976d48a11dcc908e7c704bcc82c53dafaf7fe3e17faa40b\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_independent.json\",\n      \"sha256\": \"29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md\",\n      \"sha256\": \"d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Complete Lean 4 proof of canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and integer S6Descent instances/counterexamples, and non-implication fences.\",\n  \"open_higher_grade_findings\": [\n    \"External Python S6Descent in 002_oesn/code/sn_core.py remains outside this repository.\",\n    \"Future user-supplied target transitions require case-by-case commuting-square verification.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignSnProtectedAnswerTransport.lean",
+          "sha256": "dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd"
+        },
+        "assessment_id": "campaign-pgw-sn-protected-answer-transport",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Explicit clause-by-clause mapping in pre-commit review covering every clause of TFQ-0519.",
+          "G2": "Scoped Lake build passes under Lean 4.35.0 with only propext, Classical.choice, and Quot.sound (14 theorems axiom-free).",
+          "G3": "Typed hypotheses (OldImageLaw, AnswerTransport, TransitionSquare); open scope boundaries explicitly documented.",
+          "G4": "6 of 6 one-ingredient Lean mutations killed; independent Python check passes 3,697 checks across finite counterparts, transition squares, SnCarrier, S6Descent, and non-implication fences.",
+          "G5": "Five modular sections with zero warnings."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T23:06:30+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+            "sha256": "6950804692bde56a82acbeea6ac2544a2a60be73a4954df9e7f42cdd676faf87"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+            "sha256": "7f7af17f09b091b87976d48a11dcc908e7c704bcc82c53dafaf7fe3e17faa40b"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+            "sha256": "29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+            "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Complete Lean 4 proof of canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and integer S6Descent instances/counterexamples, and non-implication fences.",
+        "open_higher_grade_findings": [
+          "External Python S6Descent in 002_oesn/code/sn_core.py remains outside this repository.",
+          "Future user-supplied target transitions require case-by-case commuting-square verification."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "56026b0bc096e413723f631fb8e57116908736146ff6948e499cc36615a26a4e"
+    },
+    {
+      "bytes": 3272,
+      "original_paths": [
+        "lean4/ProtectedAnswerTransport.contract.score.yaml#campaign-pgw-sn-protected-answer-transport"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ProtectedAnswerTransport.lean\",\n    \"sha256\": \"e3af93f4699db79636693b753438e9f7007d05f6db50477bfd48da93de34668b\"\n  },\n  \"assessment_id\": \"campaign-pgw-sn-protected-answer-transport\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Explicit clause-by-clause mapping in pre-commit review covering every clause of TFQ-0519.\",\n    \"G2\": \"Scoped Lake build passes under Lean 4.35.0 with only propext, Classical.choice, and Quot.sound (14 theorems axiom-free).\",\n    \"G3\": \"Typed hypotheses (OldImageLaw, AnswerTransport, TransitionSquare); open scope boundaries explicitly documented.\",\n    \"G4\": \"6 of 6 one-ingredient Lean mutations killed; independent Python check passes 3,697 checks across finite counterparts, transition squares, SnCarrier, S6Descent, and non-implication fences.\",\n    \"G5\": \"Five modular sections with zero warnings.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T23:06:30+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json\",\n      \"sha256\": \"73447c82777208e0a1c3ce31f2bb46c86aa98100f501fb5f08570ae8b0617816\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json\",\n      \"sha256\": \"7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_independent.json\",\n      \"sha256\": \"29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md\",\n      \"sha256\": \"d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Complete Lean 4 proof of canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and integer S6Descent instances/counterexamples, and non-implication fences.\",\n  \"open_higher_grade_findings\": [\n    \"External Python S6Descent in 002_oesn/code/sn_core.py remains outside this repository.\",\n    \"Future user-supplied target transitions require case-by-case commuting-square verification.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/CampaignSnProtectedAnswerTransport.lean\",\n    \"from_sha256\": \"dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ProtectedAnswerTransport.lean",
+          "sha256": "e3af93f4699db79636693b753438e9f7007d05f6db50477bfd48da93de34668b"
+        },
+        "assessment_id": "campaign-pgw-sn-protected-answer-transport",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Explicit clause-by-clause mapping in pre-commit review covering every clause of TFQ-0519.",
+          "G2": "Scoped Lake build passes under Lean 4.35.0 with only propext, Classical.choice, and Quot.sound (14 theorems axiom-free).",
+          "G3": "Typed hypotheses (OldImageLaw, AnswerTransport, TransitionSquare); open scope boundaries explicitly documented.",
+          "G4": "6 of 6 one-ingredient Lean mutations killed; independent Python check passes 3,697 checks across finite counterparts, transition squares, SnCarrier, S6Descent, and non-implication fences.",
+          "G5": "Five modular sections with zero warnings."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T23:06:30+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+            "sha256": "73447c82777208e0a1c3ce31f2bb46c86aa98100f501fb5f08570ae8b0617816"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+            "sha256": "7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+            "sha256": "29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+            "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Complete Lean 4 proof of canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and integer S6Descent instances/counterexamples, and non-implication fences.",
+        "open_higher_grade_findings": [
+          "External Python S6Descent in 002_oesn/code/sn_core.py remains outside this repository.",
+          "Future user-supplied target transitions require case-by-case commuting-square verification."
+        ],
+        "profile": "Symbolic/Formal",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/CampaignSnProtectedAnswerTransport.lean",
+          "from_sha256": "dcd1f1a24a9f867c95c141246abd825c3f7caa159ca0c73ebd1b6063b7259ffd",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "b6c3f820538ff0ad37bbc60aa33ebe0c9aaeadeb97dece4c9f556e0f7083678c"
+    },
+    {
+      "bytes": 3308,
+      "original_paths": [
+        "lean4/ProtectedAnswerTransport.contract.score.yaml#campaign-pgw-sn-protected-answer-transport"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ProtectedAnswerTransport.lean\",\n    \"sha256\": \"8dffedb7cf1be35160e7ff6b9b230efdd40a9da12b2df55d6aac997abfb84338\"\n  },\n  \"assessment_id\": \"campaign-pgw-sn-protected-answer-transport\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Explicit clause-by-clause mapping in pre-commit review covering every clause of TFQ-0519.\",\n    \"G2\": \"Scoped Lake build passes under Lean 4.35.0 with only propext, Classical.choice, and Quot.sound (14 theorems axiom-free).\",\n    \"G3\": \"Typed hypotheses (OldImageLaw, AnswerTransport, TransitionSquare); open scope boundaries explicitly documented.\",\n    \"G4\": \"6 of 6 one-ingredient Lean mutations killed; independent Python check passes 3,697 checks across finite counterparts, transition squares, SnCarrier, S6Descent, and non-implication fences.\",\n    \"G5\": \"Five modular sections with zero warnings.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T23:06:30+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json\",\n      \"sha256\": \"b230eeeb510c55d5ec570146bd691a3c6cc212c2a67f33855581b9b2322df0cb\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json\",\n      \"sha256\": \"7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451\"\n    },\n    {\n      \"path\": \"dag/research/campaign_pgw-sn-protected-answer-transport_independent.json\",\n      \"sha256\": \"29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md\",\n      \"sha256\": \"d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Complete Lean 4 proof of canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and integer S6Descent instances/counterexamples, and non-implication fences.\",\n  \"open_higher_grade_findings\": [\n    \"External Python S6Descent in 002_oesn/code/sn_core.py remains outside this repository.\",\n    \"Future user-supplied target transitions require case-by-case commuting-square verification.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/ProtectedAnswerTransport.lean\",\n    \"from_sha256\": \"e3af93f4699db79636693b753438e9f7007d05f6db50477bfd48da93de34668b\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: lean4/Imported directory, namespace and header names changed (imported section of lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ProtectedAnswerTransport.lean",
+          "sha256": "8dffedb7cf1be35160e7ff6b9b230efdd40a9da12b2df55d6aac997abfb84338"
+        },
+        "assessment_id": "campaign-pgw-sn-protected-answer-transport",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Explicit clause-by-clause mapping in pre-commit review covering every clause of TFQ-0519.",
+          "G2": "Scoped Lake build passes under Lean 4.35.0 with only propext, Classical.choice, and Quot.sound (14 theorems axiom-free).",
+          "G3": "Typed hypotheses (OldImageLaw, AnswerTransport, TransitionSquare); open scope boundaries explicitly documented.",
+          "G4": "6 of 6 one-ingredient Lean mutations killed; independent Python check passes 3,697 checks across finite counterparts, transition squares, SnCarrier, S6Descent, and non-implication fences.",
+          "G5": "Five modular sections with zero warnings."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T23:06:30+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_replay.json",
+            "sha256": "b230eeeb510c55d5ec570146bd691a3c6cc212c2a67f33855581b9b2322df0cb"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_lean_mutation.json",
+            "sha256": "7a08fc8aae701ea48a2a363f0c2363c7ce8287031f6ecf165911421afc76c451"
+          },
+          {
+            "path": "dag/research/campaign_pgw-sn-protected-answer-transport_independent.json",
+            "sha256": "29f74f2bca81d05d8b0dc7c89239ecde20c362017e8652ae6302debe1a373da6"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-23_campaign-pgw-sn-protected-answer-transport-precommit.md",
+            "sha256": "d9bb8b0e122096ea92e317b4276bf91a8149a8d4f9f2e04634af613e3f9b028a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Complete Lean 4 proof of canonical retraction-induced answer transport, off-image counterpart cardinality, k-step commuting transition square preservation, SnCarrier and integer S6Descent instances/counterexamples, and non-implication fences.",
+        "open_higher_grade_findings": [
+          "External Python S6Descent in 002_oesn/code/sn_core.py remains outside this repository.",
+          "Future user-supplied target transitions require case-by-case commuting-square verification."
+        ],
+        "profile": "Symbolic/Formal",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/ProtectedAnswerTransport.lean",
+          "from_sha256": "e3af93f4699db79636693b753438e9f7007d05f6db50477bfd48da93de34668b",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: lean4/Imported directory, namespace and header names changed (imported section of lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "457a5b04b042c4552dd10a3934e62c5253cd3e762e1bd9ead4c5982302171b76"
+    }
+  ]
+}
