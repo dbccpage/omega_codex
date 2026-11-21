@@ -1604,3 +1604,8 @@
 {"action": "reused", "blob": "0bdf866e0fedc9eae546c650f808ce30a3c900a6", "destination": "lean4/MajoranaCore.lean", "mode": "100644", "source": "MajoranaCore.lean"}
 {"action": "reused", "blob": "b1981c99d169118b8aef290fb392a1772ffeff25", "destination": "lean4/MajoranaCosetWeightImport.contract.score.yaml", "mode": "100644", "source": "MajoranaCosetWeightImport.contract.score.yaml"}
 {"action": "reused", "blob": "7bec21317bf405fc0cb3ca2107821e415d531d29", "destination": "lean4/MajoranaCosetWeightImport.lean", "mode": "100644", "source": "MajoranaCosetWeightImport.lean"}
+{"action": "added", "blob": "5bd521f9d81d5ac6213484fc9aa08a3aff4ef013", "destination": "lean4/tfqm/MajoranaEvaluatorControls.contract.score.yaml", "mode": "100644", "source": "MajoranaEvaluatorControls.contract.score.yaml"}
+{"action": "added", "blob": "f9cd7cf3e4ef46101a79633166114a57fb35f7a1", "destination": "lean4/tfqm/MajoranaEvaluatorControls.lean", "mode": "100644", "source": "MajoranaEvaluatorControls.lean"}
+{"action": "added", "blob": "28c2585859d87c4845e114347a1d45ee54a3b79e", "destination": "lean4/tfqm/MajoranaF2Trichotomy.contract.score.yaml", "mode": "100644", "source": "MajoranaF2Trichotomy.contract.score.yaml"}
+{"action": "added", "blob": "7a67f688d4029643fc88ffdc2dc28f7ad8d33e8a", "destination": "lean4/tfqm/MajoranaF2Trichotomy.lean", "mode": "100644", "source": "MajoranaF2Trichotomy.lean"}
+{"action": "added", "blob": "92a68be1e5cc867184f9fd50d20261a548d0d803", "destination": "lean4/tfqm/MajoranaGinCore.contract.score.yaml", "mode": "100644", "source": "MajoranaGinCore.contract.score.yaml"}
