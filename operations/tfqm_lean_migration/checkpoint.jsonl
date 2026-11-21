@@ -269,3 +269,8 @@
 {"action": "added", "blob": "49a702ad8dc7e001a4a27cb80e8c3a3fd16293fc", "destination": "lean4/tfqm/Conjecture2GeneralMechanization.lean", "mode": "100644", "source": "Conjecture2GeneralMechanization.lean"}
 {"action": "reused", "blob": "0a88993f9dcc5094d2bb32910b90137f32e7c479", "destination": "lean4/ConstraintKernelProjector.contract.score.yaml", "mode": "100644", "source": "ConstraintKernelProjector.contract.score.yaml"}
 {"action": "reused", "blob": "64b816fe7a001534888f4b13022f95c64dfffeca", "destination": "lean4/ConstraintKernelProjector.lean", "mode": "100644", "source": "ConstraintKernelProjector.lean"}
+{"action": "added", "blob": "91f295c55dff696bff92b585bae01ad2d47e7542", "destination": "lean4/tfqm/ConstructorTheoryMediatorEntanglement.contract.score.yaml", "mode": "100644", "source": "ConstructorTheoryMediatorEntanglement.contract.score.yaml"}
+{"action": "added", "blob": "c80659552b7e6d79547aa0b6b7df9b42a6ec398a", "destination": "lean4/tfqm/ConstructorTheoryMediatorEntanglement.lean", "mode": "100644", "source": "ConstructorTheoryMediatorEntanglement.lean"}
+{"action": "added", "blob": "e22dc943b53292e1cc66aa5e324b41caa6a6760c", "destination": "lean4/tfqm/ContextualityObstruction.contract.score.yaml", "mode": "100644", "source": "ContextualityObstruction.contract.score.yaml"}
+{"action": "reused", "blob": "4fd4b28db7ad641fc3727a800f84758874ab1c8c", "destination": "lean4/ContextualityObstruction.lean", "mode": "100644", "source": "ContextualityObstruction.lean"}
+{"action": "added", "blob": "fb152e7b4cf66af65b4b3653eea583c4d5f11612", "destination": "lean4/tfqm/ContextualityThresholds.contract.score.yaml", "mode": "100644", "source": "ContextualityThresholds.contract.score.yaml"}
