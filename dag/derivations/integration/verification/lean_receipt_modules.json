@@ -9917,6 +9917,17 @@
       "standalone": true
     },
     {
+      "module": "Reasoning.GlyphRenamingExtension",
+      "namespace": "Reasoning.GlyphRenamingExtension.Action",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",
+      "standalone": true
+    },
+    {
       "module": "Reasoning.CarrierAndStationarity",
       "namespace": "Reasoning.CarrierAndStationarity",
       "allowed_axioms": [
@@ -10294,17 +10305,6 @@
       ],
       "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
       "scoped_project": true
-    },
-    {
-      "module": "Reasoning.GlyphRenamingExtension",
-      "namespace": "Reasoning.GlyphRenamingExtension.Action",
-      "allowed_axioms": [
-        "Quot.sound",
-        "propext"
-      ],
-      "imports": [],
-      "receipt": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",
-      "standalone": true
     }
   ]
 }
