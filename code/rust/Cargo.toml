@@ -41,6 +41,8 @@ members = [
     "src/governance",
     "src/core/constants",
     "src/core/kernel",
+    "src/core/wire_primitives",
+    "src/runtime/prompt_evolution",
 ]
 # These imported crates were path dependencies of the standalone TFQM package.
 # Keep their independent test and binary targets outside workspace-wide commands.
@@ -50,12 +52,10 @@ exclude = [
     "src/tfqm_import/engine/engine_lifts",
     "src/tfqm_import/engine/engine_measurement",
     "src/tfqm_import/engine/engine_pipelines",
-    "src/tfqm_import/engine/engine_prompt_evolution",
     "src/tfqm_import/engine/engine_runtime",
     "src/tfqm_import/engine/engine_state",
     "src/tfqm_import/engine/engine_symbol_host_runtime",
     "src/tfqm_import/engine/engine_wdp",
-    "src/tfqm_import/engine/engine_wire_primitives",
     "src/fsp",
     "src/tfqm_import/mub",
     "src/tfqm_import/wdp",
@@ -89,6 +89,8 @@ engine_functional = { path = "src/functional" }
 engine_solvers = { path = "src/tfqm_import/engine/engine_solvers" }
 constants = { path = "src/core/constants" }
 engine_kernel = { path = "src/core/kernel" }
+engine_wire_primitives = { path = "src/core/wire_primitives" }
+engine_prompt_evolution = { path = "src/runtime/prompt_evolution" }
 engine_combinatorics = { path = "src/combinatorics" }
 engine_lie_theory = { path = "src/lie_theory" }
 engine_general_relativity = { path = "src/tfqm_import/engine/engine_general_relativity" }

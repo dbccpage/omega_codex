@@ -12,7 +12,7 @@ path = "lib.rs"
 default = []
 
 [dependencies]
-engine_wire_primitives = { path = "../engine/engine_wire_primitives" }
+engine_wire_primitives = { path = "../../core/wire_primitives" }
 engine_policy = { path = "../engine/engine_policy" }
 engine_types = { path = "../engine/engine_types" }
 engine_certifiers = { path = "../engine/engine_certifiers" }

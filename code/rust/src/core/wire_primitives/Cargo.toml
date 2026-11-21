@@ -30,7 +30,6 @@ name = "verify_po000"
 path = "src/bin/verify_po000.rs"
 
 [lib]
-test = false
 doctest = false
 name = "engine_wire_primitives"
 path = "src/lib.rs"

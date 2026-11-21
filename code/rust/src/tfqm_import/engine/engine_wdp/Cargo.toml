@@ -13,7 +13,7 @@ test = false
 doctest = false
 
 [dependencies]
-engine_wire_primitives = { path = "../engine_wire_primitives" }
+engine_wire_primitives = { path = "../../../core/wire_primitives" }
 engine_policy = { path = "../engine_policy" }
 engine_types = { path = "../engine_types" }
 engine_certifiers = { path = "../engine_certifiers" }

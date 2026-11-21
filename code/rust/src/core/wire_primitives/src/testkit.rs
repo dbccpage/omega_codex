@@ -34,8 +34,20 @@ pub fn edge_events(parent: &Regime, edge: &crate::tree::Edge) -> Vec<Event> {
 }
 
 // Exact carrier witness.
+/// Refusal reasons when parsing a `separate(i, j)` challenge string.
 #[derive(Debug, Clone, PartialEq, Eq)]
-pub enum SeparateError { Protocol, Index, Distinct, Roundtrip, Overflow }
+pub enum SeparateError {
+    /// Input does not match the `separate(<left>, <right>)` envelope.
+    Protocol,
+    /// An index token is empty or contains non-ASCII-digit bytes.
+    Index,
+    /// The two parsed indices are equal.
+    Distinct,
+    /// Formatted `separate(i, j)` does not round-trip to the input string.
+    Roundtrip,
+    /// Parsed index overflows `usize`.
+    Overflow,
+}
 
 // Origin: code/rust/src/engine/engine_wire_primitives/src/testkit.rs
 // Claim: urn:omega:crates_rs:omega-wire-primitives:testkit:l4-production-boundary:v1
