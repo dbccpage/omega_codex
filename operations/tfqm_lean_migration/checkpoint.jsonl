@@ -1579,3 +1579,8 @@
 {"action": "added", "blob": "f6e504cfe6a1c322b91557963fd3ca35f70c65ad", "destination": "lean4/tfqm/LggrFiniteResults.contract.score.yaml", "mode": "100644", "source": "LggrFiniteResults.contract.score.yaml"}
 {"action": "added", "blob": "7bd0db79b4e52e070441ee5b637d5c687acd532a", "destination": "lean4/tfqm/LggrFiniteResults.lean", "mode": "100644", "source": "LggrFiniteResults.lean"}
 {"action": "added", "blob": "47d556a25b40824d1f774f6843ad7ef4b447ddb1", "destination": "lean4/tfqm/LipschitzGapPropagation.contract.score.yaml", "mode": "100644", "source": "LipschitzGapPropagation.contract.score.yaml"}
+{"action": "added", "blob": "796120a62d1e0365efb00f4067cca65e03c4ecac", "destination": "lean4/tfqm/LipschitzGapPropagation.lean", "mode": "100644", "source": "LipschitzGapPropagation.lean"}
+{"action": "added", "blob": "4026aef229a29a04a146996862e51d11db7f4f82", "destination": "lean4/tfqm/LiteralCuspCertificate.contract.score.yaml", "mode": "100644", "source": "LiteralCuspCertificate.contract.score.yaml"}
+{"action": "added", "blob": "3a1f3eeefc0588a48b8fe15a12e8ca293a7d2fde", "destination": "lean4/tfqm/LiteralCuspCertificate.lean", "mode": "100644", "source": "LiteralCuspCertificate.lean"}
+{"action": "added", "blob": "eb6d96fce259e9c5081e6ac8d0a8e27d412b5764", "destination": "lean4/tfqm/LiteralInvariance.contract.score.yaml", "mode": "100644", "source": "LiteralInvariance.contract.score.yaml"}
+{"action": "added", "blob": "e0cd297af9c0daa621618288b4b241dcdd931d95", "destination": "lean4/tfqm/LiteralInvariance.lean", "mode": "100644", "source": "LiteralInvariance.lean"}
