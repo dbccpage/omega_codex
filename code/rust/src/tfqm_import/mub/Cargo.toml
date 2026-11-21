@@ -52,4 +52,4 @@ proc-macro2 = { version = "1", features = ["span-locations"] }
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../governance" }
+governance = { path = "../../governance" }

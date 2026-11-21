@@ -20,4 +20,4 @@ serde_json = { version = "1", features = ["preserve_order"] }
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../governance" }
+governance = { path = "../../governance" }

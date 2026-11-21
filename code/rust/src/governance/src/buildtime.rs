@@ -87,10 +87,17 @@ pub struct PackageCheck {
 
 /// Verify the Rust sources of the package at `manifest_dir`.
 pub fn check_package(manifest_dir: &Path) -> Result<PackageCheck, BuildError> {
+    check_package_including(manifest_dir, &[])
+}
+
+fn check_package_including(manifest_dir: &Path, extra_sources: &[PathBuf]) -> Result<PackageCheck, BuildError> {
     let root = repo::find_root(manifest_dir).ok_or_else(|| BuildError::NoPolicy(manifest_dir.display().to_string()))?;
     let policy = Policy::load(&root.join(POLICY_PATH)).map_err(BuildError::Policy)?;
     let baseline = Baseline::load(&root.join(BASELINE_PATH)).map_err(BuildError::Policy)?;
-    let sources = repo::package_sources(manifest_dir).map_err(BuildError::Repo)?;
+    let mut sources = repo::package_sources(manifest_dir).map_err(BuildError::Repo)?;
+    sources.extend_from_slice(extra_sources);
+    sources.sort();
+    sources.dedup();
     let rel: Vec<String> = sources.iter().filter_map(|p| repo::rel_posix(&root, p)).collect();
     let report = verify_paths(&policy, &baseline, &root, &rel);
     let mut rerun = vec![root.join(POLICY_PATH), root.join(BASELINE_PATH)];
@@ -153,6 +160,10 @@ fn mode_name(mode: Mode) -> &'static str {
 /// The body of the build hook, writing cargo directives to `out`. `Err` carries
 /// the report that must abort the build.
 pub fn run_with(manifest_dir: &Path, package: &str, mode_value: Option<&str>, out: &mut dyn Write) -> io::Result<Result<(), String>> {
+    run_with_sources(manifest_dir, package, mode_value, out, &[])
+}
+
+fn run_with_sources(manifest_dir: &Path, package: &str, mode_value: Option<&str>, out: &mut dyn Write, extra_sources: &[PathBuf]) -> io::Result<Result<(), String>> {
     writeln!(out, "cargo:rerun-if-env-changed={MODE_ENV}")?;
     let mode = match Mode::parse(mode_value) {
         Ok(mode) => mode,
@@ -161,7 +172,7 @@ pub fn run_with(manifest_dir: &Path, package: &str, mode_value: Option<&str>, ou
     if mode == Mode::Off {
         return Ok(Ok(()));
     }
-    match check_package(manifest_dir) {
+    match check_package_including(manifest_dir, extra_sources) {
         Ok(check) => emit(&check, mode, package, out),
         Err(error) if mode == Mode::Warn => {
             writeln!(out, "cargo:warning=contract governance skipped for {package}: {error}")?;
@@ -193,10 +204,17 @@ fn emit(check: &PackageCheck, mode: Mode, package: &str, out: &mut dyn Write) ->
 /// intended fail-closed behaviour of a build script, not an error path.
 #[allow(clippy::panic)]
 pub fn run(manifest_dir: &str, package: &str) {
+    run_including(Path::new(manifest_dir), package, &[]);
+}
+
+/// Run the same contract checks for a package and its explicitly registered external Rust sources.
+/// Supply the package and its external sources in the same canonical path form.
+#[allow(clippy::panic)]
+pub fn run_including(manifest_dir: &Path, package: &str, extra_sources: &[PathBuf]) {
     let mode = std::env::var(MODE_ENV).ok();
     let stdout = io::stdout();
     let mut lock = stdout.lock();
-    match run_with(Path::new(manifest_dir), package, mode.as_deref(), &mut lock) {
+    match run_with_sources(manifest_dir, package, mode.as_deref(), &mut lock, extra_sources) {
         Ok(Ok(())) => {}
         Ok(Err(report)) => panic!("{report}"),
         Err(error) => panic!("contract governance could not write cargo directives: {error}"),
@@ -225,6 +243,24 @@ mod tests {
         assert_eq!(Mode::parse(Some("new")), Ok(Mode::New));
         assert_eq!(Mode::parse(Some("off")), Ok(Mode::Off));
         assert!(Mode::parse(Some("strict")).unwrap_err().contains("off, warn, new, enforce"));
+    }
+
+    #[test]
+    fn external_test_is_checked_without_claiming_sibling_packages_tests() {
+        let repo = Repo::new("bt-external-test");
+        repo.scored("code/rust/p/lib.rs", b"pub fn f() {}\n", "L4", "B");
+        repo.scored("code/rust/tests/owned.rs", b"pub fn owned() {}\n", "L4", "B");
+        repo.write("code/rust/tests/other.rs", b"pub fn other() {}\n");
+        let owned = repo.root.join("code/rust/tests/owned.rs");
+        let package = repo.root.join("code/rust/p");
+        let check = check_package_including(&package, std::slice::from_ref(&owned)).unwrap();
+        assert!(check.report.is_clean());
+        assert!(check.rerun.contains(&owned));
+        assert!(!check.rerun.contains(&repo.root.join("code/rust/tests/other.rs")));
+
+        repo.write("code/rust/tests/owned.rs", b"pub fn changed() {}\n");
+        let mut out = Vec::new();
+        assert!(run_with_sources(&package, "p", Some("enforce"), &mut out, &[owned]).unwrap().is_err());
     }
 
     #[test]

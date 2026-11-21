@@ -114,6 +114,7 @@ members = [
     "src/variety_graph",
     "src/classical_action_wave",
     "src/lggr",
+    "src/governance",
 ]
 # These imported crates were path dependencies of the standalone TFQM package.
 # Keep their independent test and binary targets outside workspace-wide commands.
@@ -129,7 +130,7 @@ exclude = [
     "src/tfqm_import/engine/engine_symbol_host_runtime",
     "src/tfqm_import/engine/engine_wdp",
     "src/tfqm_import/engine/engine_wire_primitives",
-    "src/tfqm_import/fsp",
+    "src/fsp",
     "src/tfqm_import/mub",
     "src/tfqm_import/wdp",
 ]
@@ -170,7 +171,7 @@ engine_holonomy = { path = "src/discrete_holonomy" }
 engine_types = { path = "src/tfqm_import/engine/engine_types" }
 engine_category_theory = { path = "src/category_theory" }
 tfqm_finite_probability = { path = "src/finite_probability" }
-tfqm_fsp = { path = "src/tfqm_import/fsp" }
+tfqm_fsp = { path = "src/fsp" }
 engine_fusion_categories = { path = "src/fusion_categories" }
 engine_higher_category_theory = { path = "src/higher_category_theory" }
 tfqm_holonomy = { path = "src/holonomy" }
@@ -183,7 +184,7 @@ engine_sheaf_theory = { path = "src/sheaf_theory" }
 tfqm_wdp = { path = "src/tfqm_import/wdp" }
 proptest = "1.5"
 sha2 = "0.10"
-governance = { path = "src/tfqm_import/governance" }
+governance = { path = "src/governance" }
 toml_edit = { version = "0.25", default-features = false }
 
 # One profile for the whole workspace (member crates cannot set their own). The exact-rational

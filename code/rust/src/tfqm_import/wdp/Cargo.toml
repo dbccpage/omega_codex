@@ -52,4 +52,4 @@ serde_yaml = "0.9"
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../governance" }
+governance = { path = "../../governance" }

@@ -31,4 +31,4 @@ engine_kernel = { path = "../../tfqm_import/engine/engine_kernel" }
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../../tfqm_import/governance" }
+governance = { path = "../../governance" }
