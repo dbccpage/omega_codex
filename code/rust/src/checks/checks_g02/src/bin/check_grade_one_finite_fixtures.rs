@@ -65,8 +65,8 @@ const SUITES: &[Suite] = &[
         ],
     },
     Suite {
-        package: "tfqm_wdp",
-        target: &["--test", "grade_one_quadratic_encoding"],
+        package: "theory_of_finite_qm",
+        target: &["--example", "grade_one_quadratic_encoding"],
         cases: &[
             "quadratic_encoding_checks_all_declared_pairs",
         ],
