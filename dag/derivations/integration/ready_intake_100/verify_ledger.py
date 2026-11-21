@@ -20,11 +20,12 @@ def digest(path):
 
 
 def verify(queue_file=None, tfqm=None):
-    ledger = json.loads((HERE / "results.json").read_text())
-    dag = json.loads((ROOT / "dag/derivation_dag.json").read_text())
+    ledger = json.loads((HERE / "results.json").read_text(encoding="utf-8"))
+    dag = json.loads((ROOT / "dag/derivation_dag.json").read_text(encoding="utf-8"))
     nodes = {node["id"]: node for node in dag["nodes"]}
-    report = (HERE / "README.md").read_text()
+    report = (HERE / "README.md").read_text(encoding="utf-8")
     headings = re.findall(r"^## (OWE-\d+) · ", report, re.MULTILINE)
+    sections = dict(zip(headings, re.split(r"^## OWE-\d+ · ", report, flags=re.MULTILINE)[1:]))
     rows = ledger["results"] + ledger["passed_over"]
     assert len(ledger["results"]) == 100 and len(ledger["passed_over"]) == 17
     assert len(headings) == len(set(headings)) == ledger["attempted"] == len(rows)
@@ -34,7 +35,7 @@ def verify(queue_file=None, tfqm=None):
     assert headings[-1] == ledger["last_attempted"]
     if queue_file:
         assert digest(queue_file) == ledger["queue_attachment_sha256"]
-        section = queue_file.read_text().split("Ready now (2153)", 1)[1].split("Second wave", 1)[0]
+        section = queue_file.read_text(encoding="utf-8").split("Ready now (2153)", 1)[1].split("Second wave", 1)[0]
         queue = re.findall(r"^(OWE-\d+)$", section, re.MULTILINE)
         start = queue.index(ledger["previous_target"]) + 1
         assert queue[start:start + len(rows)] == headings
@@ -56,10 +57,12 @@ def verify(queue_file=None, tfqm=None):
         if edge["kind"] == "motivates_bridge":
             inputs[edge["to"]].add(edge["from"])
 
-    docs = str((HERE / "README.md").relative_to(ROOT))
+    docs = (HERE / "README.md").relative_to(ROOT).as_posix()
     for row in rows:
         node = nodes[row["target"]]
-        assert set(row["queue_inputs"]) == inputs[row["target"]], row["target"]
+        assert sorted(row["queue_inputs"]) == sorted(inputs[row["target"]]), row["target"]
+        statement = row["derivation"] if "derivation" in row else row["reason"]
+        assert statement == sections[node["id"]].split("\n\n", 2)[1], node["id"]
         assert docs in node["artifacts"]["doc_refs"]
         for source in row["sources"]:
             assert source in hashes or source == "dag/derivation_dag.json", source
@@ -69,6 +72,8 @@ def verify(queue_file=None, tfqm=None):
             assert node["status_detail"] == "DISCHARGED_PROOF_OBLIGATION"
             assert any(e["from"] == owner and e["to"] == node["id"]
                        and e["kind"] == "extends_to" for e in dag["edges"])
+        else:
+            assert node["status_detail"] == "OPEN_PROOF_OBLIGATION", node["id"]
     assert sum("owner" in row for row in rows) == 4
     for path in re.findall(r"\]\(([^)]+)\)", report):
         if not path.startswith("https://"):

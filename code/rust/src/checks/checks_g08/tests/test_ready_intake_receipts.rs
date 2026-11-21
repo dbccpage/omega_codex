@@ -276,7 +276,7 @@ fn all_fifty_have_scoped_owners() {
                     sha256_hex(&file(string(&row["source"]))),
                     string(&row["source_sha256"])
                 );
-                let receipt = json("dag/derivations/integration/ready_intake_50/rust_replay.rust-workspace.json");
+                let receipt = json("dag/derivations/integration/ready_intake_50/rust_replay.queue-terms.json");
                 assert_eq!(receipt["exit_code"], 0);
                 assert!(entries(&receipt["passed"]).contains(&row["test"]));
                 for (path, digest) in receipt["sources"].as_object().unwrap() {

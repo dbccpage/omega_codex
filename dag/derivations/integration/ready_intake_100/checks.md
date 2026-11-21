@@ -55,7 +55,7 @@ One additional original-host integration run (`code/python/tests/test_fq_gleason
 
 ## Checking the ledger
 
-Run the verifier from any directory. Supplying the attachment checks its digest and the exact queue ordering, including the resume point. Supplying the pinned TFQM checkout additionally checks the bytes of external source files. Local checks cover the source digests, report links, passed-over IDs, queue-input edges and the four discharge edges. Both Python verifiers require assertions to be enabled.
+Run the verifier from any directory. Supplying the attachment checks its digest and the exact queue ordering, including the resume point. Supplying the pinned TFQM checkout additionally checks the bytes of external source files. Local checks compare each full written result to its report paragraph and each input list to the incoming DAG edges. They also verify source digests, report links, passed-over IDs, target status and the four discharge edges. Both Python verifiers require assertions to be enabled.
 
 ```sh
 python dag/derivations/integration/ready_intake_100/verify_ledger.py --queue /path/to/open_derivation_targets.txt --tfqm /path/to/theory_of_finite_quantum_mechanics

@@ -152,7 +152,7 @@ Put ψ(ij)=xᵢ∧xⱼ/2. Then ψ(jk)−ψ(ik)+ψ(ij)=(xⱼ−xᵢ)∧(xₖ−x�
 
 ## OWE-3119 · Counting surface group representations
 
-In an irreducible representation of dimension d, averaging conjugates gives Σₐρ(aba⁻¹)=|G|χ(b)I/d. Character orthogonality then gives Σₐ,ᵦρ([a,b])=|G|²I/d². In the regular representation the identity coefficient is trace divided by |G|, and each irreducible occurs d times. Raising the central commutator sum to power g gives the stated formula. At g=1 the class counts 5,3,17 give 40,18,18360. At g=2 use degrees (1,1,1,1,2), (1,1,2), and (1,2,2,3,3,4,4,5,6) to obtain 2176,486,3309120.
+In an irreducible representation of dimension d, averaging conjugates gives Σₐρ(aba⁻¹)=|G|χ(b)I/d. Character orthogonality then gives Σₐ,ᵦρ([a,b])=|G|²I/d². In the regular representation the identity coefficient is trace divided by |G|, and each irreducible occurs d times. Raising the central commutator sum to power g gives the stated formula. At g=1 the class counts of Q₈, S₃ and Σ(1080) are 5, 3 and 17, giving 40, 18 and 18360. At g=2 the degree lists of Q₈, S₃ and the binary icosahedral group 2I are (1,1,1,1,2), (1,1,2) and (1,2,2,3,3,4,4,5,6), giving 2176, 486 and 3309120.
 
 [tfq_1051_fgauge_mednykh_2d_yang_mills.md](../../tfqm/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md) · [fqcd_strong_coupling_area_law_test.rs](../../../../code/rust/tests/fqcd_strong_coupling_area_law_test.rs)
 
