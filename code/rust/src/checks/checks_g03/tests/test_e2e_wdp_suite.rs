@@ -1087,17 +1087,23 @@ fn tier1_f12_intake_bridge_census() {
         (3001..=4999).chain(6000..=6400).map(|k| format!("OWE-{k:02}")).collect();
     let mut from_neighbor = BTreeSet::new();
     let mut bears_on_imagined = BTreeSet::new();
-    let mut unit_decomposition_bridges = 0;
+    let mut reviewed_counterexamples = BTreeSet::new();
     for e in dag().g("edges").items() {
         let from = text(e.g("from"));
         let to = text(e.g("to"));
         let kind = text(e.g("kind"));
         let note = text(e.g("note"));
-        // The counterexample qualifies the claim after intake. Its original neighbor is DER-58.
-        if (from, to) == ("DER-16441", "OWE-3350") {
+        // These later counterexamples supplement the historical intake neighbor.
+        let qualification = match (from, to) {
+            ("DER-16441", "OWE-3350") => Some("counterexample"),
+            ("DER-33016", "OWE-6342") => Some("supplied fourth example is [[8,3,2]]"),
+            ("DER-33018", "OWE-6352") => Some("59-ray parity refutation"),
+            _ => None,
+        };
+        if let Some(qualification) = qualification {
             assert_eq!(kind, "motivates_bridge");
-            assert!(note.contains("counterexample"));
-            unit_decomposition_bridges += 1;
+            assert!(note.contains(qualification), "{from} -> {to}: {note}");
+            assert!(reviewed_counterexamples.insert((from, to)));
             continue;
         }
         // Preserve the intake census when the original neighbor supplies the discharge.
@@ -1122,7 +1128,7 @@ fn tier1_f12_intake_bridge_census() {
             assert!(bears_on_imagined.insert(from.to_string()), "{from} has two imagined arrows");
         }
     }
-    assert_eq!(unit_decomposition_bridges, 1);
+    assert_eq!(reviewed_counterexamples.len(), 3);
     assert!(from_neighbor.is_disjoint(&bears_on_imagined));
     assert_eq!(from_neighbor.len(), 2186);
     assert_eq!(bears_on_imagined.len(), 134);
