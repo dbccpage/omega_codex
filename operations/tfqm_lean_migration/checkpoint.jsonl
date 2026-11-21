@@ -2039,3 +2039,8 @@
 {"action": "added", "blob": "659cace610e50510ad5be7ca673f67192dcda554", "destination": "lean4/tfqm/PromptL1Imports.lean", "mode": "100644", "source": "PromptL1Imports.lean"}
 {"action": "added", "blob": "22b12dfb86d909c3bb5f02089ef9d7d6bbfb6835", "destination": "lean4/tfqm/PromptL1Imports.lean.doc.yaml", "mode": "100644", "source": "PromptL1Imports.lean.doc.yaml"}
 {"action": "added", "blob": "9e3ec481e15502e5ff6ca9cc46b94710ffc4b909", "destination": "lean4/tfqm/PromptPhaseScope.contract.score.yaml", "mode": "100644", "source": "PromptPhaseScope.contract.score.yaml"}
+{"action": "added", "blob": "88cc4769d81ba3e6d086b110b018f798b1e26662", "destination": "lean4/tfqm/PromptPhaseScope.lean", "mode": "100644", "source": "PromptPhaseScope.lean"}
+{"action": "added", "blob": "289cb7883d1f606f81cc400dac36e9734af2756d", "destination": "lean4/tfqm/PromptResources.contract.score.yaml", "mode": "100644", "source": "PromptResources.contract.score.yaml"}
+{"action": "added", "blob": "5370837973c0790ffacdd75be491c5d022caa9c8", "destination": "lean4/tfqm/PromptResources.lean", "mode": "100644", "source": "PromptResources.lean"}
+{"action": "added", "blob": "92c8af39c39f7cc07d6712960e5414a3ac78e149", "destination": "lean4/tfqm/PromptStructure.contract.score.yaml", "mode": "100644", "source": "PromptStructure.contract.score.yaml"}
+{"action": "added", "blob": "c84ced70b16ee8cbedd79e5b0eae522dc19cbe3a", "destination": "lean4/tfqm/PromptStructure.lean", "mode": "100644", "source": "PromptStructure.lean"}
