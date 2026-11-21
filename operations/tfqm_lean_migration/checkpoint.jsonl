@@ -2274,3 +2274,8 @@
 {"action": "added", "blob": "9ddcd9b058a2b42e71fed33ed126fb90add6c08d", "destination": "lean4/tfqm/TargetA9Haagerup.contract.score.yaml", "mode": "100644", "source": "TargetA9Haagerup.contract.score.yaml"}
 {"action": "added", "blob": "9ac707600ea27e03edfadbc0bb4ce708e31a3ee7", "destination": "lean4/tfqm/TargetA9Haagerup.lean", "mode": "100644", "source": "TargetA9Haagerup.lean"}
 {"action": "added", "blob": "d5d101758f39313632b693633da1286bfafa6c91", "destination": "lean4/tfqm/TargetB1ContinuousChaining.contract.score.yaml", "mode": "100644", "source": "TargetB1ContinuousChaining.contract.score.yaml"}
+{"action": "added", "blob": "fb57a6f1f7e60d7325e7b269fffc8684406c90fd", "destination": "lean4/tfqm/TargetB1ContinuousChaining.lean", "mode": "100644", "source": "TargetB1ContinuousChaining.lean"}
+{"action": "added", "blob": "59a9e1385622c5296655320277b474443e024524", "destination": "lean4/tfqm/TargetB2GlobalGluing.contract.score.yaml", "mode": "100644", "source": "TargetB2GlobalGluing.contract.score.yaml"}
+{"action": "added", "blob": "75964a72c2e138d05abe489d6205b35ddcb89618", "destination": "lean4/tfqm/TargetB2GlobalGluing.lean", "mode": "100644", "source": "TargetB2GlobalGluing.lean"}
+{"action": "added", "blob": "62a0604bccacb52770c6234fdec1fd9552671ffb", "destination": "lean4/tfqm/TargetB3ManifoldIntegration.contract.score.yaml", "mode": "100644", "source": "TargetB3ManifoldIntegration.contract.score.yaml"}
+{"action": "added", "blob": "23ed4911f0b5046fd170c9d7c12b3be9448b5592", "destination": "lean4/tfqm/TargetB3ManifoldIntegration.lean", "mode": "100644", "source": "TargetB3ManifoldIntegration.lean"}
