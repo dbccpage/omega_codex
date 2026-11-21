@@ -2,6 +2,12 @@
 //!
 //! Compile with `rustc tools/source_inventory.rs -O -o <temporary executable>`
 //! and run from `code/rust`.  It does not invoke Cargo or write into `src/`.
+//!
+//! The committed ledgers record 4,284 files in the migration worktree scanned
+//! by revision 9f7045528. Against that revision, 56 paths were local to the
+//! scan, 21 had different bytes and six tracked Rust files were absent.
+//! Four local paths were Cargo-generated outputs. To inspect another checkout,
+//! pass its source root and two fresh output paths as positional arguments.
 
 use std::collections::{BTreeMap, BTreeSet};
 use std::env;
@@ -160,6 +166,32 @@ fn quoted_end(bytes: &[u8], start: usize) -> usize {
     bytes.len()
 }
 
+fn literal_end(bytes: &[u8], start: usize) -> Option<usize> {
+    match bytes[start] {
+        b'"' => Some(quoted_end(bytes, start)),
+        b'\'' => {
+            // A character literal has one scalar or escape and a closing quote.
+            // Lifetimes and loop labels share the opening apostrophe.
+            let body = start + 1;
+            let first = *bytes.get(body)?;
+            let closing = match first {
+                b'\n' | b'\r' | b'\'' => return None,
+                b'\\' => match bytes.get(body + 1)? {
+                    b'x' => body + 4,
+                    b'u' if bytes.get(body + 2) == Some(&b'{') => {
+                        body + 4 + bytes.get(body + 3..)?.iter().position(|b| *b == b'}')?
+                    }
+                    _ => body + 2,
+                },
+                ascii if ascii.is_ascii() => body + 1,
+                scalar => body + scalar.leading_ones() as usize,
+            };
+            (bytes.get(closing) == Some(&b'\'')).then_some(closing + 1)
+        }
+        _ => raw_string_end(bytes, start),
+    }
+}
+
 fn masked_source(text: &str) -> String {
     let bytes = text.as_bytes();
     let mut out = Vec::with_capacity(bytes.len());
@@ -176,10 +208,7 @@ fn masked_source(text: &str) -> String {
                 else { index += 1; }
             }
             out.extend(bytes[start..index].iter().map(|b| if *b == b'\n' { b'\n' } else { b' ' }));
-        } else if let Some(end) = raw_string_end(bytes, index) {
-            out.extend(bytes[index..end].iter().map(|b| if *b == b'\n' { b'\n' } else { b' ' })); index = end;
-        } else if matches!(bytes[index], b'\'' | b'"') {
-            let end = quoted_end(bytes, index);
+        } else if let Some(end) = literal_end(bytes, index) {
             out.extend(bytes[index..end].iter().map(|b| if *b == b'\n' { b'\n' } else { b' ' })); index = end;
         } else { out.push(bytes[index]); index += 1; }
     }
@@ -187,23 +216,21 @@ fn masked_source(text: &str) -> String {
 }
 
 fn lexical_normalization(text: &str) -> Vec<u8> {
-    let bytes = text.as_bytes(); let mut out = Vec::with_capacity(bytes.len()); let mut index = 0; let mut token = false;
+    let bytes = text.as_bytes(); let mut out = Vec::with_capacity(bytes.len()); let mut index = 0;
     while index < bytes.len() {
         if bytes.get(index..index + 2) == Some(b"//") {
-            index = bytes[index..].iter().position(|b| *b == b'\n').map(|n| index + n).unwrap_or(bytes.len()); token = true;
+            index = bytes[index..].iter().position(|b| *b == b'\n').map(|n| index + n).unwrap_or(bytes.len());
         } else if bytes.get(index..index + 2) == Some(b"/*") {
             let mut depth = 1; index += 2;
             while index < bytes.len() && depth > 0 { if bytes.get(index..index+2) == Some(b"/*") { depth += 1; index += 2; } else if bytes.get(index..index+2) == Some(b"*/") { depth -= 1; index += 2; } else { index += 1; } }
-            token = true;
-        } else if let Some(end) = raw_string_end(bytes, index) {
-            if token { out.push(0x1f); } out.extend_from_slice(&bytes[index..end]); token = true; index = end;
-        } else if matches!(bytes[index], b'\'' | b'"') {
-            let end = quoted_end(bytes, index); if token { out.push(0x1f); } out.extend_from_slice(&bytes[index..end]); token = true; index = end;
-        } else if bytes[index].is_ascii_whitespace() { index += 1; token = true; }
+
+        } else if let Some(end) = literal_end(bytes, index) {
+            if !out.is_empty() { out.push(0x1f); } out.extend_from_slice(&bytes[index..end]); index = end;
+        } else if bytes[index].is_ascii_whitespace() { index += 1; }
         else if is_ident(bytes[index]) {
             let start = index; while index < bytes.len() && is_ident(bytes[index]) { index += 1; }
-            if token { out.push(0x1f); } out.extend_from_slice(&bytes[start..index]); token = true;
-        } else { if token { out.push(0x1f); } out.push(bytes[index]); token = true; index += 1; }
+            if !out.is_empty() { out.push(0x1f); } out.extend_from_slice(&bytes[start..index]);
+        } else { if !out.is_empty() { out.push(0x1f); } out.push(bytes[index]); index += 1; }
     }
     out
 }
@@ -347,4 +374,29 @@ fn main() -> io::Result<()> {
     writeln!(missing, "{{\"byte_identical_quarantine_groups\":{{{}}},\"comment_whitespace_near_duplicate_groups\":{{{}}},\"limits\":[\"A lexical normalized hash is a review cue, not semantic equivalence.\",\"crate imports can target reexports, generated items, or conditional modules; entries are candidates for review.\",\"Only file-backed mod declarations and first crate import path segments are resolved.\"],\"missing_crate_import_candidates\":[{}],\"missing_mod_candidates\":[{}],\"schema\":{},\"summary\":{{\"byte_identical_files\":{},\"byte_identical_groups\":{},\"comment_whitespace_near_duplicate_groups\":{},\"missing_crate_import_candidates\":{},\"missing_mod_candidates\":{},\"rust_files\":{}}}}}", exact_json, near_json, missing_imports.join(","), missing_modules.join(","), json_string(SCHEMA), exact_groups.values().map(Vec::len).sum::<usize>(), exact_groups.len(), near_groups.len(), missing_imports.len(), missing_modules.len(), records.len())?;
     println!("{{\"byte_identical_groups\":{},\"inventory\":{},\"missing\":{},\"missing_crate_import_candidates\":{},\"missing_mod_candidates\":{},\"near_duplicate_groups\":{},\"rust_files\":{}}}", exact_groups.len(), json_string(&inventory_path.to_string_lossy()), json_string(&missing_path.to_string_lossy()), missing_imports.len(), missing_modules.len(), near_groups.len(), records.len());
     Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{lexical_normalization, masked_source};
+
+    #[test]
+    fn declarations_after_lifetimes_and_labels_stay_visible() {
+        let source = "type T = &'static str;\nmod next;\n'another: loop { break 'another; }\nuse crate::item;";
+        assert_eq!(masked_source(source), source);
+    }
+
+    #[test]
+    fn literals_keep_their_contents_in_the_digest_only() {
+        for literal in ["'x'", "'é'", r"'\x27'", r"'\u{1F600}'", r"'\''", r#""//""#, r##"r#"/*"#"##] {
+            assert_eq!(masked_source(literal), " ".repeat(literal.len()));
+            assert_eq!(lexical_normalization(literal), literal.as_bytes());
+        }
+    }
+
+    #[test]
+    fn leading_comments_and_whitespace_do_not_change_the_digest() {
+        assert_eq!(lexical_normalization("mod x;"), lexical_normalization("  /* nested /* note */ */\nmod x;"));
+        assert_ne!(lexical_normalization("mod x;"), lexical_normalization("modx;"));
+    }
 }
