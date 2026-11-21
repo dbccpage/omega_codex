@@ -564,3 +564,8 @@
 {"action": "added", "blob": "a9961f42506799989590fabcf108760830cd3c98", "destination": "lean4/tfqm/FrontierLinearExtension.contract.score.yaml", "mode": "100644", "source": "FrontierLinearExtension.contract.score.yaml"}
 {"action": "added", "blob": "44b56bdcf22f8e4d0e4eeced196747975511f131", "destination": "lean4/tfqm/FrontierLinearExtension.lean", "mode": "100644", "source": "FrontierLinearExtension.lean"}
 {"action": "added", "blob": "40e7955ac225caf6529d6e9980a91912e0f1acd2", "destination": "lean4/tfqm/FrontierLogicalReconstruction.contract.score.yaml", "mode": "100644", "source": "FrontierLogicalReconstruction.contract.score.yaml"}
+{"action": "added", "blob": "8a1ac906a073f8ec144f5eeb785893ce301692dd", "destination": "lean4/tfqm/FrontierLogicalReconstruction.lean", "mode": "100644", "source": "FrontierLogicalReconstruction.lean"}
+{"action": "added", "blob": "2d721d5a4b0a5201953924ffeb2fcf6a6a9b7ccb", "destination": "lean4/tfqm/FrontierMyrheimMeyer.contract.score.yaml", "mode": "100644", "source": "FrontierMyrheimMeyer.contract.score.yaml"}
+{"action": "added", "blob": "97307dc07374dbda5268e330891ab73f5adf4a65", "destination": "lean4/tfqm/FrontierMyrheimMeyer.lean", "mode": "100644", "source": "FrontierMyrheimMeyer.lean"}
+{"action": "added", "blob": "737bf6972cc212e16999becb63053c6ee14b0528", "destination": "lean4/tfqm/FrontierNoCloning.contract.score.yaml", "mode": "100644", "source": "FrontierNoCloning.contract.score.yaml"}
+{"action": "added", "blob": "a271eadf5698fb04f6bf20cc30e949bfb88cf649", "destination": "lean4/tfqm/FrontierNoCloning.lean", "mode": "100644", "source": "FrontierNoCloning.lean"}
