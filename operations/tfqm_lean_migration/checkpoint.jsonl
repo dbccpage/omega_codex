@@ -2239,3 +2239,8 @@
 {"action": "added", "blob": "c0b82f65d8c1b848846fc69315b6b19e0cf68ddf", "destination": "lean4/tfqm/T2MarkedFreeLift.lean", "mode": "100644", "source": "T2MarkedFreeLift.lean"}
 {"action": "added", "blob": "71d2e3601a20118fd44f931d844aff6bf7a2ffa4", "destination": "lean4/tfqm/T4CharacterRemainder.contract.score.yaml", "mode": "100644", "source": "T4CharacterRemainder.contract.score.yaml"}
 {"action": "added", "blob": "b0bd2866acf890beba769935abaf057d6b85bbc1", "destination": "lean4/tfqm/T4CharacterRemainder.lean", "mode": "100644", "source": "T4CharacterRemainder.lean"}
+{"action": "added", "blob": "2ab17f4f18fb7b0319cc66d7349d5f5855dc830a", "destination": "lean4/tfqm/T5TorsionNotZ.contract.score.yaml", "mode": "100644", "source": "T5TorsionNotZ.contract.score.yaml"}
+{"action": "added", "blob": "e75b28c9a333c78b298f9903370a561a200b2169", "destination": "lean4/tfqm/T5TorsionNotZ.lean", "mode": "100644", "source": "T5TorsionNotZ.lean"}
+{"action": "added", "blob": "b42d1e30c2c90965694546e84a62c334ec68947c", "destination": "lean4/tfqm/T7PiLocalization.contract.score.yaml", "mode": "100644", "source": "T7PiLocalization.contract.score.yaml"}
+{"action": "added", "blob": "0692278ea91f614f8fb1e1532295a4ebb06c15ab", "destination": "lean4/tfqm/T7PiLocalization.lean", "mode": "100644", "source": "T7PiLocalization.lean"}
+{"action": "added", "blob": "8a823ef86ce134744f245b61d54185ca83302701", "destination": "lean4/tfqm/TaoConfluenceObstruction.contract.score.yaml", "mode": "100644", "source": "TaoConfluenceObstruction.contract.score.yaml"}
