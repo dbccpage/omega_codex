@@ -263,17 +263,15 @@ pub fn assert_clean_doc_quoting(what: &str, text: &str, allowed: &[&str]) {
 /// or that no Lean module in this repo states it.
 pub fn closing_sentence(id: &str) -> &'static str {
     match id {
-        "OWE-7100" | "OWE-7101" | "OWE-7102" | "OWE-7103" | "OWE-7115" => {
-            "DER-250 is a core rebuild of the cited source module lean4/Derivation/PrimitivePassage.lean; the obligation stays open until it is matched to a theorem there."
-        }
-        "OWE-7109" => {
-            "DER-01 states that pairwise soundness of a relation is equivalent to its irreflexivity; the contract statement stays open here until it is matched to that theorem."
-        }
+        "OWE-7100" => "With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.",
+        "OWE-7101" => "unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.",
+        "OWE-7102" => "extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.",
+        "OWE-7103" => "refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.",
+        "OWE-7302" => "d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.",
+        "OWE-7115" => "equal_history_replay gives identical replay for equal event lists from a common state. Discharged by DER-16203.",
+        "OWE-7109" => "irrefl_witness_ne and irrefl_iff_soundness give distinct endpoints for every witnessed pair of an irreflexive relation and the converse pairwise criterion. Discharged by DER-01.",
         "OWE-7300" | "OWE-7309" => {
             "DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem."
-        }
-        "OWE-7302" => {
-            "DER-10003 states the declared-face case (d1_d0_of_declared_face); the contract statement stays open here until it is matched to that theorem."
         }
         _ => NO_LEAN,
     }
@@ -288,6 +286,21 @@ pub fn related_node(id: &str) -> Option<&'static str> {
         "OWE-7302" => Some("DER-10003"),
         _ => None,
     }
+}
+
+/// Registered theorems that discharge this intake row on the stated terms.
+fn matched_proof(id: &str) -> Option<(&'static str, &'static [&'static str])> {
+    let result: (&str, &[&str]) = match id {
+        "OWE-7100" => ("DER-250", &["two_rule"]),
+        "OWE-7101" => ("DER-250", &["unlicensed_fixture", "proposal_not_execution"]),
+        "OWE-7102" => ("DER-250", &["extension_resolves"]),
+        "OWE-7103" => ("DER-250", &["refusal_object_inert", "refusal_not_terminal", "terminal_absorbing"]),
+        "OWE-7109" => ("DER-01", &["irrefl_witness_ne", "irrefl_iff_soundness"]),
+        "OWE-7115" => ("DER-16203", &["equal_history_replay"]),
+        "OWE-7302" => ("DER-10003", &["d1_d0_of_declared_face"]),
+        _ => return None,
+    };
+    Some(result)
 }
 
 /// The m13 nodes of the normal_forms Rust port (DER-10051 through DER-10055) that link to
@@ -306,7 +319,7 @@ pub fn port_nodes(id: &str) -> &'static [&'static str] {
     }
 }
 
-/// Checks shared by every SNF obligation node: OWED and open on layer 6, clean prose,
+/// Checks shared by every SNF obligation node: OWED on layer 6, with the registered status, clean prose,
 /// the intake admission from OWE-7999 (and not the older recovered-claim intake),
 /// the B-INTAKE band, the closing sentence and its related-node link (plus the port-node
 /// links of [`port_nodes`]), and a clean
@@ -314,7 +327,9 @@ pub fn port_nodes(id: &str) -> &'static [&'static str] {
 pub fn check_owed_node(dag: &J, spine: &J, ledger: &str, id: &str, check: &str) {
     let n = node(dag, id);
     assert_eq!(n.g("bucket").as_str(), Some("OWED"), "{id}");
-    assert_eq!(n.g("status_detail").as_str(), Some("OPEN_PROOF_OBLIGATION"), "{id}");
+    let matched = matched_proof(id);
+    let status = if matched.is_some() { "DISCHARGED_PROOF_OBLIGATION" } else { "OPEN_PROOF_OBLIGATION" };
+    assert_eq!(n.g("status_detail").as_str(), Some(status), "{id}");
     assert_eq!(n.g("layer").as_str(), Some("6_OWED_BRIDGES"), "{id}");
     let title = n.g("title").as_str().unwrap_or("");
     let statement = n.g("statement").as_str().unwrap_or("");
@@ -346,9 +361,32 @@ pub fn check_owed_node(dag: &J, spine: &J, ledger: &str, id: &str, check: &str) 
         .filter(|from| !from.starts_with("OWE-"))
         .collect();
     bridges.sort_unstable();
-    let mut expect: Vec<&str> = related_node(id).into_iter().chain(port_nodes(id).iter().copied()).collect();
+    let related = related_node(id);
+    let mut expect = port_nodes(id).to_vec();
+    if related != matched.map(|(owner, _)| owner) {
+        expect.extend(related);
+    }
     expect.sort_unstable();
     assert_eq!(bridges, expect, "{id} related-node and port-node links");
+    if let Some((owner, theorems)) = matched {
+        let discharges: Vec<_> = edges.iter().filter(|e| {
+            e.g("to").as_str() == Some(id) && e.g("kind").as_str() == Some("extends_to")
+        }).collect();
+        assert_eq!(discharges.len(), 1, "{id} discharge count");
+        let link = discharges[0];
+        assert_eq!(link.g("from").as_str(), Some(owner), "{id} discharge owner");
+        let proof = node(dag, owner);
+        assert_eq!(proof.g("bucket").as_str(), Some("DERIVED"), "{owner}");
+        let art = proof.g("artifacts");
+        let verified = strings(art.g("lean_theorems"));
+        let receipt = parsed(art.g("receipt_json").as_str().expect("owner receipt"));
+        assert_eq!(receipt.g("verified"), &J::Bool(true), "{owner} receipt");
+        for &theorem in theorems {
+            assert!(verified.iter().any(|t| t == theorem), "{owner} lacks {theorem}");
+            assert!(!receipt.g("dependencies").g(theorem).is_null(), "{theorem} absent from receipt");
+            assert!(link.g("note").as_str().unwrap().contains(theorem), "{id} link misses {theorem}");
+        }
+    }
     for e in edges.iter().filter(|e| e.g("to").as_str() == Some(id) || e.g("from").as_str() == Some(id)) {
         assert_clean_prose(&format!("{id} link note"), e.g("note").as_str().unwrap_or(""));
     }

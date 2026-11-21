@@ -69,9 +69,9 @@ def main():
     for index, (old, new) in enumerate(zip(edges, dag["edges"])):
         if old == new:
             continue
-        # A historical proposed bridge can become the discharge for that same obligation.
+        # Preserve the endpoints when a proposed or partial result gains a discharge receipt.
         same_pair = (old["from"], old["to"]) == (new["from"], new["to"])
-        if not (same_pair and old["kind"] == "motivates_bridge" and new["kind"] == "extends_to"
+        if not (same_pair and old["kind"] in ("motivates_bridge", "extends_to") and new["kind"] == "extends_to"
                 and nodes[new["from"]]["bucket"] == "DERIVED"
                 and nodes[new["to"]]["status_detail"] == "DISCHARGED_PROOF_OBLIGATION"):
             raise ValueError(f"Review changed historical edge {old['from']} → {old['to']}")

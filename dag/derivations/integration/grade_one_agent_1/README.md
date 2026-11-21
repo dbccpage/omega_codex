@@ -44,6 +44,14 @@ The H3 rows recorded unrestated historical helpers. Each linked seed account alr
 | OWE-5018 | [DER-9322](../../../../lean4/WitnessedDifference/H3DischargeTwentyfirst.lean) · [receipt](../h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentyfirst.json) · [account](../h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md) | The given legal changes keep the identification image outside reach. The separate marked carrier also keeps its own image outside reach. | false_eq_true_elim, refusal_leaves_given, identify_image_spec (full list in receipt) | none |
 | OWE-8000 | [DER-16808](../../../../code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs) · [test](../../../../code/rust/src/checks/checks_g03/tests/test_cf_negative_mass.rs) | On the pair of disjoint PR boxes with eight contexts, contextual fraction is 1. The minimum unweighted L1 distance from the probability table to noncontextual marginals is 4, so half the distance is 2. The separate cochain repair LP optimizes over potentials. | disjoint_pr_boxes, every_case_has_verified_primal_and_dual | Rust |
 
+## Six rows with Rust evidence awaiting Lean
+
+| Obligations | Result to carry into Lean |
+| --- | --- |
+| OWE-3290 | Enumerate the length-six words over the five integers and connect the counted decision to the cancellation certificate criterion. The two counts must be 11,301 and 4,324. |
+| OWE-3293, OWE-3294 | For each fixed graph and its own weights, verify the candidate potential, the dual edge bounds and conservation, and equality of the rational primal and dual values. These certify both attainment and the lower bound. |
+| OWE-8000, OWE-3292, OWE-3619 | One proof can serve all three rows. On the eight-context table, show that positive packing has zero mass and that every noncontextual marginal has L1 distance at least 4. Exhibit a normalized joint distribution attaining 4. |
+
 ## Verification
 
 The repository receipt checker compiled the new modules under pinned Lean 4.33.0 and queried theorem dependencies. Each JSON receipt binds the checked source and local imports by SHA-256. Existing receipts were reused after checking the source and complete recorded import digests. The axiom column gives the union for the listed declarations or, for H3, the entire linked seed receipt. The Rust-only rows stay open in the DAG under the native proof rule.
