@@ -749,3 +749,8 @@
 {"action": "added", "blob": "f2699593126c0ed636ddd8ef0fde4fa6a5be874c", "destination": "lean4/tfqm/HilbertLiftIntrinsicUniformity.contract.score.yaml", "mode": "100644", "source": "HilbertLiftIntrinsicUniformity.contract.score.yaml"}
 {"action": "added", "blob": "fa908632a415e2e7f9fd05cc9f88a667289fcd7e", "destination": "lean4/tfqm/HilbertLiftIntrinsicUniformity.lean", "mode": "100644", "source": "HilbertLiftIntrinsicUniformity.lean"}
 {"action": "added", "blob": "c5ecea8bfd4f0b5906e1bf3eba9180220ce7173f", "destination": "lean4/tfqm/HilbertLiftIntrinsicUniformity.lean.doc.yaml", "mode": "100644", "source": "HilbertLiftIntrinsicUniformity.lean.doc.yaml"}
+{"action": "added", "blob": "f82d73ccb694e818bea5bf562ed317cc38a5e9b4", "destination": "lean4/tfqm/HilbertLiftL2Model.contract.score.yaml", "mode": "100644", "source": "HilbertLiftL2Model.contract.score.yaml"}
+{"action": "added", "blob": "fcb2e6621139673d2ea74fa989f29da6d1ae5415", "destination": "lean4/tfqm/HilbertLiftL2Model.lean", "mode": "100644", "source": "HilbertLiftL2Model.lean"}
+{"action": "added", "blob": "31b2bdfa14be3e6f33cc33509e106d4650a81758", "destination": "lean4/tfqm/HilbertLiftL2Model.lean.doc.yaml", "mode": "100644", "source": "HilbertLiftL2Model.lean.doc.yaml"}
+{"action": "added", "blob": "7c23abea35ae4bdb77c3598388916de25347bce5", "destination": "lean4/tfqm/HilbertLiftOperators.contract.score.yaml", "mode": "100644", "source": "HilbertLiftOperators.contract.score.yaml"}
+{"action": "added", "blob": "e90e70f08fa240a21bac6e8b72b838b9262c0dfd", "destination": "lean4/tfqm/HilbertLiftOperators.lean", "mode": "100644", "source": "HilbertLiftOperators.lean"}
