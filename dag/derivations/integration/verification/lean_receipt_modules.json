@@ -10348,6 +10348,19 @@
       ],
       "receipt": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
       "standalone": true
+    },
+    {
+      "module": "GradeTwo.TypedQuery",
+      "namespace": "GradeTwo.TypedQuery.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
+      "standalone": true
     }
   ]
 }
