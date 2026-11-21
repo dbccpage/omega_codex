@@ -2434,3 +2434,8 @@
 {"action": "added", "blob": "72dd7bed3205a70607d96b720fdc66a33d335b51", "destination": "lean4/tfqm/WorldCHSH.lean", "mode": "100644", "source": "WorldCHSH.lean"}
 {"action": "added", "blob": "f4548d6c99f47ff4a1641d5dd4ddc0fb440456fa", "destination": "lean4/tfqm/WorldCovariantWignerYanase.contract.score.yaml", "mode": "100644", "source": "WorldCovariantWignerYanase.contract.score.yaml"}
 {"action": "added", "blob": "015f2343e6bf1231dc024108e65c554a01b3c2d0", "destination": "lean4/tfqm/WorldCovariantWignerYanase.lean", "mode": "100644", "source": "WorldCovariantWignerYanase.lean"}
+{"action": "added", "blob": "b58881a85743090339a1c0162f2550cedb277110", "destination": "lean4/tfqm/WorldCycle3Quotient.contract.score.yaml", "mode": "100644", "source": "WorldCycle3Quotient.contract.score.yaml"}
+{"action": "added", "blob": "74a1760176f67059f90f8f982665aa9ca5a32dc2", "destination": "lean4/tfqm/WorldCycle3Quotient.lean", "mode": "100644", "source": "WorldCycle3Quotient.lean"}
+{"action": "added", "blob": "4b6a9482a9ccc35e0845e329cb4deedb2a23878d", "destination": "lean4/tfqm/WorldFiniteReconstruction.contract.score.yaml", "mode": "100644", "source": "WorldFiniteReconstruction.contract.score.yaml"}
+{"action": "added", "blob": "b297b58b2b2799d32ec6bfd60256ca2f938b4a40", "destination": "lean4/tfqm/WorldFiniteReconstruction.lean", "mode": "100644", "source": "WorldFiniteReconstruction.lean"}
+{"action": "added", "blob": "f8e11701feae94710c0f5afd6b723bf005bbc504", "destination": "lean4/tfqm/WorldFiniteToInfinite.contract.score.yaml", "mode": "100644", "source": "WorldFiniteToInfinite.contract.score.yaml"}
