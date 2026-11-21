@@ -38,9 +38,9 @@
     "code/rust/src/atpu/atpu_c5/src/main.rs": "04f54e3959a9d764adcafcb983f842cc6891f67ad7759273cd2ac7ee87b5c988",
     "code/rust/src/atpu/atpu_c5/src/run.rs": "7d3dfb445b156f98a04ea687fdd34d284460785496d2e8b1a451384164d1380d",
     "code/rust/src/atpu/atpu_c5/tests/cli.rs": "2771bafbd5f85512dc82f5d9ac3fdc6ae0823034acdca1d89c2f181961879cd6",
-    "code/rust/src/atpu/atpu_c5/tests/firmware_bundle.rs": "1442a0649bf28f7cbfa9126811826b8804b3c90dfd6d26739107b17435a4b19f",
+    "code/rust/src/atpu/atpu_c5/tests/firmware_bundle.rs": "accfa4a7fe5f381a1bff3da0aa36bc0aa8b51ee6ebddc96943d00e67f546fa47",
     "code/rust/src/atpu/atpu_c5/tests/host.rs": "dab63e9f9d244d32c6e9bb9b8f99d50f52be5513bc5d3a9bfe4ef24d35de06a8",
-    "code/rust/src/atpu/atpu_c5/tests/lean.rs": "8d5f32b5ef667af0211e3ca4e43329b41a6fd26d5276c2f9ebbd687d52aaf4e0",
+    "code/rust/src/atpu/atpu_c5/tests/lean.rs": "10ff130e1035a30b5f34aae75e45a5d9ea8f84c04105b3ab8dd1752ed053690d",
     "code/rust/src/atpu/atpu_c5/tests/protocol.rs": "e53d08bb31c00c7ad63b90d0f506617152bd593d559ad2b044d4f832481ff6d5",
     "code/rust/src/atpu/atpu_c5/tests/support/mod.rs": "cd295041c35b386da1938effeef0ba7a6089dc03932456597f2bb3ccc8add4a7",
     "code/rust/src/atpu/atpu_c5_firmware/Cargo.toml": "1d71d9109c4ed0ef4d75f1ac34e224be64151810a00c7bb7eca43dd20e4cdb99",
@@ -59,7 +59,7 @@
     "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
     "lean4/atpu/AtpuC5Census.lean": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df",
     "lean4/atpu/AtpuC5Circuit.lean": "65c86e2e7ff86d23cc3b15ffa39cf5cc86463ddc6dd66e914ef27c54a94a126f",
-    "operations/cicd/gates.toml": "edc2695c72e1108c0bc15c56fe71ba5ce5f432797e1d74acade9f014d0a94843"
+    "operations/cicd/gates.toml": "072625d6a7b26de339ff3828408a8837e7c1766f37f5f351d87f5a337053116b"
   },
   "theorems": {
     "AtpuC5Circuit.faces_eq": {

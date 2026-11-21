@@ -40,7 +40,7 @@
     "code/rust/src/autop/autop_s2/tests/resources.rs": "05d8d51e6bf4c494fb46c1102207d950a30e4b81b071b101ae20a0866d24bf96",
     "code/rust/src/autop/autop_s2/tests/review_regressions.rs": "d3ed8acdb1cd13f07c588acfa6d838f7bb5426175f6816502a027dcdad9146c8",
     "code/rust/src/autop/autop_s2/tests/s3_conformance.rs": "391214ef4d008f162da5b48452feca15730cc1c93c6d22156e84b40f5a210963",
-    "code/rust/src/autop/autop_s2/tests/s3_support/mod.rs": "8d68b7b92db61758ea476e15a5b47caf0716d1f3f6c1b1bc749fc701a02e4dc1",
+    "code/rust/src/autop/autop_s2/tests/s3_support/mod.rs": "f2feb5f8e2575baeda87a1861e25fdadec11791110ee2f25a2e3f6d51d220e7d",
     "code/rust/src/autop/autop_s2/tests/semantics.rs": "fde85015f5a1a57ee3316a2268361627b57acf2ed3c71f9b816188954b684e37",
     "dag/derivations/integration/omega_products_2026-11-13/s3/coverage.json": "b77c785182b923a8388e72f0ebb1f1df024141901384642efc05f6d767e6b33f",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
@@ -58,7 +58,7 @@
     "lean4/autop/AutoPFinite/Values.lean": "a36d25d0161c21ef305d165533b3156c2bce586b4087c255f4ca53019047ef01",
     "lean4/autop/AutoPFiniteCensus.lean": "1d1d0106b42d6b75687d31a05eef11a155165688f47cbd3ebf17b81d5f623f86",
     "lean4/autop/AutoPFiniteCore.lean": "6d79a489f284700eb4fd72f882b449ce0cf95ea1a742325b8ebfa8157bffdad4",
-    "operations/cicd/gates.toml": "edc2695c72e1108c0bc15c56fe71ba5ce5f432797e1d74acade9f014d0a94843"
+    "operations/cicd/gates.toml": "072625d6a7b26de339ff3828408a8837e7c1766f37f5f351d87f5a337053116b"
   },
   "theorems": {
     "AutoPFinite.Boundary.accepted_repair_bound_and_minimum": {
