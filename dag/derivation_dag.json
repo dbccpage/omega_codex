@@ -9474,7 +9474,7 @@
       "scoped_project": true,
       "source": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
       "receipt": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
-      "theorems_checked": 5,
+      "theorems_checked": 15,
       "allowed_axioms": [
         "Quot.sound",
         "propext"
@@ -99192,10 +99192,10 @@
       "id": "OWE-4831",
       "code": "INTAKE-4831",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k …",
-      "statement": "Independent result at DER-24831. For commuting Hermitian Pauli penalties each generator-sign sector has dimension 2^(n−k); minimization and multiplicity follow. The output carrier can refuse a mathematically valid exact energy. Recovered claim (low value): Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k generator sign assignments of sum w(1 - target*lambda)/2, degeneracy 2^(n-k) times number of minimisers Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md (sha256 461b745a90d7), row stabilizer/solver.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-24831. Recovered claim (low value): Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k generator sign assignments of sum w(1 - target*lambda)/2, degeneracy 2^(n-k) times number of minimisers Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md (sha256 461b745a90d7), row stabilizer/solver.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -164980,7 +164980,7 @@
       "code": "INTAKE-RESULT-4831",
       "title": "Exact ground-energy of commuting Pauli penalty Hamiltonians (<= 8 qubits, <= 24 terms): min over 2^k",
       "bucket": "DERIVED",
-      "status_detail": "RUST_VERIFIED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "layer": "5_INTERNAL_METATHEORY",
       "research_map_refs": [
         "INTAKE-2026-11-16"
@@ -164991,10 +164991,21 @@
       ],
       "defines_terms": [],
       "artifacts": {
-        "lean_file": null,
-        "lean_module": null,
-        "receipt_json": null,
-        "lean_theorems": [],
+        "lean_file": "lean4/Reasoning/GradeTwo/ProjectorKernels.lean",
+        "lean_module": "Reasoning.GradeTwo.ProjectorKernels",
+        "receipt_json": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+        "lean_theorems": [
+          "nontrivial_diagonal_trace",
+          "identity_diagonal_trace",
+          "independent_word_trace",
+          "generator_sector_dimension",
+          "minimizing_sector_multiplicity",
+          "involution_splits",
+          "commuting_split_preserves_eigenvalue",
+          "disjoint_signs",
+          "word_on_eigenvector",
+          "penalty_on_sector"
+        ],
         "rust_checks": [
           "code/rust/src/quantum_physics/examples/grade_two_pauli.rs"
         ],
@@ -228329,7 +228340,7 @@
       "kind": "extends_to",
       "from": "DER-24831",
       "to": "OWE-4831",
-      "note": "Registers independent evidence and the precise outstanding qualification."
+      "note": "Discharges the recovered obligation on the supplied terms."
     },
     {
       "kind": "supplies_terms",
