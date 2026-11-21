@@ -6,7 +6,7 @@ Jeremy H. Carroll's October 14, 2026 manuscript compares finite-dimensional quan
 
 At the TFQM migration revision, all 834 source claim IDs and statements in the publication ledger match the canonical YAML. Comparing each row's ID, statement, classification, evidence and historical status gives 806 matching rows. The comparison treats Markdown table escaping and runs of whitespace as formatting. The 131 separately registered application claims are outside this comparison. [Canonical register](claims/claim_ledger.yaml) · [Field-by-field differences](claim_projection_comparison.json)
 
-For 27 claims in package 122, the paper ledger says `LEAN PROVED (RECEIPTED)` and the canonical register says `OPEN`. Their evidence and historical status fields also differ. For `002:QM-002-C6`, the classification agrees and the evidence and historical status differ. Use the register when citing a claim's classification at the migration revision. [Consolidated Atlas ledger](../../tfqm/atlas_claim_ledger.md)
+For 27 claims in package 122, the paper ledger says `LEAN PROVED (RECEIPTED)` and the canonical register says `OPEN`. Their evidence and historical status fields also differ. For `002:QM-002-C6`, the classification agrees and the evidence and historical status differ. Use the register when citing a claim's classification at the migration revision. [Consolidated Atlas ledger](../../atlas_claim_ledger.md#tfqm-edition)
 
 ## C500 target records
 
@@ -24,7 +24,7 @@ Fourteen citations in the publication ledger point to `omega_engine/research/_in
 
 ## Publication proof and Rust sources
 
-This archive contains the two Lean modules and four Rust files that accompanied the paper in TFQM. Their SHA-256 digests match the six original import records and their contract companions. The same-named Lean files in Omega's active source tree are later editions. [Source import provenance](../../tfqm/PROVENANCE.json)
+This archive contains the two Lean modules and four Rust files that accompanied the paper in TFQM. Their SHA-256 digests match the six original import records and their contract companions. The same-named Lean files in Omega's active source tree are later editions. [Source import provenance](../../PROVENANCE.json)
 
 | Publication module | Theorem and lemma declarations | Distinct declarations named by `#print axioms` | Declarations in the active Omega edition at comparison |
 | --- | ---: | ---: | ---: |

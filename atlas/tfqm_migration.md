@@ -1,8 +1,8 @@
 # TFQM migration
 
-The [complete Atlas and DAG landing](../dag/derivations/integration/tfqm/atlas_landing/README.md) locates all 5,372 source files, the integrated Atlas texts and the TFQM section of the canonical graph.
+The [complete Atlas and DAG landing](../dag/derivations/integration/tfqm/atlas_landing/README.md) accounts for all 5,372 source entries, the integrated Atlas texts and the TFQM section of the canonical graph.
 
-The [TFQM Atlas and claim ledger](tfqm/source_guide.md) index the original 36 stages and retain the route and claim registers at the migration revision.
+The [TFQM Atlas and claim ledger](archive/tfqm/source_guide.md) index the original 36 stages and retain the route and claim registers at the migration revision.
 
 Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.

@@ -105,9 +105,9 @@ $repoDocsToInclude = @(
   @{ rel = "AGENTS.md"; lang = "markdown" },
   @{ rel = "lean-toolchain"; lang = "text" },
   @{ rel = "atlas/archive/RENAME_MAP.md"; lang = "markdown" },
-  @{ rel = "atlas/sources/cognitive_warfare/papers_009_011.md"; lang = "markdown" },
-  @{ rel = "atlas/sources/cognitive_warfare/papers_013_014.md"; lang = "markdown" },
-  @{ rel = "atlas/sources/cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/README.md"; lang = "markdown" },
+  @{ rel = "atlas/archive/100_cognitive_warfare/papers_009_011.md"; lang = "markdown" },
+  @{ rel = "atlas/archive/100_cognitive_warfare/papers_013_014.md"; lang = "markdown" },
+  @{ rel = "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/README.md"; lang = "markdown" },
   @{ rel = "dag/derivations/cw_migration/der_10513_paper002_institutions.md"; lang = "markdown" },
   @{ rel = "dag/derivations/cw_migration/der_10525_papers009to014.md"; lang = "markdown" },
   @{ rel = "dag/derivations/cw_migration/der_10556_guarded_query.md"; lang = "markdown" },
@@ -129,8 +129,8 @@ $repoDocsToInclude = @(
   @{ rel = "lean4/Reasoning/ReportDescent.lean"; lang = "lean" },
   @{ rel = "lean4/Reasoning/ReportClosure.lean"; lang = "lean" },
   @{ rel = "lean4/Reasoning/SummarySufficiency.lean"; lang = "lean" },
-  @{ rel = "atlas/sources/cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean"; lang = "lean" },
-  @{ rel = "atlas/sources/cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/lean4/SuppressionEdition.lean"; lang = "lean" }
+  @{ rel = "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean"; lang = "lean" },
+  @{ rel = "atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/lean4/SuppressionEdition.lean"; lang = "lean" }
 )
 
 $sbSources = New-Object System.Text.StringBuilder
@@ -140,11 +140,11 @@ $null = $sbSources.AppendLine('## Bundle Replay Note')
 $null = $sbSources.AppendLine('`finite_checks.py` was replayed in an isolated directory (`runs/python_replays/`) before sending this request; `json_structurally_equal=true` against `finite_checks_receipt.json` (only LF vs CRLF line endings differed).')
 $null = $sbSources.AppendLine('')
 $null = $sbSources.AppendLine('## Resolved Archive Path Aliases (from `atlas/archive/RENAME_MAP.md`)')
-$null = $sbSources.AppendLine('- `atlas/archive/002_cognitive_warfare` -> `atlas/sources/cognitive_warfare`')
-$null = $sbSources.AppendLine('- Paper 002 -> `atlas/sources/cognitive_warfare/030_institutions_that_can_know`')
-$null = $sbSources.AppendLine('- Paper 009 -> `atlas/sources/cognitive_warfare/100_compressed_assertions_and_epistemic_integrity`')
-$null = $sbSources.AppendLine('- Paper 010 -> `atlas/sources/cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions`')
-$null = $sbSources.AppendLine('- Paper 011 -> `atlas/sources/cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction`')
+$null = $sbSources.AppendLine('- `atlas/archive/002_cognitive_warfare` -> `atlas/archive/100_cognitive_warfare`')
+$null = $sbSources.AppendLine('- Paper 002 -> `atlas/archive/100_cognitive_warfare/030_institutions_that_can_know`')
+$null = $sbSources.AppendLine('- Paper 009 -> `atlas/archive/100_cognitive_warfare/100_compressed_assertions_and_epistemic_integrity`')
+$null = $sbSources.AppendLine('- Paper 010 -> `atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions`')
+$null = $sbSources.AppendLine('- Paper 011 -> `atlas/archive/100_cognitive_warfare/120_institutions_shared_warrant_and_suppression_of_correction`')
 $null = $sbSources.AppendLine('')
 
 $includedList = @()
@@ -190,7 +190,7 @@ $omittedList = @(
   },
   [ordered]@{
     source = "omega_codex@40baab7b"
-    path = "atlas/sources/cognitive_warfare/100_.../lean/WarrantAndDeception.lean & 110_.../lean/SituatedInquiry.lean"
+    path = "atlas/archive/100_cognitive_warfare/100_.../lean/WarrantAndDeception.lean & 110_.../lean/SituatedInquiry.lean"
     reason = "Core definitions/theorems already delivered verbatim in lean4/CognitiveWarfare/Papers009to014.lean (and snapshots preserved in  for Round 2 audit)."
   },
   [ordered]@{

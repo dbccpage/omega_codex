@@ -1,8 +1,6 @@
 """Regression checks for the citations reviewed on Omega PR 431."""
-import hashlib
 import json
 from pathlib import Path
-import shutil
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -11,31 +9,30 @@ import verify
 
 
 class AtlasCitations(unittest.TestCase):
-    def test_lggr_redirect_in_both_navigators(self):
-        old = b"https://github.com/dbccpage/local_green_global_red_lggr"
-        new = b"https://github.com/dbccpage/omega_codex"
+    def test_lggr_redirect_in_integrated_navigator(self):
+        old = "https://github.com/dbccpage/local_green_global_red_lggr"
+        navigator = verify.ATLAS / "README.md"
+        original = navigator.read_text(encoding="utf-8")
+        self.assertEqual(original.count(old), 1)
         with tempfile.TemporaryDirectory() as temp:
             atlas = Path(temp)
-            (atlas / "tfqm/original").mkdir(parents=True)
-            for name in ("README.md", "tfqm/README.md"):
-                data = (verify.ATLAS / name).read_bytes()
-                self.assertEqual(data.count(old), 1)
-                (atlas / name).write_bytes(data.replace(old, new))
-            for name in ("tfqm/original/README.md", "tfqm/source_map.rust-workspace.json"):
-                shutil.copyfile(verify.ATLAS / name, atlas / name)
-
+            (atlas / "README.md").write_text(original.replace(old, "https://github.com/dbccpage/omega_codex"),
+                                            encoding="utf-8")
             with patch.object(verify, "ATLAS", atlas):
-                with self.assertRaisesRegex(ValueError, "reviewed Atlas digest differs: README.md"):
+                with self.assertRaisesRegex(ValueError, "line or link drift in README.md"):
                     verify.verify_atlas()
-                map_path = atlas / "tfqm/source_map.rust-workspace.json"
-                source_map = json.loads(map_path.read_bytes())
-                navigator = next(doc for doc in source_map["documents"]
-                                 if doc["destination"] == "atlas/tfqm/README.md")
-                redirected = (atlas / "tfqm/README.md").read_bytes()
-                navigator["destination_sha256"] = hashlib.sha256(redirected).hexdigest()
-                map_path.write_text(json.dumps(source_map), encoding="utf-8")
+
+    def test_source_map_is_pinned(self):
+        path = Path("archive/tfqm/source_map.rust-workspace.json")
+        data = json.loads((verify.ATLAS / path).read_bytes())
+        data["documents"][0]["source_blob"] = "0" * 40
+        with tempfile.TemporaryDirectory() as temp:
+            atlas = Path(temp)
+            (atlas / path).parent.mkdir(parents=True)
+            (atlas / path).write_text(json.dumps(data), encoding="utf-8")
+            with patch.object(verify, "ATLAS", atlas):
                 with self.assertRaisesRegex(ValueError, "source map differs from its pinned blob"):
-                    verify.verify_atlas()
+                    verify.source_documents()
 
     def test_born_companion_claim_links(self):
         navigator = (verify.ATLAS / "README.md").read_text(encoding="utf-8")
