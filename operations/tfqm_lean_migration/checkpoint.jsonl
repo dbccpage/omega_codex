@@ -504,3 +504,8 @@
 {"action": "added", "blob": "ee32aeb11b5965793859cc12612c5e6138fc6485", "destination": "lean4/tfqm/FinitePresentedCarrier.contract.score.yaml", "mode": "100644", "source": "FinitePresentedCarrier.contract.score.yaml"}
 {"action": "added", "blob": "1df215396ce60d5040111d09e38dc639ec300f78", "destination": "lean4/tfqm/FinitePresentedCarrier.lean", "mode": "100644", "source": "FinitePresentedCarrier.lean"}
 {"action": "reused", "blob": "a3720f13a7a7b49cd2951e4b341374f9752a3452", "destination": "lean4/FiniteQFTAndGravity.contract.score.yaml", "mode": "100644", "source": "FiniteQFTAndGravity.contract.score.yaml"}
+{"action": "reused", "blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd", "destination": "lean4/FiniteQFTAndGravity.lean", "mode": "100644", "source": "FiniteQFTAndGravity.lean"}
+{"action": "reused", "blob": "f876aae94d97905c9eada44438828bc36bf63d71", "destination": "lean4/FiniteQM.contract.score.yaml", "mode": "100644", "source": "FiniteQM.contract.score.yaml"}
+{"action": "reused", "blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b", "destination": "lean4/FiniteQM.lean", "mode": "100644", "source": "FiniteQM.lean"}
+{"action": "added", "blob": "b16c74cc41df6aa452205b18d5a82174d0af13a9", "destination": "lean4/tfqm/FiniteQcdColorWilsonLoops.contract.score.yaml", "mode": "100644", "source": "FiniteQcdColorWilsonLoops.contract.score.yaml"}
+{"action": "added", "blob": "2e6c20dcef04422757105d97793162b283c69271", "destination": "lean4/tfqm/FiniteQcdColorWilsonLoops.lean", "mode": "100644", "source": "FiniteQcdColorWilsonLoops.lean"}
