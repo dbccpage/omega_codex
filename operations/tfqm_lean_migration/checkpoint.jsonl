@@ -479,3 +479,8 @@
 {"action": "reused", "blob": "fbac0490bfc0dda69302f18cdcf4f350cda19754", "destination": "lean4/FiniteFieldFamily.lean", "mode": "100644", "source": "FiniteFieldFamily.lean"}
 {"action": "added", "blob": "e0e58047b9964dee28a7ddacfa4eb3b49a0e3943", "destination": "lean4/tfqm/FiniteFunctionGtmurLedger.contract.score.yaml", "mode": "100644", "source": "FiniteFunctionGtmurLedger.contract.score.yaml"}
 {"action": "added", "blob": "1f78821b873a98ca16d89da01f3c25a854a54733", "destination": "lean4/tfqm/FiniteFunctionGtmurLedger.lean", "mode": "100644", "source": "FiniteFunctionGtmurLedger.lean"}
+{"action": "added", "blob": "fcfb856a0899e95827541ad7a9815a610281c215", "destination": "lean4/tfqm/FiniteFunctionGtmurLossLedger.contract.score.yaml", "mode": "100644", "source": "FiniteFunctionGtmurLossLedger.contract.score.yaml"}
+{"action": "added", "blob": "7c851d041742b7c9682d3f3992ec796ddfa9108a", "destination": "lean4/tfqm/FiniteFunctionGtmurLossLedger.lean", "mode": "100644", "source": "FiniteFunctionGtmurLossLedger.lean"}
+{"action": "added", "blob": "69c6d9da2588498fc4ef4fb6ab3ff118b94ce330", "destination": "lean4/tfqm/FiniteFunctionHilbertBasisTransport.contract.score.yaml", "mode": "100644", "source": "FiniteFunctionHilbertBasisTransport.contract.score.yaml"}
+{"action": "added", "blob": "548ef19ae98ea7047a34e97f73502a2fb5fd7fd5", "destination": "lean4/tfqm/FiniteFunctionHilbertBasisTransport.lean", "mode": "100644", "source": "FiniteFunctionHilbertBasisTransport.lean"}
+{"action": "added", "blob": "877578b3528472e6471ff9ef22191f5d03074ff3", "destination": "lean4/tfqm/FiniteFunctionTerminalizer.contract.score.yaml", "mode": "100644", "source": "FiniteFunctionTerminalizer.contract.score.yaml"}
