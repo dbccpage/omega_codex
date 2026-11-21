@@ -9641,6 +9641,17 @@
         "propext"
       ],
       "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeThree.Identification",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeThree/Identification.lean",
+      "receipt": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "theorems_checked": 6,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -108982,10 +108993,10 @@
       "id": "OWE-6210",
       "code": "INTAKE-6210",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Of 288 accepted identification minima, 218 contain a uniform rule (164 rule alone); no accepted minimum …",
-      "statement": "Recovered claim (low value): Of 288 accepted identification minima, 218 contain a uniform rule (164 rule alone); no accepted minimum admits a form; mu1 and mu2 trees coincide. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-07. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-rule-items-dominate; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-26210 on the pinned finite runs. Recovered claim (low value): Of 288 accepted identification minima, 218 contain a uniform rule (164 rule alone); no accepted minimum admits a form; mu1 and mu2 trees coincide. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-07. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-rule-items-dominate; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -108999,7 +109010,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_three_identification/README.md"
         ]
       }
     },
@@ -109007,10 +109019,10 @@
       "id": "OWE-6211",
       "code": "INTAKE-6211",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Reading R: every maximal branch reaches the all-collapsed fixpoint in <= n-1 identification rounds; no …",
-      "statement": "Recovered claim (low value): Reading R: every maximal branch reaches the all-collapsed fixpoint in <= n-1 identification rounds; no cut, no terminal_no_response. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-closure-round-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-26211 on the pinned finite runs. Recovered claim (low value): Reading R: every maximal branch reaches the all-collapsed fixpoint in <= n-1 identification rounds; no cut, no terminal_no_response. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-closure-round-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109024,7 +109036,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_three_identification/README.md"
         ]
       }
     },
@@ -109032,10 +109045,10 @@
       "id": "OWE-6212",
       "code": "INTAKE-6212",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "At every reading-R fixpoint, re-separating any collapsed-pair orbit costs exactly 2 items, always with a …",
-      "statement": "Recovered claim (low value): At every reading-R fixpoint, re-separating any collapsed-pair orbit costs exactly 2 items, always with a fresh form, never on a ruled form (544 orbits). Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-10. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-reversal-costs-two; main carries only a special case or weaker form (DER-172 / IdentificationUndo.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-26212 on the pinned finite runs. Recovered claim (low value): At every reading-R fixpoint, re-separating any collapsed-pair orbit costs exactly 2 items, always with a fresh form, never on a ruled form (544 orbits). Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-10. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-reversal-costs-two; main carries only a special case or weaker form (DER-172 / IdentificationUndo.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109049,7 +109062,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_three_identification/README.md"
         ]
       }
     },
@@ -109057,10 +109071,10 @@
       "id": "OWE-6213",
       "code": "INTAKE-6213",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Reading P: with sealed separation requirements standing, all 38 trees terminal at root; some …",
-      "statement": "Recovered claim (low value): Reading P: with sealed separation requirements standing, all 38 trees terminal at root; some never-required pairs also refuse identification within 2 items via shared binary forms. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-11. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-persistence-blocks; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-26213 on the pinned finite runs. Recovered claim (low value): Reading P: with sealed separation requirements standing, all 38 trees terminal at root; some never-required pairs also refuse identification within 2 items via shared binary forms. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-11. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-persistence-blocks; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109074,7 +109088,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_three_identification/README.md"
         ]
       }
     },
@@ -109082,10 +109097,10 @@
       "id": "OWE-6214",
       "code": "INTAKE-6214",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Alternating identify/separate runs: no fresh datum, ruled-form count never falls, but it fails to rise …",
-      "statement": "Recovered claim (low value): Alternating identify/separate runs: no fresh datum, ruled-form count never falls, but it fails to rise across some cycle in 18 of 38 runs (forms saturated by instances). Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-12. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-exhaustion-not-rule; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-26214 on the pinned finite runs. Recovered claim (low value): Alternating identify/separate runs: no fresh datum, ruled-form count never falls, but it fails to rise across some cycle in 18 of 38 runs (forms saturated by instances). Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-12. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-exhaustion-not-rule; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -109099,7 +109114,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/grade_three_identification/README.md"
         ]
       }
     },
@@ -169642,6 +169658,152 @@
           "dag/derivations/integration/grade2_agent3/README.md",
           "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
           "dag/derivations/integration/grade2_agent3/challenge_replay.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-26210",
+      "code": "INTAKE-RESULT-6210",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Identification response census",
+      "statement": "Among 288 accepted transitions, 218 contain a uniform rule, 164 consist of that rule alone, and none adds a form. All 19 plain-R pairs of labelled transition graphs agree after erasing the measure-specific edge cost.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeThree/Identification.lean",
+        "lean_module": "Reasoning.GradeThree.Identification",
+        "receipt_json": "dag/derivations/integration/grade_three_identification/Identification.json",
+        "lean_theorems": [
+          "accepted_identifications"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_three_identification/README.md",
+          "dag/derivations/integration/grade_three_identification/replay.py"
+        ]
+      }
+    },
+    {
+      "id": "DER-26211",
+      "code": "INTAKE-RESULT-6211",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Bound on plain identification branches",
+      "statement": "Every maximal path in the 38 plain-R graphs ends at an all-collapsed fixpoint within the initial datum count minus one rounds. The graph enumeration has 210 terminal nodes.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeThree/Identification.lean",
+        "lean_module": "Reasoning.GradeThree.Identification",
+        "receipt_json": "dag/derivations/integration/grade_three_identification/Identification.json",
+        "lean_theorems": [
+          "bounded_branches"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_three_identification/README.md",
+          "dag/derivations/integration/grade_three_identification/replay.py"
+        ]
+      }
+    },
+    {
+      "id": "DER-26212",
+      "code": "INTAKE-RESULT-6212",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Cost of reversing identification",
+      "statement": "At all 210 plain-R fixpoints, the 544 collapsed-pair orbits have minimum item cost two. Each of the 3040 minimum response classes adds a fresh form and none instantiates an already ruled form.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeThree/Identification.lean",
+        "lean_module": "Reasoning.GradeThree.Identification",
+        "receipt_json": "dag/derivations/integration/grade_three_identification/Identification.json",
+        "lean_theorems": [
+          "reversal_minima"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_three_identification/README.md",
+          "dag/derivations/integration/grade_three_identification/replay.py"
+        ]
+      }
+    },
+    {
+      "id": "DER-26213",
+      "code": "INTAKE-RESULT-6213",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Standing separations and binary refusal",
+      "statement": "All 38 P trees refuse at the root. Seven genesis states have a never-required pair that refuses within two items under each measure. On g05, two binary-cell insertions cannot identify 0 and 1, and flooding the original form loses the standing separations.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeThree/Identification.lean",
+        "lean_module": "Reasoning.GradeThree.Identification",
+        "receipt_json": "dag/derivations/integration/grade_three_identification/Identification.json",
+        "lean_theorems": [
+          "preserved_separations",
+          "g05_two_insertions"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_three_identification/README.md",
+          "dag/derivations/integration/grade_three_identification/replay.py"
+        ]
+      }
+    },
+    {
+      "id": "DER-26214",
+      "code": "INTAKE-RESULT-6214",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Ruled forms across alternating cycles",
+      "statement": "All 38 alternating trees retain their data and weakly increase the number of ruled forms along every edge. In 18 trees some consecutive identification fixpoints have equal rule counts. The later endpoint of every flat cycle has more unruled forms saturated by instances.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeThree/Identification.lean",
+        "lean_module": "Reasoning.GradeThree.Identification",
+        "receipt_json": "dag/derivations/integration/grade_three_identification/Identification.json",
+        "lean_theorems": [
+          "alternating_exhaustion"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_three_identification/README.md",
+          "dag/derivations/integration/grade_three_identification/replay.py"
         ]
       }
     }
@@ -234896,6 +235058,66 @@
       "to": "OWE-6352",
       "kind": "motivates_bridge",
       "note": "The 20-merged-ray limit applies to non-parity refutations. All 32 reference answers pass the exact checker. Six dimension-three Peres refutations (three base-labelled, three controls) return IndependentVerificationUnavailable at 33 or 60 merged rays. In dimension three an odd number of triple contexts has odd incidence count and cannot give all even degrees. A 32-ray colouring and a 59-ray parity refutation both pass the independent checker. The required perfect gate fails on the actual reference replay. A blanket rejection over 20 rays is false."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26210",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26210",
+      "to": "OWE-6210",
+      "kind": "extends_to",
+      "note": "Discharges the pinned finite census on its source terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26211",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26211",
+      "to": "OWE-6211",
+      "kind": "extends_to",
+      "note": "Discharges the pinned finite census on its source terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26212",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26212",
+      "to": "OWE-6212",
+      "kind": "extends_to",
+      "note": "Discharges the pinned finite census on its source terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26213",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26213",
+      "to": "OWE-6213",
+      "kind": "extends_to",
+      "note": "Discharges the pinned finite census on its source terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-26214",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean verification host."
+    },
+    {
+      "from": "DER-26214",
+      "to": "OWE-6214",
+      "kind": "extends_to",
+      "note": "Discharges the pinned finite census on its source terms."
     }
   ],
   "terms_catalog": {
@@ -235018,7 +235240,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1973,
+      "count": 1978,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -235031,9 +235253,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1973 derived results (checked by 21928 constructive Lean 4.33.0 theorems across 911 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1444 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4674-node derivation DAG is explicitly typed as DERIVED (1973), OWED (2691), or IMAGINED (10), all 21928 theorems across 911 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1978 derived results (checked by 21934 constructive Lean 4.33.0 theorems across 912 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1439 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4679-node derivation DAG is explicitly typed as DERIVED (1978), OWED (2691), or IMAGINED (10), all 21934 theorems across 912 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {
