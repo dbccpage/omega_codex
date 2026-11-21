@@ -599,3 +599,8 @@
 {"action": "added", "blob": "98c9301c210906bade4f08b9bc24a45ebbd505ed", "destination": "lean4/tfqm/GaugeCosmologyWorldlineObstructions.lean", "mode": "100644", "source": "GaugeCosmologyWorldlineObstructions.lean"}
 {"action": "added", "blob": "727ab2b475e06b0cfa2cf5f8567b8eb02c772ccc", "destination": "lean4/tfqm/GaugeDarkSectorObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeDarkSectorObstructions.contract.score.yaml"}
 {"action": "added", "blob": "0ba1f6095f421e2302c5e7e19219223e1d4561ad", "destination": "lean4/tfqm/GaugeDarkSectorObstructions.lean", "mode": "100644", "source": "GaugeDarkSectorObstructions.lean"}
+{"action": "added", "blob": "6b07d81949d286e2e8450633cbbb41cf68f0aa08", "destination": "lean4/tfqm/GaugeDeterminantInformationLoss.contract.score.yaml", "mode": "100644", "source": "GaugeDeterminantInformationLoss.contract.score.yaml"}
+{"action": "added", "blob": "2972cac1bc8a4ec54fe531d099409bf103fa14fc", "destination": "lean4/tfqm/GaugeDeterminantInformationLoss.lean", "mode": "100644", "source": "GaugeDeterminantInformationLoss.lean"}
+{"action": "added", "blob": "726542bbae2fb89fba16b4f6ef3cf4542e7e0753", "destination": "lean4/tfqm/GaugeFiveSphereObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeFiveSphereObstructions.contract.score.yaml"}
+{"action": "added", "blob": "f27a9422990f789fcb3fde2c83eaf39f472a001b", "destination": "lean4/tfqm/GaugeFiveSphereObstructions.lean", "mode": "100644", "source": "GaugeFiveSphereObstructions.lean"}
+{"action": "added", "blob": "55875ad1b7b7a2efb537fff68c2710ff22c3d8a7", "destination": "lean4/tfqm/GaugeFlavorPhaseObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeFlavorPhaseObstructions.contract.score.yaml"}
