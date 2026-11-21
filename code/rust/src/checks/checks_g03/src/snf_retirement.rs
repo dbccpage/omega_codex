@@ -263,6 +263,12 @@ pub fn assert_clean_doc_quoting(what: &str, text: &str, allowed: &[&str]) {
 /// or that no Lean module in this repo states it.
 pub fn closing_sentence(id: &str) -> &'static str {
     match id {
+        "OWE-7605" => "Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses. Discharged by DER-37605.",
+        "OWE-7107" => "Identifying the endpoints of an asserted pair gives a diagonal pair in the pushed relation. Discharged by DER-37107.",
+        "OWE-7108" => "An identifying map sends the asserted pair to a diagonal pair, contradicting irreflexivity of the pushed relation. Discharged by DER-143.",
+        "OWE-7110" => "An irreflexive relation on a subsingleton has no witnessed pair. Discharged by DER-103.",
+        "OWE-7322" => "A support list containing both endpoints of a witnessed irreflexive relation has length at least two. Discharged by DER-37322.",
+        "OWE-7603" => "At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch. Discharged by DER-37603.",
         "OWE-7100" => "With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.",
         "OWE-7101" => "unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.",
         "OWE-7102" => "extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.",
@@ -291,6 +297,12 @@ pub fn related_node(id: &str) -> Option<&'static str> {
 /// Registered theorems that discharge this intake row on the stated terms.
 fn matched_proof(id: &str) -> Option<(&'static str, &'static [&'static str])> {
     let result: (&str, &[&str]) = match id {
+        "OWE-7605" => ("DER-37605", &["severity_join", "stable_key_tie"]),
+        "OWE-7107" => ("DER-37107", &["identifying_collision"]),
+        "OWE-7108" => ("DER-143", &["obstruction_under_irrefl"]),
+        "OWE-7110" => ("DER-103", &["no_witness_on_subsingleton"]),
+        "OWE-7322" => ("DER-37322", &["support_size_floor"]),
+        "OWE-7603" => ("DER-37603", &["maximal_op_prefix"]),
         "OWE-7100" => ("DER-250", &["two_rule"]),
         "OWE-7101" => ("DER-250", &["unlicensed_fixture", "proposal_not_execution"]),
         "OWE-7102" => ("DER-250", &["extension_resolves"]),

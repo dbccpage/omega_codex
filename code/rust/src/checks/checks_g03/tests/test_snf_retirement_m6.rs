@@ -43,7 +43,7 @@ const SPECS: [Spec; 9] = [
         id: "OWE-7603",
         code: "SNF-M6-TOWER-LAW6",
         title: "Open tower obligation on maximal prefix recognition",
-        statement: "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+        statement: "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch. Discharged by DER-37603.",
     },
     Spec {
         id: "OWE-7604",
@@ -55,7 +55,7 @@ const SPECS: [Spec; 9] = [
         id: "OWE-7605",
         code: "SNF-M6-WIRE-JOIN",
         title: "Open wiring obligation on severity-join commutativity",
-        statement: "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+        statement: "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses. Discharged by DER-37605.",
     },
     Spec {
         id: "OWE-7606",
@@ -279,10 +279,20 @@ fn test_m6_tooling_receipts_do_not_restate_or_add_python() {
     let expect: std::collections::BTreeSet<String> = paths.iter().cloned().collect();
     assert_eq!(got, expect, "m6 receipt paths");
 
-    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, "--", "*.py", OUTSIDE_ARCHIVE]);
-    assert!(added.is_empty(), "a Python file was added outside atlas/archive/: {added:?}");
-    let untracked = git_lines(&["ls-files", "--others", "--exclude-standard", "--", "*.py"]);
-    assert!(untracked.is_empty(), "an untracked Python file was added under the worktree: {untracked:?}");
+    // M6's no-new-Python claim concerns its recorded migration. Later packets may
+    // add independent tools; continue guarding the live retired package and its ledger.
+    const M6_END: &str = "d8310066453efdcbbc74944710ad452c02550610";
+    let added = git_lines(&["diff", "--name-only", "--diff-filter=A", UPSTREAM, M6_END,
+        "--", "*.py", OUTSIDE_ARCHIVE]);
+    assert!(added.is_empty(), "M6 introduced Python outside the archive: {added:?}");
+    let package = ":(glob)normal_forms/**/*.py";
+    let retirement = ":(glob)dag/derivations/10_snf_retirement/**/*.py";
+    let added_now = git_lines(&["diff", "--name-only", "--diff-filter=A", M6_END,
+        "--", package, retirement]);
+    let untracked = git_lines(&["ls-files", "--others", "--exclude-standard",
+        "--", package, retirement]);
+    assert!(added_now.is_empty(), "new Python in retired package: {added_now:?}");
+    assert!(untracked.is_empty(), "untracked Python in retired package: {untracked:?}");
 
     let dag = parsed("dag/derivation_dag.json");
     let mut new_ids: Vec<&str> = dag

@@ -9608,6 +9608,17 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.AgentFour.Remainder",
+      "source": "lean4/Reasoning/AgentFour/Remainder.lean",
+      "receipt": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
     }
   ],
   "nodes": [
@@ -79178,10 +79189,10 @@
       "id": "OWE-4048",
       "code": "INTAKE-4048",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its …",
-      "statement": "Recovered claim (low value): Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its own axiom C0 (forall x exists y D(x,y)) of sections 1.9 and 2.2 Read in dag/derivations/06_wdp/notes/wdp_external_witness.md (sha256 b8ce39de8a5f), Open item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-34048. The only point in the supplied singleton with empty distinction has no successor, so C0 fails on the stated Model A. Volume I v2.1 specifies the model on PDF page 11 and states the axiom on PDF pages 26 and 38. The side branch\u2019s separate licensor obligation remains open. Historical intake: Recovered claim (low value): Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its own axiom C0 (forall x exists y D(x,y)) of sections 1.9 and 2.2 Read in dag/derivations/06_wdp/notes/wdp_external_witness.md (sha256 b8ce39de8a5f), Open item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -79195,7 +79206,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/06_wdp/notes/wdp_external_witness.md"
+          "dag/derivations/06_wdp/notes/wdp_external_witness.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -100882,10 +100894,10 @@
       "id": "OWE-4892",
       "code": "INTAKE-4892",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: M(n)^2/n peaks at 4/5 at n=5 for n <= 10^6.",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: M(n)^2/n peaks at 4/5 at n=5 for n <= 10^6. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-34892. For the ordinary M\u00f6bius summatory function the exact maximum of M(n)\u00b2/n over 2 through 1,000,000 is 4/5, attained only at 5. Including 1 gives maximum 1 only at 1. The result is a bounded integer computation. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: M(n)^2/n peaks at 4/5 at n=5 for n <= 10^6. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -100899,7 +100911,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -101057,10 +101070,10 @@
       "id": "OWE-4899",
       "code": "INTAKE-4899",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: zero-scale hypothesis redundant.",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: zero-scale hypothesis redundant. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-34899. The zero weight profile satisfies the source cross-product relation to every profile on every finite presentation and has total zero without a positivity term. The relation permits a duplicated entry and fails transitivity through a zero-total middle. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: zero-scale hypothesis redundant. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101074,7 +101087,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -101132,10 +101146,10 @@
       "id": "OWE-4902",
       "code": "INTAKE-4902",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: axiom report is not a lower bound (beq trap).",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: axiom report is not a lower bound (beq trap). Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-34902. For every natural n, the direct proof of (n == n) = true has empty axiom dependencies. The generic reflexivity proof of the identical proposition reports propext, Classical.choice and Quot.sound on Lean 4.33.0. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: axiom report is not a lower bound (beq trap). Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101149,7 +101163,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -101207,10 +101222,10 @@
       "id": "OWE-4905",
       "code": "INTAKE-4905",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "19L57G1 legacy result not carried: TT-07o capacity exactness for all (k,d) by de Bruijn sequences; …",
-      "statement": "Recovered claim (low value): 19L57G1 legacy result not carried: TT-07o capacity exactness for all (k,d) by de Bruijn sequences; external theorem, not carried. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-16115. For k positive and every natural radius d, a de Bruijn colouring separates all deep centres at n = k^(2d+1)+2d+1. DER-100 forces a collision for every bounded colouring at n \u2265 k^(2d+1)+2d+2. Historical intake: Recovered claim (low value): 19L57G1 legacy result not carried: TT-07o capacity exactness for all (k,d) by de Bruijn sequences; external theorem, not carried. Read in dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md (sha256 626b5039aa5e), reconciliation tables / no-node list. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101224,7 +101239,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md"
+          "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -111180,10 +111196,10 @@
       "id": "OWE-6300",
       "code": "INTAKE-6300",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "That the CHANGING count is a function of the iso class of a regime is OPEN, blocked by Z-1 (element count …",
-      "statement": "Recovered claim (low value): That the CHANGING count is a function of the iso class of a regime is OPEN, blocked by Z-1 (element count across the sealed isomorphism). Legacy source: research/second_succession/CLAIM_LEDGER.md:SUC-13. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/succ-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-134. From one fixed base, isomorphic endpoints of two successful replays have equal CHANGING, GROWTH and REST counts. Across different bases the endpoint alone does not determine the count (DER-139, changing_not_of_regime). Historical intake: Recovered claim (low value): That the CHANGING count is a function of the iso class of a regime is OPEN, blocked by Z-1 (element count across the sealed isomorphism). Legacy source: research/second_succession/CLAIM_LEDGER.md:SUC-13. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/succ-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -111197,7 +111213,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -111205,10 +111222,10 @@
       "id": "OWE-6301",
       "code": "INTAKE-6301",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "That isomorphic regimes have equal element count (Z-1), hence class-level no-return, is OPEN; the numeric …",
-      "statement": "Recovered claim (low value): That isomorphic regimes have equal element count (Z-1), hence class-level no-return, is OPEN; the numeric size/images law is not shown. Legacy source: research/second_symmetry/CLAIM_LEDGER.md:SYM-14,CENSUS-irreversibility. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/sym-count-across-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-106. Clean isomorphic regimes have equal element counts. The isomorphic regimes instOutside and instOnce have unequal counts despite both passing the Boolean cleanliness test. DER-134 supplies no_return_noclean for a changed first step followed by a successful replay. Historical intake: Recovered claim (low value): That isomorphic regimes have equal element count (Z-1), hence class-level no-return, is OPEN; the numeric size/images law is not shown. Legacy source: research/second_symmetry/CLAIM_LEDGER.md:SYM-14,CENSUS-irreversibility. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/sym-count-across-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -111222,7 +111239,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -113045,10 +113063,10 @@
       "id": "OWE-6374",
       "code": "INTAKE-6374",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "m(x,x)=x does not entail m(a,b)=m(b,a): the 2-element left projection m(i,j)=i satisfies the axiom and …",
-      "statement": "Recovered claim (low value): m(x,x)=x does not entail m(a,b)=m(b,a): the 2-element left projection m(i,j)=i satisfies the axiom and m(0,1)=0!=1=m(1,0). Legacy source: workflows/tasks/certified_challenges/c050_equational_theorem_proving/CHALLENGE.md:31-32 (eq_ex_02). Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c050-idempotent-not-commutative; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-36374. Left projection on Bool satisfies m(x,x)=x for every x. The two off-diagonal products differ, refuting commutativity. Historical intake: Recovered claim (low value): m(x,x)=x does not entail m(a,b)=m(b,a): the 2-element left projection m(i,j)=i satisfies the axiom and m(0,1)=0!=1=m(1,0). Legacy source: workflows/tasks/certified_challenges/c050_equational_theorem_proving/CHALLENGE.md:31-32 (eq_ex_02). Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c050-idempotent-not-commutative; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -113062,7 +113080,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -113095,10 +113114,10 @@
       "id": "OWE-6376",
       "code": "INTAKE-6376",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "c055 CHALLENGE.md is headed 'C053: Assignment Problems with Dual Potentials' (planned number).",
-      "statement": "Recovered claim (low value): c055 CHALLENGE.md is headed 'C053: Assignment Problems with Dual Potentials' (planned number). Legacy source: workflows/tasks/certified_challenges/c055_assignment_with_potentials/CHALLENGE.md:1. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c055-stale-header; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-36376. The first heading of the pinned C055 assignment challenge says C053. Its next paragraph records that C053 was the planned number and C055 the built package. Historical intake: Recovered claim (low value): c055 CHALLENGE.md is headed 'C053: Assignment Problems with Dual Potentials' (planned number). Legacy source: workflows/tasks/certified_challenges/c055_assignment_with_potentials/CHALLENGE.md:1. Listed in the legacy claim map legacy_2026-11-10/PFP-49.map.json as PFP-49/c055-stale-header; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -113112,7 +113131,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -113321,10 +113341,10 @@
       "id": "OWE-6385",
       "code": "INTAKE-6385",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Adding dc->e and ae->e gives abc the unique normal form e, which is also the normal form of e",
-      "statement": "Recovered claim (low value): Adding dc->e and ae->e gives abc the unique normal form e, which is also the normal form of e. But #a(abc)=1 and #a(e)=0, so the 'count of a' query does not descend through the normal-form map. Legacy source: workflows/tasks/rewrite_normal_form_loss/run.py:exercise_report (quiz18.2-18.3), encode/decode. Listed in the legacy claim map legacy_2026-11-10/PFP-51.map.json as PFP-51/normal-form-erases-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-36385. Under the four contextual rules the only successors of abc are dc and ae. Both reduce to e, which has no successor. Counts of a at abc and e are 1 and 0, so counting a cannot factor through the shared normal form. Historical intake: Recovered claim (low value): Adding dc->e and ae->e gives abc the unique normal form e, which is also the normal form of e. But #a(abc)=1 and #a(e)=0, so the 'count of a' query does not descend through the normal-form map. Legacy source: workflows/tasks/rewrite_normal_form_loss/run.py:exercise_report (quiz18.2-18.3), encode/decode. Listed in the legacy claim map legacy_2026-11-10/PFP-51.map.json as PFP-51/normal-form-erases-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -113338,7 +113358,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -113371,10 +113392,10 @@
       "id": "OWE-6387",
       "code": "INTAKE-6387",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "In pilot 51 the defect d_0 s is an exact coboundary, so its H^1 class is zero; the local-green/global-red …",
-      "statement": "Recovered claim (low value): In pilot 51 the defect d_0 s is an exact coboundary, so its H^1 class is zero; the local-green/global-red gap is projection blindness of the observers, not a nonzero cohomology class. Legacy source: workflows/wf10_local_to_global_obstruction_certificate/pilots/pilot_0000051/README.md:1.1-1.3. Listed in the legacy claim map legacy_2026-11-10/PFP-52.map.json as PFP-52/pilot51-not-cohomological; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-36387. The six-arrow defect of pilot 51 has the displayed section as a preimage and represents zero modulo coboundaries. On each arrow its designated coordinate is one, and both coordinates retained by its observer vanish. Historical intake: Recovered claim (low value): In pilot 51 the defect d_0 s is an exact coboundary, so its H^1 class is zero; the local-green/global-red gap is projection blindness of the observers, not a nonzero cohomology class. Legacy source: workflows/wf10_local_to_global_obstruction_certificate/pilots/pilot_0000051/README.md:1.1-1.3. Listed in the legacy claim map legacy_2026-11-10/PFP-52.map.json as PFP-52/pilot51-not-cohomological; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -113388,7 +113409,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -113675,10 +113697,10 @@
       "id": "OWE-6399",
       "code": "INTAKE-6399",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "run_self_test feeds hard-coded numbers (e.g",
-      "statement": "Recovered claim (low value): run_self_test feeds hard-coded numbers (e.g. acc 0.40 vs 0.65, stage {1:.45,...,8:.72}) to H1-H13; its report checks evaluator plumbing, not the hypotheses. Legacy source: workflows/wf22_certified_cost_ladder/pilots/certified_ladder/hypothesis_evaluator.py:CertifiedLadderEvaluator.run_self_test. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/evaluator-self-test-placeholders; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-36399. The pinned run_self_test supplies literal arguments to H1 through H13 and packs their verdicts into the report. Its first two controls include accuracies 0.40 and 0.65 and stages 1, 3, 5 and 8. The separate H0 path consumes a gate receipt. The H1\u2013H13 self-test establishes evaluator plumbing only. Historical intake: Recovered claim (low value): run_self_test feeds hard-coded numbers (e.g. acc 0.40 vs 0.65, stage {1:.45,...,8:.72}) to H1-H13; its report checks evaluator plumbing, not the hypotheses. Legacy source: workflows/wf22_certified_cost_ladder/pilots/certified_ladder/hypothesis_evaluator.py:CertifiedLadderEvaluator.run_self_test. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/evaluator-self-test-placeholders; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -113692,7 +113714,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -119865,10 +119888,10 @@
       "id": "OWE-7107",
       "code": "SNF-M3-OBNF-COLLIDE",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open OBNF obligation on identification as a collision",
-      "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. Identifying the endpoints of an asserted pair gives a diagonal pair in the pushed relation. Discharged by DER-37107.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -119885,7 +119908,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -119893,10 +119917,10 @@
       "id": "OWE-7108",
       "code": "SNF-M3-OBNF-IRREFL",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open OBNF obligation on a collision under irreflexivity",
-      "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. An identifying map sends the asserted pair to a diagonal pair, contradicting irreflexivity of the pushed relation. Discharged by DER-143.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -119913,7 +119937,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -119950,10 +119975,10 @@
       "id": "OWE-7110",
       "code": "SNF-M3-PDNF-SUBSINGLETON",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open PDNF obligation on a subsingleton with no witness",
-      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "statement": "The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. An irreflexive relation on a subsingleton has no witnessed pair. Discharged by DER-103.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -119970,7 +119995,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -120932,10 +120958,10 @@
       "id": "OWE-7322",
       "code": "SNF-M5-WDNF-FLOOR",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open WDNF obligation on a support-size floor",
-      "statement": "The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "statement": "The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. A support list containing both endpoints of a witnessed irreflexive relation has length at least two. Discharged by DER-37322.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -120952,7 +120978,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -121156,10 +121183,10 @@
       "id": "OWE-7603",
       "code": "SNF-M6-TOWER-LAW6",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open tower obligation on maximal prefix recognition",
-      "statement": "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "statement": "The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch. Discharged by DER-37603.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -121176,7 +121203,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m6_package_tooling.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -121212,10 +121240,10 @@
       "id": "OWE-7605",
       "code": "SNF-M6-WIRE-JOIN",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Open wiring obligation on severity-join commutativity",
-      "statement": "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. No Lean module in this repo states it.",
+      "statement": "The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses. Discharged by DER-37605.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -121232,7 +121260,8 @@
         ],
         "doc_refs": [
           "dag/derivations/10_snf_retirement/m6_package_tooling.md",
-          "dag/derivations/10_snf_retirement/source_file_receipts.md"
+          "dag/derivations/10_snf_retirement/source_file_receipts.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv"
         ]
       }
     },
@@ -168585,6 +168614,407 @@
           "code/rust/src/checks/checks_g02/src/bin/check_agent_four_final.rs"
         ]
       }
+    },
+    {
+      "id": "DER-37605",
+      "code": "A4-REMAINDER-7605",
+      "title": "Severity join and a tied counterexample key",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "severity_join",
+          "stable_key_tie"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/replay.py"
+        ]
+      }
+    },
+    {
+      "id": "DER-34048",
+      "code": "A4-REMAINDER-4048",
+      "title": "C0 fails on the stated singleton model",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The only point in the supplied singleton with empty distinction has no successor, so C0 fails on the stated Model A. Volume I v2.1 specifies the model on PDF page 11 and states the axiom on PDF pages 26 and 38. The side branch\u2019s separate licensor obligation remains open.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "singleton_fails_c0"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-34892",
+      "code": "A4-REMAINDER-4892",
+      "title": "Exact bounded Mertens extrema on both source ranges",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the ordinary M\u00f6bius summatory function the exact maximum of M(n)\u00b2/n over 2 through 1,000,000 is 4/5, attained only at 5. Including 1 gives maximum 1 only at 1. The result is a bounded integer computation.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "scanned_bound",
+          "mertens_endpoints"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-34899",
+      "code": "A4-REMAINDER-4899",
+      "title": "Zero-scale weight profiles on finite lists",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The zero weight profile satisfies the source cross-product relation to every profile on every finite presentation and has total zero without a positivity term. The relation permits a duplicated entry and fails transitivity through a zero-total middle.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "total_matches_source",
+          "zero_scale_unconditional",
+          "duplicate_presentation",
+          "zero_middle"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-34902",
+      "code": "A4-REMAINDER-4902",
+      "title": "Two dependency reports for one Boolean equality",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For every natural n, the direct proof of (n == n) = true has empty axiom dependencies. The generic reflexivity proof of the identical proposition reports propext, Classical.choice and Quot.sound on Lean 4.33.0.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "nat_beq_without_choice"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/AxiomComparison.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-36374",
+      "code": "A4-REMAINDER-6374",
+      "title": "An idempotent noncommutative Boolean operation",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Left projection on Bool satisfies m(x,x)=x for every x. The two off-diagonal products differ, refuting commutativity.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "left_projection_counterexample"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36376",
+      "code": "A4-REMAINDER-6376",
+      "title": "The planned and built assignment challenge numbers",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The first heading of the pinned C055 assignment challenge says C053. Its next paragraph records that C053 was the planned number and C055 the built package.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "assignment_heading"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/replay.py",
+          "dag/derivations/integration/agent4_grade_one_remainder/source_excerpts.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-36385",
+      "code": "A4-REMAINDER-6385",
+      "title": "A normal form that erases the number of a letters",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Under the four contextual rules the only successors of abc are dc and ae. Both reduce to e, which has no successor. Counts of a at abc and e are 1 and 0, so counting a cannot factor through the shared normal form.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "normal_count_lost"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36387",
+      "code": "A4-REMAINDER-6387",
+      "title": "An exact pilot coboundary hidden by coordinate deletion",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The six-arrow defect of pilot 51 has the displayed section as a preimage and represents zero modulo coboundaries. On each arrow its designated coordinate is one, and both coordinates retained by its observer vanish.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "pilot_exact_and_hidden"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36399",
+      "code": "A4-REMAINDER-6399",
+      "title": "Literal controls in the evaluator self-test",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The pinned run_self_test supplies literal arguments to H1 through H13 and packs their verdicts into the report. Its first two controls include accuracies 0.40 and 0.65 and stages 1, 3, 5 and 8. The separate H0 path consumes a gate receipt. The H1\u2013H13 self-test establishes evaluator plumbing only.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "literal_scorer_calls"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/replay.py",
+          "dag/derivations/integration/agent4_grade_one_remainder/source_excerpts.json"
+        ]
+      }
+    },
+    {
+      "id": "DER-37107",
+      "code": "A4-REMAINDER-7107",
+      "title": "Identification produces a diagonal image",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Identifying the endpoints of an asserted pair gives a diagonal pair in the pushed relation.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "identifying_collision"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-37322",
+      "code": "A4-REMAINDER-7322",
+      "title": "Two endpoints force a support of size two or more",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A support list containing both endpoints of a witnessed irreflexive relation has length at least two.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "support_size_floor"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-37603",
+      "code": "A4-REMAINDER-7603",
+      "title": "The parser consumes the full reserved application prefix",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/Remainder.lean",
+        "lean_module": "Reasoning.AgentFour.Remainder",
+        "receipt_json": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
+        "lean_theorems": [
+          "maximal_op_prefix"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g02/src/bin/check_agent_four_remainder.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_one_remainder/README.md",
+          "dag/derivations/integration/agent4_grade_one_remainder/replay.py"
+        ]
+      }
     }
   ],
   "edges": [
@@ -209001,8 +209431,8 @@
     {
       "from": "DER-139",
       "to": "OWE-6300",
-      "kind": "motivates_bridge",
-      "note": "Recovered claim that belongs next to DER-139."
+      "kind": "extends_to",
+      "note": "DER-139 supplies changing_not_of_regime for the complementary case. Recovered claim that belongs next to DER-139."
     },
     {
       "from": "OWE-3000",
@@ -233387,6 +233817,204 @@
       "to": "OWE-6397",
       "kind": "extends_to",
       "note": "DER-36397 checks the recovered assertion on the terms in its linked receipt."
+    },
+    {
+      "from": "DER-134",
+      "to": "OWE-6300",
+      "kind": "extends_to",
+      "note": "DER-134 supplies counts_of_class_noclean."
+    },
+    {
+      "from": "DER-106",
+      "to": "OWE-6301",
+      "kind": "extends_to",
+      "note": "DER-106 supplies size_iso, bool_cleanness_lacks_wf."
+    },
+    {
+      "from": "DER-134",
+      "to": "OWE-6301",
+      "kind": "extends_to",
+      "note": "DER-134 supplies no_return_noclean for the complementary case."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-37605",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-37605",
+      "to": "OWE-7605",
+      "kind": "extends_to",
+      "note": "DER-37605 supplies severity_join, stable_key_tie."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34048",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-34048",
+      "to": "OWE-4048",
+      "kind": "extends_to",
+      "note": "DER-34048 supplies singleton_fails_c0."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34892",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-34892",
+      "to": "OWE-4892",
+      "kind": "extends_to",
+      "note": "DER-34892 supplies scanned_bound, mertens_endpoints."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34899",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-34899",
+      "to": "OWE-4899",
+      "kind": "extends_to",
+      "note": "DER-34899 supplies total_matches_source, zero_scale_unconditional, duplicate_presentation, zero_middle."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-34902",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-34902",
+      "to": "OWE-4902",
+      "kind": "extends_to",
+      "note": "DER-34902 supplies nat_beq_without_choice."
+    },
+    {
+      "from": "DER-16115",
+      "to": "OWE-4905",
+      "kind": "extends_to",
+      "note": "DER-16115 supplies separates_below_threshold."
+    },
+    {
+      "from": "DER-100",
+      "to": "OWE-4905",
+      "kind": "extends_to",
+      "note": "DER-100 supplies colour_window_collision for the complementary case."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36374",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-36374",
+      "to": "OWE-6374",
+      "kind": "extends_to",
+      "note": "DER-36374 supplies left_projection_counterexample."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36376",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-36376",
+      "to": "OWE-6376",
+      "kind": "extends_to",
+      "note": "DER-36376 supplies assignment_heading."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36385",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-36385",
+      "to": "OWE-6385",
+      "kind": "extends_to",
+      "note": "DER-36385 supplies normal_count_lost."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36387",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-36387",
+      "to": "OWE-6387",
+      "kind": "extends_to",
+      "note": "DER-36387 supplies pilot_exact_and_hidden."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36399",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-36399",
+      "to": "OWE-6399",
+      "kind": "extends_to",
+      "note": "DER-36399 supplies literal_scorer_calls."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-37107",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-37107",
+      "to": "OWE-7107",
+      "kind": "extends_to",
+      "note": "DER-37107 supplies identifying_collision."
+    },
+    {
+      "from": "DER-143",
+      "to": "OWE-7108",
+      "kind": "extends_to",
+      "note": "DER-143 supplies obstruction_under_irrefl."
+    },
+    {
+      "from": "DER-103",
+      "to": "OWE-7110",
+      "kind": "extends_to",
+      "note": "DER-103 supplies no_witness_on_subsingleton."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-37322",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-37322",
+      "to": "OWE-7322",
+      "kind": "extends_to",
+      "note": "DER-37322 supplies support_size_floor."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-37603",
+      "kind": "supplies_terms",
+      "note": "Supplies the finite proof host for the stated result."
+    },
+    {
+      "from": "DER-37603",
+      "to": "OWE-7603",
+      "kind": "extends_to",
+      "note": "DER-37603 supplies maximal_op_prefix."
     }
   ],
   "terms_catalog": {
@@ -233509,7 +234137,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 1941,
+      "count": 1954,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -233522,9 +234150,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1941 derived results (checked by 21871 constructive Lean 4.33.0 theorems across 908 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1480 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4642-node derivation DAG is explicitly typed as DERIVED (1941), OWED (2691), or IMAGINED (10), all 21871 theorems across 908 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 1954 derived results (checked by 21889 constructive Lean 4.33.0 theorems across 909 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1462 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4655-node derivation DAG is explicitly typed as DERIVED (1954), OWED (2691), or IMAGINED (10), all 21889 theorems across 909 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {
