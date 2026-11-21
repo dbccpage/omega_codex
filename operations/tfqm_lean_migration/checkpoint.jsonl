@@ -1859,3 +1859,8 @@
 {"action": "added", "blob": "b4a2980ed75ec7779e70788263afa88dba45adfd", "destination": "lean4/tfqm/PrimePWignerPhaseSpace.lean", "mode": "100644", "source": "PrimePWignerPhaseSpace.lean"}
 {"action": "added", "blob": "9b63b0c8f6ee4d6366ad9010c0d8c393f623ae5c", "destination": "lean4/tfqm/PrimitiveAdmissibleRepair.contract.score.yaml", "mode": "100644", "source": "PrimitiveAdmissibleRepair.contract.score.yaml"}
 {"action": "added", "blob": "106482b3809e5c64a16ec44eb51b44bdb879173b", "destination": "lean4/tfqm/PrimitiveAdmissibleRepair.lean", "mode": "100644", "source": "PrimitiveAdmissibleRepair.lean"}
+{"action": "added", "blob": "ff6f5c1a13e6a249e1ab50bbadd690e2de2aaeac", "destination": "lean4/tfqm/PrimitiveDifference.contract.score.yaml", "mode": "100644", "source": "PrimitiveDifference.contract.score.yaml"}
+{"action": "reused", "blob": "57f06fe7f7f68cc3dd4253d03c87cb8bb4a1b498", "destination": "dag/derivations/integration/recovered_sources/tfqm/PrimitiveDifference.lean", "mode": "100644", "source": "PrimitiveDifference.lean"}
+{"action": "added", "blob": "bec47b4721f881e156fa6cb4b60545f7e6dd50f8", "destination": "lean4/tfqm/PrimitiveDifferenceBridge.contract.score.yaml", "mode": "100644", "source": "PrimitiveDifferenceBridge.contract.score.yaml"}
+{"action": "added", "blob": "567c612cf65f6b6fe42e19b0a053a6c63a7f80ba", "destination": "lean4/tfqm/PrimitiveDifferenceBridge.lean", "mode": "100644", "source": "PrimitiveDifferenceBridge.lean"}
+{"action": "added", "blob": "9f714a6716b3f9d802822d47ad1cd921e4c1226c", "destination": "lean4/tfqm/PrimitiveLiftCandidate.contract.score.yaml", "mode": "100644", "source": "PrimitiveLiftCandidate.contract.score.yaml"}
