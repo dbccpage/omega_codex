@@ -8913,6 +8913,63 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.FiniteProductObligations",
+      "namespace": "Reasoning.FiniteProductObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "AutoPFinite.Semantics",
+        "AtpuC5Circuit",
+        "Diagonalization"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteNormalFormObligations",
+      "namespace": "Reasoning.FiniteNormalFormObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "NormalFormsCore"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteNormalFormObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteAuthorityObligations",
+      "namespace": "Reasoning.FiniteAuthorityObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "FiniteAuthority",
+        "DegreeSeparation",
+        "ResidualNonCreation"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteGateObligations",
+      "namespace": "Reasoning.FiniteGateObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "tfqm.Imported.OperatorLifts.Lifts",
+        "Regulate"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.ShadowAugmentation",
       "standalone": true,
       "namespace": "Reasoning.ShadowAugmentation.",
