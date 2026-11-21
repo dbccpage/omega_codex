@@ -202,12 +202,6 @@ pub fn check_completion_reflection(
     })
 }
 
-// Origin: code/rust/src/engine/engine_local_green_global_red_lggr/src/lggr_iv.rs
-// Claim: urn:omega:crates_rs:omega-local-green-global-red-lggr:lggr-iv:l4-production-boundary:v1
-// AuthorityEffect: None
-// Scope Fence: Does not claim authority promotion outside declared finite bounds.
-// Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
-
 #[cfg(test)]
 mod tests {
     use super::*;

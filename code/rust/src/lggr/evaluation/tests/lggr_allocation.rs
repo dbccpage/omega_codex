@@ -8,7 +8,7 @@ use std::cell::Cell;
 
 use num_rational::BigRational;
 use linear_algebra::backend::basic_matrix::BasicMatrix;
-use tfqm_local_green_global_red_lggr::lggr_v::{
+use lggr_evaluation::lggr_v::{
     check_soundness, verify_unsoundness_witness, LggrSoundnessError, MAX_LGGR_CELLS,
 };
 

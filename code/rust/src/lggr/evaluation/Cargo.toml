@@ -1,11 +1,11 @@
 [package]
-name = "tfqm_local_green_global_red_lggr"
+name = "lggr_evaluation"
 version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
 
 [lib]
-name = "tfqm_local_green_global_red_lggr"
+name = "lggr_evaluation"
 path = "lib.rs"
 
 [features]
@@ -14,7 +14,7 @@ default = []
 [dependencies]
 blake3 = "1.8"
 engine_policy = { path = "../../core/policy" }
-tfqm_holonomy = { path = "../../holonomy" }
+engine_holonomy = { path = "../../holonomy" }
 engine_homology = { path = "../../homology" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }

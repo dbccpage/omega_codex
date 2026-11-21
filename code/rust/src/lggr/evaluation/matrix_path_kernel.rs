@@ -1,17 +1,26 @@
+//! Exact two-dimensional matrix path kernels and declared overlap/trace checks.
+//!
+//! Grounded in FOC-012 ("Local Green, Global Red Foundational Series"):
+//! - LGGR I (Evaluated Path Kernels): Path composition K(P) = T_{e_m} ... T_{e_1}. Canonical 3-cycle: Local Green !=> Global Green.
+//! - LGGR II (Organizational Gluing): Covering sieves U = {U_i} and Cech gluing defect Delta_{glue}(s) = ||delta^0 s||_1.
+//! - LGGR III (CODA_GTLA Traces): Game-Theoretic Trace Verification contracting evaluation residuals under finite budgets.
+
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
 use serde::{Deserialize, Serialize};
 
-pub use tfqm_holonomy::matrix2::{MatrixPathError, RationalMatrix2x2};
+pub use engine_holonomy::matrix2::{MatrixPathError, RationalMatrix2x2};
 use engine_homology::finite_directed_graph::{DirectedGraphBuilder, FiniteDirectedGraph, TheoremProvenance};
 
+/// Evaluation status for local edges and global cycles.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
 pub enum EvaluationColor {
     Green,
     Red,
 }
 
+/// Evaluated Path Kernel system over a directed graph.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 pub struct EvaluatedPathKernelGraph {
     pub vertices: Vec<String>,
@@ -68,6 +77,8 @@ impl EvaluatedPathKernelGraph {
         Ok(value)
     }
 
+    /// Checked declared edge walk, in full, with no malformed steps omitted.
+    /// Products T_last...T_first delegate to the native exact matrix owner.
     pub fn evaluate_path(
         &self,
         edge_indices: &[usize],
@@ -143,6 +154,9 @@ impl EvaluatedPathKernelGraph {
         Ok((product.deviation_from_identity()? <= threshold, product))
     }
 
+    /// Sum matrix differences on the caller's declared comparisons. Zero means
+    /// agreement on precisely those pairs; no coverage, transport, Cech H1 or
+    /// global gluing property follows from an arbitrary comparison list.
     pub fn compute_cech_gluing_defect(
         &self,
         patch_evaluations: &[RationalMatrix2x2],
@@ -171,6 +185,9 @@ impl EvaluatedPathKernelGraph {
         Ok((total, vanishes))
     }
 
+    /// Check the declared exact nonnegative residual sequence: every positive
+    /// residual strictly decreases; zero is absorbing. This is a conditional
+    /// sequence check, not recomputation of residuals from an actual graph run.
     pub fn verify_coda_gtla_trace(&self, residual_sequence: &[BigRational]) -> bool {
         if residual_sequence.is_empty() || residual_sequence.iter().any(|q| q.denom().is_zero()) {
             return false;
@@ -189,6 +206,7 @@ impl EvaluatedPathKernelGraph {
     }
 }
 
+/// Generates the canonical 3-cycle LGGR counterexample: Local Green !=> Global Green.
 pub fn generate_canonical_lggr_counterexample() -> (EvaluatedPathKernelGraph, Vec<usize>) {
     let vertices = vec!["v0".to_string(), "v1".to_string(), "v2".to_string()];
     let edges = vec![
