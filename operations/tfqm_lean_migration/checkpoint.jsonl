@@ -734,3 +734,8 @@
 {"action": "added", "blob": "d1cc0462960f570f1211fd74f4423a1ce6a18290", "destination": "lean4/tfqm/HeisenbergRepresentationUniqueness.contract.score.yaml", "mode": "100644", "source": "HeisenbergRepresentationUniqueness.contract.score.yaml"}
 {"action": "added", "blob": "4872b0d89bd040c3dd5d37cffc95bdfb3861c0cc", "destination": "lean4/tfqm/HeisenbergRepresentationUniqueness.lean", "mode": "100644", "source": "HeisenbergRepresentationUniqueness.lean"}
 {"action": "added", "blob": "4dcd9dfa88edbb5f2033be8eb37dce169c6099ec", "destination": "lean4/tfqm/Higher2GroupBraiding.contract.score.yaml", "mode": "100644", "source": "Higher2GroupBraiding.contract.score.yaml"}
+{"action": "added", "blob": "f32d0a674003e6be881fe4f1f9651e914bc4a681", "destination": "lean4/tfqm/Higher2GroupBraiding.lean", "mode": "100644", "source": "Higher2GroupBraiding.lean"}
+{"action": "added", "blob": "d0f89210601b6973343738deeb902b87723d0b31", "destination": "lean4/tfqm/HigherDimConductorBounds.contract.score.yaml", "mode": "100644", "source": "HigherDimConductorBounds.contract.score.yaml"}
+{"action": "added", "blob": "c489ac0c0c6d9a9ca2fe363bfacaec2aa59bf37d", "destination": "lean4/tfqm/HigherDimConductorBounds.lean", "mode": "100644", "source": "HigherDimConductorBounds.lean"}
+{"action": "added", "blob": "3e44b05b584085d3777ffd95066afaa1a717fde4", "destination": "lean4/tfqm/HilbertLiftCompletion.contract.score.yaml", "mode": "100644", "source": "HilbertLiftCompletion.contract.score.yaml"}
+{"action": "added", "blob": "41fc0b24e9753cb4bb132c0eb2eb4beaa4896579", "destination": "lean4/tfqm/HilbertLiftCompletion.lean", "mode": "100644", "source": "HilbertLiftCompletion.lean"}
