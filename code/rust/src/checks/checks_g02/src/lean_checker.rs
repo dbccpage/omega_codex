@@ -185,15 +185,7 @@ fn is_word(c: char) -> bool {
     c.is_alphanumeric() || c == '_'
 }
 
-/// Module names named by the import commands of a Lean source, in order. Follows the
-/// module-system modifiers: `import X`, `public import X`, `meta import X`,
-/// `public meta import X`, `import all X`; several names per line; `--` comments cut.
-pub fn lean_imported_modules(text: &str) -> Vec<String> {
-    checks_g03::textscan::lean_imported_names(text)
-        .into_iter()
-        .filter(|name| name != "all")
-        .collect()
-}
+pub use checks_g03::textscan::lean_imported_names as lean_imported_modules;
 
 /// SHA-256 of every repository Lean source in the transitive import closure of `module`
 /// (the module itself excluded), keyed by repository-relative path.
