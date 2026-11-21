@@ -1,0 +1,31 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/SupportedDerivations.lean",
+  "source_sha256": "b0f2d59cc4563cbdfcaab3fb57f6385ba7ffe4ede2f12d35bba80cc2ec3cb9b8",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "axiom_leaf_support_empty": [],
+    "hyp_leaf_support_singleton": [],
+    "mp_support_mem_left": [],
+    "mp_support_mem_right": [],
+    "conj_intro_support_mem": [
+      "propext"
+    ],
+    "conj_elim_support_eq": [],
+    "direct_contradiction_conflict_set": [],
+    "valuation_contradiction_conflict_set": [],
+    "hitting_set_invalidates_conflict": [],
+    "derivation_soundness": [],
+    "retraction_restores_consistency": [],
+    "no_satisfied_contradiction": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
