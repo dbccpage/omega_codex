@@ -2354,3 +2354,8 @@
 {"action": "added", "blob": "e679c1130f47decd5e28c6757be65bee4f48e7b0", "destination": "lean4/tfqm/TwoMarkCoboundary.contract.score.yaml", "mode": "100644", "source": "TwoMarkCoboundary.contract.score.yaml"}
 {"action": "reused", "blob": "64f9fb85f173a3cb1d47f8969d6f1df9ee9bdbe4", "destination": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary/TwoMarkCoboundary.lean", "mode": "100644", "source": "TwoMarkCoboundary.lean"}
 {"action": "added", "blob": "46cf47918b9d7519fa72366c953e94d7c7e9b67b", "destination": "lean4/tfqm/U1AngleAddition.contract.score.yaml", "mode": "100644", "source": "U1AngleAddition.contract.score.yaml"}
+{"action": "added", "blob": "d802b621cc164d9474266d4d6f2a289639653c77", "destination": "lean4/tfqm/U1AngleAddition.lean", "mode": "100644", "source": "U1AngleAddition.lean"}
+{"action": "added", "blob": "8005dd0f340daa9a14aed3b6920c9e4e30bae7a4", "destination": "lean4/tfqm/U1CauchyCircleCompletion.contract.score.yaml", "mode": "100644", "source": "U1CauchyCircleCompletion.contract.score.yaml"}
+{"action": "added", "blob": "08157e83b67a1013dc61141ebc3efbe97c7f6dc7", "destination": "lean4/tfqm/U1CauchyCircleCompletion.lean", "mode": "100644", "source": "U1CauchyCircleCompletion.lean"}
+{"action": "added", "blob": "06af70ce427bf97d465dcc041b867658392076b1", "destination": "lean4/tfqm/U1CauchyCircleCompletion.lean.doc.yaml", "mode": "100644", "source": "U1CauchyCircleCompletion.lean.doc.yaml"}
+{"action": "added", "blob": "8017a91c9feda42dd47587d66d51a0ea694ff55e", "destination": "lean4/tfqm/U1CayleyProjectiveCircle.contract.score.yaml", "mode": "100644", "source": "U1CayleyProjectiveCircle.contract.score.yaml"}
