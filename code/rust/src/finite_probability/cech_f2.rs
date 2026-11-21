@@ -160,9 +160,9 @@ pub fn certify(
     }
     let obstruction_pairing = discrepancy.iter().fold(0, |a, &b| a ^ b);
     let binary_targets = F2Vector::from_bits(targets).map_err(|_| "invalid binary targets")?;
-    let global_section = incidence_matrix.solve(&binary_targets)
+    let global_section = incidence_matrix.solve_particular(&binary_targets)
         .map_err(|_| "invalid global section system")?
-        .map(|space| space.particular().to_bits());
+        .map(|point| point.to_bits());
 
     Ok(Certificate {
         incidence,

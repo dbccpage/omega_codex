@@ -7,6 +7,7 @@
 use engine_number_theory::rational::ri as q;
 use linear_algebra::backend::basic_matrix::BasicMatrix;
 use linear_algebra::exact_field::{elimination, matrix};
+use linear_algebra::linear_algebra::image_kernel::{solve_in_image_with_rank, ImageMembership};
 use linear_algebra::linear_algebra::incidence_matrix::multigraph_incidence_matrix;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
@@ -80,9 +81,16 @@ pub fn rank(rows: &[Vec<i64>]) -> usize {
 fn solve_rows(rows: &[Vec<i64>], rhs: &[i64]) -> Option<Vec<BigRational>> {
     let matrix = rational_matrix(rows);
     let rhs: Vec<_> = rhs.iter().copied().map(q).collect();
-    match elimination::solve(&matrix, &rhs).ok()? {
-        elimination::LinearSolution::Consistent { particular, kernel_basis }
-            if matrix.cols() - kernel_basis.len() == matrix.rows() => Some(particular),
+    solution_at_rank(&matrix, &rhs, matrix.rows())
+}
+
+fn solution_at_rank(
+    matrix: &BasicMatrix<BigRational>,
+    rhs: &[BigRational],
+    required_rank: usize,
+) -> Option<Vec<BigRational>> {
+    match solve_in_image_with_rank(matrix, rhs).ok()? {
+        (rank, ImageMembership::InImage(witness)) if rank == required_rank => Some(witness.potential),
         _ => None,
     }
 }
@@ -148,11 +156,7 @@ pub fn phi1(nv: usize, edges: &[(usize, usize)], w: &[i64], h: &[i64]) -> BigRat
 /// Solve sum_j y_j cols[j] = rhs; None unless the solution exists and is unique.
 fn unique_solution(cols: &[Vec<i64>], rhs: &[BigRational]) -> Option<Vec<BigRational>> {
     let matrix = matrix::from_fn(rhs.len(), cols.len(), |i, j| q(cols[j][i])).ok()?;
-    match elimination::solve(&matrix, rhs).ok()? {
-        elimination::LinearSolution::Consistent { particular, kernel_basis }
-            if kernel_basis.is_empty() => Some(particular),
-        _ => None,
-    }
+    solution_at_rank(&matrix, rhs, matrix.cols())
 }
 
 /// Dual: maximum of y.h over d0^T y = 0, |y_e| <= w_e and the first maximising vertex y (same order as the Python producer).

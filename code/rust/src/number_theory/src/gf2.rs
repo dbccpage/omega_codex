@@ -819,9 +819,8 @@ impl F2Matrix {
         Ok(augmented)
     }
 
-    /// The solutions of `self * x = b`, or `None` when `b` is outside the
-    /// column space. `b` has length `rows`.
-    pub fn solve(&self, b: &F2Vector) -> Result<Option<F2AffineSpace>, F2Error> {
+    /// Solve with all free coordinates zero, returning only the particular point.
+    pub fn solve_particular(&self, b: &F2Vector) -> Result<Option<F2Vector>, F2Error> {
         if b.len != self.rows {
             return Err(F2Error::LengthMismatch {
                 expected: self.rows,
@@ -839,7 +838,13 @@ impl F2Matrix {
                 particular.set(pivot, true)?;
             }
         }
-        Ok(Some(F2AffineSpace {
+        Ok(Some(particular))
+    }
+
+    /// The solutions of `self * x = b`, or `None` when `b` is outside the
+    /// column space. `b` has length `rows`.
+    pub fn solve(&self, b: &F2Vector) -> Result<Option<F2AffineSpace>, F2Error> {
+        Ok(self.solve_particular(b)?.map(|particular| F2AffineSpace {
             particular,
             direction: self.nullspace(),
         }))
@@ -847,7 +852,7 @@ impl F2Matrix {
 
     /// Whether `b` lies in the column space.
     pub fn in_column_space(&self, b: &F2Vector) -> Result<bool, F2Error> {
-        Ok(self.solve(b)?.is_some())
+        Ok(self.solve_particular(b)?.is_some())
     }
 }
 

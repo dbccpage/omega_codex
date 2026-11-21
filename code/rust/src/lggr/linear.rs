@@ -8,6 +8,7 @@ pub type Vector = Vec<Q>;
 pub use engine_functional::residual_splitting::RowMatrix as Matrix;
 use linear_algebra::backend::basic_matrix::BasicMatrix;
 use linear_algebra::exact_field::{elimination, matrix};
+use linear_algebra::linear_algebra::image_kernel::{solve_in_image, ImageMembership};
 
 pub(crate) fn exact_matrix(rows: &Matrix) -> Result<BasicMatrix<Q>, String> {
     shape(rows)?;
@@ -90,10 +91,10 @@ pub fn rank(a: &Matrix) -> Result<usize, String> {
 ///
 /// Errors unless A is rectangular and len(b) = rows(A).
 pub fn solve_exact(a: &Matrix, b: &[Q]) -> Result<Option<Vector>, String> {
-    let solution = elimination::solve(&exact_matrix(a)?, b).map_err(|error| error.to_string())?;
+    let solution = solve_in_image(&exact_matrix(a)?, b).map_err(|error| error.to_string())?;
     Ok(match solution {
-        elimination::LinearSolution::Consistent { particular, .. } => Some(particular),
-        elimination::LinearSolution::Inconsistent { .. } => None,
+        ImageMembership::InImage(witness) => Some(witness.potential),
+        ImageMembership::NotInImage { .. } => None,
     })
 }
 
