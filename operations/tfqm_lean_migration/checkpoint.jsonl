@@ -1,1 +1,6 @@
 {"batch_size": 5, "destination_base": "447152ae177badf34cf890346231051eee4df7b0", "destination_prefix": "lean4/tfqm/", "source_commit": "be848a5c3858ec1babe9201464bfc3cb66a2413a", "source_paths": 3110, "source_tree": "d2e4181866fd91606ba94e55da1aae02786d05f2"}
+{"action": "added", "blob": "826e4c3bef3cbaaa5eb0b9c21ffece92208acba5", "destination": "lean4/tfqm/.gitattributes", "mode": "100644", "source": ".gitattributes"}
+{"action": "added", "blob": "dc8488f172a96786f4bc4cb863d35cda46112353", "destination": "lean4/tfqm/AdditiveCharacter.contract.score.yaml", "mode": "100644", "source": "AdditiveCharacter.contract.score.yaml"}
+{"action": "added", "blob": "84241f852cb1c2fa3459682f07ca7f87d0e1a833", "destination": "lean4/tfqm/AdditiveCharacter.lean", "mode": "100644", "source": "AdditiveCharacter.lean"}
+{"action": "added", "blob": "18ff360522c6cbf3ef169eebe76674e1a1c30039", "destination": "lean4/tfqm/AdmissionFloor.contract.score.yaml", "mode": "100644", "source": "AdmissionFloor.contract.score.yaml"}
+{"action": "added", "blob": "5a4089143d386b17d29f54eab018b3a27a3ebde1", "destination": "lean4/tfqm/AdmissionFloor.lean", "mode": "100644", "source": "AdmissionFloor.lean"}
