@@ -1,9 +1,9 @@
 {
   "schema": "omega.atpu.c5.firmware-artifact.v1",
   "physical_execution": "NOT_ATTEMPTED",
-  "source_base_commit": "a96fc45c515d0c9fc261482d94babac8fab8420a",
-  "source_state": "Consolidated Rust workspace, shared TFQM homology and relocated quantum physics on the recorded base, with the inputs hashed below.",
-  "fingerprint": "9ebd77e6edc787c5b3f316f90084eeced524f20155a50e6fce887498256362b5",
+  "source_base_commit": "fe587aba363fbd461b2742106107e719b806877a",
+  "source_state": "Firmware inputs at the relocation PR head, hashed below.",
+  "fingerprint": "d99f27b5d402d128b527f7e74476123186556c5b137ee94004db47c495a0ee7f",
   "wiring_revision": 1,
   "compiler_stdout": "rustc 1.99.0 (b940084d7 2026-09-28)\n",
   "build_environment": {
@@ -29,14 +29,14 @@
     "Cargo.toml": "1d71d9109c4ed0ef4d75f1ac34e224be64151810a00c7bb7eca43dd20e4cdb99",
     "../atpu_c5_protocol/src/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
     "../atpu_c5_protocol/Cargo.toml": "b9b784823ac5e8958f9183fd1349940cc4d0ba9e6ab0c62321195480d08e0608",
-    "../../../Cargo.toml": "7eba137dec28c0e06a99d6222db8bab6de0e8aa0f0eafaca885a3101dbec1b4e",
-    "../../../Cargo.lock": "645e373f7e77637330bcf52c454982b3eef9e481af1052ac9c006be78d1cd544"
+    "../../../Cargo.toml": "c4c0687f379d20659d19636761427a6f2e4756ade31814419ef30b6c5ca79df8",
+    "../../../Cargo.lock": "294c3bb99f3f9f7cb6341fb9b37fc8dc853fd2c2ab0d2ba0cacdf073532a974a"
   },
-  "elf_sha256": "fa3efca84356e0ea11a1c2708f13ed6dea2e23e7b2f01f52d1068c66e731912c",
-  "elf_bytes": 66624,
-  "uf2_sha256": "82845a57c0a04cfada09ce7123af2e57dbb6e9b9d475892011d5da4a7c03583c",
-  "uf2_bytes": 70656,
-  "identity_sha256": "51e35812dc950dcdb19df1b451c02a75c3ef1081c347f8a736636930527ec876",
+  "elf_sha256": "6eb915701eadea6beed7c215980b9523503c98c19bb70dae03b1828f643a1306",
+  "elf_bytes": 66004,
+  "uf2_sha256": "f81690d2af22da4960df74c0624da52b3c07d2cc77812cdd229548640f08dd23",
+  "uf2_bytes": 69632,
+  "identity_sha256": "efd840665f90714ca6289c455c2fcc5ddcc6b0333c8cab7b98711d57fa4fde1f",
   "converter": {
     "version": "picotool v2.3.1 (Linux, GNU-11.4.0, Release)",
     "url": "https://github.com/raspberrypi/pico-sdk-tools/releases/download/v2.3.1-0/picotool-2.3.1-x86_64-lin.tar.gz",
@@ -49,6 +49,6 @@
     "entry": "0x10000125"
   },
   "fingerprint_recomputed_from_sources": true,
-  "generated_utc": "2026-11-20T23:00:23Z",
+  "generated_utc": "2026-11-20T10:41:35Z",
   "scope": "Build consistency only. Binary correctness, device attestation and physical execution are outside this replay."
 }

@@ -3,10 +3,10 @@
   "attachment_sha256": "43e0d45ec7ab87bd861562adaef691ed4945f076bbc3e3402717eb736a06f392",
   "after": "OWE-3068",
   "next": "OWE-3095",
-  "tfqm_test_file": "code/rust/tests/ready_followup.rs",
-  "tfqm_test_sha256": "0a9f7ef65b97cd16182196a64371e6c9cd42ece1f6b889b92075979b4db8142c",
+  "tfqm_test_file": "code/rust/tfqm/tests/ready_followup.rs",
+  "tfqm_test_sha256": "7cfe8f9fccc53755517844c98e7d55146796ab22c4c8c5d4484ffcba0d6c37a2",
   "tfqm_tests_passed": 66,
-  "tfqm_lock_sha256": "645e373f7e77637330bcf52c454982b3eef9e481af1052ac9c006be78d1cd544",
+  "tfqm_lock_sha256": "2dad7ad18e1cf232d3f6a85a2ebbd76bb86e6c4add766900cc5de3a5f9e5cd46",
   "passed_over": [
     {
       "target": "OWE-3076",
@@ -32,7 +32,7 @@
         "braid::tests::sparse_action_matches_fock_adjoint_for_each_generator_and_inverse"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [braid_action.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`braid::tests::yang_baxter_far_commutativity_inverse_and_parity`, `braid::tests::sparse_action_matches_fock_adjoint_for_each_generator_and_inverse`)"
+      "evidence_description": "Exact Rust checks. [braid_action.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`braid::tests::yang_baxter_far_commutativity_inverse_and_parity`, `braid::tests::sparse_action_matches_fock_adjoint_for_each_generator_and_inverse`)"
     },
     {
       "target": "OWE-3070",
@@ -50,7 +50,7 @@
         "harmonic::tests::h1_generators_are_closed_and_not_exact"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [harmonic.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/harmonic.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`harmonic::tests::class_coordinates_are_a_homomorphism`, `harmonic::tests::h1_generators_are_closed_and_not_exact`)"
+      "evidence_description": "Exact Rust checks. [harmonic.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/harmonic.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`harmonic::tests::class_coordinates_are_a_homomorphism`, `harmonic::tests::h1_generators_are_closed_and_not_exact`)"
     },
     {
       "target": "OWE-3071",
@@ -67,7 +67,7 @@
         "harmonic::tests::code_distance_is_the_topological_one"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [harmonic.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/harmonic.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`harmonic::tests::code_distance_is_the_topological_one`)"
+      "evidence_description": "Exact Rust checks. [harmonic.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/harmonic.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`harmonic::tests::code_distance_is_the_topological_one`)"
     },
     {
       "target": "OWE-3072",
@@ -85,7 +85,7 @@
         "kitaev::tests::sweet_spot_detuning_and_zero_wire_have_distinct_diagnostics"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [sparse_kitaev.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`kitaev::tests::sparse_coefficients_and_generator_match_independent_fock_operator`, `kitaev::tests::sweet_spot_detuning_and_zero_wire_have_distinct_diagnostics`)"
+      "evidence_description": "Exact Rust checks. [sparse_kitaev.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`kitaev::tests::sparse_coefficients_and_generator_match_independent_fock_operator`, `kitaev::tests::sweet_spot_detuning_and_zero_wire_have_distinct_diagnostics`)"
     },
     {
       "target": "OWE-3073",
@@ -122,7 +122,7 @@
         "maximal_capacity_faces"
       ],
       "other_sources": {},
-      "evidence_description": "Written topology proof and finite Rust controls. [guarded_schedule_topology.md](../../../../atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`maximal_capacity_faces`)"
+      "evidence_description": "Written topology proof and finite Rust controls. [guarded_schedule_topology.md](../../../../atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`maximal_capacity_faces`)"
     },
     {
       "target": "OWE-3075",
@@ -139,10 +139,10 @@
         "ising_associators"
       ],
       "other_sources": {
-        "code/rust/src/fusion_categories/src/catalog.rs": "8864a3d92e7e5516d580df82a4057218a13130e4c1991111f1b4ce79016771dc",
-        "code/rust/src/fusion_categories/src/fusion_category.rs": "542fd6ec49bf8acf833172697a696b3a38e5e2b8b91c8457d0e12ad54c3ebe71"
+        "code/rust/src/engine_fusion_categories/src/catalog.rs": "8864a3d92e7e5516d580df82a4057218a13130e4c1991111f1b4ce79016771dc",
+        "code/rust/src/engine_fusion_categories/src/fusion_category.rs": "542fd6ec49bf8acf833172697a696b3a38e5e2b8b91c8457d0e12ad54c3ebe71"
       },
-      "evidence_description": "Exact Rust checks. [spin_foam.rs](../../../../code/rust/src/tfqm_import/engine/engine_general_relativity/src/spin_foam.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`ising_associators`)"
+      "evidence_description": "Exact Rust checks. [spin_foam.rs](../../../../code/rust/src/tfqm_import/engine/engine_general_relativity/src/spin_foam.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`ising_associators`)"
     },
     {
       "target": "OWE-3077",
@@ -224,7 +224,7 @@
         "separator::tests::deterministic_and_non_grid_pair_mixtures_extend"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [bell_separator_extension.rs](../../../../code/rust/src/finite_probability/bell_separator_extension.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`separator::tests::all_eight_PR_obstructions_include_nonstandard_facets`, `separator::tests::deterministic_and_non_grid_pair_mixtures_extend`)"
+      "evidence_description": "Exact Rust checks. [bell_separator_extension.rs](../../../../code/rust/src/finite_probability/bell_separator_extension.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`separator::tests::all_eight_PR_obstructions_include_nonstandard_facets`, `separator::tests::deterministic_and_non_grid_pair_mixtures_extend`)"
     },
     {
       "target": "OWE-3082",
@@ -235,13 +235,13 @@
       "title": "An exact certificate for the L\u00b9 hull defect",
       "statement": "Take c \u2265 0 with \u03a3c\u1d62=1, generators g\u1d62, target e and residual r=e\u2212Gc. If \u2016y\u2016\u221e\u22641 and y\u00b7g\u1d62+z\u22640 for all i, weighting by any simplex vector c\u2032 gives y\u00b7e+z \u2264 y\u00b7(e\u2212Gc\u2032) \u2264 \u2016e\u2212Gc\u2032\u2016\u2081. Equality at c certifies the minimum. The Rust test verifies a positive-defect receipt and rejects a changed dual offset.",
       "method": "exact_rust",
-      "source": "code/rust/src/sheaf_theory/src/empirical_presheaf/lp.rs",
+      "source": "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/lp.rs",
       "source_sha256": "99ec66d935d6884211a08b118033f136e4df530985b66890ac7d07dc5322adba",
       "tests": [
         "hull_and_packing"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [lp.rs](../../../../code/rust/src/sheaf_theory/src/empirical_presheaf/lp.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`hull_and_packing`)"
+      "evidence_description": "Exact Rust checks. [lp.rs](../../../../code/rust/src/engine_sheaf_theory/src/empirical_presheaf/lp.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`hull_and_packing`)"
     },
     {
       "target": "OWE-3083",
@@ -252,13 +252,13 @@
       "title": "A packing certificate for the noncontextual fraction",
       "statement": "Let M record the cells hit by each deterministic assignment. For feasible b\u22650, Mb\u2264e, and dual \u03b2\u22650, M\u1d40\u03b2\u22651, we have 1\u1d40b \u2264 \u03b2\u1d40Mb \u2264 \u03b2\u1d40e. Equality certifies a maximum packing and its fraction exactly. The checker verifies the primal and dual witnesses on even and odd parity models and rejects a changed objective.",
       "method": "exact_rust",
-      "source": "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs",
+      "source": "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs",
       "source_sha256": "d5ab65612bffe0b953c892fd628588f17fb4dfba209eae4735c55c1219f37d7b",
       "tests": [
         "hull_and_packing"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [model.rs](../../../../code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`hull_and_packing`)"
+      "evidence_description": "Exact Rust checks. [model.rs](../../../../code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`hull_and_packing`)"
     },
     {
       "target": "OWE-3084",
@@ -269,13 +269,13 @@
       "title": "\u010cech defect and no-signalling",
       "statement": "Marginal restrictions compose, so the six terms in \u03b4\u00b9\u03b4\u2070 cancel in pairs on every triple. The condition \u03b4\u2070e=0 says exactly that each pair of context marginals agrees on its overlap. Translation \u03b1\u21a6\u03b1+\u03b2 permutes all candidates in the quotient-distance minimum. On the oriented Bell four-cycle, sum both coordinates with cycle signs. This annihilates every coboundary by telescoping context masses and has sup norm one. On the cochain (1,1) on one edge it gives 2, attained by \u03b1=0. Rust also checks a triple with nonzero \u03b4\u2070\u03b1 and a signalling input.",
       "method": "exact_rust",
-      "source": "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs",
+      "source": "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs",
       "source_sha256": "d5ab65612bffe0b953c892fd628588f17fb4dfba209eae4735c55c1219f37d7b",
       "tests": [
         "cech_coboundary"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [model.rs](../../../../code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`cech_coboundary`)"
+      "evidence_description": "Exact Rust checks. [model.rs](../../../../code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`cech_coboundary`)"
     },
     {
       "target": "OWE-3085",
@@ -286,13 +286,13 @@
       "title": "All 56 binary parity cycles",
       "statement": "A choice of x\u2080 forces the other bits by x\u1d62\u208a\u2081=x\u1d62 xor t\u1d62. The two arc solutions matching on the shared path glue around the closing edge exactly when xor(t)=0. In that case the two global assignments with weights \u00bd reproduce each uniform edge law and NCF=1. For odd parity every deterministic assignment hits a zero cell, so every feasible packing coefficient vanishes and NCF=0. The checks enumerate all 8+16+32 targets and verify the packing values.",
       "method": "exact_rust",
-      "source": "code/rust/src/sheaf_theory/src/empirical_presheaf/parity.rs",
+      "source": "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/parity.rs",
       "source_sha256": "51bd38a86f24355178081a7df7c437c9481b1c4ca5fcb7d0033fb04a91912957",
       "tests": [
         "parity_cycles"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [parity.rs](../../../../code/rust/src/sheaf_theory/src/empirical_presheaf/parity.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`parity_cycles`)"
+      "evidence_description": "Exact Rust checks. [parity.rs](../../../../code/rust/src/engine_sheaf_theory/src/empirical_presheaf/parity.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`parity_cycles`)"
     },
     {
       "target": "OWE-3086",
@@ -303,7 +303,7 @@
       "title": "Which observer terms change a PR-box receipt?",
       "statement": "Use one claim on the PR box with parities (0,0,0,1). Each deterministic assignment violates at least one context, giving L\u00b9 defect at least 2 by the \u00b11 parity functional. The uniform mixture of the eight assignments violating exactly one attains 2. On the first two contexts the uniform restricted extension is exact. The full PR box itself is no-signalling, giving defect zero for that comparison class. Doubling the norm gives 4. Keeping defect 2 and empty support, the obstruction rule and the rule \u201cexact below 3\u201d give different terminal verdicts. For each omitted component, these two completions disagree on a common input, so there is no single evaluation function that agrees with every completion on all claims. Individual inputs may still have invariant receipts.",
       "method": "exact_rust",
-      "source": "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs",
+      "source": "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs",
       "source_sha256": "d5ab65612bffe0b953c892fd628588f17fb4dfba209eae4735c55c1219f37d7b",
       "tests": [
         "pr_box_completions"
@@ -311,7 +311,7 @@
       "other_sources": {
         "dag/derivations/36_foc035_observer_presheaf/tfq_2517_ops_underdetermination.md": "877fc023c9bc05d94e0afbe27d76221b99f99c7a4099e57b983736c26cb93404"
       },
-      "evidence_description": "Exact Rust checks. [model.rs](../../../../code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`pr_box_completions`)"
+      "evidence_description": "Exact Rust checks. [model.rs](../../../../code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`pr_box_completions`)"
     },
     {
       "target": "OWE-3087",
@@ -365,7 +365,7 @@
         "cabello_vertex_census"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [cabello_certificates.rs](../../../../code/rust/src/finite_probability/cabello_certificates.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`cabello_vertex_census`)"
+      "evidence_description": "Exact Rust checks. [cabello_certificates.rs](../../../../code/rust/src/finite_probability/cabello_certificates.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`cabello_vertex_census`)"
     },
     {
       "target": "OWE-3090",
@@ -382,7 +382,7 @@
         "entropy::tests::natural_log_half_is_between_two_thirds_and_one"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [entropy_exact.rs](../../../../code/rust/src/finite_probability/entropy_exact.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`entropy::tests::natural_log_half_is_between_two_thirds_and_one`)"
+      "evidence_description": "Exact Rust checks. [entropy_exact.rs](../../../../code/rust/src/finite_probability/entropy_exact.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`entropy::tests::natural_log_half_is_between_two_thirds_and_one`)"
     },
     {
       "target": "OWE-3091",
@@ -400,7 +400,7 @@
         "logs::tests::relative_entropy_has_its_hand_value_vanishes_on_equal_distributions_and_refuses_infinity"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [log_form.rs](../../../../code/rust/src/finite_probability/log_form.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`logs::tests::renyi_forms_have_their_hand_values_and_the_expected_special_cases`, `logs::tests::relative_entropy_has_its_hand_value_vanishes_on_equal_distributions_and_refuses_infinity`)"
+      "evidence_description": "Exact Rust checks. [log_form.rs](../../../../code/rust/src/finite_probability/log_form.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`logs::tests::renyi_forms_have_their_hand_values_and_the_expected_special_cases`, `logs::tests::relative_entropy_has_its_hand_value_vanishes_on_equal_distributions_and_refuses_infinity`)"
     },
     {
       "target": "OWE-3092",
@@ -417,7 +417,7 @@
         "realification::tests::pfp_realification_j_multiplicative_and_intertwining_on_a_rectangular_case"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [pfp_realification_j.rs](../../../../code/rust/src/finite_probability/pfp_realification_j.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`realification::tests::pfp_realification_j_multiplicative_and_intertwining_on_a_rectangular_case`)"
+      "evidence_description": "Exact Rust checks. [pfp_realification_j.rs](../../../../code/rust/src/finite_probability/pfp_realification_j.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`realification::tests::pfp_realification_j_multiplicative_and_intertwining_on_a_rectangular_case`)"
     },
     {
       "target": "OWE-3093",
@@ -434,7 +434,7 @@
         "signed_reports"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [signed_representation.rs](../../../../code/rust/src/finite_probability/signed_representation.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`signed_reports`)"
+      "evidence_description": "Exact Rust checks. [signed_representation.rs](../../../../code/rust/src/finite_probability/signed_representation.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`signed_reports`)"
     },
     {
       "target": "OWE-3094",
@@ -452,7 +452,7 @@
         "calibration::tests::nominal_update_supremum_is_attained_at_an_endpoint"
       ],
       "other_sources": {},
-      "evidence_description": "Exact Rust checks. [affine_calibration.rs](../../../../code/rust/src/tfqm_import/engine/engine_measurement/src/affine_calibration.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) (`calibration::tests::correlated_sequential_realizations_inside_all_enclosures`, `calibration::tests::nominal_update_supremum_is_attained_at_an_endpoint`)"
+      "evidence_description": "Exact Rust checks. [affine_calibration.rs](../../../../code/rust/src/tfqm_import/engine/engine_measurement/src/affine_calibration.rs) \u00b7 [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) (`calibration::tests::correlated_sequential_realizations_inside_all_enclosures`, `calibration::tests::nominal_update_supremum_is_attained_at_an_endpoint`)"
     }
   ]
 }

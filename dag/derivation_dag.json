@@ -137429,7 +137429,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyIntake.lean",
         "lean_module": "Reasoning.ReadyIntake",
@@ -137459,7 +137459,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyIntake.lean",
         "lean_module": "Reasoning.ReadyIntake",
@@ -137488,7 +137488,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyIntake.lean",
         "lean_module": "Reasoning.ReadyIntake",
@@ -137517,7 +137517,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json"
         ],
         "rust_checks": [
@@ -137543,7 +137543,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyIntake.lean",
         "lean_module": "Reasoning.ReadyIntake",
@@ -137575,7 +137575,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyIntake.lean",
         "lean_module": "Reasoning.ReadyIntake",
@@ -137604,7 +137604,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyIntake.lean",
         "lean_module": "Reasoning.ReadyIntake",
@@ -137633,7 +137633,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyIntake.lean",
         "lean_module": "Reasoning.ReadyIntake",
@@ -137662,7 +137662,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "dag/derivations/evidence/chsh_norm_admission/verification.json"
         ],
         "rust_checks": [
@@ -137688,7 +137688,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "dag/derivations/evidence/chsh_norm_admission/verification.json"
         ],
         "rust_checks": [
@@ -137714,7 +137714,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
@@ -137740,7 +137740,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
@@ -137766,7 +137766,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -137796,7 +137796,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -137830,7 +137830,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -137862,7 +137862,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -137892,7 +137892,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -137922,7 +137922,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -137952,7 +137952,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -137981,7 +137981,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138010,7 +138010,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138043,7 +138043,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138073,7 +138073,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138103,7 +138103,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138134,7 +138134,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138166,7 +138166,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138196,7 +138196,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138226,7 +138226,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/RecoveredPassages.lean",
         "lean_module": "Reasoning.RecoveredPassages",
@@ -138256,7 +138256,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json"
         ],
         "rust_checks": [
@@ -138282,7 +138282,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json"
         ],
         "rust_checks": [
@@ -138308,7 +138308,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138334,7 +138334,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138360,7 +138360,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138386,7 +138386,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138412,7 +138412,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138438,7 +138438,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138464,7 +138464,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138490,7 +138490,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138516,7 +138516,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138542,7 +138542,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138568,7 +138568,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json",
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
           "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
         ],
         "rust_checks": [
@@ -138594,7 +138594,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138622,7 +138622,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138650,7 +138650,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138678,7 +138678,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138706,7 +138706,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138734,7 +138734,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138762,7 +138762,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138790,7 +138790,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138818,7 +138818,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_50/README.md",
-          "dag/derivations/integration/ready_intake_50/verified_results.json"
+          "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_intake.rs"
@@ -138846,7 +138846,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -138874,7 +138874,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -138902,7 +138902,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -138930,7 +138930,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -138958,7 +138958,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json",
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
           "dag/derivations/integration/ready_intake_25/qi3_lean_replay.json"
         ],
         "rust_checks": [
@@ -138984,7 +138984,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json",
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
           "atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md"
         ],
         "rust_checks": [
@@ -139010,7 +139010,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139040,7 +139040,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json",
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
           "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
         ],
         "rust_checks": [
@@ -139066,7 +139066,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyFollowup.lean",
         "lean_module": "Reasoning.ReadyFollowup",
@@ -139096,7 +139096,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json",
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
           "dag/derivations/integration/ready_intake_25/iso_replay.json",
           "dag/derivations/integration/ready_intake_25/replay_census.py"
         ],
@@ -139123,7 +139123,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json",
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
           "dag/derivations/integration/ready_intake_25/iso_replay.json",
           "dag/derivations/integration/ready_intake_25/replay_census.py"
         ],
@@ -139150,7 +139150,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139178,7 +139178,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139206,7 +139206,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139234,7 +139234,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139262,7 +139262,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139290,7 +139290,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139318,7 +139318,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyFollowup.lean",
         "lean_module": "Reasoning.ReadyFollowup",
@@ -139347,7 +139347,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "lean_file": "lean4/Reasoning/ReadyFollowup.lean",
         "lean_module": "Reasoning.ReadyFollowup",
@@ -139381,7 +139381,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139409,7 +139409,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139437,7 +139437,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139465,7 +139465,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139493,7 +139493,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"
@@ -139521,7 +139521,7 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/ready_intake_25/README.md",
-          "dag/derivations/integration/ready_intake_25/verified_results.json"
+          "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
         ],
         "rust_checks": [
           "code/rust/tests/ready_followup.rs"

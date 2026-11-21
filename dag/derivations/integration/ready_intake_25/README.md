@@ -4,7 +4,7 @@ The attachment’s ready queue starts this batch at `OWE-3069`. Of 26 rows throu
 
 The native Lean 4.33.0 receipt covers nine declarations, including four proof helpers. Their only reported dependencies are `propext` and `Quot.sound`. The four declarations used from the two original-host Lean builds each report `Classical.choice`, `Quot.sound` and `propext`. The local Rust run executed 66 tests. The finite canonical-key comparisons were rerun from pinned Python sources.
 
-[Machine-readable ledger](verified_results.json) · [Native Lean receipt](ReadyFollowup.json) · [Canonical-key census](iso_replay.json)
+[Machine-readable ledger](verified_results.rust-workspace.json) · [Native Lean receipt](ReadyFollowup.json) · [Canonical-key census](iso_replay.json)
 
 ## OWE-3069 · Majorana braid action
 

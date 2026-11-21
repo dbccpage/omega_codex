@@ -4,7 +4,7 @@ use serde_json::Value;
 use std::collections::BTreeSet;
 use std::fs;
 
-const LEDGER: &str = "dag/derivations/integration/ready_intake_25/verified_results.json";
+const LEDGER: &str = "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json";
 
 fn read(path: &str) -> Vec<u8> {
     fs::read(repo_root().join(path)).unwrap_or_else(|e| panic!("{path}: {e}"))

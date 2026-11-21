@@ -21,13 +21,13 @@ class AtlasCitations(unittest.TestCase):
                 data = (verify.ATLAS / name).read_bytes()
                 self.assertEqual(data.count(old), 1)
                 (atlas / name).write_bytes(data.replace(old, new))
-            for name in ("tfqm/original/README.md", "tfqm/source_map.json"):
+            for name in ("tfqm/original/README.md", "tfqm/source_map.rust-workspace.json"):
                 shutil.copyfile(verify.ATLAS / name, atlas / name)
 
             with patch.object(verify, "ATLAS", atlas):
                 with self.assertRaisesRegex(ValueError, "reviewed Atlas digest differs: README.md"):
                     verify.verify_atlas()
-                map_path = atlas / "tfqm/source_map.json"
+                map_path = atlas / "tfqm/source_map.rust-workspace.json"
                 source_map = json.loads(map_path.read_bytes())
                 navigator = next(doc for doc in source_map["documents"]
                                  if doc["destination"] == "atlas/tfqm/README.md")

@@ -84,7 +84,7 @@ The [quantum physics package](../../../../code/rust/src/quantum_physics/Cargo.to
 | `engine_contracts`, `engine_certifiers`, `engine_policy`, `engine_pipelines`, `engine_state`, `engine_replay`, `engine_runtime`, `engine_symbol_host_runtime`, `engine_prompt_evolution` | These implement contracts, certification, policy, state transitions, execution, replay, or prompt processing. |
 | `auth_incompleteness`, `governance`, `least_action_replay`, `three_role_gate` | These check authorization records, enforce source contracts, replay a research programme, or check participant roles. |
 
-The locked Omega and TFQM manifests both resolve offline. All 171 destination blobs in the [question atlas source map](question_atlas_sources.json) match, as do the four document digests in the [TFQM Atlas source map](../../../../atlas/tfqm/source_map.json). The [derivation DAG](../../../derivation_dag.json) contains no paths into the 23 former package directories.
+The locked Omega and TFQM manifests both resolve offline. All 171 destination blobs in the [question atlas source map](question_atlas_sources.json) match, as do the four document digests in the [TFQM Atlas source map](../../../../atlas/tfqm/source_map.rust-workspace.json). The [derivation DAG](../../../derivation_dag.json) contains no paths into the 23 former package directories.
 
 ### Next moves
 
