@@ -1769,3 +1769,8 @@
 {"action": "added", "blob": "831fbd0669a924466b745f6a3edcd6ab8e013f6d", "destination": "lean4/tfqm/ObserverPresheafReceiptLimits.lean", "mode": "100644", "source": "ObserverPresheafReceiptLimits.lean"}
 {"action": "added", "blob": "51e757724733aaf100b552241625226fe58fbef6", "destination": "lean4/tfqm/OctahedralDepolarizingThreshold.contract.score.yaml", "mode": "100644", "source": "OctahedralDepolarizingThreshold.contract.score.yaml"}
 {"action": "added", "blob": "964891c3da308596c3e6e479d49f0bb2bfc3426b", "destination": "lean4/tfqm/OctahedralDepolarizingThreshold.lean", "mode": "100644", "source": "OctahedralDepolarizingThreshold.lean"}
+{"action": "added", "blob": "e1b499c401c60eb755dddc3b328a9016a2e1808c", "destination": "lean4/tfqm/OctahedralMubCliftonKent.contract.score.yaml", "mode": "100644", "source": "OctahedralMubCliftonKent.contract.score.yaml"}
+{"action": "added", "blob": "fda55f07763ac5c6a04f952a92a0bc61d9fd77bf", "destination": "lean4/tfqm/OctahedralMubCliftonKent.lean", "mode": "100644", "source": "OctahedralMubCliftonKent.lean"}
+{"action": "added", "blob": "e98de89d0ef543105d1f43871e6771de179552a1", "destination": "lean4/tfqm/OldImageInjective.contract.score.yaml", "mode": "100644", "source": "OldImageInjective.contract.score.yaml"}
+{"action": "added", "blob": "cca92c7de96dd305f744a249b96f67efcb0e0e2e", "destination": "lean4/tfqm/OldImageInjective.lean", "mode": "100644", "source": "OldImageInjective.lean"}
+{"action": "added", "blob": "4f549a4024faeebca80db1e08475e4e0512cd3a0", "destination": "lean4/tfqm/OldImageInjective.lean.doc.yaml", "mode": "100644", "source": "OldImageInjective.lean.doc.yaml"}
