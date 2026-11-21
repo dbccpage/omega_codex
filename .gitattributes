@@ -539,3 +539,15 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # The firmware manifest hashes the identity file and image bytes.
 /operations/cicd/receipts/tfqm_workspace/firmware/** -text
+
+# Preserve the source bytes verified by the 100-result queue ledger.
+/dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md -text
+/dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md -text
+/dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md -text
+/dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md -text
+/dag/derivations/16_finite_qm_structure/sources/qm_060_superposition_as_the_quotient_fiber.md -text
+/dag/derivations/integration/legacy_2026-11-10/units/CW-05.map.json -text
+/dag/derivations/integration/legacy_2026-11-10/units/PFP-44.map.json -text
+/dag/derivations/integration/ready_intake_100/QueueTerms.json -text
+/dag/derivations/integration/ready_intake_100/replay.py -text
+/dag/derivations/integration/tfqm_pfprust_2026-11-11/units/pfp_quantum-1.map.json -text
