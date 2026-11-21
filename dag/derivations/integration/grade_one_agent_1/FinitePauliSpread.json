@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/FinitePauliSpread.lean",
+  "source_sha256": "b990669d0cc1c93370c3a0c82e92ceb5ce7396aaca344838042d56c60074dff3",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 1,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "isotropic_line_partition": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

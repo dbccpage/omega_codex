@@ -8970,6 +8970,52 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.ShadowAugmentation",
+      "standalone": true,
+      "namespace": "Reasoning.ShadowAugmentation.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/ShadowAugmentation.json"
+    },
+    {
+      "module": "Reasoning.FiniteGluingExamples",
+      "standalone": true,
+      "namespace": "Reasoning.FiniteGluingExamples.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/FiniteGluingExamples.json"
+    },
+    {
+      "module": "Reasoning.FinitePauliSpread",
+      "standalone": true,
+      "namespace": "Reasoning.FinitePauliSpread.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/FinitePauliSpread.json"
+    },
+    {
+      "module": "Reasoning.DirectedTriangleRepair",
+      "namespace": "Reasoning.DirectedTriangleRepair.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.CycleL1Minimum"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/DirectedTriangleRepair.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.FiniteRecoveryChecks",
       "namespace": "Reasoning.FiniteRecoveryChecks.",
       "allowed_axioms": [
