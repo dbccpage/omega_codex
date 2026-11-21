@@ -49,3 +49,8 @@
 {"action": "reused", "blob": "02d45e11ee0b326b17273a57eb1110d84a7dee22", "destination": "lean4/AuthIncompleteness/Externality.contract.score.yaml", "mode": "100644", "source": "AuthIncompleteness/Externality.contract.score.yaml"}
 {"action": "reused", "blob": "ce3496b011e05da8c717b61de15499150805e7c2", "destination": "lean4/AuthIncompleteness/Externality.lean", "mode": "100644", "source": "AuthIncompleteness/Externality.lean"}
 {"action": "reused", "blob": "c90fca8415b9f3e927cc82ac8770eee3fdf2f074", "destination": "lean4/AuthIncompleteness/Externality.lean.doc.yaml", "mode": "100644", "source": "AuthIncompleteness/Externality.lean.doc.yaml"}
+{"action": "reused", "blob": "d11fe9fdb50a8049be82201f09a4588bcb7d7eb5", "destination": "lean4/AuthIncompleteness/GlobalLift.contract.score.yaml", "mode": "100644", "source": "AuthIncompleteness/GlobalLift.contract.score.yaml"}
+{"action": "reused", "blob": "834b55d8eff0a71271cc2c15f2277a27572fd995", "destination": "lean4/AuthIncompleteness/GlobalLift.lean", "mode": "100644", "source": "AuthIncompleteness/GlobalLift.lean"}
+{"action": "reused", "blob": "a7bc9923b973fbb4d4a47b3d74fb79af395e04d1", "destination": "lean4/AuthIncompleteness/GlobalLift.lean.doc.yaml", "mode": "100644", "source": "AuthIncompleteness/GlobalLift.lean.doc.yaml"}
+{"action": "reused", "blob": "d683aac96238ea806d6817e4f99116a772296a1d", "destination": "lean4/AuthIncompleteness/MathlibBridge.contract.score.yaml", "mode": "100644", "source": "AuthIncompleteness/MathlibBridge.contract.score.yaml"}
+{"action": "reused", "blob": "dbc6f56219a1915e9a662c41c7cbbc162c8a1500", "destination": "lean4/AuthIncompleteness/MathlibBridge.lean", "mode": "100644", "source": "AuthIncompleteness/MathlibBridge.lean"}
