@@ -309,3 +309,8 @@
 {"action": "reused", "blob": "10319c9047208ea5865ace7ce3283579de214eac", "destination": "lean4/CptpClassImport.lean", "mode": "100644", "source": "CptpClassImport.lean"}
 {"action": "added", "blob": "755526bdf15370372e65854209bab24abb718a8e", "destination": "lean4/tfqm/CptpCompletePositivity.contract.score.yaml", "mode": "100644", "source": "CptpCompletePositivity.contract.score.yaml"}
 {"action": "added", "blob": "290c2f4d2a8d9ccde8e890a0a03fa2f0f97861e3", "destination": "lean4/tfqm/CptpCompletePositivity.lean", "mode": "100644", "source": "CptpCompletePositivity.lean"}
+{"action": "added", "blob": "807344c0c2e7e44665aff6cefb7920fff4172871", "destination": "lean4/tfqm/CubicReflexivityCount.contract.score.yaml", "mode": "100644", "source": "CubicReflexivityCount.contract.score.yaml"}
+{"action": "added", "blob": "a77a50daa28070b091f2a75f24fffd1003d81a3a", "destination": "lean4/tfqm/CubicReflexivityCount.lean", "mode": "100644", "source": "CubicReflexivityCount.lean"}
+{"action": "added", "blob": "5481098fb178154e78c6a79ba305b81b4edac96e", "destination": "lean4/tfqm/CustodyReceiptNumerals.contract.score.yaml", "mode": "100644", "source": "CustodyReceiptNumerals.contract.score.yaml"}
+{"action": "added", "blob": "8b55bb2d153f399d56ed586f761c6c04d6f44a1d", "destination": "lean4/tfqm/CustodyReceiptNumerals.lean", "mode": "100644", "source": "CustodyReceiptNumerals.lean"}
+{"action": "added", "blob": "f9314cc99e6de1eb8fb31f177303c4d967c5ae77", "destination": "lean4/tfqm/CyclicInclusionCharacterSums.contract.score.yaml", "mode": "100644", "source": "CyclicInclusionCharacterSums.contract.score.yaml"}
