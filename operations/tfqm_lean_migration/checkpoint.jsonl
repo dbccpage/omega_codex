@@ -334,3 +334,8 @@
 {"action": "added", "blob": "b4432e07defafaff37b206bbb2cc54a108c359f1", "destination": "lean4/tfqm/DemandAccounting.contract.score.yaml", "mode": "100644", "source": "DemandAccounting.contract.score.yaml"}
 {"action": "added", "blob": "c886034b864b43cceb39913127d34f0a7c20380c", "destination": "lean4/tfqm/DemandAccounting.lean", "mode": "100644", "source": "DemandAccounting.lean"}
 {"action": "added", "blob": "8152ad63f9ada8c2a27758c7dc7e8286bca37521", "destination": "lean4/tfqm/DemandAccounting.lean.doc.yaml", "mode": "100644", "source": "DemandAccounting.lean.doc.yaml"}
+{"action": "reused", "blob": "24e116a3a74f04c05b4e3b3a49639ab94bb2fd0f", "destination": "lean4/DerivationDagQMClosure.contract.score.yaml", "mode": "100644", "source": "DerivationDagQMClosure.contract.score.yaml"}
+{"action": "reused", "blob": "b5f92cab287081de20296363deccf49df65ad61e", "destination": "lean4/DerivationDagQMClosure.lean", "mode": "100644", "source": "DerivationDagQMClosure.lean"}
+{"action": "added", "blob": "52271019097965253b0e73c06de4bd961ebd8e39", "destination": "lean4/tfqm/DescentFailureWithoutEscape.contract.score.yaml", "mode": "100644", "source": "DescentFailureWithoutEscape.contract.score.yaml"}
+{"action": "added", "blob": "69fcff23d2739f0e31935fc73a0e7a8783bc62db", "destination": "lean4/tfqm/DescentFailureWithoutEscape.lean", "mode": "100644", "source": "DescentFailureWithoutEscape.lean"}
+{"action": "added", "blob": "f28bcb07d01fdd1ce787f2c5d5cbc816958fe377", "destination": "lean4/tfqm/DilationCount.contract.score.yaml", "mode": "100644", "source": "DilationCount.contract.score.yaml"}
