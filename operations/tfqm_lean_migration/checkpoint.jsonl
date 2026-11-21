@@ -1684,3 +1684,8 @@
 {"action": "added", "blob": "71c657daccad2f1073b1f4ac773e39a59fb8e893", "destination": "lean4/tfqm/MubBoundedPolynomials.lean", "mode": "100644", "source": "MubBoundedPolynomials.lean"}
 {"action": "added", "blob": "ae8dca193fee70a5b2b54331d20a53c6dd75783f", "destination": "lean4/tfqm/MubBoundedQuartetEquations.contract.score.yaml", "mode": "100644", "source": "MubBoundedQuartetEquations.contract.score.yaml"}
 {"action": "added", "blob": "18935cff70274b2b9524dad5697afd5cc82e1044", "destination": "lean4/tfqm/MubBoundedQuartetEquations.lean", "mode": "100644", "source": "MubBoundedQuartetEquations.lean"}
+{"action": "added", "blob": "b2135da997b2e75a6e776fb45f8be4c3833a919f", "destination": "lean4/tfqm/MubBoundedTermCollection.contract.score.yaml", "mode": "100644", "source": "MubBoundedTermCollection.contract.score.yaml"}
+{"action": "added", "blob": "4079f826754bc3662ea069bb8af58e34aff6087b", "destination": "lean4/tfqm/MubBoundedTermCollection.lean", "mode": "100644", "source": "MubBoundedTermCollection.lean"}
+{"action": "added", "blob": "d78b01a6ac748b3fb1609eb9a59b0207a128f9d0", "destination": "lean4/tfqm/MubGaugeSyzygy.contract.score.yaml", "mode": "100644", "source": "MubGaugeSyzygy.contract.score.yaml"}
+{"action": "added", "blob": "1bb02b55b6d2f777f778588094c822b37c1dd9aa", "destination": "lean4/tfqm/MubGaugeSyzygy.lean", "mode": "100644", "source": "MubGaugeSyzygy.lean"}
+{"action": "added", "blob": "66521b10c94f4fe73ea344ae9e2c5ba3fd467333", "destination": "lean4/tfqm/MubIndexTransport.contract.score.yaml", "mode": "100644", "source": "MubIndexTransport.contract.score.yaml"}
