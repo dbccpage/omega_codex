@@ -614,3 +614,8 @@
 {"action": "added", "blob": "d49d01aacf2cf7565a75fc32c407810f1752154e", "destination": "lean4/tfqm/GaugeGroupGravityChecks.contract.score.yaml", "mode": "100644", "source": "GaugeGroupGravityChecks.contract.score.yaml"}
 {"action": "added", "blob": "0e6c002b1b08d732864a63dc8fb982bce3a50091", "destination": "lean4/tfqm/GaugeGroupGravityChecks.lean", "mode": "100644", "source": "GaugeGroupGravityChecks.lean"}
 {"action": "added", "blob": "69ba210543deff41ec7ba682f921cbdf315cbe80", "destination": "lean4/tfqm/GaugeIntroductionChecks.contract.score.yaml", "mode": "100644", "source": "GaugeIntroductionChecks.contract.score.yaml"}
+{"action": "added", "blob": "e977a59b13463b455249c471369844e6377761aa", "destination": "lean4/tfqm/GaugeIntroductionChecks.lean", "mode": "100644", "source": "GaugeIntroductionChecks.lean"}
+{"action": "added", "blob": "b8566b9e50488c3c21289c4af45dd70a698736c7", "destination": "lean4/tfqm/GaugeNeutrinoModeObstructions.contract.score.yaml", "mode": "100644", "source": "GaugeNeutrinoModeObstructions.contract.score.yaml"}
+{"action": "added", "blob": "cbaed15a718705756b88c2e428427fbf805a764d", "destination": "lean4/tfqm/GaugeNeutrinoModeObstructions.lean", "mode": "100644", "source": "GaugeNeutrinoModeObstructions.lean"}
+{"action": "added", "blob": "dfb7f5dd9e7889c21287818610c74a2033947cfe", "destination": "lean4/tfqm/GaugePhaseInformationLoss.contract.score.yaml", "mode": "100644", "source": "GaugePhaseInformationLoss.contract.score.yaml"}
+{"action": "added", "blob": "a85d12d2a8f86cdd629dcf17ddaaae656df526b1", "destination": "lean4/tfqm/GaugePhaseInformationLoss.lean", "mode": "100644", "source": "GaugePhaseInformationLoss.lean"}
