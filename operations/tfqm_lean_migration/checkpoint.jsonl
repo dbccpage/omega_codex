@@ -1839,3 +1839,8 @@
 {"action": "added", "blob": "cb5cb6a437959a6c99e08666957763576afe8072", "destination": "lean4/tfqm/PregenesisRunsPastDeclaredBounds.contract.score.yaml", "mode": "100644", "source": "PregenesisRunsPastDeclaredBounds.contract.score.yaml"}
 {"action": "added", "blob": "9163ee14ba4ee4d75291c71bbc21d81b0aa982af", "destination": "lean4/tfqm/PregenesisRunsPastDeclaredBounds.lean", "mode": "100644", "source": "PregenesisRunsPastDeclaredBounds.lean"}
 {"action": "added", "blob": "417af5e6313e2141c309cb6544da6971735c21bd", "destination": "lean4/tfqm/PregenesisStreamAtFourItems.contract.score.yaml", "mode": "100644", "source": "PregenesisStreamAtFourItems.contract.score.yaml"}
+{"action": "added", "blob": "e5e74ddb10ca121fd0867fc7ba65daafe8c488a8", "destination": "lean4/tfqm/PregenesisStreamAtFourItems.lean", "mode": "100644", "source": "PregenesisStreamAtFourItems.lean"}
+{"action": "added", "blob": "ba675066c431f50cb2e8b64353fe12fdbd619375", "destination": "lean4/tfqm/PregenesisWdpBridgeObligations.contract.score.yaml", "mode": "100644", "source": "PregenesisWdpBridgeObligations.contract.score.yaml"}
+{"action": "added", "blob": "e831d1207d66f5a2fd3ad697421ab39f4d211f6d", "destination": "lean4/tfqm/PregenesisWdpBridgeObligations.lean", "mode": "100644", "source": "PregenesisWdpBridgeObligations.lean"}
+{"action": "added", "blob": "e9a6f956df0fa0790d28a5679f972ac20659cfb9", "destination": "lean4/tfqm/PregenesisWdpBridgeOngoing.contract.score.yaml", "mode": "100644", "source": "PregenesisWdpBridgeOngoing.contract.score.yaml"}
+{"action": "added", "blob": "5ee603e356329f0f687c628b609d9f92d198cc56", "destination": "lean4/tfqm/PregenesisWdpBridgeOngoing.lean", "mode": "100644", "source": "PregenesisWdpBridgeOngoing.lean"}
