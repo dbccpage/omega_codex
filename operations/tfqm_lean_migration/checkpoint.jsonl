@@ -389,3 +389,8 @@
 {"action": "added", "blob": "16bc48fdc8fb9e31cd2d5c8307c8e0ae3d67753b", "destination": "lean4/tfqm/DressingFieldZ1Z2CountertermFence.lean", "mode": "100644", "source": "DressingFieldZ1Z2CountertermFence.lean"}
 {"action": "reused", "blob": "68f7f01eb53bdf8a724acfa7a6cdac286b337f65", "destination": "lean4/DualWitness.contract.score.yaml", "mode": "100644", "source": "DualWitness.contract.score.yaml"}
 {"action": "reused", "blob": "d4a19dfdabeda80da04081e4ef84970f6b934eb6", "destination": "lean4/DualWitness.lean", "mode": "100644", "source": "DualWitness.lean"}
+{"action": "added", "blob": "2ce205ec09a38db0d3e2362f06656dc0f001fd9c", "destination": "lean4/tfqm/DyadicDirectLimitCircle.contract.score.yaml", "mode": "100644", "source": "DyadicDirectLimitCircle.contract.score.yaml"}
+{"action": "added", "blob": "694017ed8c63a0575cb68cc6a4960a863324a681", "destination": "lean4/tfqm/DyadicDirectLimitCircle.lean", "mode": "100644", "source": "DyadicDirectLimitCircle.lean"}
+{"action": "added", "blob": "901c037ebd79286c0038f50bbc082a890725d5c7", "destination": "lean4/tfqm/DynamicsDichotomy.contract.score.yaml", "mode": "100644", "source": "DynamicsDichotomy.contract.score.yaml"}
+{"action": "added", "blob": "c815390a62405d8c7a2acd50f4a8481bb63a0390", "destination": "lean4/tfqm/DynamicsDichotomy.lean", "mode": "100644", "source": "DynamicsDichotomy.lean"}
+{"action": "added", "blob": "f51eab8fc231905a812cfa74f052394c709187ce", "destination": "lean4/tfqm/EffectFrameBusch.contract.score.yaml", "mode": "100644", "source": "EffectFrameBusch.contract.score.yaml"}
