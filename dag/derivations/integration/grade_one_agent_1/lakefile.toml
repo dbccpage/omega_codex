@@ -1,0 +1,9 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade_one_agent_1"
+defaultTargets = ["TriangleRepair"]
+
+[[lean_lib]]
+name = "TriangleRepair"
+srcDir = "lean4"
+roots = ["Reasoning.DirectedTriangleRepair", "WitnessedDifference.CycleL1Minimum", "WitnessedDifference.Obstruction"]

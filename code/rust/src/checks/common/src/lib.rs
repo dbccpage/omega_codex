@@ -30,6 +30,8 @@ pub fn lean_module_source(module: &str) -> String {
             Some("dag/derivations/integration/recovered_sources/l1_native_cohomology"),
         "FiniteAuthority" =>
             Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"),
+        "Regulate" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"),
         "DegreeSeparation" =>
             Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"),
         "Proposal" =>

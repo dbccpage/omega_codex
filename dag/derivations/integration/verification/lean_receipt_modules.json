@@ -8913,6 +8913,122 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.FiniteProductObligations",
+      "namespace": "Reasoning.FiniteProductObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "AutoPFinite.Semantics",
+        "AtpuC5Circuit",
+        "Diagonalization"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteNormalFormObligations",
+      "namespace": "Reasoning.FiniteNormalFormObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "NormalFormsCore"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteNormalFormObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteAuthorityObligations",
+      "namespace": "Reasoning.FiniteAuthorityObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "FiniteAuthority",
+        "DegreeSeparation",
+        "ResidualNonCreation"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteGateObligations",
+      "namespace": "Reasoning.FiniteGateObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "tfqm.Imported.OperatorLifts.Lifts",
+        "Regulate"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.ShadowAugmentation",
+      "standalone": true,
+      "namespace": "Reasoning.ShadowAugmentation.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/ShadowAugmentation.json"
+    },
+    {
+      "module": "Reasoning.FiniteGluingExamples",
+      "standalone": true,
+      "namespace": "Reasoning.FiniteGluingExamples.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/FiniteGluingExamples.json"
+    },
+    {
+      "module": "Reasoning.FinitePauliSpread",
+      "standalone": true,
+      "namespace": "Reasoning.FinitePauliSpread.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/FinitePauliSpread.json"
+    },
+    {
+      "module": "Reasoning.DirectedTriangleRepair",
+      "namespace": "Reasoning.DirectedTriangleRepair.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.CycleL1Minimum"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/DirectedTriangleRepair.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteRecoveryChecks",
+      "namespace": "Reasoning.FiniteRecoveryChecks.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "tfqm.PregenesisWdpBridgeObligations"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.IncidenceCountermodels",
       "namespace": "Reasoning.IncidenceCountermodels",
       "allowed_axioms": [

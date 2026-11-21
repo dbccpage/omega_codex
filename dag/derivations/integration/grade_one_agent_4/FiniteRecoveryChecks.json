@@ -1,0 +1,53 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/FiniteRecoveryChecks.lean",
+  "source_sha256": "e832c8d1794f951ce786de87fd12bf1234e1c8219a564be2592dbfc1b8206f5d",
+  "direct_imports": {
+    "lean4/tfqm/PregenesisWdpBridgeObligations.lean": "7bbdcefde37106ab5e3dbbb17f86d94adc167d5036c41a44fe684a6a8d161729"
+  },
+  "import_closure": {
+    "lean4/tfqm/PregenesisWdpBridgeObligations.lean": "7bbdcefde37106ab5e3dbbb17f86d94adc167d5036c41a44fe684a6a8d161729"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 12,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "may_formula_at_five": [
+      "propext"
+    ],
+    "identity_fixed_points_and_kernel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_blocks_four_switches": [],
+    "three_mark_tag_minimum": [
+      "propext"
+    ],
+    "early_schedule_disagrees": [
+      "propext"
+    ],
+    "positive_square_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "directed_adjacency_readouts": [
+      "propext"
+    ],
+    "restricted_token_weights": [
+      "propext"
+    ],
+    "irredundant_pair_and_minimum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "success_denominators": [],
+    "iter_preserves_symmetry": [],
+    "simultaneous_flip_has_no_fixed_pair": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "7ee91f1d5ba10088f08652770788570da568c224b76ae83ace5c5a2058b1ed97"
+}
