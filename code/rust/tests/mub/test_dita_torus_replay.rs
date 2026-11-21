@@ -26,8 +26,26 @@ fn receipt() -> Receipt {
 fn source_receipt_and_full_gauge_domain() {
     let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../..");
     let sources = receipt().sources_sha256;
-    assert!(sources.contains_key("code/rust/src/tfqm_import/mub/dita_torus_replay.rs"));
-    assert!(sources.contains_key("code/rust/tests/mub/test_dita_torus_replay.rs"));
+    // Bind the executed arithmetic and basis definitions even when a receipt is shortened.
+    for required in [
+        "code/rust/Cargo.lock",
+        "code/rust/src/number_theory/src/cyclotomic.rs",
+        "code/rust/src/number_theory/src/rational.rs",
+        "code/rust/src/tfqm_import/engine/engine_kernel/src/interval.rs",
+        "code/rust/src/tfqm_import/mub/dita_torus_replay.rs",
+        "code/rust/src/tfqm_import/mub/native/d6_exact_curvature_cochain.rs",
+        "code/rust/src/tfqm_import/mub/native/mub6_cover.rs",
+        "code/rust/src/tfqm_import/mub/native/mub6_cover_run.rs",
+        "code/rust/src/tfqm_import/mub/native/mub6_cyclotomic_enclosure.rs",
+        "code/rust/src/tfqm_import/mub/native/mub6_dita_seed_cover.rs",
+        "code/rust/src/tfqm_import/mub/native/mub6_f6_chart.rs",
+        "code/rust/src/tfqm_import/mub/native/mub6_f6_external_b3.rs",
+        "code/rust/src/tfqm_import/mub/native/mub6_field.rs",
+        "code/rust/src/tfqm_import/mub/native/mub6_interval_cover.rs",
+        "code/rust/tests/mub/test_dita_torus_replay.rs",
+    ] {
+        assert!(sources.contains_key(required), "missing replay source: {required}");
+    }
     for (path, hash) in sources {
         assert_eq!(
             format!("{:x}", Sha256::digest(fs::read(root.join(&path)).unwrap())),
