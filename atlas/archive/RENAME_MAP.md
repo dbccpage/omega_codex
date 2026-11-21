@@ -1,6 +1,6 @@
 # Archive rename map
 
-The November 20 [paper library](100_cognitive_warfare/README.md) occupies the cognitive warfare shelf. For the earlier path map below, read the old cognitive warfare subdirectories under [source editions](../sources/cognitive_warfare/reading_guide.md). The five OWE-8032 references now live [beside the migration evidence](../../dag/derivations/cw_migration/source/lean4_owed_OWE-8032).
+The November 20 [paper library](100_cognitive_warfare/README.md) occupies the cognitive warfare shelf. For the earlier path map below, read the old cognitive warfare subdirectories under [source editions](100_cognitive_warfare/reading_guide.md). The five OWE-8032 references now live [beside the migration evidence](../../dag/derivations/cw_migration/source/lean4_owed_OWE-8032).
 
 Numbers step by 10 so a later paper can be inserted between two neighbours.
 The order is foundations, then what those foundations are used to state, then applications, then stale material, then other people's papers.

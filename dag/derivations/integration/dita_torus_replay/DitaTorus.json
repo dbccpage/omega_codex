@@ -1,0 +1,55 @@
+{
+  "verified": true,
+  "source": "lean4/DitaTorus.lean",
+  "source_sha256": "ccfe4d0e55c3cdda37bf927c7b78c572269c1fb1b4b57f9b789909cbe9bc857b",
+  "direct_imports": {
+    "lean4/DitaTorus/Cover.lean": "4029d0d844f7dfd854ccac6ca2c9cbf47b900b08dd4e2a2f6bed9e09d9492df4",
+    "lean4/DitaTorus/Seeds.lean": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950"
+  },
+  "import_closure": {
+    "lean4/DitaTorus/Algebra.lean": "44b7a6ff3643fca5d395dc0ad5b4765f9f24c259dced6d8e58856df5b036452c",
+    "lean4/DitaTorus/Arithmetic.lean": "69a8172d33b3918b73f8b12655797527e14d797e8c093a65d52b13f193c3ef1a",
+    "lean4/DitaTorus/Boxes.lean": "289d8d7cb4ed14a215ceb8119ffd658604e233b8a9c1d44d71c8e9c93f0fdb8a",
+    "lean4/DitaTorus/Cover.lean": "4029d0d844f7dfd854ccac6ca2c9cbf47b900b08dd4e2a2f6bed9e09d9492df4",
+    "lean4/DitaTorus/Encoding.lean": "f15c800cd318943fdbd2036b1c2713b01e7fe670a47c4e0ad10931c9446393c6",
+    "lean4/DitaTorus/Frames.lean": "9a7003a2a230271bcb7ce4733f579a5c5b5d8c8f9f8a94b4d1314823bb23a325",
+    "lean4/DitaTorus/Seeds.lean": "f6066f1f0cf65f07c5a060961053e8eec552f92d1c3a8d0cb8338aaa43fe6950",
+    "lean4/DitaTorus/Soundness.lean": "a3c206cf043795f4611263e1993520a1f0e1747bd0d71164a76f0e223b072951",
+    "lean4/DitaTorus/Tiles0.lean": "41c93f292306d00c3d275219c460f2869dee0fab5bcb84c4673d6d6fdacd8462",
+    "lean4/DitaTorus/Tiles1.lean": "103e5ee7b8dc01bc1d7b5c6ba5e2948b1e822e2e39697accadeec5fa1408722b",
+    "lean4/DitaTorus/Tiles2.lean": "fdc8b10ec0be5da575730ce7800c61ccf3d00a715cfada61f7e95967f4d5b9ac",
+    "lean4/DitaTorus/Tiles3.lean": "ab7675f840acc154c721ae19d2036dd8b8b656f7608f22a0ce2d82f0ceadf0ce",
+    "lean4/DitaTorus/Tiles4.lean": "694717dfaf5452722fd8347456727f8cdd4e50bd1350fe2f4337b119fa69d09c",
+    "lean4/DitaTorus/Tiles5.lean": "a10cc8b1ea449692626b782f3fdd8af44761a274533f821e8b7a13279d11a3d9",
+    "lean4/DitaTorus/Tiles6.lean": "211009966437f401f387fb1f949eedfc44801491c953af91829faced821b8e41",
+    "lean4/DitaTorus/Tiles7.lean": "e2c30e4756ae090bdb0b5f3951f2e7e7c4d44b87744351508d88688432de5aa4"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "gauge_cover_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "six_seed_neighborhood_gap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "six_seed_no_common_vector": [
+      "propext",
+      "Quot.sound"
+    ],
+    "six_seed_centers": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rejects_missing_circle_boundary": [],
+    "checks_leaf_column": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

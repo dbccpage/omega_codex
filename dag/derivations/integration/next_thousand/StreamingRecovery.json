@@ -1,0 +1,342 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/StreamingRecovery.lean",
+  "source_sha256": "79c648d9b5ddc90acdd1d435ca5dd62b34c7bf9f9319ab2c9519095877ef39f3",
+  "direct_imports": {
+    "lean4/LGGR/LggrVIII.lean": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"
+  },
+  "import_closure": {
+    "lean4/LGGR/LggrVIII.lean": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 84,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "governed_policy_relaxation_handoff_restores_pareto_vs_self_relaxation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minimum_slack_pareto_policy_relaxation_vs_over_permissive_grant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "asymmetric_weighted_policy_relaxation_tie_breaking_vs_unweighted_slack": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cumulative_policy_ratchet_drift_vs_lease_revocation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "concurrent_lease_overlap_horizon_breach_vs_overlap_accounting": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_preemptible_simultaneous_budget_split_vs_priority_queueing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deadline_constrained_priority_queue_static_inversion_vs_edf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "overloaded_deadline_burst_serial_edf_vs_bin_packing_and_escalation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "variable_duration_burst_and_graceful_degradation_shedding": [
+      "propext",
+      "Quot.sound"
+    ],
+    "watcher_dropout_gram_rank_deficiency_and_critical_blindspot": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_evaluator_policy_ranking_cf_vs_neg_mass_order_reversal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rsi_unassisted_self_reflection_vs_tool_assisted_fiber_splitting": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_turn_pairwise_transcript_contextuality_and_reconciliation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "disagreement_preserving_side_channel_council_vs_collapsing_consensus": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bounded_depth_k_induction_tower_and_carrier_completion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_mixing_and_quorum_masking_interface_schema_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cross_role_schema_validation_and_double_count_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stage_unit_vs_e2e_integration_kernel_and_dashboard_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_party_no_signalling_c3_interval_family_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dynamic_boundary_schema_synthesis_under_online_collisions": [],
+    "adversarial_prompt_injection_schema_and_side_channel_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equal_info_baseline_vs_lggr_migration_and_obligation_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dfa_non_resetting_concatenation_vs_explicit_reset_gluing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cptp_state_blindspot_vs_operator_residual_and_completion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mayer_vietoris_disconnected_overlap_and_coboundary_reconciliation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "asynchronous_replay_order_prefix_peak_envelope_and_robustness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sliding_window_truncation_vs_horizon_rebalancing_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optional_stopping_early_gain_skew_vs_tail_drawdown_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "regge_hinge_deficit_curvature_and_boundary_gauss_bonnet_holonomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coalitional_shapley_attribution_under_synergistic_fault_masking": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pullback_square_mediator_uniqueness_and_interface_factorization_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "figure_eight_wedge_junction_gauge_shift_and_mayer_vietoris_hodge_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shared_chord_bicyclic_diamond_hodge_and_mayer_vietoris_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "concurrent_code_swarm_symmetry_broken_directive_vs_bilateral_oscillation": [],
+    "diamond_codebase_pullback_mediator_contract_synthesis_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iterative_codebase_feature_evolution_catalyst_debt_and_rejuvenation_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "stateful_codebase_transaction_dfa_reset_gluing_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "async_codebase_replay_order_prefix_envelope_and_barrier_gluing_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coalitional_codebase_synergistic_fault_masking_and_shapley_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mayer_vietoris_codebase_disconnected_overlap_and_coboundary_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "windowed_drift_codebase_horizon_truncation_and_rebalancing_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "optional_stopping_codebase_early_gain_skew_and_drawdown_cap_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "cptp_codebase_state_blindspot_and_operator_completion_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "regge_codebase_hinge_deficit_and_gauss_bonnet_holonomy_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "kinduction_codebase_bounded_unrolling_and_invariant_strengthening_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "jacobian_codebase_stealth_blindspot_and_observability_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "boundary_quorum_codebase_mixing_and_quorum_masking_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "lease_overlap_codebase_split_brain_and_fencing_token_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contextual_sheaf_codebase_hollow_triangle_and_reconciliation_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "watcher_dropout_codebase_gram_rank_deficiency_and_restoration_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "policy_reversal_codebase_cf_vs_neg_mass_ranking_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "minimal_metadata_refinement_eliminates_collision": [],
+    "fiber_splitting_codebase_unassisted_reflection_and_tool_probe_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "disagreement_council_codebase_collapsing_consensus_and_side_channel_audit": [],
+    "six_role_codebase_schema_validation_and_double_count_deduplication_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "path_kernel_codebase_stage_vs_e2e_and_dashboard_adequacy_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dynamic_schema_codebase_online_collision_and_refinement_audit": [],
+    "adversarial_schema_codebase_spoofed_metadata_and_side_channel_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graceful_shedding_codebase_variable_duration_burst_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "obligation_migration_codebase_equal_info_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "three_party_c3_codebase_constant_bound_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_loop_hodge_codebase_cup_and_harmonic_kernel_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "figure_eight_wedge_codebase_junction_gauge_and_hodge_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "shared_chord_diamond_codebase_hodge_and_mayer_vietoris_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "governed_relaxation_codebase_authority_gate_and_minimum_slack_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_abelian_braid_codebase_word_ordering_and_yang_baxter_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "subgradient_pivot_codebase_weight_sensitivity_and_bottleneck_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "policy_ratchet_codebase_cumulative_drift_and_sunset_revocation_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "skew_repair_codebase_norm_attainment_divergence_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "poe_veto_codebase_zero_collapse_and_compromise_mass_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "simultaneous_split_codebase_budget_starvation_and_joint_guard_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mermin_peres_codebase_parity_obstruction_and_noncontextual_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "side_info_capacity_codebase_ambiguity_and_bit_budget_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "deadline_bin_packing_codebase_edf_and_overload_admission_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "projective_tower_codebase_r1_limit_and_integral_lift_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bell_polytope_codebase_chsh_violation_and_lhv_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "weighted_relaxation_codebase_pareto_tie_and_minimum_weighted_slack_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "threshold_governance_codebase_prefix_excursion_and_endpoint_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_loop_repair_codebase_open_loop_residual_and_witness_convergence_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "product_retraction_codebase_non_injective_projection_and_section_lift_audit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chsh_local_polytope_bound_and_negative_mass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evidence_preserving_rsi_invariance_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

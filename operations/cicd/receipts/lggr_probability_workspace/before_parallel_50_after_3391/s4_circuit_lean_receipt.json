@@ -1,0 +1,99 @@
+{
+  "census_rows": 512,
+  "lean_version": "4.33.0",
+  "mutations": [
+    {
+      "counterexample_edge_word": 0,
+      "counterexample_label_word": 1,
+      "name": "left_input_dropped",
+      "status": "rejected_at_netlist_matches"
+    },
+    {
+      "counterexample_edge_word": 0,
+      "counterexample_label_word": 1,
+      "name": "right_input_dropped",
+      "status": "rejected_at_netlist_matches"
+    },
+    {
+      "counterexample_edge_word": 1,
+      "counterexample_label_word": 0,
+      "name": "edge_order_changed",
+      "status": "rejected_at_netlist_matches"
+    }
+  ],
+  "netlist_matches": {
+    "axioms": [],
+    "generated_source_lf_sha256": "4eb92bc9fcba77bd89c99c90f198f803934b1f53500fddfd15d302f361f1a960",
+    "statement": "netlist_matches : ∀ (h : WitnessedDifference.EditableChordSquare.EdgeBits) (u : AtpuC5Circuit.Labels),\n  generated h.e01 h.e13 h.e32 h.e20 h.e03 u.u0 u.u1 u.u2 u.u3 = AtpuC5Circuit.bits (AtpuC5Circuit.network h u)"
+  },
+  "physical_measurements": 0,
+  "schema": "omega.atpu.c5.lean.v1",
+  "source_hashes_lf_sha256": {
+    "code/rust/Cargo.lock": "57b364a0d622b75cba587ff532767324cfe040b358f2610a4479c0d0b99bd9d6",
+    "code/rust/Cargo.toml": "d69646119160bfb1ce204b2d6b0f37476719b6ea87d588f5f83cb096b6e19169",
+    "code/rust/src/atpu/atpu_c5/Cargo.toml": "61d38d407ca446fad121e489a1d36aa73b576033e2e76940528d8ab5e069bf46",
+    "code/rust/src/atpu/atpu_c5/src/circuit.rs": "b1b90fbc609e67722296f8af412a1db4c662c7f0d43c193f3319445100544414",
+    "code/rust/src/atpu/atpu_c5/src/device.rs": "95569a736ffb3f30da8c86a2c087e7e3aa4bba1281f3280371287ac91eb756e7",
+    "code/rust/src/atpu/atpu_c5/src/lib.rs": "aa0361ee59fe61ffc8590b07ad15d3d689f9762d1b75353514e608022e623196",
+    "code/rust/src/atpu/atpu_c5/src/main.rs": "04f54e3959a9d764adcafcb983f842cc6891f67ad7759273cd2ac7ee87b5c988",
+    "code/rust/src/atpu/atpu_c5/src/run.rs": "7d3dfb445b156f98a04ea687fdd34d284460785496d2e8b1a451384164d1380d",
+    "code/rust/src/atpu/atpu_c5/tests/cli.rs": "2771bafbd5f85512dc82f5d9ac3fdc6ae0823034acdca1d89c2f181961879cd6",
+    "code/rust/src/atpu/atpu_c5/tests/firmware_bundle.rs": "4b760de9da570cc86ab80986aab0b7579bb43a9f26886c898494476639955ccf",
+    "code/rust/src/atpu/atpu_c5/tests/host.rs": "dab63e9f9d244d32c6e9bb9b8f99d50f52be5513bc5d3a9bfe4ef24d35de06a8",
+    "code/rust/src/atpu/atpu_c5/tests/lean.rs": "8cfb193326574e91cb84e4e3d770306efa8164913c23255718e66bc0d7bc1984",
+    "code/rust/src/atpu/atpu_c5/tests/protocol.rs": "e53d08bb31c00c7ad63b90d0f506617152bd593d559ad2b044d4f832481ff6d5",
+    "code/rust/src/atpu/atpu_c5/tests/support/mod.rs": "cd295041c35b386da1938effeef0ba7a6089dc03932456597f2bb3ccc8add4a7",
+    "code/rust/src/atpu/atpu_c5_firmware/Cargo.toml": "1d71d9109c4ed0ef4d75f1ac34e224be64151810a00c7bb7eca43dd20e4cdb99",
+    "code/rust/src/atpu/atpu_c5_firmware/build.rs": "be1dccca7c72032ca8bc64f60ca0cf7c5ccfa5a54e43a9018aa6f5ba2b3da7d7",
+    "code/rust/src/atpu/atpu_c5_firmware/memory.x": "f20b24037da8a2b0a12c4b50dc7b41e062382dd086185d83ecd11d903d078545",
+    "code/rust/src/atpu/atpu_c5_firmware/src/main.rs": "2dee8e0b00c5bc0315b40abae363d0642784ad0c67b8e20e9959654ec373129b",
+    "code/rust/src/atpu/atpu_c5_protocol/Cargo.toml": "b9b784823ac5e8958f9183fd1349940cc4d0ba9e6ab0c62321195480d08e0608",
+    "code/rust/src/atpu/atpu_c5_protocol/src/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
+    "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv": "19ef28ea750b4da7c3da1974f604fbf2535dca0267e303aad49bb54dda1b3fab",
+    "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
+    "lakefile.toml": "0fee08fe5665726d9002e7cd0e3b1d4a365b68ce701128229fbd5a64d3960448",
+    "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+    "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
+    "lean4/WitnessedDifference/EditableChordSquare.lean": "6be0daf36750e150c93b866a530ef062d05d06d2f81a250bf22cb03bda9fa64f",
+    "lean4/WitnessedDifference/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",
+    "lean4/WitnessedDifference/NaturalSectionHolonomy.lean": "0524ef24aa1b051e18d691d9c5083ccf39d19c6d0043aa5c609afb0a5f8fcf4a",
+    "lean4/atpu/AtpuC5Census.lean": "204a59a16f40d5c2928823c300d0e45dc0983adf4f0a62ad29eb516d30ca87df",
+    "lean4/atpu/AtpuC5Circuit.lean": "65c86e2e7ff86d23cc3b15ffa39cf5cc86463ddc6dd66e914ef27c54a94a126f",
+    "operations/cicd/gates.toml": "1974da47e0be4e78aa6284f4d450cb482932331148ce2a2ce8a09666c1b6c006"
+  },
+  "theorems": {
+    "AtpuC5Circuit.faces_eq": {
+      "axioms": [],
+      "statement": "AtpuC5Circuit.faces_eq : ∀ (h : WitnessedDifference.EditableChordSquare.EdgeBits) (u : AtpuC5Circuit.Labels),\n  Eq.{1} (Prod.mk.{0, 0} (AtpuC5Circuit.network h u).left (AtpuC5Circuit.network h u).right)\n    (WitnessedDifference.EditableChordSquare.faceDefect h)"
+    },
+    "AtpuC5Circuit.faces_independent": {
+      "axioms": [],
+      "statement": "AtpuC5Circuit.faces_independent : ∀ (h : WitnessedDifference.EditableChordSquare.EdgeBits) (u v : AtpuC5Circuit.Labels),\n  Eq.{1} (Prod.mk.{0, 0} (AtpuC5Circuit.network h u).left (AtpuC5Circuit.network h u).right)\n    (Prod.mk.{0, 0} (AtpuC5Circuit.network h v).left (AtpuC5Circuit.network h v).right)"
+    },
+    "AtpuC5Circuit.flat_iff_assembles": {
+      "axioms": [
+        "propext"
+      ],
+      "statement": "AtpuC5Circuit.flat_iff_assembles : ∀ (h : WitnessedDifference.EditableChordSquare.EdgeBits) (u : AtpuC5Circuit.Labels),\n  Eq.{1} (Prod.mk.{0, 0} (AtpuC5Circuit.network h u).left (AtpuC5Circuit.network h u).right)\n      (Prod.mk.{0, 0} Bool.false Bool.false) ↔\n    WitnessedDifference.EditableChordSquare.Assembles h"
+    },
+    "AtpuC5Circuit.flat_iff_some_labels": {
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "statement": "AtpuC5Circuit.flat_iff_some_labels : ∀ (h : WitnessedDifference.EditableChordSquare.EdgeBits)\n  (u : AtpuC5Circuit.Labels),\n  Eq.{1} (Prod.mk.{0, 0} (AtpuC5Circuit.network h u).left (AtpuC5Circuit.network h u).right)\n      (Prod.mk.{0, 0} Bool.false Bool.false) ↔\n    Exists.{1} fun θ =>\n      ∀ (e : WitnessedDifference.ChordSquareRepairPrice.E5),\n        Eq.{1} (h.at e)\n          (WitnessedDifference.ChordSquareRepairPrice.d0 WitnessedDifference.EditableChordSquare.binaryGroup θ e)"
+    },
+    "AtpuC5Circuit.outer_eq": {
+      "axioms": [],
+      "statement": "AtpuC5Circuit.outer_eq : ∀ (h : WitnessedDifference.EditableChordSquare.EdgeBits) (u : AtpuC5Circuit.Labels),\n  Eq.{1} (AtpuC5Circuit.network h u).outer\n    (Prod.fst.{0, 0} (WitnessedDifference.EditableChordSquare.faceDefect h) ^^\n      Prod.snd.{0, 0} (WitnessedDifference.EditableChordSquare.faceDefect h))"
+    },
+    "AtpuC5Circuit.residuals_eq": {
+      "axioms": [],
+      "statement": "AtpuC5Circuit.residuals_eq : ∀ (h : WitnessedDifference.EditableChordSquare.EdgeBits) (u : AtpuC5Circuit.Labels),\n  Eq.{1} (AtpuC5Circuit.network h u).residual (AtpuC5Circuit.residualSpec h u)"
+    },
+    "AtpuC5Circuit.supplied_labels_iff": {
+      "axioms": [],
+      "statement": "AtpuC5Circuit.supplied_labels_iff : ∀ (h : WitnessedDifference.EditableChordSquare.EdgeBits) (u : AtpuC5Circuit.Labels),\n  Eq.{1} (AtpuC5Circuit.network h u).residual AtpuC5Circuit.zero ↔ AtpuC5Circuit.Fits h u"
+    }
+  }
+}

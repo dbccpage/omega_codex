@@ -18,7 +18,11 @@ Checked on scope is 0 as a strongest status. Each of the 13 proved statements wa
 
 ## Cognitive warfare reading editions
 
-The [paper library](100_cognitive_warfare/README.md) collects research on actors, institutional correction and knowledge transfer. The [source editions](../sources/cognitive_warfare/reading_guide.md) retain their historical fixtures and verification receipts.
+The [paper library](100_cognitive_warfare/README.md) collects research on actors, institutional correction and knowledge transfer. The [source editions](100_cognitive_warfare/reading_guide.md) retain their historical fixtures and verification receipts.
+
+## TFQM
+
+The [TFQM source guide](tfqm/source_guide.md) links the integrated book, claim ledger and change log to their source maps and provenance.
 
 ## Not inspected
 

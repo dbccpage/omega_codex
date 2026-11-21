@@ -318,6 +318,24 @@ mod with_dag_validator {
     }
 
     #[test]
+    fn quoted_keyword_and_numeric_module_names_bind_transitive_sources() {
+        let tmp = TempDir::new("omega-quoted-imports-").unwrap();
+        let lean = tmp.path().join("lean4");
+        std::fs::create_dir(&lean).unwrap();
+        std::fs::write(lean.join("ScratchRoot.lean"), "import «05_witness»\n").unwrap();
+        std::fs::write(lean.join("05_witness.lean"), "import «all»\n").unwrap();
+        let leaf = lean.join("all.lean");
+        std::fs::write(&leaf, "def witness := 1\n").unwrap();
+
+        let sources = ["lean4/05_witness.lean", "lean4/all.lean"];
+        let recorded = import_closure(tmp.path(), "ScratchRoot");
+        assert_eq!(recorded.keys().map(String::as_str).collect::<Vec<_>>(), sources);
+        assert_eq!(lean_import_closure_files(tmp.path(), "ScratchRoot"), sources);
+        std::fs::write(&leaf, "def witness := 2\n").unwrap();
+        assert_ne!(recorded["lean4/all.lean"], import_closure(tmp.path(), "ScratchRoot")["lean4/all.lean"]);
+    }
+
+    #[test]
     fn test_checker_and_validator_read_the_same_closure() {
         let root = repo_root();
         for config in modules().unwrap() {
@@ -357,6 +375,7 @@ fn test_closure_parser_follows_every_import_form() {
         let closure: Vec<String> = import_closure(tmp.path(), "ScratchRoot").into_keys().collect();
         assert_eq!(closure, ["lean4/ScratchLeaf.lean", "lean4/ScratchMiddle.lean"], "{form}");
     }
+    assert_eq!(lean_imported_modules("import «l1c_lp_cochains»"), ["l1c_lp_cochains"]);
     assert_eq!(lean_imported_modules("import A B.C -- D\nimport all\n-- import E\nimporting F\n"), ["A", "B.C"]);
 }
 
