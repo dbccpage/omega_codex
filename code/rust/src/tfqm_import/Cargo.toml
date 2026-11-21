@@ -32,7 +32,7 @@ engine_functional = { workspace = true }
 engine_solvers = { workspace = true }
 engine_kernel = { workspace = true }
 engine_combinatorics = { workspace = true }
-engine_lie_theory = { workspace = true, features = ["tfqm-errors"] }
+engine_lie_theory = { workspace = true }
 engine_general_relativity = { workspace = true, features = ["tfqm-errors"] }
 engine_runtime = { workspace = true, features = ["strict_invariants"] }
 engine_quantum_physics = { workspace = true }
