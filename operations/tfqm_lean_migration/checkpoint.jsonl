@@ -1709,3 +1709,8 @@
 {"action": "added", "blob": "e1f4a11b19729f9c50109e04aea90f44c43ee5aa", "destination": "lean4/tfqm/MubQuadraticLiftCoefficients.contract.score.yaml", "mode": "100644", "source": "MubQuadraticLiftCoefficients.contract.score.yaml"}
 {"action": "added", "blob": "66fb12267c3df543a7f166a771858d2f1ca0a9e6", "destination": "lean4/tfqm/MubQuadraticLiftCoefficients.lean", "mode": "100644", "source": "MubQuadraticLiftCoefficients.lean"}
 {"action": "added", "blob": "d478e4e3631b63c75951544cf35e91150e8838ba", "destination": "lean4/tfqm/MubQuadraticLiftCompatibility.contract.score.yaml", "mode": "100644", "source": "MubQuadraticLiftCompatibility.contract.score.yaml"}
+{"action": "added", "blob": "a9c25a866846a82336b83e7aa297a07586789f95", "destination": "lean4/tfqm/MubQuadraticLiftCompatibility.lean", "mode": "100644", "source": "MubQuadraticLiftCompatibility.lean"}
+{"action": "added", "blob": "94e2bddeb2f0779f5c7e51489aa35ee6e45d01cf", "destination": "lean4/tfqm/MubQuadraticLiftDegree.contract.score.yaml", "mode": "100644", "source": "MubQuadraticLiftDegree.contract.score.yaml"}
+{"action": "added", "blob": "5a24756f4bb20327edbfc510a7c4708b28d330b3", "destination": "lean4/tfqm/MubQuadraticLiftDegree.lean", "mode": "100644", "source": "MubQuadraticLiftDegree.lean"}
+{"action": "added", "blob": "6937a1d58cb02f1b003d07e9c475920b2fe6fe97", "destination": "lean4/tfqm/MubQuadraticLiftExport.contract.score.yaml", "mode": "100644", "source": "MubQuadraticLiftExport.contract.score.yaml"}
+{"action": "added", "blob": "64c7973aebb5c0f8785ae56dfca4e56343bfb07e", "destination": "lean4/tfqm/MubQuadraticLiftExport.lean", "mode": "100644", "source": "MubQuadraticLiftExport.lean"}
