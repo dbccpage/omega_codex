@@ -1789,3 +1789,8 @@
 {"action": "added", "blob": "54bb51fe644140dd729d08f917a7fc3af60e1205", "destination": "lean4/tfqm/OperationalFilterFamily.contract.score.yaml", "mode": "100644", "source": "OperationalFilterFamily.contract.score.yaml"}
 {"action": "added", "blob": "57e52091c99de7e8bfe01ee02779e1fc223c3cb1", "destination": "lean4/tfqm/OperationalFilterFamily.lean", "mode": "100644", "source": "OperationalFilterFamily.lean"}
 {"action": "added", "blob": "343f9115ed536acd5a8225eaddb991826068f46c", "destination": "lean4/tfqm/OperationalIndependence.contract.score.yaml", "mode": "100644", "source": "OperationalIndependence.contract.score.yaml"}
+{"action": "added", "blob": "f92f7df4555a71394c19a0686b060f67ef058463", "destination": "lean4/tfqm/OperationalIndependence.lean", "mode": "100644", "source": "OperationalIndependence.lean"}
+{"action": "added", "blob": "28d8933210c7e80df1e6578bcebc897ec2a4a5a9", "destination": "lean4/tfqm/OperationalSymmetry.contract.score.yaml", "mode": "100644", "source": "OperationalSymmetry.contract.score.yaml"}
+{"action": "added", "blob": "573e5fdbb72b7728d30d2f4f18f9a69dca410125", "destination": "lean4/tfqm/OperationalSymmetry.lean", "mode": "100644", "source": "OperationalSymmetry.lean"}
+{"action": "added", "blob": "45df8ab07a186311f5b5e2ccd5f8df074ec967a5", "destination": "lean4/tfqm/OperationalTomography.contract.score.yaml", "mode": "100644", "source": "OperationalTomography.contract.score.yaml"}
+{"action": "added", "blob": "f01163efac7eaeded5b4d7b1ab9fecde8efc3e29", "destination": "lean4/tfqm/OperationalTomography.lean", "mode": "100644", "source": "OperationalTomography.lean"}
