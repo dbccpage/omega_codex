@@ -324,3 +324,8 @@
 {"action": "added", "blob": "5e3ff668d593b157b1756442f7ed382f82dbf855", "destination": "lean4/tfqm/DeltoidCuspGluing.contract.score.yaml", "mode": "100644", "source": "DeltoidCuspGluing.contract.score.yaml"}
 {"action": "added", "blob": "31fb3a69533e6d05ff2185a85ea292a6466818fb", "destination": "lean4/tfqm/DeltoidCuspGluing.lean", "mode": "100644", "source": "DeltoidCuspGluing.lean"}
 {"action": "added", "blob": "b702bd4c73675d08109462aba8a69a21c6fc416b", "destination": "lean4/tfqm/DeltoidCuspInputAudit.contract.score.yaml", "mode": "100644", "source": "DeltoidCuspInputAudit.contract.score.yaml"}
+{"action": "added", "blob": "90de8a9373f5110e8ad80851d6a9afee16d9920f", "destination": "lean4/tfqm/DeltoidCuspInputAudit.lean", "mode": "100644", "source": "DeltoidCuspInputAudit.lean"}
+{"action": "added", "blob": "dab25cca5f369df7bde4f165f597c98337e9a25f", "destination": "lean4/tfqm/DeltoidCuspLiteralSemantics.contract.score.yaml", "mode": "100644", "source": "DeltoidCuspLiteralSemantics.contract.score.yaml"}
+{"action": "added", "blob": "76cc99779ee690dd4d80bc0ecd669b1d81a8609b", "destination": "lean4/tfqm/DeltoidCuspLiteralSemantics.lean", "mode": "100644", "source": "DeltoidCuspLiteralSemantics.lean"}
+{"action": "added", "blob": "412ba3e6835e34840b492d3b6191b30f2769b587", "destination": "lean4/tfqm/DeltoidCuspLiteralVector.contract.score.yaml", "mode": "100644", "source": "DeltoidCuspLiteralVector.contract.score.yaml"}
+{"action": "added", "blob": "ee160918469c6195fcf9a304406a23aea3c6bd29", "destination": "lean4/tfqm/DeltoidCuspLiteralVector.lean", "mode": "100644", "source": "DeltoidCuspLiteralVector.lean"}
