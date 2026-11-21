@@ -1619,3 +1619,8 @@
 {"action": "reused", "blob": "8c2d0289f887b85595cd2ed52d7a265b600ebbeb", "destination": "lean4/MajoranaOpenLindbladTransferEnvelope.contract.score.yaml", "mode": "100644", "source": "MajoranaOpenLindbladTransferEnvelope.contract.score.yaml"}
 {"action": "reused", "blob": "9c7f50d4606d910a815a6d3587c7ca9c728375d9", "destination": "lean4/MajoranaOpenLindbladTransferEnvelope.lean", "mode": "100644", "source": "MajoranaOpenLindbladTransferEnvelope.lean"}
 {"action": "added", "blob": "8a318f32b748bf0abc8b505cd4a304984cebf922", "destination": "lean4/tfqm/MajoranaTransferBounds.contract.score.yaml", "mode": "100644", "source": "MajoranaTransferBounds.contract.score.yaml"}
+{"action": "added", "blob": "e34b6d539b5022c1c5158c6ef5a37dde0a3ee08b", "destination": "lean4/tfqm/MajoranaTransferBounds.lean", "mode": "100644", "source": "MajoranaTransferBounds.lean"}
+{"action": "added", "blob": "e7d412676bbb8874638d96f5a70787656b84803c", "destination": "lean4/tfqm/MasterClassification.contract.score.yaml", "mode": "100644", "source": "MasterClassification.contract.score.yaml"}
+{"action": "reused", "blob": "75318c091552af61a41c36434a27f7231045e0c3", "destination": "lean4/MasterClassification.lean", "mode": "100644", "source": "MasterClassification.lean"}
+{"action": "added", "blob": "896f16f375a247264a64974584c6e6a92a504b83", "destination": "lean4/tfqm/MasterConstraintSpinfoamKernel.contract.score.yaml", "mode": "100644", "source": "MasterConstraintSpinfoamKernel.contract.score.yaml"}
+{"action": "added", "blob": "2c4c5d1668495790b05253e5963642432ae148a2", "destination": "lean4/tfqm/MasterConstraintSpinfoamKernel.lean", "mode": "100644", "source": "MasterConstraintSpinfoamKernel.lean"}
