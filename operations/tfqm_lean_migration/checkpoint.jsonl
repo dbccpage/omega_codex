@@ -769,3 +769,8 @@
 {"action": "added", "blob": "537fe388520094b859bbe83811b3ffa04d268bf8", "destination": "lean4/tfqm/HilbertPhaseVectors.contract.score.yaml", "mode": "100644", "source": "HilbertPhaseVectors.contract.score.yaml"}
 {"action": "added", "blob": "78a16662fe9604ad25b8f4339286d3f1a2b252fd", "destination": "lean4/tfqm/HilbertPhaseVectors.lean", "mode": "100644", "source": "HilbertPhaseVectors.lean"}
 {"action": "added", "blob": "18669eb759c0d5d764e3b9323898db487a7167e9", "destination": "lean4/tfqm/HilbertTransportEquiv.contract.score.yaml", "mode": "100644", "source": "HilbertTransportEquiv.contract.score.yaml"}
+{"action": "added", "blob": "f74d8e1949c2d0cc2b15e29cb4c15dd43d769a15", "destination": "lean4/tfqm/HilbertTransportEquiv.lean", "mode": "100644", "source": "HilbertTransportEquiv.lean"}
+{"action": "added", "blob": "8a37945345a176fc8030a1201b6b8ed9580b536b", "destination": "lean4/tfqm/HilbertWalkAll.contract.score.yaml", "mode": "100644", "source": "HilbertWalkAll.contract.score.yaml"}
+{"action": "added", "blob": "68fb3b8ad17313f97996f92ffb8af03a814d55b2", "destination": "lean4/tfqm/HilbertWalkAll.lean", "mode": "100644", "source": "HilbertWalkAll.lean"}
+{"action": "added", "blob": "f724c6c62886d843c5da62ef94da268aba0dd125", "destination": "lean4/tfqm/HilbertWalkChannel.contract.score.yaml", "mode": "100644", "source": "HilbertWalkChannel.contract.score.yaml"}
+{"action": "added", "blob": "d3826a60e433f44e7c571146903a52483c45bbef", "destination": "lean4/tfqm/HilbertWalkChannel.lean", "mode": "100644", "source": "HilbertWalkChannel.lean"}
