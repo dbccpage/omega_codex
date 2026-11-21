@@ -1,0 +1,271 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/TreeSubstitutionLaws.lean",
+  "source_sha256": "0e04cac43299997cfcde66eec2512891808bfee445d26b86ab0f56af185d4976",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 75,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "step_preserves_source": [
+      "propext"
+    ],
+    "step_preserves_fields": [
+      "propext"
+    ],
+    "step_preserves_observations": [
+      "propext"
+    ],
+    "step_exact_graph_delta": [
+      "propext"
+    ],
+    "splice_left_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splice_right_unit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tree_fork": [
+      "propext",
+      "Quot.sound"
+    ],
+    "forest_fork": [
+      "propext",
+      "Quot.sound"
+    ],
+    "act_tree": [],
+    "act_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "act_composition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "act_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "action_boundary": [],
+    "flatten_unflatten": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unflatten_flatten": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_wellTyped": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_boundary": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_output": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splice_refl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splice_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splice_outer_action": [
+      "propext",
+      "Quot.sound"
+    ],
+    "splice_inner_action": [
+      "propext",
+      "Quot.sound"
+    ],
+    "seed_is_generated": [],
+    "generated_minimal": [],
+    "generated_occurrence_nonempty": [],
+    "generated_occurrence_proper": [
+      "propext"
+    ],
+    "generated_occurrence_retains_failure": [
+      "propext"
+    ],
+    "failed_child_cannot_be_erased": [
+      "propext"
+    ],
+    "output_failure_not_postcomposition_closed": [
+      "propext"
+    ],
+    "rees_refl": [],
+    "rees_symm": [],
+    "rees_trans": [],
+    "rees_substitution_congr": [],
+    "compose_assoc": [
+      "propext"
+    ],
+    "compose_left_identity": [],
+    "compose_right_identity": [
+      "propext"
+    ],
+    "fill_compose": [
+      "propext"
+    ],
+    "compose_index": [
+      "propext"
+    ],
+    "fill_inputs": [
+      "propext"
+    ],
+    "fill_wellTyped": [
+      "propext"
+    ],
+    "typed_substitution": [
+      "propext"
+    ],
+    "disjoint_substitution": [
+      "propext"
+    ],
+    "right_index_reindexed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "left_precedes_right": [
+      "propext",
+      "Quot.sound"
+    ],
+    "branch_terminating": [],
+    "branch_to_b": [
+      "propext"
+    ],
+    "branch_to_c": [
+      "propext"
+    ],
+    "branch_b_normal": [],
+    "branch_c_normal": [],
+    "branch_not_confluent": [
+      "propext"
+    ],
+    "branch_not_locally_confluent": [
+      "propext"
+    ],
+    "admittedStep_preserves_boundary": [
+      "propext"
+    ],
+    "reachable_normal_forms_unique": [],
+    "admitted_normal_forms_unique_with_boundary": [
+      "propext"
+    ],
+    "unique_at_index": [
+      "propext",
+      "Quot.sound"
+    ],
+    "select_unique_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "select_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "select_complete": [
+      "propext",
+      "Quot.sound"
+    ],
+    "select_none_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compositionContext_correct": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compose_by_selected_fill": [
+      "propext",
+      "Quot.sound"
+    ],
+    "bound_label_ideal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "typed_quotient_substitution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comp_assoc": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comp_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "identity_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "comp_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inverse_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "external_act_identity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "external_act_comp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "external_act_inverse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "external_act_rejected_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graft_rejected_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compose_rejected_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "any_gate_projects_to_bottom": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

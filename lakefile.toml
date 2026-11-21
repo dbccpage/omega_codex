@@ -1090,7 +1090,13 @@ roots = [
   "Reasoning.FiniteGaugeIdentities",
   "Reasoning.CategoryWitnesses",
   "Reasoning.ExactMeasurementTables",
-  "Reasoning.ConcreteHintSteps"
+  "Reasoning.ConcreteHintSteps",
+  "Reasoning.TreeSubstitutionLaws",
+  "Reasoning.CycleGaugeBounds",
+  "Reasoning.FiniteReadoutLaws",
+  "Reasoning.SetoidTransfers",
+  "Reasoning.FlatProjection",
+  "Reasoning.BooleanDiagonal"
 ]
 
 # Milestone 5, Dynamics (DER-11500..11506): phase kernels on Z/p, the Gauss-sum norm and site costs; core only.
@@ -1289,3 +1295,28 @@ roots = [
   "SplitWeights",
   "SquareOne"
 ]
+
+[[lean_lib]]
+name = "RecoveredCycleCochains"
+srcDir = "dag/derivations/integration/recovered_sources/l1_native_cohomology"
+roots = ["l1c_t03_weak_duality", "l1c_general_certificate", "l1c_t01_attainment", "l1c_t02_quotient_norm", "l1c_lp_cochains", "l1c_lp_strict_uniqueness"]
+
+[[lean_lib]]
+name = "RecoveredFiniteAuthority"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"
+roots = ["FiniteAuthority"]
+
+[[lean_lib]]
+name = "RecoveredDegreeSeparation"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"
+roots = ["DegreeSeparation"]
+
+[[lean_lib]]
+name = "RecoveredProposal"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"
+roots = ["Proposal"]
+
+[[lean_lib]]
+name = "RecoveredResidualNonCreation"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"
+roots = ["ResidualNonCreation"]
