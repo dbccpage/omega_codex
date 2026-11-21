@@ -2454,3 +2454,8 @@
 {"action": "added", "blob": "6c061f3f82d22f5c562851460c468958b0f4cfef", "destination": "lean4/tfqm/WorldPresentation.lean", "mode": "100644", "source": "WorldPresentation.lean"}
 {"action": "added", "blob": "2369b4820531c6686f71f58c38caff46722f321f", "destination": "lean4/tfqm/WorldRebitHiddenDirection.contract.score.yaml", "mode": "100644", "source": "WorldRebitHiddenDirection.contract.score.yaml"}
 {"action": "added", "blob": "4e8a85b3bfa311f3ec0074378d04111596b5a6ed", "destination": "lean4/tfqm/WorldRebitHiddenDirection.lean", "mode": "100644", "source": "WorldRebitHiddenDirection.lean"}
+{"action": "added", "blob": "80a0fc0fca02b28369c42cfd99fae0ea7c4c9e29", "destination": "lean4/tfqm/WorldReconstructionRetraction.contract.score.yaml", "mode": "100644", "source": "WorldReconstructionRetraction.contract.score.yaml"}
+{"action": "added", "blob": "5ccf063ba3513b725c6765113b73bc84df79143d", "destination": "lean4/tfqm/WorldReconstructionRetraction.lean", "mode": "100644", "source": "WorldReconstructionRetraction.lean"}
+{"action": "added", "blob": "1088db7f85327b9e58f08acd72492406371d6547", "destination": "lean4/tfqm/WorldResidualGrowth.contract.score.yaml", "mode": "100644", "source": "WorldResidualGrowth.contract.score.yaml"}
+{"action": "added", "blob": "30f9532b52822f1cc90b8b5a244c7a0fecc5fbdb", "destination": "lean4/tfqm/WorldResidualGrowth.lean", "mode": "100644", "source": "WorldResidualGrowth.lean"}
+{"action": "added", "blob": "a9dd16749e9f0b70fffd5f86df40be7d139f83c4", "destination": "lean4/tfqm/WorldWGOCSealedRefusal.contract.score.yaml", "mode": "100644", "source": "WorldWGOCSealedRefusal.contract.score.yaml"}
