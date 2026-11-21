@@ -22,7 +22,7 @@ Write A=γₐ₊₁γₐ. The Clifford relations give A*=−A, A²=−I and [A,P
 
 Conjugate each generator by (1+A)/√2. A generator commuting with A stays fixed. For γⱼ and γⱼ₊₁ the conjugates are Aγⱼ=γⱼ₊₁ and Aγⱼ₊₁=−γⱼ. Inverting reverses the signed swap. Both adjacent three-letter products send the ordered triple to (γⱼ₊₂,−γⱼ₊₁,γⱼ), while disjoint swaps commute. This computes the Fock action on every generator for each requested size.
 
-[ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) · [braid_action.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs)
+[ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) · [braid_action.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs)
 
 ## OWE-3098 · Two-mode even-sector braids
 
@@ -70,37 +70,37 @@ There are 4T internal bonds and 2(T−1) links. On the specified carrier the gra
 
 For k<p−1, (DX−XD)xᵏ=((k+1)−k)xᵏ. At k=p−1 the first term vanishes and −(p−1)=1 in the field. Differentiation is well defined since D(xᵖ)=0. Thus the commutator is I and its trace is p·1=0. In general the trace obstruction is n c≠0 in the coefficient field for a proposed scalar commutator on n coordinates. In particular the proposed alternative that c alone be nonzero modulo p fails in this very example with c=1. OWE-3114 and OWE-3158 give the valid versions.
 
-[heisenberg.rs](../../../../code/rust/src/engine_lie_theory/src/heisenberg.rs)
+[heisenberg.rs](../../../../code/rust/src/lie_theory/src/heisenberg.rs)
 
 ## OWE-3106 · Orders of two symplectic groups
 
 Counting ordered symplectic bases gives 3·2 in dimension two. In dimension four the first nonzero vector has 15 choices, its partner has 8, and their symplectic complement supplies 6 bases. An automorphism is determined by its basis images. Exact breadth-first closure from the declared generators checks MᵀJM=J for each matrix and reaches both upper bounds, 6 and 720.
 
-[pauli_symplectic.rs](../../../../code/rust/src/engine_lie_theory/src/pauli_symplectic.rs)
+[pauli_symplectic.rs](../../../../code/rust/src/lie_theory/src/pauli_symplectic.rs)
 
 ## OWE-3107 · Fibres of the one-qubit Clifford action
 
 On Pauli labels H interchanges X,Z and S fixes Z and sends X to XZ modulo phase. These generate all six permutations of the three nonzero labels. Starting at the identity and multiplying exact cyclotomic matrices by H and S closes at 192 distinct elements. Each fibre is a coset of the kernel and has 192/6=32 elements.
 
-[clifford_regression.rs](../../../../code/rust/src/engine_lie_theory/tests/clifford_regression.rs) · [pauli_symplectic.rs](../../../../code/rust/src/engine_lie_theory/src/pauli_symplectic.rs)
+[clifford_regression.rs](../../../../code/rust/src/lie_theory/tests/clifford_regression.rs) · [pauli_symplectic.rs](../../../../code/rust/src/lie_theory/src/pauli_symplectic.rs)
 
 ## OWE-3108 · Passed over · Quaternion normalization
 
 At q=2, N(q)=4 and U=2I. The specified Pauli trace gives 4δⱼₖ whereas scalar quaternion conjugation induces the identity rotation. The trace formula requires division by N(q).
 
-[su2.rs](../../../../code/rust/src/engine_lie_theory/src/su2.rs) · [su2_matrix.rs](../../../../code/rust/src/engine_lie_theory/src/su2_matrix.rs)
+[su2.rs](../../../../code/rust/src/lie_theory/src/su2.rs) · [su2_matrix.rs](../../../../code/rust/src/lie_theory/src/su2_matrix.rs)
 
 ## OWE-3109 · Rational spin lifts
 
 Conjugating pure quaternions determines the conjugator up to a central rational scalar. Such a representative scales to norm one exactly when its norm is a rational square, with two choices of sign. Quaternion norm is multiplicative. Among the orientation-preserving signed coordinate permutations, diagonal sign changes and cyclic permutations have unit lifts (coordinate units and (1±i±j±k)/2). They form the order-12 even subgroup. A quarter turn has representative 1+k of norm 2, so its other coset has class 2. The example 2+i has norm 5.
 
-[su2.rs](../../../../code/rust/src/engine_lie_theory/src/su2.rs)
+[su2.rs](../../../../code/rust/src/lie_theory/src/su2.rs)
 
 ## OWE-3110 · Passed over · Rotation traces
 
 The identity plane rotation has finite order and trace 2, outside the proposed five values. Those values describe possible rational cosines. In SO(2,ℚ) both cosine and sine must be rational, also excluding primitive third and sixth roots.
 
-[finite_order.rs](../../../../code/rust/src/engine_lie_theory/src/finite_order.rs)
+[finite_order.rs](../../../../code/rust/src/lie_theory/src/finite_order.rs)
 
 ## OWE-3111 · Peres–Mermin signs
 
@@ -112,19 +112,19 @@ Take rows (XI,IX,XX), (IZ,ZI,ZZ), (XZ,ZX,YY), with juxtaposition denoting tensor
 
 The scalar (1+i)/2 equals exp(iπ/4)/√2. Applying the Clifford calculation of OWE-3096 and OWE-3097 gives the two signed conjugates, inverse action and adjacent and distant relations. The exact two-mode word closure in OWE-3099 gives 768, including phases. Together these apply to all generators present at one through three sites.
 
-[ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) · [majorana_parity_algebra.rs](../../../../code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs) · [majorana_fock_algebra.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs)
+[ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) · [majorana_parity_algebra.rs](../../../../code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs) · [majorana_fock_algebra.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs)
 
 ## OWE-3113 · Sparse and Fock Kitaev generators
 
 For distinct a,b, [iγₐγᵦ,γₖ]=2i(δᵦₖγₐ−δₐₖγᵦ). Linearity therefore computes the dense commutator from the sparse coefficient list at any rational parameter choice, including the three controls. At unit sweet-spot coupling only the disjoint interior pairs occur. Their signs and the free end occupation give multiplicities (2,2) and (2,4,2), with one ground state of each parity as in OWE-3102.
 
-[ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) · [majorana_parity_algebra.rs](../../../../code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs) · [majorana_fock_algebra.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs) · [sparse_kitaev.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs)
+[ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) · [majorana_parity_algebra.rs](../../../../code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs) · [majorana_fock_algebra.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs) · [sparse_kitaev.rs](../../../../code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs)
 
 ## OWE-3114 · Positive-characteristic CCR
 
 Order the monomial basis by degree. DX has diagonal (1,2,…,p−1,0) and XD has diagonal (0,1,…,p−1). Their difference is all ones modulo p, including the last entry. Off-diagonal entries vanish. The identity thus has zero trace in this representation.
 
-[heisenberg.rs](../../../../code/rust/src/engine_lie_theory/src/heisenberg.rs)
+[heisenberg.rs](../../../../code/rust/src/lie_theory/src/heisenberg.rs)
 
 ## OWE-3115 · Passed over · Unnormalized cochains
 
@@ -136,7 +136,7 @@ For the allowed constant function f=1 one has δf(1,1)=1. The non-coboundary con
 
 Descent to Q requires agreement for all words with the same q, including words ending in different transducer states. For example let memory track length parity over a unary alphabet and let a sequential transducer emit one letter per completed pair and track the length modulo four. Lengths 0 and 2 have the same q and opposite output parity; the terminal transducer state already determines that parity. Testing agreement only within each joint (q,t) misses this collision. The construction class and the treatment of terminal outputs need to be specified for the stated criterion.
 
-[finite_history_context.rs](../../../../code/rust/src/engine_category_theory/src/finite_history_context.rs)
+[finite_history_context.rs](../../../../code/rust/src/category_theory/src/finite_history_context.rs)
 
 ## OWE-3117 · Scope of guarded-history coherence
 
@@ -154,7 +154,7 @@ Put ψ(ij)=xᵢ∧xⱼ/2. Then ψ(jk)−ψ(ik)+ψ(ij)=(xⱼ−xᵢ)∧(xₖ−x�
 
 In an irreducible representation of dimension d, averaging conjugates gives Σₐρ(aba⁻¹)=|G|χ(b)I/d. Character orthogonality then gives Σₐ,ᵦρ([a,b])=|G|²I/d². In the regular representation the identity coefficient is trace divided by |G|, and each irreducible occurs d times. Raising the central commutator sum to power g gives the stated formula. At g=1 the class counts 5,3,17 give 40,18,18360. At g=2 use degrees (1,1,1,1,2), (1,1,2), and (1,2,2,3,3,4,4,5,6) to obtain 2176,486,3309120.
 
-[tfq_1051_fgauge_mednykh_2d_yang_mills.md](../../tfqm/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md) · [fqcd_strong_coupling_area_law_test.rs](../../../../code/rust/tfqm/tests/fqcd_strong_coupling_area_law_test.rs)
+[tfq_1051_fgauge_mednykh_2d_yang_mills.md](../../tfqm/derivations/14_finite_gauge/tfq_1051_fgauge_mednykh_2d_yang_mills.md) · [fqcd_strong_coupling_area_law_test.rs](../../../../code/rust/tests/fqcd_strong_coupling_area_law_test.rs)
 
 ## OWE-3120 · Passed over · One-sided inverse in dressing
 
@@ -172,7 +172,7 @@ The concrete classification in TFQ-0459 assumes well-formed duplicate-free colle
 
 Translation by t multiplies a linear character sum by ψ(ct); choose t with ψ(ct)≠1 to get zero. Complete the square in G and discard the unit phase. In its absolute square the invertible change (x,y)↦(x−y,x+y) gives Σᵤ,ᵥψ(auv)=q. For a prime, write g=Σχ(t)ζᵗ using the quadratic character. Complex conjugation gives ḡ=χ(−1)g, hence g²=χ(−1)p. Between distinct chirp slopes the normalized inner product has modulus √q/q; at one slope ordinary character orthogonality gives an orthonormal basis.
 
-[character_sums.rs](../../../../code/rust/src/engine_number_theory/src/character_sums.rs)
+[character_sums.rs](../../../../code/rust/src/number_theory/src/character_sums.rs)
 
 ## OWE-3126 · Legality reports at every depth
 
@@ -196,97 +196,97 @@ In each basis the centered projectors have Gram matrix I−J/d of rank d−1. Di
 
 Write positive matrices as positive weighted sums of rational outer products by LDL*. Tensoring two such sums multiplies their weights. Partial trace sums outer products of the component vectors in the traced basis. Mixture, conjugation and a weighted Kraus channel preserve this form, and the usual normalization conditions preserve trace one. Expanding Tr(ρ²) gives Σρᵢᵢ²+Σᵢ≠ⱼ|ρᵢⱼ|². The plus state has two off-diagonal entries of magnitude 1/2, while I/2 has zero.
 
-[density_matrix.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/density_matrix.rs)
+[density_matrix.rs](../../../../code/rust/src/quantum_physics/src/density_matrix.rs)
 
 ## OWE-3131 · Exact positivity and split spectrum
 
 Permute a positive diagonal pivot to the first position and complete the Hermitian square. Recurse on the Schur complement and pull witnesses back by the inverse change of basis. A negative diagonal supplies a coordinate witness. With a zero diagonal and nonzero cross entry rotate its phase by its rational conjugate and choose a rational coefficient small enough that the negative linear term dominates the quadratic term. An all-zero pivot row splits off. For distinct split eigenvalues λ the polynomial ∏_{μ≠λ}(A−μI)/(λ−μ) is one on its eigenspace and zero on the others.
 
-[exact_hermitian.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_hermitian.rs)
+[exact_hermitian.rs](../../../../code/rust/src/quantum_physics/src/exact_hermitian.rs)
 
 ## OWE-3132 · Transport of traceless differences
 
 Let t=Tr X₊ and s=Tr Y₊≤t. For t>0 choose any state D and put A=(Y₊+(t−s)D)/t and B=(Y₋+(t−s)D)/t. For P=supp X₊ the two measurement outcomes on X have weights t and −t, giving Y. Both preparation states are positive of trace one, so the displayed sum of positive product Choi matrices has identity output trace. If t=0 both inputs vanish. Equal-norm traceless differences therefore convert both ways, forcing any monotone to be constant on each norm sphere. Positive homogeneity gives c‖X‖₁.
 
-[difference_transport_channel.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/difference_transport_channel.rs)
+[difference_transport_channel.rs](../../../../code/rust/src/quantum_physics/src/difference_transport_channel.rs)
 
 ## OWE-3133 · The Cabello discrepancy class and a product section
 
 Use the specified parity presheaf: differences of the chosen local base sections give a closed overlap cochain. Changing local sections adds a δ⁰ coboundary. Thus solving δ⁰x=discrepancy tests the named class. For X1, summing the nine odd parity constraints counts each ray twice, an inconsistency. For X2 the checker reconstructs and directly verifies (1,1,0,0). The new Rust regression computes both classes. For binary empirical tables the incidence matrix M of deterministic assignments gives the maximum noncontextual mass by maximizing Σλ subject to Mλ≤e, λ≥0. A matched dual bound y≥0, Mᵀy≥1 certifies the optimum; the contextual fraction is one minus that mass.
 
-[queue_contextuality.rs](../../../../code/rust/tfqm/tests/queue_contextuality.rs) · [ready_followup.rs](../../../../code/rust/tfqm/tests/ready_followup.rs) · [contextuality_obstruction.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/contextuality_obstruction.rs)
+[queue_contextuality.rs](../../../../code/rust/tests/queue_contextuality.rs) · [ready_followup.rs](../../../../code/rust/tests/ready_followup.rs) · [contextuality_obstruction.rs](../../../../code/rust/src/quantum_physics/src/contextuality_obstruction.rs)
 
 ## OWE-3134 · Bell extension by linear feasibility
 
 Make one column of M per complete deterministic assignment, one row per observed setting and outcome, and enter 1 when they agree. A distribution on assignments gives Mλ=e; summing a normalized context forces Σλ=1. Conversely stochastic local responses can be pre-sampled for all settings conditionally on the hidden variable to produce such λ. Infeasibility of Mλ=e, λ≥0 gives y with Mᵀy≥0 and y·e<0, which a checker can replay by dot products alone.
 
-[finite_bell_extension.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/finite_bell_extension.rs)
+[finite_bell_extension.rs](../../../../code/rust/src/quantum_physics/src/finite_bell_extension.rs)
 
 ## OWE-3135 · A second operational pairing
 
 The three Kraus squares sum to (1+4+4)I/9, so N preserves trace and positivity. Linearity gives frame additivity for each effect sum, and conjugating by H interchanges the equally weighted X,Z terms. On input and effect |0⟩⟨0|, the pairing is (1+4)/9=5/9 while the unmodified pairing is 1. This gives an explicit separating observation alongside the common checks.
 
-[pairing_audit.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/pairing_audit.rs)
+[pairing_audit.rs](../../../../code/rust/src/quantum_physics/src/pairing_audit.rs)
 
 ## OWE-3136 · Sharp ancilla bounds
 
 Let b be the largest simple ancilla dimension. The system support of the first k joint eigenvectors has dimension at most kb in a simple system sector by Schmidt decomposition. Projecting onto it captures their total mass, bounded by the first kb marginal eigenvalues by Ky Fan. Thus grouping decreasing marginal eigenvalues into blocks of b majorizes the joint spectrum. Purify each block in the same b-dimensional ancilla on disjoint system supports. The orthogonal subnormalized vectors attain those block masses and purity Σ(block mass)². For a pure joint the marginal has rank at most b in one sector. Measuring its support gives trace distance at least 1 minus the best top-b mass; normalizing that truncation attains the bound. Apply grouping within each central sector before sorting.
 
-[ancilla_capacity.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/ancilla_capacity.rs)
+[ancilla_capacity.rs](../../../../code/rust/src/quantum_physics/src/ancilla_capacity.rs)
 
 ## OWE-3137 · Weighted rational Kraus representation
 
 Vectorizing each K gives J=Σw vec(K)vec(K)*, hence PSD. Its output partial trace is the transpose of Σw K*K and must equal I exactly, including for rectangular maps. Conversely rational Hermitian elimination writes J as a sum of rank(J) positive weighted outer products. Reshape these vectors into Kraus matrices. Equality on all input matrix units determines the channel. Zero padding and orthogonal mixing of unweighted columns preserve J. In the literal square-root construction each active nonzero rational K needs √w in ℚ(i), equivalent to w a rational square; discard zero columns. Trace and isometric inclusion give J=I₂ and a rank-one Choi matrix respectively.
 
-[exact_channel.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_channel.rs)
+[exact_channel.rs](../../../../code/rust/src/quantum_physics/src/exact_channel.rs)
 
 ## OWE-3138 · A rational Kraus-rank obstruction
 
 Multiplication gives H*H=3I. The Choi range is the line spanned by vec(H), so any single unweighted Kraus matrix would equal cH and require 3|c|²=1. In a rational sum of two squares the 3-adic valuation is even since divisibility of a²+b² by 3 implies divisibility of both a,b by 3. This excludes 1/3. The coefficients (1+i)/3 and 1/3 instead have squared norms 2/9 and 1/9, implementing the channel jointly.
 
-[exact_channel.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_channel.rs)
+[exact_channel.rs](../../../../code/rust/src/quantum_physics/src/exact_channel.rs)
 
 ## OWE-3139 · Coherence and partial transposition
 
 Index the joint matrix by (i,a),(j,b). Summing entries on a=b or i=j implements the two partial traces. Exchanging a and b alone defines partial transpose over ℚ(i), which preserves trace and Hermiticity and can lose positivity. Tensor, channel and purity formulas follow by the exact outer-product argument in OWE-3130. In particular the two states with populations (1/2,1/2) have purities 1 and 1/2.
 
-[density_matrix.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/density_matrix.rs)
+[density_matrix.rs](../../../../code/rust/src/quantum_physics/src/density_matrix.rs)
 
 ## OWE-3141 · Stabilizer distance
 
 Use binary symplectic Pauli labels modulo phase. Commuting with every generator is membership in S⊥, and logical triviality is membership in their binary span S. Enumerate strings by increasing support size, testing those two conditions; k=n−rank(S) tolerates redundant generators. The five generator lists in ready_intake give (n,k,d)=(9,1,3),(4,2,2),(7,1,3),(5,1,3),(3,1,1). For correction the differences E*F of candidate errors must also be tested: X and Y on one site have product proportional to Z, omitted by the restricted {X,Y} alphabet of the bit-flip code.
 
-[ready_intake.rs](../../../../code/rust/tfqm/tests/ready_intake.rs) · [stabilizer_code_distance.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs)
+[ready_intake.rs](../../../../code/rust/tests/ready_intake.rs) · [stabilizer_code_distance.rs](../../../../code/rust/src/quantum_physics/src/stabilizer_code_distance.rs)
 
 ## OWE-3142 · Five-qubit weight enumerators
 
 The four cyclic five-qubit stabilizers span 16 binary labels, 15 of weight four. Their 64-element symplectic orthogonal has B_w equal to the coefficient of tʷ in ((1+3t)⁵+15(1+3t)(1−t)⁴)/16 by the character sum for membership in S⊥. Expansion yields (1,0,0,30,15,18). Here 1+3·5=16=2⁵⁻¹ and 5−1=2(3−1), saturating Hamming and Singleton. With the zero stabilizer the transform is (1+3t)⁶⁴, hence the full counts.
 
-[stabilizer_code_distance.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs)
+[stabilizer_code_distance.rs](../../../../code/rust/src/quantum_physics/src/stabilizer_code_distance.rs)
 
 ## OWE-3143 · Ranks on finite ray tables
 
 Construct A from basis membership and B from the independent symmetric coordinates of each normalized projector. Frame laws solve Af=1. Trace-one forms map into that affine space with dimension rank(B)−1. Rational elimination gives dimensions 7,9,9 on the Cabello prefixes and 9 on Peres, equal to the corresponding projection dimensions. Binary elimination on the full tables has ranks 8 and 14 and produces an inconsistent augmented row. For the displayed ρ₂, trace=1, its first 2×2 minor is −1/16 and its form on (2,1,0,0) is −1/2. The frame-function replay evaluates every ray on both lists.
 
-[test_e2e_frame_function_control.py](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py) · [quantum_import_finite_maps.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/quantum_import_finite_maps.rs)
+[test_e2e_frame_function_control.py](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py) · [quantum_import_finite_maps.rs](../../../../code/rust/src/quantum_physics/src/quantum_import_finite_maps.rs)
 
 ## OWE-3144 · Exact tomography in dimensions two to four
 
 At each declared complete MUB family the projector Gram matrix has the within-basis δ and cross-basis 1/d entries. The spanning argument of OWE-3129 works over the specified cyclotomic field at its chosen complex embedding and gives the exact inverse ΣpΠ−I for d=2,3,4. For supplied tables test per-basis normalization and Hermiticity, then PSD at the designated real place; inversion alone only returns a trace-one operator.
 
-[tomography.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/tomography.rs)
+[tomography.rs](../../../../code/rust/src/quantum_physics/src/tomography.rs)
 
 ## OWE-3145 · Passed over · Trace-norm convention
 
 On the trace-zero trace-norm unit ball, X=diag(−1/2,1/2) maximizes Tr(diag(0,1)X) at 1/2. In general the dual value is half the spectral diameter by subtracting the midpoint scalar. The full diameter is the dual of half the trace norm. The target mixes the two conventions without specifying the change of unit.
 
-[trace_norm_certificate.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/trace_norm_certificate.rs)
+[trace_norm_certificate.rs](../../../../code/rust/src/quantum_physics/src/trace_norm_certificate.rs)
 
 ## OWE-3146 · PPT thresholds
 
 Partial transpose of the maximally entangled projector is swap/d. The isotropic mixture has antisymmetric eigenvalue (1−dF)/(d(d−1)); the symmetric eigenvalue is nonnegative. This gives equality at F=1/d and strict negativity at the rational increment. In the two-qubit p parametrization the minimum eigenvalue is (1−3p)/4. The Bell-diagonal spin-flip formula gives concurrence max(0,2λmax−1)=max(0,(3p−1)/2), yielding 0,0,1/4,1 at the stated points.
 
-[pfp_quantum-1.map.json](../tfqm_pfprust_2026-11-11/units/pfp_quantum-1.map.json) · [bell_state.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/bell_state.rs)
+[pfp_quantum-1.map.json](../tfqm_pfprust_2026-11-11/units/pfp_quantum-1.map.json) · [bell_state.rs](../../../../code/rust/src/quantum_physics/src/bell_state.rs)
 
 ## OWE-3147 · Passed over · Normalized population map needs a map class
 
@@ -298,7 +298,7 @@ For normalized projective weights a linear map with proportional mixing rows can
 
 Use ψ=(1,1,0) and rotate the last two basis axes by the rational 3–4–5 rotation. At the shared first ray the denominators become 2 and 1+(3/5)ᵖ+(4/5)ᵖ. For positive p the latter decreases strictly through 2 at p=2. Parseval gives basis independence there. In dimension two the perpendicular ray is unique. For ψ=e₁ the diagonal is forced to (1,0). On r=(3,4)/5 the first-power value 3/7 forces Re ρ₁₂=1/14. On s=(4,3)/5 the quadratic prediction is 124/175 against 4/7, independent of the invisible imaginary entry. The real representative has determinant −1/196.
 
-[power_rule_outcomes.rs](../../../../code/rust/src/tfqm_import/engine/engine_quantum_physics/src/power_rule_outcomes.rs)
+[power_rule_outcomes.rs](../../../../code/rust/src/quantum_physics/src/power_rule_outcomes.rs)
 
 ## OWE-3149 · Parity on the rational unit sphere
 
@@ -352,7 +352,7 @@ For a product x⊗y orthogonal to all five tiles, choose for each tile a zero lo
 
 The product rule gives D(xf)−xDf=f before reduction and differentiation preserves the ideal (xᵖ). Therefore [D,X] acts identically on the p-dimensional quotient. This is compatible with cyclicity of the trace because p=0 in the field. Taking c=1 in this representation exhibits the necessity of a nonzero dimension scalar in the obstruction.
 
-[weyl_ccr_residual.py](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/weyl_ccr_residual.py) · [heisenberg.rs](../../../../code/rust/src/engine_lie_theory/src/heisenberg.rs)
+[weyl_ccr_residual.py](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/weyl_ccr_residual.py) · [heisenberg.rs](../../../../code/rust/src/lie_theory/src/heisenberg.rs)
 
 ## OWE-3159 · Passed over · Symmetric matrix units
 
@@ -406,7 +406,7 @@ View each ray as an edge joining its two tetrads. A vertex has independent posit
 
 Make a Boolean variable per ray. Orthogonal pairs forbid simultaneous ones; every orthogonal triad additionally requires at least one. Branch on unset variables, propagating each forbidden pair and each singleton remaining in a triad. A contradiction at every leaf proves infeasibility by exhaustive binary case splitting. The exact Peres and conductor-12 tests exercise the specified finite searches. The conductor result concerns only the generated bounded configurations.
 
-[ready_intake.rs](../../../../code/rust/tfqm/tests/ready_intake.rs) · [context_thresholds.rs](../../../../code/rust/src/tfqm_import/qm/campaigns/context_thresholds.rs)
+[ready_intake.rs](../../../../code/rust/tests/ready_intake.rs) · [context_thresholds.rs](../../../../code/rust/src/tfqm_import/qm/campaigns/context_thresholds.rs)
 
 ## OWE-3168 · Dimension in the trace obstruction
 
@@ -460,7 +460,7 @@ Take one primitive representative up to sign in the integer cube of radius two. 
 
 The raw norm is the support function of DᵀK_w. Applying the cochain LP dual to minimize over u imposes Aᵀy=0, giving the support function of DᵀB_w. Compact rational polytopes agree exactly when all their support values agree. Inclusion one way is automatic; the other is tested on projections of the box vertices. A separating functional x for a missing vertex gives a strict gap and an optimal repair u exists by finite LP. Raw zero means Dx=0 and quotient zero means Dx∈im A, so equivalence is im D∩im A={0}. Descent along d₀ requires Dd₀=0 before quotienting and columns of Dd₀ in im A afterwards, equivalently Dd₀=AG.
 
-[gamma_reconciliation.rs](../../../../code/rust/src/engine_functional/src/gamma_reconciliation.rs)
+[gamma_reconciliation.rs](../../../../code/rust/src/functional/src/gamma_reconciliation.rs)
 
 ## OWE-3177 · Three action verdicts
 

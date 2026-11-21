@@ -129,3 +129,10 @@ mod simplex_edge_tests {
         assert!(matches!(edges, Ok(ref e) if e.edges() == 10));
     }
 }
+
+#[cfg(feature = "tfqm-errors")]
+impl From<tfqm_linear_algebra::linear_algebra::ExactFieldError> for simplicial_dynamics::SimplicialDynamicsError {
+    fn from(error: tfqm_linear_algebra::linear_algebra::ExactFieldError) -> Self {
+        Self::Matrix(tfqm_linear_algebra::provider::provider_error(error))
+    }
+}

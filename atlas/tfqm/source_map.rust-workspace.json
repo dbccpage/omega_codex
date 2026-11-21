@@ -1,0 +1,174 @@
+{
+  "source_repository": "dbccpage/theory_of_finite_quantum_mechanics",
+  "source_revision": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
+  "omega_comparison_revision": "ef4e96ae4866eaffe2de56a1b6ddb5ad88b68f38",
+  "documents": [
+    {
+      "source": "atlas/README.md",
+      "destination": "atlas/tfqm/README.md",
+      "source_blob": "ec0b14d6d3f4456368c3a9731dca9695ea6155cb",
+      "source_sha256": "6634ce275744348898829f362dfbc495d97bba5b48ec4c516e1c792dc55d13a9",
+      "destination_sha256": "359c591a8790e70bd42fc3fcd58da3ee808a104049457b89c2783ba7862e297c",
+      "links": {
+        "omega": 17,
+        "pinned_tfqm": 12,
+        "existing_url": 9,
+        "same_document": 0
+      }
+    },
+    {
+      "source": "atlas/atlas.md",
+      "destination": "atlas/tfqm/atlas.md",
+      "source_blob": "9e877ba846acd5d271e48ce111917fa424cafc89",
+      "source_sha256": "1715eb20cc3136f4e7b616e44d94a055ede7c5a8e85acba96f148bcbb335fecb",
+      "destination_sha256": "05e8fa9fcd149ef7e39511724c6a79bd689a4dd25114eb579a294ff221a15b13",
+      "links": {
+        "omega": 2344,
+        "pinned_tfqm": 674,
+        "existing_url": 112,
+        "same_document": 1028
+      }
+    },
+    {
+      "source": "atlas/atlas_claim_ledger.md",
+      "destination": "atlas/tfqm/atlas_claim_ledger.md",
+      "source_blob": "d52b620c514a242436126be92d336bd535587ab3",
+      "source_sha256": "3e4d2882f266db40f86f0a6e398e11c23f4f2b6ea5853b28cef004cb3c2c20fc",
+      "destination_sha256": "852c35384c3460fb2b0447c5cb33cd2ac383b53b742bdcb65a10317504812a1d",
+      "links": {
+        "omega": 4721,
+        "pinned_tfqm": 4633,
+        "existing_url": 355,
+        "same_document": 9638
+      }
+    },
+    {
+      "source": "atlas/atlas_change_log.md",
+      "destination": "atlas/tfqm/atlas_change_log.md",
+      "source_blob": "f75595b96043773999e0497e66be07871504fd07",
+      "source_sha256": "7f25e61cf432869023d916db1c405b8c3883440bea00dd3291a64bee89db1783",
+      "destination_sha256": "b072ab439be8f1e33130440746044e56cd58c9897098e81c280c286950281c0e",
+      "links": {
+        "omega": 70,
+        "pinned_tfqm": 17,
+        "existing_url": 0,
+        "same_document": 0
+      }
+    }
+  ],
+  "original_data": [
+    {
+      "source": "dag/derivation_dag.json",
+      "destination": "dag/derivations/integration/tfqm/atlas/derivation_dag.json",
+      "git_blob": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
+      "sha256": "70f008551680b3b72d2a7eb166a9d10676e1bd0b4d2bf47c34fc08d245ee94bd"
+    },
+    {
+      "source": "atlas/PROVENANCE.json",
+      "destination": "atlas/tfqm/PROVENANCE.json",
+      "git_blob": "61bdaf11ddd70862754eb440c17fc8881e7da910",
+      "sha256": "5b6da8f125444c777fc146c23db512fa8b3f6fe8b9e6c83b84fe22dd1911dbe8"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/claims/gap_register.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/claims/gap_register.yaml",
+      "git_blob": "9b51715c5284f01fdc40f13867bd4bbcba5564ce",
+      "sha256": "722a38e963f9ae31ac005968a71e39dff5964e452f5aca1e5cb4506dc0ece190"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/claims/carrier_contract.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/claims/carrier_contract.yaml",
+      "git_blob": "5e5d2202d10d0d3bd8bb6afc74f6b6074eaf46d7",
+      "sha256": "a1c709630c5a79fef6a8638e8fd9ee2d081643405a1ef49796e99c3b83ab8cb8"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/claims/claim_ledger.yaml",
+      "git_blob": "842c7af07b3b4a8efd4dca6a2c064ae69348d289",
+      "sha256": "0d891e04d6b8ff46e95360a919f7c2a64074a2d4f9732a2e481f868e41c385a7"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/lean/DerivationDagQMClosure.contract.score.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/lean/DerivationDagQMClosure.contract.score.yaml",
+      "git_blob": "15a81d2a1d4e138f8ceb37c843c771c40bf09b65",
+      "sha256": "502e89b964f130513425a0b389474c0dd8857125f295308fa179fd13c1f4e3cd"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/lean/DerivationDagQMClosure.lean",
+      "destination": "atlas/archive/finite_quantum_mechanics/lean/DerivationDagQMClosure.lean",
+      "git_blob": "083d2fab791ed56555e9dbd30026813dafc1548a",
+      "sha256": "a2ec0a203277c5c7b4bd71067351c574509c655c18bf0e08fe3c05a8005fc497"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/lean/FiniteQM.contract.score.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/lean/FiniteQM.contract.score.yaml",
+      "git_blob": "3917134097d1f56c9716b3fabdc48f78ae3d1539",
+      "sha256": "c30f67b41ff32847880ae56c0f7886f7b79de2efcf344ceb0637e7be823892f1"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/lean/FiniteQM.lean",
+      "destination": "atlas/archive/finite_quantum_mechanics/lean/FiniteQM.lean",
+      "git_blob": "f3050f1084462d4ffd90ed5b722cd9b9c5f4034c",
+      "sha256": "2f59dcea6f432a1ae07cdfecf71df81e6e870d79534cd2994371570771ed99cc"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/native/src/campaigns/residual_density_calculus.contract.score.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/native/src/campaigns/residual_density_calculus.contract.score.yaml",
+      "git_blob": "9f8e473862dbba34903517991e3079472a4a1ef3",
+      "sha256": "cbc9af84625bf65498f8b3527f3cf50a4bb8a95bc348d0112c9478449a6c9345"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/native/src/campaigns/residual_density_calculus.rs",
+      "destination": "atlas/archive/finite_quantum_mechanics/native/src/campaigns/residual_density_calculus.rs",
+      "git_blob": "3b8784b81b16756136de70a7b5cba0b1fcf46c20",
+      "sha256": "81fc106a462439cf38b435a8392ce0137501219abec550615280e3156416236c"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.contract.score.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.contract.score.yaml",
+      "git_blob": "3cc45149bb502efeb19228406c3b40a95371bc59",
+      "sha256": "12d7f2f84364ecdebf94d47a3388da014d8c630b7f079d12ddb4b0446d7f7b5e"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs",
+      "destination": "atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs",
+      "git_blob": "1b7d4f868da6fd9e4e696098248232ef6ab28ada",
+      "sha256": "38c6a37e816f4f73e2a152eb2b657dfec6d350375f624886b0a45f613a20005a"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/native/tests/measurement_conditioning.contract.score.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/native/tests/measurement_conditioning.contract.score.yaml",
+      "git_blob": "2920f24520dfba6e4eacddc6b4f9b471d5584a3d",
+      "sha256": "aabdf648bae221ff3c41a1b66d82cc42cd68aecf43f8560bccb6146f8c6b10d9"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/native/tests/measurement_conditioning.rs",
+      "destination": "atlas/archive/finite_quantum_mechanics/native/tests/measurement_conditioning.rs",
+      "git_blob": "95192e41b55101a9c19539e3521ad08ef25019f7",
+      "sha256": "ff0c48bddbbfde39544117e952f57ad9d67142b9e039a41d8ee35946cc09dc2c"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/native/tests/residual_density_boundary.contract.score.yaml",
+      "destination": "atlas/archive/finite_quantum_mechanics/native/tests/residual_density_boundary.contract.score.yaml",
+      "git_blob": "356d655f479b1ea79d879c2db4e783af9f39d564",
+      "sha256": "c9193c5bd8dd56d8bd04017ac4321d5ff80d34c081347a2c45ac0c5565a7f04b"
+    },
+    {
+      "source": "atlas/archive/finite_quantum_mechanics/native/tests/residual_density_boundary.rs",
+      "destination": "atlas/archive/finite_quantum_mechanics/native/tests/residual_density_boundary.rs",
+      "git_blob": "051c110070a6dcd21cfab6ae8daf023ba1cc376f",
+      "sha256": "20be88cd8468395951d9b8532bd881b1bcf664ffc3bf08a7558d906d12830f84"
+    }
+  ],
+  "shared_node_ids": [
+    "TFQ-0003",
+    "TFQ-0319",
+    "TFQ-0320",
+    "TFQ-0321",
+    "TFQ-0322",
+    "TFQ-0323",
+    "TFQ-0324",
+    "TFQ-0325",
+    "TFQ-0326"
+  ]
+}

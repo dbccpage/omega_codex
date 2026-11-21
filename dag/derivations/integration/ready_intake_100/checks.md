@@ -26,8 +26,8 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 
 cargo test --locked --manifest-path code/rust/tests/tfqm_majorana/Cargo.toml --test majorana_parity_algebra
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p engine_lie_theory --lib --test clifford_regression
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_finite_probability --lib
-cargo test --offline --locked --manifest-path code/rust/tfqm/Cargo.toml --lib
-cargo test --offline --locked --manifest-path code/rust/tfqm/Cargo.toml --test ready_intake --test ready_followup --test queue_contextuality
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p theory_of_finite_qm --lib
+cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p theory_of_finite_qm --test ready_intake --test ready_followup --test queue_contextuality
 python dag/derivations/integration/ready_intake_100/replay.py
 python -B dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py
 python -B dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py
@@ -35,6 +35,8 @@ python -B dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_se
 ```
 
 The frame replay enumerates unordered residue triples **with replacement**. Distinct integer rays can have the same residue. For the Cabello calculation, the support argument in OWE-3166 reduces all real vertices to a finite search. The replay then reconstructs and checks every symmetric matrix against all 18 ray values before computing its characteristic polynomial.
+
+The current paths follow the Rust workspace consolidation in #436. The two ready-suite digests reflect their adjusted relative module paths. The original paths and digests remain available at revision `f1dde08f8`.
 
 ## Original TFQM sources
 
@@ -53,7 +55,7 @@ One additional original-host integration run (`code/python/tests/test_fq_gleason
 
 ## Checking the ledger
 
-Run the verifier from any directory. Supplying the attachment checks its digest and the exact queue ordering, including the resume point. Supplying the pinned TFQM checkout additionally checks the bytes of external source files. Local checks cover the source digests, report links, DAG references and the four discharge edges.
+Run the verifier from any directory. Supplying the attachment checks its digest and the exact queue ordering, including the resume point. Supplying the pinned TFQM checkout additionally checks the bytes of external source files. Local checks cover the source digests, report links, passed-over IDs, queue-input edges and the four discharge edges. Both Python verifiers require assertions to be enabled.
 
 ```sh
 python dag/derivations/integration/ready_intake_100/verify_ledger.py --queue /path/to/open_derivation_targets.txt --tfqm /path/to/theory_of_finite_quantum_mechanics

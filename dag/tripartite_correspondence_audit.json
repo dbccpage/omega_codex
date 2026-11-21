@@ -49,7 +49,7 @@
     "unique_rust_checks": 657,
     "nodes_with_rust_checks_count": 1019,
     "rust_verified": true,
-    "rust_files_present": 4366,
+    "rust_files_present": 4381,
     "rust_mechanized_nodes_count": 458
   },
   "perfected_nodes": [
@@ -44674,7 +44674,7 @@
             "code/rust/src/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/src/checks/checks_g03/src/terms_ledger.rs": "528eee971317f7fb809f0d0d1b674aa14881eb8d802dbd7f5ce24ab549249291",
             "code/rust/src/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/src/checks/checks_g03/src/validate.rs": "ccedb1320471fde0f55e79566c4d7aac55d320d699c192cc59f4589aa78e9979",
+            "code/rust/src/checks/checks_g03/src/validate.rs": "9579f2cbf2cfa636f9ebaa98bef2773617f32f144b067d4e96a6248ae2d75f8f",
             "code/rust/src/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/src/checks/common/src/lib.rs": "01868a4da36d8a23885c693e17d1bfa538f42ef47abea613b57eb2b4b0831a65",
             "code/rust/src/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44805,7 +44805,7 @@
             "code/rust/src/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/src/checks/checks_g03/src/terms_ledger.rs": "528eee971317f7fb809f0d0d1b674aa14881eb8d802dbd7f5ce24ab549249291",
             "code/rust/src/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/src/checks/checks_g03/src/validate.rs": "ccedb1320471fde0f55e79566c4d7aac55d320d699c192cc59f4589aa78e9979",
+            "code/rust/src/checks/checks_g03/src/validate.rs": "9579f2cbf2cfa636f9ebaa98bef2773617f32f144b067d4e96a6248ae2d75f8f",
             "code/rust/src/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/src/checks/common/src/lib.rs": "01868a4da36d8a23885c693e17d1bfa538f42ef47abea613b57eb2b4b0831a65",
             "code/rust/src/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44836,7 +44836,7 @@
             "code/rust/src/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/src/checks/checks_g03/src/terms_ledger.rs": "528eee971317f7fb809f0d0d1b674aa14881eb8d802dbd7f5ce24ab549249291",
             "code/rust/src/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/src/checks/checks_g03/src/validate.rs": "ccedb1320471fde0f55e79566c4d7aac55d320d699c192cc59f4589aa78e9979",
+            "code/rust/src/checks/checks_g03/src/validate.rs": "9579f2cbf2cfa636f9ebaa98bef2773617f32f144b067d4e96a6248ae2d75f8f",
             "code/rust/src/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/src/checks/common/src/lib.rs": "01868a4da36d8a23885c693e17d1bfa538f42ef47abea613b57eb2b4b0831a65",
             "code/rust/src/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -44999,7 +44999,7 @@
             "code/rust/src/checks/checks_g03/src/source.rs": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b",
             "code/rust/src/checks/checks_g03/src/terms_ledger.rs": "528eee971317f7fb809f0d0d1b674aa14881eb8d802dbd7f5ce24ab549249291",
             "code/rust/src/checks/checks_g03/src/textscan.rs": "f74e467c7b315185d6cb5c2d16f51ffc6c849011b07f42675cce3aee84b6c32b",
-            "code/rust/src/checks/checks_g03/src/validate.rs": "ccedb1320471fde0f55e79566c4d7aac55d320d699c192cc59f4589aa78e9979",
+            "code/rust/src/checks/checks_g03/src/validate.rs": "9579f2cbf2cfa636f9ebaa98bef2773617f32f144b067d4e96a6248ae2d75f8f",
             "code/rust/src/checks/common/Cargo.toml": "cac34426f074b06fe65a8403dc8c7a7284ec6ee355bbf67a2a9ccea96af4665e",
             "code/rust/src/checks/common/src/lib.rs": "01868a4da36d8a23885c693e17d1bfa538f42ef47abea613b57eb2b4b0831a65",
             "code/rust/src/checks/common/src/papers_port.rs": "52b04eb139dbe45dfc7f37a090d9194d63888d21b6c8f0a5e2b18124cf6af9fc",
@@ -288651,7 +288651,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "N01",
@@ -288721,7 +288721,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -288790,7 +288790,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -288859,7 +288859,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json"
           ],
           "research_map_refs": [
@@ -288932,7 +288932,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289001,7 +289001,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289070,7 +289070,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289139,7 +289139,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289208,7 +289208,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "dag/derivations/evidence/chsh_norm_admission/verification.json"
           ],
           "research_map_refs": [
@@ -289278,7 +289278,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "dag/derivations/evidence/chsh_norm_admission/verification.json"
           ],
           "research_map_refs": [
@@ -289348,7 +289348,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
           ],
           "research_map_refs": [
@@ -289418,7 +289418,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
           ],
           "research_map_refs": [
@@ -289489,7 +289489,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289563,7 +289563,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289635,7 +289635,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289705,7 +289705,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289775,7 +289775,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289845,7 +289845,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289914,7 +289914,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -289983,7 +289983,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290056,7 +290056,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290126,7 +290126,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290196,7 +290196,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290267,7 +290267,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290339,7 +290339,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290409,7 +290409,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290479,7 +290479,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290549,7 +290549,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -290618,7 +290618,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json"
           ],
           "research_map_refs": [
@@ -290688,7 +290688,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json"
           ],
           "research_map_refs": [
@@ -290758,7 +290758,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -290828,7 +290828,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -290898,7 +290898,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -290968,7 +290968,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -291038,7 +291038,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -291108,7 +291108,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -291178,7 +291178,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -291248,7 +291248,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -291318,7 +291318,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -291388,7 +291388,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -291458,7 +291458,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json",
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
             "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json"
           ],
           "research_map_refs": [
@@ -291509,7 +291509,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291518,7 +291518,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291532,7 +291532,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -291582,7 +291582,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291591,12 +291591,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/difference_transport_channel.rs"
+              "code/rust/src/quantum_physics/src/difference_transport_channel.rs"
             ]
           }
         },
@@ -291605,7 +291605,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -291655,7 +291655,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291664,12 +291664,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/stabilizer_code_distance.rs"
+              "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
             ]
           }
         },
@@ -291678,7 +291678,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -291728,7 +291728,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291737,7 +291737,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291751,7 +291751,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -291801,7 +291801,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291810,7 +291810,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291824,7 +291824,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -291874,7 +291874,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291883,12 +291883,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/kochen_specker.rs"
+              "code/rust/src/quantum_physics/src/kochen_specker.rs"
             ]
           }
         },
@@ -291897,7 +291897,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -291947,7 +291947,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -291956,7 +291956,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -291970,7 +291970,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292020,7 +292020,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292029,7 +292029,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292043,7 +292043,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292093,7 +292093,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292102,7 +292102,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_intake.rs"
+            "code/rust/tests/ready_intake.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292116,7 +292116,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_50/README.md",
-            "dag/derivations/integration/ready_intake_50/verified_results.json"
+            "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292166,7 +292166,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292175,7 +292175,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292189,7 +292189,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292239,7 +292239,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292248,7 +292248,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292262,7 +292262,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292312,7 +292312,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292321,7 +292321,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292335,7 +292335,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292385,7 +292385,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292394,7 +292394,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292408,7 +292408,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292477,7 +292477,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json",
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
             "dag/derivations/integration/ready_intake_25/qi3_lean_replay.json"
           ],
           "research_map_refs": [
@@ -292528,7 +292528,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292537,7 +292537,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": null
@@ -292547,7 +292547,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json",
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
             "atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md"
           ],
           "research_map_refs": [
@@ -292598,7 +292598,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292607,14 +292607,14 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
               "code/rust/src/tfqm_import/engine/engine_general_relativity/src/spin_foam.rs",
-              "code/rust/src/engine_fusion_categories/src/catalog.rs",
-              "code/rust/src/engine_fusion_categories/src/fusion_category.rs"
+              "code/rust/src/fusion_categories/src/catalog.rs",
+              "code/rust/src/fusion_categories/src/fusion_category.rs"
             ]
           }
         },
@@ -292623,7 +292623,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292692,7 +292692,7 @@
           "doc_files_count": 3,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json",
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
             "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json"
           ],
           "research_map_refs": [
@@ -292763,7 +292763,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -292832,7 +292832,7 @@
           "doc_files_count": 4,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json",
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
             "dag/derivations/integration/ready_intake_25/iso_replay.json",
             "dag/derivations/integration/ready_intake_25/replay_census.py"
           ],
@@ -292903,7 +292903,7 @@
           "doc_files_count": 4,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json",
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
             "dag/derivations/integration/ready_intake_25/iso_replay.json",
             "dag/derivations/integration/ready_intake_25/replay_census.py"
           ],
@@ -292955,7 +292955,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -292964,7 +292964,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -292978,7 +292978,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293028,7 +293028,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293037,12 +293037,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/lp.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/lp.rs"
             ]
           }
         },
@@ -293051,7 +293051,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293101,7 +293101,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293110,12 +293110,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
             ]
           }
         },
@@ -293124,7 +293124,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293174,7 +293174,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293183,12 +293183,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
             ]
           }
         },
@@ -293197,7 +293197,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293247,7 +293247,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293256,12 +293256,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/parity.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/parity.rs"
             ]
           }
         },
@@ -293270,7 +293270,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293320,7 +293320,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293329,12 +293329,12 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/engine_sheaf_theory/src/empirical_presheaf/model.rs"
+              "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs"
             ]
           }
         },
@@ -293343,7 +293343,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293412,7 +293412,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293486,7 +293486,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293536,7 +293536,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293545,7 +293545,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293559,7 +293559,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293609,7 +293609,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293618,7 +293618,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293632,7 +293632,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293682,7 +293682,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293691,7 +293691,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293705,7 +293705,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293755,7 +293755,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293764,7 +293764,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293778,7 +293778,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293828,7 +293828,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293837,7 +293837,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293851,7 +293851,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -293901,7 +293901,7 @@
           "language": "rust",
           "scripts_count": 1,
           "scripts": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "all_scripts_exist": true,
           "presence_status": "ALL_PRESENT",
@@ -293910,7 +293910,7 @@
           "gated_execution_status": "NONE",
           "gated_checks": [],
           "ungated_checks": [
-            "code/rust/tfqm/tests/ready_followup.rs"
+            "code/rust/tests/ready_followup.rs"
           ],
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
@@ -293924,7 +293924,7 @@
           "doc_files_count": 2,
           "doc_files": [
             "dag/derivations/integration/ready_intake_25/README.md",
-            "dag/derivations/integration/ready_intake_25/verified_results.json"
+            "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"

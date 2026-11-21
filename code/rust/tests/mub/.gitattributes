@@ -3,3 +3,4 @@ fixture_receipt_register.json -text
 fixture_receipt_register_current.json -text
 fixture_receipt_transitions.json -text
 fixture_receipts.json -text
+fixture_receipt_transitions.rust-workspace.json -text

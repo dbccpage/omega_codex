@@ -1,3 +1,13 @@
+# Omega Codex Atlas
+
+Run the transfer verifier from the Omega Codex root to check the landing and all 105 Born-readout claim links.
+
+```sh
+python -B dag/derivations/integration/tfqm/atlas_landing/verify.py
+```
+
+The regeneration command in the navigator below runs from the root of the [pinned TFQM checkout](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/be848a5c3858ec1babe9201464bfc3cb66a2413a). The Born-readout companion links to Omega’s claim records. Its [original TFQM edition](archive/finite_carriers_to_born/references.tfqm-source.md) is available for provenance.
+
 <!-- TFQM integrated edition begins -->
 <a id="tfqm-edition"></a>
 # atlas
@@ -42,7 +52,7 @@ The remaining folders in this repository (`everett_mw`, `finite_quantum_mechanic
 
 ## Finite carriers to Born readout, 2026-11-16
 
-[`finite_carriers_to_born`](archive/finite_carriers_to_born) is not a copied source. It holds a draft paper written here, [finite carriers to Born readout](archive/finite_carriers_to_born/finite_carriers_to_born.md), covering the 105 records of the `L1_EMERGENCE`, `L1_TO_L2`, `FINITE_QM_CORE` and `FINITE_HILBERT` stages: ℓ¹ emergence, the conditional ℓ¹ to ℓ² lift and its imports, Born readout, Gleason on finite rays, contextuality and Bell-type bounds. Its [companion page](archive/finite_carriers_to_born/references.tfqm-source.md) links every record to its ledger entry and Lean declarations. The paper names no file. These pages are outside the import manifest and change no status.
+[`finite_carriers_to_born`](archive/finite_carriers_to_born) is not a copied source. It holds a draft paper written here, [finite carriers to Born readout](archive/finite_carriers_to_born/finite_carriers_to_born.md), covering the 105 records of the `L1_EMERGENCE`, `L1_TO_L2`, `FINITE_QM_CORE` and `FINITE_HILBERT` stages: ℓ¹ emergence, the conditional ℓ¹ to ℓ² lift and its imports, Born readout, Gleason on finite rays, contextuality and Bell-type bounds. Its [companion page](archive/finite_carriers_to_born/references.md) links every record to its ledger entry and Lean declarations. The paper names no file. These pages are outside the import manifest and change no status.
 
 ## The fermion sign on finite graphs, 2026-11-17
 
@@ -118,3 +128,5 @@ The [publication relocation audit](../dag/derivations/tfqm/derivations/evidence/
 
 The publication audit matches 5,606 of the original 5,613 import records. Seven requirements/lock files already differed from those recorded import bytes on the PR base; the move preserves those files and the original manifest digests. All 5,613 manifest destinations are present.
 <!-- TFQM integrated edition ends -->
+
+The four MUB receipts referenced in the TFQM edition now live in [the Rust test directory](../code/rust/tests). The [transition record](../code/rust/tests/mub/fixture_receipt_transitions.rust-workspace.json) gives their current paths and digests.

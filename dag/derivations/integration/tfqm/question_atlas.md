@@ -1,6 +1,6 @@
 # Quantum mechanics question and proof atlas
 
-The [Q01–Q65 atlas](../../qm_problem_and_proof_atlas.md) follows the 65 questions from the TFQM question registry to their code, formal statements and manuscripts. The [source map](question_atlas_sources.json) records all 171 distinct cited files at TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`. Each question retains its original status and stated limits.
+The [Q01–Q65 atlas](../../qm_problem_and_proof_atlas.md) follows the 65 questions from the TFQM question registry to their code, formal statements and manuscripts. The [source map](question_atlas_sources.rust-workspace.json) records all 171 distinct cited files at TFQM revision `be848a5c3858ec1babe9201464bfc3cb66a2413a`. Each question retains its original status and stated limits.
 
 The migration carries the 60 cited files missing from Omega, comprising 34 Lean sources, 21 DAG source documents and five Atlas manuscripts. Three existing DAG documents already carried equivalent text with repaired Markdown links on the same lines. The source map records both versions. The original text and relative references inside the imported source documents are preserved. [Pinned source atlas](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/qm_problem_and_proof_atlas.md)
 

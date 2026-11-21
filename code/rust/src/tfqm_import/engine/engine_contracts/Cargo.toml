@@ -48,7 +48,7 @@ linear_algebra = { path = "../../../linear_algebra" }
 engine_solvers = { path = "../engine_solvers" }
 engine_policy = { path = "../engine_policy" }
 engine_kernel = { path = "../engine_kernel" }
-engine_functional = { path = "../../../engine_functional" }
+engine_functional = { path = "../../../functional" }
 # Parse declared module items; comments/strings are not Rust bindings.
 # This already-locked parser is used offline, not installed as a tool.
 syn = { version = "2.0.119", features = ["full"] }

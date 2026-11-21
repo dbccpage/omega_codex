@@ -17,8 +17,8 @@ doctest = false
 [dependencies]
 engine_policy = { path = "../engine_policy" }
 engine_types = { path = "../engine_types" }
-engine_homotopy_type_theory = { path = "../../../engine_homotopy_type_theory" }
-engine_functional = { path = "../../../engine_functional" }
+engine_homotopy_type_theory = { path = "../../../homotopy_type_theory" }
+engine_functional = { path = "../../../functional" }
 engine_wdp = { path = "../engine_wdp" }
 engine_certifiers = { path = "../engine_certifiers" }
 engine_epk = { path = "../engine_local_green_global_red_lggr" }

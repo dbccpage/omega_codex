@@ -11,8 +11,8 @@ autotests = false
 [dev-dependencies]
 linear_algebra = { path = "../../src/linear_algebra" }
 num-traits = "0.2"
-omega_finite_probability = { package = "engine_finite_probability", path = "../../src/engine_finite_probability" }
-omega_number_theory = { package = "engine_number_theory", path = "../../src/engine_number_theory" }
+omega_finite_probability = { package = "engine_finite_probability", path = "../../src/finite_probability_foundations" }
+omega_number_theory = { package = "engine_number_theory", path = "../../src/number_theory" }
 omega_quantum_physics = { package = "tfqm_tensor_quantum_modules", path = "quantum_modules" }
 omega_solvers = { package = "engine_solvers", path = "../../src/tfqm_import/engine/engine_solvers" }
 

@@ -1,0 +1,37 @@
+[package]
+name = "tfqm_fixture_register_review"
+version = "0.1.0"
+edition = "2021"
+publish = false
+autotests = false
+
+[workspace]
+
+[lib]
+path = "fixture_register.rs"
+
+[[bin]]
+name = "observe"
+path = "observe.rs"
+
+[[bin]]
+name = "tfqm_rust_metrics"
+path = "rust_metrics.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "=1.0.154"
+sha2 = "0.10"
+proc-macro2 = { version = "=1.0.107", features = ["span-locations"] }
+syn = { version = "=3.0.9", features = ["full", "visit"] }
+syn2 = { package = "syn", version = "2", features = ["full", "visit"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.release]
+overflow-checks = true
