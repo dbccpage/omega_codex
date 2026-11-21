@@ -2279,3 +2279,8 @@
 {"action": "added", "blob": "75964a72c2e138d05abe489d6205b35ddcb89618", "destination": "lean4/tfqm/TargetB2GlobalGluing.lean", "mode": "100644", "source": "TargetB2GlobalGluing.lean"}
 {"action": "added", "blob": "62a0604bccacb52770c6234fdec1fd9552671ffb", "destination": "lean4/tfqm/TargetB3ManifoldIntegration.contract.score.yaml", "mode": "100644", "source": "TargetB3ManifoldIntegration.contract.score.yaml"}
 {"action": "added", "blob": "23ed4911f0b5046fd170c9d7c12b3be9448b5592", "destination": "lean4/tfqm/TargetB3ManifoldIntegration.lean", "mode": "100644", "source": "TargetB3ManifoldIntegration.lean"}
+{"action": "added", "blob": "36123cfcc7cf7e13df6a0bfcdd9d162d7ebd133f", "destination": "lean4/tfqm/TargetG1OrbitExhaustiveness.contract.score.yaml", "mode": "100644", "source": "TargetG1OrbitExhaustiveness.contract.score.yaml"}
+{"action": "added", "blob": "f0d88b8c7aabc3c29c461f2708d0acf9d3e6c9e9", "destination": "lean4/tfqm/TargetG1OrbitExhaustiveness.lean", "mode": "100644", "source": "TargetG1OrbitExhaustiveness.lean"}
+{"action": "added", "blob": "9687b44d99dc125bdeb59d09c90f0319ae67c8d9", "destination": "lean4/tfqm/TargetQArchimedeanPositivstellensatz.contract.score.yaml", "mode": "100644", "source": "TargetQArchimedeanPositivstellensatz.contract.score.yaml"}
+{"action": "added", "blob": "ac0ec683b2b8ff10d8d69f2307682827440b4182", "destination": "lean4/tfqm/TargetQArchimedeanPositivstellensatz.lean", "mode": "100644", "source": "TargetQArchimedeanPositivstellensatz.lean"}
+{"action": "added", "blob": "f400b57fad451c5d607fda40f5d600862eee1d85", "destination": "lean4/tfqm/TensorCommutingCorrelationFrontier.contract.score.yaml", "mode": "100644", "source": "TensorCommutingCorrelationFrontier.contract.score.yaml"}
