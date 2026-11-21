@@ -709,3 +709,8 @@
 {"action": "added", "blob": "9efd1da2117f29886c22862fd3a6ce57101c40bc", "destination": "lean4/tfqm/GleasonTheorem.lean", "mode": "100644", "source": "GleasonTheorem.lean"}
 {"action": "added", "blob": "c605114de6a83b6c3e26b63b1581d50dee16954a", "destination": "lean4/tfqm/GlobalGaugeChaining.contract.score.yaml", "mode": "100644", "source": "GlobalGaugeChaining.contract.score.yaml"}
 {"action": "added", "blob": "6c4e0da252d591fa4ca02613447d97521320349d", "destination": "lean4/tfqm/GlobalGaugeChaining.lean", "mode": "100644", "source": "GlobalGaugeChaining.lean"}
+{"action": "added", "blob": "9c49fa42f93e23c0cf6f135111cafb1400af410d", "destination": "lean4/tfqm/Gluing.contract.score.yaml", "mode": "100644", "source": "Gluing.contract.score.yaml"}
+{"action": "added", "blob": "c8a484588eafc4533994e0280dfaff3001a93148", "destination": "lean4/tfqm/Gluing.lean", "mode": "100644", "source": "Gluing.lean"}
+{"action": "added", "blob": "834f346ab938ffceb06216668190853236643315", "destination": "lean4/tfqm/GrandUnifiedMasterSynthesis.contract.score.yaml", "mode": "100644", "source": "GrandUnifiedMasterSynthesis.contract.score.yaml"}
+{"action": "reused", "blob": "389fc54568e886089d223130ee94f5bef6f35aa7", "destination": "lean4/GrandUnifiedMasterSynthesis.lean", "mode": "100644", "source": "GrandUnifiedMasterSynthesis.lean"}
+{"action": "added", "blob": "0edbb6ebd64e245c33817194257ff58a7bde3809", "destination": "lean4/tfqm/GravityProxyVsReggeSum.contract.score.yaml", "mode": "100644", "source": "GravityProxyVsReggeSum.contract.score.yaml"}
