@@ -1,12 +1,12 @@
 {
   "verified": true,
   "source": "lean4/Reasoning/GradeTwo/SourceChecks.lean",
-  "source_sha256": "d1218c05312ce024ab5db8de0c03748e7ea174d0e5012e4f04ec3b364abd0a06",
+  "source_sha256": "92616ea76d19fe51f0541c52c22cb5efb0d01362426bf9f850afb8b61bb3407b",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "theorems_checked": 9,
+  "theorems_checked": 11,
   "allowed_axioms": [
     "Quot.sound",
     "propext"
@@ -37,7 +37,9 @@
     "odd_triples_cannot_have_even_degrees": [
       "propext",
       "Quot.sound"
-    ]
+    ],
+    "exchanged_wholes": [],
+    "policies_separate_elsewhere": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
   "scoped_lakefile_sha256": "0e8d5859f01b2ae15e7fbd555744c47d04dc527477ba2b2ed9c1ee311909f121"

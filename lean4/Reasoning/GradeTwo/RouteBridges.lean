@@ -103,6 +103,16 @@ theorem complex_commutant (a : Mat2Int) :
   · rintro ⟨ha,hb⟩
     exact ⟨hb, by omega, by omega, by omega⟩
 
+/-- Entries of AJ and JA for the same J over any commutative ring. -/
+theorem scalar_commutant {R : Type} [Lean.Grind.CommRing R] (a b c d : R) :
+    ((b, -a, d, -c) = (-c, -d, a, b)) ↔ a = d ∧ b = -c := by
+  constructor
+  · intro h
+    exact ⟨(congrArg (fun x : R × R × R × R => x.2.2.1) h).symm,
+      congrArg (fun x : R × R × R × R => x.1) h⟩
+  · rintro ⟨rfl,rfl⟩
+    rfl
+
 -- A reversible dilation with the ancilla initialized at zero is a permutation
 -- of the four ordered pairs whose outputs at inputs 00 and 10 have system bit zero.
 def resetDilations := ((List.range 4).flatMap fun a =>

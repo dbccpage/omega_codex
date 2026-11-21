@@ -58,4 +58,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("checkout", type=Path, help="read-only PFP checkout at " + PIN)
     args = parser.parse_args()
-    print(json.dumps(replay(args.checkout.resolve()), indent=2, sort_keys=True))
+    actual = replay(args.checkout.resolve())
+    expected = json.loads(Path(__file__).with_name("challenge_replay.json").read_bytes())
+    if actual != expected:
+        raise SystemExit("Source hashes, case set or checker observations differ from the pinned receipt")
+    print(f"{len(actual['cases'])} case replays and {len(actual['sources'])} pinned source hashes match")

@@ -137,4 +137,18 @@ theorem fourteen_labelled_separations :
 theorem odd_triples_cannot_have_even_degrees (k halfDegrees : Nat) :
     3*(2*k+1) ≠ 2*halfDegrees := by omega
 
+/-- C4: an allowed exchange of the two wholes obstructs every readout
+    invariant under that renaming. The caller supplies the exchange. -/
+theorem exchanged_wholes {W Y : Type} (rename : W → W) (left right : W)
+    (swap : rename left = right) (read : W → Y) (stable : ∀ w, read (rename w) = read w) :
+    read left = read right := (stable left).symm.trans (congrArg read swap)
+
+/-- C5: agreement on the caller does not imply equality of policies on
+    the declared domain. A single other inscription with different outputs suffices. -/
+theorem policies_separate_elsewhere {I Y : Type} (opaqueRead discardRead : I → Y)
+    (caller other : I) (agree : opaqueRead caller = discardRead caller)
+    (differ : opaqueRead other ≠ discardRead other) :
+    opaqueRead caller = discardRead caller ∧ opaqueRead ≠ discardRead :=
+  ⟨agree, fun eq => differ (congrFun eq other)⟩
+
 end Reasoning.GradeTwo.SourceChecks

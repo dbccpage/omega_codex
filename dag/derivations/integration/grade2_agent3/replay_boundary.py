@@ -34,4 +34,8 @@ def replay(folder):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("boundary_seed", type=Path)
-    print(json.dumps(replay(parser.parse_args().boundary_seed.resolve()), indent=2))
+    actual = replay(parser.parse_args().boundary_seed.resolve())
+    expected = json.loads(Path(__file__).with_name("boundary_replay.json").read_bytes())
+    if actual != expected:
+        raise SystemExit("Recomputed one-step minima or policy comparisons differ")
+    print("Both readings of C4 and C5 match the pinned results")
