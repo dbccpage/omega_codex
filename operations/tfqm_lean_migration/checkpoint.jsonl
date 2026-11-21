@@ -1694,3 +1694,8 @@
 {"action": "added", "blob": "8e0644c5809022a7cc5c7557193ba9446000a235", "destination": "lean4/tfqm/MubMinorChart.lean", "mode": "100644", "source": "MubMinorChart.lean"}
 {"action": "added", "blob": "8800a2f66a17043b3ea1663dafe46c615c1a765b", "destination": "lean4/tfqm/MubMonomialTransport.contract.score.yaml", "mode": "100644", "source": "MubMonomialTransport.contract.score.yaml"}
 {"action": "added", "blob": "5fdfdc090b18ed2e37c4a209ea4a6da79c99a09f", "destination": "lean4/tfqm/MubMonomialTransport.lean", "mode": "100644", "source": "MubMonomialTransport.lean"}
+{"action": "added", "blob": "577ceb088bf7835633269c03809669b720d051ee", "destination": "lean4/tfqm/MubOpenAIBridge.contract.score.yaml", "mode": "100644", "source": "MubOpenAIBridge.contract.score.yaml"}
+{"action": "added", "blob": "ca012aa23ad71d2470cd509db4eb3b39443b4b13", "destination": "lean4/tfqm/MubOpenAIBridge.lean", "mode": "100644", "source": "MubOpenAIBridge.lean"}
+{"action": "added", "blob": "ce656a25ddaf97f9acdd6dbf0ecac1b30250e51f", "destination": "lean4/tfqm/MubPrimePowerConstruction.contract.score.yaml", "mode": "100644", "source": "MubPrimePowerConstruction.contract.score.yaml"}
+{"action": "added", "blob": "837c7c43ad12e3782d97a48b43721a4241b39ffa", "destination": "lean4/tfqm/MubPrimePowerConstruction.lean", "mode": "100644", "source": "MubPrimePowerConstruction.lean"}
+{"action": "added", "blob": "3fbed1690f75e8c6690c71b99d3cf46aa8a2d791", "destination": "lean4/tfqm/MubPrimePowerOddCharacteristic.contract.score.yaml", "mode": "100644", "source": "MubPrimePowerOddCharacteristic.contract.score.yaml"}
