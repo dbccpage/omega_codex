@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/ObserverRuntime.lean",
+  "source_sha256": "bbe7cfc75e22e63c48ba29739dc871dbbde21f74861c8dc1bf3438f758e18e25",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/OperationTreeFold.lean": "3098ce5d29fd2dafe95aba064aae2ce0829ec8e19f910a8f19cbe81a879d14b3",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/RuntimeLimits.lean": "cfd075ef41a78aab84b89605435b1adf3f251b53239dcdc64b07b279657b21d0",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Sweeper.lean": "b5f2fbff9af9730b7fb0d2b34a4be0fa122d74e43f6014ef2382101a8318bd8e"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/OperationTreeFold.lean": "3098ce5d29fd2dafe95aba064aae2ce0829ec8e19f910a8f19cbe81a879d14b3",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/RuntimeLimits.lean": "cfd075ef41a78aab84b89605435b1adf3f251b53239dcdc64b07b279657b21d0",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Sweeper.lean": "b5f2fbff9af9730b7fb0d2b34a4be0fa122d74e43f6014ef2382101a8318bd8e"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 10,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "internal_operation_tree_effect_closure_laws": [
+      "propext"
+    ],
+    "diagnostic_rank_suggestion_non_authority_laws": [],
+    "same_level_target_not_licensed_lift_laws": [],
+    "redacted_prompt_memory_is_public_safe_laws": [],
+    "packet_shape_forgets_semantic_truth": [],
+    "licensed_lift_not_silent_on_declared_structure_laws": [],
+    "operation_output_not_authority_laws": [],
+    "certificate_requires_all_gates_laws": [],
+    "append_survived_monotone_laws": [],
+    "sweep_other_counters": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+}
