@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/FiniteGraphs.lean",
+  "source_sha256": "61ba750b18bdb2c0742f587a9b36f04015897cd65abe5b7b63babde13f8c18b2",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "diamond_trees": [
+      "propext"
+    ],
+    "two_tree_counts": [
+      "propext"
+    ],
+    "odd_cycle": [],
+    "odd_exact_one": [],
+    "fractional_five_cycle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "five_cycle": [
+      "propext"
+    ],
+    "graph_cohomology_census": [
+      "propext"
+    ],
+    "diamond_gauge_classes": [],
+    "forest_repair": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d2eec9a7d3010ceca719a1f0f16f33b0340e2515def3d5f278d0e6da120376d7"
+}

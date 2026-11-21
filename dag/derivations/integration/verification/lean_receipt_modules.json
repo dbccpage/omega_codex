@@ -9926,6 +9926,138 @@
       "imports": [],
       "receipt": "dag/derivations/integration/agent2_grade_one_remaining/CarrierAndStationarity.json",
       "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeOne.BudgetGate",
+      "namespace": "Reasoning.GradeOne.BudgetGate.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/BudgetGate.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.CircuitCensus",
+      "namespace": "Reasoning.GradeOne.CircuitCensus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean",
+        "Reasoning.FiniteProductObligations"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/CircuitCensus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.ConstructiveTopology",
+      "namespace": "Reasoning.GradeOne.ConstructiveTopology.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Topology50"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/ConstructiveTopology.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteAlgebra",
+      "namespace": "Reasoning.GradeOne.FiniteAlgebra.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteAlgebra.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteControls",
+      "namespace": "Reasoning.GradeOne.FiniteControls.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std",
+        "WitnessedDifference.GroupoidCoordinates"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteControls.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteGraphs",
+      "namespace": "Reasoning.GradeOne.FiniteGraphs.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteGraphs.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteReadouts",
+      "namespace": "Reasoning.GradeOne.FiniteReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FrameIntegrity",
+      "namespace": "Reasoning.GradeOne.FrameIntegrity.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FrameIntegrity.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.ProductRelations",
+      "namespace": "Reasoning.GradeOne.ProductRelations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/ProductRelations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.SmallMatrixFixtures",
+      "namespace": "Reasoning.GradeOne.SmallMatrixFixtures.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.json",
+      "scoped_project": true
     }
   ]
 }
