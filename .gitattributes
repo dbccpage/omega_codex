@@ -624,3 +624,17 @@ lean4/Reasoning/SourceReadouts.lean text eol=lf
 dag/derivations/integration/agent4_source_readouts/**/*.lean text eol=lf
 dag/derivations/integration/agent4_source_readouts/**/lakefile.toml text eol=lf
 dag/derivations/integration/agent4_source_readouts/lakefile.toml text eol=lf
+
+dag/derivations/integration/agent3_grade_one_fixtures/lakefile.toml text eol=lf
+lean4/Reasoning/GradeOne/BudgetGate.lean text eol=lf
+lean4/Reasoning/GradeOne/CircuitCensus.lean text eol=lf
+lean4/Reasoning/GradeOne/ConstructiveTopology.lean text eol=lf
+lean4/Reasoning/GradeOne/FiniteAlgebra.lean text eol=lf
+lean4/Reasoning/GradeOne/FiniteControls.lean text eol=lf
+lean4/Reasoning/GradeOne/FiniteGraphs.lean text eol=lf
+lean4/Reasoning/GradeOne/FiniteReadouts.lean text eol=lf
+lean4/Reasoning/GradeOne/FrameIntegrity.lean text eol=lf
+lean4/Reasoning/GradeOne/OriginalRationalGates.lean text eol=lf
+lean4/Reasoning/GradeOne/OriginalTopology.lean text eol=lf
+lean4/Reasoning/GradeOne/ProductRelations.lean text eol=lf
+lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
