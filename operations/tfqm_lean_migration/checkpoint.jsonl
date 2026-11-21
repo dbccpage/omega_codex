@@ -729,3 +729,8 @@
 {"action": "reused", "blob": "d0f05f57926dae0567f55afa7c34feb0426bab0e", "destination": "lean4/HWKernel.lean", "mode": "100644", "source": "HWKernel.lean"}
 {"action": "added", "blob": "886d20cdf780aaa22a8e941b92806568904eab62", "destination": "lean4/tfqm/HWThread.contract.score.yaml", "mode": "100644", "source": "HWThread.contract.score.yaml"}
 {"action": "added", "blob": "dc2509b2d275f35338fa4056b8b54b885cbc0242", "destination": "lean4/tfqm/HWThread.lean", "mode": "100644", "source": "HWThread.lean"}
+{"action": "added", "blob": "6a5f93c1ccf0261c0f8bc8c76f8ddc2107838d4b", "destination": "lean4/tfqm/HaltingQuotient.contract.score.yaml", "mode": "100644", "source": "HaltingQuotient.contract.score.yaml"}
+{"action": "added", "blob": "255e92d6d1ae98b43ddbbdb8388272d169ccb905", "destination": "lean4/tfqm/HaltingQuotient.lean", "mode": "100644", "source": "HaltingQuotient.lean"}
+{"action": "added", "blob": "d1cc0462960f570f1211fd74f4423a1ce6a18290", "destination": "lean4/tfqm/HeisenbergRepresentationUniqueness.contract.score.yaml", "mode": "100644", "source": "HeisenbergRepresentationUniqueness.contract.score.yaml"}
+{"action": "added", "blob": "4872b0d89bd040c3dd5d37cffc95bdfb3861c0cc", "destination": "lean4/tfqm/HeisenbergRepresentationUniqueness.lean", "mode": "100644", "source": "HeisenbergRepresentationUniqueness.lean"}
+{"action": "added", "blob": "4dcd9dfa88edbb5f2033be8eb37dce169c6099ec", "destination": "lean4/tfqm/Higher2GroupBraiding.contract.score.yaml", "mode": "100644", "source": "Higher2GroupBraiding.contract.score.yaml"}
