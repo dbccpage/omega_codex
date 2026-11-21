@@ -2449,3 +2449,8 @@
 {"action": "added", "blob": "c2040e48244e8d54db404b6b63b90aee498991a3", "destination": "lean4/tfqm/WorldObserverDirectedColimitNoGo.contract.score.yaml", "mode": "100644", "source": "WorldObserverDirectedColimitNoGo.contract.score.yaml"}
 {"action": "reused", "blob": "440981e663a29b8e6722885a2cdf0c582a73289d", "destination": "lean4/WorldObserverDirectedColimitNoGo.lean", "mode": "100644", "source": "WorldObserverDirectedColimitNoGo.lean"}
 {"action": "added", "blob": "c4ca263c66b005d9c11061a5adfe13258f9c6c92", "destination": "lean4/tfqm/WorldObserverFunctoriality.contract.score.yaml", "mode": "100644", "source": "WorldObserverFunctoriality.contract.score.yaml"}
+{"action": "added", "blob": "b838d17225b096aafdba099a20ee218fce16af73", "destination": "lean4/tfqm/WorldObserverFunctoriality.lean", "mode": "100644", "source": "WorldObserverFunctoriality.lean"}
+{"action": "added", "blob": "734d01a63cdb4aa14019c6e9d16ec2e13b862ddf", "destination": "lean4/tfqm/WorldPresentation.contract.score.yaml", "mode": "100644", "source": "WorldPresentation.contract.score.yaml"}
+{"action": "added", "blob": "6c061f3f82d22f5c562851460c468958b0f4cfef", "destination": "lean4/tfqm/WorldPresentation.lean", "mode": "100644", "source": "WorldPresentation.lean"}
+{"action": "added", "blob": "2369b4820531c6686f71f58c38caff46722f321f", "destination": "lean4/tfqm/WorldRebitHiddenDirection.contract.score.yaml", "mode": "100644", "source": "WorldRebitHiddenDirection.contract.score.yaml"}
+{"action": "added", "blob": "4e8a85b3bfa311f3ec0074378d04111596b5a6ed", "destination": "lean4/tfqm/WorldRebitHiddenDirection.lean", "mode": "100644", "source": "WorldRebitHiddenDirection.lean"}
