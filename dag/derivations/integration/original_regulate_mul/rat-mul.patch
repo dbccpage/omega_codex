@@ -1,0 +1,11 @@
+--- a/Init/Data/Rat/Basic.lean
++++ b/Init/Data/Rat/Basic.lean
+@@ -176 +176,7 @@ want to unfold it. Use `Rat.mul_def` instead.) -/
+-      simp only [Int.divExact_eq_tdiv, Int.natAbs_mul, Int.natAbs_tdiv, Nat.coprime_mul_iff_left]
++      have absExact (n : Int) (g : Nat) (hg : 0 < g) (hd : (g : Int) ∣ n) :
++          (n.divExact g hd).natAbs = n.natAbs / g := by
++        have h := congrArg Int.natAbs (Int.ediv_mul_cancel hd)
++        rw [Int.natAbs_mul, Int.natAbs_natCast] at h
++        rw [Int.divExact_eq_ediv, ← h, Nat.mul_div_cancel _ hg]
++      rw [Int.natAbs_mul, absExact a.num g1 (Nat.gcd_pos_of_pos_right _ b.den_pos),
++        absExact b.num g2 (Nat.gcd_pos_of_pos_right _ a.den_pos), Nat.coprime_mul_iff_left]
