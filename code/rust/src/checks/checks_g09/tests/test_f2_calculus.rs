@@ -1,7 +1,8 @@
 //! Bounded F2 calculus: semantic counterexamples, Lean proof mutants and exact arithmetic agreement.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{gate_on,Harness,Mutation};
-use codex_check_common::{repo_root,sha256_hex};
+use codex_check_common::repo_root;
 const L: Harness=Harness {prebuild:Some("WitnessedDifference.ActivationScore"),timeout:true,..Harness::new("lean4/WitnessedDifference/LocalCalculus.lean","LocalCalculusMutant.lean")};
 const A: Harness=Harness {prebuild:Some("WitnessedDifference.ActivationScore"),timeout:true,..Harness::new("lean4/WitnessedDifference/ActivationScore.lean","ActivationScoreMutant.lean")};
 const LM: &[Mutation]=&[
@@ -148,6 +149,6 @@ fn table()->String {
 }
 #[test] fn source_custody_and_claim_ceiling(){
  let root=repo_root();let m:serde_json::Value=serde_json::from_slice(&std::fs::read(root.join("dag/derivations/09_information/der_9126/evidence/source_custody.json")).unwrap()).unwrap();
- for i in m["inputs"].as_array().unwrap(){let p=i["path"].as_str().unwrap();assert_eq!(sha256_hex(&std::fs::read(recorded_path(&root, p)).unwrap()),i["sha256"].as_str().unwrap(),"{p}");}
+ for i in m["inputs"].as_array().unwrap(){lggr_custody::check_bytes(&root, i);}
  assert_eq!(m["complete_f2_import"],false);assert_eq!(m["lggr_deletion_eligible"],false);
 }

@@ -1,5 +1,6 @@
 //! C1: real Lean mutations and exact source-definition reuse.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -62,11 +63,11 @@ fn c1_source_reuse_and_custody() {
         serde_json::from_slice(&std::fs::read(evidence.join("source_custody.json")).unwrap())
             .unwrap();
     for p in m["preserved_files"].as_array().unwrap() {
-        let bytes = std::fs::read(recorded_path(&root, p["destination"].as_str().unwrap())).unwrap();
+        let bytes = std::fs::read(lggr_custody::input_path(&root, p["destination"].as_str().unwrap())).unwrap();
         assert_eq!(sha256_hex(&bytes), p["sha256"].as_str().unwrap());
     }
     let norm = |p: &str| {
-        std::fs::read_to_string(recorded_path(&root, p))
+        std::fs::read_to_string(lggr_custody::input_path(&root, p))
             .unwrap()
             .replace("\r\n", "\n")
     };
@@ -86,10 +87,7 @@ fn c1_source_reuse_and_custody() {
         &t[t.find(start).unwrap()..t.find(r["active_end_marker"].as_str().unwrap()).unwrap()];
     assert_eq!(source.trim(), target.trim());
     for p in m["checked_inputs"].as_array().unwrap() {
-        assert_eq!(
-            sha256_hex(norm(p["path"].as_str().unwrap()).as_bytes()),
-            p["sha256_lf"].as_str().unwrap()
-        );
+        lggr_custody::check_text(&root, p);
     }
     assert_eq!(m["lggr_deletion_eligible"], false);
 }

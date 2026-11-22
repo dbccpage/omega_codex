@@ -1,7 +1,8 @@
 //! F3 conditional reversal: actual Lean, independent exact arithmetic and negative controls.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{Harness, Mutation, run_captured};
-use codex_check_common::{repo_root, sha256_hex};
+use codex_check_common::repo_root;
 use std::time::Duration;
 const DIR: &str = "dag/derivations/09_information/der_9127/evidence/";
 const H: Harness=Harness {prebuild:Some("WitnessedDifference.SingleCrossing"),timeout:true,
@@ -185,10 +186,10 @@ fn run_table(text:&str)->(bool,String) {
 #[test] fn custody_and_exact_source_proof_reuse() {
  let root=repo_root();let manifest:serde_json::Value=serde_json::from_slice(&std::fs::read(root.join(format!("{DIR}source_custody.json"))).unwrap()).unwrap();
  for input in manifest["inputs"].as_array().unwrap(){
-  let p=input["path"].as_str().unwrap();assert_eq!(sha256_hex(&std::fs::read(recorded_path(&root, p)).unwrap()),input["sha256"].as_str().unwrap(),"{p}");
- }
+        lggr_custody::check_bytes(&repo_root(), input);
+    }
  assert_eq!(manifest["complete_f3_import"],false);assert_eq!(manifest["lggr_deletion_eligible"],false);
- let source=std::fs::read_to_string(root.join(manifest["published_leaf"].as_str().unwrap())).unwrap().replace("\r\n","\n");
+ let source=std::fs::read_to_string(lggr_custody::input_path(&root, manifest["published_leaf"].as_str().unwrap())).unwrap().replace("\r\n","\n");
  let part=source.split("def SingleCrossing").nth(1).unwrap().split("#print axioms").next().unwrap();
  assert!(H.original().contains(&format!("def SingleCrossing{part}")),"source integer proofs changed");
 }

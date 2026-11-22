@@ -1,7 +1,8 @@
 //! DER-9124: existing quotient, constructive instances, and actual Lean/Rust agreement.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
-use codex_check_common::{repo_root, sha256_hex};
+use codex_check_common::repo_root;
 const H:Harness=Harness { prebuild:Some("WitnessedDifference.ConstructiveRationalHost"), suffix:"#print axioms WitnessedDifference.ConstructiveRationalHost.ofInt_add\n#print axioms WitnessedDifference.ConstructiveRationalHost.ofInt_neg\n#print axioms WitnessedDifference.ConstructiveRationalHost.zero_ne_one\n#print axioms WitnessedDifference.ConstructiveRationalHost.inv_ne_zero\n#print axioms WitnessedDifference.ConstructiveRationalHost.inv_inv\n#print axioms WitnessedDifference.ConstructiveRationalHost.zpow_neg\n#print axioms WitnessedDifference.ConstructiveRationalHost.le_refl\n#print axioms WitnessedDifference.ConstructiveRationalHost.le_antisymm\n#print axioms WitnessedDifference.ConstructiveRationalHost.le_total\n#print axioms WitnessedDifference.ConstructiveRationalHost.le_trans\n#print axioms WitnessedDifference.ConstructiveRationalHost.lt_iff_sub_pos\n#print axioms WitnessedDifference.ConstructiveRationalHost.field\n#print axioms WitnessedDifference.ConstructiveRationalHost.linearOrder\n#print axioms WitnessedDifference.ConstructiveRationalHost.lawfulLT\n#print axioms WitnessedDifference.ConstructiveRationalHost.orderedAdd\n#print axioms WitnessedDifference.ConstructiveRationalHost.orderedRing\n#print axioms WitnessedDifference.ConstructiveRationalHost.decidableLE\n", ..Harness::new("lean4/WitnessedDifference/ConstructiveRationalHost.lean","RationalHostMutant.lean") };
 const MUTATIONS: &[Mutation] = &[
     ("ofInt_add", "theorem ofInt_add (a b : Int) : Q.ofInt (a+b)=Q.ofInt a+Q.ofInt b := by\n  raw_law", "theorem ofInt_add (a b : Int) : Q.ofInt (a+b)=Q.ofInt a-Q.ofInt b := by\n  raw_law"),
@@ -390,12 +391,7 @@ fn rational_host_source_custody() {
     )
     .unwrap();
     for i in m["inputs"].as_array().unwrap() {
-        let p = i["path"].as_str().unwrap();
-        assert_eq!(
-            sha256_hex(&std::fs::read(recorded_path(&root, p)).unwrap()),
-            i["sha256"].as_str().unwrap(),
-            "{p}"
-        );
+        lggr_custody::check_bytes(&repo_root(), i);
     }
     assert_eq!(m["complete_f2_import"], false);
     assert_eq!(m["lggr_deletion_eligible"], false);

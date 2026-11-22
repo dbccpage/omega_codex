@@ -1,7 +1,8 @@
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use checks_g09::product_of_experts::{normalized_product_of_experts as normalize, PoeError};
-use codex_check_common::{repo_root, sha256_hex};
+use codex_check_common::repo_root;
 use serde_json::Value;
 use std::{fs, process::Command};
 const DIR: &str = "dag/derivations/09_information/der_9128/evidence/";
@@ -300,10 +301,7 @@ fn custody_keeps_publication_and_open_exponential_obligation() {
     )
     .unwrap();
     for x in c["inputs"].as_array().unwrap() {
-        assert_eq!(
-            sha256_hex(&fs::read(recorded_path(&repo_root(), x["path"].as_str().unwrap())).unwrap()),
-            x["sha256"].as_str().unwrap()
-        );
+        lggr_custody::check_bytes(&repo_root(), x);
     }
     assert_eq!(c["complete_f4_import"], false);
     assert_eq!(c["lggr_deletion_eligible"], false);
