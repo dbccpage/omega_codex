@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeThree/Identification.lean",
+  "source_sha256": "e441cc7f202f6527cf4fb9572993273c98bbbbc7b1cb5046835b7214a46f0550",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "accepted_identifications": [],
+    "bounded_branches": [],
+    "reversal_minima": [],
+    "preserved_separations": [],
+    "g05_two_insertions": [],
+    "alternating_exhaustion": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "03042e65034944bb9d04a17b217092315ab2e762b0b7da8d619c0dca19efbcdb"
+}
