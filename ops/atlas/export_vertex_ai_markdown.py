@@ -837,9 +837,11 @@ def main():
                     sec["heading_path"], sec["body"], owners, path, nodes_by_id
                 )
 
-                # Build per-claim contract dictionary so holds_on stays attached to its own claim!
+                # Build per-claim contract dictionary for asserted and mentioned claims
+                # (plus doc_owner_claims when a file is owned by <= 8 claims, avoiding 1,000-claim repetition on shared files)
                 relevant_cids = []
-                for c in asserted_claims + mentioned_claims + doc_owner_claims:
+                owner_subset = doc_owner_claims if len(doc_owner_claims) <= 8 else []
+                for c in asserted_claims + mentioned_claims + owner_subset:
                     if c not in relevant_cids:
                         relevant_cids.append(c)
 
@@ -856,7 +858,7 @@ def main():
                             asserted_holds_on.append(t)
 
                 asserted_evidence = []
-                for cid in (asserted_claims or doc_owner_claims):
+                for cid in (asserted_claims or owner_subset):
                     for ev in claims_by_id[cid]["evidence_refs"]:
                         if ev not in asserted_evidence:
                             asserted_evidence.append(ev)
@@ -906,7 +908,8 @@ def main():
                     "file_status": file_status,
                     "section_status": section_status,
                     "dag_status": section_status,
-                    "document_owner_claims": doc_owner_claims,
+                    "document_owner_claims": doc_owner_claims[:25],
+                    "document_owner_claims_count": len(doc_owner_claims),
                     "asserted_claims": asserted_claims,
                     "mentioned_claims": mentioned_claims,
                     "claim_ids": asserted_claims if asserted_claims else mentioned_claims,

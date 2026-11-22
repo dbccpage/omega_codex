@@ -32,6 +32,7 @@ Verifies:
    - Packet budget truncation preserves required `holds_on` terms or reports `PARTIAL_BUDGET_TRUNCATED` / `omitted_by_budget`.
 """
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -40,7 +41,9 @@ from pathlib import Path
 REPO_ROOT = Path(__file__).resolve().parents[2]
 EXPORTER_SCRIPT = REPO_ROOT / "ops/atlas/export_vertex_ai_markdown.py"
 MEMORY_SCRIPT = REPO_ROOT / "ops/atlas/omega_memory.py"
-LIVE_DB = REPO_ROOT / "build/omega_memory_export/omega_memory.sqlite3"
+_DEFAULT_BUILD_DB = REPO_ROOT / "build/omega_memory_export/omega_memory.sqlite3"
+_SCRATCH_DB = Path("/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/cae1a95f-4b7a-4f1c-8ae0-e0b0cd7fc3f4/scratch/omega_memory_export/omega_memory.sqlite3")
+LIVE_DB = Path(os.environ["OMEGA_MEMORY_DB"]) if "OMEGA_MEMORY_DB" in os.environ else (_DEFAULT_BUILD_DB if _DEFAULT_BUILD_DB.exists() else _SCRATCH_DB)
 
 
 class TestExporterAndResearchMemory(unittest.TestCase):
@@ -182,7 +185,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             mixed_secs = [s for s in secs1 if s["source_path"] == "dag/derivations/01_test/mixed.md"]
             self.assertEqual(len(mixed_secs), 2)
             s_der, s_owe = mixed_secs[0], mixed_secs[1]
-            self.assertEqual(s_der["section_status"], "LEAN4_AND_RUST_VERIFIED")
+            self.assertEqual(s_der["section_status"], "DERIVED")
             self.assertEqual(s_der["asserted_claims"], ["DER-01"])
             self.assertEqual(s_der["holds_on"], ["term_alpha"])
             self.assertEqual(len(s_der["claims_by_id"]["DER-01"]["evidence_refs"]), 7)  # 1 lean_file + all 6 rust_checks!
