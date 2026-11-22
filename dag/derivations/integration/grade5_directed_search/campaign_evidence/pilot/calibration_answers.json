@@ -1,0 +1,52 @@
+{
+  "A": {
+    "case_sha256": "01b5d2e9d5b3072f0113d7222278466ef173b2bb1c2809324efe8bb05eb1f231",
+    "conditional_bridge": true,
+    "rows": [
+      {
+        "indexed_accepts": true,
+        "failed_terms": [],
+        "uncovered": [],
+        "misbound": [],
+        "unique_on_X": true,
+        "transfer": true
+      }
+    ]
+  },
+  "B": {
+    "case_sha256": "d0b55288cfe02dd0a2778a6c74774a44ebfdb77d9a49a37459162e5eefb98344",
+    "conditional_bridge": true,
+    "rows": [
+      {
+        "indexed_accepts": true,
+        "failed_terms": [
+          "coverage"
+        ],
+        "uncovered": [
+          2
+        ],
+        "misbound": [],
+        "unique_on_X": false,
+        "transfer": false
+      }
+    ]
+  },
+  "C": {
+    "case_sha256": "7ff5a262fc273bb2ce861eca2085833b3792227a8a51fcc8f708a3251a4e54a1",
+    "conditional_bridge": true,
+    "rows": [
+      {
+        "indexed_accepts": true,
+        "failed_terms": [
+          "binding"
+        ],
+        "uncovered": [],
+        "misbound": [
+          1
+        ],
+        "unique_on_X": false,
+        "transfer": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,966 @@
+[
+  {
+    "job": "05-A",
+    "artifact": "../../../owe_05_occurrence_license/campaign.md",
+    "dag_claim_sha256": "d1a3f34c8b49e83c8f9987cad8469ab157c57ba95510ad2be49a13f41f1f71a1",
+    "support": {
+      "dag/derivations/owe_05_occurrence_license/campaign.md": "59fd9a59612e2565aabfcb6e170c0fecf1a55733de2ca02f176ba11470c2c43f",
+      "lean4/WitnessedDifference/ReceiptAdmission.lean": "2ca888248edc0cdae8cc44217002f4659c1738dffbaed5d23e54bbb5d97fc010",
+      "lean4/WitnessedDifference/FirstThings.lean": "15fd66e016d6dd1bbe145228ee35ec28717fd7ba70b7a2962be3148647833603"
+    },
+    "receipt": {
+      "job": "05-A",
+      "evidence": "checked-source-ledger",
+      "statement": "The traced frame recognizer, report binder and occurrence constructors supply distinct terms. OWE-02 and DER-58 each motivate the bridge.",
+      "remaining": [
+        "An upstream rule licensing a total, bound report on the intended carrier."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "59fd9a59612e2565aabfcb6e170c0fecf1a55733de2ca02f176ba11470c2c43f",
+      "checker": "Human source trace with artifact and DAG record validation",
+      "checker_version": "campaign record v1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/verify.py"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "05-B",
+        "05-C",
+        "05-D",
+        "05-E",
+        "05-F"
+      ]
+    }
+  },
+  {
+    "job": "05-B",
+    "artifact": "../../../../../lean4/WitnessedDifference/OccurrenceCoverage.lean",
+    "dag_claim_sha256": "d1a3f34c8b49e83c8f9987cad8469ab157c57ba95510ad2be49a13f41f1f71a1",
+    "support": {
+      "dag/derivations/owe_05_occurrence_license/campaign.md": "59fd9a59612e2565aabfcb6e170c0fecf1a55733de2ca02f176ba11470c2c43f",
+      "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5"
+    },
+    "receipt": {
+      "job": "05-B",
+      "evidence": "kernel-check",
+      "statement": "A verdict computed from frame and scope cannot classify both Bool and Unit interpretations. An exposed fibre verdict separates the two.",
+      "remaining": [
+        "An upstream rule licensing a total, bound report on the intended carrier."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.OccurrenceCoverage"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "05-C",
+    "artifact": "../../../../../lean4/WitnessedDifference/OccurrenceCoverage.lean",
+    "dag_claim_sha256": "d1a3f34c8b49e83c8f9987cad8469ab157c57ba95510ad2be49a13f41f1f71a1",
+    "support": {
+      "dag/derivations/owe_05_occurrence_license/campaign.md": "59fd9a59612e2565aabfcb6e170c0fecf1a55733de2ca02f176ba11470c2c43f",
+      "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5"
+    },
+    "receipt": {
+      "job": "05-C",
+      "evidence": "kernel-check",
+      "statement": "Accepted indexed data transfer the licence to X under a surjective, report-preserving map. The two dropped-term examples fail separately.",
+      "remaining": [
+        "An upstream rule licensing a total, bound report on the intended carrier."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.OccurrenceCoverage"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "05-E"
+      ]
+    }
+  },
+  {
+    "job": "05-D",
+    "artifact": "../../../../../lean4/WitnessedDifference/OccurrenceCoverage.lean",
+    "dag_claim_sha256": "d1a3f34c8b49e83c8f9987cad8469ab157c57ba95510ad2be49a13f41f1f71a1",
+    "support": {
+      "dag/derivations/owe_05_occurrence_license/campaign.md": "59fd9a59612e2565aabfcb6e170c0fecf1a55733de2ca02f176ba11470c2c43f",
+      "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5"
+    },
+    "receipt": {
+      "job": "05-D",
+      "evidence": "kernel-check",
+      "statement": "Exchanging the ends precludes an equivariant selector on the bare unordered pair. A labelled accepted table supports executable endpoint search.",
+      "remaining": [
+        "An upstream rule licensing a total, bound report on the intended carrier."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.OccurrenceCoverage"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "05-E",
+    "artifact": "../../../../../code/rust/src/checks/checks_g07/tests/test_occurrence_coverage.rs",
+    "dag_claim_sha256": "d1a3f34c8b49e83c8f9987cad8469ab157c57ba95510ad2be49a13f41f1f71a1",
+    "support": {
+      "dag/derivations/owe_05_occurrence_license/campaign.md": "59fd9a59612e2565aabfcb6e170c0fecf1a55733de2ca02f176ba11470c2c43f",
+      "code/rust/src/checks/checks_g07/tests/test_occurrence_coverage.rs": "048f155ffd1a26f6af5cf95be24e4c0a947a5c1d17a4d6e0ea1836d492acf39c"
+    },
+    "receipt": {
+      "job": "05-E",
+      "evidence": "finite-check",
+      "statement": "The exact finite coverage-and-binding census has 692 configurations and four transfers satisfying the terms.",
+      "remaining": [
+        "An upstream rule licensing a total, bound report on the intended carrier."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "048f155ffd1a26f6af5cf95be24e4c0a947a5c1d17a4d6e0ea1836d492acf39c",
+      "checker": "Rust exact finite control",
+      "checker_version": "rustc 1.99.0",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "--no-default-features",
+        "--features",
+        "grp_c",
+        "--test",
+        "test_occurrence_coverage"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "05-F",
+    "artifact": "../../../../../lean4/WitnessedDifference/OccurrenceCoverage.lean",
+    "dag_claim_sha256": "d1a3f34c8b49e83c8f9987cad8469ab157c57ba95510ad2be49a13f41f1f71a1",
+    "support": {
+      "dag/derivations/owe_05_occurrence_license/campaign.md": "59fd9a59612e2565aabfcb6e170c0fecf1a55733de2ca02f176ba11470c2c43f",
+      "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5"
+    },
+    "receipt": {
+      "job": "05-F",
+      "evidence": "kernel-check",
+      "statement": "The triangle has a common filling and distinct local ends. Its global two-colouring and single-valued partner conditions both fail.",
+      "remaining": [
+        "An upstream rule licensing a total, bound report on the intended carrier."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.OccurrenceCoverage"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10-A",
+    "artifact": "../../../owe_10_carriers_and_completion/campaign.md",
+    "dag_claim_sha256": "5efddc93ad9a94af42e2dfc97a09cb7d5207bf182c5ccb1fcc2756168828af79",
+    "support": {
+      "dag/derivations/owe_10_carriers_and_completion/campaign.md": "317e2af46002d7f9cb5e1cc8071c2dd6dc8f9d248e1839a6f89900f10a3ec394",
+      "dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md": "859ddc95689d839372ed70137e703b1ef35b66b19fe98837966e7e1cf3f981ea",
+      "lean4/FiniteToContinuum/Owe10TowerSelection.lean": "51b177a33c48d616306a2f87513707c05963be89c15892e0c1c2ffdd79a27619"
+    },
+    "receipt": {
+      "job": "10-A",
+      "evidence": "checked-source-ledger",
+      "statement": "The cited owner leaves the observation family, original carrier and full closure criterion unspecified. The report distinguishes quotations from the proposed target on X.",
+      "remaining": [
+        "A source operation on reachable states, a selected tower and realization on the original X."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "317e2af46002d7f9cb5e1cc8071c2dd6dc8f9d248e1839a6f89900f10a3ec394",
+      "checker": "Human source trace with artifact and DAG record validation",
+      "checker_version": "campaign record v1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/verify.py"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "10-B",
+        "10-C",
+        "10-D",
+        "10-E",
+        "10-F"
+      ]
+    }
+  },
+  {
+    "job": "10-B",
+    "artifact": "../../../../../lean4/FiniteToContinuum/SourceRealizationBoundary.lean",
+    "dag_claim_sha256": "5efddc93ad9a94af42e2dfc97a09cb7d5207bf182c5ccb1fcc2756168828af79",
+    "support": {
+      "dag/derivations/owe_10_carriers_and_completion/campaign.md": "317e2af46002d7f9cb5e1cc8071c2dd6dc8f9d248e1839a6f89900f10a3ec394",
+      "lean4/FiniteToContinuum/SourceRealizationBoundary.lean": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f"
+    },
+    "receipt": {
+      "job": "10-B",
+      "evidence": "kernel-check",
+      "statement": "FreshSteps generates n+1 distinct readings; faithful old readings make keep injective. A read-preserving extension can otherwise identify old occupants.",
+      "remaining": [
+        "A source operation on reachable states, a selected tower and realization on the original X."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "FiniteToContinuum.SourceRealizationBoundary"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10-C",
+    "artifact": "../../../../../lean4/FiniteToContinuum/SourceRealizationBoundary.lean",
+    "dag_claim_sha256": "5efddc93ad9a94af42e2dfc97a09cb7d5207bf182c5ccb1fcc2756168828af79",
+    "support": {
+      "dag/derivations/owe_10_carriers_and_completion/campaign.md": "317e2af46002d7f9cb5e1cc8071c2dd6dc8f9d248e1839a6f89900f10a3ec394",
+      "lean4/FiniteToContinuum/SourceRealizationBoundary.lean": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f"
+    },
+    "receipt": {
+      "job": "10-C",
+      "evidence": "kernel-check",
+      "statement": "The Boolean square and the cyclic group of order four have binary fibers but no identity-preserving surjective additive map from square to cycle.",
+      "remaining": [
+        "A source operation on reachable states, a selected tower and realization on the original X."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "FiniteToContinuum.SourceRealizationBoundary"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "10-F"
+      ]
+    }
+  },
+  {
+    "job": "10-D",
+    "artifact": "../../../../../lean4/FiniteToContinuum/SourceRealizationBoundary.lean",
+    "dag_claim_sha256": "5efddc93ad9a94af42e2dfc97a09cb7d5207bf182c5ccb1fcc2756168828af79",
+    "support": {
+      "dag/derivations/owe_10_carriers_and_completion/campaign.md": "317e2af46002d7f9cb5e1cc8071c2dd6dc8f9d248e1839a6f89900f10a3ec394",
+      "lean4/FiniteToContinuum/SourceRealizationBoundary.lean": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f",
+      "lean4/FiniteToContinuum/RetainedSourceRepair.lean": "2b1b62ec1d420bf9686a2b829a178fdb677d78027d4781939251c3c710051c7b",
+      "experiments/finite_to_continuum/paper.md": "5813d34d37cba3469dede75de23571af20a219bfab1404ea36b00548a768a5ec"
+    },
+    "receipt": {
+      "job": "10-D",
+      "evidence": "kernel-check",
+      "statement": "On a prefix-dense image finite refutation is equivalent to double-negated realization. A finite list covering one prefix fiber plus matching to every depth yields a listed realizer. Alternatively, a target-free repair retaining each eventual coordinate and an explicit lift of the naturals give a right inverse into X.",
+      "remaining": [
+        "A source operation on reachable states, a selected tower and realization on the original X."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "FiniteToContinuum.SourceRealizationBoundary"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10-E",
+    "artifact": "../../../../../lean4/FiniteToContinuum/SourceRealizationBoundary.lean",
+    "dag_claim_sha256": "5efddc93ad9a94af42e2dfc97a09cb7d5207bf182c5ccb1fcc2756168828af79",
+    "support": {
+      "dag/derivations/owe_10_carriers_and_completion/campaign.md": "317e2af46002d7f9cb5e1cc8071c2dd6dc8f9d248e1839a6f89900f10a3ec394",
+      "lean4/FiniteToContinuum/SourceRealizationBoundary.lean": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f",
+      "lean4/FiniteToContinuum/RetainedSourceRepair.lean": "2b1b62ec1d420bf9686a2b829a178fdb677d78027d4781939251c3c710051c7b",
+      "experiments/finite_to_continuum/paper.md": "5813d34d37cba3469dede75de23571af20a219bfab1404ea36b00548a768a5ec"
+    },
+    "receipt": {
+      "job": "10-E",
+      "evidence": "kernel-check",
+      "statement": "Inverse-three has an integer at every finite prefix and lacks a global integer realizer. On every thread and at every depth some matching integer lies outside any proposed finite list. The inverse-three approximants exclude even target-free cofinal coordinate retention on the integers.",
+      "remaining": [
+        "A source operation on reachable states, a selected tower and realization on the original X."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "FiniteToContinuum.SourceRealizationBoundary"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10-F",
+    "artifact": "../../../../../lean4/FiniteToContinuum/SourceRealizationBoundary.lean",
+    "dag_claim_sha256": "5efddc93ad9a94af42e2dfc97a09cb7d5207bf182c5ccb1fcc2756168828af79",
+    "support": {
+      "dag/derivations/owe_10_carriers_and_completion/campaign.md": "317e2af46002d7f9cb5e1cc8071c2dd6dc8f9d248e1839a6f89900f10a3ec394",
+      "lean4/FiniteToContinuum/SourceRealizationBoundary.lean": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f"
+    },
+    "receipt": {
+      "job": "10-F",
+      "evidence": "kernel-check",
+      "statement": "Circular arc membership on canonical residues is compatible with stage inclusions. Zero is isolated on each stage and is not isolated by any such arc on the union.",
+      "remaining": [
+        "A source operation on reachable states, a selected tower and realization on the original X."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "f0b6b5c5edf6ca2dd028c16a167a06c1615c2431f8ecb41562cf46d8119ec37f",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "FiniteToContinuum.SourceRealizationBoundary"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "350-A",
+    "artifact": "../../../../../lean4/Computation/PresentationTransportBoundary.lean",
+    "dag_claim_sha256": "023dfda0e6afea31a7333a5d44e5d40684b44bed4a65c7418191b39e0de3edec",
+    "support": {
+      "dag/derivations/owe_350_r7_presentation_paths/campaign.md": "d6c7bbc935d58467b9ac46b6e8b650ac103765346d13ccee426c41e1a5b1e638",
+      "lean4/Computation/PresentationTransportBoundary.lean": "b24ac0e0bae868d19711b5b4d19f9550449f1d05ca59e316ee46fc457c9e2ca5"
+    },
+    "receipt": {
+      "job": "350-A",
+      "evidence": "kernel-check",
+      "statement": "An arbitrary supplied word rewrite can witness reach, complete encoded input retains its fields, and the accepted bit cannot recover the XOR action.",
+      "remaining": [
+        "Eligible native rules, transport and congruence on the general presentation domain."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "b24ac0e0bae868d19711b5b4d19f9550449f1d05ca59e316ee46fc457c9e2ca5",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "Computation.PresentationTransportBoundary"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "350-B",
+        "350-C"
+      ]
+    }
+  },
+  {
+    "job": "350-B",
+    "artifact": "../../../../../code/rust/src/checks/checks_g07/tests/test_witnessed_identity_stage3.rs",
+    "dag_claim_sha256": "023dfda0e6afea31a7333a5d44e5d40684b44bed4a65c7418191b39e0de3edec",
+    "support": {
+      "dag/derivations/owe_350_r7_presentation_paths/campaign.md": "d6c7bbc935d58467b9ac46b6e8b650ac103765346d13ccee426c41e1a5b1e638",
+      "code/rust/src/checks/checks_g07/tests/test_witnessed_identity_stage3.rs": "64e7ba181878a57f3ea5794b1853bc5a62727c222eb39beed74fce310f3ce552"
+    },
+    "receipt": {
+      "job": "350-B",
+      "evidence": "finite-check",
+      "statement": "Independent enumeration distinguishes both carrier and readout maps in the 1/2/2 fixtures. Noncommuting spare-symbol swaps detect reversed order.",
+      "remaining": [
+        "Eligible native rules, transport and congruence on the general presentation domain."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "64e7ba181878a57f3ea5794b1853bc5a62727c222eb39beed74fce310f3ce552",
+      "checker": "Rust exact finite control",
+      "checker_version": "rustc 1.99.0",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "--features",
+        "grp_c",
+        "--test",
+        "test_witnessed_identity_stage3",
+        "presentation_transport_boundary"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "350-D"
+      ]
+    }
+  },
+  {
+    "job": "350-C",
+    "artifact": "../../../../../lean4/Computation/PresentationTransportBoundary.lean",
+    "dag_claim_sha256": "023dfda0e6afea31a7333a5d44e5d40684b44bed4a65c7418191b39e0de3edec",
+    "support": {
+      "dag/derivations/owe_350_r7_presentation_paths/campaign.md": "d6c7bbc935d58467b9ac46b6e8b650ac103765346d13ccee426c41e1a5b1e638",
+      "lean4/Computation/PresentationTransportBoundary.lean": "b24ac0e0bae868d19711b5b4d19f9550449f1d05ca59e316ee46fc457c9e2ca5"
+    },
+    "receipt": {
+      "job": "350-C",
+      "evidence": "kernel-check",
+      "statement": "Accepted unary certificates concatenate and, with the supplied action, compose soundly. A malformed certificate has no checked action.",
+      "remaining": [
+        "Eligible native rules, transport and congruence on the general presentation domain."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "b24ac0e0bae868d19711b5b4d19f9550449f1d05ca59e316ee46fc457c9e2ca5",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "Computation.PresentationTransportBoundary"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "350-D"
+      ]
+    }
+  },
+  {
+    "job": "350-D",
+    "artifact": "../../../../../lean4/Computation/FiniteRelabelingWords.lean",
+    "dag_claim_sha256": "023dfda0e6afea31a7333a5d44e5d40684b44bed4a65c7418191b39e0de3edec",
+    "support": {
+      "dag/derivations/owe_350_r7_presentation_paths/campaign.md": "d6c7bbc935d58467b9ac46b6e8b650ac103765346d13ccee426c41e1a5b1e638",
+      "lean4/Computation/FiniteRelabelingWords.lean": "e2dc997008d4fa986b572dd685cf8ef992f7cf182ddc6c06d135dfc194aefaa6"
+    },
+    "receipt": {
+      "job": "350-D",
+      "evidence": "kernel-check",
+      "statement": "Every isomorphism of the enumerated finite tables encodes in at most n+m swaps and decodes to its original two maps. For every compiled point program some R7 certificate reaches y iff its decoded action sends x to y.",
+      "remaining": [
+        "Eligible native rules, transport and congruence on the general presentation domain."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "e2dc997008d4fa986b572dd685cf8ef992f7cf182ddc6c06d135dfc194aefaa6",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "Computation.FiniteRelabelingWords"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "350-E",
+        "350-F"
+      ]
+    }
+  },
+  {
+    "job": "350-E",
+    "artifact": "../../../../../lean4/Computation/FiniteRelabelingCongruence.lean",
+    "dag_claim_sha256": "023dfda0e6afea31a7333a5d44e5d40684b44bed4a65c7418191b39e0de3edec",
+    "support": {
+      "dag/derivations/owe_350_r7_presentation_paths/campaign.md": "d6c7bbc935d58467b9ac46b6e8b650ac103765346d13ccee426c41e1a5b1e638",
+      "lean4/Computation/FiniteRelabelingCongruence.lean": "f427efe3e3c7741ba19f14ae8791ed2e026fc5372ccf5999d7601fc22935fc11",
+      "lean4/Computation/FiniteRelabelingWords.lean": "e2dc997008d4fa986b572dd685cf8ef992f7cf182ddc6c06d135dfc194aefaa6"
+    },
+    "receipt": {
+      "job": "350-E",
+      "evidence": "kernel-check",
+      "statement": "For finite swap words, the generated syntactic relation holds iff both words act identically on every point. Re-encoding a decoded finite table isomorphism recovers both original word classes, including readout action outside the image.",
+      "remaining": [
+        "Eligible native rules, transport and congruence on the general presentation domain."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "f427efe3e3c7741ba19f14ae8791ed2e026fc5372ccf5999d7601fc22935fc11",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "Computation.FiniteRelabelingCongruence"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "350-F"
+      ]
+    }
+  },
+  {
+    "job": "350-F",
+    "artifact": "../../../owe_350_r7_presentation_paths/campaign.md",
+    "dag_claim_sha256": "023dfda0e6afea31a7333a5d44e5d40684b44bed4a65c7418191b39e0de3edec",
+    "support": {
+      "dag/derivations/owe_350_r7_presentation_paths/campaign.md": "d6c7bbc935d58467b9ac46b6e8b650ac103765346d13ccee426c41e1a5b1e638",
+      "agda/ObserverIdentity.agda": "72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d",
+      "lean4/Computation/ReachCertificate.lean": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f",
+      "lean4/Computation/FiniteRelabelingWords.lean": "e2dc997008d4fa986b572dd685cf8ef992f7cf182ddc6c06d135dfc194aefaa6",
+      "lean4/Computation/FiniteRelabelingCongruence.lean": "f427efe3e3c7741ba19f14ae8791ed2e026fc5372ccf5999d7601fc22935fc11"
+    },
+    "receipt": {
+      "job": "350-F",
+      "evidence": "checked-source-ledger",
+      "statement": "The Cubical reference ranges over arbitrary sets. The finite rule compiler and word congruence require a source identifying eligible native R7 rules and their certificate equality, and an encoding for the general domain.",
+      "remaining": [
+        "Eligible native rules, transport and congruence on the general presentation domain."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "d6c7bbc935d58467b9ac46b6e8b650ac103765346d13ccee426c41e1a5b1e638",
+      "checker": "Human source trace with artifact and DAG record validation",
+      "checker_version": "campaign record v1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/verify.py"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10601-A",
+    "artifact": "../../../owe_10601_scalar_walk_terms/campaign.md",
+    "dag_claim_sha256": "961ecd954019f69dfbd2f2ac5aa36635e84d3cdd02bd04506fef2a0c65fdfa01",
+    "support": {
+      "dag/derivations/owe_10601_scalar_walk_terms/campaign.md": "aeb63d7b77fcb4bd9e4917f23ebe4ea5deea5ab3df5102d28c29a45d56e86c4e",
+      "lean4/WitnessedDifference/ScalarWalkNoMixing.lean": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264",
+      "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean": "16d5e42768bb25ba989cefe83246efa201ba5969b33f6f1bba3e000a4c4e9fb9"
+    },
+    "receipt": {
+      "job": "10601-A",
+      "evidence": "checked-source-ledger",
+      "statement": "A paired operational signature fixes injected preparations, zero-preserving actions and visible site masses. The DAG supplies the Lean host but leaves the architecture open.",
+      "remaining": [
+        "An earlier selector for preparations, representation, update, norm and metric."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "aeb63d7b77fcb4bd9e4917f23ebe4ea5deea5ab3df5102d28c29a45d56e86c4e",
+      "checker": "Human source trace with artifact and DAG record validation",
+      "checker_version": "campaign record v1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/verify.py"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "10601-B",
+        "10601-C",
+        "10601-D",
+        "10601-E",
+        "10601-F"
+      ]
+    }
+  },
+  {
+    "job": "10601-B",
+    "artifact": "../../../../../code/rust/src/checks/checks_g02/tests/test_scalar_walk_identification.rs",
+    "dag_claim_sha256": "961ecd954019f69dfbd2f2ac5aa36635e84d3cdd02bd04506fef2a0c65fdfa01",
+    "support": {
+      "dag/derivations/owe_10601_scalar_walk_terms/campaign.md": "aeb63d7b77fcb4bd9e4917f23ebe4ea5deea5ab3df5102d28c29a45d56e86c4e",
+      "code/rust/src/checks/checks_g02/tests/test_scalar_walk_identification.rs": "ea8ddd7e28c70184d1678d73ab9953a33d4548c2ee85ed4c8ffe41711a3f60b8"
+    },
+    "receipt": {
+      "job": "10601-B",
+      "evidence": "finite-check",
+      "statement": "At period five the exact rational ten-column operator has both adjoint products equal to identity. Its scalar and coin fixtures have the reported site-mass trajectories.",
+      "remaining": [
+        "An earlier selector for preparations, representation, update, norm and metric."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "ea8ddd7e28c70184d1678d73ab9953a33d4548c2ee85ed4c8ffe41711a3f60b8",
+      "checker": "Rust exact finite control",
+      "checker_version": "rustc 1.99.0",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--test",
+        "test_scalar_walk_identification"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "10601-G"
+      ]
+    }
+  },
+  {
+    "job": "10601-C",
+    "artifact": "../../../../../lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+    "dag_claim_sha256": "961ecd954019f69dfbd2f2ac5aa36635e84d3cdd02bd04506fef2a0c65fdfa01",
+    "support": {
+      "dag/derivations/owe_10601_scalar_walk_terms/campaign.md": "aeb63d7b77fcb4bd9e4917f23ebe4ea5deea5ab3df5102d28c29a45d56e86c4e",
+      "lean4/WitnessedDifference/ScalarWalkIdentification.lean": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+    },
+    "receipt": {
+      "job": "10601-C",
+      "evidence": "kernel-check",
+      "statement": "All finite words of diagonal zero-preserving operations preserve the observed site mass of the hidden-sector embedding. A preparation reaching the hidden component breaks membership.",
+      "remaining": [
+        "An earlier selector for preparations, representation, update, norm and metric."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.ScalarWalkIdentification"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10601-D",
+    "artifact": "../../../../../lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+    "dag_claim_sha256": "961ecd954019f69dfbd2f2ac5aa36635e84d3cdd02bd04506fef2a0c65fdfa01",
+    "support": {
+      "dag/derivations/owe_10601_scalar_walk_terms/campaign.md": "aeb63d7b77fcb4bd9e4917f23ebe4ea5deea5ab3df5102d28c29a45d56e86c4e",
+      "lean4/WitnessedDifference/ScalarWalkIdentification.lean": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+    },
+    "receipt": {
+      "job": "10601-D",
+      "evidence": "kernel-check",
+      "statement": "For the declared finite Gaussian circulant, a strict period bound, nonzero extreme taps and full column orthogonality force singleton support.",
+      "remaining": [
+        "An earlier selector for preparations, representation, update, norm and metric."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.ScalarWalkIdentification"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10601-E",
+    "artifact": "../../../../../lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+    "dag_claim_sha256": "961ecd954019f69dfbd2f2ac5aa36635e84d3cdd02bd04506fef2a0c65fdfa01",
+    "support": {
+      "dag/derivations/owe_10601_scalar_walk_terms/campaign.md": "aeb63d7b77fcb4bd9e4917f23ebe4ea5deea5ab3df5102d28c29a45d56e86c4e",
+      "lean4/WitnessedDifference/ScalarWalkIdentification.lean": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+    },
+    "receipt": {
+      "job": "10601-E",
+      "evidence": "kernel-check",
+      "statement": "Rational quarter-turn invariance in the quadratic class fixes the form up to scale; calibration fixes the remaining coefficient.",
+      "remaining": [
+        "An earlier selector for preparations, representation, update, norm and metric."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.ScalarWalkIdentification"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10601-F",
+    "artifact": "../../../../../lean4/WitnessedDifference/ScalarWalkIdentification.lean",
+    "dag_claim_sha256": "961ecd954019f69dfbd2f2ac5aa36635e84d3cdd02bd04506fef2a0c65fdfa01",
+    "support": {
+      "dag/derivations/owe_10601_scalar_walk_terms/campaign.md": "aeb63d7b77fcb4bd9e4917f23ebe4ea5deea5ab3df5102d28c29a45d56e86c4e",
+      "lean4/WitnessedDifference/ScalarWalkIdentification.lean": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9"
+    },
+    "receipt": {
+      "job": "10601-F",
+      "evidence": "kernel-check",
+      "statement": "Embedding generated inputs through operations preserving the observed readings leaves the experiment unchanged; an uncalibrated length can be doubled.",
+      "remaining": [
+        "An earlier selector for preparations, representation, update, norm and metric."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "fb2cd26e6b23772e6d165c990503590356a6f85633e87e407726ed1682a758f9",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.ScalarWalkIdentification"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10601-G",
+    "artifact": "../../../../../code/rust/src/checks/checks_g02/tests/test_scalar_walk_identification.rs",
+    "dag_claim_sha256": "961ecd954019f69dfbd2f2ac5aa36635e84d3cdd02bd04506fef2a0c65fdfa01",
+    "support": {
+      "dag/derivations/owe_10601_scalar_walk_terms/campaign.md": "aeb63d7b77fcb4bd9e4917f23ebe4ea5deea5ab3df5102d28c29a45d56e86c4e",
+      "code/rust/src/checks/checks_g02/tests/test_scalar_walk_identification.rs": "ea8ddd7e28c70184d1678d73ab9953a33d4548c2ee85ed4c8ffe41711a3f60b8"
+    },
+    "receipt": {
+      "job": "10601-G",
+      "evidence": "finite-check",
+      "statement": "Through step two the resolved and coarsened graphs have ranks 0 and 1. A component sign mutation preserves current mass and changes the next mass.",
+      "remaining": [
+        "An earlier selector for preparations, representation, update, norm and metric."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "ea8ddd7e28c70184d1678d73ab9953a33d4548c2ee85ed4c8ffe41711a3f60b8",
+      "checker": "Rust exact finite control",
+      "checker_version": "rustc 1.99.0",
+      "command": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g02",
+        "--test",
+        "test_scalar_walk_identification"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10702-A",
+    "artifact": "../../../../../lean4/WitnessedDifference/SpinSubsetArea.lean",
+    "dag_claim_sha256": "ed34065f14a553b99daa7970312875dd488382ad4f40a459f2abbd0c8520d331",
+    "support": {
+      "dag/derivations/owe_10702_spin_ladder_and_area/campaign.md": "20aa21f4728dbbc692e2c58b3fdf3cf68f3e49fafe3660b1e1dc314ad85d7294",
+      "lean4/WitnessedDifference/SpinSubsetArea.lean": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+    },
+    "receipt": {
+      "job": "10702-A",
+      "evidence": "kernel-check",
+      "statement": "Raw subset addition and deletion give the two orbit-sum multiplicities and vanish at the endpoints.",
+      "remaining": [
+        "The originating measurement channel and physical meaning of its composition law."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.SpinSubsetArea"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "10702-B",
+        "10702-C",
+        "10702-D",
+        "10702-E"
+      ]
+    }
+  },
+  {
+    "job": "10702-B",
+    "artifact": "../../../../../lean4/WitnessedDifference/SpinSubsetArea.lean",
+    "dag_claim_sha256": "ed34065f14a553b99daa7970312875dd488382ad4f40a459f2abbd0c8520d331",
+    "support": {
+      "dag/derivations/owe_10702_spin_ladder_and_area/campaign.md": "20aa21f4728dbbc692e2c58b3fdf3cf68f3e49fafe3660b1e1dc314ad85d7294",
+      "lean4/WitnessedDifference/SpinSubsetArea.lean": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+    },
+    "receipt": {
+      "job": "10702-B",
+      "evidence": "kernel-check",
+      "statement": "In the orthonormal subset basis the Gram norm is binomial and the squared raising coefficient is (n-r)(r+1).",
+      "remaining": [
+        "The originating measurement channel and physical meaning of its composition law."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.SpinSubsetArea"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "10702-D"
+      ]
+    }
+  },
+  {
+    "job": "10702-C",
+    "artifact": "../../../../../lean4/WitnessedDifference/SpinSubsetArea.lean",
+    "dag_claim_sha256": "ed34065f14a553b99daa7970312875dd488382ad4f40a459f2abbd0c8520d331",
+    "support": {
+      "dag/derivations/owe_10702_spin_ladder_and_area/campaign.md": "20aa21f4728dbbc692e2c58b3fdf3cf68f3e49fafe3660b1e1dc314ad85d7294",
+      "lean4/WitnessedDifference/SpinSubsetArea.lean": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+    },
+    "receipt": {
+      "job": "10702-C",
+      "evidence": "kernel-check",
+      "statement": "The integer Casimir acts by n(n+2) on all symmetric amplitudes, with admissible doubled weight parity and bounds.",
+      "remaining": [
+        "The originating measurement channel and physical meaning of its composition law."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.SpinSubsetArea"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10702-D",
+    "artifact": "../../../../../lean4/WitnessedDifference/SpinSubsetArea.lean",
+    "dag_claim_sha256": "ed34065f14a553b99daa7970312875dd488382ad4f40a459f2abbd0c8520d331",
+    "support": {
+      "dag/derivations/owe_10702_spin_ladder_and_area/campaign.md": "20aa21f4728dbbc692e2c58b3fdf3cf68f3e49fafe3660b1e1dc314ad85d7294",
+      "lean4/WitnessedDifference/SpinSubsetArea.lean": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+    },
+    "receipt": {
+      "job": "10702-D",
+      "evidence": "kernel-check",
+      "statement": "The layer-coordinate representation preserves the Gram form and both flip actions; all exchange-invariant amplitudes have these coordinates.",
+      "remaining": [
+        "The originating measurement channel and physical meaning of its composition law."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.SpinSubsetArea"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10702-E",
+    "artifact": "../../../../../lean4/WitnessedDifference/SpinSubsetArea.lean",
+    "dag_claim_sha256": "ed34065f14a553b99daa7970312875dd488382ad4f40a459f2abbd0c8520d331",
+    "support": {
+      "dag/derivations/owe_10702_spin_ladder_and_area/campaign.md": "20aa21f4728dbbc692e2c58b3fdf3cf68f3e49fafe3660b1e1dc314ad85d7294",
+      "lean4/WitnessedDifference/SpinSubsetArea.lean": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2"
+    },
+    "receipt": {
+      "job": "10702-E",
+      "evidence": "kernel-check",
+      "statement": "The two-site symmetric and antisymmetric vectors have Casimir eigenvalues 8 and 0.",
+      "remaining": [
+        "The originating measurement channel and physical meaning of its composition law."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "d578d211984fc3827948b132efe7d66bcbba057cfd18c9e6ff0976d4d210abc2",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.SpinSubsetArea"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "10702-F",
+    "artifact": "../../../../../lean4/WitnessedDifference/SpinAreaReadings.lean",
+    "dag_claim_sha256": "ed34065f14a553b99daa7970312875dd488382ad4f40a459f2abbd0c8520d331",
+    "support": {
+      "dag/derivations/owe_10702_spin_ladder_and_area/campaign.md": "20aa21f4728dbbc692e2c58b3fdf3cf68f3e49fafe3660b1e1dc314ad85d7294",
+      "lean4/WitnessedDifference/SpinAreaReadings.lean": "ca8cea6c284ea6c40680ae34529e2a744b09af97335c8c77c3ed67badbeeec20"
+    },
+    "receipt": {
+      "job": "10702-F",
+      "evidence": "kernel-check",
+      "statement": "Calibrated reading functions obey the baseline terms and have squared readings 8/3 and 64/9 at spin one.",
+      "remaining": [
+        "The originating measurement channel and physical meaning of its composition law."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "ca8cea6c284ea6c40680ae34529e2a744b09af97335c8c77c3ed67badbeeec20",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.SpinAreaReadings"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "10702-G"
+      ]
+    }
+  },
+  {
+    "job": "10702-G",
+    "artifact": "../../../../../lean4/WitnessedDifference/SpinAreaReadings.lean",
+    "dag_claim_sha256": "ed34065f14a553b99daa7970312875dd488382ad4f40a459f2abbd0c8520d331",
+    "support": {
+      "dag/derivations/owe_10702_spin_ladder_and_area/campaign.md": "20aa21f4728dbbc692e2c58b3fdf3cf68f3e49fafe3660b1e1dc314ad85d7294",
+      "lean4/WitnessedDifference/SpinAreaReadings.lean": "ca8cea6c284ea6c40680ae34529e2a744b09af97335c8c77c3ed67badbeeec20"
+    },
+    "receipt": {
+      "job": "10702-G",
+      "evidence": "kernel-check",
+      "statement": "Every finite calibration panel admits a rival at a larger spin. On realizable finite panels the rule equating summed squared readings for equal total Casimir signal selects exactly the calibrated root reading.",
+      "remaining": [
+        "The originating measurement channel and physical meaning of its composition law."
+      ],
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "ca8cea6c284ea6c40680ae34529e2a744b09af97335c8c77c3ed67badbeeec20",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "WitnessedDifference.SpinAreaReadings"
+      ],
+      "exit_code": 0
+    }
+  }
+]

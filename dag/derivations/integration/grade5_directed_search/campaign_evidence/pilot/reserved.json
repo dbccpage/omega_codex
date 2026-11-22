@@ -1,0 +1,10 @@
+{
+  "R": [
+    {"frame":"3c3e","receipt_scope":37,"table_scope":37,"bits":[true,false],"index":[1,0],"report":[false,true]},
+    {"frame":"3c3e","receipt_scope":61,"table_scope":61,"bits":[false,true],"index":[1,1],"report":[true,false]}
+  ],
+  "S": [
+    {"frame":"3c3e","receipt_scope":71,"table_scope":72,"bits":[true,false],"index":[0,1],"report":[true,false]},
+    {"frame":"3c3e","receipt_scope":89,"table_scope":89,"bits":[true,false,true],"index":[1,0,1],"report":[false,true]}
+  ]
+}
