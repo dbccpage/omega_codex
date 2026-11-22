@@ -3,8 +3,8 @@
 //! Despite its file name this module does not produce a cover of the ray torus T^5. The evaluation runs over
 //! the 120 *known* root boxes loaded from the replay file; no complement leaves are generated and
 //! `excluded_leaves` is 0. Every receipt constructor sets `verified_sound: true` as a literal. The dimension-3
-//! "negative control" `verify_dim3_f3_unbiased_ray_pair_exists` compares the literal `3 == 3`. The tests
-//! return silently when the replay JSON is missing. The radius cover uses an asserted parameter sensitivity
+//! "negative control" `verify_dim3_f3_unbiased_ray_pair_exists` compares the literal `3 == 3`. The default test checks the observed
+//! refusal on the first raw box of each bundled fixture. The radius cover uses an asserted parameter sensitivity
 //! (`certified_parameter_sensitivity_bound` = 8000) that is not computed. Only the exact interval
 //! pair-gap computation over the 120 boxes is genuine, and only for those boxes. Ray completeness at the
 //! special point is open, and N(6)=3 remains open. Authority effect: None.
@@ -709,46 +709,31 @@ mod tests {
         assert!(verify_dim3_f3_unbiased_ray_pair_exists());
     }
 
-    // Requires unvendored external MUB certificate artifacts not present in repo.
-    #[cfg(feature = "external_mub_certificates")]
+    fn special_replay_boxes() -> Vec<RayBox10D> {
+        let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("../../../../atlas/archive/quantum_like_files/mub6/research/five_derivations_20261015/special_replay.json");
+        let bytes = std::fs::read(path).expect("read bundled special replay");
+        let replay: serde_json::Value = serde_json::from_slice(&bytes).expect("parse special replay");
+        let roots = replay["roots"].as_array().expect("roots array");
+        assert_eq!(roots.len(), 120);
+        roots.iter().map(|root| parse_replay_root_box(root).expect("valid special root box")).collect()
+    }
+
+    #[test]
+    fn bundled_raw_boxes_refuse_an_isolation_certificate() {
+        let special = (special_point_p0_system(), special_replay_boxes());
+        let generic = load_generic_replay().expect("read bundled generic replay");
+        assert_eq!(generic.1.len(), 84);
+        for (system, boxes) in [special, generic] {
+            let result = evaluate_box_disposition(&system, &boxes[0], &boxes);
+            assert!(matches!(result, Err(CoverTreeError::MissingCertificate(_))), "{result:?}");
+        }
+    }
+
+    #[cfg(feature = "szollosi_raw_isolation_research")]
     #[test]
     fn test_special_replay_calibration_and_krawczyk_isolation() {
-        let json_path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../atlas/archive/quantum_like_files/mub6/research/five_derivations_20261015/special_replay.json");
-
-        let content = std::fs::read_to_string(&json_path)
-            .expect("special_replay.json must exist when external_mub_certificates is enabled");
-
-        let v: serde_json::Value = serde_json::from_str(&content).expect("valid json");
-        let roots_json = v["roots"].as_array().expect("roots array");
-        assert_eq!(roots_json.len(), 120);
-
-        let parse_rat = |s: &str| -> BigRational {
-            if let Some((n, d)) = s.split_once('/') {
-                let numer: num_bigint::BigInt = n.parse().expect("numer");
-                let denom: num_bigint::BigInt = d.parse().expect("denom");
-                BigRational::new(numer, denom)
-            } else {
-                let numer: num_bigint::BigInt = s.parse().expect("int");
-                BigRational::from_integer(numer)
-            }
-        };
-
-        let mut known_boxes = Vec::with_capacity(120);
-        for r in roots_json {
-            let coords = r["coordinates"].as_array().expect("coordinates array");
-            assert_eq!(coords.len(), 10);
-            let mut ivs = Vec::with_capacity(10);
-            for c in coords {
-                let pair = c.as_array().expect("pair");
-                let lo = parse_rat(pair[0].as_str().expect("lo str"));
-                let hi = parse_rat(pair[1].as_str().expect("hi str"));
-                ivs.push(Interval::new(lo, hi));
-            }
-            let arr: [Interval; 10] = ivs.try_into().unwrap();
-            known_boxes.push(RayBox10D::new(arr));
-        }
-
+        let known_boxes = special_replay_boxes();
         let sys = special_point_p0_system();
         let eps = epsilon_tolerance();
 
@@ -854,12 +839,11 @@ mod tests {
         assert!(check_res.is_err(), "Incomplete tree must fail partition cover check");
     }
 
-    // Requires unvendored external MUB certificate artifacts not present in repo.
-    #[cfg(feature = "external_mub_certificates")]
+    #[cfg(feature = "szollosi_raw_isolation_research")]
     #[test]
     fn test_generic_sample_cover_isolating_84_rays() {
         let (sys, known_boxes) = load_generic_replay()
-            .expect("generic_replay.json must load when external_mub_certificates is enabled");
+            .expect("read bundled generic replay");
 
         assert_eq!(
             known_boxes.len(),
@@ -958,10 +942,7 @@ mod tests {
 
     #[test]
     fn test_uniform_rational_radius_delta_cover() {
-        let (sys, known_boxes) = match load_generic_replay() {
-            Ok(pair) => pair,
-            Err(_) => return,
-        };
+        let (sys, known_boxes) = load_generic_replay().expect("read bundled generic replay");
 
         assert_eq!(known_boxes.len(), 84);
 

@@ -147084,7 +147084,8 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/dita_torus_replay/README.md",
-          "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json"
+          "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json",
+          "dag/derivations/integration/dita_torus_replay/replay.omega-mub.json"
         ],
         "rust_checks": [
           "code/rust/tests/mub/test_dita_torus_replay.rs"

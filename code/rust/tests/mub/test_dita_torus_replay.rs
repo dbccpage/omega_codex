@@ -17,7 +17,7 @@ struct Receipt {
 
 fn receipt() -> Receipt {
     serde_json::from_str(include_str!(
-        "../../../../dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json"
+        "../../../../dag/derivations/integration/dita_torus_replay/replay.omega-mub.json"
     ))
     .unwrap()
 }
