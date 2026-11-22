@@ -1,0 +1,60 @@
+# Bounded PFP Packet 2: Adversarial Equivalence Boundary & Finite Countermodels
+# AuthorityEffect: None
+
+packet_id: PROP2_DARK_COPY_ADVERSARY
+authority_effect: None
+template: templates/operad_family.yaml
+
+lineage:
+  family_name: chalmers_phenomenal_boundary_family
+  generation_id: 3
+  parents:
+    - CHALMERS_STALK_ADVERSARY
+    - PROP2_DARK_COPY_ESCAPES
+  mutation_kind: adversarial_equivalence_and_countermodel_extraction
+
+licensed_operators:
+  - "Op_pullback_equivalence: Pullback U x_X V := {(u, v) : r(u) = s(v)} with CompatibleNullLift r s V_0 u"
+  - "Op_product_parity_relation: PhysEq on U x Bool equating (u, false) and (u, true) whenever transitions preserve b and readouts factor through U"
+  - "Op_comparator_witness: 2-state physical comparator C matching r(C) = r(u) on physical/functional stalk r"
+  - "Op_non_product_witness: physical transition T_coupled(u, b) or readout O_coupled(u, b) whose observable trace differs between b=false and b=true"
+
+antibody_injections:
+  - id: AB_MINED_02_INHABITED_LIT_PAIR
+    rule: >
+      Every finite pullback countermodel MUST keep the conscious realization (u, v_1) with v_1 not in V_0
+      inhabited in U x_X V (r(u) = s(v_1)) while testing whether (u, v_0) (v_0 in V_0) also inhabits U x_X V.
+  - id: AB_GOV_03_LOWER_BOUND_TRIPLE
+    rule: >
+      State every finite countermodel or minimality bound with explicit (1) task, (2) comparison class,
+      and (3) cost/size measure.
+  - id: AB_GOV_01_CLAIM_HYGIENE
+    rule: >
+      Use zero forbidden words (proves, guarantees, mathematically verifies, fundamentally, impossible,
+      universal, flawless, perfectly, clearly, obviously, simply, merely). Use 'terms' terminology.
+
+operad_layers:
+  layer_0_environment:
+    lean_target: "Standalone Lean 4.33.0 module Prop2DarkCopyResolution.lean (import Init only, axioms within {propext, Quot.sound})"
+    python_target: "Zero-float exact Python verifier prop2_dark_copy_audit.py (int, bool, Fraction only)"
+  layer_1_tree_skeleton:
+    operators:
+      - "g1 := Red-team the equivalence boundary: for any physical-parity-respecting stalk r: U -> X, show that excluding (u, v_0) on U x_X V is equivalent to a non-U-factoring bridge (¬ InImage s V_0 (r u)) AND forces the same exclusion on any comparator c with phys(c) = phys(u)"
+      - "g2 := Extract minimal finite countermodels (<= 6 states) for: (a) X_reprobe + 2-state comparator horn, (b) M_refl x {0, 1} closed-loop self-audit invariance, and (c) fading/dancing qualia without a contingent psychophysical noticing premise"
+      - "g3 := Pin the exact non-constitutive escape condition: verify that breaking Prop. 2 without an external constitutive law on U x_X V is equivalent to denying Prop. 2's own U x {0, 1} product-factorization premise (i.e., asserting e-dependent physical transition/readout coupling)"
+  layer_2_congruence_ideals:
+    - "IDEAL_INHABITED_LIT_REALIZATION: (u, v_1) remains in U x_X V in every pullback countermodel"
+    - "IDEAL_CONSTRUCTIVE_INIT_ONLY: All Lean theorem signatures avoid Classical.choice and sorryAx"
+    - "IDEAL_NON_CIRCULAR_BRIDGE_CHECK: Any hidden reliance on P_D(c, O) or psychophysical noticing without explicit declaration triggers OBSTRUCTED"
+
+user_prompt:
+  seed_question: |
+    Adversarially test the exact formal resolution of Proposition 2's dark-copy question (CH-11, UM-07, UMS-08) without an independent constitutive law:
+    1. Construct explicit minimal finite countermodels (<= 6 elements each, checking r(u) = s(v_1) inhabitedness) for:
+       (a) re-probing invariance X_reprobe vs the 2-state comparator horn,
+       (b) lifted M_refl / GR-BIND / SD-08-style cross-basis carrier invariance on U x {0, 1}, and
+       (c) fading/dancing qualia coherence missing an independent psychophysical/noticing term.
+    2. State crisp, Lean-4.33.0-formalizable (`import Init` only) theorem statements for:
+       (i) Equivalence of excluding (u, v_0) over physical parity with a non-U-factoring bridge (and comparator coupling), and
+       (ii) Equivalence of breaking U x {0, 1} trace invariance without a constitutive bridge with rejecting U x {0, 1} product factorization.
+    3. Flag any hidden circularity or quantifier swap under IDEAL_NON_CIRCULAR_BRIDGE_CHECK.

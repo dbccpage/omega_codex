@@ -1,0 +1,81 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.prop2_dark_copy_audit.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-22T21:52:31Z",
+  "command": "py -3.12 experiments/chalmers/code/python/prop2_dark_copy_audit.py -v",
+  "python_version": "3.12.14",
+  "arithmetic_domain": "exact_int_bool_fraction_only",
+  "zero_float_ast_verified": true,
+  "source_path": "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
+  "source_sha256": "bbc2fa62f5e2d323e6232757442fb2786938d44529042dbf79be136b2711adbe",
+  "tests_run": 9,
+  "tests_passed": 9,
+  "test_names": [
+    "test_audit_receipt_binding_when_present",
+    "test_gr_bind_and_sd08_cross_basis_invariance",
+    "test_lexical_revision_fading_qualia_and_non_product",
+    "test_m_refl_18_state_dark_copy",
+    "test_pullback_non_factoring_equivalence",
+    "test_reprobe_comparator_horn",
+    "test_swarm_policy_allowlist_and_role_routing_offline",
+    "test_swarm_secret_redaction_and_receipt_custody_offline",
+    "test_zero_float_ast_hygiene"
+  ],
+  "audit_summary": {
+    "pullback_non_factoring_equivalence": {
+      "total_stalks_checked": 16,
+      "u_factoring_stalks": 4,
+      "separating_stalks": 7,
+      "non_u_factoring_non_separating_stalks": 5,
+      "equivalence_holds": true,
+      "excluding_dark_retaining_lit_null_count": 7,
+      "lit_nonnull_with_both_null_excluded_count": 7
+    },
+    "reprobe_comparator_horn": {
+      "total_models": 16,
+      "parity_inhabited_models": 4,
+      "null_coexistence_models": 2,
+      "both_subj_and_comparator_exclude_null_models": 2,
+      "comparator_horn_forced": true
+    },
+    "m_refl_18_state_dark_copy": {
+      "base_states": 9,
+      "input_symbols": 12,
+      "base_transitions": 108,
+      "lifted_states": 18,
+      "state_word_pairs_checked": 16956,
+      "all_dark_lit_traces_identical": true,
+      "self_audit_detects_fault_z_equally": true
+    },
+    "gr_bind_and_sd08_cross_basis": {
+      "gr_bind_bags_collide": true,
+      "gr_bind_tuples_separate": true,
+      "gr_bind_lifted_invariant": true,
+      "sd08_basis_size": 4,
+      "sd08_bijection_roundtrips": true,
+      "sd08_counts_preserved_across_iso": true,
+      "sd08_lifted_dark_lit_equal": true
+    },
+    "lexical_revision_qualia_coherence_and_non_product": {
+      "omega1_revises_to_haloed": true,
+      "omega2_stays_glowed": true,
+      "lifted_omega1_dark_lit_equal": true,
+      "fading_qualia_without_law_allows_all_dark": true,
+      "fading_qualia_without_law_allows_dark_silicon": true,
+      "fading_qualia_with_law_blocks_unnoticed_gap": true,
+      "product_readout_invariant": true,
+      "e_flip_only_physical_traces_equal": true,
+      "pullback_rebracket_coexistence": true,
+      "non_product_coupled_readout_separates": true,
+      "designated_null_vs_all_null_separation": true,
+      "mute_readout_coupled_step_separates_full_only": true,
+      "exhaustive_4112_systems_checked": 4112,
+      "exhaustive_keeps_bit_systems": 260,
+      "exhaustive_product_factoring_systems": 18,
+      "exhaustive_e_flip_only_witnesses": 246,
+      "exhaustive_mute_readout_coupled_witnesses": 24,
+      "exhaustive_full_trace_iff_holds": true
+    }
+  }
+}
