@@ -1,0 +1,28 @@
+{
+  "provider": "openai",
+  "response_id": "resp_0097c7bcfefb0585006b017722fe6087d2b63ef312c6cf47d7",
+  "model": "gpt-6.2-sol",
+  "requested_model": "gpt-6.2-sol",
+  "reasoning_effort": "xhigh",
+  "max_output_tokens": 64000,
+  "status": "completed",
+  "elapsed_seconds": 406.041,
+  "elapsed_ms": 406040.84,
+  "usage": {
+    "input_tokens": 2817,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 2814,
+      "cache_write_tokens_details": {
+        "ttl_12h_tokens": 0,
+        "ttl_30m_tokens": 2814
+      }
+    },
+    "output_tokens": 36510,
+    "output_tokens_details": {
+      "reasoning_tokens": 20461
+    },
+    "total_tokens": 39327
+  },
+  "schema_json_parsed": true
+}

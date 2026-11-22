@@ -1,0 +1,36 @@
+{
+  "response_id": "resp-7da533a2fb01",
+  "model": "fugu-ultra",
+  "requested_model": "fugu-ultra",
+  "reasoning_effort": "xhigh",
+  "max_output_tokens": 128000,
+  "elapsed_seconds": 1042.802,
+  "elapsed_ms": 1042801.72,
+  "status": "completed",
+  "input_tokens": 1212,
+  "output_tokens": 10044,
+  "total_tokens": 11256,
+  "input_tokens_details": {
+    "cached_tokens": 290,
+    "orchestration_input_cached_tokens": 3983,
+    "orchestration_input_tokens": 21856
+  },
+  "output_tokens_details": {
+    "reasoning_tokens": 8699,
+    "orchestration_output_tokens": 84787
+  },
+  "usage": {
+    "input_tokens": 1212,
+    "input_tokens_details": {
+      "cached_tokens": 290,
+      "orchestration_input_cached_tokens": 3983,
+      "orchestration_input_tokens": 21856
+    },
+    "output_tokens": 10044,
+    "output_tokens_details": {
+      "reasoning_tokens": 8699,
+      "orchestration_output_tokens": 84787
+    },
+    "total_tokens": 11256
+  }
+}

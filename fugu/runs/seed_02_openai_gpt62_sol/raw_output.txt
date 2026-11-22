@@ -1,0 +1,65 @@
+{
+  "derived_under_policy": "SPK-001",
+  "authority_effect": "None",
+  "prompt_family_id": "SEED_02_OPERAD_N2_THREE_SECTOR_PINCH",
+  "generation_id": 0,
+  "status": "DERIVED",
+  "operators_used": [
+    "Op_edge_bell_lift",
+    "Op_partial_trace_BC",
+    "Op_helstrom_nullspace",
+    "Op_completeness_sum"
+  ],
+  "intermediate_bindings": [
+    {
+      "slot_id": "s1",
+      "colour": "(2,1,3) → A: 1 ⊕ 4 ⊕ 1",
+      "expression": "Let |abc⟩ list head occupations on (AB,BC,CA), with left at A for a=c=0 and right for a=c=2. The balanced edge lift is (|0⟩+√2 exp(iφ)|1⟩+exp(2iφ)|2⟩)/2. In |1⟩=Σ_j |j⟩tail|j⟩head/√2, the tail label is the complement of its occupied-copy label. Here u₁=|010⟩ and v₁=|121⟩, so the normalized sector state is (u₁+σ√2 v₁)/√3, with σ=+1 for H₀ and −1 for Hπ. The branches have orthogonal BC supports. Tr_BC |u₁⟩⟨u₁|=1⊕0₄⊕0, and the two split edges at A give Tr_BC |v₁⟩⟨v₁|=0⊕[(I₂/2)⊗(I₂/2)]⊕0. Thus ρ_A,0=ρ_A,π=(1/3)⊕(I₄/6)⊕0."
+    },
+    {
+      "slot_id": "s2",
+      "colour": "(2,3,1) → A: 1 ⊕ 4 ⊕ 1",
+      "expression": "Here u₂=|212⟩ and v₂=|101⟩, so the normalized sector state is (u₂+σ√2 v₂)/√3. The branches have orthogonal BC supports, and their A reductions are 0⊕0₄⊕1 and 0⊕[(I₂/2)⊗(I₂/2)]⊕0, respectively. Thus ρ_A,0=ρ_A,π=0⊕(I₄/6)⊕(1/3)."
+    },
+    {
+      "slot_id": "s3",
+      "colour": "A rank-one effect → peripheral sector constraints",
+      "expression": "For j=1,2, the global Helstrom sign vectors are h_j,±=(u_j±v_j)/√2. Summing the attaining product effects with a fixed A outcome gives E⊗I_BC, where E=|f⟩⟨f|, so ⟨h_j,+|E⊗I_BC|h_j,−⟩=0. The orthogonal BC branch supports remove the cross terms. Twice this matrix element is |ℓ|²−||M||_F²/4 for j=1 and |r|²−||M||_F²/4 for j=2. Hence each outcome obeys |ℓ|²=|r|²=||M||_F²/4. The reduced states alone have zero Helstrom difference; the constraints use the global sign vectors."
+    },
+    {
+      "slot_id": "s4",
+      "colour": "(2,2,2) → common local N=2 POVM",
+      "expression": "Set u₄=(|000⟩+|222⟩)/√2 and v₄=|111⟩. The normalized sector state is (u₄+2σv₄)/√5, with sign vectors (u₄±v₄)/√2. At each vertex use the same eight effects |f_d,s,ε⟩⟨f_d,s,ε|, where f_d,s,ε=(1, ε√2 D_s X^d, (−1)^d)/√8, d∈{0,1}, s,ε∈{−1,+1}, D_s=diag(exp(isπ/4),exp(−isπ/4)), and X=[[0,1],[1,0]]. Matrix rows and columns are the incoming and outgoing matched copy labels. For F=f_A⊗f_B⊗f_C, write L=ℓ_Aℓ_Bℓ_C, R=r_Ar_Br_C, and T=tr(M_AM_BM_C). Then ⟨u₄|F⟩=(L+R)/√2 and ⟨v₄|F⟩=T/√8. Set n=d_A+d_B+d_C and m=s_A+(−1)^d_A s_B+(−1)^(d_A+d_B) s_C. Using XD_s=D_(−s)X, the trace of D_sA X^d_A D_sB X^d_B D_sC X^d_C is zero for odd n and 2 cos(mπ/4)=±√2 for even n, since m∈{−3,−1,1,3}. Thus T=±2(L+R) for every outcome triple, including T=L+R=0 for odd n."
+    }
+  ],
+  "congruence_checks": [
+    {
+      "ideal_id": "IDEAL_TRACE_I6",
+      "lhs": "Σ_d,s,ε |f_d,s,ε⟩⟨f_d,s,ε|. Each outer diagonal sums to 1; the left–right block sums to zero by Σ_d(−1)^d=0; the outer–middle blocks cancel by Σ_ε ε=0. The four matrices K_d,s=√2 D_s X^d obey tr(K_d,s† K_d′,s′)=4δ_dd′δ_ss′, so the middle block sums to (1/4)Σ_d,s |vec K_d,s⟩⟨vec K_d,s|=I₄.",
+      "rhs": "I₁ ⊕ I₄ ⊕ I₁, with block traces (1,4,1). Each individual effect has trace 3/4.",
+      "verdict": "PASS"
+    },
+    {
+      "ideal_id": "IDEAL_SECTOR_ATTAINMENT",
+      "lhs": "In (2,2,2), T²=4(L+R)² by s4. For both peripheral sectors, use B vectors g=(p,bp)/√2 and C vectors h=(D_+q,cq)/√2, where p=(1,η)ᵀ/√2, q=(1,ν)ᵀ/√2, and η,ν,b,c∈{−1,+1}. Each side has four orthonormal vectors. Its two blocks are ordered by which edge is split: incoming, then outgoing, in either local number 1 or 3. Put W=qᵀD_+p. For F=f⊗g⊗h, ⟨u_j|F⟩=b a_j W/(2√2), with a₁=ℓ and a₂=r, while ⟨v_j|F⟩=ε c ℓ qᵀD_sX^d p/(2√2). Since qᵀD_sX^d p=η^d s^((1−ην)/2)W and r=(−1)^dℓ, the two amplitudes agree up to sign in each peripheral sector.",
+      "rhs": "For every product outcome F in each of the three sectors, ⟨u_j+v_j|F⟩⟨u_j−v_j|F⟩=0. Assign an outcome to its supported sign; an outcome supported on neither sign can be assigned either way.",
+      "verdict": "PASS"
+    }
+  ],
+  "terminal_witness": "|ℓ_x|²=|r_x|²=||M_x||_F²/4; f_d,s,ε=(1, ε√2 D_s X^d, (−1)^d)/√8; Σ_d,s,ε |f_d,s,ε⟩⟨f_d,s,ε|=I₆; [tr(M_AM_BM_C)]²=4(ℓ_Aℓ_Bℓ_C+r_Ar_Br_C)²; ∀j∈{1,2,4}, ⟨u_j+v_j|F⟩⟨u_j−v_j|F⟩=0.",
+  "candidate_antibodies_mined": [
+    "Do not substitute the zero reduced-state difference for the global sector Helstrom difference.",
+    "For a rank-one product outcome, equality of branch-amplitude moduli is insufficient: the two amplitudes must agree up to a sign."
+  ],
+  "self_grade": {
+    "evidence_level": "F2",
+    "narrowest_defensible_claim": "For the balanced two-copy edge lift, the peripheral sectors force the stated norm equalities, and the same eight local N=2 effects at every vertex attain all three sector optima with the given peripheral completions.",
+    "weakest_step": "The product contractions depend on using matched endpoint copy labels; in an occupied-copy basis the tail label must be flipped.",
+    "seed_allows_refutation": true
+  },
+  "best_three_next_moves": [
+    "Replay the two peripheral partial traces in the occupied-copy basis.",
+    "Check the eight-effect completeness sum including the off-diagonal blocks.",
+    "Replay the sign-overlap equations for the peripheral outcomes and both central parities."
+  ]
+}
