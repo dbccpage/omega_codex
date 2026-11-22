@@ -29,22 +29,20 @@ from pathlib import Path
 from types import ModuleType
 
 
-def _load_ghz_probe_module() -> ModuleType:
+def _load_sibling_module(mod_name: str) -> ModuleType:
     for key in (
-        "experiments.chalmers.code.python.unified_ghz_bell_probe",
-        "unified_ghz_bell_probe",
+        f"experiments.chalmers.code.python.{mod_name}",
+        mod_name,
     ):
         existing = sys.modules.get(key)
         if existing is not None:
             return existing
     try:
-        from experiments.chalmers.code.python import unified_ghz_bell_probe as pkg_mod
-
-        return pkg_mod
+        pkg = importlib.import_module(f"experiments.chalmers.code.python.{mod_name}")
+        return pkg
     except ImportError:
         pass
-    mod_name = "unified_ghz_bell_probe"
-    mod_path = Path(__file__).resolve().with_name("unified_ghz_bell_probe.py")
+    mod_path = Path(__file__).resolve().with_name(f"{mod_name}.py")
     spec = importlib.util.spec_from_file_location(mod_name, mod_path)
     if spec is None or spec.loader is None:
         raise ImportError(f"Unable to load {mod_path}")
@@ -58,7 +56,8 @@ def _load_ghz_probe_module() -> ModuleType:
     return mod
 
 
-verify_ghz_receipt_file = _load_ghz_probe_module().verify_receipt_file
+verify_ghz_receipt_file = _load_sibling_module("unified_ghz_bell_probe").verify_receipt_file
+verify_sd_receipt_file = _load_sibling_module("sustained_difference_calculus").verify_receipt_file
 
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
@@ -83,11 +82,32 @@ LEAN_MODULES = (
     "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
     "experiments/chalmers/lean4/GhzBellSeparation.lean",
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
+    "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
+    "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
 )
+
+PRESERVED_STD_LEAN_MODULES = frozenset(
+    {
+        "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
+    }
+)
+
+QM_PATH_INTEGRAL_HISTORY_COMMIT = "cb6c5f298154d7af588a67f7db94a15546ff66a8"
+
+QM_PATH_INTEGRAL_HISTORY_BLOBS = {
+    "experiments/chalmers/sources/qm_path_integral_projection/code/finite_projection.py": "c98d20da6b44103d0c6bc93fafaddf9a6383f883",
+    "experiments/chalmers/sources/qm_path_integral_projection/code/tests/test_finite_projection.py": "2e17b35f4328aee2782211f3919c107d2576e9f5",
+    "experiments/chalmers/sources/qm_path_integral_projection/docs/sources.md": "5264c1c6d89b4828d0c00dd42033d066ad10817b",
+    "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean": "900e37520aee26e01be62f90a509cfe532be3ad1",
+    "experiments/chalmers/sources/qm_path_integral_projection/paper.md": "ffb626c8bcc53a9961afc41605fc597fd69069cf",
+    "experiments/chalmers/sources/qm_path_integral_projection/paper_change_log.md": "4455a400b6949c68a9bdb360e11e60848b9ea708",
+    "experiments/chalmers/sources/qm_path_integral_projection/paper_claim_ledger.md": "1d66c25f88ee36e5469a32ec6eaef6644740a554",
+}
 
 ZERO_FLOAT_PYTHON_FILES = (
     "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
+    "experiments/chalmers/code/python/sustained_difference_calculus.py",
     "experiments/chalmers/code/python/check_unified_package.py",
 )
 
@@ -101,8 +121,10 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/lean4/README.md",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
+    "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
+    "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
 )
 
 LINK_CHECK_EXPLICIT_FILES = (
@@ -113,6 +135,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/lean4/README.md",
     "experiments/chalmers/reviews/README.md",
     "experiments/chalmers/code/rust/README.md",
+    "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
 )
 
 TRACKED_PACKAGE_FILES = (
@@ -126,26 +149,32 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
     "experiments/chalmers/lean4/GhzBellSeparation.lean",
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
+    "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
+    "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
     "experiments/chalmers/docs/Chalmers_condensed.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
+    "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
     "experiments/chalmers/code/python/verify_paper.py",
     "experiments/chalmers/code/python/correction_carriers.py",
     "experiments/chalmers/code/python/classical_control.py",
     "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
+    "experiments/chalmers/code/python/sustained_difference_calculus.py",
     "experiments/chalmers/code/python/check_unified_package.py",
     "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
     "experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json",
+    "experiments/chalmers/evidence/sustained_difference_calculus_receipt.json",
     "experiments/chalmers/evidence/unified_lean4_receipt.json",
     "experiments/chalmers/sources/chalmers_v1/paper_v1.md",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper.md",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper_claim_ledger.md",
     "experiments/chalmers/sources/gerunds_reunion_astra/tools/check_paper.py",
+    *sorted(QM_PATH_INTEGRAL_HISTORY_BLOBS),
 )
 
 FORBIDDEN_CLAIM_HYGIENE_PATTERNS = (
@@ -287,18 +316,27 @@ def check_zero_float_ast() -> dict[str, object]:
     }
 
 
-def verify_wave2_python_receipts(sa_replay_tests_ran: int) -> dict[str, object]:
+def verify_wave2_python_receipts(
+    sa_replay_tests_ran: int,
+    sd_replay_tests_ran: int,
+) -> dict[str, object]:
     ghz_receipt_path = CHALMERS_ROOT / "evidence" / "unified_ghz_bell_probe_receipt.json"
     sa_receipt_path = (
         CHALMERS_ROOT / "evidence" / "self_awareness_revision_audit_receipt.json"
+    )
+    sd_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "sustained_difference_calculus_receipt.json"
     )
     if not ghz_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 2A receipt: {ghz_receipt_path}")
     if not sa_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 2B receipt: {sa_receipt_path}")
+    if not sd_receipt_path.exists():
+        raise PackageGateError(f"Missing Wave 7 receipt: {sd_receipt_path}")
 
     try:
         verify_ghz_receipt_file(ghz_receipt_path)
+        verify_sd_receipt_file(sd_receipt_path)
     except ValueError as exc:
         raise PackageGateError(str(exc)) from exc
 
@@ -336,12 +374,36 @@ def verify_wave2_python_receipts(sa_replay_tests_ran: int) -> dict[str, object]:
             "Invalid generation vs full-replay test accounting in self_awareness_revision_audit_receipt.json"
         )
 
+    sd_payload = json.loads(sd_receipt_path.read_text(encoding="utf-8"))
+    sd_gen_run = sd_payload.get("generation_tests_run")
+    sd_gen_passed = sd_payload.get("generation_tests_passed")
+    sd_post_chk = sd_payload.get("post_write_binding_check")
+    sd_replay_meta = sd_payload.get("full_suite_replay")
+    if (
+        sd_gen_run != 7
+        or sd_gen_passed != 7
+        or not isinstance(sd_post_chk, dict)
+        or sd_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(sd_replay_meta, dict)
+        or sd_replay_meta.get("executed_during_generation") is not False
+        or sd_replay_meta.get("total_test_count") != 9
+        or sd_replay_meta.get("replay_only_test_count") != 2
+        or sd_replay_tests_ran != sd_replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in sustained_difference_calculus_receipt.json"
+        )
+
     return {
         "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
         "self_awareness_generation_tests_passed": int(gen_passed),
         "self_awareness_post_write_binding_verified": True,
         "self_awareness_full_replay_tests_passed": int(sa_replay_tests_ran),
+        "sustained_difference_receipt_sha256": sha256_file(sd_receipt_path),
+        "sustained_difference_generation_tests_passed": int(sd_gen_passed),
+        "sustained_difference_post_write_binding_verified": True,
+        "sustained_difference_full_replay_tests_passed": int(sd_replay_tests_ran),
     }
 
 
@@ -454,9 +516,10 @@ def check_standalone_lean_modules(
         cleaned = strip_lean_comments(raw)
 
         imports = re.findall(r"^\s*import\s+([A-Za-z0-9_.]+)", cleaned, flags=re.M)
-        if imports != ["Init"]:
+        expected_imports = ["Std"] if rel in PRESERVED_STD_LEAN_MODULES else ["Init"]
+        if imports != expected_imports:
             raise PackageGateError(
-                f"{rel} must use 'import Init' only, found imports: {imports}"
+                f"{rel} must use 'import {expected_imports[0]}' only, found imports: {imports}"
             )
 
         for bad_tok in (r"\bsorry\b", r"\bsorryAx\b", r"\badmit\b", r"^\s*axiom\b"):
@@ -673,8 +736,8 @@ def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, o
     seen_ids: set[str] = set()
     status_counts: dict[str, int] = {st: 0 for st in sorted(REQUIRED_LEDGER_STATUSES)}
 
-    row_prefix_re = re.compile(r"^\|\s*(?:CH|GR|QP|UM)-")
-    id_cell_re = re.compile(r"^((?:CH|GR|QP|UM)-[A-Z0-9-]+)\s+<a id=\"([^\"]+)\"></a>$")
+    row_prefix_re = re.compile(r"^\|\s*(?:CH|GR|PI|QP|SD|UM)-")
+    id_cell_re = re.compile(r"^((?:CH|GR|PI|QP|SD|UM)-[A-Z0-9-]+)\s+<a id=\"([^\"]+)\"></a>$")
 
     for line_no, line in enumerate(lines, 1):
         if not row_prefix_re.match(line):
@@ -733,7 +796,7 @@ def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, o
             f"paper_claim_ledger.md missing required status categories: {missing_statuses}"
         )
 
-    for prefix in ("CH-", "GR-", "QP-", "UM-"):
+    for prefix in ("CH-", "GR-", "PI-", "QP-", "SD-", "UM-"):
         if not any(c["id"].startswith(prefix) for c in claims):
             raise PackageGateError(
                 f"paper_claim_ledger.md missing claim family {prefix}*"
@@ -951,6 +1014,18 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
     commands.extend(
         [
             (
+                "qm_path_integral_projection_tests",
+                [
+                    py,
+                    "-m",
+                    "unittest",
+                    "discover",
+                    "-s",
+                    "experiments/chalmers/sources/qm_path_integral_projection/code/tests",
+                    "-v",
+                ],
+            ),
+            (
                 "unified_ghz_bell_probe.py",
                 [
                     py,
@@ -966,18 +1041,45 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                     "-v",
                 ],
             ),
+            (
+                "sustained_difference_calculus.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/sustained_difference_calculus.py",
+                    "-v",
+                ],
+            ),
         ]
     )
+
+    if verify_history:
+        for rel, expected_blob in sorted(QM_PATH_INTEGRAL_HISTORY_BLOBS.items()):
+            blob_res = run_checked_command(
+                f"git-hash-object {rel}", ["git", "hash-object", rel], REPO_ROOT
+            )
+            actual_blob = str(blob_res["stdout"]).strip()
+            if actual_blob != expected_blob:
+                raise PackageGateError(
+                    f"Historical cb6c5f298 blob mismatch for {rel}: got {actual_blob}, expected {expected_blob}"
+                )
 
     executed: list[dict[str, object]] = []
     reunion_claim_rows_verified = 0
     self_awareness_replay_tests_ran = 0
+    sustained_difference_replay_tests_ran = 0
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
         if label == "reunion_check_paper.py":
             m = re.search(r"Verified\s+(\d+)\s+claim rows", str(res["stdout"]))
             if m:
                 reunion_claim_rows_verified = int(m.group(1))
+        if label == "qm_path_integral_projection_tests":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 8 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 8 non-skipped tests in qm_path_integral_projection tests, got:\n{combined_out[-300:]}"
+                )
         if label == "self_awareness_revision_audit.py":
             combined_out = f"{res['stdout']}\n{res['stderr']}"
             m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
@@ -986,6 +1088,14 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                     f"Expected 10 non-skipped tests in self_awareness_revision_audit.py replay, got:\n{combined_out[-300:]}"
                 )
             self_awareness_replay_tests_ran = int(m_ran.group(1))
+        if label == "sustained_difference_calculus.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 9 non-skipped tests in sustained_difference_calculus.py replay, got:\n{combined_out[-300:]}"
+                )
+            sustained_difference_replay_tests_ran = int(m_ran.group(1))
         executed.append(
             {
                 "label": label,
@@ -1001,6 +1111,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "verify_history_enabled": verify_history,
         "reunion_archive_claim_rows_verified": reunion_claim_rows_verified,
         "self_awareness_replay_tests_ran": self_awareness_replay_tests_ran,
+        "sustained_difference_replay_tests_ran": sustained_difference_replay_tests_ran,
         "suites": executed,
     }
 
@@ -1154,7 +1265,8 @@ def main(argv: list[str] | None = None) -> int:
         hygiene_summary = scan_claim_hygiene_and_terms()
         python_suites = run_all_python_suites(verify_history=args.verify_history)
         wave2_receipts = verify_wave2_python_receipts(
-            sa_replay_tests_ran=int(python_suites["self_awareness_replay_tests_ran"])
+            sa_replay_tests_ran=int(python_suites["self_awareness_replay_tests_ran"]),
+            sd_replay_tests_ran=int(python_suites["sustained_difference_replay_tests_ran"]),
         )
         lean_gate = check_standalone_lean_modules(
             write_lean_receipt=bool(args.write_lean_receipt)
@@ -1233,12 +1345,12 @@ def main(argv: list[str] | None = None) -> int:
 
     print("status: PASS")
     print(
-        f"Python suites passed: {python_suites['suites_executed']}/8 "
+        f"Python suites passed: {python_suites['suites_executed']}/{python_suites['suites_executed']} "
         f"(verify_history={args.verify_history}, "
         f"reunion_claims={python_suites['reunion_archive_claim_rows_verified']})"
     )
     print(
-        f"Zero-float AST gate passed: {len(ast_gate['files_checked'])}/3 Python verifiers"
+        f"Zero-float AST gate passed: {len(ast_gate['files_checked'])}/{len(ZERO_FLOAT_PYTHON_FILES)} Python verifiers"
     )
     print(
         f"Standalone Lean 4.33.0 passed: {lean_gate['module_count']} modules, "
