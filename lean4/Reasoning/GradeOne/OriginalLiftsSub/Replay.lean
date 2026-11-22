@@ -42,10 +42,11 @@ private def artifacts (stem : FilePath) (partitioned : Bool := false) : ImportAr
   else ⟨#[#[stem.addExtension "olean"]]⟩
 
 private def compile (lean tmp src : FilePath) (name : Name) (imports : Imports)
-    (out : Option FilePath := none) (isModule := false) : IO IO.Process.Output := do
+    (out : Option FilePath := none) (isModule := false) (json := false) : IO IO.Process.Output := do
   let setup := tmp / "module.setup.json"
   IO.FS.writeFile setup (toJson ({ name, isModule, importArts := imports } : ModuleSetup)).compress
-  let args := #[s!"--setup={setup}"] ++ (out.map (fun p => #["-o", (p.addExtension "olean").toString])).getD #[]
+  let args := if json then #["--json", s!"--setup={setup}"] else #[s!"--setup={setup}"]
+  let args := args ++ (out.map (fun p => #["-o", (p.addExtension "olean").toString])).getD #[]
   return ← process lean.toString (args.push src.toString) src.parent
 
 private inductive Stage where | stock | coreOnly | repaired
@@ -59,6 +60,15 @@ private def Stage.label : Stage → String
 private def targets := [(4640, "guardrail_rejects_before_primary"), (4643, "primary_decrease_accepts"),
   (4644, "primary_increase_rejects"), (4645, "secondary_increase_rejects")]
 
+private def checkOwners (worksheet : FilePath) (receipt : String) : IO Unit := do
+  let rows := (← IO.FS.readFile worksheet).splitOn "\n" |>.map (fun row => row.trimAscii.toString.splitOn "\t")
+  for (id, name) in targets do
+    let assigned := rows.filter fun fields => fields.head? == some s!"OWE-{id}"
+    let [[_, _, "original-host", path, label]] := assigned
+      | throw <| IO.userError s!"missing, duplicate or malformed worksheet assignment for OWE-{id}"
+    unless path == receipt && label == name do
+      throw <| IO.userError s!"incorrect receipt or declaration for OWE-{id}: {path}, {label}"
+
 private def expectedAudit (stage : Stage) : List String := Id.run do
   let core := stage != .stock
   let fixed := stage == .repaired
@@ -70,7 +80,15 @@ private def expectedAudit (stage : Stage) : List String := Id.run do
     line "Reasoning.GradeOne.OriginalLiftsSub.subFieldsProp" core,
     line "Reasoning.GradeOne.OriginalLiftsSub.sub_fields" fixed]
   return coreRows ++ targets.flatMap fun (id, name) =>
-    [line s!"Reasoning.GradeOne.OriginalLiftsSub.prop{id}" core, line name (fixed || (core && (id == 4640 || id == 4643)))]
+    let unchangedProof := id == 4640 || id == 4643
+    [line s!"Reasoning.GradeOne.OriginalLiftsSub.prop{id}" core, line name (fixed || (core && unchangedProof))]
+
+-- Parse the whole JSON stream so a second diagnostic cannot hide behind the expected refusal.
+private def onlyRefusal (result : IO.Process.Output) (reason : String) : Bool := Id.run do
+  if result.exitCode != 1 || !result.stderr.trimAscii.isEmpty then return false
+  let .ok msg := Json.parse result.stdout | return false
+  return (msg.getObjValAs? String "severity").toOption == some "error" &&
+    (msg.getObjValAs? String "data").toOption == some reason
 
 private def audit (lean root tmp src : FilePath) (imports : Imports) (stage : Stage) : IO String := do
   let liftsOut := tmp / "Lifts"
@@ -84,15 +102,16 @@ private def audit (lean root tmp src : FilePath) (imports : Imports) (stage : St
   unless lines == expectedAudit stage do
     throw <| IO.userError s!"unexpected axiom report at {stage.label}:\n{raw}"
   let report := s!"{stage.label}\n{String.intercalate "\n" lines}\n"
-  let replay ← compile lean tmp (root / support / "KernelReplay.lean") `Reasoning.GradeOne.OriginalLiftsSub.KernelReplay
-    (imports.insert auditName (artifacts auditOut))
+  let replay ← compile lean tmp (root / support / "KernelReplay.lean")
+    `Reasoning.GradeOne.OriginalLiftsSub.KernelReplay (imports.insert auditName (artifacts auditOut))
+    (json := stage != .repaired)
   if stage == .repaired then
     let msg := (← successful replay).trimAscii.toString
     unless msg.startsWith "kernel rechecked 14 roots from " do throw <| IO.userError msg
     return report ++ msg
   else
     let reason := "axiom outside the allowlist: Classical.choice"
-    unless replay.exitCode != 0 && (replay.stdout ++ replay.stderr).contains reason do
+    unless onlyRefusal replay reason do
       throw <| IO.userError s!"expected kernel replay to refuse: {replay.stdout}{replay.stderr}"
     return report ++ "Proof closure refused: " ++ reason
 
@@ -103,11 +122,12 @@ def run (root tmp lean : FilePath) (client : Option FilePath) : IO Unit := do
   let sysroot : FilePath := (← successful (← process lean.toString #["--print-prefix"])).trimAscii.toString
   let coreSrc := sysroot / "src/lean"
   let archived := root / "lean4" / lifts
-  let receipt := root / "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json"
+  let receipt := "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json"
+  checkOwners (root / "dag/derivations/integration/agent3_grade_one_fixtures/WORKSHEET.tsv") receipt
   checkBlob (coreSrc / basic) "9722e2373e6d49b7ec3e635a6125af895c9940b0"
   checkBlob (coreSrc / lemmas) "deed71ffd85ff032cc36811c1f33775fa8f6c139"
   checkBlob archived "98898cc4d06e69a2275a6ee2235f801428c6ab53"
-  checkBlob receipt "adcfffc599f4c57d87798e9dd0144438a89f27c5"
+  checkBlob (root / receipt) "adcfffc599f4c57d87798e9dd0144438a89f27c5"
   let stock ← audit lean root tmp archived {} .stock
 
   copy (coreSrc / basic) (tmp / basic)
