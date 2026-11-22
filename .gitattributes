@@ -649,3 +649,5 @@ lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
 /dag/derivations/integration/grade_three_identification/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one_final/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one_final/*.tsv text eol=lf
+/dag/derivations/integration/agent4_grade_two_genesis/lakefile.toml text eol=lf
+/dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv text eol=lf
