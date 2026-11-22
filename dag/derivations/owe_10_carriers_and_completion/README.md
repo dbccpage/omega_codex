@@ -18,7 +18,9 @@ The completed Agent 1 effort worksheet records row 463 as Grade 5 (frontier, ope
 
 ## Before the first proof attempt
 
-Draw the map from an actual state to its readings modulo 2, 4, 8 and 16. The integer 11 produces the inverse-of-three prefix `(1,3,3,11)` at those levels. For all levels the same claim would require `3m=1` for one integer `m`. Use the change in quantifier as the first review test.
+Start at `10-A`. The N23/N25 owner leaves the carrier and parts of the target unspecified. Quote what it actually states. Label each proposed profile relation or closure statement and name its observation family, state type X and codomain. An unspecified target returns to specification. Open three separate questions about observable growth, tower selection and realization in X. [Search tasks and return terms](../integration/grade5_directed_search/README.md)
+
+Reuse `mixed_prefix` and `mixed_first_extra_branch` for a tower that triples after a chosen cutoff. Binary fibers also admit the four-element Boolean group, which lacks an element of order four. For realization, 11 produces (1,3,3,11) modulo (2,4,8,16). A single integer realizing every inverse-three prefix would satisfy 3m=1. Use `integer_control` and `inverse_three_prefix_limit` to keep these quantifiers visible.
 
 - **Finite agreement looks like completion.** Test every proposed closure principle on the integer carrier. A rule that accepts every finite prefix can still miss a complete thread.
 - **A convenient tower chooses the answer.** Hold all stages through a chosen level fixed, then switch the multiplier from two to three. Ask exactly which source operation detects the switch.
@@ -26,26 +28,26 @@ Draw the map from an actual state to its readings modulo 2, 4, 8 and 16. The int
 
 ## Weekly milestones
 
-Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are Friday review targets. Each row describes evidence to bring to that review. Track vertex supply and realization of threads independently at the week 13 review.
+Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are Friday review targets. Each row describes evidence to bring to that review. Track growth, tower selection and realization independently at the week 13 review.
 
 | Week | Review by | Expected evidence |
 | --- | --- | --- |
-| 1 | 2026-11-27 | Transcribe the N23 profile, N25 closure and N26 completeness claims from the OWE-10 record. Give each a source, type and unfinished implication. |
+| 1 | 2026-11-27 | Quote the N23/N25/N26 owner. Separate its conditional results and gaps from proposed typed targets for profiles, growth, closure and realization. Seek agreement on X and its observations before searching a target (10-A). |
 | 2 | 2026-12-04 | Reproduce the two- and three-vertex obstructions. Write the observable certificate that would distinguish a genuinely fresh vertex from a new label. |
-| 3 | 2026-12-11 | Define a candidate finite-stage state, its observations, and the bonding map. Exhibit two states with identical coarse readings and distinct fine readings. |
+| 3 | 2026-12-11 | Try both a cyclic stage of order four and the Boolean square. Exhibiting two-element fibers prices branching. Test whether a source rule also selects the stage structure (10-C). |
 | 4 | 2026-12-18 | Check the inverse-of-three prefix by hand and with exact modular arithmetic. Keep the integer and full-thread carriers side by side for all later tests. |
 | 5 | 2026-12-25 | Locate the first earlier operation that could extend a carrier. Express it as a rule taking a reachable presentation to another reachable presentation. |
 | 6 | 2027-01-01 | Try the rule on the split dynamics and on overlapping probes from the existing finite-terms study. Record exactly which independence term each trial uses. |
 | 7 | 2027-01-08 | Follow a candidate through two consecutive extensions. Show old observations commute with inclusion and the new point is distinguishable at the fine stage. |
 | 8 | 2027-01-15 | Review the construction for arbitrary repetitions. If fresh vertices enter through `Fin (n+1)` in the conclusion by construction, report the missing generation law and continue on conditional terms. |
 | 9 | 2027-01-22 | Recover from DER-67 the named-generator rule that forces doubling under strict growth. Make a ledger of which earlier terms imply that rule. |
-| 10 | 2027-01-29 | Use a mixed tower that agrees through level L and then triples. Prove which observed finite identities survive and which candidate generator law fails. |
+| 10 | 2027-01-29 | Apply the existing arbitrary-cutoff mixed-tower result to the proposed generator. Show which source term excludes the first extra branch, or keep that tower. |
 | 11 | 2027-02-05 | State the stage maps out of the original state carrier X. Let each actual state yield compatible residues. Prove that this defines the map X → Thread. |
 | 12 | 2027-02-12 | Audit N23 separately. For the proposed observation family compare equality of profiles with mutual comparability and identify where reflexivity and transitivity enter. |
-| 13 | 2027-02-19 | Run the midpoint decision on two questions independently. Can the source force growth? Can it realize every compatible family? Publish a two-column status with witnesses. |
+| 13 | 2027-02-19 | Report three independent verdicts for growth, tower selection and realization. Attach the first missing law or a witness to each. Mark any proposed N23/N25 specification still awaiting a source. |
 | 14 | 2027-02-26 | State full realization as surjectivity of the map from X. Test the statement on integer X and on the full thread carrier using the same bonding maps. |
 | 15 | 2027-03-05 | Use the existing inverse-of-three theorem to reject a rule that infers surjectivity solely from finite prefix realization and separation. |
-| 16 | 2027-03-12 | Trace the coordinatewise stabilization criterion from the tower follow-up to an earlier repair or retention rule. Record the exact hypothesis needed to produce an element of X. |
+| 16 | 2027-03-12 | Use stable_coordinates_have_limit to locate the limit. Check singleton_cones_iff_onto and the natural-thread inclusion premise of closed_iff_onto. Identify the map returning a state of X (10-D/E). |
 | 17 | 2027-03-19 | Try to lift a nested family of nonempty prefix constraints to one state. Identify any use of choice, compactness or closure of the actual image. |
 | 18 | 2027-03-26 | Test the best candidate on a proper dense image with a complete answer space. Record whether its limit belongs to X or only to the completion. |
 | 19 | 2027-04-02 | Fix the topology before using character duality. Compare the discrete dyadic group and its circle embedding on the same finite stages, following OWE-47. |
@@ -59,4 +61,4 @@ Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are
 
 ## Six-month decision
 
-The positive endpoint includes an actual supply of distinct vertices and a realization theorem for states of the source system on the declared tower. A finite-positive result plus a verified proper dense image is a publishable obstruction to the stronger claim. Record a separate status for the topological reading.
+The positive endpoint includes an actual supply of distinct vertices and a realization theorem for states of the source system on the declared tower. A finite-positive result plus a verified proper dense image records an obstruction to surjectivity on that carrier. Record a separate status for the topological reading.

@@ -18,7 +18,9 @@ The completed Agent 1 effort worksheet records row 462 as Grade 5 (frontier, ope
 
 ## Before the first proof attempt
 
-Put the DER-9149 licensing test beside two presentations that both emit `<>`. Give one a two-fiber report and the other a singleton carrier. The bytes agree. Write down the first rule of the proposed interpretation that can distinguish these cases. If there is none, keep that pair for the negative argument.
+Start at `05-A`. Freeze the frame, the scope operations and the observations each party may perform. `Licensed` already includes `UniqueFibers`. The singleton can interpret the frame-only interface. If the report table or licence verdict is exposed, try that observation against the split carrier first. Reuse `FirstThings.inscription_underdetermines_floor` for the raw inscription. The frontier is the first earlier rule that forces a split on this interface. [Search tasks and return terms](../integration/grade5_directed_search/README.md)
+
+`05-C` tests the transfer off the checker's carrier. Given accepted bits, a surjection `index : Fin bits.length → X` and `report (index i) = bits.get i`, the unique index for each bit maps to an occupant. Lift any other occupant through the surjection and use indexed uniqueness. Without coverage, the table [false, true] can name a,b and miss c with the same report as a. Keep separate the party that binds the two tables and the party that checks coverage.
 
 - **Circular decoding.** Replacing the two byte positions by two semantic endpoints already spends the distinction. Require a rule connecting syntax positions to participants’ reports, and test a carrier with two byte positions but one reported occupant.
 - **Hidden pointing or choice.** Complement the Boolean report and interchange the two ends before reviewing any construction. An unordered result should survive the swap. Executable endpoint data get a separate statement.
@@ -30,12 +32,12 @@ Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are
 
 | Week | Review by | Expected evidence |
 | --- | --- | --- |
-| 1 | 2026-11-27 | List the input and output types of DER-9143, DER-9148, DER-9149 and DER-9150. Mark the first supplied carrier, scope and endpoint function in each. |
+| 1 | 2026-11-27 | Trace DER-9143/9148/9149/9150. Freeze the shared operations, visible fields and equality of traces before comparing carriers. Mark where scope, distinction and an executable endpoint enter (05-A). |
 | 2 | 2026-12-04 | Write a one-page contract for receipt at one site. Give an example for arrival, a rejected frame, and absence of any event. |
 | 3 | 2026-12-11 | Define the unordered target and its exchange action using the existing occurrence owner. Give separate signatures for a proof in `Prop` and returned endpoint data. |
-| 4 | 2026-12-18 | Hand-evaluate the singleton and split presentations on the same frame. Retain the two traces, report fibers and all declarations on which they disagree. |
-| 5 | 2026-12-25 | Define exactly what two source presentations must agree on to count as indistinguishable. Check that differing scope strings are detected if scope is observable. |
-| 6 | 2027-01-01 | Run the existing receipt and scope fixtures. Tag each field of the four licensed cases by who supplies it and what a peer can check. |
+| 4 | 2026-12-18 | Under the frozen signature, check both models premise by premise. Return a pair with equal traces or one permitted separating observation (05-B). |
+| 5 | 2026-12-25 | Attempt the forward coverage bridge on X (05-C). Remove surjectivity and test the unseen third occupant. Price a returned endpoint separately from unique existence in Prop (05-D). |
+| 6 | 2027-01-01 | Ablate the licence terms (05-E). For pairs (a,b),(b,c),(c,a), check local distinctness, a common filling, failure of a Boolean two-colouring and conflicting partners for a (05-F). |
 | 7 | 2027-01-08 | Search the OWE-02 and DER-14100 routes for a construction of a split. Return a dependency trace ending at its first supplied witness or an earlier rule. |
 | 8 | 2027-01-15 | Decide whether either interpretation from week 4 violates an earlier rule. Remove invalid examples. Advance a positive candidate only with its rule and provenance written down. |
 | 9 | 2027-01-22 | Encode the common receipt interface and the two interpretations in Lean, using the existing literal and occurrence types. |
@@ -49,7 +51,7 @@ Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are
 | 17 | 2027-03-19 | Compare two sites that reuse a scope identifier. Exhibit the misbinding or prove which binding rule excludes it. |
 | 18 | 2027-03-26 | Try one additional term at a time, such as a complete bound report. State which failed examples it excludes and how a party could supply it. |
 | 19 | 2027-04-02 | Test whether the surviving term already contains endpoint selection in disguise. Use the two-element exchange automorphism as the control. |
-| 20 | 2027-04-09 | Use DER-9150 on a supplied family with a collapsing link. Identify the exact boundary between a local licence and a compatible joint interpretation. |
+| 20 | 2027-04-09 | Apply DER-9150 to the triangle and a collapsing link. Identify conditions for a single partner to descend and, separately, for a common orientation. |
 | 21 | 2027-04-16 | Implement the bounded comparison in the existing Rust receipt test family. Have it report the two inputs and the first different observable. |
 | 22 | 2027-04-23 | Mutate scope matching, fiber uniqueness and orientation independently. Require a named example to catch each mutation. |
 | 23 | 2027-04-30 | Replay the narrow Lean proof and Rust controls from a clean checkout. Record revision, commands, source hashes, verdicts and proof dependencies. |

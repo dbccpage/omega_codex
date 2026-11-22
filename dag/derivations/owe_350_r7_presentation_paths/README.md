@@ -18,7 +18,9 @@ The completed Agent 1 effort worksheet records row 2 as Grade 5 (frontier, open-
 
 ## Before the first proof attempt
 
-Make two XOR certificates with the same input and output presentation. Decode their effects on `false`. If the only observable output is the Boolean acceptance bit, both yield the same output. That is an immediate test of whether the proposed interface exposes the certificate needed for transport.
+Start at `350-A`. The reach checker receives the rule list, endpoints and certificate. Record whether the consumer retains the accepted word or only its Boolean verdict. Freeze the eligible rules and state which invariant each must preserve before searching for transport. As a negative control, supplying a new rewrite from the code of P to the code of a nonisomorphic Q can make reach succeed. Inspect the surviving certificate to see whether a carrier and readout action can actually be recovered. [Search tasks and return terms](../integration/grade5_directed_search/README.md)
+
+Check both directions. Decoding an encoded isomorphism must recover both maps even on unused readout symbols. Re-encoding a decoded path needs a derivable congruence compatible with composition. Inserting an identity step should be harmless, while the two XOR loops have distinct actions. Adjacent transpositions acting on enumerated tables offer a candidate finite syntax. Connecting those generators and relations to eligible R7 rules is a further obligation.
 
 - **Assuming the desired equivalence by definition.** Treat `WPath` and `ExplicitPresIso` as reference results. Require an object-language derivation and a sound interpretation of its rules for every constructed path.
 - **Mistaking common verdicts for equal paths.** Keep accepted proof data available after checking. Compare paths by their declared equality and by their action, including off-image readout values.
@@ -30,14 +32,14 @@ Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are
 
 | Week | Review by | Expected evidence |
 | --- | --- | --- |
-| 1 | 2026-11-27 | Read the word-input interface of DER-703 and list the syntax, checker result and retained certificate. Identify which objects a future transport evaluator could actually access. |
+| 1 | 2026-11-27 | Freeze the eligible R7 rule list or schema, semantic invariant and retained fields of encodeInput. Try an added target-specific rewrite between nonisomorphic presentations (350-A). Record any missing rule authority. |
 | 2 | 2026-12-04 | Copy the observer fields and preservation laws into a comparison table across Lean, Agda and the proposed R7 judgment. Mark the source of each field. |
-| 3 | 2026-12-11 | Build the smallest XOR identity and flip fixtures. Record their distinct action on `false` alongside a rigid one-element positive control. |
+| 3 | 2026-12-11 | Independently enumerate maps for a rigid singleton, XOR, and a singleton whose constant readout z leaves u,v unused and zero holds exactly at z. Check counts 1, 2, 2 and retain the maps (350-B). |
 | 4 | 2026-12-18 | Specify the two comparison maps and both desired inverse laws. Declare which equality is used for words, paths, maps and homotopies. |
 | 5 | 2026-12-25 | Design codes for finite carrier tables, readouts and zero predicates. Check decoding after relabelling each carrier independently. |
 | 6 | 2027-01-01 | Specify a word for a candidate transport and its endpoints. Test one ill-typed composition and one map that preserves the binary output while failing to preserve zero. |
-| 7 | 2027-01-08 | Write down the available R7 rewrite rules for checking such words. List every proposed new constructor separately with its semantic cost. |
-| 8 | 2027-01-15 | Decide whether reach certificates can retain distinct transports after checking. If the current interface erases the distinction, preserve the XOR collision and design a separately priced extension. |
+| 7 | 2027-01-08 | Try interpreting the first eligible primitive from week 1. Require its invariant on all inputs and list any extra constructors in a separately named extension (350-C). |
+| 8 | 2027-01-15 | Compare the XOR identity and flip after the actual consumption step. With only the verdict the actions collide. If the word survives, look for a sound decoder or identify its first missing primitive. |
 | 9 | 2027-01-22 | Give semantics to each supported primitive path step. Show it preserves all observer fields or exhibit the exact step that fails. |
 | 10 | 2027-01-29 | Prove that composition of sound step interpretations is sound. Test that transport on a carrier point agrees before and after spelling a harmless identity step. |
 | 11 | 2027-02-05 | Construct an internal identity path and a candidate inverse for a reversible step. Check left and right cancellation on an actual certificate. |

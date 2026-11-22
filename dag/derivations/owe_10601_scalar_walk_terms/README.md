@@ -18,7 +18,9 @@ The completed Agent 1 effort worksheet records row 486 as Grade 5 (frontier, ope
 
 ## Before the first proof attempt
 
-At p=5 put a localized input into a scalar shift and into a periodic two-component coined walk with coin entries 3/5 and 4/5. Use the same site readout, the mass summed over internal components. Check support after one step and exact mass before and after. Then ask which earlier rule can see the internal dimension.
+Start at `10601-A`. Freeze the cycle, time steps, preparations, interventions, site-mass readout and permitted changes of coordinates. At period five, the localized scalar right shift gives (0,1,0,0,0). The coin with rows (3/5,4/5) and (−4/5,3/5), followed by opposite shifts, gives (0,9/25,0,0,16/25). These are distinguishable dynamics. For a rank test use J(f)=(f,0) and V=U⊕U. Then VᵗJ=JUᵗ for every allowed scalar preparation and time. A preparation or intervention that reaches the hidden sector changes that comparison. Audit minimal reachable dimension separately. [Search tasks and return terms](../integration/grade5_directed_search/README.md)
+
+For a nonempty finite scalar support with extreme tap separation d>0, the lag-d coefficient of U†U has one extreme product when p>2d. Attempt the contradiction with unitarity on a nonzero coefficient domain with no zero divisors and an injective involution. Preserve the period-three/four aliasing controls. This approach concerns no-mixing on a supplied architecture.
 
 - **Comparing different tasks.** A scalar cycle and an unrestricted integer spinor line do not yet provide a separating pair on one interface. Align period, inputs, site observations, time and conservation first.
 - **Unintended uniqueness.** A positive scalar multiple of a conserved norm is conserved too. Treat normalization and the length of an edge as separate terms and distinguish equality from equivalence up to scale.
@@ -30,30 +32,30 @@ Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are
 
 | Week | Review by | Expected evidence |
 | --- | --- | --- |
-| 1 | 2026-11-27 | Write a one-page ledger for sites, one-step time, internal components, coefficient field, norm and distance. Trace each to an earlier node or an explicit supply. |
+| 1 | 2026-11-27 | Freeze preparations, time, observation and intervention operations, candidate models and equivalence. Trace sites, field, dimension, norm and edge length to a source or a supplied term (10601-A). |
 | 2 | 2026-12-04 | Define the common experiment at fixed p: localized input, displacement, site mass, total mass, and time. Specify precisely how to embed that input in the two architectures. |
 | 3 | 2026-12-11 | Reproduce the p=3 rational three-tap mixer and the p=4 complex two-tap mixer. Save their exact adjoint products and the offset collisions. |
-| 4 | 2026-12-18 | Run the p=5 shift and two-component coin on a localized state. Save both site-mass vectors, total mass and one-step supports. |
+| 4 | 2026-12-18 | Build the ten period-five columns with exact arithmetic and check both adjoint products. Record the scalar and coined mass vectors for the same localized input (10601-B). |
 | 5 | 2026-12-25 | Identify the earlier operation that could generate a cycle of sites. Exhibit its action and stabilizer, or record the missing action and treat the cycle as supplied. |
 | 6 | 2027-01-01 | Translate periodicity and time translation into a common state interface. Check that the existing periodic spinor update descends to that interface. |
-| 7 | 2027-01-08 | Test a second internal dimension without changing the exposed site observations. List the shared rules each model satisfies. |
+| 7 | 2027-01-08 | Embed f as (f,0) in U⊕U and compare the complete allowed site-mass traces. Check both model memberships and name an intervention that would break the comparison (10601-C). |
 | 8 | 2027-01-15 | Decide whether an earlier rule actually selects rank one or the Gaussian rationals. If all available rules admit the alternative, pursue a two-model theorem and price any new selector. |
-| 9 | 2027-01-22 | Try deriving the update from translation covariance, linearity and radius one. Show in coefficients where each term is used. |
+| 9 | 2027-01-22 | Derive the unique extreme-lag product for p>2d. Check p>4r for radius r and p≥5 for r=1 against the existing small-period exceptions (10601-D). |
 | 10 | 2027-01-29 | Drop linearity or use a wider radius and keep translation symmetry. Produce an update that falls outside the three-tap form while satisfying the retained terms. |
 | 11 | 2027-02-05 | Recover the adjoint and point-mass test from the declared inner product. Identify where complex conjugation and a positive scale enter. |
 | 12 | 2027-02-12 | Compare the wrapped shortest-path metric with a positive rescaling. Determine which earlier observation could distinguish their unit edge lengths. |
 | 13 | 2027-02-19 | At midpoint report a proved implication or a matched pair for each architecture choice. Highlight any row where the two models are still subject to different rules. |
 | 14 | 2027-02-26 | On a supplied cycle, prove the distance formula from a specified nearest-neighbour adjacency and unit edge lengths. Keep the source of adjacency visible. |
-| 15 | 2027-03-05 | Classify permitted one-site quadratic forms for the declared coefficient field and symmetries. Use two distinct positive multiples as a normalization control. |
+| 15 | 2027-03-05 | In the real quadratic class impose q(−y,x)=q(x,y) to get A=C and B=0. Record positivity and scale separately. A phase times a shift also conserves a fourth-power sum (10601-E). |
 | 16 | 2027-03-12 | Translate the proposed earlier selector into a Lean signature. Reject any field whose type already contains the target architecture. |
-| 17 | 2027-03-19 | Prove preservation of the common observations needed by the comparison. Exhibit one observation on a later step that can distinguish the two dynamics. |
-| 18 | 2027-03-26 | Relate support after two steps to the existing diamond witness. Check the specific graph and tally before claiming anything about a walk’s cohomology. |
+| 17 | 2027-03-19 | For the coined return at step two, flip one component sign. Test equality of current site masses and compare the next step. State whether that preparation or intervention is allowed (10601-G). |
+| 18 | 2027-03-26 | Build the active graphs through step two. Compare time/site/component vertices with time/site vertices after coarsening. Trace which return amplitudes share an output before assigning a phase reading (10601-G). |
 | 19 | 2027-04-02 | Trace a candidate positive derivation backwards through its dependencies. On the negative route, prove both model interpretations satisfy the same chosen source signature. |
 | 20 | 2027-04-09 | Stress-test representation changes: shift the origin, reverse the cycle and relabel the coin states. State what the candidate theorem determines up to those changes. |
 | 21 | 2027-04-16 | Add bounded exact tests to the scalar-walk checker for the chosen countermodel or selector. Include a malformed adjoint that conserves the selected input but fails on another. |
 | 22 | 2027-04-23 | Have the Lean proof cover general p under its stated bound. Use Rust to detect wrong coefficient signs, wrap indices and support counts. |
 | 23 | 2027-04-30 | Replay the scalar and spinor tests and the existing mutation controls. Record commands, source revisions and proof dependencies. |
-| 24 | 2027-05-07 | Try to replace the selected field by a compatible subfield or extension on the proposed observations. Revise any field-uniqueness claim that survives only by stipulation. |
+| 24 | 2027-05-07 | List the coefficients generated by allowed preparations and operations. Compare a larger ambient field on those experiments, then test a metric rescaling independently (10601-F). |
 | 25 | 2027-05-14 | Write a claim-by-claim bill of what an earlier rule determines, what remains variable and an experiment or theorem that distinguishes each case. |
 | 26 | 2027-05-21 | Deliver the reconstruction of all four named terms, or the strongest mixed result with explicit compatible models and the first missing selector. Retain DER-12602 and DER-14702 on their actual terms. |
 
