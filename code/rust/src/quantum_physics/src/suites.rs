@@ -164,8 +164,9 @@ fn run_entropy_interval(input: &Value, value: &Value) -> Result<Value, String> {
 fn dispatch_campaign_suites(name: &str, value: &Value) -> Option<Result<Value, String>> {
     match name {
         "core" => Some(
-            serde_json::to_value(crate::qm_suite::run_finite_qm_verification_suite())
-                .map_err(|e| e.to_string()),
+            crate::qm_suite::run_finite_qm_verification_suite()
+                .map_err(|e| e.to_string())
+                .and_then(|report| serde_json::to_value(report).map_err(|e| e.to_string())),
         ),
         "targets" => Some(crate::legacy_suites::run_legacy_target("--all")),
         "c250" => Some(crate::legacy_suites::run_legacy_target("--c250-all")),

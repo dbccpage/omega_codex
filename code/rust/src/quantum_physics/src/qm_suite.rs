@@ -19,6 +19,14 @@ pub enum QmError {
     NormalizationViolation,
     #[error("Hermiticity violation: operator is not self-adjoint")]
     HermiticityViolation,
+    #[error("Wigner evaluation error: {0}")]
+    Wigner(#[from] crate::wigner::WignerError),
+    #[error("Linear algebra exact field error: {0}")]
+    LinearAlgebraExactField(#[from] linear_algebra::exact_field::ExactFieldError),
+    #[error("Declared magic Wigner origin is not rational")]
+    NonRationalWignerOrigin,
+    #[error("Clifton-Kent valuation evaluation failed: {0}")]
+    CliftonKentEvaluation(String),
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -120,7 +128,7 @@ fn verify_mub_exhaustive<
         && mub.verify_cross_basis_unbiasedness()
 }
 
-fn verify_wigner_d5_suite() -> (bool, bool, engine_number_theory::rational::Rational) {
+fn verify_wigner_d5_suite() -> Result<(bool, bool, engine_number_theory::rational::Rational), QmError> {
     use crate::wigner;
     use engine_number_theory::rational::rq;
     let wsys5 = wigner::DiscreteWignerSystemD5::new();
@@ -130,31 +138,28 @@ fn verify_wigner_d5_suite() -> (bool, bool, engine_number_theory::rational::Rati
         && wsys5.verify_resolution()
         && wsys5.verify_gross_covariance();
     let rho_m5 = wigner::state_magic_d5();
-    let w5_grid = wsys5
-        .evaluate_exact(&rho_m5)
-        .expect("declared exact Wigner fixture");
+    let w5_grid = wsys5.evaluate_exact(&rho_m5)?;
     let d5_magic_point_value =
         engine_number_theory::cyclotomic_field::CyclotomicNumber::from(&w5_grid[0][0])
             .as_rational()
-            .expect("declared magic Wigner origin is rational");
+            .ok_or(QmError::NonRationalWignerOrigin)?;
     let d5_magic_state_negativity_witnessed = d5_magic_point_value == rq(-1, 5);
-    (
+    Ok((
         d5_wigner_algebra_verified,
         d5_magic_state_negativity_witnessed,
         d5_magic_point_value,
-    )
+    ))
 }
 
-fn verify_commutator_d3_suite() -> bool {
-    let comm_report = crate::commutator::audit_commutator_obstruction_d3()
-        .expect("the declared dimension-three commutator fixture is admitted");
-    comm_report.commutator_trace_is_zero
+fn verify_commutator_d3_suite() -> Result<bool, QmError> {
+    let comm_report = crate::commutator::audit_commutator_obstruction_d3()?;
+    Ok(comm_report.commutator_trace_is_zero
         && comm_report.hypothetical_ccr_trace_non_zero
         && comm_report.weyl_relation_satisfied
-        && comm_report.weyl_commutator_trace_is_zero
+        && comm_report.weyl_commutator_trace_is_zero)
 }
 
-pub fn run_finite_qm_verification_suite() -> FiniteQmSuiteReport {
+pub fn run_finite_qm_verification_suite() -> Result<FiniteQmSuiteReport, QmError> {
     use crate::{mub, tomography};
 
     let mub3 = mub::MubSystem::mub_d3();
@@ -177,15 +182,15 @@ pub fn run_finite_qm_verification_suite() -> FiniteQmSuiteReport {
 
     let ck_receipt =
         crate::campaigns::mub_reports::evaluate_all_1024_clifton_kent_valuations(&mub4)
-            .expect("declared d4 MUB receipt fixture");
+            .map_err(QmError::CliftonKentEvaluation)?;
     let clifton_kent_all_1024_non_psd_certified = ck_receipt.contextuality_persists_unconditionally;
 
     let (d5_wigner_algebra_verified, d5_magic_state_negativity_witnessed, d5_magic_point_value) =
-        verify_wigner_d5_suite();
+        verify_wigner_d5_suite()?;
 
-    let commutator_trace_obstruction_verified = verify_commutator_d3_suite();
+    let commutator_trace_obstruction_verified = verify_commutator_d3_suite()?;
 
-    FiniteQmSuiteReport {
+    Ok(FiniteQmSuiteReport {
         d3_mub_exhaustive,
         d3_tomography_ground_state_verified,
         d3_tomography_magic_state_verified,
@@ -197,7 +202,7 @@ pub fn run_finite_qm_verification_suite() -> FiniteQmSuiteReport {
         d5_magic_state_negativity_witnessed,
         d5_magic_point_value,
         commutator_trace_obstruction_verified,
-    }
+    })
 }
 
 #[cfg(test)]
@@ -225,5 +230,25 @@ mod tests {
 
         let exp_z = rho.expectation(&sigma_z).unwrap();
         assert_eq!(exp_z, GaussianRational::one());
+    }
+
+    #[test]
+    fn test_run_finite_qm_verification_suite_succeeds() -> Result<(), QmError> {
+        let report = run_finite_qm_verification_suite()?;
+        assert!(report.d3_mub_exhaustive);
+        assert!(report.d3_tomography_ground_state_verified);
+        assert!(report.d3_tomography_magic_state_verified);
+        assert!(report.d3_tomography_mixed_state_verified);
+        assert!(report.d4_mub_exhaustive);
+        assert!(report.d4_tomography_bell_state_verified);
+        assert!(report.clifton_kent_all_1024_non_psd_certified);
+        assert!(report.d5_wigner_algebra_verified);
+        assert!(report.d5_magic_state_negativity_witnessed);
+        assert_eq!(
+            report.d5_magic_point_value,
+            engine_number_theory::rational::rq(-1, 5)
+        );
+        assert!(report.commutator_trace_obstruction_verified);
+        Ok(())
     }
 }
