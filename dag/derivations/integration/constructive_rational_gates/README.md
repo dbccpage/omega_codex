@@ -45,7 +45,7 @@ Run from the repository root with `leanprover/lean4:v4.33.0` (Lean commit `d8b18
 lake -f dag/derivations/integration/constructive_rational_gates/lakefile.toml build +RationalGatesAudit
 ```
 
-The original `Rat` type and `Rat.blt` both print an empty axiom set. The audit runs `#print axioms` on each proposition obtained with `type_of%` and on each proof. It also checks the original proof wrappers. Elaboration fails if a repaired declaration uses an axiom outside the allowlist, or if the pinned historical dependency set changes. [Audit source](RationalGatesAudit.lean)
+The original `Rat` type and `Rat.blt` both print an empty axiom set. The audit runs `#print axioms` on each proposition obtained with `type_of%` and on each proof. It checks the 15 obligation IDs and declaration names against the historical worksheet and type-checks each equivalence against that row’s repaired and original propositions. Lake tracks the worksheet as a build input. The audit also checks the original proof wrappers. Elaboration fails if a repaired declaration uses an axiom outside the allowlist, or if the pinned historical dependency set changes. [Audit source](RationalGatesAudit.lean)
 
 The repository's original-host checker reproduced the historical receipt for all 15 declarations, including its source and import hashes, the worksheet assignments and the theorem dependency sets. [Historical receipt](../agent3_grade_one_fixtures/OriginalRationalGates.json) · [Rust checker](../../../../code/rust/src/checks/checks_g02/src/bin/check_grade_one_original_hosts.rs)
 

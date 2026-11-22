@@ -6,7 +6,11 @@ defaultTargets = ["RationalGatesAudit"]
 name = "GateSources"
 srcDir = "lean4"
 roots = [
-  "Reasoning.GradeOne.RationalGates",
+  "Reasoning.GradeOne.RationalGates.Rational",
+  "Reasoning.GradeOne.RationalGates.Unicode",
+  "Reasoning.GradeOne.RationalGates.Constructive",
+  "Reasoning.GradeOne.RationalGates.Agreement",
+  "Reasoning.GradeOne.RationalGates.SignatureAgreement",
   "Reasoning.GradeOne.OriginalRationalGates",
   "Reasoning.GradeOne.Remaining.OriginalGateSignatures",
   "tfqm.Imported.OperatorLifts.Lifts",
@@ -20,6 +24,12 @@ roots = [
 name = "Regulate"
 srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"
 
+[[input_file]]
+name = "originalGateWorksheet"
+path = "dag/derivations/integration/agent3_grade_one_fixtures/WORKSHEET.tsv"
+text = true
+
 [[lean_lib]]
 name = "RationalGatesAudit"
+needs = ["originalGateWorksheet"]
 srcDir = "dag/derivations/integration/constructive_rational_gates"

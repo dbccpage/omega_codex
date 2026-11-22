@@ -24,7 +24,7 @@ macro "audit_pair " mode:ident prop:ident decl:ident : command => do
   return ⟨mkNullNode #[← `(def $prop : Prop := type_of% @$decl),
     ← `(#audit_decl $mode $prop), ← `(#audit_decl $mode $decl)]⟩
 
-macro "audit_gate " row:ident n:ident : command => do
+private def auditGate (row n : Ident) : CommandElabM Unit := do
   let rootProof := mkIdent (`_root_ ++ n.getId)
   let originalProp := mkIdent (Name.mkSimple ("signature_" ++ n.getId.toString))
   let wrapper := mkIdent (`Reasoning.GradeOne.OriginalRationalGates ++ n.getId)
@@ -32,9 +32,37 @@ macro "audit_gate " row:ident n:ident : command => do
   let equivalence := mkIdent (fixed.getId.appendAfter "_iff")
   let fixedProp := mkIdent (row.getId.appendAfter "_constructive")
   let equivalenceProp := mkIdent (row.getId.appendAfter "_agreement")
-  return ⟨mkNullNode #[← `(#audit_decl historical $originalProp),
+  elabCommand <| mkNullNode #[← `(#audit_decl historical $originalProp),
     ← `(#audit_decl historical $rootProof), ← `(#audit_decl historical $wrapper),
-    ← `(audit_pair clean $fixedProp $fixed), ← `(audit_pair historical $equivalenceProp $equivalence)]⟩
+    ← `(audit_pair clean $fixedProp $fixed),
+    ← `(example : $fixedProp ↔ $originalProp := @$equivalence),
+    ← `(audit_pair historical $equivalenceProp $equivalence)]
+
+private def worksheetAssignment? (line : String) : Option (String × String) := do
+  let [id, _, "original-host", receipt, decl] := line.trimAscii.toString.splitOn "\t" | none
+  guard (receipt == "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json")
+  return (id.replace "-" "_", decl)
+
+declare_syntax_cat gateAssignment
+syntax "audit_gate " ident ident : gateAssignment
+
+private def gateNames : TSyntax `gateAssignment → CommandElabM (Ident × Ident)
+  | `(gateAssignment| audit_gate $row:ident $decl:ident) => pure (row, decl)
+  | _ => throwUnsupportedSyntax
+
+elab "audit_gates" rows:(ppLine colGt gateAssignment)+ : command => do
+  let worksheet := include_str "../agent3_grade_one_fixtures/WORKSHEET.tsv"
+  let expected := (worksheet.splitOn "\n").filterMap worksheetAssignment?
+  let pairs ← rows.mapM gateNames
+  let actual := pairs.toList.map fun (id, n) => (id.getId.toString, n.getId.toString)
+  let byId (a b : String × String) := decide (a.1 ≤ b.1)
+  unless actual.length == 15 && (actual.map Prod.fst).eraseDups.length == 15 &&
+      actual.mergeSort byId == expected.mergeSort byId do
+    let missing := expected.filter (!actual.contains ·)
+    let unexpected := actual.filter (!expected.contains ·)
+    throwError "expected 15 distinct historical worksheet assignments. Missing {missing}, unexpected {unexpected}"
+  for (id, n) in pairs do
+    auditGate id n
 
 #audit_decl clean _root_.Rat
 #audit_decl clean _root_.Rat.blt
@@ -46,21 +74,22 @@ macro "audit_gate " row:ident n:ident : command => do
 #audit_decl historical String.instLT
 #audit_decl historical String.decidableLT
 
-audit_gate OWE_4640 guardrail_rejects_before_primary
-audit_gate OWE_4643 primary_decrease_accepts
-audit_gate OWE_4644 primary_increase_rejects
-audit_gate OWE_4645 secondary_increase_rejects
-audit_gate OWE_4649 collapsed_pair_passes
-audit_gate OWE_4650 deletion_shaped_passes
-audit_gate OWE_4653 lift_accepts
-audit_gate OWE_4654 lift_rejects
-audit_gate OWE_4655 lower_xi_in_score_tie
-audit_gate OWE_4657 name_orders_exact_tie
-audit_gate OWE_4658 outside_eps_loses
-audit_gate OWE_4659 ratio_infinite_rejects
-audit_gate OWE_4660 ratio_positive_admits
-audit_gate OWE_4661 ratio_positive_rejects
-audit_gate OWE_4662 tearing_after_descent
+audit_gates
+  audit_gate OWE_4640 guardrail_rejects_before_primary
+  audit_gate OWE_4643 primary_decrease_accepts
+  audit_gate OWE_4644 primary_increase_rejects
+  audit_gate OWE_4645 secondary_increase_rejects
+  audit_gate OWE_4649 collapsed_pair_passes
+  audit_gate OWE_4650 deletion_shaped_passes
+  audit_gate OWE_4653 lift_accepts
+  audit_gate OWE_4654 lift_rejects
+  audit_gate OWE_4655 lower_xi_in_score_tie
+  audit_gate OWE_4657 name_orders_exact_tie
+  audit_gate OWE_4658 outside_eps_loses
+  audit_gate OWE_4659 ratio_infinite_rejects
+  audit_gate OWE_4660 ratio_positive_admits
+  audit_gate OWE_4661 ratio_positive_rejects
+  audit_gate OWE_4662 tearing_after_descent
 
 open Reasoning.GradeOne.RationalGates
 
