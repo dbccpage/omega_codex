@@ -1,0 +1,8 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/build"
+
+[[lean_lib]]
+name = "GradeTwoEndpointCoverage"
+srcDir = "lean4"
+roots = ["Reasoning.GradeTwo.EndpointCoverage", "Reasoning.GradeTwo.IntervalBounds", "WitnessedDifference.ConstructiveRationalHost", "WitnessedDifference.FiniteHermitianization", "WitnessedDifference.AdditiveTensorCompletion", "WitnessedDifference.DaggerObserverPairing"]
