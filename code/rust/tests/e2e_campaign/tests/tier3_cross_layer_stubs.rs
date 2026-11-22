@@ -10,7 +10,7 @@
 use num_bigint::BigInt;
 use num_rational::{BigRational, Ratio};
 
-use algebraic_fields::bareiss_det::{RationalBudget, RationalError, RationalLimits};
+use algebraic_fields::linear_algebra::bareiss_det::{RationalBudget, RationalError, RationalLimits};
 use e2e_campaign::{validate_layer_descriptor, CampaignEnvelopeError, E2E_CAMPAIGN_SCHEMA};
 use engine_category_theory::vec_category::{VecCategory, VecCategoryError};
 use engine_finite_probability::verify_distribution_sum;
@@ -25,15 +25,19 @@ use engine_kernel::parity::Parity;
 use engine_kernel::resource_limits::OperationLimits;
 use engine_kernel::{certify_canonical_rational, to_canonical_string, CanonicalRationalError};
 use engine_quantum_physics::regge_walk::regular_hinges;
+#[cfg(feature = "full_migration")]
 use engine_state::published_series_agreement::{
     validate_published_series_matrix_v1, PublishedSeriesAgreementError,
 };
+#[cfg(feature = "full_migration")]
 use engine_wdp::fenchel_duality::WeightedComplex;
-use lggr_evaluation::{check_soundness, LggrSoundnessError};
+use lggr_evaluation::{check_soundness, verify_unsoundness_witness, LggrSoundnessError};
 use linear_algebra::backend::basic_matrix::BasicMatrix;
 use linear_algebra::linear_algebra::vec_types::{VecMor, VecOb, VecSymbolicError};
 use omega_general_relativity::{EdgeCountError, SimplexEdgeCount};
+#[cfg(feature = "full_migration")]
 use omega_mub::verify_mub_crate_invariants;
+#[cfg(feature = "full_migration")]
 use omega_qed::dirac_gamma_admission::{CliffordFamily, DiracError};
 
 #[test]
@@ -121,7 +125,7 @@ fn stub01_kernel_exact_rational_and_zero_denominator_refusal() {
 
 #[test]
 fn stub02_quasi_category_nerve_and_negative_controls() {
-    let mut qc = nerve_quasi_category("Arrow", &[0, 1, 2], &[(0, 1), (1, 2), (0, 2)]);
+    let qc = nerve_quasi_category("Arrow", &[0, 1, 2], &[(0, 1), (1, 2), (0, 2)]);
     assert_eq!(qc.objects().len(), 3);
     assert_eq!(qc.hom(0, 1).len(), 1);
     assert_eq!(qc.hom(1, 2).len(), 1);
@@ -267,6 +271,19 @@ fn cons01_vec_category_and_monoidal_cross_layer() {
 }
 
 #[test]
+fn f5_l5_quantum_physics_regge_walk() {
+    // Quantum physics regge_walk: flat regular hexagon (valence 6) has ~0 deficit.
+    let flat = regular_hinges(6, 1.0).expect("valence 6 regular hinge must compute");
+    assert!(flat.deficits[0].abs() < 1e-12);
+    assert!(flat.triangle_area > 0.0);
+
+    // Negative control: valence < 3 refused.
+    let bad_valence = regular_hinges(2, 1.0);
+    assert!(bad_valence.is_err());
+}
+
+#[cfg(feature = "full_migration")]
+#[test]
 fn cons03_omega_qed_and_quantum_physics_cross_layer() {
     let dirac = CliffordFamily::dirac();
     let weyl = CliffordFamily::weyl();
@@ -339,6 +356,86 @@ fn f5_algebraic_fields_and_general_relativity_cross_layer() {
 }
 
 #[test]
+fn f5_l4_lggr_soundness_and_witness_equations() {
+    let one = BigRational::from_integer(BigInt::from(1));
+    let zero = BigRational::from_integer(BigInt::from(0));
+
+    let d = BasicMatrix::from_row_major(
+        2,
+        2,
+        vec![one.clone(), zero.clone(), zero.clone(), one.clone()],
+    )
+    .expect("2x2 identity D");
+    let q_sound = BasicMatrix::from_row_major(
+        2,
+        2,
+        vec![one.clone(), zero.clone(), zero.clone(), one.clone()],
+    )
+    .expect("2x2 identity Q");
+    let q_blind = BasicMatrix::from_row_major(1, 2, vec![one.clone(), zero.clone()])
+        .expect("1x2 projection Q dropping second coordinate");
+    let q_mismatch = BasicMatrix::from_row_major(1, 3, vec![one.clone(), zero.clone(), zero.clone()])
+        .expect("1x3 mismatched Q");
+
+    let sound_report = check_soundness(&d, &q_sound).expect("soundness check must execute");
+    assert!(sound_report.is_sound());
+    assert_eq!(sound_report.d_rank, 2);
+    assert_eq!(sound_report.qd_rank, 2);
+    assert!(sound_report.witness().is_none());
+
+    let unsound_report =
+        check_soundness(&d, &q_blind).expect("unsound projection must emit witness report");
+    assert!(!unsound_report.is_sound());
+    assert_eq!(unsound_report.d_rank, 2);
+    assert_eq!(unsound_report.qd_rank, 1);
+
+    let witness = unsound_report
+        .witness()
+        .expect("unsound projection must provide concrete witness");
+    assert_eq!(
+        verify_unsoundness_witness(&d, &q_blind, witness),
+        Ok(true),
+        "returned unsoundness witness must pass verify_unsoundness_witness"
+    );
+
+    // Independently check defining equations: D*v != 0 and Q*D*v == 0.
+    let dv = d
+        .checked_mul_vec_with_limit(witness, 1024)
+        .expect("D * witness multiplication");
+    assert!(
+        dv.iter().any(|entry| entry != &zero),
+        "unsoundness witness v must satisfy D*v != 0, got {:?}",
+        dv
+    );
+    let qdv = q_blind
+        .checked_mul_vec_with_limit(&dv, 1024)
+        .expect("Q * (D * witness) multiplication");
+    assert!(
+        qdv.iter().all(|entry| entry == &zero),
+        "unsoundness witness v must satisfy Q*D*v == 0, got {:?}",
+        qdv
+    );
+
+    // Negative controls: non-witness vector (1, 0) fails witness equation; mismatched matrix refuses.
+    assert_eq!(
+        verify_unsoundness_witness(&d, &q_blind, &[one.clone(), zero.clone()]),
+        Ok(false)
+    );
+    assert_eq!(
+        verify_unsoundness_witness(&d, &q_blind, &[zero.clone(), zero.clone()]),
+        Ok(false)
+    );
+    assert!(matches!(
+        check_soundness(&d, &q_mismatch),
+        Err(LggrSoundnessError::DimensionMismatch {
+            q_cols: 3,
+            d_rows: 2
+        })
+    ));
+}
+
+#[cfg(feature = "full_migration")]
+#[test]
 fn f5_l4_to_l6_lggr_wdp_state_mub_cross_layer() {
     let one = BigRational::from_integer(BigInt::from(1));
     let zero = BigRational::from_integer(BigInt::from(0));
@@ -371,7 +468,10 @@ fn f5_l4_to_l6_lggr_wdp_state_mub_cross_layer() {
     assert!(!unsound_report.is_sound());
     assert_eq!(unsound_report.d_rank, 2);
     assert_eq!(unsound_report.qd_rank, 1);
-    assert!(unsound_report.witness().is_some());
+    let witness = unsound_report
+        .witness()
+        .expect("unsound projection must emit witness");
+    assert_eq!(verify_unsoundness_witness(&d, &q_blind, witness), Ok(true));
 
     // Negative control: mismatched matrix dimensions must fail closed.
     assert!(matches!(

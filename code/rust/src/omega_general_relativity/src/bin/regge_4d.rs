@@ -16,14 +16,52 @@ use omega_general_relativity::exact_regge::{
 };
 use serde_json::{json, Value};
 
+fn parse_output_arg<I>(args: I) -> Result<Option<std::path::PathBuf>, String>
+where
+    I: IntoIterator<Item = String>,
+{
+    let mut iter = args.into_iter().skip(1);
+    let mut output: Option<std::path::PathBuf> = None;
+    while let Some(arg) = iter.next() {
+        if let Some(rest) = arg.strip_prefix("--output=") {
+            if rest.is_empty() {
+                return Err("--output requires a non-empty file path".to_string());
+            }
+            output = Some(std::path::PathBuf::from(rest));
+        } else if arg == "--output" || arg == "-o" {
+            let path = iter
+                .next()
+                .ok_or_else(|| format!("{arg} requires a file path argument"))?;
+            if path.trim().is_empty() {
+                return Err(format!("{arg} requires a non-empty file path"));
+            }
+            output = Some(std::path::PathBuf::from(path));
+        } else {
+            return Err(format!("unrecognized argument: {arg}"));
+        }
+    }
+    Ok(output)
+}
+
 fn main() -> std::process::ExitCode {
+    let output_path = match parse_output_arg(std::env::args()) {
+        Ok(path) => path,
+        Err(err) => {
+            eprintln!("error: {err}");
+            return std::process::ExitCode::from(2);
+        }
+    };
     let (value, checks_pass) = build_receipt();
     println!("{value}");
-    if checks_pass && persist_receipt(&value) {
-        std::process::ExitCode::SUCCESS
-    } else {
-        std::process::ExitCode::from(1)
+    if !checks_pass {
+        return std::process::ExitCode::from(1);
     }
+    if let Some(ref path) = output_path {
+        if !persist_receipt(path, &value) {
+            return std::process::ExitCode::from(1);
+        }
+    }
+    std::process::ExitCode::SUCCESS
 }
 
 fn build_receipt() -> (Value, bool) {
@@ -255,15 +293,11 @@ fn ok_true(result: Result<bool, ManifoldError>) -> bool {
     matches!(result, Ok(true))
 }
 
-fn persist_receipt(value: &Value) -> bool {
-    let path =
-        std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-            .join("../tests/omega_general_relativity/fixtures/regge_4d_receipt.json");
-    let Some(parent) = path.parent() else {
-        return false;
-    };
-    if std::fs::create_dir_all(parent).is_err() {
-        return false;
+fn persist_receipt(path: &std::path::Path, value: &Value) -> bool {
+    if let Some(parent) = path.parent() {
+        if !parent.as_os_str().is_empty() && std::fs::create_dir_all(parent).is_err() {
+            return false;
+        }
     }
     let Ok(pretty) = serde_json::to_string_pretty(value) else {
         return false;
@@ -413,5 +447,20 @@ mod l4_boundary_tests_f0704ae3 {
         assert!(zero_cap.is_err());
         assert_eq!(BoundaryErrorf0704ae3::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
         assert_eq!(BoundaryErrorf0704ae3::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+    }
+
+    #[test]
+    fn parse_output_arg_is_explicit_and_does_not_default_into_source_tree() {
+        assert_eq!(parse_output_arg(["regge_4d".to_string()]), Ok(None));
+        assert_eq!(
+            parse_output_arg(["regge_4d".to_string(), "--output".to_string(), "out/r.json".to_string()]),
+            Ok(Some(std::path::PathBuf::from("out/r.json")))
+        );
+        assert_eq!(
+            parse_output_arg(["regge_4d".to_string(), "--output=out/r2.json".to_string()]),
+            Ok(Some(std::path::PathBuf::from("out/r2.json")))
+        );
+        assert!(parse_output_arg(["regge_4d".to_string(), "--output".to_string()]).is_err());
+        assert!(parse_output_arg(["regge_4d".to_string(), "--bogus".to_string()]).is_err());
     }
 }

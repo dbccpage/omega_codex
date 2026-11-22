@@ -94,11 +94,7 @@ impl<R: Ring> GradedElement<R> {
 
     /// Parity from Z-grading (mod 2).
     pub fn parity(&self) -> Parity {
-        if self.degree.rem_euclid(2) == 0 {
-            Parity::Even
-        } else {
-            Parity::Odd
-        }
+        grade_parity(self.degree)
     }
 
     /// Koszul sign: (-1)^{|self||other|}.
@@ -140,6 +136,20 @@ impl<R: Ring> fmt::Display for GradedElement<R> {
             "{:?} * {} [deg={}]",
             self.coefficient, self.symbol, self.degree
         )
+    }
+}
+
+#[inline]
+const fn grade_parity(degree: i32) -> Parity {
+    Parity::from_degree(degree as isize)
+}
+
+#[inline]
+const fn usize_parity(value: usize) -> Parity {
+    if (value & 1) == 0 {
+        Parity::Even
+    } else {
+        Parity::Odd
     }
 }
 
@@ -204,8 +214,7 @@ pub trait AInfinityAlgebra<R: Ring>: Clone + Send + Sync {
     /// Verify Leibniz rule for m_1 and m_2.
     /// m_1(m_2(a,b)) = m_2(m_1(a),b) + (-1)^|a| m_2(a,m_1(b))
     fn verify_leibniz(&self, a: &Self::Element, b: &Self::Element) -> bool {
-        let deg_a = self.degree(a);
-        let sign = if deg_a.rem_euclid(2) == 1 {
+        let sign = if grade_parity(self.degree(a)).is_odd() {
             R::one().neg()
         } else {
             R::one()
@@ -331,29 +340,34 @@ fn composition_sign_parity<R: Ring, A: AInfinityAlgebra<R>>(
     source: &A,
     elements: &[A::Element],
     partition: &[usize],
-) -> i32 {
+) -> Parity {
     let r = partition.len();
-    let mut block_deg_sums = Vec::with_capacity(r);
+    let mut block_parities = Vec::with_capacity(r);
     let mut offset = 0usize;
     for &len in partition {
-        let s_u: i32 = elements[offset..offset + len]
+        let block_p = elements[offset..offset + len]
             .iter()
-            .map(|e| source.degree(e))
-            .sum();
-        block_deg_sums.push(s_u);
+            .fold(Parity::Even, |acc, e| acc + grade_parity(source.degree(e)));
+        block_parities.push(block_p);
         offset += len;
     }
 
-    let mut exponent = 0i32;
+    let mut parity = Parity::Even;
     for u in 0..r {
-        let i_u = partition[u] as i32;
-        exponent += (r - 1 - u) as i32 * (1 - i_u);
+        // (1 - i_u) is odd iff i_u is even.
+        let one_minus_iu_odd = usize_parity(partition[u]).flip();
+        let weight_u_odd = usize_parity(r - 1 - u);
+        if weight_u_odd.is_odd() && one_minus_iu_odd.is_odd() {
+            parity = parity.flip();
+        }
         for v in (u + 1)..r {
-            let i_v = partition[v] as i32;
-            exponent += (1 - i_v) * block_deg_sums[u];
+            let one_minus_iv_odd = usize_parity(partition[v]).flip();
+            if one_minus_iv_odd.is_odd() && block_parities[u].is_odd() {
+                parity = parity.flip();
+            }
         }
     }
-    exponent.rem_euclid(2)
+    parity
 }
 
 fn for_each_composition<F>(remaining: usize, current: &mut Vec<usize>, visit: &mut F)
@@ -430,7 +444,7 @@ where
                 parts.len(),
                 &y_args,
             );
-            let signed_term = if composition_sign_parity(source, elements, parts) == 1 {
+            let signed_term = if composition_sign_parity(source, elements, parts).is_odd() {
                 target.neg(&raw_term)
             } else {
                 raw_term
@@ -536,8 +550,7 @@ impl<R: Ring, A: AInfinityAlgebra<R>> MasseyProductComputation<R, A> {
         let at = algebra.m2(a, t);
 
         // Sign: (-1)^{|a|+1}
-        let deg_a = algebra.degree(a);
-        let sign = if (deg_a + 1).rem_euclid(2) == 1 {
+        let sign = if grade_parity(algebra.degree(a)).flip().is_odd() {
             R::one().neg()
         } else {
             R::one()
@@ -591,56 +604,66 @@ pub struct FormalityChecker<R: Ring, A: AInfinityAlgebra<R>> {
 const MAX_FORMALITY_TUPLES_PER_ARITY: usize = 4096;
 
 impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
-    /// Check if all higher multiplications vanish on cohomology.
+    /// Observe whether higher multiplications `m_3 ..= m_{max_n}` evaluate to nonzero elements
+    /// on the supplied cocycle slice.
     ///
-    /// A necessary condition for formality is that for any cocycles
-    /// a_1, ..., a_n, the higher multiplication m_n(a_1, ..., a_n)
-    /// is exact (represents zero in cohomology).
-    ///
-    /// This is a partial check; full formality requires constructing
-    /// the quasi-isomorphism.
+    /// Note: Because [`AInfinityAlgebra`] does not expose a coboundary (`im m_1`) decision procedure,
+    /// a nonzero return from `m_n` yields [`FormalityResult::NonzeroHigherOperation`] rather than
+    /// certifying non-formality in cohomology `H*(A)`. Passing exhaustively only checks the finite
+    /// supplied `cocycles` up to arity `max_n`.
     pub fn check_vanishing_on_cohomology(
         algebra: &A,
         cocycles: &[A::Element],
         max_n: usize,
     ) -> FormalityResult {
         if cocycles.is_empty() || max_n < 3 {
-            return FormalityResult::LikelyFormal {
-                checked_up_to: max_n,
+            return FormalityResult::VacuousInput {
+                cocycle_count: cocycles.len(),
+                max_n,
             };
         }
 
         let len = cocycles.len();
+        let mut total_checked = 0usize;
 
         // Check m_3 across ordered triples (i, j, k) with repetition, up to deterministic cap.
-        if max_n >= 3 {
-            let mut checked = 0usize;
-            'outer_m3: for i in 0..len {
-                for j in 0..len {
-                    for k in 0..len {
-                        if checked >= MAX_FORMALITY_TUPLES_PER_ARITY {
-                            break 'outer_m3;
-                        }
-                        checked += 1;
-                        let m3_result = algebra.m3(&cocycles[i], &cocycles[j], &cocycles[k]);
-                        if !algebra.is_zero(&m3_result) {
-                            return FormalityResult::NotFormal {
-                                obstruction_level: 3,
-                                witness: format!(
-                                    "m_3 non-trivial on cocycle triple ({}, {}, {})",
-                                    i, j, k
-                                ),
-                            };
-                        }
+        let mut checked_m3 = 0usize;
+        let total_m3 = len.checked_pow(3);
+        'outer_m3: for i in 0..len {
+            for j in 0..len {
+                for k in 0..len {
+                    if checked_m3 >= MAX_FORMALITY_TUPLES_PER_ARITY {
+                        break 'outer_m3;
+                    }
+                    checked_m3 += 1;
+                    let m3_result = algebra.m3(&cocycles[i], &cocycles[j], &cocycles[k]);
+                    if !algebra.is_zero(&m3_result) {
+                        return FormalityResult::NonzeroHigherOperation {
+                            arity: 3,
+                            witness: format!(
+                                "m_3 nonzero element on cocycle triple ({}, {}, {})",
+                                i, j, k
+                            ),
+                        };
                     }
                 }
             }
         }
+        if total_m3.map_or(true, |tot| checked_m3 < tot) {
+            return FormalityResult::BudgetExceeded {
+                arity: 3,
+                checked_tuples: checked_m3,
+                total_tuples: total_m3,
+            };
+        }
+        total_checked = total_checked.saturating_add(checked_m3);
 
         // Check higher m_n (4..=max_n) over Cartesian tuples with repetition in lexicographic order.
         for n in 4..=max_n {
             let mut indices = vec![0usize; n];
             let mut checked = 0usize;
+            let total_n = u32::try_from(n).ok().and_then(|exp| len.checked_pow(exp));
+            let mut wrapped = false;
             loop {
                 if checked >= MAX_FORMALITY_TUPLES_PER_ARITY {
                     break;
@@ -651,10 +674,10 @@ impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
                     indices.iter().map(|&idx| cocycles[idx].clone()).collect();
                 let mn_result = algebra.m_n(n, &elements);
                 if !algebra.is_zero(&mn_result) {
-                    return FormalityResult::NotFormal {
-                        obstruction_level: n,
+                    return FormalityResult::NonzeroHigherOperation {
+                        arity: n,
                         witness: format!(
-                            "m_{} non-trivial on cocycle tuple {:?}",
+                            "m_{} nonzero element on cocycle tuple {:?}",
                             n, indices
                         ),
                     };
@@ -662,7 +685,6 @@ impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
 
                 // Advance Cartesian odometer in lexicographic order.
                 let mut pos = n;
-                let mut wrapped = false;
                 while pos > 0 {
                     pos -= 1;
                     indices[pos] += 1;
@@ -679,23 +701,43 @@ impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
                     break;
                 }
             }
+            if !wrapped || total_n.map_or(true, |tot| checked < tot) {
+                return FormalityResult::BudgetExceeded {
+                    arity: n,
+                    checked_tuples: checked,
+                    total_tuples: total_n,
+                };
+            }
+            total_checked = total_checked.saturating_add(checked);
         }
 
-        FormalityResult::LikelyFormal {
+        FormalityResult::NoObstructionObserved {
             checked_up_to: max_n,
+            checked_tuples: total_checked,
         }
     }
 }
 
-/// Result of formality check.
-#[derive(Debug, Clone, PartialEq)]
+/// Observation reported by [`FormalityChecker::check_vanishing_on_cohomology`].
+#[derive(Debug, Clone, PartialEq, Eq)]
 pub enum FormalityResult {
-    /// The algebra is likely formal (no obstructions found up to level n).
-    LikelyFormal { checked_up_to: usize },
-    /// The algebra is not formal (obstruction found).
-    NotFormal {
-        obstruction_level: usize,
-        witness: String,
+    /// Every tuple at every arity `3..=checked_up_to` yielded `m_n(...) == 0`.
+    NoObstructionObserved {
+        checked_up_to: usize,
+        checked_tuples: usize,
+    },
+    /// Input had zero cocycles or `max_n < 3`, so no higher multiplication tuples were evaluated.
+    VacuousInput {
+        cocycle_count: usize,
+        max_n: usize,
+    },
+    /// A higher multiplication produced a nonzero element (coboundary membership `im m_1` not tested).
+    NonzeroHigherOperation { arity: usize, witness: String },
+    /// Per-arity tuple cap `MAX_FORMALITY_TUPLES_PER_ARITY` was hit before exhausting `arity`.
+    BudgetExceeded {
+        arity: usize,
+        checked_tuples: usize,
+        total_tuples: Option<usize>,
     },
 }
 
@@ -1187,16 +1229,16 @@ impl<R: Ring, A: AInfinityAlgebra<R>> AInfinityRelationChecker<R, A> {
     ///   + m_3(m_1(a),b,c) + (-1)^|a| m_3(a,m_1(b),c)
     ///   + (-1)^{|a|+|b|} m_3(a,b,m_1(c)) = 0
     pub fn check_n3(algebra: &A, a: &A::Element, b: &A::Element, c: &A::Element) -> bool {
-        let deg_a = algebra.degree(a);
-        let deg_b = algebra.degree(b);
+        let p_a = grade_parity(algebra.degree(a));
+        let p_ab = p_a + grade_parity(algebra.degree(b));
 
         // Signs
-        let sign_a = if deg_a.rem_euclid(2) == 1 {
+        let sign_a = if p_a.is_odd() {
             R::one().neg()
         } else {
             R::one()
         };
-        let sign_ab = if (deg_a + deg_b).rem_euclid(2) == 1 {
+        let sign_ab = if p_ab.is_odd() {
             R::one().neg()
         } else {
             R::one()
@@ -1250,7 +1292,7 @@ impl<R: Ring, A: AInfinityAlgebra<R>> AInfinityRelationChecker<R, A> {
                 offset += i_u;
             }
             let raw_term = apply_algebra_operation(target, parts.len(), &b_args);
-            let signed_term = if composition_sign_parity(source, elements, parts) == 1 {
+            let signed_term = if composition_sign_parity(source, elements, parts).is_odd() {
                 target.neg(&raw_term)
             } else {
                 raw_term
@@ -1262,10 +1304,19 @@ impl<R: Ring, A: AInfinityAlgebra<R>> AInfinityRelationChecker<R, A> {
         for s in 1..=n {
             for r in 0..=(n - s) {
                 let t = n - r - s;
-                let prefix_deg: i32 = elements[..r].iter().map(|e| source.degree(e)).sum();
-                let exp = (r as i32)
-                    + (s as i32) * (t as i32)
-                    + (2 - (s as i32)) * prefix_deg;
+                let prefix_parity = elements[..r]
+                    .iter()
+                    .fold(Parity::Even, |acc, e| acc + grade_parity(source.degree(e)));
+                // exp = r + s*t + (2 - s)*prefix_deg ≡ r + (s mod 2)*(t + prefix_deg) (mod 2).
+                let mut exp_parity = usize_parity(r);
+                if usize_parity(s).is_odd() {
+                    if usize_parity(t).is_odd() {
+                        exp_parity = exp_parity.flip();
+                    }
+                    if prefix_parity.is_odd() {
+                        exp_parity = exp_parity.flip();
+                    }
+                }
                 let inner = apply_algebra_operation(source, s, &elements[r..(r + s)]);
                 let mut f_args = Vec::with_capacity(r + 1 + t);
                 f_args.extend_from_slice(&elements[..r]);
@@ -1273,7 +1324,7 @@ impl<R: Ring, A: AInfinityAlgebra<R>> AInfinityRelationChecker<R, A> {
                 f_args.extend_from_slice(&elements[(r + s)..]);
                 let raw_term =
                     apply_morphism_component(morphism, source, target, r + 1 + t, &f_args);
-                let signed_term = if exp.rem_euclid(2) == 1 {
+                let signed_term = if exp_parity.is_odd() {
                     target.neg(&raw_term)
                 } else {
                     raw_term
@@ -1673,11 +1724,11 @@ mod tests {
         let result = FormalityChecker::check_vanishing_on_cohomology(&algebra, &cocycles, 5);
 
         match result {
-            FormalityResult::LikelyFormal { checked_up_to } => {
+            FormalityResult::NoObstructionObserved { checked_up_to, .. } => {
                 assert!(checked_up_to >= 3);
             }
-            FormalityResult::NotFormal { .. } => {
-                panic!("Strict DGA should be formal");
+            other => {
+                panic!("Strict DGA should yield NoObstructionObserved, got {:?}", other);
             }
         }
     }
@@ -1771,10 +1822,7 @@ mod tests {
         let result = FormalityChecker::check_vanishing_on_cohomology(&alg, &[1], 3);
         assert!(matches!(
             result,
-            FormalityResult::NotFormal {
-                obstruction_level: 3,
-                ..
-            }
+            FormalityResult::NonzeroHigherOperation { arity: 3, .. }
         ));
     }
 
@@ -1785,10 +1833,7 @@ mod tests {
         let result = FormalityChecker::check_vanishing_on_cohomology(&alg, &cocycles, 5);
         assert!(matches!(
             result,
-            FormalityResult::NotFormal {
-                obstruction_level: 4,
-                ..
-            }
+            FormalityResult::NonzeroHigherOperation { arity: 4, .. }
         ));
     }
 
@@ -1797,7 +1842,13 @@ mod tests {
         let algebra: TruncatedPolynomialAlgebra<i64> = TruncatedPolynomialAlgebra::new(4, 2);
         let cocycles = vec![TruncatedPolynomial::monomial(1, 1, 4, 2)];
         let result = FormalityChecker::check_vanishing_on_cohomology(&algebra, &cocycles, 5);
-        assert_eq!(result, FormalityResult::LikelyFormal { checked_up_to: 5 });
+        assert_eq!(
+            result,
+            FormalityResult::NoObstructionObserved {
+                checked_up_to: 5,
+                checked_tuples: 3,
+            }
+        );
     }
 
     // -------------------------------------------------------------------------
@@ -2258,5 +2309,333 @@ mod tests {
         assert!(0.0f64.is_zero());
         assert!(1e-20f64.is_zero()); // Within tolerance
         assert!(!1.0f64.is_zero());
+    }
+
+    // -------------------------------------------------------------------------
+    // Regression tests: Formality semantics, tuple budget, and i32 parity safety
+    // -------------------------------------------------------------------------
+
+    #[derive(Clone, Default)]
+    struct FormalExactM3Countermodel;
+
+    impl AInfinityAlgebra<i64> for FormalExactM3Countermodel {
+        // Basis: (x in deg 1, y in deg 1, z in deg 2)
+        type Element = (i64, i64, i64);
+
+        fn m1(&self, a: &Self::Element) -> Self::Element {
+            // m_1(y) = z, m_1(x) = m_1(z) = 0
+            (0, 0, a.1)
+        }
+        fn m2(&self, _a: &Self::Element, _b: &Self::Element) -> Self::Element {
+            (0, 0, 0)
+        }
+        fn m3(&self, a: &Self::Element, b: &Self::Element, c: &Self::Element) -> Self::Element {
+            // m_3(x, x, x) = z = m_1(y), multilinear, zero if any factor involves z or y
+            (0, 0, a.0 * b.0 * c.0)
+        }
+        fn m_n(&self, _n: usize, _elements: &[Self::Element]) -> Self::Element {
+            (0, 0, 0)
+        }
+        fn zero(&self) -> Self::Element {
+            (0, 0, 0)
+        }
+        fn degree(&self, a: &Self::Element) -> i32 {
+            if a.2 != 0 && a.0 == 0 && a.1 == 0 {
+                2
+            } else {
+                1
+            }
+        }
+        fn add(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            (a.0 + b.0, a.1 + b.1, a.2 + b.2)
+        }
+        fn neg(&self, a: &Self::Element) -> Self::Element {
+            (-a.0, -a.1, -a.2)
+        }
+        fn scale(&self, r: &i64, a: &Self::Element) -> Self::Element {
+            (r * a.0, r * a.1, r * a.2)
+        }
+        fn is_zero(&self, a: &Self::Element) -> bool {
+            *a == (0, 0, 0)
+        }
+    }
+
+    #[test]
+    fn nonzero_exact_m3_does_not_certify_non_formality() {
+        let alg = FormalExactM3Countermodel;
+        let x = (1, 0, 0);
+        let y = (0, 1, 0);
+        let z = (0, 0, 1);
+
+        // Algebra satisfies A-infinity identities with m_3(x, x, x) = m_1(y) = z (exact in H*).
+        assert!(alg.verify_differential(&y));
+        assert_eq!(alg.m1(&y), z);
+        assert_eq!(alg.m3(&x, &x, &x), z);
+        assert!(AInfinityRelationChecker::check_n3(&alg, &x, &x, &x));
+
+        let result = FormalityChecker::check_vanishing_on_cohomology(&alg, &[x], 4);
+        assert!(
+            matches!(
+                result,
+                FormalityResult::NonzeroHigherOperation { arity: 3, .. }
+            ),
+            "Exact nonzero m_3 must report NonzeroHigherOperation rather than non-formality: {:?}",
+            result
+        );
+    }
+
+    #[derive(Clone, Default)]
+    struct LateCubicWitnessAlg;
+
+    #[derive(Clone, Debug, PartialEq, Eq)]
+    enum IndexedBasis {
+        Zero,
+        C(usize),
+        Z,
+    }
+
+    impl AInfinityAlgebra<i64> for LateCubicWitnessAlg {
+        type Element = IndexedBasis;
+
+        fn m1(&self, _a: &Self::Element) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn m2(&self, _a: &Self::Element, _b: &Self::Element) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn m3(&self, a: &Self::Element, b: &Self::Element, c: &Self::Element) -> Self::Element {
+            if *a == IndexedBasis::C(16)
+                && *b == IndexedBasis::C(16)
+                && *c == IndexedBasis::C(16)
+            {
+                IndexedBasis::Z
+            } else {
+                IndexedBasis::Zero
+            }
+        }
+        fn m_n(&self, _n: usize, _elements: &[Self::Element]) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn zero(&self) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn degree(&self, _a: &Self::Element) -> i32 {
+            1
+        }
+        fn add(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            match (a, b) {
+                (IndexedBasis::Zero, other) | (other, IndexedBasis::Zero) => other.clone(),
+                _ => IndexedBasis::Z,
+            }
+        }
+        fn neg(&self, a: &Self::Element) -> Self::Element {
+            a.clone()
+        }
+        fn scale(&self, r: &i64, a: &Self::Element) -> Self::Element {
+            if *r == 0 {
+                IndexedBasis::Zero
+            } else {
+                a.clone()
+            }
+        }
+        fn is_zero(&self, a: &Self::Element) -> bool {
+            *a == IndexedBasis::Zero
+        }
+    }
+
+    #[test]
+    fn formality_budget_distinguishes_exhaustive_16_cubed_from_truncated_17_cubed() {
+        let alg = LateCubicWitnessAlg;
+        let exhaustive: Vec<IndexedBasis> = (0..16).map(IndexedBasis::C).collect();
+        assert_eq!(
+            FormalityChecker::check_vanishing_on_cohomology(&alg, &exhaustive, 3),
+            FormalityResult::NoObstructionObserved {
+                checked_up_to: 3,
+                checked_tuples: 4096,
+            }
+        );
+
+        // With 17 cocycles (17^3 = 4913 tuples), m_3(e_16, e_16, e_16) lies past the 4096 cap.
+        // The checker must report BudgetExceeded instead of silently returning NoObstructionObserved.
+        let truncated: Vec<IndexedBasis> = (0..17).map(IndexedBasis::C).collect();
+        assert_eq!(
+            FormalityChecker::check_vanishing_on_cohomology(&alg, &truncated, 3),
+            FormalityResult::BudgetExceeded {
+                arity: 3,
+                checked_tuples: 4096,
+                total_tuples: Some(4913),
+            }
+        );
+
+        // Also check arity 4 boundary: 8^4 = 4096 fits, 9^4 = 6561 exceeds budget.
+        let arity4_exact: Vec<IndexedBasis> = (0..8).map(IndexedBasis::C).collect();
+        assert_eq!(
+            FormalityChecker::check_vanishing_on_cohomology(&alg, &arity4_exact, 4),
+            FormalityResult::NoObstructionObserved {
+                checked_up_to: 4,
+                checked_tuples: 8usize.pow(3) + 8usize.pow(4),
+            }
+        );
+        let arity4_over: Vec<IndexedBasis> = (0..9).map(IndexedBasis::C).collect();
+        assert_eq!(
+            FormalityChecker::check_vanishing_on_cohomology(&alg, &arity4_over, 4),
+            FormalityResult::BudgetExceeded {
+                arity: 4,
+                checked_tuples: 4096,
+                total_tuples: Some(6561),
+            }
+        );
+    }
+
+    #[test]
+    fn formality_empty_or_low_arity_returns_vacuous_input() {
+        let alg = LateCubicWitnessAlg;
+        assert_eq!(
+            FormalityChecker::check_vanishing_on_cohomology(&alg, &[], 5),
+            FormalityResult::VacuousInput {
+                cocycle_count: 0,
+                max_n: 5,
+            }
+        );
+        assert_eq!(
+            FormalityChecker::check_vanishing_on_cohomology(&alg, &[IndexedBasis::C(0)], 2),
+            FormalityResult::VacuousInput {
+                cocycle_count: 1,
+                max_n: 2,
+            }
+        );
+    }
+
+    #[derive(Clone, Default)]
+    struct ExtremeGradeAlg;
+
+    #[derive(Clone, Debug, PartialEq, Eq)]
+    struct ExtremeElem {
+        val: i64,
+        deg: i32,
+    }
+
+    impl AInfinityAlgebra<i64> for ExtremeGradeAlg {
+        type Element = ExtremeElem;
+
+        fn m1(&self, a: &Self::Element) -> Self::Element {
+            ExtremeElem { val: 0, deg: a.deg }
+        }
+        fn m2(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            ExtremeElem {
+                val: a.val * b.val,
+                deg: a.deg.wrapping_add(b.deg),
+            }
+        }
+        fn m3(
+            &self,
+            _a: &Self::Element,
+            _b: &Self::Element,
+            _c: &Self::Element,
+        ) -> Self::Element {
+            ExtremeElem { val: 0, deg: 0 }
+        }
+        fn m_n(&self, _n: usize, _elements: &[Self::Element]) -> Self::Element {
+            ExtremeElem { val: 0, deg: 0 }
+        }
+        fn zero(&self) -> Self::Element {
+            ExtremeElem { val: 0, deg: 0 }
+        }
+        fn degree(&self, a: &Self::Element) -> i32 {
+            a.deg
+        }
+        fn add(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            ExtremeElem {
+                val: a.val + b.val,
+                deg: if a.val != 0 { a.deg } else { b.deg },
+            }
+        }
+        fn neg(&self, a: &Self::Element) -> Self::Element {
+            ExtremeElem {
+                val: -a.val,
+                deg: a.deg,
+            }
+        }
+        fn scale(&self, r: &i64, a: &Self::Element) -> Self::Element {
+            ExtremeElem {
+                val: r * a.val,
+                deg: a.deg,
+            }
+        }
+        fn is_zero(&self, a: &Self::Element) -> bool {
+            a.val == 0
+        }
+    }
+
+    #[derive(Clone)]
+    struct IdentityExtremeMorphism;
+
+    impl AInfinityMorphism<i64, ExtremeGradeAlg, ExtremeGradeAlg> for IdentityExtremeMorphism {
+        fn f1(
+            &self,
+            _source: &ExtremeGradeAlg,
+            _target: &ExtremeGradeAlg,
+            a: &ExtremeElem,
+        ) -> ExtremeElem {
+            a.clone()
+        }
+        fn f2(
+            &self,
+            _source: &ExtremeGradeAlg,
+            _target: &ExtremeGradeAlg,
+            _a: &ExtremeElem,
+            _b: &ExtremeElem,
+        ) -> ExtremeElem {
+            ExtremeElem { val: 0, deg: 0 }
+        }
+    }
+
+    #[test]
+    fn composition_and_relation_signs_do_not_overflow_extreme_i32_grades() {
+        let alg = ExtremeGradeAlg;
+        let odd_max = ExtremeElem { val: 2, deg: i32::MAX };
+        let even_min = ExtremeElem { val: 3, deg: i32::MIN };
+        let odd_small = ExtremeElem { val: 2, deg: 1 };
+        let even_small = ExtremeElem { val: 3, deg: 2 };
+
+        assert_eq!(grade_parity(i32::MAX), Parity::Odd);
+        assert_eq!(grade_parity(i32::MIN), Parity::Even);
+
+        // Verify parity-based composition sign matches small equivalents with identical mod-2 parities.
+        assert_eq!(
+            composition_sign_parity(&alg, &[odd_max.clone(), odd_max.clone(), even_min.clone()], &[2, 1]),
+            composition_sign_parity(&alg, &[odd_small.clone(), odd_small.clone(), even_small.clone()], &[2, 1]),
+        );
+
+        // None of verify_leibniz, check_n3, Massey compute, or check_morphism_relations may overflow on i32 extremes.
+        assert!(alg.verify_leibniz(&odd_max, &even_min));
+        assert!(AInfinityRelationChecker::check_n3(&alg, &odd_max, &odd_max, &even_min));
+
+        // Massey product with zero product and boundary witnesses (d=0 so ab=0 -> s=0, bc=0 -> t=0)
+        let zero_elem = ExtremeElem { val: 0, deg: 0 };
+        let zero_a = ExtremeElem { val: 0, deg: i32::MAX };
+        let zero_b = ExtremeElem { val: 0, deg: i32::MIN };
+        let zero_c = ExtremeElem { val: 0, deg: i32::MAX };
+        assert!(MasseyProductComputation::compute(
+            &alg, &zero_a, &zero_b, &zero_c, &zero_elem, &zero_elem
+        )
+        .is_ok());
+
+        let morph = IdentityExtremeMorphism;
+        assert!(AInfinityRelationChecker::check_morphism_relations(
+            &alg,
+            &alg,
+            &morph,
+            &[odd_max.clone(), odd_max.clone(), even_min.clone()]
+        ));
+        assert_eq!(
+            ComposedAInfinityMorphism::with_intermediate(morph.clone(), morph, alg.clone()).f_n(
+                &alg,
+                &alg,
+                3,
+                &[odd_max, odd_small, even_min]
+            ),
+            ExtremeElem { val: 0, deg: 0 }
+        );
     }
 }

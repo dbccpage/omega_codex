@@ -8,9 +8,11 @@ use std::collections::{HashMap, HashSet};
 #[derive(Debug, Clone)]
 pub struct QuasiCategory {
     /// The underlying simplicial set.
-    pub sset: SimplicialSet,
+    sset: SimplicialSet,
     /// Cached verification result.
     inner_kan_verified: bool,
+    /// Highest inner horn dimension passed in the most recent verification.
+    verified_up_to: Option<usize>,
 }
 
 /// The mapping space Map_C(x, y) between two objects in a quasi-category.
@@ -46,6 +48,28 @@ impl QuasiCategory {
         Self {
             sset,
             inner_kan_verified: false,
+            verified_up_to: None,
+        }
+    }
+
+    /// Borrow the underlying simplicial set immutably.
+    pub fn sset(&self) -> &SimplicialSet {
+        &self.sset
+    }
+
+    /// Borrow the underlying simplicial set mutably, invalidating cached verification state.
+    pub fn sset_mut(&mut self) -> &mut SimplicialSet {
+        self.inner_kan_verified = false;
+        self.verified_up_to = None;
+        &mut self.sset
+    }
+
+    /// Returns the highest inner horn dimension verified in the last passing verification, if any.
+    pub fn verified_up_to(&self) -> Option<usize> {
+        if self.inner_kan_verified {
+            self.verified_up_to
+        } else {
+            None
         }
     }
 
@@ -54,7 +78,13 @@ impl QuasiCategory {
         let res = self
             .sset
             .verify_quasi_category(max_horn_dim, &OperationLimits::default());
-        self.inner_kan_verified = res.is_ok();
+        if res.is_ok() {
+            self.inner_kan_verified = true;
+            self.verified_up_to = Some(max_horn_dim);
+        } else {
+            self.inner_kan_verified = false;
+            self.verified_up_to = None;
+        }
         res
     }
 
@@ -499,7 +529,7 @@ mod tests {
         assert!(qc.verify());
         assert!(qc.is_inner_kan_verified());
         assert!(matches!(
-            qc.sset.verify_kan_complex(2, &OperationLimits::default()),
+            qc.sset().verify_kan_complex(2, &OperationLimits::default()),
             Err(HigherCategoryError::InnerHornFillingViolation {
                 dimension: 2,
                 k: 0,
@@ -517,7 +547,7 @@ mod tests {
         );
         assert_eq!(qc.dimension(), 3);
         assert_eq!(
-            qc.sset.simplices_of_dim(3),
+            qc.sset().simplices_of_dim(3),
             &[Simplex::new(vec![0, 1, 2, 3])]
         );
         assert_eq!(qc.euler_characteristic(), 1);
@@ -530,9 +560,9 @@ mod tests {
     fn test_nerve_poset2_with_identities_verifies_up_to_dim_3() {
         let mut qc = nerve_quasi_category("Poset2WithId", &[0, 1], &[(0, 0), (1, 1), (0, 1)]);
         assert_eq!(qc.dimension(), 3);
-        assert_eq!(qc.sset.simplices_of_dim(2).len(), 4);
-        assert_eq!(qc.sset.simplices_of_dim(3).len(), 5);
-        assert!(qc.sset.simplices_of_dim(3).iter().all(|s| s.degenerate));
+        assert_eq!(qc.sset().simplices_of_dim(2).len(), 4);
+        assert_eq!(qc.sset().simplices_of_dim(3).len(), 5);
+        assert!(qc.sset().simplices_of_dim(3).iter().all(|s| s.degenerate));
         assert_eq!(qc.euler_characteristic(), 1);
         assert!(qc.is_inner_kan_verified());
         assert_eq!(qc.verify_up_to(3), Ok(()));
@@ -549,10 +579,27 @@ mod tests {
         }
         let qc = nerve_quasi_category_up_to("Cyclic12", &objects, &morphisms, 4);
         let total_cells: usize = (0..=qc.dimension())
-            .map(|d| qc.sset.simplices_of_dim(d).len())
+            .map(|d| qc.sset().simplices_of_dim(d).len())
             .sum();
         assert!(total_cells <= OperationLimits::default().max_cells);
         assert_eq!(total_cells, OperationLimits::default().max_cells);
+    }
+
+    #[test]
+    fn mutating_sset_after_verify_invalidates_cached_verification() {
+        let mut qc = nerve_quasi_category("Arrow", &[0, 1, 2], &[(0, 1), (1, 2), (0, 2)]);
+        assert!(qc.is_inner_kan_verified());
+        assert!(qc.verified_up_to().is_some());
+
+        // Inject an unclosed hollow inner horn ([2, 3] with existing [1, 2], missing [1, 3]).
+        qc.sset_mut().add_simplex(Simplex::new(vec![3]));
+        assert!(!qc.is_inner_kan_verified());
+        assert_eq!(qc.verified_up_to(), None);
+
+        qc.sset_mut().add_simplex(Simplex::new(vec![2, 3]));
+        assert!(!qc.is_inner_kan_verified());
+        assert!(!qc.verify());
+        assert_eq!(qc.verified_up_to(), None);
     }
 }
 

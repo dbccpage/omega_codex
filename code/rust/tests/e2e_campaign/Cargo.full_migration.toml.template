@@ -1,0 +1,36 @@
+[package]
+name = "e2e_campaign"
+version = "0.1.0"
+edition = "2021"
+publish = false
+autotests = false
+
+[lib]
+name = "e2e_campaign"
+path = "src/lib.rs"
+doctest = false
+
+[[test]]
+name = "tier3_cross_layer_stubs"
+path = "tests/tier3_cross_layer_stubs.rs"
+
+[features]
+full_migration = []
+
+[dependencies]
+engine_kernel = { path = "../../src/core/kernel" }
+linear_algebra = { path = "../../src/linear_algebra" }
+engine_category_theory = { path = "../../src/category_theory" }
+engine_higher_category_theory = { path = "../../src/higher_category_theory" }
+engine_holonomy = { path = "../../src/holonomy" }
+engine_finite_probability = { path = "../../src/finite_probability" }
+algebraic_fields = { path = "../../src/algebraic_fields" }
+omega_general_relativity = { path = "../../src/omega_general_relativity" }
+lggr_evaluation = { path = "../../src/lggr/evaluation" }
+engine_quantum_physics = { path = "../../src/quantum_physics" }
+omega_qed = { path = "../../src/qed" }
+engine_wdp = { path = "../../src/wdp_engine" }
+engine_state = { path = "../../src/runtime/state" }
+omega_mub = { path = "../../src/mub" }
+num-rational = "0.4"
+num-bigint = "0.4"

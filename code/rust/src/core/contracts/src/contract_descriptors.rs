@@ -1737,16 +1737,22 @@ mod tests {
 
     #[test]
     fn functional_contract_bindings_name_existing_module_files() {
+        let src_root = Path::new(env!("CARGO_MANIFEST_DIR"))
+            .parent()
+            .and_then(Path::parent)
+            .expect("code/rust/src root directory");
         for binding in FUNCTIONAL_CONTRACT_BINDINGS {
             let crate_dir = match binding.rust_crate {
                 "linear_algebra" => "linear_algebra",
+                "engine_functional" => "functional",
+                "engine_solvers" => "solvers",
+                "engine_contracts" => "core/contracts",
+                "engine_kernel" => "core/kernel",
+                "engine_types" => "core/types",
+                "engine_policy" => "core/policy",
                 name => name,
             };
-            let src_dir = Path::new(env!("CARGO_MANIFEST_DIR"))
-                .parent()
-                .unwrap()
-                .join(crate_dir)
-                .join("src");
+            let src_dir = src_root.join(crate_dir).join("src");
             let module_path = if binding.rust_module == "lib" {
                 src_dir.join("lib.rs")
             } else {

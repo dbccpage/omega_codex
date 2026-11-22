@@ -557,6 +557,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "e2e_campaign"
+version = "0.1.0"
+dependencies = [
+ "algebraic_fields",
+ "engine_category_theory",
+ "engine_finite_probability",
+ "engine_higher_category_theory",
+ "engine_holonomy",
+ "engine_kernel",
+ "engine_quantum_physics",
+ "lggr_evaluation",
+ "linear_algebra",
+ "num-bigint",
+ "num-rational",
+ "omega_general_relativity",
+]
+
+[[package]]
 name = "either"
 version = "1.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
