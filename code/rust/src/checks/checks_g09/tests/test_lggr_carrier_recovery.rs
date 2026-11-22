@@ -56,8 +56,7 @@ fn source_carrier_family_recovers_with_actual_lean() {
     }
     let manifest: serde_json::Value = serde_json::from_slice(&fs::read(root.join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_recovery.json")).unwrap()).unwrap();
     for (path, expected) in manifest["inputs_sha256_lf"].as_object().unwrap() {
-        let source = fs::read_to_string(recorded_path(&root, path)).unwrap().replace("\r\n", "\n");
-        assert_eq!(sha256_hex(source.as_bytes()), expected.as_str().unwrap(), "changed checked input {path}");
+        lggr_custody::check_text(&root, &serde_json::json!({"path": path, "sha256_lf": expected}));
     }
     for source in manifest["published_sources"].as_array().unwrap() {
         assert_eq!(sha256_hex(&fs::read(recorded_path(&root, source["omega_path"].as_str().unwrap())).unwrap()), source["sha256"].as_str().unwrap());
