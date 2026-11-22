@@ -1,0 +1,24 @@
+{
+  "AuthorityEffect": "None",
+  "compiler": "C:\\Users\\a343o\\source\\repos\\.elan\\toolchains\\leanprover--lean4---v4.33.1\\bin\\lean.exe",
+  "lean_version": "4.33.1",
+  "candidate_file": "fugu\\runs\\owe200_s2_openai_gpt62_sol\\Candidate.lean",
+  "exit_code": 0,
+  "forbidden_source_tokens": [],
+  "choice_axiom_leaks": [],
+  "sorry_ax_detected": false,
+  "axiom_audit_lines": [
+    "'ForkPacket.joint_sound' depends on axioms: [propext, Quot.sound]",
+    "'ForkPacket.hasType_sound' depends on axioms: [propext, Quot.sound]",
+    "'ForkPacket.defEq_sound' depends on axioms: [propext, Quot.sound]",
+    "'ForkPacket.diaconescu_surj_derivable' depends on axioms: [Quot.sound]",
+    "'ForkPacket.split_collapses_left' depends on axioms: [Quot.sound]",
+    "'ForkPacket.split_separates_root' does not depend on any axioms",
+    "'ForkPacket.split_separates_right' does not depend on any axioms",
+    "'ForkPacket.no_EM' depends on axioms: [propext, Quot.sound]",
+    "'ForkPacket.no_WLEM' depends on axioms: [propext, Quot.sound]",
+    "'ForkPacket.no_BoolComp' depends on axioms: [propext, Quot.sound]"
+  ],
+  "status": "PASS",
+  "compiler_output": "fugu\\runs\\owe200_s2_openai_gpt62_sol\\Candidate.lean:643:20: warning: Variable name `w` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _w\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nfugu\\runs\\owe200_s2_openai_gpt62_sol\\Candidate.lean:645:22: warning: Variable name `w` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _w\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\nfugu\\runs\\owe200_s2_openai_gpt62_sol\\Candidate.lean:651:23: warning: Variable name `g` is not explicitly referenced.\n\nHint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:\n  [apply] _g\n\nNote: This linter can be disabled with `set_option linter.unusedVariables false`\n'ForkPacket.joint_sound' depends on axioms: [propext, Quot.sound]\n'ForkPacket.hasType_sound' depends on axioms: [propext, Quot.sound]\n'ForkPacket.defEq_sound' depends on axioms: [propext, Quot.sound]\n'ForkPacket.diaconescu_surj_derivable' depends on axioms: [Quot.sound]\n'ForkPacket.split_collapses_left' depends on axioms: [Quot.sound]\n'ForkPacket.split_separates_root' does not depend on any axioms\n'ForkPacket.split_separates_right' does not depend on any axioms\n'ForkPacket.no_EM' depends on axioms: [propext, Quot.sound]\n'ForkPacket.no_WLEM' depends on axioms: [propext, Quot.sound]\n'ForkPacket.no_BoolComp' depends on axioms: [propext, Quot.sound]"
+}

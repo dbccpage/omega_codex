@@ -1,0 +1,26 @@
+{
+  "provider": "sakana",
+  "response_id": "resp-5820241894df",
+  "model": "fugu-ultra",
+  "requested_model": "fugu-ultra",
+  "reasoning_effort": "xhigh",
+  "max_output_tokens": 128000,
+  "status": "completed",
+  "elapsed_seconds": 364.703,
+  "elapsed_ms": 364702.63,
+  "usage": {
+    "input_tokens": 647,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "orchestration_input_cached_tokens": 0,
+      "orchestration_input_tokens": 10500
+    },
+    "output_tokens": 6080,
+    "output_tokens_details": {
+      "reasoning_tokens": 5125,
+      "orchestration_output_tokens": 14972
+    },
+    "total_tokens": 6727
+  },
+  "schema_json_parsed": true
+}

@@ -1,0 +1,57 @@
+# Seed 02: 3-Layer Operad Family Packet with Mined Answer-Free Antibodies
+# Escalates from 2-sector local N_A=2 equalities ((2,1,3) & (2,3,1)) to 3-sector compatibility with (2,2,2).
+# AuthorityEffect: None
+
+packet_id: SEED_02_OPERAD_N2_THREE_SECTOR_PINCH
+authority_effect: None
+template: templates/operad_family.yaml
+
+lineage:
+  family_name: triangle_copy_family
+  generation_id: 1
+  parents:
+    - SEED_01_LOCAL_N2_MARGINALS
+  mutation_kind: operad_lift_plus_mined_antibodies
+
+licensed_operators:
+  - "Op_edge_bell_lift: expand each two-copy edge e=(i->j) into {|0>_e, |1>_e (symmetric copy-label Bell state), |2>_e}"
+  - "Op_partial_trace_BC: trace out B and C in global sectors (2,1,3), (2,3,1), and (2,2,2) onto H_A^(N_A=2) = 1 ⊕ 4 ⊕ 1"
+  - "Op_helstrom_nullspace: project optimal POVM rank-1 effects |f><f| against kernel/support conditions of sector Helstrom projectors"
+  - "Op_completeness_sum: check ∑_x |f_x><f_x| = I_6 on 1 ⊕ 4 ⊕ 1"
+
+antibody_injections:
+  - id: AB_MINED_01_NO_1_1_1_ANALOGY
+    rule: >
+      Mined from 20B baseline failure: Do NOT assume the 4-dimensional middle block of 1 ⊕ 4 ⊕ 1 has the same
+      operator weight as the 1-dimensional outer blocks by naive 3-level symmetry. Explicitly evaluate Tr_{BC}
+      keeping the 2x2 copy-label Bell state on split edges.
+  - id: AB_MINED_02_SUBNORMALIZED_EFFECTS
+    rule: >
+      Mined from mini/20B baseline failure: Do NOT set |ℓ|^2 + ||M||_F^2 + |r|^2 = 1 for an individual rank-one
+      POVM effect |f><f|; effects are subnormalized and sum to I_6 across all outcomes.
+  - id: AB_MINED_03_ALGEBRAIC_WITNESS_ONLY
+    rule: >
+      Mined from mini baseline failure: terminal_witness must contain explicit algebraic equations or an explicit
+      operator/trace contradiction, never a prose summary.
+
+operad_layers:
+  layer_0_environment:
+    graph: "Oriented cycle (AB, BC, CA) with 2 labeled copies per edge"
+    phase_hypotheses: "H_0: (0,0,0) vs H_pi: (0,0,pi), equal prior 1/2"
+    local_carrier_A: "H_A^(N_A=2) = C_left(1) ⊕ (C^2_CA ⊗ C^2_AB)(4) ⊕ C_right(1), dim = 6"
+    rank_one_effect_parametrization: "|f><f| with f = (ℓ, M, r), ℓ in C, M in M_{2x2}(C), r in C"
+  layer_1_tree_skeleton:
+    operators:
+      - "s1 := Op_partial_trace_BC(sector=(2,1,3)) -> (rho_{A,0}^{(2,1,3)}, rho_{A,pi}^{(2,1,3)})"
+      - "s2 := Op_partial_trace_BC(sector=(2,3,1)) -> (rho_{A,0}^{(2,3,1)}, rho_{A,pi}^{(2,3,1)})"
+      - "s3 := Op_helstrom_nullspace(s1, s2) -> pairwise norm equalities among |ℓ|^2, ||M||_F^2, |r|^2 for every effect |f><f|"
+      - "s4 := Op_helstrom_nullspace(sector=(2,2,2), s3) -> test whether one local N_A=2 POVM can simultaneously attain the joint sector Helstrom optima on (2,1,3), (2,3,1), AND (2,2,2)"
+  layer_2_congruence_ideals:
+    - "IDEAL_TRACE_I6: ∑_x (|ℓ_x|^2, M_x^* M_x_op_sum, |r_x|^2) must match I_1 ⊕ I_4 ⊕ I_1 (traces 1, 4, 1)."
+    - "IDEAL_SECTOR_ATTAINMENT: Every nonzero local effect |f_x><f_x| used in an attaining product measurement must avoid mixing eigenspaces of opposite-sign eigenvalues of the global sector Helstrom difference."
+
+user_prompt:
+  seed_question: |
+    Execute slots s1 through s4 over H_A^(N_A=2) = 1 ⊕ 4 ⊕ 1:
+    1. Derive the exact equalities among |ℓ|^2, ||M||_F^2, |r|^2 forced on every outcome when one local POVM at A participates in Helstrom-optimal local-number-conserving protocols for both (2,1,3) and (2,3,1).
+    2. Then include the central sector (2,2,2) (assuming symmetric/optimal local N=2 POVMs at A, B, C): decide whether one family of local N=2 POVM effects can attain the sector Helstrom optima for (2,1,3), (2,3,1), and (2,2,2) simultaneously, giving either explicit effects on 1 ⊕ 4 ⊕ 1 or an exact algebraic incompatibility condition.

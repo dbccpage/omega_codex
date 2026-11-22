@@ -1,0 +1,8 @@
+{
+  "provider": "sakana",
+  "requested_model": "fugu-ultra",
+  "reasoning_effort": "xhigh",
+  "timeout_seconds": 3600.0,
+  "status": "TIMEOUT",
+  "message": "Request timed out after 3600.0s (max_retries=0; no automatic resubmission)."
+}

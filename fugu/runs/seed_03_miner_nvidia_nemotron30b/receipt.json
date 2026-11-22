@@ -1,0 +1,24 @@
+{
+  "provider": "nvidia",
+  "response_id": "chatcmpl-7dc519d6-59b3-4b25-bf5d-a690208ff391",
+  "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "requested_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
+  "elapsed_seconds": 48.276,
+  "elapsed_ms": 48275.54,
+  "usage": {
+    "completion_tokens": 6112,
+    "prompt_tokens": 3055,
+    "total_tokens": 9167,
+    "completion_tokens_details": {
+      "accepted_prediction_tokens": null,
+      "audio_tokens": null,
+      "reasoning_tokens": 5119,
+      "rejected_prediction_tokens": null
+    },
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 0
+    }
+  },
+  "schema_json_parsed": true
+}

@@ -1,0 +1,67 @@
+# OWE-200 Seed 02: Full World-Indexed Quotient Diagram & Diaconescu-Expressible DefEq Soundness
+# Generation 1 — incorporates host Lean 4.33.1 compiler residuals + anti-toy Diaconescu quotient requirement.
+# AuthorityEffect: None
+
+packet_id: OWE200_SEED_02_DIACONESCU_FORK_SOUNDNESS
+authority_effect: None
+template: templates/lean_soundness_operad.yaml
+
+lineage:
+  family_name: owe200_fork_soundness_family
+  generation_id: 1
+  parents:
+    - OWE200_SEED_01_FORK_DEFEQ_SOUNDNESS
+  mutation_kind: compiler_repair_plus_general_world_quotient_lift
+
+licensed_operators:
+  - "Op_world_indexed_diagram: each data type denotes a genuine Diagram (X : World → Type, toLeft : X .root → X .left, toRight : X .root → X .right) and each data term denotes a natural family (w : World) → Env G w → X w commuting with toLeft and toRight"
+  - "Op_metatheory_quot_lift: for `DT.quot A R` where `R` is ANY well-typed object relation on `A` in context, define `(X_quot w γ) := Quot (fun x y : X_A w γ => force R ... w)`. Monotonicity of `force R` along `root -> left/right` induces `toLeft_Q` and `toRight_Q` via Lean's `Quot.lift` + `Quot.sound` with ZERO section `rep` and ZERO `Classical.choice`, and `Quot.lift` on `Quot.mk` computes by `rfl`!"
+  - "Op_diaconescu_positive_control: prove inside the Lean file that Diaconescu's quotient `Quot Bool (fun x y => x = y ∨ P)` and its surjectivity `∀ q, ∃ b : Bool, mk b = q` ARE derivable in `HasType`, while `EM`, `WLEM`, and `BoolComp` remain unprovable!"
+
+antibody_injections:
+  - id: AB_LEAN_01_NO_MATHLIB_ONLY_INIT
+    rule: "Standalone `lean.exe Candidate.lean` on Lean v4.33.1: `import Init` ONLY."
+  - id: AB_LEAN_02_ZERO_CHOICE_ZERO_SORRY
+    rule: "Zero `Classical.choice`, zero `sorry`, zero `admit`, zero user `axiom`."
+  - id: AB_MINED_COMPILER_01_QUOT_IND_NAMED_ARG
+    rule: >
+      Host Lean 4.33.1 compiler error from Gen 0: `Quot.ind` does NOT have a parameter named `motive`!
+      Its signature is `@Quot.ind : ∀ {α : Sort u} {r : α → α → Prop} {β : Quot r → Prop}, (∀ a, β (Quot.mk r a)) → ∀ q, β q`.
+      Pass `(β := fun z => ...)` or `@Quot.ind _ _ (fun z => ...)`, NEVER `(motive := ...)`.
+  - id: AB_MINED_COMPILER_02_THEOREM_VS_DEF
+    rule: >
+      Host Lean 4.33.1 compiler error from Gen 0: Never declare `theorem foo : NonPropType` when the return type lies in `Type`! Use `def` for `Type`-valued functions and `theorem` strictly for `Prop`!
+  - id: AB_MINED_COMPILER_03_CAST_AND_MATCH_SIMP
+    rule: >
+      Host Lean 4.33.1 compiler error from Gen 0: Avoid `coeD a b x := if h : a = b then cast ...` inside `match` expressions, which blocks `simp` in `beta`/`iota` cases and weakenings (`pop (pushD ...)`). Either use intrinsic/well-typed indices OR prove explicit `@[simp]` lemmas for `coeD a a x = x` and `wkD`/`subD` environment shifting (`run (.wkD e) a (pushD d b x) = run e a d`) BEFORE `joint_sound` and rewrite with `rw [coeSelf]` before matching!
+  - id: AB_MINED_COMPILER_04_NO_DOC_COMMENT_BEFORE_NAMESPACE
+    rule: >
+      Host Lean 4.33.1 compiler error from Gen 0 (`gpt-5.4-mini`): Never place a `/-- ... -/` doc-comment immediately before `namespace` or `end`; use `/- ... -/` for module comments.
+  - id: AB_MINED_SEMANTIC_05_NO_FIXED_BITS_TOY_QUOTIENT
+    rule: >
+      Adversarial scope rejection from Gen 0: Hardcoding `DT.quot` to a single decidable relation `Rel (x y : Bool × Bool) := x.1 = y.1` with a computable representative `rep` is a TOY that cannot even express Diaconescu's quotient `Quot Bool (fun x y => x = y ∨ P)`!
+      Your `Quot` constructor MUST accept an arbitrary object-language relation `R` (at minimum any closed or proposition-parameterized relation `R` on `Bool`, so `P : Prop ⊢ Quot Bool (fun x y => x = y ∨ P)` is in the fragment!), interpreted as a genuine world-varying fork diagram `w ↦ Quot (R_w)` where `.left` can collapse `true` and `false` while `.root` and `.right` keep them distinct!
+
+operad_layers:
+  layer_0_environment:
+    host_compiler: "Lean v4.33.1 (`import Init` only)"
+    allowed_axioms: "Only `propext` and `Quot.sound` (zero `Classical.choice`, zero `sorryAx`)"
+    semantic_carrier: "Genuine Fork Diagrams (X : World → Type with natural transition maps along root → left and root → right)"
+  layer_1_tree_skeleton:
+    operators:
+      - "g1 := Syntax & Judgments (`HasType`, `DefEq`) with `Prop`, data types including `Bool`, arrows `A → B`, and general `Quot A R` parameterized by an object-language formula `R` (capable of referencing proposition variables `pv i`, so Diaconescu's relation `x = y ∨ P` is included!), with beta, Bool iota, `Quot.lift` iota (`liftQ f h (mk x) ≡ ap f x`), proof irrelevance, congruence, and conversion"
+      - "g2 := World-indexed Fork Diagram semantics where `El (quot A R) p w = Quot (fun x y => ...)` varies with world `w` and proposition valuation `p : PE`, with transition maps `toLeft`, `toRight` defined via Lean's `Quot.lift` + `Quot.sound` (no `rep` section!) and naturality proved via `@Quot.ind`"
+      - "g3 := Joint Soundness Theorem (`hasType_sound` and `defEq_sound`) validating both typing (including naturality along `Reach u v`!) and **every permitted derivation of typed equality (`DefEq`)** in the fork model"
+      - "g4 := Positive & Negative Controls: (a) `diaconescu_surj_derivable` showing `∀ P : Prop, ∀ q : Quot Bool (x = y ∨ P), ∃ b : Bool, mk b = q` IS derivable in `HasType`, and (b) `no_EM`, `no_WLEM`, `no_BoolComp` showing `EM`, `WLEM`, and `BoolComp` have NO closed proof in `HasType`, followed by `#print axioms` on all exported theorems"
+  layer_2_congruence_ideals:
+    - "IDEAL_ZERO_ERRORS_LEAN_4_33_1: `lean.exe Candidate.lean` exits with code 0, zero errors, zero `sorryAx`."
+    - "IDEAL_CHOICE_FREE_AXIOMS: `#print axioms` lists at most `[propext, Quot.sound]`."
+    - "IDEAL_DIACONESCU_QUOT_INCLUDED: `Quot` takes an object-language relation `R` that can depend on `Prop` variables, so Diaconescu's quotient collapses at `.left` and separates at `.right` for `splitOpen`."
+
+user_prompt:
+  seed_question: |
+    Produce a complete, clean, zero-error, zero-sorry Lean 4.33.1 file (`import Init` only) in `lean_code` that resolves all Generation-0 compiler and anti-toy defects:
+    1. Formalize the choice-free calculus (`HasType` and `DefEq`, including beta, Bool iota, `Quot.lift` iota on `Quot.mk`, `Prop` proof irrelevance, congruence, and conversion) where `Quot` is parameterized by an object-language relation formula `R` (allowing `Prop` variables `pv i`, so Diaconescu's quotient `Quot Bool (fun x y => x = y ∨ P)` is genuinely inside the fragment).
+    2. Interpret data types as world-varying Fork Diagrams (`w ↦ Type` with natural restriction maps along `Reach u v`) using Lean's native `Quot` + `Quot.sound` + `propext` at each world `w` (no computable section `rep`, no `Classical.choice`). Keep the representation clean (e.g. intrinsic well-typed terms or clean explicit weakening/substitution lemmas proved before `joint_sound`) so every `beta`, `iota`, `Quot.ind`, and naturality proof compiles on Lean 4.33.1 without a single error.
+    3. Prove `hasType_sound` and `defEq_sound` (establishing that every permitted derivation of typed equality holds in the fork model), prove the positive control `diaconescu_surj_derivable` (or well-typedness of Diaconescu's quotient), and prove `no_EM`, `no_WLEM`, and `no_BoolComp`.
+    4. End with `#print axioms` for `hasType_sound`, `defEq_sound`, `no_EM`, `no_WLEM`, and `no_BoolComp`.
