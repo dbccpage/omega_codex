@@ -35,6 +35,14 @@ The archived phase-kernel problem and its review retain the source for the quant
 
 `experiments/chalmers/` consolidates the v1 Chalmers drafts (`sources/chalmers_v1/`), the 49 Git blobs of `experiments/gerunds_reunion_astra` (`sources/gerunds_reunion_astra/`), and the 8 Git blobs of `experiments/qualia_qm_gr_probe` (`sources/qualia_qm_gr_probe/`) with unchanged bytes from commit `c609ca44f29446275d8de494fe06940773584c3d`. Older evidence and historical scripts can still resolve the pre-consolidation paths at that revision. [Original `gerunds_reunion_astra` tree](https://github.com/dbccpage/omega_codex/tree/c609ca44f29446275d8de494fe06940773584c3d/experiments/gerunds_reunion_astra) · [Original `qualia_qm_gr_probe` tree](https://github.com/dbccpage/omega_codex/tree/c609ca44f29446275d8de494fe06940773584c3d/experiments/qualia_qm_gr_probe)
 
+The archived Encounter and Living Decision PowerShell gates locate the repository root by counting parent directories. To reproduce those gates against their original layout, run these commands from the repository root with a fresh worktree path. The unified package gate uses the relocated Python suites directly.
+
+```sh
+git worktree add --detach ../omega-reunion-replay c609ca44f29446275d8de494fe06940773584c3d
+pwsh -NoProfile -File ../omega-reunion-replay/experiments/gerunds_reunion_astra/scripts/verify_living_decision.ps1
+pwsh -NoProfile -File ../omega-reunion-replay/experiments/gerunds_reunion_astra/scripts/run_lean_gate_t01_t03_t06.ps1
+```
+
 The `DER-16570` and `DER-16571` document references and the [encounter replay guide](../dag/derivations/integration/encounter_and_replay/README.md) now point to [Relocated protocol and physical terms](chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md) and [Relocated finite fixtures](chalmers/sources/gerunds_reunion_astra/code/python/test_encounter_targets.py). [Original protocol and physical terms](https://github.com/dbccpage/omega_codex/blob/c609ca44f29446275d8de494fe06940773584c3d/experiments/gerunds_reunion_astra/docs/tally_and_experience.md)
 
 Started 2026-11-17 at Jeremy's request.
