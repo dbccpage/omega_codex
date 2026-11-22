@@ -1,0 +1,21 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/LocalSectionAgreement.lean",
+  "source_sha256": "27997c1cbc84cf1dc402db0dfb05fa2eddf2216d3e4af6b174fb2cd222af28cc",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 4,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "signed_normalized_potential": [],
+    "zero_potential_is_unnormalized": [],
+    "global_restrictions_agree": [],
+    "supported_family_can_disagree": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

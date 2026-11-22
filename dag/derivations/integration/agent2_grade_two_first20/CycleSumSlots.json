@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/CycleSumSlots.lean",
+  "source_sha256": "419c609db37a1bf1c832a02f801febabbaad606e0ed0c134d88454bd6b66e336",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 6,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "param_accepted": [
+      "propext"
+    ],
+    "recover_slots": [
+      "propext",
+      "Quot.sound"
+    ],
+    "recover_error": [
+      "propext",
+      "Quot.sound"
+    ],
+    "zero_iff_canonical": [
+      "propext",
+      "Quot.sound"
+    ],
+    "residual": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closed_iff_canonical": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

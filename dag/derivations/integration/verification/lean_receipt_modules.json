@@ -10005,6 +10005,43 @@
       "standalone": true
     },
     {
+      "module": "Reasoning.CutCensusBoundary",
+      "namespace": "Reasoning.CutCensusBoundary",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/CutCensusBoundary.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.CycleSumSlots",
+      "namespace": "Reasoning.CycleSumSlots",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/CycleSumSlots.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.LocalSectionAgreement",
+      "namespace": "Reasoning.LocalSectionAgreement",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/LocalSectionAgreement.json",
+      "standalone": true
+    },
+    {
       "module": "Reasoning.CarrierAndStationarity",
       "namespace": "Reasoning.CarrierAndStationarity",
       "allowed_axioms": [
