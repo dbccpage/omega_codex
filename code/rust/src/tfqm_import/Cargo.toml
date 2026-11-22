@@ -52,6 +52,7 @@ engine_majorana = { workspace = true }
 tfqm_mub = { workspace = true }
 engine_operad_theory = { workspace = true }
 engine_sheaf_theory = { workspace = true }
+engine_wdp = { workspace = true }
 tfqm_wdp = { workspace = true }
 
 [dev-dependencies]

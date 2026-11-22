@@ -49,6 +49,7 @@ members = [
     "src/core/replay",
     "src/core/contracts",
     "src/core/certifiers",
+    "src/wdp_engine",
     "src/runtime/prompt_evolution",
     "src/auth_incompleteness",
     "src/fsp",
@@ -67,7 +68,6 @@ exclude = [
     "src/tfqm_import/engine/engine_runtime",
     "src/tfqm_import/engine/engine_state",
     "src/tfqm_import/engine/engine_symbol_host_runtime",
-    "src/tfqm_import/engine/engine_wdp",
     "src/tfqm_import/mub",
     "src/tfqm_import/wdp",
 ]
@@ -131,6 +131,7 @@ engine_majorana = { path = "src/majorana" }
 tfqm_mub = { path = "src/tfqm_import/mub" }
 engine_operad_theory = { path = "src/operad_theory" }
 engine_sheaf_theory = { path = "src/sheaf_theory" }
+engine_wdp = { path = "src/wdp_engine" }
 tfqm_wdp = { path = "src/tfqm_import/wdp" }
 proptest = "1.5"
 sha2 = "0.10"

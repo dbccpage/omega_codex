@@ -1,5 +1,5 @@
 //! Replay all three native examples and print checked finite evidence.
-#[path = "../../../tests/engine_wdp/common/genesis_bell_cases.rs"]
+#[path = "../../tests/common/genesis_bell_cases.rs"]
 mod cases;
 use engine_solvers::solver_convex_farkas_feasibility::FeasibilityVerdict;
 use engine_wdp::genesis_bell::PassageBellExperiment;

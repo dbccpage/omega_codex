@@ -15,6 +15,24 @@ pub const MAX_DAG_ROWS: usize = 2048;
 /// or the typed JSON commitment. Fixed schema overhead is also row-bounded.
 pub const MAX_DAG_METADATA_BYTES: usize = 256 * 1024;
 
+/// Caller-selected bounds for the same validator. Metadata counts UTF-8 bytes
+/// in declared string fields, not total allocator usage or serialized JSON.
+/// Artifact bindings retain their independent default-size bound.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize)]
+pub struct DagValidationLimits {
+    pub max_rows: usize,
+    pub max_metadata_bytes: usize,
+}
+
+impl Default for DagValidationLimits {
+    fn default() -> Self {
+        Self {
+            max_rows: MAX_DAG_ROWS,
+            max_metadata_bytes: MAX_DAG_METADATA_BYTES,
+        }
+    }
+}
+
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "snake_case")]
 pub enum NodeKind {
@@ -127,10 +145,20 @@ pub struct DagReceipt {
 }
 
 pub fn validate_dag(records: &[DagRecord]) -> Result<DagReceipt, DagError> {
-    if records.is_empty() || records.len() > MAX_DAG_ROWS {
+    validate_dag_with_limits(records, DagValidationLimits::default())
+}
+
+/// Validate a graph with explicit aggregate limits. This changes only the
+/// resource envelope; identifiers, bindings, bridge contracts and cycles are
+/// checked by the same implementation as `validate_dag`.
+pub fn validate_dag_with_limits(
+    records: &[DagRecord],
+    limits: DagValidationLimits,
+) -> Result<DagReceipt, DagError> {
+    if records.is_empty() || records.len() > limits.max_rows {
         return Err(DagError::Resource);
     }
-    validate_metadata_size(records)?;
+    validate_metadata_size(records, limits.max_metadata_bytes)?;
     let (nodes, edges) = collect_dag_nodes_and_edges(records)?;
     let (incoming, outgoing, implemented, new_routes, open_routes) =
         validate_and_index_edges(&nodes, &edges)?;
@@ -354,7 +382,7 @@ fn topological_sort_dag(
 
 pub fn validate_artifact(artifact: &ArtifactBinding) -> Result<(), DagError> {
     let mut metadata_bytes = 0;
-    count_artifact_metadata(&mut metadata_bytes, artifact)?;
+    count_artifact_metadata(&mut metadata_bytes, artifact, MAX_DAG_METADATA_BYTES)?;
     if !repository_path(&artifact.path)
         || artifact.sha256.len() != 64
         || !artifact
@@ -369,32 +397,36 @@ pub fn validate_artifact(artifact: &ArtifactBinding) -> Result<(), DagError> {
     Ok(())
 }
 
-fn count_metadata(total: &mut usize, text: &str) -> Result<(), DagError> {
+fn count_metadata(total: &mut usize, text: &str, limit: usize) -> Result<(), DagError> {
     let next = total.checked_add(text.len()).ok_or(DagError::Resource)?;
-    if next > MAX_DAG_METADATA_BYTES {
+    if next > limit {
         return Err(DagError::Resource);
     }
     *total = next;
     Ok(())
 }
 
-fn count_artifact_metadata(total: &mut usize, artifact: &ArtifactBinding) -> Result<(), DagError> {
+fn count_artifact_metadata(
+    total: &mut usize,
+    artifact: &ArtifactBinding,
+    limit: usize,
+) -> Result<(), DagError> {
     for text in [&artifact.path, &artifact.sha256, &artifact.anchor] {
-        count_metadata(total, text)?;
+        count_metadata(total, text, limit)?;
     }
     Ok(())
 }
 
-fn validate_metadata_size(records: &[DagRecord]) -> Result<(), DagError> {
+fn validate_metadata_size(records: &[DagRecord], limit: usize) -> Result<(), DagError> {
     let mut total = 0;
     for record in records {
         match record {
             DagRecord::Node(node) => {
                 for text in [&node.id, &node.title, &node.scope] {
-                    count_metadata(&mut total, text)?;
+                    count_metadata(&mut total, text, limit)?;
                 }
                 if let Some(artifact) = &node.artifact {
-                    count_artifact_metadata(&mut total, artifact)?;
+                    count_artifact_metadata(&mut total, artifact, limit)?;
                 }
             }
             DagRecord::Edge(edge) => {
@@ -407,10 +439,10 @@ fn validate_metadata_size(records: &[DagRecord]) -> Result<(), DagError> {
                     &edge.negative_control,
                     &edge.scope,
                 ] {
-                    count_metadata(&mut total, text)?;
+                    count_metadata(&mut total, text, limit)?;
                 }
                 for artifact in [&edge.owner, &edge.oracle].into_iter().flatten() {
-                    count_artifact_metadata(&mut total, artifact)?;
+                    count_artifact_metadata(&mut total, artifact, limit)?;
                 }
                 if let Some(premises) = &edge.premises {
                     for text in [
@@ -421,7 +453,7 @@ fn validate_metadata_size(records: &[DagRecord]) -> Result<(), DagError> {
                         &premises.composition,
                         &premises.availability,
                     ] {
-                        count_metadata(&mut total, text)?;
+                        count_metadata(&mut total, text, limit)?;
                     }
                 }
             }
@@ -448,6 +480,216 @@ fn identifier(id: &str) -> bool {
 }
 
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)
+
+#[cfg(test)]
+mod limits_tests {
+    use super::*;
+
+    fn node(id: &str) -> DagRecord {
+        DagRecord::Node(DagNode {
+            id: id.into(),
+            title: "t".into(),
+            kind: NodeKind::Obligation,
+            artifact: None,
+            scope: "s".into(),
+        })
+    }
+
+    fn edge(id: &str, from: &str, to: &str) -> DagRecord {
+        DagRecord::Edge(DagEdge {
+            id: id.into(),
+            from: from.into(),
+            to: to.into(),
+            kind: EdgeKind::SourceRelationship,
+            owner: None,
+            input_contract: "premise".into(),
+            output_contract: "claim".into(),
+            oracle: None,
+            negative_control: String::new(),
+            premises: None,
+            scope: "source relationship only".into(),
+            added_since_baseline: false,
+        })
+    }
+
+    fn larger_limits() -> DagValidationLimits {
+        DagValidationLimits {
+            max_rows: MAX_DAG_ROWS + 1,
+            max_metadata_bytes: 2 * MAX_DAG_METADATA_BYTES,
+        }
+    }
+
+    #[test]
+    fn default_entry_point_preserves_receipt() {
+        let records = [node("a"), node("b"), edge("ab", "a", "b")];
+        let default = validate_dag(&records).unwrap();
+        let explicit = validate_dag_with_limits(&records, DagValidationLimits::default()).unwrap();
+        let larger = validate_dag_with_limits(&records, larger_limits()).unwrap();
+        assert_eq!(
+            serde_json::to_value(default).unwrap(),
+            serde_json::to_value(&explicit).unwrap()
+        );
+        assert_eq!(
+            serde_json::to_value(explicit).unwrap(),
+            serde_json::to_value(larger).unwrap()
+        );
+    }
+
+    #[test]
+    fn row_limit_is_inclusive_and_default_remains_bounded() {
+        let mut records: Vec<_> = (0..MAX_DAG_ROWS).map(|i| node(&format!("n{i}"))).collect();
+        assert!(validate_dag(&records).is_ok());
+        records.push(node("extra"));
+        assert!(matches!(validate_dag(&records), Err(DagError::Resource)));
+        assert!(validate_dag_with_limits(&records, larger_limits()).is_ok());
+        records.push(node("too_many"));
+        assert!(matches!(
+            validate_dag_with_limits(&records, larger_limits()),
+            Err(DagError::Resource)
+        ));
+    }
+
+    #[test]
+    fn metadata_limit_counts_utf8_bytes_at_the_boundary() {
+        let mut record = node("a");
+        if let DagRecord::Node(n) = &mut record {
+            n.title = "π".into();
+        }
+        let records = [record]; // id: 1 byte, title: 2 bytes, scope: 1 byte
+        assert!(validate_dag_with_limits(
+            &records,
+            DagValidationLimits {
+                max_rows: 1,
+                max_metadata_bytes: 4
+            }
+        )
+        .is_ok());
+        assert!(matches!(
+            validate_dag_with_limits(
+                &records,
+                DagValidationLimits {
+                    max_rows: 1,
+                    max_metadata_bytes: 3
+                }
+            ),
+            Err(DagError::Resource)
+        ));
+    }
+
+    #[test]
+    fn larger_metadata_budget_does_not_raise_the_default() {
+        let mut record = node("a");
+        if let DagRecord::Node(n) = &mut record {
+            n.title = "x".repeat(MAX_DAG_METADATA_BYTES);
+        }
+        let records = [record];
+        assert!(matches!(validate_dag(&records), Err(DagError::Resource)));
+        assert!(validate_dag_with_limits(&records, larger_limits()).is_ok());
+    }
+
+    #[test]
+    fn empty_graph_and_zero_budgets_still_refuse() {
+        assert!(matches!(
+            validate_dag_with_limits(&[], larger_limits()),
+            Err(DagError::Resource)
+        ));
+        for limits in [
+            DagValidationLimits {
+                max_rows: 0,
+                max_metadata_bytes: 100,
+            },
+            DagValidationLimits {
+                max_rows: 1,
+                max_metadata_bytes: 0,
+            },
+        ] {
+            assert!(matches!(
+                validate_dag_with_limits(&[node("a")], limits),
+                Err(DagError::Resource)
+            ));
+        }
+    }
+
+    #[test]
+    fn larger_limits_keep_identifier_endpoint_and_cycle_refusals() {
+        let limits = larger_limits();
+        assert!(matches!(
+            validate_dag_with_limits(&[node("bad/id")], limits),
+            Err(DagError::Identifier(_))
+        ));
+        assert!(matches!(
+            validate_dag_with_limits(&[node("a"), node("a")], limits),
+            Err(DagError::Identifier(_))
+        ));
+        assert!(matches!(
+            validate_dag_with_limits(&[node("a"), edge("ab", "a", "b")], limits),
+            Err(DagError::MissingNode(_))
+        ));
+        assert!(matches!(
+            validate_dag_with_limits(
+                &[
+                    node("a"),
+                    node("b"),
+                    edge("ab", "a", "b"),
+                    edge("ba", "b", "a")
+                ],
+                limits
+            ),
+            Err(DagError::Cycle)
+        ));
+    }
+
+    #[test]
+    fn larger_limits_keep_binding_and_bridge_refusals() {
+        let mut invalid = node("a");
+        if let DagRecord::Node(n) = &mut invalid {
+            n.kind = NodeKind::Paper;
+            n.artifact = Some(ArtifactBinding {
+                path: "../outside".into(),
+                sha256: "1".repeat(64),
+                anchor: "p.1".into(),
+            });
+        }
+        assert!(matches!(
+            validate_dag_with_limits(&[invalid], larger_limits()),
+            Err(DagError::Artifact(_))
+        ));
+        let mut bridge = edge("ab", "a", "b");
+        if let DagRecord::Edge(e) = &mut bridge {
+            e.kind = EdgeKind::ImplementedFiniteRoute;
+        }
+        assert!(matches!(
+            validate_dag_with_limits(&[node("a"), node("b"), bridge], larger_limits()),
+            Err(DagError::BridgeContract(_))
+        ));
+    }
+
+    #[test]
+    fn individual_binding_limit_is_not_relaxed() {
+        let mut record = node("a");
+        if let DagRecord::Node(n) = &mut record {
+            n.artifact = Some(ArtifactBinding {
+                path: "paper.pdf".into(),
+                sha256: "1".repeat(64),
+                anchor: "x".repeat(MAX_DAG_METADATA_BYTES),
+            });
+        }
+        assert!(matches!(
+            validate_dag_with_limits(&[record], larger_limits()),
+            Err(DagError::Resource)
+        ));
+    }
+
+    #[test]
+    fn accounting_overflow_is_refused_without_wrapping() {
+        let mut total = usize::MAX;
+        assert_eq!(
+            count_metadata(&mut total, "x", usize::MAX),
+            Err(DagError::Resource)
+        );
+        assert_eq!(total, usize::MAX);
+    }
+}
 
 #[cfg(test)]
 mod l4_mutation_checks_6cd7a17b {

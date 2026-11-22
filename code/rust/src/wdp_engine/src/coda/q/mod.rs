@@ -27,6 +27,7 @@ pub mod errors;
 pub mod finite_qm_types;
 pub mod finite_shadow_exact;
 pub mod ledger;
+pub mod nine_condition_uplift;
 pub mod packet;
 pub mod probe;
 /// Q/CODA product vertical slice — launch board, claim ledger, staged receipts,

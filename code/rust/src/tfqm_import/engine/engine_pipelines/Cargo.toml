@@ -19,7 +19,7 @@ engine_policy = { path = "../../../core/policy" }
 engine_types = { path = "../../../core/types" }
 engine_homotopy_type_theory = { path = "../../../homotopy_type_theory" }
 engine_functional = { path = "../../../functional" }
-engine_wdp = { path = "../engine_wdp" }
+engine_wdp = { path = "../../../wdp_engine" }
 engine_certifiers = { path = "../../../core/certifiers" }
 engine_epk = { package = "lggr_evaluation", path = "../../../lggr/evaluation" }
 serde = { version = "1.0", features = ["derive"] }

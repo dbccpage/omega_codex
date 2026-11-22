@@ -29,7 +29,7 @@ constants = { path = "../../../core/constants" }
 linear_algebra = { path = "../../../linear_algebra" }
 engine_types = { path = "../../../core/types", features = ["linalg"] }
 engine_homology = { path = "../../../homology" }
-engine_wdp = { path = "../engine_wdp" }
+engine_wdp = { path = "../../../wdp_engine" }
 engine_policy = { path = "../../../core/policy" }
 sha2 = "0.10"
 

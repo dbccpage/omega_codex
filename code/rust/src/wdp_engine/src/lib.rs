@@ -57,6 +57,7 @@ pub mod cochains;
 pub mod composition;
 pub mod connection;
 pub mod covering_edge_descent;
+pub mod dag_witnesses;
 pub mod difference;
 pub mod empirical_adapter;
 pub mod error;
@@ -79,6 +80,8 @@ pub mod observer_adapter_completeness;
 pub mod observer_world_adapter;
 pub mod obstruction;
 pub mod path_kernel_gluing;
+pub mod po000_24g2;
+pub mod po000_exact;
 pub mod po000_projection_obstruction;
 pub mod policy_observer_adapter;
 pub mod presheaf;
@@ -415,6 +418,6 @@ pub mod genesis_translation;
 #[cfg(test)]
 extern crate self as engine_wdp;
 #[cfg(test)]
-#[path = "../../tests/engine_wdp/derivation_controls/mod.rs"]
+#[path = "../tests/derivation_controls/mod.rs"]
 mod paper_derivation_controls;
 pub mod application_kernel;

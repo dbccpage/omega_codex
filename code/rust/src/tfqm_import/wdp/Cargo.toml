@@ -42,7 +42,7 @@ engine_solvers = { path = "../../solvers" }
 engine_category_theory = { path = "../../category_theory" }
 engine_general_relativity = { package = "omega_general_relativity", path = "../../omega_general_relativity" }
 engine_replay = { path = "../../core/replay" }
-engine_wdp = { path = "../engine/engine_wdp" }
+engine_wdp = { path = "../../wdp_engine" }
 
 [dev-dependencies]
 engine_finite_probability = { path = "../../finite_probability" }

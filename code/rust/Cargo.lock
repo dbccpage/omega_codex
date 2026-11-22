@@ -1208,6 +1208,7 @@ dependencies = [
  "engine_homology",
  "engine_homotopy_type_theory",
  "engine_kernel",
+ "engine_majorana",
  "engine_measurement",
  "engine_number_theory",
  "engine_policy",
@@ -1226,6 +1227,7 @@ dependencies = [
  "omega_general_relativity",
  "serde",
  "serde_json",
+ "serde_yaml",
  "sha2",
  "thiserror",
 ]
@@ -3087,6 +3089,7 @@ dependencies = [
  "engine_sheaf_theory",
  "engine_solvers",
  "engine_types",
+ "engine_wdp",
  "governance",
  "hex",
  "lggr_evaluation",

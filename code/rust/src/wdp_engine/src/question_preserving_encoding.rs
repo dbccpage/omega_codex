@@ -33,20 +33,20 @@ pub fn compiled_source_sha256() -> BTreeMap<&'static str, String> {
             "code/rust/src/engine/tests/engine_wdp/test_question_preserving_encoding.rs",
             include_bytes!(concat!(
                 env!("CARGO_MANIFEST_DIR"),
-                "/../tests/engine_wdp/test_question_preserving_encoding.rs"
+                "/tests/test_question_preserving_encoding.rs"
             )),
         ),
         (
             "code/rust/src/engine/engine_category_theory/src/finite_report_query.rs",
-            include_bytes!("../../../../category_theory/src/finite_report_query.rs"),
+            include_bytes!("../../category_theory/src/finite_report_query.rs"),
         ),
         (
             "code/rust/src/engine/engine_functional/src/gamma2.rs",
-            include_bytes!("../../../../functional/src/gamma2.rs"),
+            include_bytes!("../../functional/src/gamma2.rs"),
         ),
         (
             "code/rust/Cargo.lock",
-            include_bytes!("../../../../../Cargo.lock"),
+            include_bytes!("../../../Cargo.lock"),
         ),
     ];
     inputs
