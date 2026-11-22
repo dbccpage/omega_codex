@@ -6,7 +6,7 @@ The [Lean directory](../lean4/) contains the 663 Lean sources formerly under `da
 
 Run `python ops/atlas/verify_derivation_sources.py` at the repository root to compare the working sources with their original Git blobs and replay the 337 recovered-source SHA-256 entries. The external source map and paper inventory are read at their capture revision, `3445e56f`. The native DAG lists the active Lean receipts. Where the relocation table already binds an older registered receipt, its successor lives under `evidence/source_layout/`.
 
-The LGGR custody checks still compare 19 Rust implementations against their historical SHA-256 after restoring the original spelling of the quoted Lean paths. The [paired test digests](../operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv) bind both the tests in [their recorded edition](https://github.com/dbccpage/omega_codex/tree/2e314a187e30527e84399bb4e0fa50d261d88055/code/rust/checks/checks_g09/tests) and the updated readers.
+The LGGR custody checks recover the historical Rust implementations by restoring the original spelling of quoted Lean paths. The [paired test digests](../operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv) identify the historical and current test programs wherever a custody manifest binds the test source itself. Their manifests retain the original hashes. The [native replay receipts](derivations/integration/verification/evidence/gated_execution_receipts/current/) record the enabled suites against their current inputs.
 
 The [TFQM DAG](derivations/tfqm/) can also be replayed with its original relative paths. Run `git archive --output=tfqm-dag.zip 5644280510ac1d984746fdd5a947d2436e9efcb1:dag/derivations/tfqm` from the repository.
 
