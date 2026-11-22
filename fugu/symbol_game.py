@@ -11,6 +11,7 @@ from pathlib import Path
 from typing import Any
 
 import yaml
+from jsonschema import validators
 from dotenv import load_dotenv
 from openai import APITimeoutError, OpenAI, RateLimitError
 
@@ -237,6 +238,7 @@ def dispatch_packet(
         "response_id": getattr(comp, "id", None),
         "model": getattr(comp, "model", model),
         "requested_model": model,
+        "finish_reason": comp.choices[0].finish_reason,
         "elapsed_seconds": round(elapsed, 3),
         "elapsed_ms": round(elapsed * 1000.0, 2),
         "usage": _to_serializable(getattr(comp, "usage", None)),
@@ -273,8 +275,15 @@ def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     packet, system_prompt, user_prompt, schema_cfg = build_messages_and_schema(args.packet)
     run_name = args.name or packet.get("packet_id", args.packet.stem).lower()
+    if not isinstance(run_name, str) or not run_name or run_name in (".", "..") or any(c in run_name for c in "/\\:"):
+        raise ValueError("run name must be a single directory name")
+    schema = schema_cfg["schema"]
+    validator_class = validators.validator_for(schema)
+    validator_class.check_schema(schema)
+    validator = validator_class(schema)
     out_dir = RUNS_DIR / run_name
-    out_dir.mkdir(parents=True, exist_ok=True)
+    RUNS_DIR.mkdir(parents=True, exist_ok=True)
+    out_dir.mkdir(exist_ok=False)
 
     (out_dir / "rendered_prompt.json").write_text(
         json.dumps(
@@ -355,13 +364,28 @@ def main(argv: list[str] | None = None) -> int:
         cleaned = "\n".join(lines).strip()
     try:
         parsed = json.loads(cleaned)
-        (out_dir / "response.json").write_text(json.dumps(parsed, indent=2), encoding="utf-8")
         receipt["schema_json_parsed"] = True
+        error = next(validator.iter_errors(parsed), None)
+        receipt["schema_valid"] = error is None
+        if error is not None:
+            receipt["schema_error"] = error.message
     except json.JSONDecodeError as exc:
         receipt["schema_json_parsed"] = False
         receipt["json_decode_error"] = str(exc)
+        receipt["schema_valid"] = False
 
+    if PROVIDER_CONFIGS[args.provider]["api_mode"] == "responses":
+        complete = receipt.get("status") == "completed"
+    else:
+        complete = receipt.get("finish_reason") == "stop"
+    accepted = complete and receipt["schema_valid"]
+    if accepted:
+        (out_dir / "response.json").write_text(json.dumps(parsed, indent=2), encoding="utf-8")
+    receipt["response_accepted"] = accepted
     (out_dir / "receipt.json").write_text(json.dumps(receipt, indent=2), encoding="utf-8")
+    if not accepted:
+        print(f"Incomplete or invalid response; see {out_dir / 'receipt.json'}", file=sys.stderr)
+        return 1
     print(f"Completed in {elapsed:.2f}s -> {out_dir}", flush=True)
     return 0
 
