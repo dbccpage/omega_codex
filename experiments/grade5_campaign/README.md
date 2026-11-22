@@ -2,6 +2,8 @@
 
 This experiment asks which parts of OWE-05, OWE-10, OWE-350, OWE-10601 and OWE-10702 follow from their recorded terms. The coordinator sends a bounded proposal or challenge to a model, preserves the request and reply, and binds a result to an independent host check. All five parent obligations are open. The 32 mathematical task receipts and six PFP stage receipts describe the scoped results. [Campaign evidence](../../dag/derivations/integration/grade5_directed_search/campaign_evidence/README.md)
 
+Ranks 14–18 now have checked results. Ranks 19–28 remain open for the next pass. The OmegaOne experiment tests what a two-party record can establish about a mark, its endpoints and a declared carrier. [Ranks 14–28 and results](next_15_targets.md) · [OmegaOne checker and proof](omegaone/README.md)
+
 ## Run from the repository root
 
 ```sh
@@ -17,7 +19,7 @@ python3 -m experiments.grade5_campaign --state-dir /workspace/shared/grade5-camp
 
 ## Next targets, in priority order
 
-These are proposed investigations. The first five give each OWE one concrete test. The first is a short Lean proof with a precise acceptance check. The next four ask for evidence that could change what the parent derivations establish. Later targets develop those results or test alternative routes. Each row names what would count as progress even if the larger claim stays open.
+All thirteen investigations now have checked results. The table retains their original priority and acceptance tests. The result map records the proof or counterexample for each rank, the terms it costs, and what would move each of the five open parent obligations. [Results for all thirteen targets](../../dag/derivations/integration/grade5_directed_search/thirteen_targets.md)
 
 | Rank | OWE | Target and acceptance check |
 | ---: | --- | --- |

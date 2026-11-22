@@ -1,0 +1,53 @@
+{
+  "n": 18,
+  "job": "U0-MARK-OMEGAONE",
+  "stage": "propose",
+  "state": "CANDIDATE",
+  "http": 200,
+  "prompt_sha": "277bdcb693988e343fbfdd94abdfe944b506759ef4f8f8824b7f1895b35bcda2",
+  "contract_sha": "9cab2cdbec132e25f122c4ac8b93fd2848eba4485b5cdfe3c7223012f7afb6d0",
+  "raw_sha": "79236724628d50f9c827f805d09d64de329954ac27751e8dfec79bf23629b8f0",
+  "requested_settings": {
+    "model": "fugu-ultra-v2.0",
+    "reasoning": {
+      "effort": "xhigh"
+    },
+    "max_output_tokens": 12000,
+    "service_tier": null,
+    "stream": true
+  },
+  "provider_result": {
+    "model": "fugu-ultra-v2.0",
+    "status": "completed",
+    "usage": {
+      "input_tokens": 1041,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "orchestration_input_cached_tokens": 1146,
+        "orchestration_input_tokens": 17625
+      },
+      "output_tokens": 11966,
+      "output_tokens_details": {
+        "orchestration_output_tokens": 40456,
+        "reasoning_tokens": 9926
+      },
+      "total_tokens": 13007
+    },
+    "incomplete_details": null
+  },
+  "charge": 1665990,
+  "bound_sse": {
+    "bytes": 530093,
+    "sha256": "68d75efe7b426f67d47f67249762759cf63c543128b51531785f26a7fc420d75",
+    "terminal_verified": true,
+    "matches_recorded_id": true,
+    "terminal_status": "completed",
+    "terminal_matches_stored_response": true,
+    "parse_status": "terminal_envelope"
+  },
+  "response_id": "resp-e3eca8b200ca",
+  "charge_unit": "estimated micro-USD at the campaign rates, including reported orchestration tokens",
+  "prompt_file_sha256": "57d34be22be1383bf95e11d74e512074fbb0b92d562de969cdf27c4372445563",
+  "output_text_sha256": "aa4f10f711f9cfa4f3c2f76774168646132954641e3e94a7e1281c8d6220fe85",
+  "source_revision": "34910544298f5798ba48bbb7c90ab14c186c427c"
+}

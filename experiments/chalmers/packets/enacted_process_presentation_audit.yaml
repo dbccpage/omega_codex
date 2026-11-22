@@ -1,0 +1,88 @@
+# PFP Adversarial Audit Packet: Enacted Process & Presentation-Independent Action-Phase Calculus
+# AuthorityEffect: None
+
+packet_id: ENACTED_PROCESS_PRESENTATION_AUDIT
+authority_effect: None
+template: templates/operad_family.yaml
+
+lineage:
+  family_name: sustained_witnessed_difference_enacted_process
+  generation_id: 2
+  parents:
+    - ULTIMATE_MYSTERY_FOUR_PILLAR_AUDIT
+    - QM_PATH_INTEGRAL_PROJECTION_C5_BELL
+  mutation_kind: enacted_process_presentation_invariance_and_continuity_audit
+
+licensed_operators:
+  - "Op_cnot_echo_vs_incidence: [CNOT, CNOT] equals identity on all 16 two-qubit Pauli basis elements yet produces +1 intermediate <Z_Q Z_W> on |+,0>, whereas disjoint causal swaps commute while preserving enacted incidence"
+  - "Op_c5_sign_conjugation_and_bell_control: factorized Z^{\\otimes 5} conjugates K_j = Z_{j-1}X_jZ_{j+1} eigenvalues +1 <-> -1 while preserving all 180 q_{<=2} entries, and B = sum <K_j> - <X^5> separates Bell-local max 4 (1,024 assignments) from quantum 6 (v > 2/3, 4 local contexts)"
+  - "Op_unified_3q_phase_flag_clock: on (Q, W, F), phase echo recovers <Y_Q> = +1 vs 0 projected/classical, branch-independent F flip preserves V = 1 while registering Z_F = -1, orthogonal W drops local V = 0, and calculated static-hold Rindler vs Schwarzschild collide at dtau = 1/4, V^2 = 1/2 while separating on a_2/a_1 (2/3 vs 49/216) and K (0 vs 2187/1024)"
+  - "Op_selective_backward_span_closure: iterating W_{k+1} = F(W_k) with selective Kraus maps {H_Q, CNOT, P_0, P_1} hits a permanent minimal fixed point in r <= D - dim W_0 steps ([2,3,4,5,6] vs unitary-only negative control [2,3,4,5] broken by I/4 +- IX/8) and preserves branching adaptive tree probabilities on ker(W_sel^perp)"
+  - "Op_covariant_continuation_defect: linear defect D = p_2 U_{21} (I - i_1 p_1) U_{10} i_0 transforms as H_2 D H_0^-1 under invertible presentation changes (preserving rank), shifts rank (1 vs 0) under alternative sections i_1, separates from nonlinear Pi covariant on non-maximally-mixed states (rejecting badPiDephase), and pairs with active 2-probe drift/readout-noise (1 - 2p(1-p)) laws"
+  - "Op_interferometer_12d_s3_and_stiffness: genuine 6-element S_3 with orthogonal R(g) drives a typed 12-dim (Q_path, Qutrit_S3, F) interferometer invariant across 36 S_3 x S_3 regaugings and causal swaps (p_+ = 1/2 actual vs 1 abelian shadow, rejecting broken rep mutants), unified calculated 5-way transport witnesses, and integer vs rational alpha > 0 stiffness with mass-normalized shifts"
+  - "Op_participant_continuity_algebra: branching fission is vacuously transitive and asymmetric (every symmetric transitive extension forces E(L,R)), post-merge origin recovery holds iff ker(merge) <= ker(origin), 0/32 2-state token machines separate reread from fresh (locus-write uses 1 ID bit + 1 stamp bit per locus), freeze-thaw differs from destructive reload, and adverbial modes collide in binary scalar summaries"
+
+antibody_injections:
+  - id: AB-SD-01_ENDPOINT_COLLISION_AND_WALSH_SUMMAND_REIFICATION
+    rule: >
+      Never treat equal endpoint quantum channels ([I, I] and [CNOT, CNOT]) as having identical
+      intermediate enacted occurrences, and never mistake signed path-integral Walsh summands for
+      physically realized alternative classical histories when phases interfere constructively on |y=0>.
+  - id: AB-SD-02_C5_CONVENTION_AND_LOWER_BOUND_CLASS_CONFLATION
+    rule: >
+      Never mix the +1 vs -1 C_5 graph-state stabilizer signs without naming the Z^{\otimes 5}
+      conjugation, and never conflate the 1/2 readout-function error floor on {rho_{C_5}, I_32/32}
+      (task: predict F_j(sigma) from q_{<=2}; class: arbitrary functions f(q_{<=2})) with r ≈ 0.682328
+      (task: match 15 observables; class: factorized 5-spin product states).
+  - id: AB-SD-03_ANY_RECORD_KILLS_INTERFERENCE_FALLACY
+    rule: >
+      Never claim that every enacted record destroys quantum coherence: a branch-independent occurrence
+      flag F = 1 preserves full Q visibility V = 1, whereas only branch-splitting records orthogonal
+      on W erase local visibility while leaving joint contrast intact.
+  - id: AB-SD-04_LINEAR_DEFECT_APPLIED_TO_NONLINEAR_MARGINAL_PRODUCT
+    rule: >
+      Never apply linear projection-defect formulas p_2 U_{21} (I - i_1 p_1) U_{10} i_0 to the
+      nonlinear marginal product Pi(rho) = rho_Q tensor rho_W; verify equivariance under factorized local
+      unitaries separately from affine linearity.
+  - id: AB-SD-05_UNTYPED_LORENTZ_TO_QUBIT_GATE_PUNNING
+    rule: >
+      Never identify raw spacetime Lorentz/frame group elements directly with unitary qubit gates;
+      always declare the explicit unitary representation R(T_gamma) intertwining frame re-presentations
+      and local Hilbert gauge transformations.
+  - id: AB-SD-06_TOY_STIFFNESS_INFLATION_INTO_EINSTEIN_EQUATIONS
+    rule: >
+      Never treat the quadratic toy coupling S_total(kappa) with alpha > 0 and unique backreaction
+      kappa^* = kappa_0 - (g/alpha)*tau as deriving 3+1D continuum Einstein field equations or
+      selecting bare unit scale on zero-stiffness OWE-10704/OWE-10705 box Regge complexes.
+  - id: AB-SD-07_FISSION_EQUIVALENCE_RELATION_FALLACY
+    rule: >
+      Never model branching personal fission (O -> L, O -> R) as an equivalence relation connecting
+      L and R directly, and never claim token repetition counts distinct occurrences without locus-write
+      mutation or boundary release.
+  - id: AB-SD-08_WEAK_INTERMEDIATE_VS_STRONG_CONSTITUTIVE_COLLAPSE
+    rule: >
+      Keep Weak encoding and Intermediate compatible finite theorems distinct from Strong continuum GR/QFT
+      derivations and Open Bridge constitutive claims about phenomenal acquaintance on U x_X V.
+
+operad_layers:
+  layer_0_environment:
+    central_question: "Can a finite calculus of locally enacted differences generate phase-sensitive continuation, relativistic transport, and sustained participation through one compatible dynamical construction?"
+    target_tier: "Intermediate Affirmative (LEAN4_CHECKED + EXACT_PY_CHECKED) bounded explicitly against Weak and Strong tiers"
+  layer_1_tree_skeleton:
+    operators:
+      - "g1 := Exhibit CNOT echo endpoint collision alongside intermediate <Z_Q Z_W> = +1 separation and causal-swap incidence preservation"
+      - "g2 := Construct 3-qubit (Q, W, F) witnesses where branch-independent F preserves V = 1 while orthogonal W gives V = 0, plus exact two-level clock visibility V^2 = cos^2(w*dt/2)"
+      - "g3 := Compute backward instrument closure W_k <= 16 steps over Fraction Pauli coordinates and test D' = H_2 D H_0^-1 vs nonlinear Pi(rho)"
+      - "g4 := Verify joint (g_v, R(g_v)) gauge invariance on EnactedLocalProcess, 5-way transport separation, and alpha > 0 vs alpha = 0 coupled stiffness dichotomy"
+      - "g5 := Separate branching, merge-kernel origin recovery, enacted locus freshness, freeze-thaw continuity, and 3-way adverbial modes"
+  layer_2_congruence_ideals:
+    - "IDEAL_PRESENTATION_LEVELS: Distinguish endpoint channel, causal incidence poset, and coherent path-sum summands -> REJECT conflation"
+    - "IDEAL_SPINE_ANCHORING: Cite promoted mainline Spine modules as REUSED without re-cloning DAG sources"
+    - "IDEAL_CLAIM_AND_TERMS_DISCIPLINE: Zero Claim Hygiene or Terms forbidden tokens across all generated outputs"
+
+user_prompt:
+  seed_question: |
+    Audit whether the Six-Advance Sustained Witnessed Difference Program maintains exact boundaries
+    across QM phase/projection, relativistic transport/curvature, coupled backreaction stiffness,
+    and participant continuity without inflating toy finite constructions into full 3+1D QFT/GR
+    or resolving Chalmers's open constitutive bridge by public statistics alone.
