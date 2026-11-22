@@ -20,17 +20,16 @@ strict_invariants = []
 
 # Upstream unit tests and examples are not built here; code/rust only links the library.
 [lib]
-test = false
 doctest = false
 
 [dependencies]
-engine_functional = { path = "../../../functional" }
-constants = { path = "../../../core/constants" }
-linear_algebra = { path = "../../../linear_algebra" }
-engine_types = { path = "../../../core/types", features = ["linalg"] }
-engine_homology = { path = "../../../homology" }
-engine_wdp = { path = "../../../wdp_engine" }
-engine_policy = { path = "../../../core/policy" }
+engine_functional = { path = "../../functional" }
+constants = { path = "../../core/constants" }
+linear_algebra = { path = "../../linear_algebra" }
+engine_types = { path = "../../core/types", features = ["linalg"] }
+engine_homology = { path = "../../homology" }
+engine_wdp = { path = "../../wdp_engine" }
+engine_policy = { path = "../../core/policy" }
 sha2 = "0.10"
 
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
