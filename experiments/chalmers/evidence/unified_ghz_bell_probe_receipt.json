@@ -1,14 +1,14 @@
 {
   "AuthorityEffect": "None",
   "status": "PASS",
-  "timestamp_utc": "2026-11-22T00:04:17Z",
+  "timestamp_utc": "2026-11-22T01:02:18Z",
   "command_line": "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py --receipt-out experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
-  "git_commit": "c609ca44f29446275d8de494fe06940773584c3d",
+  "git_commit": "36f366f13d3bae0ac882ba41156acfb4e6f5f67d",
   "python_version": "3.12.10",
   "exit_code": 0,
   "sha256": {
-    "experiments/chalmers/docs/unified_experiment_protocol.md": "87d9fa068f4638744c441d0c102fb628dca5fcd9191ece951e43e782c7ced279",
-    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "7f52b9f57f98d23576677779df0d0b33ecde24c8c0ced6cfbe5f50bbf057d42c",
+    "experiments/chalmers/docs/unified_experiment_protocol.md": "0b6cd10af8269404b0153ced699728a2e7ac369531eb547849919433fd5a6f02",
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "045e51947013bdbffa80668bc733cf27cdc41bf6fa073a790e4b37e867a12e07",
     "experiments/chalmers/code/python/correction_carriers.py": "ddaab1884cc11fe0dbbb7b134f6f746925b46d06036b59dcf1bd75f186f840cc",
     "experiments/chalmers/code/python/classical_control.py": "8dfd3a60cfa445930da8f1bab4459360bacb27467ae5d0b99fb8a7a61a4df385"
   },
@@ -64,16 +64,41 @@
       "travelling_probe_sequential_deterministic_win": "1",
       "travelling_probe_sequential_born_cells_matched": 32,
       "travelling_probe_spacelike_blocked_score": "3/4",
+      "tau4_zzx_postmeasurement_erasure": {
+        "zzx_nonzero_outcomes": [
+          "000",
+          "001",
+          "110",
+          "111"
+        ],
+        "zzx_outcome_and_poststate_cue_blind": true,
+        "downstream_tau5_tau7_max_recovery_after_zzx": "1/2"
+      },
       "two_copy_triangle_sectors_checked": 19,
       "two_copy_triangle_global_psucc": "9/16 + (3/16)*sqrt(2)"
     },
     "stage3_and_stage4": {
       "switched_pad_contrasts": {
         "full_qm_curved": "(649446/390625)*sqrt(2)",
+        "noiseless_bell_local_ceiling": "26508/15625",
         "classical_rotor_curved": "649446/390625",
         "qm_flat_clock": "0",
         "adjectival_removed_slope_only": "0",
         "adverbial_removed_hue_only": "0"
+      },
+      "pad_channel_and_matched_movie_diagnostics": {
+        "bell_local_ceiling_2w": "26508/15625",
+        "noisy_rotor_benchmark_2wv": "649446/390625",
+        "shared_sign_countermodel_p_i": "0",
+        "shared_sign_countermodel_paired_m00": "(49/100)*sqrt(2)",
+        "heldout_cov_shared_sign_vs_indep": [
+          "1",
+          "0"
+        ],
+        "matched_movie_prepush_passive_vs_active": [
+          "1/2",
+          "1"
+        ]
       },
       "p1_l4_decision_accuracy": "43/50",
       "missing_bit_policies_checked": 48,

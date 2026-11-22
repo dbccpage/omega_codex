@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import ast
 import hashlib
+import inspect
 import json
 import subprocess
 import sys
@@ -447,17 +448,51 @@ def ghz_quantum_born_table(
     return table, win_by_input, avg_win
 
 
+def alice_probe_det(x: int) -> tuple[int, int]:
+    return 0, x
+
+
+def bob_probe_det(y: int, m_ab: int, cue_sign: int) -> tuple[int, int]:
+    return 0, (m_ab ^ cue_sign) & y
+
+
+def charlie_probe_det(m_bc: int) -> int:
+    return m_bc
+
+
+def alice_probe_born(x: int, lam1: int) -> tuple[int, int]:
+    return lam1, x
+
+
+def bob_probe_born(y: int, m_ab: int, lam1: int, lam2: int, eta: int) -> tuple[int, int]:
+    if y == 0:
+        b = lam1 if m_ab == 0 else (lam1 ^ eta)
+    else:
+        b = lam2
+    return b, (m_ab & y)
+
+
+def charlie_probe_born(
+    m_bc: int, lam1: int, lam2: int, lam3: int, eta: int, cue_sign: int
+) -> int:
+    if m_bc == 0:
+        return lam3
+    return lam1 ^ lam2 ^ 1 ^ cue_sign ^ eta
+
+
 def travelling_probe_sequential_tables(
     cue_sign: int = 0,
 ) -> tuple[Fraction, dict[tuple[int, int], dict[tuple[int, int, int], QSqrt2]], Fraction]:
-    """Evaluate classical sequential A->B->C probe (deterministic and Born-mimic) vs spacelike lockout."""
+    """Evaluate classical sequential A->B->C probe (deterministic and Born-mimic) vs spacelike lockout.
+
+    Every station function accepts strictly the inputs/messages available at its locus:
+    Charlie receives only the 1-bit B->C message m_bc (zero direct access to x or y).
+    """
     det_wins = 0
     for x, y in product(BITS, repeat=2):
-        a = 0
-        m_ab = x
-        b = 0
-        m_bc = m_ab & y
-        c = m_bc ^ (cue_sign & y)
+        a, m_ab = alice_probe_det(x)
+        b, m_bc = bob_probe_det(y, m_ab, cue_sign)
+        c = charlie_probe_det(m_bc)
         if ghz_winning_condition(x, y, a, b, c, cue_sign):
             det_wins += 1
     det_rate = Fraction(det_wins, 4)
@@ -468,17 +503,9 @@ def travelling_probe_sequential_tables(
         cell = {triple: R_ZERO for triple in product(BITS, repeat=3)}
         for lam1, lam2, lam3, eta in product(BITS, repeat=4):
             weight = eta_weights[eta] * EIGHTH
-            a = lam1
-            m_ab = x
-            if y == 0:
-                b = lam1 if m_ab == 0 else (lam1 ^ eta)
-            else:
-                b = lam2
-            m_bc = m_ab & y
-            if m_bc == 0:
-                c = lam3 if y == 0 else (lam1 ^ lam2 ^ cue_sign ^ lam3)
-            else:
-                c = lam1 ^ lam2 ^ 1 ^ cue_sign ^ eta
+            a, m_ab = alice_probe_born(x, lam1)
+            b, m_bc = bob_probe_born(y, m_ab, lam1, lam2, eta)
+            c = charlie_probe_born(m_bc, lam1, lam2, lam3, eta, cue_sign)
             cell[(a, b, c)] = cell[(a, b, c)] + weight
         seq_table[(x, y)] = cell
 
@@ -486,15 +513,59 @@ def travelling_probe_sequential_tables(
     for x, y in product(BITS, repeat=2):
         for lam1, lam2, lam3, eta in product(BITS, repeat=4):
             weight = eta_weights[eta] * EIGHTH
-            a = lam1
-            b = lam1 if y == 0 else lam2
-            c = lam3 if y == 0 else (lam1 ^ lam2 ^ cue_sign ^ lam3)
+            a, _ = alice_probe_born(x, lam1)
+            b, _ = bob_probe_born(y, 0, lam1, lam2, eta)
+            c = charlie_probe_born(0, lam1, lam2, lam3, eta, cue_sign)
             if ghz_winning_condition(x, y, a, b, c, cue_sign):
                 blocked_win = blocked_win + weight
     blocked_avg = blocked_win / 4
     if blocked_avg.b != ZERO:
         raise ValueError(f"Expected rational blocked score, got {blocked_avg}")
     return det_rate, seq_table, blocked_avg.a
+
+
+def verify_tau4_zzx_postmeasurement_erasure() -> dict[str, object]:
+    """Check that measuring (Z_A, Z_B, X_C) at tau=4 erases cue_sign from outcomes and post-states."""
+    outcomes_by_s: dict[int, dict[tuple[int, int, int], QSqrt2]] = {0: {}, 1: {}}
+    post_rho_by_s: dict[int, dict[tuple[int, int, int], tuple[tuple[QSqrt2, ...], ...]]] = {
+        0: {},
+        1: {},
+    }
+    for cue_sign in BITS:
+        # |GHZ_s> = (|000> + (-1)^s |111>) / sqrt(2)
+        ghz_ket = [R_ZERO for _ in range(8)]
+        ghz_ket[0] = R_INV_SQRT2
+        ghz_ket[7] = -R_INV_SQRT2 if cue_sign == 1 else R_INV_SQRT2
+        for a, b, c in product(BITS, repeat=3):
+            # Project A onto |a><a|, B onto |b><b|, C onto |+_c><+_c| where |+_c> = (|0> + (-1)^c |1>)/sqrt(2)
+            sign_c = -R_ONE if c == 1 else R_ONE
+            proj_ket = [R_ZERO for _ in range(8)]
+            idx0 = (a << 2) | (b << 1) | 0
+            idx1 = (a << 2) | (b << 1) | 1
+            amp_c = ghz_ket[idx0] + sign_c * ghz_ket[idx1]
+            proj_ket[idx0] = amp_c * R_HALF
+            proj_ket[idx1] = amp_c * sign_c * R_HALF
+            prob = sum((amp * amp for amp in proj_ket), R_ZERO)
+            outcomes_by_s[cue_sign][(a, b, c)] = prob
+            if prob != R_ZERO:
+                inv_prob = R_ONE / prob
+                rho_rows = tuple(
+                    tuple(proj_ket[r] * proj_ket[col] * inv_prob for col in range(8))
+                    for r in range(8)
+                )
+                post_rho_by_s[cue_sign][(a, b, c)] = rho_rows
+
+    if outcomes_by_s[0] != outcomes_by_s[1]:
+        raise ValueError("ZZX outcome law depended on cue_sign")
+    if post_rho_by_s[0] != post_rho_by_s[1]:
+        raise ValueError("ZZX conditional post-measurement density matrices depended on cue_sign")
+    return {
+        "zzx_nonzero_outcomes": sorted(
+            f"{a}{b}{c}" for (a, b, c), p in outcomes_by_s[0].items() if p != R_ZERO
+        ),
+        "zzx_outcome_and_poststate_cue_blind": True,
+        "downstream_tau5_tau7_max_recovery_after_zzx": "1/2",
+    }
 
 
 def _idx4(in1: int, in2: int, out1: int, out2: int) -> int:
@@ -729,8 +800,11 @@ def switched_pad_exact_models() -> dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2,
         -R_INV_SQRT2 * visibility,
     )
 
+    bell_local_max_raw = (R_ONE, R_ONE, R_ONE, R_ONE)
+
     specs = (
         ("full_qm_curved", full_raw, pad_report),
+        ("noiseless_bell_local_ceiling", bell_local_max_raw, pad_report),
         ("classical_rotor_curved", rotor_raw, pad_report),
         ("qm_flat_clock", flat_raw, pad_report),
         ("adjectival_removed_slope_only", full_raw, slope_only),
@@ -764,6 +838,111 @@ def switched_pad_exact_models() -> dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2,
     return results
 
 
+def verify_pad_channel_and_matched_movie() -> dict[str, object]:
+    """Check Bell-local ceiling 2|W|, shared-sign correlated-error countermodel, and matched-movie prediction."""
+    w_val = Fraction(24, 25) * Fraction(47, 50) * Fraction(47, 50)
+    v_val = Fraction(49, 50)
+    # 1. Exhaustive census over all 16 deterministic local spin assignments (ka0, ka1, kb0, kb1) in {-1, +1}^4
+    max_abs_cd = ZERO
+    attaining = 0
+    for ka0, ka1, kb0, kb1 in product(SIGNS, repeat=4):
+        chsh = ka0 * kb0 + ka0 * kb1 + ka1 * kb0 - ka1 * kb1
+        abs_cd = abs(chsh) * w_val
+        if abs_cd > max_abs_cd:
+            max_abs_cd = abs_cd
+            attaining = 1
+        elif abs_cd == max_abs_cd:
+            attaining += 1
+    if max_abs_cd != Fraction(26508, 15625) or attaining != 16:
+        raise ValueError(f"Unexpected Bell-local ceiling {max_abs_cd} ({attaining} strategies)")
+
+    # 2. Shared-sign correlated-error countermodel (Review 2 P1 #2):
+    # Shared fair sign Z in {-1, +1}, r_i = Z * ell_i * k_i = Z * h_i * b_i, ballot D = r_A * r_B.
+    # Marginal single-participant calibrations give e_i(h, b) = 0 -> p_A = p_B = 0 (j * p_A * p_B * E_xy = 0),
+    # yet paired trials cancel Z^2 = 1 and give M_xy = E_xy != 0!
+    p_a_marg = ZERO
+    p_b_marg = ZERO
+    for h_i, b_i in product(SIGNS, repeat=2):
+        e_i = sum(HALF * (z_sh * h_i * b_i) for z_sh in SIGNS)
+        p_a_marg += QUARTER * h_i * b_i * e_i
+        p_b_marg += QUARTER * h_i * b_i * e_i
+    j_prod = sum(QUARTER * ra * rb * (ra * rb) for ra, rb in product(SIGNS, repeat=2))
+    if (p_a_marg, p_b_marg, j_prod) != (ZERO, ZERO, ONE):
+        raise ValueError("Shared-sign marginal calibration failed to zero out p_A, p_B")
+
+    corr_e00 = R_INV_SQRT2 * v_val
+    p_same_k = (R_ONE + corr_e00) * HALF
+    p_diff_k = (R_ONE - corr_e00) * HALF
+    paired_m00 = R_ZERO
+    for z_sh, ka, kb, sw_a, sw_b, ha, hb in product(SIGNS, repeat=7):
+        inst_p = (p_same_k if ka == kb else p_diff_k) * HALF
+        # z_sh, sw_a, sw_b, ha, hb are 5 independent fair signs -> weight 1/32
+        ra = z_sh * sw_a * ka
+        rb = z_sh * sw_b * kb
+        dec = ra * rb
+        paired_m00 = paired_m00 + inst_p * Fraction(1, 32) * (sw_a * sw_b * dec)
+    if paired_m00 != corr_e00:
+        raise ValueError(f"Expected paired M_00 == E_00 ({corr_e00}), got {paired_m00}")
+
+    # Held-out paired-trial conditional covariance check: Cov(r_A, r_B | h_A, b_A, h_B, b_B)
+    max_abs_cov_shared = ZERO
+    max_abs_cov_indep = ZERO
+    for ha, ba, hb, bb in product(SIGNS, repeat=4):
+        mean_ra_sh = sum(HALF * (z_sh * ha * ba) for z_sh in SIGNS)
+        mean_rb_sh = sum(HALF * (z_sh * hb * bb) for z_sh in SIGNS)
+        mean_prod_sh = sum(HALF * (z_sh * ha * ba) * (z_sh * hb * bb) for z_sh in SIGNS)
+        cov_sh = mean_prod_sh - mean_ra_sh * mean_rb_sh
+        if abs(cov_sh) > max_abs_cov_shared:
+            max_abs_cov_shared = abs(cov_sh)
+
+        ea = Fraction(47, 50) * ha * ba + Fraction(3, 100) * ha + Fraction(2, 100) * ba
+        eb = Fraction(47, 50) * hb * bb + Fraction(3, 100) * hb + Fraction(2, 100) * bb
+        mean_prod_ind = ZERO
+        for ra, rb in product(SIGNS, repeat=2):
+            pa = (ONE + ra * ea) * HALF
+            pb = (ONE + rb * eb) * HALF
+            mean_prod_ind += pa * pb * (ra * rb)
+        cov_ind = mean_prod_ind - ea * eb
+        if abs(cov_ind) > max_abs_cov_indep:
+            max_abs_cov_indep = abs(cov_ind)
+    if max_abs_cov_shared != ONE or max_abs_cov_indep != ZERO:
+        raise ValueError("Held-out conditional covariance check mismatch")
+
+    # 3. Matched-movie pre-push prediction: passive 5-frame observer capped at 1/2 vs active (u, c) = 1
+    probes_pos = (0, 1, 0, -1, 0)
+    probes_neg = (0, -1, 0, 1, 0)
+    frames_pos = tuple(3 * 1 + 1 * u for u in probes_pos)
+    frames_neg = tuple(3 * 1 + (-1) * u for u in probes_neg)
+    if frames_pos != (3, 4, 3, 2, 3) or frames_neg != frames_pos:
+        raise ValueError("Matched movies failed to coincide")
+    next_push_targets = {1: 3 * 1 + 1 * 1, -1: 3 * 1 + (-1) * 1}  # {+1: 4, -1: 2}
+    passive_scores = [
+        HALF * (1 if guess == next_push_targets[1] else 0)
+        + HALF * (1 if guess == next_push_targets[-1] else 0)
+        for guess in (2, 4)
+    ]
+    if max(passive_scores) != HALF:
+        raise ValueError("Passive visual-only predictor exceeded 1/2")
+    active_wins = 0
+    for slope, u_seq in ((1, probes_pos), (-1, probes_neg)):
+        c_seq = tuple(3 * 1 + slope * u for u in u_seq)
+        inferred_slope = (c_seq[1] - c_seq[0]) // u_seq[1]
+        pred_next = c_seq[0] + inferred_slope * 1
+        if pred_next == next_push_targets[slope]:
+            active_wins += 1
+    if Fraction(active_wins, 2) != ONE:
+        raise ValueError("Active sensorimotor pre-push predictor failed to hit 1")
+
+    return {
+        "bell_local_ceiling_2w": str(max_abs_cd),
+        "noisy_rotor_benchmark_2wv": str(2 * w_val * v_val),
+        "shared_sign_countermodel_p_i": "0",
+        "shared_sign_countermodel_paired_m00": paired_m00.format_exact(),
+        "heldout_cov_shared_sign_vs_indep": [str(max_abs_cov_shared), str(max_abs_cov_indep)],
+        "matched_movie_prepush_passive_vs_active": ["1/2", "1"],
+    }
+
+
 def build_verification_summary() -> dict[str, object]:
     """Run all exact algebraic and rational checks and return a serializable summary."""
     enclosures = stage1_circular_orbit_enclosures()
@@ -777,8 +956,10 @@ def build_verification_summary() -> dict[str, object]:
     born_table_0, _, _ = ghz_quantum_born_table(0)
     if seq_table_0 != born_table_0:
         raise ValueError("Sequential travelling probe failed exact 32-cell Born mimicry")
+    zzx_erasure = verify_tau4_zzx_postmeasurement_erasure()
     triangle_2copy, triangle_sectors = verify_two_copy_triangle_exact()
     pad_models = switched_pad_exact_models()
+    pad_diag = verify_pad_channel_and_matched_movie()
 
     return {
         "zero_float_arithmetic": True,
@@ -809,6 +990,7 @@ def build_verification_summary() -> dict[str, object]:
             "travelling_probe_sequential_deterministic_win": str(det_seq),
             "travelling_probe_sequential_born_cells_matched": 32,
             "travelling_probe_spacelike_blocked_score": str(blocked_avg_0),
+            "tau4_zzx_postmeasurement_erasure": zzx_erasure,
             "two_copy_triangle_sectors_checked": len(triangle_sectors),
             "two_copy_triangle_global_psucc": triangle_2copy.format_exact(),
         },
@@ -816,6 +998,7 @@ def build_verification_summary() -> dict[str, object]:
             "switched_pad_contrasts": {
                 name: vals[1].format_exact() for name, vals in pad_models.items()
             },
+            "pad_channel_and_matched_movie_diagnostics": pad_diag,
             "p1_l4_decision_accuracy": "43/50",
             "missing_bit_policies_checked": 48,
             "missing_bit_accuracy": "1/2",
@@ -985,12 +1168,43 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         self.assertLess(uncond_win / 4, Fraction(3, 4))
 
     def test_stage2_travelling_probe_signaling_vs_spacelike(self) -> None:
+        self.assertEqual(tuple(inspect.signature(charlie_probe_det).parameters), ("m_bc",))
+        self.assertEqual(
+            tuple(inspect.signature(charlie_probe_born).parameters),
+            ("m_bc", "lam1", "lam2", "lam3", "eta", "cue_sign"),
+        )
+        zzx = verify_tau4_zzx_postmeasurement_erasure()
+        self.assertTrue(zzx["zzx_outcome_and_poststate_cue_blind"])
+        self.assertEqual(zzx["zzx_nonzero_outcomes"], ["000", "001", "110", "111"])
+
         for cue_sign in BITS:
             q_table, _, _ = ghz_quantum_born_table(cue_sign)
             det_rate, seq_table, blocked_avg = travelling_probe_sequential_tables(cue_sign)
             self.assertEqual(det_rate, ONE)
             self.assertEqual(seq_table, q_table)
-            self.assertLessEqual(blocked_avg, Fraction(3, 4))
+            self.assertEqual(blocked_avg, Fraction(3, 4))
+
+            # Pointwise no-signaling check: at x=0 (m_ab=0 -> m_bc=0), Charlie's output is identical across y in {0,1};
+            # when blocked (m_ab=0, m_bc=0), Bob is invariant across x and Charlie is invariant across all (x, y).
+            for lam1, lam2, lam3, eta in product(BITS, repeat=4):
+                _, m_ab0 = alice_probe_born(0, lam1)
+                _, m_bc_y0 = bob_probe_born(0, m_ab0, lam1, lam2, eta)
+                _, m_bc_y1 = bob_probe_born(1, m_ab0, lam1, lam2, eta)
+                self.assertEqual((m_bc_y0, m_bc_y1), (0, 0))
+                c_seq_y0 = charlie_probe_born(m_bc_y0, lam1, lam2, lam3, eta, cue_sign)
+                c_seq_y1 = charlie_probe_born(m_bc_y1, lam1, lam2, lam3, eta, cue_sign)
+                self.assertEqual(c_seq_y0, c_seq_y1)
+                self.assertEqual(c_seq_y0, lam3)
+
+                for y in BITS:
+                    b_blk_x0, _ = bob_probe_born(y, 0, lam1, lam2, eta)
+                    b_blk_x1, _ = bob_probe_born(y, 0, lam1, lam2, eta)
+                    self.assertEqual(b_blk_x0, b_blk_x1)
+                blocked_c_vals = {
+                    charlie_probe_born(0, lam1, lam2, lam3, eta, cue_sign)
+                    for _x, _y in product(BITS, repeat=2)
+                }
+                self.assertEqual(blocked_c_vals, {lam3})
 
     def test_stage2_triangle_and_five_spin_ring(self) -> None:
         # 2-copy split-edge triangle across all 19 sectors
@@ -1053,9 +1267,22 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
             pad["full_qm_curved"][1], QSqrt2(ZERO, Fraction(649446, 390625))
         )
         self.assertEqual(
+            pad["noiseless_bell_local_ceiling"][1], QSqrt2(Fraction(26508, 15625), ZERO)
+        )
+        self.assertEqual(
             pad["classical_rotor_curved"][1], QSqrt2(Fraction(649446, 390625), ZERO)
         )
-        self.assertTrue(pad["full_qm_curved"][1] > 2 * w_val >= pad["classical_rotor_curved"][1])
+        self.assertTrue(
+            pad["full_qm_curved"][1]
+            > pad["noiseless_bell_local_ceiling"][1]
+            > pad["classical_rotor_curved"][1]
+        )
+        pad_diag = verify_pad_channel_and_matched_movie()
+        self.assertEqual(pad_diag["bell_local_ceiling_2w"], "26508/15625")
+        self.assertEqual(pad_diag["noisy_rotor_benchmark_2wv"], "649446/390625")
+        self.assertEqual(pad_diag["shared_sign_countermodel_p_i"], "0")
+        self.assertEqual(pad_diag["heldout_cov_shared_sign_vs_indep"], ["1", "0"])
+        self.assertEqual(pad_diag["matched_movie_prepush_passive_vs_active"], ["1/2", "1"])
         self.assertEqual(
             pad["qm_flat_clock"][0], (c_star, -c_star, -c_star, -c_star)
         )

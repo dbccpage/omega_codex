@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-This document records (1) the initial cross-model mathematical reviews of the v1 Chalmers draft, (2) the Wave 2–3 adversarial red-team audit across [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md) (`36` failure modes), and (3) the live cross-family Proposal Fidelity Protocol (PFP) Symbol-Game countermodel harvest.
+This document records (1) the initial cross-model mathematical reviews of the v1 Chalmers draft, (2) the Wave 2–4 adversarial red-team audit across [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md) (`40` failure modes), (3) the live cross-family Proposal Fidelity Protocol (PFP) Symbol-Game countermodel harvest, and (4) the Wave 4 remediation of PR #492 Review 1 and Review 2.
 
 ---
 
@@ -15,22 +15,23 @@ This document records (1) the initial cross-model mathematical reviews of the v1
 
 ---
 
-## 2. Wave 2–3 Red-Team Antibody Audit (`36` Falsifiers in [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md))
+## 2. Wave 2–4 Red-Team Antibody Audit (`40` Falsifiers in [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md))
 
-Across Waves 2 and 3, every specification, Python verifier, standalone Lean `4.33.0` module, and manuscript section was audited against four structured antibody families:
+Across Waves 2, 3, and 4, every specification, Python verifier, standalone Lean `4.33.0` module, and manuscript section was audited against four structured antibody families:
 
-1. **Statistical & Physical Scenario Antibodies (`AB-PHYS-01` .. `AB-PHYS-12`, derived from [`../sources/qualia_qm_gr_probe/qm_gr_qualia_scenario_review.md`](../sources/qualia_qm_gr_probe/qm_gr_qualia_scenario_review.md)):**
-   - Rejects analyzer co-rotation sign/zero errors (`AB-PHYS-01`), loose "sub-microsecond" spacelike claims (`AB-PHYS-02`: $100\,\mathrm{m}$ flat separation requires $|\Delta t| < \approx 0.334\,\mu\mathrm{s}$ and never erases recorded local outcomes), delayed-choice retrocausation rhetoric (`AB-PHYS-03`), $\Psi^-$ anti-correlation misreadings (`AB-PHYS-04`), static-hover vs circular-geodesic / ISCO conflation (`AB-PHYS-05`: $r_A = 16m, r_B = 8m > 6m$), biological neural-tempo myths from coordinate lapse (`AB-PHYS-06`), superluminal discussion windows (`AB-PHYS-07`: Bell certification stays strictly on spacelike apparatus outputs, never communicating ballots), contrast sign/timeout confounds (`AB-PHYS-08`), Franson/postselection loopholes (`AB-PHYS-09`: $S_{\mathrm{post}} = 4$ vs $S_{\mathrm{all}} = 3/2$), cell-prevalence confounds (`AB-PHYS-10`), single-setting vs pair CHSH rotation mix-ups (`AB-PHYS-11`), and stimulus-screened latency bypasses (`AB-PHYS-12`).
-2. **Wave 2 Protocol & Arithmetic Antibodies (`AB-WAVE2-01` .. `AB-WAVE2-06`):**
-   - **`AB-WAVE2-01` (Travelling-probe signaling loophole):** Contrasts sequential $A \to B \to C$ probe transport ($P_{\mathrm{seq}} = 1$ and exact $32$-cell classical Born mimicry) against spacelike local readouts ($P_L \le 3/4 < (5 + \sqrt{2})/8 = P_Q$) in both [`../code/python/unified_ghz_bell_probe.py`](../code/python/unified_ghz_bell_probe.py) and [`../lean4/GhzBellSeparation.lean`](../lean4/GhzBellSeparation.lean).
+1. **Statistical & Physical Scenario Antibodies (`AB-PHYS-01` .. `AB-PHYS-13`, derived from [`../sources/qualia_qm_gr_probe/qm_gr_qualia_scenario_review.md`](../sources/qualia_qm_gr_probe/qm_gr_qualia_scenario_review.md) and PR #492 Review 2):**
+   - Rejects analyzer co-rotation sign/zero errors (`AB-PHYS-01`), loose "sub-microsecond" spacelike claims (`AB-PHYS-02`: $100\,\mathrm{m}$ flat separation requires $|\Delta t| < \approx 0.334\,\mu\mathrm{s}$ and never erases recorded local outcomes), delayed-choice retrocausation rhetoric (`AB-PHYS-03`), $\Psi^-$ anti-correlation misreadings (`AB-PHYS-04`), static-hover vs circular-geodesic / ISCO conflation (`AB-PHYS-05`: $r_A = 16m, r_B = 8m > 6m$), biological neural-tempo myths from coordinate lapse (`AB-PHYS-06`), superluminal discussion windows (`AB-PHYS-07`: Bell certification stays strictly on spacelike apparatus outputs, never communicating ballots), contrast sign/timeout confounds (`AB-PHYS-08`), Franson/postselection loopholes (`AB-PHYS-09`: $S_{\mathrm{post}} = 4$ vs $S_{\mathrm{all}} = 3/2$), cell-prevalence confounds (`AB-PHYS-10`), single-setting vs pair CHSH rotation mix-ups (`AB-PHYS-11`), stimulus-screened latency bypasses (`AB-PHYS-12`), and shared-sign correlated human error ($r_i = Z\ell_i k_i, D = r_A r_B$) or conflating the general Bell-local ceiling $2|W| = 1.696512$ with the noisy equatorial rotor $2|W|V \approx 1.662582$ (`AB-PHYS-13`).
+2. **Wave 2–4 Protocol & Arithmetic Antibodies (`AB-WAVE2-01` .. `AB-WAVE2-07`):**
+   - **`AB-WAVE2-01` (Travelling-probe signaling loophole & Charlie strict signature locality):** Contrasts sequential $A \to B \to C$ probe transport ($P_{\mathrm{seq}} = 1$ and exact $32$-cell classical Born mimicry with `charlie_probe_born(m_bc, lam1, lam2, lam3, eta, cue_sign)` setting $c = \lambda_3$ on $m_{BC} = 0$ and taking zero `x` or `y` arguments) against spacelike local readouts ($P_L \le 3/4 < (5 + \sqrt{2})/8 = P_Q$) in both [`../code/python/unified_ghz_bell_probe.py`](../code/python/unified_ghz_bell_probe.py) and [`../lean4/GhzBellSeparation.lean`](../lean4/GhzBellSeparation.lean).
    - **`AB-WAVE2-02` (GHZ $s$-branch coherence):** Verifies $s$-indexed scoring for both $s \in \{0, 1\}$ alongside the unconditioned $s$-mixed diagonal control $(10 + \sqrt{2})/16 < 3/4$.
    - **`AB-WAVE2-03` (Hidden-cut quantifier discipline):** Separates $\forall t\,\exists D_t$ ($P_{\mathrm{cut\ known}}^* = 1$, $I(t; s) = 0$) from $\exists D\,\forall t$ ($P_{\mathrm{fixed\ POVM}}^* = (2 + \sqrt{2})/4$).
    - **`AB-WAVE2-04` (Zero-float AST gate):** Enforces zero `float`/`complex` literals across `unified_ghz_bell_probe.py`, `self_awareness_revision_audit.py`, and `check_unified_package.py`.
    - **`AB-WAVE2-05` & `AB-WAVE2-06`:** Enforces `DER-16570` legwise clock calibration, $\le 0.18\,\mathrm{m/s^2}$ accelerometer separation against Rindler mimics, and quarantine of `GR-FOIL` assistant conjectures and `GR-DEF1..6` legacy `.ps1` defects.
-3. **Phenomenal, Pullback & Self-Awareness Antibodies (`AB-PHEN-01` .. `AB-PHEN-08`):**
-   - Enforces **lexical revision of the word `"glowed"`** rather than bodily recoil (`AB-PHEN-01`), pointwise single-history pullback precision (`AB-PHEN-02`), `Proposition 2` $U \times \{0, 1\}$ survival (`AB-PHEN-03`), `SM` vs `WM` and Step-3 `PresenceBridge` separation (`AB-PHEN-04`), `GR-N2-GATE0` non-collapse (`AB-PHEN-05`), explicit finite defeating mimics with state/bit/entry cost measures (`AB-PHEN-06`), relational tuple binding vs flat adverb bags (`AB-PHEN-07`), and two-sided `NT` discipline (`AB-PHEN-08`).
+   - **`AB-WAVE2-07` (Prepared-copy lineage & `Z,Z,X` post-measurement erasure):** Forbids claiming that one GHZ copy measured under $(Z_A, Z_B, X_C)$ at $\tau = 4$ feeds cue-sign recovery at $\tau \in \{5, 7\}$, since $(Z_A, Z_B, X_C)$ yields identical $1/4$ outcome distributions and identical conditional post-measurement density matrices $|a, a\rangle\langle a, a| \otimes |+_c\rangle\langle +_c|$ across $s \in \{0, 1\}$.
+3. **Phenomenal, Pullback & Self-Awareness Antibodies (`AB-PHEN-01` .. `AB-PHEN-10`):**
+   - Enforces **lexical revision of the word `"glowed"`** rather than bodily recoil (`AB-PHEN-01`), pointwise single-history pullback precision (`AB-PHEN-02`), `Proposition 2` $U \times \{0, 1\}$ survival (`AB-PHEN-03`), `SM` vs `WM` and Step-3 `PresenceBridge` separation (`AB-PHEN-04`), `GR-N2-GATE0` non-collapse (`AB-PHEN-05`), explicit finite defeating mimics with state/bit/entry cost measures (`AB-PHEN-06`), relational tuple binding vs flat adverb bags (`AB-PHEN-07`), two-sided `NT` discipline (`AB-PHEN-08`), token-only `[a, a]` freshness-vs-reread indistinguishability (`OWE-203`/`DER-800`/`OWE-05`, `DER-14201`/`OWE-250`/`OWE-07`, `DER-209`, `AB-PHEN-09`), and named-perturbation command-ID copier equivalence (`108/108` transitions) vs secret gate-fault internal probing (`3/3` vs `1/3`, `AB-PHEN-10`).
 4. **Governance & Kernel Gates (`AB-GOV-01` .. `AB-GOV-04`):**
-   - Automated in [`../code/python/check_unified_package.py`](../code/python/check_unified_package.py): zero forbidden Claim Hygiene vocabulary, strict `Terms` lexicon, `(task, comparison class, cost measure)` lower-bound triples, and direct `lean` `4.33.0` compilation (`69/69` public theorems within `{propext, Quot.sound}`).
+   - Automated in [`../code/python/check_unified_package.py`](../code/python/check_unified_package.py): zero forbidden Claim Hygiene vocabulary, strict `Terms` lexicon, `(task, comparison class, cost measure)` lower-bound triples, cross-platform Lean compiler commit checking (`{"version": "4.33.0", "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17"}`) with per-theorem `axiom_census` verification, and direct `lean` `4.33.0` compilation (`79/79` public theorems within `{propext, Quot.sound}`).
 
 ---
 
@@ -49,14 +50,26 @@ Live Symbol-Game dispatches on [`../packets/chalmers_stalk_adversary.yaml`](../p
 
 ---
 
-## 4. Verification Receipts and Four-Point Claim Hygiene Summary
+## 4. Wave 4 PR #492 Review 1 & Review 2 Remediation
 
-- **Wave 2A algebraic/protocol receipt:** [`../evidence/unified_ghz_bell_probe_receipt.json`](../evidence/unified_ghz_bell_probe_receipt.json)
-- **Wave 2B transducer/order/non-collapse receipt:** [`../evidence/self_awareness_revision_audit_receipt.json`](../evidence/self_awareness_revision_audit_receipt.json)
-- **Wave 2C standalone Lean `4.33.0` receipt (`69` theorems):** [`../evidence/unified_lean4_receipt.json`](../evidence/unified_lean4_receipt.json)
-- **Wave 3 unified package gate receipt:** [`../evidence/unified_package_receipt.json`](../evidence/unified_package_receipt.json)
+1. **Review 1 (`"I heard it again"` — occurrence freshness vs. rereading `[a, a]`):** Anchored to mainline DAG nodes `OWE-203`, `DER-800`, `OWE-05`, `DER-14201`/`OWE-250`, `OWE-07`, and `DER-209`, formalized in `ReflectiveRevisionBoundary.lean` (`5` theorems) and `self_awareness_revision_audit.py` (`audit_occurrence_freshness_vs_reread()`, `UM-08`): a token-only witness started in fixed $w_0$ agrees across `[o_0, o_0]` and `[o_0, o_1]`, whereas `readAndStampStep` (locus-coupled write-on-read mutation on distinct loci) and `onsetEdgeStep` (intervening `none` release between readings) separate fresh `(2)` from reread `(1)` using `1` bit (`DER-209`).
+2. **Review 2 (`P1` #1–#3, `P2` #4–#5, cross-platform Lean identity):**
+   - Promoted the end-to-end orbital-pair ($16m, 8m$) $\to$ proper-time phase $\to$ spacelike spin readouts $(k_A, k_B)$ $\to$ active push-pull colour pad trial (`M-ORB-PAD`) with **matched-movie next-push prediction** (`4` vs `2` predicted *before* pushing after `(3, 4, 3, 2, 3)`) to the main causal experiment, labeling GHZ (`C1-GHZ`, including `ghz_zzx_setting_erases_cue_sign`), hidden-cut (`C2-HC`), clock-loop (`C3-LOOP`), Reunion (`C4-REU`), and pink-rim (`C5-RIM`) as explicit companion arms.
+   - Restored the two dyadic ballot conditions beside $M_{xy} = j p_A p_B E_{xy}$ (conditional local report independence + Markovian ballot transfer), added the shared-sign countermodel ($r_i = Z\ell_i k_i \implies p_i = 0$ yet $M_{xy} = E_{xy}$) and held-out paired-error covariance check, and separated the general Bell-local ceiling $2|W| = 26508/15625 = 1.696512$ from the noisy equatorial rotor $2|W|V = 649446/390625 \approx 1.662582$ (`QP-02`, `QP-03`).
+   - Repaired `charlie_probe_det(m_bc)` and `charlie_probe_born(m_bc, lam1, lam2, lam3, eta, cue_sign)` ($c = \lambda_3$ on $m_{BC} = 0$) in `unified_ghz_bell_probe.py` and `TwoHopSequentialProbeStrategy` in `GhzBellSeparation.lean` so Charlie receives zero `x` or `y` setting arguments.
+   - Formalized `command_id_copier_matches_all_108_named_perturb_transitions` (`9`-state lower bound stands, internal gate inspection not certified by named `PERTURB`) and `secret_gate_fault_separates_internal_probe_from_command_copier` (`3/3` vs `1/3`, `0/2` on faults) in `ReflectiveRevisionBoundary.lean` and `self_awareness_revision_audit.py` (`UM-04`).
+   - Preserved `d6c225585` cross-platform compiler commit verification (`{"version": "4.33.0", "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17"}`) and per-theorem `axiom_census` checking in `check_unified_package.py` while adding `--write-lean-receipt` to record all `79` public theorems.
 
-1. **What this review summary supports:** Independent multi-model mathematical scrutiny, `36` explicit red-team antibodies, and live cross-family PFP countermodel mining shaped and verified the consolidated equations, causal fences, Lean `4.33.0` theorems, and scope boundaries in `experiments/chalmers/`.
+---
+
+## 5. Verification Receipts and Four-Point Claim Hygiene Summary
+
+- **Wave 2A/4 algebraic/protocol receipt:** [`../evidence/unified_ghz_bell_probe_receipt.json`](../evidence/unified_ghz_bell_probe_receipt.json)
+- **Wave 2B/4 transducer/freshness/non-collapse receipt:** [`../evidence/self_awareness_revision_audit_receipt.json`](../evidence/self_awareness_revision_audit_receipt.json)
+- **Wave 2C/4 standalone Lean `4.33.0` receipt (`79` theorems):** [`../evidence/unified_lean4_receipt.json`](../evidence/unified_lean4_receipt.json)
+- **Wave 3/4 unified package gate receipt:** [`../evidence/unified_package_receipt.json`](../evidence/unified_package_receipt.json)
+
+1. **What this review summary supports:** Independent multi-model mathematical scrutiny, `40` explicit red-team antibodies, PR #492 Review 1 & Review 2 remediations, and live cross-family PFP countermodel mining shaped and verified the consolidated equations, causal fences, Lean `4.33.0` theorems (`79` total), and scope boundaries in `experiments/chalmers/`.
 2. **What this review summary does not support:** Clearing adversarial review and formal verification gates does not substitute for empirical human/hardware data or resolve the modal status of `Proposition 2`'s dark copy.
-3. **The narrowest defensible claim:** Every documented mathematical, causal, lexical, and mimic-inflation failure mode in [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md) is matched by an explicit theorem, exact zero-float Python assertion, or automated Claim Hygiene gate in [`../code/python/check_unified_package.py`](../code/python/check_unified_package.py).
-4. **The next test needed:** Re-run `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history` in clean read-only mode to confirm zero regressions across Wave 1, Wave 2, and Wave 3 artifacts.
+3. **The narrowest defensible claim:** Every documented mathematical, causal, copy-lineage, dyadic-channel, lexical, and mimic-inflation failure mode in [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md) is matched by an explicit theorem, exact zero-float Python assertion, or automated Claim Hygiene gate in [`../code/python/check_unified_package.py`](../code/python/check_unified_package.py).
+4. **The next test needed:** Re-run `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history` in clean read-only mode to confirm zero regressions across Wave 1–4 artifacts.

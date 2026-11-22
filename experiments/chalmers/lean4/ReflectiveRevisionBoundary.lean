@@ -422,6 +422,212 @@ theorem reflective_updater_separated_from_self_tag_mimics :
     selfConsistentAll4 (verbalTagOnlyMimic .switchToCorroborated) = false := by
   decide
 
+/-! ## Occurrence Freshness vs. Rereading (`a, a` on `W`) -/
+
+theorem token_only_witness_indistinguishable_on_reread_vs_fresh
+    {S α β Occ : Type} (s0 : S) (step : S → α → S) (out : S → β)
+    (markOf : Occ → α) (o0 o1 : Occ) (a : α)
+    (hm0 : markOf o0 = a) (hm1 : markOf o1 = a) :
+    out (([o0, o0].map markOf).foldl step s0) =
+      out (([o0, o1].map markOf).foldl step s0) := by
+  dsimp only [List.map, List.foldl]
+  rw [hm0, hm1]
+
+def readingCounterRun {α : Type} (xs : List α) : Nat :=
+  xs.foldl (fun n _ => n + 1) 0
+
+def memBool {α : Type} [DecidableEq α] (x : α) : List α → Bool
+  | [] => false
+  | y :: ys =>
+      match decide (x = y) with
+      | true => true
+      | false => memBool x ys
+
+def markSeenLatchStep {α : Type} [DecidableEq α] (acc : List α × Nat) (x : α) : List α × Nat :=
+  match memBool x acc.1 with
+  | true => acc
+  | false => (x :: acc.1, acc.2 + 1)
+
+def markSeenLatchRun {α : Type} [DecidableEq α] (xs : List α) : Nat :=
+  (xs.foldl markSeenLatchStep ([], 0)).2
+
+theorem no_token_only_counter_counts_distinct_occurrences
+    {Occ α : Type} [DecidableEq α] (markOf : Occ → α) (o0 o1 : Occ) (a : α)
+    (hm0 : markOf o0 = a) (hm1 : markOf o1 = a) :
+    (¬ ∃ (S : Type) (s0 : S) (step : S → α → S) (count : S → Nat),
+        count (([o0, o0].map markOf).foldl step s0) = 1 ∧
+        count (([o0, o1].map markOf).foldl step s0) = 2) ∧
+    readingCounterRun ([o0, o0].map markOf) = 2 ∧
+    readingCounterRun ([o0, o1].map markOf) = 2 ∧
+    markSeenLatchRun ([o0, o0].map markOf) = 1 ∧
+    markSeenLatchRun ([o0, o1].map markOf) = 1 := by
+  have haa : decide (a = a) = true := decide_eq_true rfl
+  refine ⟨?_, rfl, rfl, ?_, ?_⟩
+  · intro ⟨S, s0, step, count, h1, h2⟩
+    have heq :=
+      token_only_witness_indistinguishable_on_reread_vs_fresh
+        s0 step count markOf o0 o1 a hm0 hm1
+    rw [h1, h2] at heq
+    cases heq
+  · dsimp only [markSeenLatchRun, markSeenLatchStep, memBool, List.map, List.foldl]
+    rw [hm0, haa]
+  · dsimp only [markSeenLatchRun, markSeenLatchStep, memBool, List.map, List.foldl]
+    rw [hm0, hm1, haa]
+
+def initUnspentEnv {Occ α : Type} (a : α) : Occ → α × Bool :=
+  fun _ => (a, false)
+
+def readAndStampStep {Occ α : Type} [DecidableEq Occ]
+    (st : (Occ → α × Bool) × Nat) (o : Occ) : (Occ → α × Bool) × Nat :=
+  let cell := st.1 o
+  let env' : Occ → α × Bool := fun o' =>
+    match decide (o' = o) with
+    | true => (cell.1, true)
+    | false => st.1 o'
+  let count' :=
+    match cell.2 with
+    | true => st.2
+    | false => st.2 + 1
+  (env', count')
+
+def passiveReadStep {Occ α : Type}
+    (st : (Occ → α × Bool) × Nat) (o : Occ) : (Occ → α × Bool) × Nat :=
+  let cell := st.1 o
+  let count' :=
+    match cell.2 with
+    | true => st.2
+    | false => st.2 + 1
+  (st.1, count')
+
+theorem write_on_read_locus_stamp_separates_fresh_from_reread
+    {Occ α : Type} [DecidableEq Occ] (a : α) (o0 o1 : Occ) (hneq : o0 ≠ o1) :
+    (([o0, o0].foldl readAndStampStep (initUnspentEnv a, 0)).2 = 1) ∧
+    (([o0, o1].foldl readAndStampStep (initUnspentEnv a, 0)).2 = 2) ∧
+    (([o0, o0].foldl passiveReadStep (initUnspentEnv a, 0)).2 = 2) ∧
+    (([o0, o1].foldl passiveReadStep (initUnspentEnv a, 0)).2 = 2) := by
+  have h00 : decide (o0 = o0) = true := decide_eq_true rfl
+  have h10 : decide (o1 = o0) = false := decide_eq_false (fun h => hneq h.symm)
+  refine ⟨?_, ?_, rfl, rfl⟩
+  · dsimp only [List.foldl, readAndStampStep, initUnspentEnv]
+    rw [h00]
+  · dsimp only [List.foldl, readAndStampStep, initUnspentEnv]
+    rw [h10]
+
+def onsetEdgeStep {α : Type} (st : Bool × Nat) : Option α → Bool × Nat
+  | none => (false, st.2)
+  | some _ => if st.1 then (true, st.2) else (true, st.2 + 1)
+
+theorem intervening_boundary_gap_separates_fresh_from_reread {α : Type} (a : α) :
+    (([some a, some a].foldl onsetEdgeStep (false, 0)).2 = 1) ∧
+    (([some a, none, some a].foldl onsetEdgeStep (false, 0)).2 = 2) :=
+  ⟨rfl, rfl⟩
+
+theorem one_freshness_bit_necessary_and_sufficient_on_second_read :
+    (¬ ∃ dec0 : Unit → Nat, dec0 () = 1 ∧ dec0 () = 2) ∧
+    (∃ (enc : Bool → Bool) (dec1 : Bool → Nat),
+      dec1 (enc false) = 1 ∧ dec1 (enc true) = 2) := by
+  refine ⟨?_, ⟨id, fun fresh => if fresh then 2 else 1, rfl, rfl⟩⟩
+  intro ⟨dec0, h1, h2⟩
+  have heq : 1 = 2 := h1.symm.trans h2
+  cases heq
+
+/-! ## Named-Perturbation Command-ID Copier vs. Secret Gate-Fault Probe -/
+
+inductive Rule3 where
+  | direct
+  | inverted
+  | faultZ
+  deriving DecidableEq, Repr
+
+def evalRule3 : Rule3 → Bool → Bool → Bool
+  | .direct, x, _ => x
+  | .inverted, x, _ => !x
+  | .faultZ, _, z => z
+
+def probeGate3 (r : Rule3) : Rule3 :=
+  match evalRule3 r true false, evalRule3 r true true with
+  | true, true => .direct
+  | false, false => .inverted
+  | false, true => .faultZ
+  | true, false => .direct
+
+inductive Sym6 where
+  | eval (x z : Bool)
+  | warrant (vAtX1 auth : Bool)
+  | perturbNamed (target : Rule3)
+  | selfAudit
+  deriving DecidableEq, Repr
+
+def stepInternalProbe9 (st : Rule3 × Rule3) : Sym6 → (Rule3 × Rule3) × Option (Bool × Rule3)
+  | .eval x z => (st, some (evalRule3 st.1 x z, st.2))
+  | .warrant vAtX1 auth =>
+      if auth then
+        let newRho := if vAtX1 then .direct else .inverted
+        ((newRho, probeGate3 newRho), none)
+      else
+        (st, none)
+  | .perturbNamed target => ((target, st.2), none)
+  | .selfAudit => ((st.1, probeGate3 st.1), none)
+
+def stepCommandCopier9 (st : Rule3 × Rule3) : Sym6 → (Rule3 × Rule3) × Option (Bool × Rule3)
+  | .eval x z => (st, some (evalRule3 st.1 x z, st.2))
+  | .warrant vAtX1 auth =>
+      if auth then
+        let cmdId := if vAtX1 then .direct else .inverted
+        ((cmdId, cmdId), none)
+      else
+        (st, none)
+  | .perturbNamed target => ((target, st.2), none)
+  | .selfAudit => ((st.1, st.1), none)
+
+def allRules3 : List Rule3 := [.direct, .inverted, .faultZ]
+
+def allStates9 : List (Rule3 × Rule3) :=
+  allRules3.foldr (fun r acc0 =>
+    allRules3.foldr (fun t acc1 => (r, t) :: acc1) acc0) []
+
+def allSyms12 : List Sym6 :=
+  [.eval false false, .eval false true, .eval true false, .eval true true,
+   .warrant false false, .warrant false true, .warrant true false, .warrant true true,
+   .perturbNamed .direct, .perturbNamed .inverted, .perturbNamed .faultZ,
+   .selfAudit]
+
+theorem command_id_copier_matches_all_108_named_perturb_transitions :
+    allStates9.length = 9 ∧
+    allSyms12.length = 12 ∧
+    allStates9.length * allSyms12.length = 108 ∧
+    (∀ st : Rule3 × Rule3, ∀ sym : Sym6,
+      stepInternalProbe9 st sym = stepCommandCopier9 st sym) := by
+  refine ⟨by decide, by decide, by decide, ?_⟩
+  intro st sym
+  cases st with
+  | mk r t =>
+      cases r <;> cases t <;> cases sym with
+      | eval x z => cases x <;> cases z <;> decide
+      | warrant v a => cases v <;> cases a <;> decide
+      | perturbNamed target => cases target <;> decide
+      | selfAudit => decide
+
+def postAuditConsistentAll4 (actualGate selfTag : Rule3) : Bool :=
+  allPackets4.all (fun p => evalRule3 actualGate p.1 p.2 == evalRule3 selfTag p.1 p.2)
+
+def auditTagByCommandCopy (announcedCmd _actualGate : Rule3) : Rule3 :=
+  announcedCmd
+
+def auditTagByInternalProbe (_announcedCmd actualGate : Rule3) : Rule3 :=
+  probeGate3 actualGate
+
+theorem secret_gate_fault_separates_internal_probe_from_command_copier :
+    (∀ actualGate : Rule3,
+      probeGate3 actualGate = actualGate ∧
+      postAuditConsistentAll4 actualGate (auditTagByInternalProbe .direct actualGate) = true) ∧
+    postAuditConsistentAll4 .direct (auditTagByCommandCopy .direct .direct) = true ∧
+    postAuditConsistentAll4 .inverted (auditTagByCommandCopy .direct .inverted) = false ∧
+    postAuditConsistentAll4 .faultZ (auditTagByCommandCopy .direct .faultZ) = false := by
+  refine ⟨?_, by decide, by decide, by decide⟩
+  intro actualGate
+  cases actualGate <;> decide
+
 end Chalmers.ReflectiveRevisionBoundary
 
 #print axioms Chalmers.ReflectiveRevisionBoundary.eval_of_fn_policy4
@@ -443,3 +649,10 @@ end Chalmers.ReflectiveRevisionBoundary
 #print axioms Chalmers.ReflectiveRevisionBoundary.nt_bijection_preserves_public_joint_marginals
 #print axioms Chalmers.ReflectiveRevisionBoundary.inverted_private_labels_preserve_all_public_marginals
 #print axioms Chalmers.ReflectiveRevisionBoundary.reflective_updater_separated_from_self_tag_mimics
+#print axioms Chalmers.ReflectiveRevisionBoundary.token_only_witness_indistinguishable_on_reread_vs_fresh
+#print axioms Chalmers.ReflectiveRevisionBoundary.no_token_only_counter_counts_distinct_occurrences
+#print axioms Chalmers.ReflectiveRevisionBoundary.write_on_read_locus_stamp_separates_fresh_from_reread
+#print axioms Chalmers.ReflectiveRevisionBoundary.intervening_boundary_gap_separates_fresh_from_reread
+#print axioms Chalmers.ReflectiveRevisionBoundary.one_freshness_bit_necessary_and_sufficient_on_second_read
+#print axioms Chalmers.ReflectiveRevisionBoundary.command_id_copier_matches_all_108_named_perturb_transitions
+#print axioms Chalmers.ReflectiveRevisionBoundary.secret_gate_fault_separates_internal_probe_from_command_copier

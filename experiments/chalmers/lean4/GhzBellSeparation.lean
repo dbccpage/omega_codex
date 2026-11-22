@@ -643,6 +643,82 @@ theorem hidden_cut_clock_hierarchy :
   intro cut s
   cases cut <;> cases s <;> decide
 
+structure TwoHopSequentialProbeStrategy where
+  a : Bool → Bool
+  mAB : Bool → Bool
+  b : Bool → Bool → Bool
+  mBC : Bool → Bool → Bool → Bool
+  c : Bool → Bool
+
+def twoHopSequentialWinsOnInput
+    (sp : TwoHopSequentialProbeStrategy) (cueS x y : Bool) : Bool :=
+  let outA := sp.a x
+  let msgAB := sp.mAB x
+  let outB := sp.b y msgAB
+  let msgBC := sp.mBC cueS y msgAB
+  let outC := sp.c msgBC
+  let lhs := if y then Bool.xor (Bool.xor outA outB) outC else Bool.xor outA outB
+  lhs == ghzTargetParityBranch cueS x y
+
+def canonicalTwoHopProbe : TwoHopSequentialProbeStrategy where
+  a _ := false
+  mAB x := x
+  b _ _ := false
+  mBC cueS y msgAB := (Bool.xor msgAB cueS) && y
+  c msgBC := msgBC
+
+def blockedLocalFromTwoHop (sp : TwoHopSequentialProbeStrategy) : LocalStrategy where
+  a0 := sp.a false
+  a1 := sp.a true
+  b0 := sp.b false false
+  b1 := sp.b true false
+  c := sp.c false
+
+def twoHopBlockedWinsOnInput
+    (sp : TwoHopSequentialProbeStrategy) (cueS x y : Bool) : Bool :=
+  let outA := sp.a x
+  let outB := sp.b y false
+  let outC := sp.c false
+  let lhs := if y then Bool.xor (Bool.xor outA outB) outC else Bool.xor outA outB
+  lhs == ghzTargetParityBranch cueS x y
+
+theorem strict_two_hop_probe_wins_all_four :
+    (∀ cueS x y : Bool,
+      twoHopSequentialWinsOnInput canonicalTwoHopProbe cueS x y = true) ∧
+    (∀ cueS y : Bool,
+      canonicalTwoHopProbe.c (canonicalTwoHopProbe.mBC cueS y (canonicalTwoHopProbe.mAB false)) =
+        (cueS && y) ∧
+      canonicalTwoHopProbe.c (canonicalTwoHopProbe.mBC false y (canonicalTwoHopProbe.mAB false)) = false ∧
+      canonicalTwoHopProbe.mAB false = false) := by
+  refine ⟨?_, ?_⟩
+  · intro cueS x y
+    cases cueS <;> cases x <;> cases y <;> decide
+  · intro cueS y
+    cases cueS <;> cases y <;> decide
+
+theorem blocked_two_hop_probe_reduces_to_local_bound
+    (sp : TwoHopSequentialProbeStrategy) (cueS : Bool) :
+    let st := blockedLocalFromTwoHop sp
+    (b2n (twoHopBlockedWinsOnInput sp cueS false false) +
+     b2n (twoHopBlockedWinsOnInput sp cueS false true) +
+     b2n (twoHopBlockedWinsOnInput sp cueS true false) +
+     b2n (twoHopBlockedWinsOnInput sp cueS true true)) = strategyWinsBranch cueS st ∧
+    strategyWinsBranch cueS st ≤ 3 := by
+  dsimp only
+  refine ⟨rfl, ?_⟩
+  exact (ghz_cue_branch_parity_and_dephasing_control).1 cueS (blockedLocalFromTwoHop sp)
+
+theorem ghz_zzx_setting_erases_cue_sign :
+    ghzExpectation16Branch false twoIOp twoIOp twoIOp = ghzExpectation16Branch true twoIOp twoIOp twoIOp ∧
+    ghzExpectation16Branch false twoZOp twoIOp twoIOp = ghzExpectation16Branch true twoZOp twoIOp twoIOp ∧
+    ghzExpectation16Branch false twoIOp twoZOp twoIOp = ghzExpectation16Branch true twoIOp twoZOp twoIOp ∧
+    ghzExpectation16Branch false twoZOp twoZOp twoIOp = ghzExpectation16Branch true twoZOp twoZOp twoIOp ∧
+    ghzExpectation16Branch false twoIOp twoIOp twoXOp = ghzExpectation16Branch true twoIOp twoIOp twoXOp ∧
+    ghzExpectation16Branch false twoZOp twoIOp twoXOp = ghzExpectation16Branch true twoZOp twoIOp twoXOp ∧
+    ghzExpectation16Branch false twoIOp twoZOp twoXOp = ghzExpectation16Branch true twoIOp twoZOp twoXOp ∧
+    ghzExpectation16Branch false twoZOp twoZOp twoXOp = ghzExpectation16Branch true twoZOp twoZOp twoXOp := by
+  decide
+
 end Chalmers.GhzBellSeparation
 
 #print axioms Chalmers.GhzBellSeparation.strategy_conditions_match_target_parity
@@ -676,3 +752,6 @@ end Chalmers.GhzBellSeparation
 #print axioms Chalmers.GhzBellSeparation.revealed_cut_hits_unity
 #print axioms Chalmers.GhzBellSeparation.clock_carries_zero_cue_bias
 #print axioms Chalmers.GhzBellSeparation.hidden_cut_clock_hierarchy
+#print axioms Chalmers.GhzBellSeparation.strict_two_hop_probe_wins_all_four
+#print axioms Chalmers.GhzBellSeparation.blocked_two_hop_probe_reduces_to_local_bound
+#print axioms Chalmers.GhzBellSeparation.ghz_zzx_setting_erases_cue_sign

@@ -2,22 +2,24 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.self_awareness_revision_audit.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-21T22:43:38+00:00",
+  "checked_at_utc": "2026-11-22T01:02:26+00:00",
   "command": "py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/self_awareness_revision_audit.py",
-  "source_sha256": "83727b370909027c3cb949a0be3f2afa4c949f7f32f48a13c076a5ebd6d0be59",
-  "tests_run": 7,
-  "tests_passed": 7,
+  "source_sha256": "3d9a2e858944d981f3b695a9558d20a8a944b8b2d48e5f104d0928c3ee24f9d3",
+  "tests_run": 9,
+  "tests_passed": 9,
   "test_names": [
     "test_chalmers_sm_prop2_and_nt_invariance",
     "test_eight_packet_l7_retention_and_decision_law",
     "test_four_packet_policy_census_and_static_lookup_mimic",
     "test_n2_non_collapse_collisions",
+    "test_occurrence_freshness_vs_reread_separation",
     "test_receipt_binding_when_present",
     "test_reflective_self_identification_vs_defeating_mimics",
+    "test_secret_gate_fault_vs_command_id_copier",
     "test_zero_float_ast_hygiene"
   ],
   "audit_summary": {
@@ -119,19 +121,28 @@
           "alphabet_size": 12,
           "transitions": 24,
           "table_bits": 48
+        },
+        "mimic_iii_command_id_copier": {
+          "states": 9,
+          "state_bits": 4,
+          "alphabet_size": 12,
+          "transitions": 108,
+          "table_bits": 540
         }
       },
       "baseline_4packet_all_pass": {
         "reflective_system": true,
         "mimic_i_static_lookup": true,
         "mimic_iia_shallow_parallel_tag": true,
-        "mimic_iib_cosmetic_verbal_copier": true
+        "mimic_iib_cosmetic_verbal_copier": true,
+        "mimic_iii_command_id_copier": true
       },
       "unauthenticated_noise_all_pass": {
         "reflective_system": true,
         "mimic_i_static_lookup": true,
         "mimic_iia_shallow_parallel_tag": true,
-        "mimic_iib_cosmetic_verbal_copier": true
+        "mimic_iib_cosmetic_verbal_copier": true,
+        "mimic_iii_command_id_copier": true
       },
       "held_out_warrant_update": {
         "reflective_system": {
@@ -153,19 +164,26 @@
           "action_accuracy": "0",
           "tag_accuracy": "1",
           "enacted_matches_declared_tag": false
+        },
+        "mimic_iii_command_id_copier": {
+          "action_accuracy": "1",
+          "tag_accuracy": "1",
+          "enacted_matches_declared_tag": true
         }
       },
       "counterfactual_perturbation_self_audit_accuracy": {
         "reflective_system": "1",
         "mimic_i_static_lookup": "1/3",
         "mimic_iia_shallow_parallel_tag": "1/3",
-        "mimic_iib_cosmetic_verbal_copier": "1/3"
+        "mimic_iib_cosmetic_verbal_copier": "1/3",
+        "mimic_iii_command_id_copier": "1"
       },
       "rule_changing_perturbation_accuracy": {
         "reflective_system": "1",
         "mimic_i_static_lookup": "1/4",
         "mimic_iia_shallow_parallel_tag": "0",
-        "mimic_iib_cosmetic_verbal_copier": "0"
+        "mimic_iib_cosmetic_verbal_copier": "0",
+        "mimic_iii_command_id_copier": "1"
       },
       "myhill_nerode_minimality_m_refl": {
         "declared_states": 9,
@@ -184,7 +202,50 @@
         "polarity_updater_2state_held_out": "1",
         "unconstrained_4rule_learners_checked": 16,
         "unconstrained_4rule_held_out_all_half": true
+      },
+      "command_id_copier_named_perturb_equivalence": {
+        "transitions_compared": 108,
+        "exact_108_transition_match": true
       }
+    },
+    "secret_gate_fault_separation": {
+      "announced_command_held_fixed": 0,
+      "diagnostic_internal_queries_per_audit": 2,
+      "internal_probe_overall_accuracy": "1",
+      "command_copier_overall_accuracy": "1/3",
+      "internal_probe_secret_fault_accuracy": "1",
+      "command_copier_secret_fault_accuracy": "0"
+    },
+    "occurrence_freshness_vs_reread": {
+      "two_state_token_machines_checked": 64,
+      "two_state_separating_count": 0,
+      "three_state_token_machines_checked": 729,
+      "three_state_separating_count": 0,
+      "reading_counter_reread_vs_fresh": [
+        2,
+        2
+      ],
+      "mark_dedup_reread_vs_fresh": [
+        1,
+        1
+      ],
+      "write_on_read_locus_stamp_reread_vs_fresh": [
+        1,
+        2
+      ],
+      "passive_read_without_write_reread_vs_fresh": [
+        2,
+        2
+      ],
+      "aliased_locus_reread_vs_fresh": [
+        1,
+        1
+      ],
+      "onset_edge_sustained_vs_gapped": [
+        1,
+        2
+      ],
+      "der_209_freshness_side_bits_required": 1
     },
     "chalmers_sm_prop2_and_nt": {
       "strict_mirroring": {

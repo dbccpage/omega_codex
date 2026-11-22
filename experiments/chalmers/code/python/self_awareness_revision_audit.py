@@ -422,6 +422,29 @@ def build_reflective_and_mimic_systems() -> dict[str, FiniteMealySystem]:
             return cached_tag, None
         return cached_tag, None
 
+    # Defeating Mimic (iii): Named-Perturbation Command-ID Copier (9 states, 4 state bits, 108 transitions)
+    # Never probes its own gate; instead stores the announced rule ID from WARRANT/PERTURB and copies
+    # that stored ID into self_tag on SELF_AUDIT (Review 2 P2 #5: reproduces all 108 named transitions).
+    def step_command_id_copier(state: tuple[int, int], sym: tuple[object, ...]):
+        stored_cmd_id, self_tag = state
+        kind = sym[0]
+        if kind == "EVAL":
+            _, x, z = sym
+            return state, (apply_rule_gate(stored_cmd_id, int(x), int(z)), self_tag)
+        if kind == "WARRANT":
+            _, v_at_x1, auth = sym
+            if int(auth) == 1:
+                cmd_id = RULE_DIRECT if int(v_at_x1) == 1 else RULE_INVERTED
+                return (cmd_id, cmd_id), None
+            return state, None
+        if kind == "PERTURB":
+            _, target_rho = sym
+            return (int(target_rho), self_tag), None
+        if kind == "SELF_AUDIT":
+            # Copies stored_cmd_id without calling classify_gate_by_internal_probe!
+            return (stored_cmd_id, stored_cmd_id), None
+        raise ValueError(f"Unknown symbol: {sym}")
+
     return {
         "reflective_system": FiniteMealySystem(
             "M_refl_closed_loop", refl_states, (RULE_DIRECT, RULE_DIRECT), step_reflective
@@ -434,6 +457,9 @@ def build_reflective_and_mimic_systems() -> dict[str, FiniteMealySystem]:
         ),
         "mimic_iib_cosmetic_verbal_copier": FiniteMealySystem(
             "M_cosmetic_verbal_copier", (RULE_DIRECT, RULE_INVERTED), RULE_DIRECT, step_cosmetic_copier
+        ),
+        "mimic_iii_command_id_copier": FiniteMealySystem(
+            "M_command_id_copier", refl_states, (RULE_DIRECT, RULE_DIRECT), step_command_id_copier
         ),
     }
 
@@ -629,6 +655,162 @@ def audit_reflective_and_learning_ladder() -> dict[str, object]:
             "unconstrained_4rule_learners_checked": unconstrained_total,
             "unconstrained_4rule_held_out_all_half": unconstrained_all_half,
         },
+        "command_id_copier_named_perturb_equivalence": {
+            "transitions_compared": len(m_refl.transitions),
+            "exact_108_transition_match": (
+                systems["mimic_iii_command_id_copier"].transitions == m_refl.transitions
+            ),
+        },
+    }
+
+
+def audit_secret_gate_fault_separation() -> dict[str, object]:
+    """Review 2 P2 #5: Hold announced command fixed while secretly altering implemented gate."""
+    announced_cmd = RULE_DIRECT
+    modes = (RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z)
+    probe_consistent_all = 0
+    copy_consistent_all = 0
+    probe_consistent_faults = 0
+    copy_consistent_faults = 0
+    fault_count = 0
+
+    for actual_gate in modes:
+        is_fault = actual_gate != announced_cmd
+        if is_fault:
+            fault_count += 1
+
+        # 1. Command-ID copier sets self_tag from announced_cmd without querying actual_gate
+        tag_copy = announced_cmd
+        copy_ok = all(
+            apply_rule_gate(actual_gate, x, z) == apply_rule_gate(tag_copy, x, z)
+            for x, z in PACKETS_4
+        )
+        if copy_ok:
+            copy_consistent_all += 1
+            if is_fault:
+                copy_consistent_faults += 1
+
+        # 2. Internal gate prober evaluates actual_gate on 2 diagnostic inputs (1, 0) and (1, 1)
+        out_10 = apply_rule_gate(actual_gate, 1, 0)
+        out_11 = apply_rule_gate(actual_gate, 1, 1)
+        if (out_10, out_11) == (1, 1):
+            tag_probe = RULE_DIRECT
+        elif (out_10, out_11) == (0, 0):
+            tag_probe = RULE_INVERTED
+        elif (out_10, out_11) == (0, 1):
+            tag_probe = RULE_FAULT_Z
+        else:
+            raise ValueError(f"Unreachable 2-probe signature: {(out_10, out_11)}")
+
+        probe_ok = all(
+            apply_rule_gate(actual_gate, x, z) == apply_rule_gate(tag_probe, x, z)
+            for x, z in PACKETS_4
+        )
+        if probe_ok:
+            probe_consistent_all += 1
+            if is_fault:
+                probe_consistent_faults += 1
+
+    return {
+        "announced_command_held_fixed": announced_cmd,
+        "diagnostic_internal_queries_per_audit": 2,
+        "internal_probe_overall_accuracy": str(Fraction(probe_consistent_all, len(modes))),
+        "command_copier_overall_accuracy": str(Fraction(copy_consistent_all, len(modes))),
+        "internal_probe_secret_fault_accuracy": str(
+            Fraction(probe_consistent_faults, fault_count)
+        ),
+        "command_copier_secret_fault_accuracy": str(
+            Fraction(copy_consistent_faults, fault_count)
+        ),
+    }
+
+
+def audit_occurrence_freshness_vs_reread() -> dict[str, object]:
+    """Review 1: 'I heard it again' — [a, a] from one occurrence read twice vs two read once each."""
+    # 1. Exhaustive check over all 2-state (2^2 * 4^2 = 64; or output in {0..3}: 2^2 * 4^2 = 64)
+    # and 3-state (3^3 * 3^3 = 729) deterministic token-only machines receiving ['a', 'a']:
+    two_state_total = 0
+    two_state_separating = 0
+    for next_table in product((0, 1), repeat=2):
+        for out_table in product((0, 1, 2, 3), repeat=2):
+            two_state_total += 1
+            # Case 1: [o0, o0] -> ['a', 'a']
+            s_reread = next_table[next_table[0]]
+            # Case 2: [o0, o1] -> ['a', 'a']
+            s_fresh = next_table[next_table[0]]
+            if out_table[s_reread] == 1 and out_table[s_fresh] == 2:
+                two_state_separating += 1
+
+    three_state_total = 0
+    three_state_separating = 0
+    for next_table in product((0, 1, 2), repeat=3):
+        for out_table in product((0, 1, 2), repeat=3):
+            three_state_total += 1
+            s_reread = next_table[next_table[0]]
+            s_fresh = next_table[next_table[0]]
+            if out_table[s_reread] == 1 and out_table[s_fresh] == 2:
+                three_state_separating += 1
+
+    # Reading counter vs mark-seen deduplicator on ['a', 'a']
+    reading_counter_pair = (len(("a", "a")), len(("a", "a")))  # (2, 2)
+    mark_dedup_pair = (len(set(("a", "a"))), len(set(("a", "a"))))  # (1, 1)
+
+    # 2. Separating Operation #1: locus-addressed write-on-read stamp (read_and_stamp)
+    def run_read_and_stamp(schedule: tuple[str, ...], allow_write: bool, alias_all: bool) -> int:
+        env = {"o0": ["a", False], "o1": ["a", False]}
+        count = 0
+        for occ_id in schedule:
+            key = "o0" if alias_all else occ_id
+            _mark, was_spent = env[key]
+            if not was_spent:
+                count += 1
+            if allow_write:
+                env[key][1] = True
+        return count
+
+    stamp_pair = (
+        run_read_and_stamp(("o0", "o0"), allow_write=True, alias_all=False),
+        run_read_and_stamp(("o0", "o1"), allow_write=True, alias_all=False),
+    )
+    passive_pair = (
+        run_read_and_stamp(("o0", "o0"), allow_write=False, alias_all=False),
+        run_read_and_stamp(("o0", "o1"), allow_write=False, alias_all=False),
+    )
+    aliased_pair = (
+        run_read_and_stamp(("o0", "o0"), allow_write=True, alias_all=True),
+        run_read_and_stamp(("o0", "o1"), allow_write=True, alias_all=True),
+    )
+
+    # 3. Separating Operation #2: intervening boundary release / gap ('a', None, 'a' vs 'a', 'a')
+    def run_onset_edge(stream: tuple[str | None, ...]) -> int:
+        held = False
+        count = 0
+        for obs in stream:
+            if obs is None:
+                held = False
+            elif not held:
+                held = True
+                count += 1
+        return count
+
+    onset_pair = (run_onset_edge(("a", "a")), run_onset_edge(("a", None, "a")))
+
+    # 4. DER-209 1-bit freshness side-record check on second read (fiber size = 2 -> ceil_log2(2) = 1 bit)
+    fiber_multiplicity = 2
+    min_freshness_side_bits = ceil_log2_int(fiber_multiplicity)
+
+    return {
+        "two_state_token_machines_checked": two_state_total,
+        "two_state_separating_count": two_state_separating,
+        "three_state_token_machines_checked": three_state_total,
+        "three_state_separating_count": three_state_separating,
+        "reading_counter_reread_vs_fresh": reading_counter_pair,
+        "mark_dedup_reread_vs_fresh": mark_dedup_pair,
+        "write_on_read_locus_stamp_reread_vs_fresh": stamp_pair,
+        "passive_read_without_write_reread_vs_fresh": passive_pair,
+        "aliased_locus_reread_vs_fresh": aliased_pair,
+        "onset_edge_sustained_vs_gapped": onset_pair,
+        "der_209_freshness_side_bits_required": min_freshness_side_bits,
     }
 
 
@@ -889,11 +1071,16 @@ def audit_n2_non_collapse_gate() -> dict[str, object]:
     }
 
 
+_WRITING_RECEIPT = False
+
+
 def build_full_audit_summary() -> dict[str, object]:
     return {
         "four_packet_census": audit_four_packet_census(),
         "eight_packet_retention_and_decision": audit_eight_packet_retention_and_decision_law(),
         "reflective_ladder_and_mimics": audit_reflective_and_learning_ladder(),
+        "secret_gate_fault_separation": audit_secret_gate_fault_separation(),
+        "occurrence_freshness_vs_reread": audit_occurrence_freshness_vs_reread(),
         "chalmers_sm_prop2_and_nt": audit_chalmers_sm_prop2_and_nt(),
         "n2_non_collapse_gate": audit_n2_non_collapse_gate(),
     }
@@ -1060,7 +1247,37 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
         self.assertTrue(res["k5_combinatorial_cut_collides_distinct_regge_areas"])
         self.assertTrue(res["no_uniform_hinge_to_bond_dictionary"])
 
+    def test_secret_gate_fault_vs_command_id_copier(self) -> None:
+        ladder = audit_reflective_and_learning_ladder()
+        eq_info = ladder["command_id_copier_named_perturb_equivalence"]
+        assert isinstance(eq_info, dict)
+        self.assertEqual(eq_info["transitions_compared"], 108)
+        self.assertTrue(eq_info["exact_108_transition_match"])
+
+        fault_res = audit_secret_gate_fault_separation()
+        self.assertEqual(fault_res["diagnostic_internal_queries_per_audit"], 2)
+        self.assertEqual(fault_res["internal_probe_overall_accuracy"], "1")
+        self.assertEqual(fault_res["command_copier_overall_accuracy"], "1/3")
+        self.assertEqual(fault_res["internal_probe_secret_fault_accuracy"], "1")
+        self.assertEqual(fault_res["command_copier_secret_fault_accuracy"], "0")
+
+    def test_occurrence_freshness_vs_reread_separation(self) -> None:
+        fresh = audit_occurrence_freshness_vs_reread()
+        self.assertEqual(fresh["two_state_token_machines_checked"], 64)
+        self.assertEqual(fresh["two_state_separating_count"], 0)
+        self.assertEqual(fresh["three_state_token_machines_checked"], 729)
+        self.assertEqual(fresh["three_state_separating_count"], 0)
+        self.assertEqual(fresh["reading_counter_reread_vs_fresh"], (2, 2))
+        self.assertEqual(fresh["mark_dedup_reread_vs_fresh"], (1, 1))
+        self.assertEqual(fresh["write_on_read_locus_stamp_reread_vs_fresh"], (1, 2))
+        self.assertEqual(fresh["passive_read_without_write_reread_vs_fresh"], (2, 2))
+        self.assertEqual(fresh["aliased_locus_reread_vs_fresh"], (1, 1))
+        self.assertEqual(fresh["onset_edge_sustained_vs_gapped"], (1, 2))
+        self.assertEqual(fresh["der_209_freshness_side_bits_required"], 1)
+
     def test_receipt_binding_when_present(self) -> None:
+        if _WRITING_RECEIPT:
+            return
         default_receipt = (
             Path(__file__).resolve().parents[2]
             / "evidence"
@@ -1076,12 +1293,17 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
 
 
 def write_receipt(out_path: Path) -> dict[str, object]:
+    global _WRITING_RECEIPT
     src_path = Path(__file__).resolve()
     repo_root = src_path.parents[4]
     rel_src = src_path.relative_to(repo_root).as_posix()
 
-    suite = unittest.defaultTestLoader.loadTestsFromTestCase(SelfAwarenessRevisionAuditTests)
-    result = unittest.TextTestRunner(verbosity=0).run(suite)
+    _WRITING_RECEIPT = True
+    try:
+        suite = unittest.defaultTestLoader.loadTestsFromTestCase(SelfAwarenessRevisionAuditTests)
+        result = unittest.TextTestRunner(verbosity=0).run(suite)
+    finally:
+        _WRITING_RECEIPT = False
     if not result.wasSuccessful():
         raise RuntimeError("Unit test suite failed; refusing to emit receipt.")
 
@@ -1106,6 +1328,14 @@ def write_receipt(out_path: Path) -> dict[str, object]:
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
+
+    # Verify newly written receipt binds cleanly
+    verify_suite = unittest.defaultTestLoader.loadTestsFromName(
+        "test_receipt_binding_when_present", SelfAwarenessRevisionAuditTests
+    )
+    verify_res = unittest.TextTestRunner(verbosity=0).run(verify_suite)
+    if not verify_res.wasSuccessful():
+        raise RuntimeError("Newly written receipt failed post-write binding check.")
     return receipt
 
 
