@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 1366. Ready now: 1082. Second wave: 0. Still blocked: 284.
+Open obligations: 1365. Ready now: 1081. Second wave: 0. Still blocked: 284.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Open obligations: 1366. Ready now: 1082. Second wave: 0. Still blocked: 284.
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 51 | 0 |
-| B-INTAKE | 1022 | 0 |
+| B-INTAKE | 1021 | 0 |
 
 ## R2
 
@@ -113,6 +113,9 @@ Open obligations: 1366. Ready now: 1082. Second wave: 0. Still blocked: 284.
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
 | OWE-4849 | 1 | 1 | Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1)) |
+| OWE-4710 | 0 | 3 | Interval-report model: membership signature of a channel is constant on open gaps between endpoints, … |
+| OWE-4748 | 0 | 3 | Gauss-Jordan elimination with replayed no-solution certificate (y^t A = 0, y^t b != 0), inverse, … |
+| OWE-4758 | 0 | 3 | Congruence diagonalisation S*AS=D of Hermitian/symmetric rational matrices with certificate |
 | OWE-3003 | 0 | 2 | Let F be a finite field with 2 != 0, R a commutative domain with involution, and psi: F -> R a nontrivial … |
 | OWE-3006 | 0 | 2 | QM_020 Theorem 2b: for real p > 1 the l^p power sum is strictly subadditive on vectors with overlapping … |
 | OWE-3019 | 0 | 2 | Upstream (R): norm conservation on three sectors forces an additive (quadratic) readout … |
@@ -134,8 +137,5 @@ Open obligations: 1366. Ready now: 1082. Second wave: 0. Still blocked: 284.
 | OWE-3054 | 0 | 2 | Covariant square law D^2 = [F,-] for heterogeneous cochains |
 | OWE-3055 | 0 | 2 | CAR 4-site ring Trotter response matrix G over 8M labels has signature (4M, 1, 4M-1) for M=1..4 (not PSD); … |
 | OWE-3056 | 0 | 2 | Any trace-zero Hermitian Y with //Y//_1 <= //X//_1 is reached from X != 0 by an explicit … |
-| OWE-3058 | 0 | 2 | Stabilizer distance from commuting Pauli generators computed by search with logical witness: [[9,1,3]], … |
-| OWE-3059 | 0 | 2 | Gradient descent under vertex push-forward: T(dg)(a,b) = m_b s_a - m_a s_b; every gradient maps to a … |
-| OWE-3061 | 0 | 2 | Two-valued function 'third coordinate odd' on rational rays (box side 5) sums to 1 on every orthogonal … |
 
-997 more ready in B-INTAKE.
+996 more ready in B-INTAKE.

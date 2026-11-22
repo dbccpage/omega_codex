@@ -61,4 +61,29 @@ theorem closed_iff_canonical (c : Cycle) (z : Slots) (h : Partial c z) :
   rw [← hz, residual, zero_iff_canonical]
   exact Int.neg_eq_zero
 
+def Complete (c : Cycle) (z : Slots) : Prop := Partial c z ∧ z.reported = c.total
+
+def FalseGreen (c : Cycle) (z : Slots) : Prop := Partial c z ∧ ¬ Complete c z
+
+theorem false_green_iff_nonzero_error (c : Cycle) (z : Slots) :
+    FalseGreen c z ↔ ∃ error : Int, error ≠ 0 ∧ slots c error = z := by
+  constructor
+  · intro ⟨accepted, rejected⟩
+    refine ⟨z.reported - c.total, ?_, recover_slots c z accepted⟩
+    intro zero
+    exact rejected ⟨accepted, by omega⟩
+  · rintro ⟨error, nonzero, rfl⟩
+    refine ⟨param_accepted c error, ?_⟩
+    intro complete
+    have zero := recover_error c error
+    rw [complete.2, Int.sub_self] at zero
+    exact nonzero zero.symm
+
+theorem false_green_positive_repair_cost (c : Cycle) (z : Slots)
+    (h : FalseGreen c z) (weight : Nat) (positive : 0 < weight) :
+    0 < weight * (c.before.sum + z.updated + c.after_.sum).natAbs := by
+  obtain ⟨error, nonzero, rfl⟩ := (false_green_iff_nonzero_error c z).mp h
+  rw [residual]
+  exact Nat.mul_pos positive (Int.natAbs_pos.mpr (fun zero => nonzero (Int.neg_eq_zero.mp zero)))
+
 end Reasoning.CycleSumSlots

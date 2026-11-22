@@ -42,7 +42,9 @@ def detector(pfp):
             lower = p
         else:
             upper = p
-    check(round(upper, 3) == 0.314, f"unexpected CP endpoint {upper}")
+    expected = 0.314069180
+    check(expected - 0.5e-9 < lower <= upper < expected + 0.5e-9,
+          f"unexpected CP endpoint bracket [{lower}, {upper}]")
     print(f"OWE-3666 {k}/{n}, {dict(green)}, one-sided CP95 {upper:.9f}")
 
 
