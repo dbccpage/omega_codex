@@ -9,9 +9,13 @@ from __future__ import annotations
 
 import argparse
 import ast
+import contextlib
 import hashlib
+import importlib.util
 import inspect
+import io
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -23,21 +27,38 @@ from fractions import Fraction
 from itertools import combinations, product
 from math import isqrt
 from pathlib import Path
+from types import ModuleType
 
-try:
-    from classical_control import classical_ensemble, probe_distribution
-    from correction_carriers import clock_intervals, erase, memory_history, probe_law
-except ImportError:
-    from experiments.chalmers.code.python.classical_control import (
-        classical_ensemble,
-        probe_distribution,
-    )
-    from experiments.chalmers.code.python.correction_carriers import (
-        clock_intervals,
-        erase,
-        memory_history,
-        probe_law,
-    )
+
+def _load_sibling_module(module_name: str) -> ModuleType:
+    for key in (module_name, f"experiments.chalmers.code.python.{module_name}"):
+        existing = sys.modules.get(key)
+        if existing is not None:
+            sys.modules.setdefault(module_name, existing)
+            return existing
+    mod_path = Path(__file__).resolve().with_name(f"{module_name}.py")
+    spec = importlib.util.spec_from_file_location(module_name, mod_path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Unable to load sibling module {module_name} from {mod_path}")
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[module_name] = mod
+    try:
+        spec.loader.exec_module(mod)
+    except Exception:
+        sys.modules.pop(module_name, None)
+        raise
+    return mod
+
+
+_CORRECTION_CARRIERS_MOD = _load_sibling_module("correction_carriers")
+_CLASSICAL_CONTROL_MOD = _load_sibling_module("classical_control")
+
+clock_intervals = _CORRECTION_CARRIERS_MOD.clock_intervals
+erase = _CORRECTION_CARRIERS_MOD.erase
+memory_history = _CORRECTION_CARRIERS_MOD.memory_history
+probe_law = _CORRECTION_CARRIERS_MOD.probe_law
+classical_ensemble = _CLASSICAL_CONTROL_MOD.classical_ensemble
+probe_distribution = _CLASSICAL_CONTROL_MOD.probe_distribution
 
 ZERO = Fraction(0, 1)
 ONE = Fraction(1, 1)
@@ -1825,11 +1846,80 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
             self.assertEqual(dist_by_label[0], dist_by_label[1])
             self.assertEqual(sum(dist_by_label[0].values(), ZERO), ONE)
 
+        repo_root = Path(__file__).resolve().parents[4]
+        dotted_proc = subprocess.run(
+            [
+                sys.executable,
+                "-c",
+                (
+                    "import sys; p = list(sys.path); "
+                    "import experiments.chalmers.code.python.unified_ghz_bell_probe, "
+                    "experiments.chalmers.code.python.check_unified_package; "
+                    "raise SystemExit(0 if sys.path == p else 1)"
+                ),
+            ],
+            cwd=repo_root,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(dotted_proc.returncode, 0, dotted_proc.stderr)
+
         with tempfile.TemporaryDirectory() as tmp_dir_str:
             tmp_dir = Path(tmp_dir_str)
             out_rec = tmp_dir / "probe_receipt.json"
-            write_receipt(out_rec, "py -3.12 unified_ghz_bell_probe.py --receipt-out custom")
+            write_receipt(
+                out_rec,
+                f"py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py --write-receipt {out_rec}",
+            )
             verify_receipt_file(out_rec)
+            written_payload = json.loads(out_rec.read_text(encoding="utf-8"))
+            self.assertIn("<custom_path>", str(written_payload["command_line"]))
+            self.assertNotIn(str(tmp_dir), str(written_payload["command_line"]))
+
+            verb_a, dest_a, cmd_a, targs_a = _parse_probe_cli(
+                ["--write-receipt", str(out_rec), "-v"], repo_root
+            )
+            self.assertEqual((verb_a, dest_a, targs_a), (2, out_rec.resolve(), []))
+            self.assertEqual(
+                cmd_a,
+                "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v --write-receipt <custom_path>",
+            )
+            verb_b, dest_b, cmd_b, targs_b = _parse_probe_cli(
+                ["-v", "--receipt-out", "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json"],
+                repo_root,
+            )
+            self.assertEqual(verb_b, 2)
+            self.assertEqual(targs_b, [])
+            self.assertEqual(
+                dest_b,
+                (repo_root / "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json").resolve(),
+            )
+            self.assertEqual(
+                cmd_b,
+                "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v --receipt-out experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
+            )
+
+            err_sink = io.StringIO()
+            for bad_cli in (
+                ["--write-receipt"],
+                ["--write-receipt", "-v"],
+                ["--receipt-out="],
+                ["--receipt-out", str(out_rec), "--write-receipt", str(tmp_dir / "other.json")],
+                ["--write-receipt", str(out_rec), "test_qsqrt2_ordered_field_axioms"],
+                ["--unknown-flag"],
+            ):
+                with contextlib.redirect_stderr(err_sink):
+                    with self.assertRaises(SystemExit):
+                        _parse_probe_cli(bad_cli, repo_root)
+
+            bad_host = json.loads(out_rec.read_text(encoding="utf-8"))
+            bad_host["command_line"] = "py -3.12 unified_ghz_bell_probe.py --write-receipt C:/temp/raw.json"
+            bad_host_path = tmp_dir / "bad_host.json"
+            bad_host_path.write_text(json.dumps(bad_host), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                verify_receipt_file(bad_host_path)
+
             bad_sha = json.loads(out_rec.read_text(encoding="utf-8"))
             bad_sha["sha256"] = {}
             bad_sha_path = tmp_dir / "bad_sha.json"
@@ -1867,11 +1957,57 @@ def _git_head(repo_root: Path) -> str:
     return proc.stdout.strip()
 
 
+def _format_receipt_rel_or_placeholder(receipt_path: Path, repo_root: Path) -> str:
+    try:
+        return receipt_path.resolve().relative_to(repo_root).as_posix()
+    except ValueError:
+        return "<custom_path>"
+
+
+def _has_raw_host_path(cmd: str, repo_root: Path) -> bool:
+    if str(repo_root) in cmd or repo_root.as_posix() in cmd:
+        return True
+    if re.search(r"[A-Za-z]:[\\/]", cmd):
+        return True
+    return any(tok in cmd for tok in ("/tmp/", "/var/", "/Users/", "/home/"))
+
+
+def _sanitize_command_line(command_line: str, receipt_path: Path, repo_root: Path) -> str:
+    safe_target = _format_receipt_rel_or_placeholder(receipt_path, repo_root)
+    sanitized = command_line
+    resolved = receipt_path.resolve()
+    candidates = [
+        str(resolved),
+        resolved.as_posix(),
+        str(receipt_path),
+        receipt_path.as_posix(),
+    ]
+    for cand in candidates:
+        if cand and cand not in (".", "/"):
+            sanitized = sanitized.replace(cand, safe_target)
+    for root_str in (str(repo_root) + "\\", repo_root.as_posix() + "/", str(repo_root), repo_root.as_posix()):
+        if root_str:
+            sanitized = sanitized.replace(root_str, "")
+    return sanitized
+
+
 def verify_receipt_file(receipt_path: Path) -> None:
     repo_root = Path(__file__).resolve().parents[4]
     payload = json.loads(receipt_path.read_text(encoding="utf-8"))
-    if payload.get("status") != "PASS" or payload.get("exit_code") != 0:
+    exit_code_val = payload.get("exit_code")
+    if (
+        payload.get("status") != "PASS"
+        or isinstance(exit_code_val, bool)
+        or exit_code_val != 0
+    ):
         raise ValueError(f"Receipt {receipt_path} status/exit_code invalid")
+    cmd_line = payload.get("command_line")
+    if not isinstance(cmd_line, str) or not cmd_line.strip():
+        raise ValueError(f"Receipt {receipt_path} missing non-empty command_line")
+    if _has_raw_host_path(cmd_line, repo_root):
+        raise ValueError(
+            f"Receipt {receipt_path} command_line leaks raw host path: {cmd_line!r}"
+        )
     sha_map = payload.get("sha256")
     if not isinstance(sha_map, dict) or set(sha_map) != set(TRACKED_RECEIPT_REL_PATHS):
         raise ValueError(f"Receipt {receipt_path} sha256 keyset mismatch")
@@ -1886,6 +2022,7 @@ def verify_receipt_file(receipt_path: Path) -> None:
 
 def write_receipt(receipt_path: Path, command_line: str) -> None:
     repo_root = Path(__file__).resolve().parents[4]
+    safe_cmd = _sanitize_command_line(command_line, receipt_path, repo_root)
     sha256_map = {}
     for rel in TRACKED_RECEIPT_REL_PATHS:
         full = repo_root / rel
@@ -1897,7 +2034,7 @@ def write_receipt(receipt_path: Path, command_line: str) -> None:
         "AuthorityEffect": "None",
         "status": "PASS",
         "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "command_line": command_line,
+        "command_line": safe_cmd,
         "git_commit": _git_head(repo_root),
         "python_version": sys.version.split()[0],
         "exit_code": 0,
@@ -1923,24 +2060,76 @@ def write_receipt(receipt_path: Path, command_line: str) -> None:
         tmp_path.unlink(missing_ok=True)
 
 
+def _parse_probe_cli(
+    raw_args: list[str], repo_root: Path
+) -> tuple[int, Path | None, str | None, list[str]]:
+    parser = argparse.ArgumentParser(prog="unified_ghz_bell_probe.py")
+    parser.add_argument("--receipt-out", dest="receipt_out", default=None)
+    parser.add_argument("--write-receipt", dest="write_receipt", default=None)
+    parser.add_argument("-v", "--verbose", action="store_true")
+    parser.add_argument("-q", "--quiet", action="store_true")
+    parser.add_argument("targets", nargs="*")
+    parsed = parser.parse_args(raw_args)
+
+    verbosity = 0 if parsed.quiet else (2 if parsed.verbose else 1)
+    out_a = parsed.receipt_out
+    out_b = parsed.write_receipt
+    for flag_label, val in (("--receipt-out", out_a), ("--write-receipt", out_b)):
+        if val is not None:
+            cleaned = str(val).strip()
+            if not cleaned or cleaned.startswith("-"):
+                parser.error(f"{flag_label} requires a destination path")
+
+    receipt_dest: Path | None = None
+    flag_used: str | None = None
+    if out_a is not None and out_b is not None:
+        res_a = Path(str(out_a).strip()).resolve()
+        res_b = Path(str(out_b).strip()).resolve()
+        if res_a != res_b:
+            parser.error("Conflicting paths given to --receipt-out and --write-receipt")
+        receipt_dest = res_b
+        flag_used = "--write-receipt"
+    elif out_b is not None:
+        receipt_dest = Path(str(out_b).strip()).resolve()
+        flag_used = "--write-receipt"
+    elif out_a is not None:
+        receipt_dest = Path(str(out_a).strip()).resolve()
+        flag_used = "--receipt-out"
+
+    targets = list(parsed.targets)
+    if receipt_dest is not None and targets:
+        parser.error("Receipt generation requires running the full test suite without target filters")
+
+    rel_cmd: str | None = None
+    if receipt_dest is not None and flag_used is not None:
+        rel_out = _format_receipt_rel_or_placeholder(receipt_dest, repo_root)
+        cmd_parts = ["py -3.12", "experiments/chalmers/code/python/unified_ghz_bell_probe.py"]
+        if parsed.verbose:
+            cmd_parts.append("-v")
+        cmd_parts.extend([flag_used, rel_out])
+        rel_cmd = " ".join(cmd_parts)
+
+    return verbosity, receipt_dest, rel_cmd, targets
+
+
 def main(argv: list[str] | None = None) -> int:
     raw_args = list(sys.argv[1:] if argv is None else argv)
-    parser = argparse.ArgumentParser(add_help=False)
-    parser.add_argument("--receipt-out", type=Path, default=None)
-    known, remaining = parser.parse_known_args(raw_args)
+    repo_root = Path(__file__).resolve().parents[4]
+    verbosity, receipt_dest, rel_cmd, targets = _parse_probe_cli(raw_args, repo_root)
 
-    suite = unittest.defaultTestLoader.loadTestsFromTestCase(UnifiedGhzBellProbeTests)
-    verbosity = 2 if ("-v" in remaining or "--verbose" in remaining) else 1
+    if targets:
+        suite = unittest.defaultTestLoader.loadTestsFromNames(
+            targets, module=sys.modules[__name__]
+        )
+    else:
+        suite = unittest.defaultTestLoader.loadTestsFromTestCase(UnifiedGhzBellProbeTests)
     runner = unittest.TextTestRunner(verbosity=verbosity)
     result = runner.run(suite)
-    if not result.wasSuccessful():
+    if not result.wasSuccessful() or result.testsRun == 0 or len(result.skipped) != 0:
         return 1
 
-    if known.receipt_out is not None:
-        rel_cmd = "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py " + " ".join(
-            raw_args
-        )
-        write_receipt(known.receipt_out, rel_cmd.strip())
+    if receipt_dest is not None and rel_cmd is not None:
+        write_receipt(receipt_dest, rel_cmd)
     return 0
 
 
