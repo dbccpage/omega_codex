@@ -1,0 +1,55 @@
+Lean d8b18978322de05a8f3dba51ef03cf5461676c17
+
+Stock Lean and historical Lifts
+'Rat.normalize.reduced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'admits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'not_lt_of_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.subFieldsProp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.sub_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4640' depends on axioms: [propext, Classical.choice, Quot.sound]
+'guardrail_rejects_before_primary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4643' depends on axioms: [propext, Classical.choice, Quot.sound]
+'primary_decrease_accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4644' depends on axioms: [propext, Classical.choice, Quot.sound]
+'primary_increase_rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4645' depends on axioms: [propext, Classical.choice, Quot.sound]
+'secondary_increase_rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+Proof closure refused: axiom outside the allowlist: Classical.choice
+
+Repaired core and historical Lifts
+'Rat.normalize.reduced' depends on axioms: [propext, Quot.sound]
+'Rat.sub' depends on axioms: [propext, Quot.sound]
+'admits' depends on axioms: [propext, Quot.sound]
+'not_lt_of_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rat.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.subFieldsProp' depends on axioms: [propext, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.sub_fields' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4640' depends on axioms: [propext, Quot.sound]
+'guardrail_rejects_before_primary' depends on axioms: [propext, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4643' depends on axioms: [propext, Quot.sound]
+'primary_decrease_accepts' depends on axioms: [propext, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4644' depends on axioms: [propext, Quot.sound]
+'primary_increase_rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4645' depends on axioms: [propext, Quot.sound]
+'secondary_increase_rejects' depends on axioms: [propext, Classical.choice, Quot.sound]
+Proof closure refused: axiom outside the allowlist: Classical.choice
+
+Repaired core and Lifts proofs
+'Rat.normalize.reduced' depends on axioms: [propext, Quot.sound]
+'Rat.sub' depends on axioms: [propext, Quot.sound]
+'admits' depends on axioms: [propext, Quot.sound]
+'not_lt_of_gt' depends on axioms: [propext, Quot.sound]
+'Rat.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.subFieldsProp' depends on axioms: [propext, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.sub_fields' depends on axioms: [propext, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4640' depends on axioms: [propext, Quot.sound]
+'guardrail_rejects_before_primary' depends on axioms: [propext, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4643' depends on axioms: [propext, Quot.sound]
+'primary_decrease_accepts' depends on axioms: [propext, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4644' depends on axioms: [propext, Quot.sound]
+'primary_increase_rejects' depends on axioms: [propext, Quot.sound]
+'Reasoning.GradeOne.OriginalLiftsSub.prop4645' depends on axioms: [propext, Quot.sound]
+'secondary_increase_rejects' depends on axioms: [propext, Quot.sound]
+kernel rechecked 14 roots from 1675 declarations

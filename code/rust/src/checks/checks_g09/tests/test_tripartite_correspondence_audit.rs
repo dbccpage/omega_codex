@@ -51,20 +51,20 @@ fn schema_and_summary_totals() {
     let audit = audit();
     assert_eq!(audit["schema_version"], "1.0.0");
     let summary = &audit["summary"];
-    assert_eq!(summary["total_nodes"], 4575);
-    assert_eq!(summary["perfected_count"], 853);
+    assert_eq!(summary["total_nodes"], 4756);
+    assert_eq!(summary["perfected_count"], 867);
     assert_eq!(summary["conditionally_perfected_count"], 19);
-    assert_eq!(summary["non_perfected_count"], 3703);
-    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 1874, "OWED": 2691, "IMAGINED": 10}));
-    assert_eq!(summary["lean_formalized_total_theorems"], 21778);
-    assert_eq!(summary["lean_formalized_total_modules"], 902);
-    assert_eq!(summary["unique_rust_checks"], 672);
+    assert_eq!(summary["non_perfected_count"], 3870);
+    assert_eq!(summary["bucket_counts"], json!({"DERIVED": 2055, "OWED": 2691, "IMAGINED": 10}));
+    assert_eq!(summary["lean_formalized_total_theorems"], 22245);
+    assert_eq!(summary["lean_formalized_total_modules"], 933);
+    assert_eq!(summary["unique_rust_checks"], 677);
     assert_eq!(summary["facet_counts"]["gated_nodes"], 331);
     assert_eq!(summary["facet_counts"]["gated_execution_verified"], 192);
     assert_eq!(summary["facet_counts"]["gated_recorded_under_python"], 98);
     assert_eq!(summary["rust_verified"], true);
     // Source inventory at regeneration, including the imported Rust modules and standalone tests.
-    assert_eq!(summary["rust_files_present"], 4393);
+    assert_eq!(summary["rust_files_present"], 4402);
     assert_eq!(summary["rust_mechanized_nodes_count"], 461);
 }
 
@@ -81,9 +81,9 @@ fn node_set_parity_with_dag() {
     let cond_perfected = id_set(&audit["conditionally_perfected_nodes"]);
     let non_perfected = id_set(&audit["non_perfected_nodes"]);
 
-    assert_eq!(perfected.len(), 853);
+    assert_eq!(perfected.len(), 867);
     assert_eq!(cond_perfected.len(), 19);
-    assert_eq!(non_perfected.len(), 3703);
+    assert_eq!(non_perfected.len(), 3870);
     let union: BTreeSet<String> = perfected.iter().chain(&cond_perfected).chain(&non_perfected).cloned().collect();
     assert_eq!(union, dag_ids);
     assert!(perfected.is_disjoint(&cond_perfected));
@@ -1075,8 +1075,6 @@ fn non_perfected_derived_baseline() {
             "DER-24660",
             "DER-24661",
             "DER-24662",
-            "DER-24595",
-            "DER-24601",
             "DER-24685",
             "DER-24686",
             "DER-24746",
@@ -1150,6 +1148,175 @@ fn non_perfected_derived_baseline() {
             "DER-36121",
             "DER-36137",
             "DER-34883",
+            "DER-36131",
+            "DER-34977",
+            "DER-34978",
+            "DER-34981",
+            "DER-34984",
+            "DER-34986",
+            "DER-34988",
+            "DER-34991",
+            "DER-34992",
+            "DER-34993",
+            "DER-34994",
+            "DER-36000",
+            "DER-36001",
+            "DER-36003",
+            "DER-36004",
+            "DER-36007",
+            "DER-36014",
+            "DER-36016",
+            "DER-36024",
+            "DER-36026",
+            "DER-36029",
+            "DER-36030",
+            "DER-36031",
+            "DER-36035",
+            "DER-36037",
+            "DER-36042",
+            "DER-36043",
+            "DER-36060",
+            "DER-36070",
+            "DER-36072",
+            "DER-36073",
+            "DER-36080",
+            "DER-36085",
+            "DER-36086",
+            "DER-36088",
+            "DER-36091",
+            "DER-36094",
+            "DER-36103",
+            "DER-36129",
+            "DER-36132",
+            "DER-36164",
+            "DER-36170",
+            "DER-36172",
+            "DER-36174",
+            "DER-36180",
+            "DER-36190",
+            "DER-36201",
+            "DER-36206",
+            "DER-36227",
+            "DER-36238",
+            "DER-36252",
+            "DER-36257",
+            "DER-36266",
+            "DER-36268",
+            "DER-36269",
+            "DER-36272",
+            "DER-36295",
+            "DER-36306",
+            "DER-36316",
+            "DER-36325",
+            "DER-36326",
+            "DER-36339",
+            "DER-36377",
+            "DER-36389",
+            "DER-36394",
+            "DER-36396",
+            "DER-36397",
+            "DER-34048",
+            "DER-34899",
+            "DER-36374",
+            "DER-36385",
+            "DER-36387",
+            "DER-37107",
+            "DER-37322",
+            "DER-33000",
+            "DER-33001",
+            "DER-33002",
+            "DER-33003",
+            "DER-33004",
+            "DER-33005",
+            "DER-33006",
+            "DER-33007",
+            "DER-33008",
+            "DER-33009",
+            "DER-33010",
+            "DER-33011",
+            "DER-33012",
+            "DER-33013",
+            "DER-33014",
+            "DER-26210",
+            "DER-26211",
+            "DER-26212",
+            "DER-26213",
+            "DER-26214",
+            "DER-24281",
+            "DER-24420",
+            "DER-24603",
+            "DER-24604",
+            "DER-24610",
+            "DER-24703",
+            "DER-24711",
+            "DER-24712",
+            "DER-24823",
+            "DER-24829",
+            "DER-24832",
+            "DER-24835",
+            "DER-24845",
+            "DER-24848",
+            "DER-26098",
+            "DER-26104",
+            "DER-26128",
+            "DER-26139",
+            "DER-26140",
+            "DER-26141",
+            "DER-26142",
+            "DER-26145",
+            "DER-26146",
+            "DER-26147",
+            "DER-26148",
+            "DER-26152",
+            "DER-26157",
+            "DER-26344",
+            "DER-26345",
+            "DER-26346",
+            "DER-26348",
+            "DER-26356",
+            "DER-26357",
+            "DER-26358",
+            "DER-26360",
+            "DER-26361",
+            "DER-26362",
+            "DER-26364",
+            "DER-36099",
+            "DER-36216",
+            "DER-36217",
+            "DER-36241",
+            "DER-36210",
+            "DER-36248",
+            "DER-36258",
+            "DER-36287",
+            "DER-36282",
+            "DER-44914",
+            "DER-44915",
+            "DER-44916",
+            "DER-44917",
+            "DER-44918",
+            "DER-44919",
+            "DER-44921",
+            "DER-44922",
+            "DER-44923",
+            "DER-44925",
+            "DER-44926",
+            "DER-44927",
+            "DER-44928",
+            "DER-44934",
+            "DER-44970",
+            "DER-44971",
+            "DER-44972",
+            "DER-44974",
+            "DER-44975",
+            "DER-44976",
+            "DER-36313",
+            "DER-36348",
+            "DER-36358",
+            "DER-36310",
+            "DER-36987",
+            "DER-33658",
+            "DER-33661",
+            "DER-33663",
         ]
     )
 }

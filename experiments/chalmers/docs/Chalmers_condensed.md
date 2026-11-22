@@ -15,6 +15,6 @@ Withdrawing “glowed” withdraws a description. A separate comparison must est
 
 Hide which of two equally likely cuts brought the fresh probe. B holds the cue in X at cut 5 and Z at cut 7. A fixed X or Z port succeeds with probability 3/4, the best fixed measurement with (2 + √2)/4, and a port chosen after the clock reveals the cut with 1. The clock tells B which question to ask. It carries no information about the answer bit.
 
-A classical model with two bits per site reproduces all 3,584 tested probe distributions across the cue, pulse, reset and X/Z readout choices. The search therefore identifies correction capacity in this experiment, and a separating intervention remains to be found. [Classical control](../code/classical_control.py)
+A classical model with two bits per site reproduces all 3,584 tested probe distributions across the cue, pulse, reset and X/Z readout choices. The search therefore identifies correction capacity in this experiment, and a separating intervention remains to be found. [Classical control](../code/python/classical_control.py)
 
 **Why phase earns its place.** The amplitudes (1, ±1)/√2 give identical probabilities (½,½) in the original basis and opposite certain outcomes after a Hadamard comparison. This establishes exactly what a single table of counts loses. Holography becomes pertinent if the model supplies distinct bulk and boundary observables and a dictionary between them. [Witten, *Anti De Sitter Space and Holography*](https://arxiv.org/abs/hep-th/9802150).

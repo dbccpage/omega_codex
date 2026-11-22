@@ -1,0 +1,8 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade_two_third_party"
+
+[[lean_lib]]
+name = "ThirdPartyCensus"
+srcDir = "lean4"
+roots = ["Reasoning.GradeThree.Identification", "Reasoning.GradeThree.ThirdPartyCensus"]
