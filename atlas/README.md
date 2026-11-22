@@ -2,6 +2,8 @@
 
 Open the [wall overview](reconstruction_wall.svg), the [interactive reconstruction](reconstruction_map.html), or the [searchable DAG files](derivation_files.html). The [file table](derivation_files.tsv) includes earlier paths and byte-identical copies.
 
+On the Floor, [DER-9167 · An edge without nodes](reconstruction_map.html#DER-9167) compares two disjoint strokes with two that share one end. The [derivation and Lean receipt](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md) give the terms for each comparison.
+
 To rebuild this edition and its offline ZIP from the repository root, run
 `python3 -B ops/atlas/refresh_wall_atlas.py --zip omega-codex-wall-atlas.zip`.
 Use `--revision COMMIT` to select another committed DAG edition. The build uses Python, Git, Playwright with Chromium, and Inkscape.

@@ -1,0 +1,9 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/edge_without_nodes"
+defaultTargets = ["LocalContrast"]
+
+[[lean_lib]]
+name = "LocalContrast"
+srcDir = "lean4"
+roots = ["IncidenceIdentity", "WitnessedDifference.EdgeWithoutNodes"]

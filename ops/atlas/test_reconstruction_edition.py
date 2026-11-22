@@ -2,7 +2,7 @@ import hashlib
 import json
 import unittest
 
-from build_reconstruction_edition import discharge_edits, has_receipt
+from build_reconstruction_edition import added_spine_claims, discharge_edits, has_receipt
 
 
 class DischargeOwnerTest(unittest.TestCase):
@@ -24,6 +24,25 @@ class DischargeOwnerTest(unittest.TestCase):
                 discharge_edits([old], [new], {**nodes, "d": {**owner, "artifacts": artifacts}}, verify)
         files["S.lean"] += b" -- modified"
         self.assertFalse(verify(owner))
+
+
+class SpineClaimTest(unittest.TestCase):
+    def test_edition_claim_keeps_its_own_sources(self):
+        old = {"rungs": [{"key": "R1"}], "assignments": {"DER-1": "R1"}}
+        base = {"spine": old, "nodes": {"DER-1": {}}, "claims": {}}
+        current = {**old, "assignments": {**old["assignments"], "DER-2": "R1"}}
+        nodes = {"DER-2": dict(title="Local edge", statement="Two positions.", code="LOCAL",
+                               bucket="DERIVED", status_detail="LEAN4_VERIFIED")}
+        anchor = '<a id="der-2"></a>'
+        row = f"{anchor}\n## DER-2 · Local edge\n**DERIVED** · `LEAN4_VERIFIED` · Floor\nTwo positions."
+        files = {"atlas/atlas_claim_ledger.md": row.encode(), "atlas/atlas.md": anchor.encode()}
+        claim = added_spine_claims(base, current, nodes, files.__getitem__)["DER-2"]
+        self.assertEqual((claim["rung"], claim["claim_id"], claim["ledger_lines"]), ("R1", "DER-2", 1))
+        with self.assertRaisesRegex(ValueError, "historical spine"):
+            added_spine_claims(base, {**current, "assignments": {"DER-2": "R1"}}, nodes, files.__getitem__)
+        files["atlas/atlas_claim_ledger.md"] = row.replace("Two positions.", "One.").encode()
+        with self.assertRaisesRegex(ValueError, "Ledger entry differs"):
+            added_spine_claims(base, current, nodes, files.__getitem__)
 
 
 if __name__ == "__main__":
