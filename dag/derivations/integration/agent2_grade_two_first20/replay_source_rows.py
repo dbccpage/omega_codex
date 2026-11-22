@@ -76,9 +76,11 @@ def availability(genesis):
 
 def growth(genesis):
     demands = Counter()
+    runs = []
     for tree in full_export(genesis, "two_sided_commitment")["trees"]:
         if tree["commitment"] != "total_apart":
             continue
+        runs.append(tree["id"])
         nodes = {node["id"]: node for node in tree["nodes"]}
         for edge in tree["edges"]:
             if edge["challenge"] == "grow":
@@ -87,7 +89,9 @@ def growth(genesis):
                 count = len(child["demands"])
                 check(count == edge["info"]["demands_after_growth"], "growth edge disagrees with child")
                 demands[count] += 1
-    check(set(demands) == {0, 1}, f"unexpected growth counts {demands}")
+    expected_runs = {f"{reading}/total_apart/{measure}" for reading in ["L", "F"] for measure in ["mu1", "mu2"]}
+    check(len(runs) == 4 and set(runs) == expected_runs, f"unexpected growth trees {runs}")
+    check(demands == {0: 22, 1: 134}, f"unexpected growth counts {demands}")
     print(f"OWE-3706 total_apart growth edges grouped by resulting demand count {dict(demands)}")
 
 
