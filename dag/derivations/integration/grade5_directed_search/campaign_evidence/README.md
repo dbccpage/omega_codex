@@ -20,7 +20,7 @@ From the repository root use the pinned Lean toolchain and the Rust workspace. S
 
 ```sh
 python3 dag/derivations/integration/grade5_directed_search/campaign_evidence/verify.py
-python3 -m unittest discover -s grade5_campaign -t .
+python3 -m unittest discover -s experiments/grade5_campaign -t .
 ```
 
 ## Continue the campaign
@@ -30,14 +30,14 @@ The weekend campaign uses one private spend journal. The shared state directory 
 Run this from the root of the campaign checkout to continue available work within the cumulative OpenAI ceiling.
 
 ```sh
-python3 -m grade5_campaign --state-dir /workspace/shared/grade5-campaign-live run --resume --openai-budget-usd 50
+python3 -m experiments.grade5_campaign --state-dir /workspace/shared/grade5-campaign-live run --resume --openai-budget-usd 50
 ```
 
 The continuation command imports the checked mathematical records and discovers jobs whose prerequisites are satisfied. Local evidence can carry a precise outstanding term into a downstream conditional check. Review disagreements and newly proposed terms in the appropriate OWE report before extending a claim. The coverage pilot uses its independent host grader. The cumulative ceiling includes previous OpenAI calls, incomplete outputs, challenges, repairs and unresolved charges. Fugu usage is accounted separately.
 
 ```sh
-python3 -m grade5_campaign --state-dir /workspace/shared/grade5-campaign-live status
-python3 -m grade5_campaign --state-dir /workspace/shared/grade5-campaign-live inspect 5
+python3 -m experiments.grade5_campaign --state-dir /workspace/shared/grade5-campaign-live status
+python3 -m experiments.grade5_campaign --state-dir /workspace/shared/grade5-campaign-live inspect 5
 ```
 
 `checkpoint` exports a coherent private audit copy. `handoff` acquires both exclusive locks and transfers the live directory by atomic rename on the same mounted filesystem. The private authority file at `/workspace/shared/grade5-campaign-authority.json` identifies that journal. Reconnect the shared storage when resuming paid work in a replacement environment. A backup supports inspection if the original storage is unavailable. Requests with uncertain delivery stay held for reconciliation. A measured terminal output-cap stop can receive a single bounded continuation with `consult --from-attempt`.

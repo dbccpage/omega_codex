@@ -42,7 +42,7 @@ class WireTests(unittest.TestCase):
             reply.headers = {"Content-Type": "text/event-stream"}
             n = begin(self.db, "05-A", "propose", route, wire, contract, 12000, 50000)
             send = bound_sender(self.db, n, providers.transport)
-            with patch("grade5_campaign.providers.build_opener") as opener:
+            with patch.object(providers, "build_opener") as opener:
                 opener.return_value.open.return_value = reply
                 if terminal:
                     finish(
