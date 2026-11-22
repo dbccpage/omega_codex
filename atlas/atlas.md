@@ -252,6 +252,10 @@ On a supplied byte frame, the exact spelling of the mark admits a receipt event 
 
 A report with one occupant in each of its two fibers licenses the received mark as one unordered occurrence when its supplied scope matches the frame's. The host supplies the carrier and trustworthy binding [DER-9149, OWE-05]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md).
 
+<a id="der-9167"></a>
+
+An edge can be written before its ends have names in a shared world. Give each stroke two distinct local positions. Two disjoint strokes and two strokes touching at one end agree on every within-stroke equality. Even the full table of those answers cannot tell the parties which drawing they have. A shared end requires a comparison across strokes. The separate question of what binds one received `<>` to its participants remains open [DER-9167, OWE-05]. [Derivation and the two drawings](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md)
+
 A supplied section turns a licensed report into a partner, and changing both labels leaves that partner invariant. Declared links between sites admit a locally distinct filling precisely when their generated equality leaves both poles distinct [DER-9150]. [Derivation](../dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md).
 
 Pair labels modulo exchange give one occurrence. With a supplied end and the stated equality decisions, the label quotient and full-support symmetric relation give presentations of U0. Equivariant map classes are unique modulo target swap with source equality decisions. The raw maps retain the swap obstruction [DER-800, DER-801].
@@ -2766,6 +2770,7 @@ A crash before a non-idempotent effect and a crash after the effect can leave th
 | [DER-9164 · Rational form transport and the coordinate square criterion](atlas_claim_ledger.md#der-9164) | DERIVED | Obstruction geometry | Yes |
 | [DER-9165 · Boundary-preserving gluing of the Bell fragments](atlas_claim_ledger.md#der-9165) | DERIVED | Obstruction geometry | Yes |
 | [DER-9166 · Exact negative mass of a triangle](atlas_claim_ledger.md#der-9166) | DERIVED | Obstruction geometry | Yes |
+| [DER-9167 · An edge without nodes](atlas_claim_ledger.md#der-9167) | DERIVED | Floor | Yes |
 | [DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1](atlas_claim_ledger.md#der-11100) | DERIVED | Obstruction geometry | Yes |
 | [DER-12100 · Former closure: one grammar of carriers (Unit, Empty, proofs of one proposition, product, arrow, subtype, quotient, Sigma with formed index, Pi with formed fibres, single-constructor W types, onto images) built from a sort with at most one point has at most one point](atlas_claim_ledger.md#der-12100) | DERIVED | Floor | Yes |
 | [DER-9700 · Hilbert lift, finite part: zero padding, Cauchy-Schwarz, truncation and a harmonic witness separating l2 from l1](atlas_claim_ledger.md#der-9700) | DERIVED | Physics and quantum comparisons | Yes |
