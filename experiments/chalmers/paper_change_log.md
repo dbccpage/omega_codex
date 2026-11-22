@@ -2,6 +2,12 @@
 
 **AuthorityEffect:** None.
 
+## 2026-11-22 (Wave 10 M0-Swarm) — Off-Context Multi-Model Swarm Orchestrator, Packet Promoter & `M1b`–`M4` Manifests
+
+Added [`code/python/run_chalmers_derivation_swarm.py`](code/python/run_chalmers_derivation_swarm.py) (stdlib-only off-context `sakana`/`openai` `/v1/responses` & `/chat/completions` dispatcher with `.env` git-common-dir lookup, `SecretGuard` redaction, LF byte custody, zero-float Python AST check, and 2-strike Lean `4.33.0` + `#print axioms` verification loop), [`code/python/promote_verified_swarm_packets.py`](code/python/promote_verified_swarm_packets.py) (transactional promoter re-verifying Lean `4.33.0` modules and isolated `python -I` exact witnesses with automatic rollback), and the `18`-packet `M1b`–`M4` campaign manifests ([`manifests/m1b_swarm_manifest.json`](manifests/m1b_swarm_manifest.json), [`manifests/m2_sr_gr_holonomy_manifest.json`](manifests/m2_sr_gr_holonomy_manifest.json), [`manifests/m3_unified_carrier_pi_manifest.json`](manifests/m3_unified_carrier_pi_manifest.json), [`manifests/m4_dark_copy_fork_manifest.json`](manifests/m4_dark_copy_fork_manifest.json)); registered all `6` files in [`README.md`](README.md) and [`code/python/check_unified_package.py`](code/python/check_unified_package.py) (`57` tracked files) and re-sealed [`evidence/unified_package_receipt.json`](evidence/unified_package_receipt.json).
+
+---
+
 ## 2026-11-22 (Wave 10 Plan) — Monograph Completion Plan (`M0`–`M6`) & Off-Context Swarm Architecture
 
 Added [`docs/monograph_completion_plan.md`](docs/monograph_completion_plan.md) (`AuthorityEffect: None`, `ExecutionAuthority: NONE`) specifying the bounded `M0 -> M6` worktree wave schedule, off-context `sakana`/`openai` swarm verification firewall (`Certificate != Authority`, `max_retries=0`, `max_repairs=2`), hybrid ephemeral `.olean` `ChalmersCore.lean` shared-kernel architecture, reusable `chalmers-slice-executor` workspace skill specification, and deferred `M6` mainline `lean4/` + `code/rust/` + `DER-*` DAG graduation for completing *"QM, GR, SR, QUALIA, MIND — Many Shadows, One Primitive Model"* from `b55840202`; registered the plan in [`README.md`](README.md) and [`code/python/check_unified_package.py`](code/python/check_unified_package.py) (`51` tracked files) and re-sealed [`evidence/unified_package_receipt.json`](evidence/unified_package_receipt.json).
