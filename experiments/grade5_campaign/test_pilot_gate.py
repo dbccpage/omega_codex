@@ -11,8 +11,16 @@ from .state import bind_input, open_db
 
 
 class VettedTrialRegistration(unittest.TestCase):
+    def test_frozen_pilot_uses_the_coordinator_provider_and_spend_ledger(self):
+        from dag.derivations.integration.grade5_directed_search.campaign_evidence.pilot import live
+        from . import providers, state
+
+        self.assertIs(live.providers, providers)
+        self.assertIs(live.authoritative_db, state.authoritative_db)
+        self.assertIs(live.begin, state.begin)
+
     def test_all_routes_require_registered_input_and_four_private_records(self):
-        root = Path(__file__).resolve().parents[1]
+        root = Path(__file__).resolve().parents[2]
         reg = (root / DEFAULT_INDEX).parent / "pilot/registration/index.json"
         sha, _, jobs = get_graph(root)
         _, artifact, receipt = next(index_entries(reg, root, "PFP-F"))

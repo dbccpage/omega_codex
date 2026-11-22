@@ -4,9 +4,9 @@ import json
 from pathlib import Path
 
 from audit import HERE, live, pilot, private_record
-from grade5_campaign.__main__ import add_evidence, index_entries
-from grade5_campaign.packet import encode, get_graph
-from grade5_campaign.state import authoritative_db, bind_input
+from experiments.grade5_campaign.__main__ import add_evidence, index_entries
+from experiments.grade5_campaign.packet import encode, get_graph
+from experiments.grade5_campaign.state import authoritative_db, bind_input
 
 def register(state_dir):
     graph_hash, _, jobs = get_graph(live.ROOT)

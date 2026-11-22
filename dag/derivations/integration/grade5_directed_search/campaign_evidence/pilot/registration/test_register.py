@@ -6,7 +6,7 @@ import unittest
 from unittest.mock import patch
 
 import register
-from grade5_campaign.state import open_db
+from experiments.grade5_campaign.state import open_db
 
 
 class RegistrationReplay(unittest.TestCase):

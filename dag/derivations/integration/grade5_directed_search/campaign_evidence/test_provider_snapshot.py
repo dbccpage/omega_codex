@@ -6,7 +6,10 @@ import sqlite3
 import tempfile
 import unittest
 
-from provider_snapshot import snapshot
+if __package__:
+    from .provider_snapshot import snapshot
+else:
+    from provider_snapshot import snapshot
 
 
 PRIVATE = "PRIVATE-PROVIDER-TEXT"
