@@ -49,8 +49,8 @@ pub struct Manifest {
 pub fn repository_root() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR"))
         .ancestors()
-        .nth(3)
-        .expect("omega_state must be under omega_engine/crates_rs")
+        .nth(5)
+        .expect("engine_state must be under code/rust/src/runtime/state")
         .to_path_buf()
 }
 
@@ -161,8 +161,8 @@ pub fn verify_bytes(entry: &Entry, raw: &[u8]) -> Result<Vec<u8>, String> {
 /// keep the upstream storage path byte-exact; only the directory prefix moves.
 pub fn storage_location(storage_path: &str) -> PathBuf {
     let vendored = storage_path
-        .replacen("omega_engine/crates_rs/tests/omega_state/", "code/rust/src/engine/tests/engine_state/", 1)
-        .replacen("omega_engine/crates_rs/omega_state/", "code/rust/src/engine/engine_state/", 1);
+        .replacen("omega_engine/crates_rs/tests/omega_state/", "code/rust/src/runtime/state/tests/", 1)
+        .replacen("omega_engine/crates_rs/omega_state/", "code/rust/src/runtime/state/", 1);
     repository_root().join(vendored)
 }
 

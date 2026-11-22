@@ -240,7 +240,7 @@ fn row_disposition_matches(row: &PaperAgreementRowV1) -> bool {
 // Mutation Accounting: no source-bound mutation campaign run for this repair; ratio=null.
 
 #[cfg(test)]
-#[path = "../../tests/engine_state/support/upstream_history.rs"]
+#[path = "../tests/support/upstream_history.rs"]
 mod historical_test_custody;
 
 #[cfg(test)]
@@ -248,9 +248,11 @@ mod coordinate_manifest_tests {
     use super::*;
     use std::path::PathBuf;
 
-    /// `<repo>/omega_engine/crates/engine_state` -> `<repo>`.
+    /// `<repo>/code/rust/src/runtime/state` -> `<repo>`.
     fn repo_root() -> PathBuf {
         PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+            .join("..")
+            .join("..")
             .join("..")
             .join("..")
             .join("..")

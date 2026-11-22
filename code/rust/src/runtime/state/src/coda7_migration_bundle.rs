@@ -170,11 +170,11 @@ pub const S03_002_SOURCE_MANIFEST: [(&str, &str, u64); 16] = [
 
 const S03_001_RECEIPT_BYTES: &[u8] = include_bytes!(concat!(
     env!("CARGO_MANIFEST_DIR"),
-    "/../tests/engine_state/fixtures/s03_001_task_admission_receipt_v1.json"
+    "/tests/fixtures/s03_001_task_admission_receipt_v1.json"
 ));
 const S06_003_VERIFICATION_BYTES: &[u8] = include_bytes!(concat!(
     env!("CARGO_MANIFEST_DIR"),
-    "/../tests/engine_state/fixtures/s06_003_gtoc6_verification_v1.json"
+    "/tests/fixtures/s06_003_gtoc6_verification_v1.json"
 ));
 const MEMBER_00_BYTES: &[u8] = b"# finite GTOC-7 carrier\n\nExact member; no discovery.\n";
 const MEMBER_01_BYTES: &[u8] = b"pub const GTOC7_FIXTURE_SCOPE: &str = \"finite-explicit\";\n";
