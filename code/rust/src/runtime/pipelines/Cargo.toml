@@ -11,17 +11,16 @@ license = "PolyForm-Noncommercial-1.0.0"
 
 # Upstream unit tests and examples are not built here; code/rust only links the library.
 [lib]
-test = false
 doctest = false
 
 [dependencies]
-engine_policy = { path = "../../../core/policy" }
-engine_types = { path = "../../../core/types" }
-engine_homotopy_type_theory = { path = "../../../homotopy_type_theory" }
-engine_functional = { path = "../../../functional" }
-engine_wdp = { path = "../../../wdp_engine" }
-engine_certifiers = { path = "../../../core/certifiers" }
-engine_epk = { package = "lggr_evaluation", path = "../../../lggr/evaluation" }
+engine_policy = { path = "../../core/policy" }
+engine_types = { path = "../../core/types" }
+engine_homotopy_type_theory = { path = "../../homotopy_type_theory" }
+engine_functional = { path = "../../functional" }
+engine_wdp = { path = "../../wdp_engine" }
+engine_certifiers = { path = "../../core/certifiers" }
+engine_epk = { package = "lggr_evaluation", path = "../../lggr/evaluation" }
 serde = { version = "1.0", features = ["derive"] }
 serde_json = "1.0"
 num-rational = "0.4"
