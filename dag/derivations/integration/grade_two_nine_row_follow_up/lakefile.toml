@@ -1,0 +1,8 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/build"
+
+[[lean_lib]]
+name = "GradeTwoNineRowFollowUp"
+srcDir = "lean4"
+roots = ["Reasoning.GradeTwo.CycleSpectrumConstructive", "Reasoning.GradeTwo.CycleSpectrumExact", "Reasoning.GradeTwo.CycleSpectrum", "Reasoning.GradeTwo.MatrixFixtures", "Reasoning.GradeTwo.MatrixSteps", "Reasoning.GradeTwo.RationalRepair", "WitnessedDifference.DiscreteSchrodingerRefinement", "WitnessedDifference.ConstructiveRationalHost", "WitnessedDifference.FiniteHermitianization", "WitnessedDifference.DaggerObserverPairing", "WitnessedDifference.AdditiveTensorCompletion", "WitnessedDifference.ConstructiveOrderedField"]

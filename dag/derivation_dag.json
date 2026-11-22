@@ -9792,6 +9792,39 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.CycleSpectrumConstructive",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/CycleSpectrumConstructive.lean",
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/CycleSpectrumConstructive.json",
+      "theorems_checked": 43,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.MatrixFixtures",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/MatrixFixtures.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.EndpointCoverage",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/EndpointCoverage.lean",
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/interval/EndpointCoverage.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -96563,7 +96596,8 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p01.md",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -96637,7 +96671,7 @@
       "id": "OWE-4713",
       "code": "INTAKE-4713",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Selection among weighted-L1 minimisers delta = omega - d0 f: vertex loads; on C4 loads (2,2,2,2) give …",
       "statement": "Recovered claim (low value): Selection among weighted-L1 minimisers delta = omega - d0 f: vertex loads; on C4 loads (2,2,2,2) give ground value 2 and loads (4,4,0,0) give 3 - sqrt 5; triangle omega=(1,1,1) loads 2,2,2 and 6/7; C3 omega=(3,0,0) L2-projects to (1,1,1) with mass 3 equal to the L1 minimum. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md (sha256 57ea543b0381), phi1_d_sel.rs row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
@@ -96656,7 +96690,8 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -96885,7 +96920,8 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_5.md",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -96962,7 +96998,8 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_7.md",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -97544,7 +97581,8 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -97798,7 +97836,8 @@
         "doc_refs": [
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_11.md",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -101114,7 +101153,8 @@
         "doc_refs": [
           "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -113136,7 +113176,8 @@
         "doc_refs": [
           "dag/derivations/FILE_RECEIPTS.tsv",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -113247,7 +113288,8 @@
         "doc_refs": [
           "dag/derivations/FILE_RECEIPTS.tsv",
           "dag/derivations/integration/grade_two_agent_6/README.md",
-          "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          "dag/derivations/integration/grade_two_native_follow_up/README.md",
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     },
@@ -172397,6 +172439,173 @@
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
           "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-36313",
+      "code": "GRADE-TWO-NINE-ROW-4713",
+      "title": "Choice-free loaded cycle minima",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the supplied C4 cochain the two L1 minimizers have loads (2,2,2,2) and (4,4,0,0). The corresponding loaded cycle ground values are 2 and 3 minus the positive square root of 5. The triangle has the stated load expression 6/7, and the unique squared-mass minimizing residual (1,1,1) attains absolute mass 3.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/CycleSpectrumConstructive.lean",
+        "lean_module": "Reasoning.GradeTwo.CycleSpectrumConstructive",
+        "receipt_json": "dag/derivations/integration/grade_two_nine_row_follow_up/CycleSpectrumConstructive.json",
+        "lean_theorems": [
+          "atom_value",
+          "plus_value",
+          "minus_value",
+          "times_value",
+          "certify",
+          "two_sum",
+          "three_sum",
+          "four_sum",
+          "five_sum",
+          "split_energy",
+          "pair_energy",
+          "swap_square",
+          "pair_squares",
+          "collect_pairs",
+          "apply_split",
+          "scale_identity",
+          "scale_root",
+          "scale_complement",
+          "triangle_energy_identity",
+          "triangle_gap",
+          "named_cycle_residuals",
+          "c4_residual_circulation",
+          "triangle_residual_circulation",
+          "le_of_not_lt",
+          "add_nonneg",
+          "mul_nonneg",
+          "square_nonneg",
+          "square_zero",
+          "unscale_nonneg",
+          "unscale_zero",
+          "uniform_load_ground_value",
+          "uniform_witness_nonzero",
+          "scaled_concentrated_energy",
+          "concentrated_load_ground_value",
+          "left_nonneg_le_sum",
+          "summands_eq_zero",
+          "triangle_harmonic_minimum",
+          "le_absolute",
+          "c4_unit_minimisers_and_loads",
+          "triangle_harmonic_l1_minimum",
+          "triangle_uniform_loads",
+          "triangle_gap_and_load_expression",
+          "concentrated_ground_exact"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36348",
+      "code": "GRADE-TWO-NINE-ROW-4748",
+      "title": "Named rational elimination kernel with unique free coordinates",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the supplied three by four rational matrix the last row is redundant, coordinates 1 and 3 recover every kernel vector uniquely, and the two unit coordinate vectors have values (-2,1,0,0) and (-3,0,-4,1).",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+        "lean_module": "Reasoning.GradeTwo.MatrixFixtures",
+        "receipt_json": "dag/derivations/integration/grade_two_nine_row_follow_up/MatrixFixtures.json",
+        "lean_theorems": [
+          "four_columns",
+          "first_row",
+          "second_row",
+          "last_row_redundant",
+          "add_eq_zero_iff",
+          "kernel_free_coordinates",
+          "kernel_member",
+          "kernel_reconstruct",
+          "kernel_parameters_unique",
+          "named_vectors"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36358",
+      "code": "GRADE-TWO-NINE-ROW-4758",
+      "title": "Gaussian rational replay of the imaginary pivot",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the supplied imaginary off-diagonal two by two Hermitian matrix, the exact factor replays all entries of the diagonal (2,-1/2) and has the checked two-sided inverse.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/MatrixFixtures.lean",
+        "lean_module": "Reasoning.GradeTwo.MatrixFixtures",
+        "receipt_json": "dag/derivations/integration/grade_two_nine_row_follow_up/MatrixFixtures.json",
+        "lean_theorems": [
+          "imaginary_pivot_replay",
+          "imaginary_factor_inverse"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-36310",
+      "code": "GRADE-TWO-NINE-ROW-4710",
+      "title": "Representative for every nonempty interval report signature",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "In the listed strictly sorted endpoints, any rational reading with nonempty support has the same interval membership at a listed endpoint or at the midpoint of two adjacent endpoints.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/EndpointCoverage.lean",
+        "lean_module": "Reasoning.GradeTwo.EndpointCoverage",
+        "receipt_json": "dag/derivations/integration/grade_two_nine_row_follow_up/interval/EndpointCoverage.json",
+        "lean_theorems": [
+          "bracket_or_endpoint",
+          "midpoint_inside",
+          "matched_gap_membership",
+          "nonempty_signature_representative"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
     }
@@ -238569,6 +238778,72 @@
       "to": "OWE-4976",
       "kind": "extends_to",
       "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36313",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36313",
+      "to": "OWE-4713",
+      "kind": "extends_to",
+      "note": "Discharge on the checked terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36348",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36348",
+      "to": "OWE-4748",
+      "kind": "extends_to",
+      "note": "Checked reduction on the named inputs."
+    },
+    {
+      "from": "DER-36248",
+      "to": "DER-36348",
+      "kind": "derives",
+      "note": "Reuses the preceding constructive result on these terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36358",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36358",
+      "to": "OWE-4758",
+      "kind": "extends_to",
+      "note": "Checked reduction on the named inputs."
+    },
+    {
+      "from": "DER-36258",
+      "to": "DER-36358",
+      "kind": "derives",
+      "note": "Reuses the preceding constructive result on these terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36310",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36310",
+      "to": "OWE-4710",
+      "kind": "extends_to",
+      "note": "Checked reduction on the named inputs."
+    },
+    {
+      "from": "DER-36210",
+      "to": "DER-36310",
+      "kind": "derives",
+      "note": "Reuses the preceding constructive result on these terms."
     }
   ],
   "terms_catalog": {
@@ -238691,7 +238966,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2046,
+      "count": 2050,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
