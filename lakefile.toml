@@ -872,6 +872,7 @@ roots = [
   "FiniteToContinuum.DyadicTower",
   "FiniteToContinuum.DyadicDualThreads",
   "FiniteToContinuum.Owe10TowerSelection",
+  "FiniteToContinuum.RetainedSourceRepair",
   "FiniteToContinuum.SourceRealizationBoundary",
   "FiniteToContinuum.CochainSymmetry",
   "FiniteToContinuum.EnclosureAlgebra"
