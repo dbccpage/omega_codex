@@ -176,6 +176,7 @@ roots = [
   "WitnessedDifference.BoundaryReceipt",
   "WitnessedDifference.ReceiptAdmission",
   "WitnessedDifference.OccurrenceCoverage",
+  "WitnessedDifference.OccurrenceChartGluing",
   "WitnessedDifference.ReceiptPartnerIncidence",
   "WitnessedDifference.FourIntervalGluing",
   "WitnessedDifference.SharedCarrierGluing",
@@ -195,6 +196,7 @@ roots = [
   "WitnessedDifference.AreaSpectrumLadder",
   "WitnessedDifference.SpinSubsetArea",
   "WitnessedDifference.SpinAreaReadings",
+  "WitnessedDifference.SpinMeasurementComparison",
   "WitnessedDifference.RulerTransport",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
@@ -654,6 +656,7 @@ roots = [
   "WitnessedDifference.NonabelianCurvatureShadow",
   "WitnessedDifference.ScalarWalkStepCohomology",
   "WitnessedDifference.ScalarWalkIdentification",
+  "WitnessedDifference.WalkReachableObservations",
   "WitnessedDifference.DyadicThreadTopologyPrices",
   "WitnessedDifference.FiniteCorrespondenceGate",
   "WitnessedDifference.DiscreteSchrodingerRefinement",
@@ -874,6 +877,8 @@ roots = [
   "FiniteToContinuum.Owe10TowerSelection",
   "FiniteToContinuum.RetainedSourceRepair",
   "FiniteToContinuum.SourceRealizationBoundary",
+  "FiniteToContinuum.ReachableDyadicGrowth",
+  "FiniteToContinuum.OriginalStateCriteria",
   "FiniteToContinuum.CochainSymmetry",
   "FiniteToContinuum.EnclosureAlgebra"
 ]
@@ -939,6 +944,7 @@ roots = [
   "Computation.SignCancellation",
   # Milestone 9 slice 3 (DER-12902): counted NP verifier reusing CheckSearchCost; core only.
   "Computation.CertificateVerifier",
+  "Computation.R7NativeBoundary",
   "Computation.PhiOneDichotomyFixtures"
 ]
 

@@ -17,7 +17,7 @@ python3 -m experiments.grade5_campaign --state-dir /workspace/shared/grade5-camp
 
 ## Next targets, in priority order
 
-These are proposed investigations. The first five give each OWE one concrete test. The first is a short Lean proof with a precise acceptance check. The next four ask for evidence that could change what the parent derivations establish. Later targets develop those results or test alternative routes. Each row names what would count as progress even if the larger claim stays open.
+All thirteen investigations now have checked results. The table retains their original priority and acceptance tests. The result map records the proof or counterexample for each rank, the terms it costs, and what would move each of the five open parent obligations. [Results for all thirteen targets](../../dag/derivations/integration/grade5_directed_search/thirteen_targets.md)
 
 | Rank | OWE | Target and acceptance check |
 | ---: | --- | --- |
