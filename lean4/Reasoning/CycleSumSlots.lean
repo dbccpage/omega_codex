@@ -6,10 +6,11 @@ edges make the effect of replacing that one edge explicit. -/
 namespace Reasoning.CycleSumSlots
 
 structure Cycle where
-  index : Nat
   before : List Int
   edge : Int
   after_ : List Int
+
+def Cycle.index (c : Cycle) : Nat := c.before.length
 
 def Cycle.total (c : Cycle) : Int := c.before.sum + c.edge + c.after_.sum
 

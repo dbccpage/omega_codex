@@ -43,10 +43,15 @@ fn least_clearing_budget(generation: &[usize]) -> usize {
 fn main() {
     use Commitment::*;
     for rounds in [8, 12, 16, 24, 32, 40, 48] {
-        for (commitment, threshold_at_24) in [(Total, 23), (SharedParity, 11), (Adjacent, 1), (Empty, 0)] {
+        let frozen = [(Total, 23), (SharedParity, 11), (Adjacent, 1), (Empty, 0)];
+        for (commitment, threshold_at_24) in frozen {
             let generation = commitment.generation(rounds);
             let least = least_clearing_budget(&generation);
-            assert_eq!(least, *generation.iter().max().unwrap(), "{commitment:?} at {rounds}");
+            assert_eq!(
+                Some(&least),
+                generation.iter().max(),
+                "{commitment:?} at {rounds}"
+            );
             if rounds == 24 {
                 assert_eq!(least, threshold_at_24, "{commitment:?}");
             }

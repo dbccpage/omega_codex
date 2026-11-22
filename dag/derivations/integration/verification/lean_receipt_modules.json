@@ -10053,6 +10053,17 @@
       "standalone": true
     },
     {
+      "module": "Reasoning.StandingBudgets",
+      "namespace": "Reasoning.StandingBudgets",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/StandingBudgets.json",
+      "standalone": true
+    },
+    {
       "module": "Reasoning.CarrierAndStationarity",
       "namespace": "Reasoning.CarrierAndStationarity",
       "allowed_axioms": [

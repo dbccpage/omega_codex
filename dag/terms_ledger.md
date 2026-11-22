@@ -20,9 +20,9 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 - Per-rung distinct terms: `R1`: 7, `R2`: 12, `R3`: 23, `R4`: 16, `R5`: 12, `R6`: 22, `R7`: 21
 - Per-rung `OPEN` terms: `R1`: 5, `R2`: 10, `R3`: 20, `R4`: 12, `R5`: 10, `R6`: 15, `R7`: 17
 - Catalog terms: 116 (`OPEN`: 90, retired: 26)
-- `S0_lean_core_host` holders: 2156
+- `S0_lean_core_host` holders: 2160
 - `recovered_claim_intake_2026_11_16` holders: 2401
-- Open obligations (`next_owed`): 1393 open, 1109 ready
+- Open obligations (`next_owed`): 1386 open, 1102 ready
 
 ## Catalog
 
@@ -31,12 +31,12 @@ an `OPEN` retirement fate. Retiring a term requires its own retirement receipt.
 | M1_carrier_multiplicity | OWE-04 | UNFREEZING_CHOICE | 41 | R3, R4, R5, R6 | B-GEO, B-PHYS, B-AUDIT | OPEN |
 | M2_indexed_context_family | OWE-04 | UNFREEZING_CHOICE | 31 | R2, R3, R4, R5, R6, R7 | B-PHYS, B-AUDIT | OPEN |
 | M3_step_history_dynamics | OWE-04 | UNFREEZING_CHOICE | 69 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-AUDIT | OPEN |
-| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 2156 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
+| S0_lean_core_host | OWE-01 | SUPPLIED_HOST_TERMS | 2160 | R1, R2, R3, R4, R5, R6, R7 | B-GEO, B-PHYS, B-GOV, B-AUDIT, B-EXT, B-BRANCH, NONE | OPEN |
 | S1_off_diagonal_pair_witness | OWE-02 | SUPPLIED_HOST_TERMS | 9 | R1, R2, R3, R7 | - | NEEDED DER-14101 |
 | S2_symmetric_closure | OWE-03 | SUPPLIED_HOST_TERMS | 4 | R2, R3 | - | OPEN |
 | S3_endomorphism_composition | OWE-03 | SUPPLIED_HOST_TERMS | 5 | R1, R2, R3 | B-GEO | OPEN |
 | S4_retention_state_bit | OWE-03 | SUPPLIED_HOST_TERMS | 18 | R1, R2, R3, R4, R5, R6 | B-AUDIT | OPEN |
-| S5_additive_cost_target | OWE-03 | SUPPLIED_HOST_TERMS | 86 | R2, R3, R4, R5, R6 | B-GEO, B-PHYS, B-GOV, B-AUDIT, NONE | OPEN |
+| S5_additive_cost_target | OWE-03 | SUPPLIED_HOST_TERMS | 87 | R2, R3, R4, R5, R6 | B-GEO, B-PHYS, B-GOV, B-AUDIT, NONE | OPEN |
 | U0_free_single_orbit | OWE-203 | SUPPLIED_HOST_TERMS | 12 | R1 | B-PHYS, B-BRANCH | NEEDED DER-14100 |
 | accountability_operational_binding_terms | OWE-121 | OPEN_PROOF_OBLIGATION | 1 | - | B-GOV | OPEN |
 | action_continuum_bridge_terms | OWE-120 | DISCHARGED_PROOF_OBLIGATION | 1 | R3 | - | OPEN |

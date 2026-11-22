@@ -2,6 +2,8 @@
 
 The cohort follows the original Agent 2 worksheet order. At Omega commit `bb729bda59a7a25071440f5d85a99ef2e1c3296a`, these were the first 20 ready, open Grade 2 rows after excluding the two Grade 2 glyph rows already under review in #477. Each row links the pinned record used for its comparison.
 
+The DAG discharges OWE-3658, OWE-3661, OWE-3663, OWE-3664 and OWE-3695 through OWE-3697. Thirteen rows in this cohort remain open.
+
 | Target | Checked terms and result | Source |
 | --- | --- | --- |
 | OWE-3658 | The cut count is zero for equal labels and for an absent required label. If only the excluded label is absent it is 2^(n−1). At n = 0 the unguarded 2^(n−2) gives 1. The native receipt covers the four targets and twelve helpers. | [Pinned source](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/attempts/general_targets_v2/CutTheorems.lean#L179) |
@@ -31,14 +33,14 @@ From the Omega repository root, verify the theorem receipts and execute the budg
 
 ```sh
 export OMEGA_CODEX_ROOT="$PWD"
-for module in CutCensusBoundary CycleSumSlots LocalSectionAgreement; do
+for module in CutCensusBoundary CycleSumSlots LocalSectionAgreement StandingBudgets; do
     cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 \
         --bin check_primitive_difference -- --module "Reasoning.$module" --verify-receipt || exit 1
 done
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g05 --bin check_standing_commitment
 ```
 
-The three receipts list the dependencies of every checked declaration. Their combined dependency set is `propext` and `Quot.sound`. For OWE-3669 the supplemental probe imports the Omega module `ClassOperations`. The presented-readings probe imports `Reasoning.AgentFour.Legacy.Chains`. The score probe imports the preserved review packet's `ReviewCountermodels` after its two local dependencies have been compiled.
+The four receipts cover 31 declarations. CutCensusBoundary and CycleSumSlots use `propext` and `Quot.sound` in the combinations recorded per declaration. LocalSectionAgreement and StandingBudgets report an empty axiom set for each theorem. The cut module uses the [constructive revision of the four boundary proofs](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/attempts/constructive_targets_v3/CutTheorems.lean). For OWE-3669 the supplemental probe imports the Omega module `ClassOperations`. The presented-readings probe imports `Reasoning.AgentFour.Legacy.Chains`. The score probe imports the preserved review packet's `ReviewCountermodels` after its two local dependencies have been compiled.
 
 The following command reads the Stage A JSONL and the two full compressed tree exports directly from their pinned Git objects. Each argument accepts a working checkout or a bare repository.
 
@@ -47,4 +49,4 @@ python3 dag/derivations/integration/agent2_grade_two_first20/replay_source_rows.
     --genesis /path/to/19L57G1 --pfp /path/to/proposal_fidelity_protocol_pfp
 ```
 
-The native receipts and finite model checks cover the terms stated in their individual rows. The remaining source replays still need an Omega owner or a verified link to an existing owner before their DAG rows can be discharged.
+The native receipts and finite model checks cover the terms stated in their individual rows. For OWE-3665, OWE-3669, OWE-3676 and OWE-3677 the next step is binding the compiled probe and its import closure to an owner covering the whole row. OWE-3667 also needs the general harmonic-projection transport argument bound to an owner. OWE-3666, OWE-3670 through OWE-3672, OWE-3682, OWE-3685, OWE-3703 and OWE-3706 need native coverage of their pinned finite models. The DAG requires incoming evidence from a derived node with verified Lean declarations for each discharge.
