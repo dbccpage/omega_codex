@@ -261,7 +261,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         "netlist_matches":{"statement":netlist_statement,"axioms":[],"generated_source_lf_sha256":digest(proof.as_bytes())},
         "source_hashes_lf_sha256":hashes,"census_rows":512,"mutations":mutants,"physical_measurements":0});
     let path = root.join(concat!(
-        "operations/cicd/receipts/lggr_probability_workspace/",
+        "operations/cicd/receipts/rust_migration_m1_m4/",
         "s4_circuit_lean_receipt.json",
     ));
     fs::write(
