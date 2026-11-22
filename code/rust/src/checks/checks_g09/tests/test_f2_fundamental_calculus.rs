@@ -1,8 +1,9 @@
 //! Conditional FTC proofs and independent finite rational comparisons.
 //! Real Lean checks require --include-ignored; none report a skipped run as evidence.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{run_captured, Compiled, Harness, Mutation, TempDir};
-use codex_check_common::{repo_root, sha256_hex};
+use codex_check_common::{recorded_path, repo_root};
 use std::{process::Command, sync::Once, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_fundamental_calculus";
@@ -161,7 +162,11 @@ fn source_custody_and_anchors() {
         .as_array()
         .unwrap()
         .iter()
-        .map(|i| i["path"].as_str().unwrap().to_owned())
+        .map(|i| {
+            let p = i["path"].as_str().unwrap();
+            p.strip_prefix("code/rust/checks/")
+                .map_or_else(|| p.to_owned(), |s| format!("code/rust/src/checks/{s}"))
+        })
         .collect();
     assert_eq!(actual, expected, "complete declared source closure");
     assert_eq!(
@@ -170,12 +175,7 @@ fn source_custody_and_anchors() {
         "no duplicate inputs"
     );
     for i in m["inputs"].as_array().unwrap() {
-        let p = i["path"].as_str().unwrap();
-        assert_eq!(
-            sha256_hex(&std::fs::read(recorded_path(&repo_root(), p)).unwrap()),
-            i["sha256"].as_str().unwrap(),
-            "{p}"
-        );
+        lggr_custody::check_bytes(&repo_root(), i);
     }
     for flag in [
         "complete_f2_import",

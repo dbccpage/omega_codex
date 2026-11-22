@@ -303,7 +303,7 @@ fn native_history_proofs_oracle_and_mutants() {
             .unwrap(),
         "canonical dependencies",
     );
-    let srcdir = "dag/derivations/09_information/lggr_collision_recovery/source/lean4";
+    let srcdir = "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4";
     for (dir, module) in [
         (srcdir, "LggrVII"),
         (srcdir, "LggrVIII"),
