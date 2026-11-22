@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.gated_execution_receipt/2",
-  "check": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
+  "check": "code/rust/src/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
   "nodes": [
     "DER-114",
     "DER-214",
@@ -11,7 +11,7 @@
     "test",
     "--offline",
     "--manifest-path",
-    "code/rust/checks/checks_g05/Cargo.toml",
+    "code/rust/src/checks/checks_g05/Cargo.toml",
     "--test",
     "test_lggr_cochain_recovery",
     "--",
@@ -20,12 +20,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "9645f4c3d5cf55aafe0728fdc30344f68b58c268",
+  "commit": "cd47bb3dd28f8c92062a786f199c8ec14374cca3",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "rustc_version": "1.97.0",
+  "rustc_version": "1.100.0",
   "platform": "linux-x86_64",
-  "recorded_at": "2026-11-17T05:26:18+00:00",
+  "recorded_at": "2026-11-22T07:47:57+00:00",
   "exit_code": 0,
   "tests_run": 2,
   "failures": 0,
@@ -33,10 +33,10 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs": "6da00fd6e63a5934b64ecc9f57a482d887db2c638553ca77561707be4f314f57",
-    "dag/derivations/06_wdp/lean_receipts/wdp_obstruction_verification.json": "9c17ce751b31a110772412cab0f07dc51716d5873d507ee0fb4b30f4e38e8d21",
-    "dag/derivations/integration/lean_receipts/wdp_cycle_l1_minimum_verification.json": "d85c22051ea03ac2bba3da1f2ccae2b3e37ec5f9b622ac7256f7fe4d770c1f59",
-    "dag/derivations/integration/lean_receipts/wdp_detector_carrier_collapse_verification.json": "f4dd35ee4225c511024bb93fe97f1080a110b4bb39f5773c21a10ac1041df140",
+    "code/rust/src/checks/checks_g05/tests/test_lggr_cochain_recovery.rs": "a7708d2964f6fd6074a69bed5e6cf8fd1dfacabe01b44e404f5247fa24357119",
+    "dag/derivations/06_wdp/evidence/lean_receipts/wdp_obstruction_verification.json": "7519511898d749b8ed8e41bfd3cb6b7c6534134c36bbceedb5a9d0850ff4781f",
+    "dag/derivations/integration/evidence/lean_receipts/wdp_cycle_l1_minimum_verification.json": "d85c22051ea03ac2bba3da1f2ccae2b3e37ec5f9b622ac7256f7fe4d770c1f59",
+    "dag/derivations/integration/evidence/lean_receipts/wdp_detector_carrier_collapse_verification.json": "f4dd35ee4225c511024bb93fe97f1080a110b4bb39f5773c21a10ac1041df140",
     "lean4/WitnessedDifference/CycleL1Minimum.lean": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12",
     "lean4/WitnessedDifference/DetectorCarrierCollapse.lean": "e49a355d57bfa6d1d5e070bcacf7f207e2949e9d00a91caa79444b89222cf0a9",
     "lean4/WitnessedDifference/GenesisIncidence.lean": "5ec9ddb95456699825e6d8f970e1dac776a799649f7abf469de162178a880dce",
