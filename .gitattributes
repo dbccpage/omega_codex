@@ -649,3 +649,8 @@ lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
 /dag/derivations/integration/grade_three_identification/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one_final/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one_final/*.tsv text eol=lf
+
+# Preserve the retained source editions and byte-pinned review drivers across checkouts.
+/lean4/DerivationSources/** -text -whitespace
+/lean4/Owe200/Review/** -text -whitespace
+/dag/derivations/10_finite_qm_core/finite_qm_guide_map.md whitespace=cr-at-eol

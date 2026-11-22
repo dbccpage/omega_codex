@@ -984,7 +984,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 "dag_code": "CODEX-PRESENTATION-SAMENESS-DECIDED-AND-PRICED",
                 "atlas_heading": "## DER-600 · One Definition of Presentation, Compression and Emission, with Sameness of Finite Presentations Decided and Priced",
                 "atlas_path": "atlas/atlas_claim_ledger.md",
-                "derivation_path": "dag/derivations/06_wdp_presentation/der_600_codex_presentation_sameness_decided_and_priced.md",
+                "derivation_path": "dag/derivations/06_wdp/der_600_codex_presentation_sameness_decided_and_priced.md",
                 "lean_file": "lean4/OmegaCodex/Presentation.lean",
                 "lean_declarations_used": [
                     "OmegaCodex.Presentation.Presentation",
@@ -1000,7 +1000,7 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                 "rust_module_and_functions_used": [
                     "code/rust/src/presentation/sameness.rs::{FinPres::new, decide_same, brute_force_distinguish, all_words_agree, rounds, lookup_budget}"
                 ],
-                "note": "In dag/derivation_dag.json at 4f1dcb24, DER-600.artifacts.doc_refs lists docs/codex_spine.md while dag/derivations/06_wdp_presentation/der_600_codex_presentation_sameness_decided_and_priced.md is also present; BehavioralQuotient/behavioral.rs is linked as a rust_adapter."
+                "note": "In dag/derivation_dag.json at 4f1dcb24, DER-600.artifacts.doc_refs lists docs/codex_spine.md while dag/derivations/06_wdp/der_600_codex_presentation_sameness_decided_and_priced.md is also present; BehavioralQuotient/behavioral.rs is linked as a rust_adapter."
             }
         ],
         "harness_supplied_assumptions": [

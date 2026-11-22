@@ -1,5 +1,6 @@
 //! Scoped F2 interval proofs, exact extension comparisons and hypothesis controls.
 //! Run with --include-ignored --test-threads=1 to execute the Lean checks.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{run_captured, Harness, Mutation, TempDir};
 use codex_check_common::{repo_root, sha256_hex};
 use std::{process::Command, time::Duration};
@@ -49,7 +50,7 @@ const MUTANTS: &[Mutation] = &[
 ];
 
 fn read(name: &str) -> String {
-    std::fs::read_to_string(repo_root().join(DIR).join(name))
+    std::fs::read_to_string(recorded_path(&repo_root(), std::path::Path::new(DIR).join(name)))
         .unwrap()
         .replace("\r\n", "\n")
 }
@@ -60,7 +61,7 @@ fn source_custody_and_anchors() {
     let m: serde_json::Value = serde_json::from_str(&read("sources.json")).unwrap();
     for i in m["inputs"].as_array().unwrap() {
         let p = i["path"].as_str().unwrap();
-        let bytes = std::fs::read(repo_root().join(p)).unwrap();
+        let bytes = std::fs::read(recorded_path(&repo_root(), p)).unwrap();
         assert_eq!(sha256_hex(&bytes), i["sha256"].as_str().unwrap(), "{p}");
     }
     assert_eq!(m["complete_f2_import"], false);

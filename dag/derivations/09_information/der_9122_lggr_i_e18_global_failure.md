@@ -27,7 +27,7 @@ The full archived leaf 22 is preserved. Its remaining DetectorAdequacy, false-re
 ## Evidence links
 
 - [Lean](../../../lean4/WitnessedDifference/LggrIGlobalFailure.lean), [receipt](der_9122/evidence/lean.json), [types/axioms](der_9122/evidence/theorem_types.txt).
-- [Source custody](der_9122/evidence/source_custody.json), [historical replay](der_9122/evidence/LegacyProofAudit.lean), [historical log](der_9122/evidence/legacy_proof_audit.txt), [legacy checker reference](der_9122/evidence/legacy_checker_reference.json).
-- [Rust](../../../code/rust/src/spine/information/lggr_global_failure.rs), [mutation/custody checks](../../../code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs), [Lean oracle](der_9122/evidence/E18Oracle.lean), [E6 table](der_9110/evidence/comparison.tsv), [E2 table](der_9106/evidence/comparison.tsv).
+- [Source custody](der_9122/evidence/source_custody.json), [historical replay](../../../lean4/DerivationSources/09_information/der_9122/evidence/LegacyProofAudit.lean), [historical log](der_9122/evidence/legacy_proof_audit.txt), [legacy checker reference](der_9122/evidence/legacy_checker_reference.json).
+- [Rust](../../../code/rust/src/spine/information/lggr_global_failure.rs), [mutation/custody checks](../../../code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs), [Lean oracle](../../../lean4/DerivationSources/09_information/der_9122/evidence/E18Oracle.lean), [E6 table](der_9110/evidence/comparison.tsv), [E2 table](der_9106/evidence/comparison.tsv).
 - [Numerical execution](der_9122/evidence/numerical_execution.json), [validation](der_9122/evidence/validation.json), [author review](der_9122/evidence/author_review.md), [gated receipt](../integration/verification/evidence/gated_execution_receipts/test_lggr_global_failure.json).
 - [Atlas](../../../atlas/atlas.md), [ledger](../../../atlas/atlas_claim_ledger.md#der-9122), [DAG](../../derivation_dag.json), [spine](../../codex_spine.json).

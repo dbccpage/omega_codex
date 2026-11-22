@@ -5,6 +5,7 @@ fn root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../../../..")
 }
 const DIR: &str = "dag/derivations/09_information/lggr_i_p3_reference_engine";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_i_p3_reference_engine";
 fn reference() -> Value {
     serde_json::from_slice(&fs::read(root().join(DIR).join("original_reference.json")).unwrap())
         .unwrap()
@@ -864,7 +865,7 @@ fn actual_lean_proofs_and_full_ordered_count_census() {
     println!("{}", String::from_utf8_lossy(&build.stdout));
     let output = Command::new("lake")
         .args(["env", "lean", "--run"])
-        .arg(root().join(DIR).join("P3Oracle.lean"))
+        .arg(root().join(LEAN_DIR).join("P3Oracle.lean"))
         .current_dir(root())
         .output()
         .unwrap();

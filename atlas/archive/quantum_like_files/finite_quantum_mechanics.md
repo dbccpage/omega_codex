@@ -554,7 +554,7 @@ regenerates both repaired computation receipts byte-for-byte. Receipt identity d
 
 This section collects the strongest results that emerged from the exact
 finite analysis. The long source-by-source record is in
-[`finite_quantum_mechanics_source_notes.md`](../../../dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md).
+[`finite_quantum_mechanics_source_notes.md`](../../../dag/derivations/10_finite_qm_core/finite_quantum_mechanics_source_notes.md).
 Each result below is stated by its mathematical content. Implementation names
 are supplied only as reproduction pointers. The exact certificates for §11.1,
 §11.2, §11.3, §11.5 and §11.6 are Rust and Python tests; no Lean theorem in

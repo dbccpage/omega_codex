@@ -1,0 +1,60 @@
+"""Check the Lean source relocation table and replay the recovered-source SHA-256 lists."""
+import csv
+import hashlib
+from pathlib import Path
+import subprocess
+
+ROOT = Path(__file__).resolve().parents[2]
+DAG = "dag/derivations/"
+RECOVERED = ROOT / DAG / "integration/recovered_sources"
+
+# These catalogs were edited after the raw-source capture. Their SHA lists name this edition.
+CAPTURE = "3445e56f5aee43001442e5d3b28a430e3ad57525"
+CAPTURED_CATALOGS = {"external_sources/source-map.json", "papers_lean_recovery/inventory.json"}
+
+
+def verify():
+    with (ROOT / "dag/derivation_layout.tsv").open(newline="") as stream:
+        rows = list(csv.DictReader(stream, delimiter="\t"))
+    moves = {row["previous_path"]: row["current_path"] for row in rows}
+    index = {}
+    data = subprocess.check_output(["git", "ls-files", "--stage", "-z"], cwd=ROOT)
+    for entry in data.split(b"\0"):
+        if entry:
+            info, path = entry.decode().split("\t", 1)
+            mode, oid, stage = info.split()
+            if stage != "0":
+                raise ValueError(f"Unmerged file: {path}")
+            if path.startswith(DAG) and path.lower().endswith(".lean"):
+                raise ValueError(f"Lean source under dag/derivations: {path}")
+            index[path] = mode, oid
+
+    sources = [row for row in rows if row["kind"] == "lean-source"]
+    for row in sources:
+        path = row["current_path"]
+        if not path.startswith("lean4/") or not path.endswith(".lean"):
+            raise ValueError(f"Invalid Lean source destination: {path}")
+        body = (ROOT / path).read_bytes()
+        oid = hashlib.sha1(b"blob " + str(len(body)).encode() + b"\0" + body).hexdigest()
+        if oid != row["previous_git_blob"] or index[path][1] != oid:
+            raise ValueError(f"Retained Lean source differs: {path}")
+
+    checks = 0
+    for manifest in sorted(RECOVERED.rglob("SHA256SUMS.txt")):
+        for line in manifest.read_text().splitlines():
+            digest, relative = line.split("  ", 1)
+            original = (manifest.parent / relative).relative_to(ROOT).as_posix()
+            path = ROOT / moves.get(original, original)
+            if (manifest.parent / relative).relative_to(RECOVERED).as_posix() in CAPTURED_CATALOGS:
+                data = subprocess.check_output(["git", "show", f"{CAPTURE}:{original}"], cwd=ROOT)
+            else:
+                data = path.read_bytes()
+            if hashlib.sha256(data).hexdigest() != digest:
+                raise ValueError(f"Source digest differs in {manifest.name}: {original}")
+            checks += 1
+    return len(sources), checks
+
+
+if __name__ == "__main__":
+    count, checks = verify()
+    print(f"{count} relocated Lean files and {checks} recovered-source SHA-256 entries verified.")

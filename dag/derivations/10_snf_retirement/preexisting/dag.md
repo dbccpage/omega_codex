@@ -114,37 +114,37 @@ Searched `dag/derivation_dag.json` and `atlas/atlas_claim_ledger.md` for simplex
 ## OWE-3331
 
 - bucket: OWED
-- statement: Recovered claim (medium value): Under R_orig={ab->c, bc->a}, abc rewrites to cc and aa, both normal forms, and the peak (cc,aa) is not joinable (r_orig_not_joinable) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 120-200. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (medium value): Under R_orig={ab->c, bc->a}, abc rewrites to cc and aa, both normal forms, and the peak (cc,aa) is not joinable (r_orig_not_joinable) Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 120-200. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-3387
 
 - bucket: OWED
-- statement: Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-3388
 
 - bucket: OWED
-- statement: Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-3389
 
 - bucket: OWED
-- statement: Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-3403
 
 - bucket: OWED
-- statement: Recovered claim (medium value): decode(encode x) = x for ports, operations, boundaries, trees and forests given enough fuel, and for planar and reindexed normal forms (decodeTree_encode, decodeNormalForm_roundtrip). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), decodeTree_encode, decodeParsedNormalForm_encode, decodeNormalForm_roundtrip. A check exists (woland/NativeModelBridge.lean:decodeNormalForm_roundtrip) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (medium value): decode(encode x) = x for ports, operations, boundaries, trees and forests given enough fuel, and for planar and reindexed normal forms (decodeTree_encode, decodeNormalForm_roundtrip). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean (sha256 418a016cd84b), decodeTree_encode, decodeParsedNormalForm_encode, decodeNormalForm_roundtrip. A check exists (woland/NativeModelBridge.lean:decodeNormalForm_roundtrip) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-3408
 
 - bucket: OWED
-- statement: Recovered claim (medium value): Counterexample: a terminating, boundary-preserving relation a->b, a->c with distinct normal forms b, c is neither confluent nor locally confluent (branch_not_confluent, branch_not_locally_confluent). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean (sha256 2ed294751b42), branch_*. A check exists (woland/ProtectedRewrite.lean:branch_not_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (medium value): Counterexample: a terminating, boundary-preserving relation a->b, a->c with distinct normal forms b, c is neither confluent nor locally confluent (branch_not_confluent, branch_not_locally_confluent). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean (sha256 2ed294751b42), branch_*. A check exists (woland/ProtectedRewrite.lean:branch_not_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-3409
 
 - bucket: OWED
-- statement: Recovered claim (medium value): Reachable normal forms are unique, and admitted normal forms are unique with the boundary kept (admitted_normal_forms_unique_with_boundary). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean (sha256 2ed294751b42), reachable_normal_forms_unique, admitted_normal_forms_unique_with_boundary. A check exists (woland/ProtectedRewrite.lean:admitted_normal_forms_unique_with_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (medium value): Reachable normal forms are unique, and admitted normal forms are unique with the boundary kept (admitted_normal_forms_unique_with_boundary). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean (sha256 2ed294751b42), reachable_normal_forms_unique, admitted_normal_forms_unique_with_boundary. A check exists (woland/ProtectedRewrite.lean:admitted_normal_forms_unique_with_boundary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-3484
 
@@ -194,62 +194,62 @@ Searched `dag/derivation_dag.json` and `atlas/atlas_claim_ledger.md` for simplex
 ## OWE-4343
 
 - bucket: OWED
-- statement: Recovered claim (low value): Star-reduction from a normal form is trivial (starStep_from_nf) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), line 190. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): Star-reduction from a normal form is trivial (starStep_from_nf) Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), line 190. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4344
 
 - bucket: OWED
-- statement: Recovered claim (low value): Under R_mut={ab->a, bc->c}, both redexes of abc give ac, which is a normal form; the peak joins (adv_qm_h12_confluence_flip, confluence_flip_diamond) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 202-268. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): Under R_mut={ab->a, bc->c}, both redexes of abc give ac, which is a normal form; the peak joins (adv_qm_h12_confluence_flip, confluence_flip_diamond) Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 202-268. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4368
 
 - bucket: OWED
-- statement: Recovered claim (low value): BQNF routing: zero defect -> Preserve; exact defect -> Repair; MIN/MAX deletion routes Repair unless the deleted extremum has no nonempty priority-queue cochain, then Recompute (bqnf_*, *_deletion_* theorems) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 112-179. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): BQNF routing: zero defect -> Preserve; exact defect -> Repair; MIN/MAX deletion routes Repair unless the deleted extremum has no nonempty priority-queue cochain, then Recompute (bqnf_*, *_deletion_* theorems) Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 112-179. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4438
 
 - bucket: OWED
-- statement: Recovered claim (low value): WDP L1 functional is monotone under edge/subcomplex growth and a 2-simplex attachment preserves Phi_1 (wdp_growth_subcomplex_monotone, wdp_two_simplex_attachment_preserves_phi1) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.108-130. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): WDP L1 functional is monotone under edge/subcomplex growth and a 2-simplex attachment preserves Phi_1 (wdp_growth_subcomplex_monotone, wdp_two_simplex_attachment_preserves_phi1) Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean (sha256 00bdd9d49688), l.108-130. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4508
 
 - bucket: OWED
-- statement: Recovered claim (low value): Source and target of the degenerate 1-simplex s0 x are x (source_identity, target_identity) Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean (sha256 e0e5861993ea), lines 106-116. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): Source and target of the degenerate 1-simplex s0 x are x (source_identity, target_identity) Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/SimplicialSet.lean (sha256 e0e5861993ea), lines 106-116. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4523
 
 - bucket: OWED
-- statement: Recovered claim (low value): Quarter turns R12 and R02 in SO(4) give a commutator R_a R_b R_a^T R_b^T different from the identity (open loop); the Gram form of the unit 4-simplex is positive. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/LoopProducts.lean (sha256 3c00a74f52e4), pos_open_stays_open, pos_gram_positive. A check exists (level_engine/LoopProducts.lean:pos_open_stays_open) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): Quarter turns R12 and R02 in SO(4) give a commutator R_a R_b R_a^T R_b^T different from the identity (open loop); the Gram form of the unit 4-simplex is positive. Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine/LoopProducts.lean (sha256 3c00a74f52e4), pos_open_stays_open, pos_gram_positive. A check exists (level_engine/LoopProducts.lean:pos_open_stays_open) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4546
 
 - bucket: OWED
-- statement: Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4547
 
 - bucket: OWED
-- statement: Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4548
 
 - bucket: OWED
-- statement: Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4571
 
 - bucket: OWED
-- statement: Recovered claim (low value): Equal certificates have equal receipt strings (canonical_receipt_deterministic). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Kernel.lean (sha256 01a7caa0a7d6), theorem canonical_receipt_deterministic. A check exists (simplex/autop/Kernel.lean:canonical_receipt_deterministic) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): Equal certificates have equal receipt strings (canonical_receipt_deterministic). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Kernel.lean (sha256 01a7caa0a7d6), theorem canonical_receipt_deterministic. A check exists (simplex/autop/Kernel.lean:canonical_receipt_deterministic) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4572
 
 - bucket: OWED
-- statement: Recovered claim (low value): isCertificateValid = true implies each of the three flags is true (valid_certificate_holds). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Kernel.lean (sha256 01a7caa0a7d6), theorem valid_certificate_holds. A check exists (simplex/autop/Kernel.lean:valid_certificate_holds) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): isCertificateValid = true implies each of the three flags is true (valid_certificate_holds). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Kernel.lean (sha256 01a7caa0a7d6), theorem valid_certificate_holds. A check exists (simplex/autop/Kernel.lean:valid_certificate_holds) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4573
 
 - bucket: OWED
-- statement: Recovered claim (low value): A module containing a quarantined declaration is not lawful (quarantined_implies_not_lawful). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Semantics.lean (sha256 e87e980bee3f), theorem quarantined_implies_not_lawful. A check exists (simplex/autop/Semantics.lean:quarantined_implies_not_lawful) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- statement: Recovered claim (low value): A module containing a quarantined declaration is not lawful (quarantined_implies_not_lawful). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop/Semantics.lean (sha256 e87e980bee3f), theorem quarantined_implies_not_lawful. A check exists (simplex/autop/Semantics.lean:quarantined_implies_not_lawful) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 ## OWE-4736
 

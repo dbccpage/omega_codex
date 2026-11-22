@@ -1,4 +1,5 @@
 //! E3 retains the entire source fixture/proof block and all five root conjuncts.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -45,13 +46,13 @@ fn e3_exact_proof_reuse_and_custody() {
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
     );
     let norm = |p: &str| {
-        std::fs::read_to_string(root.join(p))
+        std::fs::read_to_string(recorded_path(&root, p))
             .unwrap()
             .replace("\r\n", "\n")
     };
     for p in m["preserved_files"].as_array().unwrap() {
         assert_eq!(
-            sha256_hex(&std::fs::read(root.join(p["destination"].as_str().unwrap())).unwrap()),
+            sha256_hex(&std::fs::read(recorded_path(&root, p["destination"].as_str().unwrap())).unwrap()),
             p["sha256"].as_str().unwrap()
         );
     }
@@ -64,7 +65,7 @@ fn e3_exact_proof_reuse_and_custody() {
     let active =
         &target[target.find("def singletonAllGreen").unwrap()..target.find("end Source").unwrap()];
     assert_eq!(old.trim(), active.trim());
-    let root_source=norm("dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
+    let root_source=norm("lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
     let source_e3 = &root_source[root_source
         .find("theorem E3_local_pass_count_does_not_determine_global")
         .unwrap()..root_source.find("/-- E4:").unwrap()];
@@ -86,7 +87,7 @@ fn e3_exact_proof_reuse_and_custody() {
     }
     let old_root = &m["earlier_omega_root"];
     assert_eq!(
-        sha256_hex(&std::fs::read(root.join(old_root["path"].as_str().unwrap())).unwrap()),
+        sha256_hex(&std::fs::read(recorded_path(&root, old_root["path"].as_str().unwrap())).unwrap()),
         old_root["sha256"].as_str().unwrap()
     );
     assert!(target.contains("apply EvaluatorGluingDefect.dashboard_local_count_countermodel.2.2"));

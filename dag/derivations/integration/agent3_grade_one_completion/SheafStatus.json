@@ -7,7 +7,7 @@
     "lean4/tfqm/Imported/LegacyTopLevel/LggrNonFactorization.lean": "50eae49d9f77bfc5984d42441f860967735c3edbd77ce7194ba9849b2dd85f73"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/tfqm/legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
+    "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
     "lean4/tfqm/Imported/LegacyTopLevel/LGGR.lean": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8",
     "lean4/tfqm/Imported/LegacyTopLevel/LggrNonFactorization.lean": "50eae49d9f77bfc5984d42441f860967735c3edbd77ce7194ba9849b2dd85f73",
     "lean4/tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean": "2a0d7e8d2604f4f691f675ed09fe8d7d3b5abd0ced1117a443d1269d9817d806"
@@ -24,5 +24,5 @@
     "local_consistency_without_bridge_maps_is_not_ready": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

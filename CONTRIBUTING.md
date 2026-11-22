@@ -238,7 +238,7 @@ records the inspected hosts, exact adapter obligations, checks and remaining gap
 Run its two scoped fixtures explicitly with `lake env lean`:
 `lean4/WitnessedDifference/F2/CompatibilityProbe.lean` (now also a
 `WitnessedDifference` Lake root, imported by `F2.RealHostReductions`) and
-`dag/derivations/09_information/f2_real_host_audit/RejectedHosts.lean`.
+`lean4/DerivationSources/09_information/f2_real_host_audit/RejectedHosts.lean`.
 Neither is a new registered DER node. Keep the F2 checks
 above enabled. No compatible constructed real host was identified under the
 current policy; `complete_f2_import` remains false. Review this audit before

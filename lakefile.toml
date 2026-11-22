@@ -1015,7 +1015,7 @@ roots = [
   "CognitiveWarfare.Source.WholeFiberAcceptance"
 ]
 
-# Booked-phase intake: namespaced copies of dag/derivations/10_quantum_intake/booked_phase/lean
+# Booked-phase intake: namespaced copies of lean4/DerivationSources/10_finite_qm_core/booked_phase/lean
 # (booked_phase_round0@87784a4). Known results; core only, axioms within propext and Quot.sound.
 [[lean_lib]]
 name = "BookedPhase"
@@ -1165,7 +1165,7 @@ srcDir = "lean4"
 
 [[lean_lib]]
 name = "RecoveryRegime"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4"
 roots = [
   "Derivation.Apartness",
   "Derivation.Attachment",
@@ -1219,34 +1219,34 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveryExactRat"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
 roots = ["ExactRat", "ExactRat.Basic", "ExactRat.Laws", "ExactRat.Linear", "ExactRat.Poly"]
 
 [[lean_lib]]
 name = "RecoveryRefinedSums"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
 roots = ["RefinedSums"]
 
 [[lean_lib]]
 name = "RecoveryWoland"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
 roots = ["ProtectedRewrite", "ConcretePromptRewrite", "ConcreteHintDPO", "GateIdeal", "PlanarTree", "SlotSelection", "ExplicitInputAction", "ExplicitGraftLaws", "SymmetricGateQuotient"]
 
 [[lean_lib]]
 name = "RationalForest"
-srcDir = "dag/derivations/06_wdp/lggr_cochain_recovery"
+srcDir = "lean4/DerivationSources/06_wdp/lggr_cochain_recovery"
 
 [[lean_lib]]
 name = "MinimaxRecovery"
-srcDir = "dag/derivations/09_information/lggr_minimax_recovery"
+srcDir = "lean4/DerivationSources/09_information/lggr_minimax_recovery"
 
 [[lean_lib]]
 name = "Diagonalization"
-srcDir = "dag/derivations/integration/recovered_sources/19L57G1"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/19L57G1"
 
 [[lean_lib]]
 name = "ObserverHierarchySources"
-srcDir = "dag/derivations/integration/shortlist_44/observer"
+srcDir = "lean4/DerivationSources/integration/shortlist_44/observer"
 roots = [
   "ObserverHierarchy",
   "SeparationCapacity"
@@ -1259,7 +1259,7 @@ roots = ["LGGR.PrimitiveDifference", "LGGR.LggrVIII"]
 
 [[lean_lib]]
 name = "RecoveredFiniteProjectors"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"
 roots = [
   "C750Definitions",
   "C750Purity",
@@ -1269,7 +1269,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredHigherCategories"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
 roots = [
   "Bicategory",
   "DGCategory",
@@ -1284,7 +1284,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredReadoutSources"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
 roots = [
   "ConfluenceFlip",
   "FidelityAdequacy",
@@ -1294,7 +1294,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredMeasurementTables"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
 roots = [
   "ClassOperations",
   "ClosedFaces",
@@ -1312,25 +1312,25 @@ roots = [
 
 [[lean_lib]]
 name = "RecoveredCycleCochains"
-srcDir = "dag/derivations/integration/recovered_sources/l1_native_cohomology"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology"
 roots = ["l1c_t03_weak_duality", "l1c_general_certificate", "l1c_t01_attainment", "l1c_t02_quotient_norm", "l1c_lp_cochains", "l1c_lp_strict_uniqueness"]
 
 [[lean_lib]]
 name = "RecoveredFiniteAuthority"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"
 roots = ["FiniteAuthority"]
 
 [[lean_lib]]
 name = "RecoveredDegreeSeparation"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"
 roots = ["DegreeSeparation"]
 
 [[lean_lib]]
 name = "RecoveredProposal"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"
 roots = ["Proposal"]
 
 [[lean_lib]]
 name = "RecoveredResidualNonCreation"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"
 roots = ["ResidualNonCreation"]

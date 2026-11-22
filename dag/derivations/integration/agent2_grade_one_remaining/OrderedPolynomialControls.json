@@ -79,5 +79,5 @@
     ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "396a58822d1268ffed3264b560d7e4563663506b555b1a1d3c5f2588aa4bcaee"
+  "scoped_lakefile_sha256": "edc73ba6d1fdd6737d2132853f838e855f4a9e5b80b819abca41446b2c76e798"
 }

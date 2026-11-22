@@ -1895,7 +1895,7 @@
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json"
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json"
     },
     {
       "module": "WitnessedDifference.ApartnessSchemaPrices",
@@ -2285,7 +2285,7 @@
       "imports": [
         "WitnessedDifference.Descent"
       ],
-      "receipt": "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json"
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json"
     },
     {
       "module": "WitnessedDifference.RepresentativeCalibration",
@@ -2758,7 +2758,7 @@
       "imports": [
         "WitnessedDifference.ObserverResolution"
       ],
-      "receipt": "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_kernel_join_verification.json"
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_kernel_join_verification.json"
     },
     {
       "module": "WitnessedDifference.AnnulusRepairMinimum",
@@ -2814,7 +2814,7 @@
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json"
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json"
     },
     {
       "module": "WitnessedDifference.CfNegativeMassFixtures",
@@ -3638,7 +3638,7 @@
         "WitnessedDifference.LocalToGlobalConfluence",
         "WitnessedDifference.FiniteDistinction"
       ],
-      "receipt": "dag/derivations/06_wdp_presentation/evidence/lean_receipts/omega_codex_presentation_verification.json"
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_presentation_verification.json"
     },
     {
       "module": "WitnessedDifference.LocatedCellPrices",
@@ -4551,7 +4551,7 @@
       "imports": [
         "WitnessedDifference.ConstructiveRationalHost"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/hilbert_lift_completion/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/hilbert_lift_completion/evidence/lean.json"
     },
     {
       "module": "WitnessedDifference.BornNormalizationLaws",
@@ -4564,7 +4564,7 @@
         "WitnessedDifference.ConditionalCoordinateLift",
         "WitnessedDifference.ShadowPhaseBlindDescent"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/born_normalization_laws/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/born_normalization_laws/evidence/lean.json"
     },
     {
       "module": "WitnessedDifference.F2.FundamentalCalculus",
@@ -5240,7 +5240,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/kernel/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/kernel/evidence/lean.json"
     },
     {
       "module": "BookedPhase.AQEval",
@@ -5252,7 +5252,7 @@
       "imports": [
         "BookedPhase.Kernel"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/aq_eval/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/aq_eval/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Clifford",
@@ -5264,7 +5264,7 @@
       "imports": [
         "BookedPhase.AQEval"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/clifford/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/clifford/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Compare",
@@ -5276,7 +5276,7 @@
       "imports": [
         "BookedPhase.AQEval"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/compare/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/compare/evidence/lean.json"
     },
     {
       "module": "BookedPhase.AffineBook",
@@ -5288,7 +5288,7 @@
       "imports": [
         "BookedPhase.Clifford"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/affine_book/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/affine_book/evidence/lean.json"
     },
     {
       "module": "BookedPhase.CCZCompiler",
@@ -5300,7 +5300,7 @@
       "imports": [
         "BookedPhase.AffineBook"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/ccz_compiler/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/ccz_compiler/evidence/lean.json"
     },
     {
       "module": "BookedPhase.SupportAware",
@@ -5312,7 +5312,7 @@
       "imports": [
         "BookedPhase.CCZCompiler"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/support_aware/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/support_aware/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Round6",
@@ -5324,7 +5324,7 @@
       "imports": [
         "BookedPhase.SupportAware"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/round6/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/round6/evidence/lean.json"
     },
     {
       "module": "BookedPhase.LowerBound",
@@ -5336,7 +5336,7 @@
       "imports": [
         "BookedPhase.Round6"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/lower_bound/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/lower_bound/evidence/lean.json"
     },
     {
       "module": "BookedPhase.MinTwoCCZ",
@@ -5348,7 +5348,7 @@
       "imports": [
         "BookedPhase.LowerBound"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/min_two_ccz/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/min_two_ccz/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Invariance",
@@ -5360,7 +5360,7 @@
       "imports": [
         "BookedPhase.MinTwoCCZ"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/invariance/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/invariance/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Equiv",
@@ -5372,7 +5372,7 @@
       "imports": [
         "BookedPhase.Invariance"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/equiv/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/equiv/evidence/lean.json"
     },
     {
       "module": "BookedPhase.CircEquiv",
@@ -5384,7 +5384,7 @@
       "imports": [
         "BookedPhase.Equiv"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/circ_equiv/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/circ_equiv/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Choi",
@@ -5396,7 +5396,7 @@
       "imports": [
         "BookedPhase.CircEquiv"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/choi/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/choi/evidence/lean.json"
     },
     {
       "module": "BookedPhase.ProjEquiv",
@@ -5408,7 +5408,7 @@
       "imports": [
         "BookedPhase.Choi"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/proj_equiv/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/proj_equiv/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Normalised",
@@ -5420,7 +5420,7 @@
       "imports": [
         "BookedPhase.ProjEquiv"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/normalised/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/normalised/evidence/lean.json"
     },
     {
       "module": "BookedPhase.ChoiCCZ",
@@ -5432,7 +5432,7 @@
       "imports": [
         "BookedPhase.Normalised"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/choi_ccz/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/choi_ccz/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Unitarity",
@@ -5444,7 +5444,7 @@
       "imports": [
         "BookedPhase.ChoiCCZ"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/unitarity/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/unitarity/evidence/lean.json"
     },
     {
       "module": "BookedPhase.Checked",
@@ -5456,7 +5456,7 @@
       "imports": [
         "BookedPhase.Unitarity"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/booked_phase_registered/checked/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/booked_phase_registered/checked/evidence/lean.json"
     },
     {
       "module": "WitnessedDifference.H3AccountBase",
@@ -5786,7 +5786,7 @@
       "imports": [
         "WitnessedDifference.DropOneImports"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/clifford_from_booked_phases/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/cheap_phases/clifford_from_booked_phases/evidence/lean.json"
     },
     {
       "module": "CheapPhases.SymplecticPresentation",
@@ -5798,7 +5798,7 @@
       "imports": [
         "CheapPhases.CliffordFromBookedPhases"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/symplectic_presentation/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/cheap_phases/symplectic_presentation/evidence/lean.json"
     },
     {
       "module": "CheapPhases.WeightsFromTable",
@@ -5810,7 +5810,7 @@
       "imports": [
         "CheapPhases.SymplecticPresentation"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/weights_from_table/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/cheap_phases/weights_from_table/evidence/lean.json"
     },
     {
       "module": "CheapPhases.EighthTurnBoundary",
@@ -5822,7 +5822,7 @@
       "imports": [
         "WitnessedDifference.DropOneImports"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/eighth_turn_boundary/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/cheap_phases/eighth_turn_boundary/evidence/lean.json"
     },
     {
       "module": "CheapPhases.QutritWigner",
@@ -5834,7 +5834,7 @@
       "imports": [
         "WitnessedDifference.QuadraticPathSum"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/cheap_phases/qutrit_wigner/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/cheap_phases/qutrit_wigner/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.QuadraticMassKeeping",
@@ -5844,7 +5844,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/quadratic_mass_keeping/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/quadratic_mass_keeping/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.GaussNorm",
@@ -5856,7 +5856,7 @@
       "imports": [
         "PhaseKernels.QuadraticMassKeeping"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/gauss_norm/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/gauss_norm/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.QuadraticCycle",
@@ -5866,7 +5866,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/quadratic_cycle/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/quadratic_cycle/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.RootOrderForced",
@@ -5876,7 +5876,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/root_order_forced/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/root_order_forced/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.HbarTurnQuantum",
@@ -5886,7 +5886,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/hbar_turn_quantum/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/hbar_turn_quantum/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.PlaceCostP5",
@@ -5896,7 +5896,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/place_cost_p5/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/place_cost_p5/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.SiteCost",
@@ -5908,7 +5908,7 @@
       "imports": [
         "PhaseKernels.GaussNorm"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/site_cost/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/site_cost/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.CayleyStep",
@@ -5918,7 +5918,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/cayley_step/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/cayley_step/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.TransferSums",
@@ -5928,7 +5928,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/transfer_sums/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/transfer_sums/evidence/lean.json"
     },
     {
       "module": "CognitiveWarfare.Paper000Relational",
@@ -6733,7 +6733,7 @@
       "imports": [
         "OmegaCodex.Presentation"
       ],
-      "receipt": "dag/derivations/06_wdp_presentation/maps_test/evidence/lean.json"
+      "receipt": "dag/derivations/06_wdp/maps_test/evidence/lean.json"
     },
     {
       "module": "OmegaCodex.HistogramDescent",
@@ -6743,7 +6743,7 @@
         "Quot.sound"
       ],
       "imports": [],
-      "receipt": "dag/derivations/06_wdp_presentation/maps_test/evidence/histogram_lean.json"
+      "receipt": "dag/derivations/06_wdp/maps_test/evidence/histogram_lean.json"
     },
     {
       "module": "BlackHoles.ReportFibre",
@@ -6775,7 +6775,7 @@
       "imports": [
         "WitnessedDifference.ShadowPhaseBlindDescent"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/born_observer/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/born_observer/evidence/lean.json"
     },
     {
       "module": "WitnessedDifference.PowerChartSelector",
@@ -6986,7 +6986,7 @@
       "imports": [
         "PhaseKernels.QuadraticMassKeeping"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/root_order_all_moduli/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/root_order_all_moduli/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.PlaceQuadraticCalculus",
@@ -6998,7 +6998,7 @@
       "imports": [
         "PhaseKernels.SiteCost"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/place_quadratic_calculus/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/place_quadratic_calculus/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.DestinationCost",
@@ -7010,7 +7010,7 @@
       "imports": [
         "PhaseKernels.SiteCost"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/destination_cost/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/destination_cost/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.QiMatrixCayley",
@@ -7023,7 +7023,7 @@
         "WitnessedDifference.FiniteHermitianization",
         "PhaseKernels.CayleyStep"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/qi_matrix_cayley/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/qi_matrix_cayley/evidence/lean.json"
     },
     {
       "module": "PhaseKernels.ClassicalBranchResidual",
@@ -7035,7 +7035,7 @@
       "imports": [
         "WitnessedDifference.FiniteHermitianization"
       ],
-      "receipt": "dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/evidence/lean.json"
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/classical_branch_residual/evidence/lean.json"
     },
     {
       "module": "BlackHoles.FibreSizeInvariance",
@@ -8517,7 +8517,7 @@
         "GateIdeal",
         "SymmetricGateQuotient"
       ],
-      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json"
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/source_layout/RecoveredPassages.json"
     },
     {
       "module": "Reasoning.ReadyFollowup",
@@ -8548,7 +8548,7 @@
       "imports": [
         "Handoffs.LggrForest.ForestAcyclicity"
       ],
-      "receipt": "dag/derivations/integration/shortlist_44/evidence/ForestObstructions.json"
+      "receipt": "dag/derivations/integration/shortlist_44/evidence/source_layout/ForestObstructions.json"
     },
     {
       "module": "Reasoning.WeightedKernels",
@@ -8575,7 +8575,7 @@
         "AutoPFinite.Core",
         "Diagonalization"
       ],
-      "receipt": "dag/derivations/integration/shortlist_44/evidence/FiniteCheckers.json"
+      "receipt": "dag/derivations/integration/shortlist_44/evidence/source_layout/FiniteCheckers.json"
     },
     {
       "module": "Reasoning.QuotientFactors",
@@ -8614,7 +8614,7 @@
         "Derivation.TransitionAlphabet",
         "Derivation.TransitionTransport"
       ],
-      "receipt": "dag/derivations/integration/shortlist_44/evidence/PresentationObligations.json"
+      "receipt": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json"
     },
     {
       "module": "Reasoning.ExactFixtures",
@@ -8653,7 +8653,7 @@
         "NormalFormsCore",
         "WitnessedDifference.LggrIGlobalFailure"
       ],
-      "receipt": "dag/derivations/integration/next_50_easy/evidence/GuardedReadouts.json"
+      "receipt": "dag/derivations/integration/next_50_easy/evidence/source_layout/GuardedReadouts.json"
     },
     {
       "module": "Reasoning.ProjectorSectors",
@@ -8666,7 +8666,7 @@
         "C750Purity",
         "CoupledRelationalProjectors"
       ],
-      "receipt": "dag/derivations/integration/next_50_easy/evidence/ProjectorSectors.json"
+      "receipt": "dag/derivations/integration/next_50_easy/evidence/source_layout/ProjectorSectors.json"
     },
     {
       "module": "Reasoning.FiniteGaugeIdentities",
@@ -8692,7 +8692,7 @@
         "Regression",
         "TwoCategory"
       ],
-      "receipt": "dag/derivations/integration/next_50_easy/evidence/CategoryWitnesses.json"
+      "receipt": "dag/derivations/integration/next_50_easy/evidence/source_layout/CategoryWitnesses.json"
     },
     {
       "module": "Reasoning.ExactMeasurementTables",
@@ -8715,7 +8715,7 @@
         "SplitWeights",
         "SquareOne"
       ],
-      "receipt": "dag/derivations/integration/next_50_easy/evidence/ExactMeasurementTables.json"
+      "receipt": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json"
     },
     {
       "module": "Reasoning.ConcreteHintSteps",
@@ -8728,7 +8728,7 @@
         "ConcreteHintDPO",
         "ConcretePromptRewrite"
       ],
-      "receipt": "dag/derivations/integration/next_50_easy/evidence/ConcreteHintSteps.json"
+      "receipt": "dag/derivations/integration/next_50_easy/evidence/source_layout/ConcreteHintSteps.json"
     },
     {
       "module": "Reasoning.EncounterClocks",

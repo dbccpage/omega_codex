@@ -1,4 +1,5 @@
 //! C15-C18: canonical exact LP/certificates, unchanged LGGR and native Lean.
+use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use num_traits::{Signed, Zero};
 use omega_codex_kernels::{
@@ -38,10 +39,11 @@ mod canon;
 #[path="../../../../../../dag/derivations/09_information/lggr_collision_recovery/source/rust/streaming.rs"]
 mod streaming;
 const DIR: &str = "dag/derivations/06_wdp/lggr_cochain_recovery";
-const INPUTS_SHA: &str = "cf2ba048d62873e8d22628e3b4290ed31cca7292a044f5c7aebf83a86a6f9ca6";
+const LEAN_DIR: &str = "lean4/DerivationSources/06_wdp/lggr_cochain_recovery";
+const INPUTS_SHA: &str = "2ac983ac8da38b8682ba6b05fbd8dc4ccf531350d0b30f5cdc84176af0a101f8";
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/owe08_probe_registration/lggr_cochain_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_cochain_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(
@@ -51,7 +53,7 @@ fn verify_inputs() {
     );
     let pins: Value = serde_json::from_str(&raw).unwrap();
     for p in pins["files"].as_array().unwrap() {
-        let b = fs::read(root.join(p["path"].as_str().unwrap())).unwrap();
+        let b = fs::read(recorded_path(&root, p["path"].as_str().unwrap())).unwrap();
         let b = if p["raw"] == true {
             b
         } else {
@@ -516,23 +518,23 @@ fn native_cochain_proofs_oracle_and_mutants() {
             .unwrap(),
         "canonical dependencies",
     );
-    let src = "dag/derivations/09_information/lggr_collision_recovery/source/lean4";
+    let src = "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4";
     let mut audited = 0;
     for (dir, module, names) in [
         (src, "LggrVII", vec![]),
         (src, "LggrVIII", vec![]),
         (
-            "dag/derivations/09_information/lggr_rational_duality",
+            "lean4/DerivationSources/09_information/lggr_rational_duality",
             "RationalDuality",
             vec![],
         ),
         (
-            "dag/derivations/09_information/lggr_minimax_recovery",
+            "lean4/DerivationSources/09_information/lggr_minimax_recovery",
             "MinimaxRecovery",
             vec![],
         ),
         (
-            DIR,
+            LEAN_DIR,
             "RationalCycle",
             vec![
                 "rational_lower_bound",
@@ -543,12 +545,12 @@ fn native_cochain_proofs_oracle_and_mutants() {
             ],
         ),
         (
-            DIR,
+            LEAN_DIR,
             "RationalForest",
             vec!["rational_forest_exact", "peelB_iff"],
         ),
         (
-            DIR,
+            LEAN_DIR,
             "CochainRecovery",
             vec![
                 "recover_triangle_optimality",
@@ -580,14 +582,14 @@ fn native_cochain_proofs_oracle_and_mutants() {
     }
     assert_eq!(audited, 13);
     let types = success(
-        lean(&root, &scratch, &[&format!("{DIR}/Statements.lean")]),
+        lean(&root, &scratch, &[&format!("{LEAN_DIR}/Statements.lean")]),
         "actual theorem types",
     );
     fs::write(scratch.join("statements.txt"), types).unwrap();
     let table = corpus();
     let path = scratch.join("comparison.tsv");
     fs::write(&path, table).unwrap();
-    let oracle = format!("{DIR}/Oracle.lean");
+    let oracle = format!("{LEAN_DIR}/Oracle.lean");
     let out = success(
         lean(&root, &scratch, &["--run", &oracle, path.to_str().unwrap()]),
         "native rational cochains",
@@ -633,7 +635,7 @@ fn native_cochain_proofs_oracle_and_mutants() {
             "x3-x2=0 ∧ x3-x0=0",
         ),
     ] {
-        let proof = fs::read_to_string(root.join(DIR).join(format!("{module}.lean"))).unwrap();
+        let proof = fs::read_to_string(root.join(LEAN_DIR).join(format!("{module}.lean"))).unwrap();
         assert!(proof.contains(before), "missing {before}");
         let p = scratch.join(format!("{name}.lean"));
         fs::write(&p, proof.replace(before, after)).unwrap();

@@ -10,7 +10,7 @@ roots = ["Imported.LegacyTopLevel.FiniteConsequences", "Imported.LegacyTopLevel.
 
 [[lean_lib]]
 name = "Woland"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
 roots = ["ExplicitGraftLaws", "ExplicitInputAction", "GateIdeal", "PlanarTree", "SlotSelection", "SymmetricGateQuotient"]
 
 [[lean_lib]]
@@ -20,5 +20,5 @@ roots = ["GradeTwo.AgentTwo", "GradeTwo.NativeModelBridge"]
 
 [[lean_lib]]
 name = "LegacyKernel"
-srcDir = "dag/derivations/integration/recovered_sources/tfqm"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/tfqm"
 roots = ["legacy.PrimitiveDifference"]

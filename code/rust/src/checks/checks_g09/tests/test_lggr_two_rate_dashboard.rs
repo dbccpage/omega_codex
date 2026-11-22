@@ -1,4 +1,5 @@
 //! E9 complete source proof, exact fixture and actual Lean mutation custody.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -55,13 +56,13 @@ fn e9_exact_source_and_fixture_custody() {
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
     );
     let norm = |p: &str| {
-        std::fs::read_to_string(root.join(p))
+        std::fs::read_to_string(recorded_path(&root, p))
             .unwrap()
             .replace("\r\n", "\n")
     };
     for p in m["preserved_files"].as_array().unwrap() {
         assert_eq!(
-            sha256_hex(&std::fs::read(root.join(p["destination"].as_str().unwrap())).unwrap()),
+            sha256_hex(&std::fs::read(recorded_path(&root, p["destination"].as_str().unwrap())).unwrap()),
             p["sha256"].as_str().unwrap()
         );
     }
@@ -86,7 +87,7 @@ fn e9_exact_source_and_fixture_custody() {
     }
     let old = &m["earlier_omega_root"];
     assert_eq!(
-        sha256_hex(&std::fs::read(root.join(old["path"].as_str().unwrap())).unwrap()),
+        sha256_hex(&std::fs::read(recorded_path(&root, old["path"].as_str().unwrap())).unwrap()),
         old["sha256"].as_str().unwrap()
     );
     assert!(target.contains("EvaluatorGluingDefect.dashboard_rates_countermodel"));

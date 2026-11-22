@@ -10,10 +10,10 @@ roots = ["Reasoning.RecoveredStructures", "Reasoning.QuotientFactors", "LGGR.Pri
 
 [[lean_lib]]
 name = "RecoveredRegimes"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4"
 roots = ["Derivation"]
 
 [[lean_lib]]
 name = "RecoveredExamples"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
 roots = ["AntimorphicInvolution", "ConfluenceFlip", "Demo3ProtocolInvariants", "ExactRat", "Expressivity"]

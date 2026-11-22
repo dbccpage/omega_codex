@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/FiniteNormalFormObligations.lean",
   "source_sha256": "ad99e41a47b950af82957d409828e46eb37011434645b49a8cf9ad8957607d3b",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -71,5 +71,5 @@
     "chase_monotonicity_distinguished_row_exists": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "cb562fda14dfc32e17df9a6db0e6a5d96c290f96275b965855620d2b1b4f2c9f"
+  "scoped_lakefile_sha256": "b3c44a16f34ec2f425d132a345b7154673876c1dd45f51bac54a3b736378d76e"
 }

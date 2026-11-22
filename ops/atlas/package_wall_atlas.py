@@ -39,6 +39,8 @@ def main():
         files = {r["path"]: (r["git_mode"], r["git_blob"]) for r in csv.DictReader(f, delimiter="\t")}
     readme = READ_ME
     sources = {"lean-toolchain", "lean4/WitnessedDifference/FiniteHostPrinciples.lean"}
+    relocated = {path for path in files if path.startswith("lean4/")}
+    sources.update(relocated)
     queue = "dag/derivations/integration/grade_one_agent_1/queue.tsv"
     if queue in files:
         contents = subprocess.check_output(["git", "show", f"{edition}:{queue}"], cwd=ROOT, text=True)
@@ -58,7 +60,7 @@ def main():
             if kind != "blob":
                 raise ValueError(f"Expected a file at {name}")
             entries[name] = mode, oid
-    if {p: entry for p, entry in entries.items() if p.startswith("dag/")} != files:
+    if {p: entry for p, entry in entries.items() if p.startswith("dag/") or p in relocated} != files:
         raise ValueError("The file TSV and the pinned DAG tree differ")
 
     missing = sources - entries.keys()

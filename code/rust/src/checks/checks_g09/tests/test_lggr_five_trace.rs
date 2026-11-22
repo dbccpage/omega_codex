@@ -1,4 +1,5 @@
 //! DER-364 source custody and real Lean statement-mutation checks.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 
@@ -66,12 +67,12 @@ fn b2_source_custody_and_proof_dependencies() {
     )
     .unwrap();
     for entry in manifest["preserved_files"].as_array().unwrap() {
-        let bytes = std::fs::read(root.join(entry["destination"].as_str().unwrap())).unwrap();
+        let bytes = std::fs::read(recorded_path(&root, entry["destination"].as_str().unwrap())).unwrap();
         assert_eq!(sha256_hex(&bytes), entry["sha256"].as_str().unwrap());
     }
     for entry in manifest["preserved_passages"].as_array().unwrap() {
         let text =
-            std::fs::read_to_string(root.join(entry["destination"].as_str().unwrap())).unwrap();
+            std::fs::read_to_string(recorded_path(&root, entry["destination"].as_str().unwrap())).unwrap();
         let start = entry["destination_start_line"].as_u64().unwrap() as usize;
         let end = entry["destination_end_line"].as_u64().unwrap() as usize;
         let excerpt = text
@@ -86,7 +87,7 @@ fn b2_source_custody_and_proof_dependencies() {
         );
     }
     for entry in manifest["checked_inputs"].as_array().unwrap() {
-        let bytes = std::fs::read(root.join(entry["path"].as_str().unwrap())).unwrap();
+        let bytes = std::fs::read(recorded_path(&root, entry["path"].as_str().unwrap())).unwrap();
         let normalized = String::from_utf8(bytes).unwrap().replace("\r\n", "\n");
         assert_eq!(
             sha256_hex(normalized.as_bytes()),

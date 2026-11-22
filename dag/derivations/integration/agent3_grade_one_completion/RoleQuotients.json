@@ -3,12 +3,12 @@
   "source": "lean4/Reasoning/GradeOne/RoleQuotients.lean",
   "source_sha256": "2b93c3ea6326039fd4c0794d2f34dfe5912285ab5a9b024ffd20b3689dd28398",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
-    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
-    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/QuotientBoundary.lean": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4/RoleFailure.lean": "886b54a8bb469334b35b5039713c431d4262f78761fa884f84a20213f9ff1a26"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -27,5 +27,5 @@
     "failureToRole_roleToFailure_laws": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

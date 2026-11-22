@@ -1,4 +1,5 @@
 //! E1 exact definitions, denominator boundaries and preservation checks.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -82,13 +83,13 @@ fn e1_source_correspondence_and_custody() {
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
     );
     let norm = |p: &str| {
-        std::fs::read_to_string(root.join(p))
+        std::fs::read_to_string(recorded_path(&root, p))
             .unwrap()
             .replace("\r\n", "\n")
     };
     for p in manifest["preserved_files"].as_array().unwrap() {
         assert_eq!(
-            sha256_hex(&std::fs::read(root.join(p["destination"].as_str().unwrap())).unwrap()),
+            sha256_hex(&std::fs::read(recorded_path(&root, p["destination"].as_str().unwrap())).unwrap()),
             p["sha256"].as_str().unwrap()
         );
     }
@@ -104,7 +105,7 @@ fn e1_source_correspondence_and_custody() {
         copied.trim(),
         target[target.find("def isNGD").unwrap()..target.find("end Source").unwrap()].trim()
     );
-    let source_root=norm("dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
+    let source_root=norm("lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
     let statement = |s: &str| {
         let tail = &s[s.find("theorem E1_ngd_pgd_zdr_partition").unwrap()..];
         tail[..tail.find(":=").unwrap()]
@@ -129,7 +130,7 @@ fn e1_source_correspondence_and_custody() {
     }
     let old = &manifest["earlier_omega_root"];
     assert_eq!(
-        sha256_hex(&std::fs::read(root.join(old["path"].as_str().unwrap())).unwrap()),
+        sha256_hex(&std::fs::read(recorded_path(&root, old["path"].as_str().unwrap())).unwrap()),
         old["sha256"].as_str().unwrap()
     );
     assert!(target.contains("have h := defect_kinds_partition_length (samples.map toOmega)"));

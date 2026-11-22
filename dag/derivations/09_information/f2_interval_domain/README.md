@@ -114,7 +114,7 @@ with nonzero values at both endpoints, and difference
 quotient evaluations, including steps that cross the endpoints. Within the
 interior radius it checks extension agreement; outside it records differences
 without pretending a derivative limit has been proved by samples.
-The [oracle suffix](OracleSuffix.lean) is appended to the actual module by the
+The [oracle suffix](../../../../lean4/DerivationSources/09_information/f2_interval_domain/OracleSuffix.lean) is appended to the actual module by the
 test, so it evaluates these definitions rather than a copy. Fifteen corrupted
 fields and four coverage/order corruptions must all be rejected. The 40-row
 [fixture](comparison.tsv) is checked, never rewritten by normal tests.

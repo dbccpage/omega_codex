@@ -1,9 +1,11 @@
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use checks_g09::product_of_experts::{normalized_product_of_experts as normalize, PoeError};
 use codex_check_common::{repo_root, sha256_hex};
 use serde_json::Value;
 use std::{fs, process::Command};
 const DIR: &str = "dag/derivations/09_information/der_9128/evidence/";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/der_9128/evidence/";
 fn fraction(n: u64, d: u64) -> String {
     assert!(d > 0);
     let (mut a, mut b) = (n, d);
@@ -156,7 +158,7 @@ fn exact_rational_census_and_actual_lean() {
         fs::write(&work, t).unwrap();
         let r = Command::new("lake")
             .args(["env", "lean", "--run"])
-            .arg(format!("{DIR}PoeOracle.lean"))
+            .arg(format!("{LEAN_DIR}PoeOracle.lean"))
             .arg(&work)
             .current_dir(&root)
             .output()
@@ -299,7 +301,7 @@ fn custody_keeps_publication_and_open_exponential_obligation() {
     .unwrap();
     for x in c["inputs"].as_array().unwrap() {
         assert_eq!(
-            sha256_hex(&fs::read(repo_root().join(x["path"].as_str().unwrap())).unwrap()),
+            sha256_hex(&fs::read(recorded_path(&repo_root(), x["path"].as_str().unwrap())).unwrap()),
             x["sha256"].as_str().unwrap()
         );
     }

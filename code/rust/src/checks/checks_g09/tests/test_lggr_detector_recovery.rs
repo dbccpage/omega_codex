@@ -1,14 +1,15 @@
 //! Execute unchanged source definitions and recovered proofs, then compare independent finite tables.
+use codex_check_common::recorded_path;
 use codex_check_common::{repo_root,sha256_hex};
 use checks_g09::lean_mutation::{run_captured,Compiled};
 use checks_g09::lggr_epk::{DetectorAdequacyGuard,DetectorAdequacyStatus::*,EvaluatorVerdictTriple};
 use checks_g09::expert_aggregation::VerdictInput;
 use std::{env,fs,path::Path,process::Command,time::{Duration,SystemTime,UNIX_EPOCH}};
-const DIR:&str="dag/derivations/09_information/lggr_detector_recovery";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_detector_recovery";
 const ARCHIVE:&str="atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4";
 const LF_PINS:&[(&str,&str)]=&[
-    ("dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean","dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"),
-    ("dag/derivations/09_information/lggr_detector_recovery/Oracle.lean","4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28"),
+    ("lean4/DerivationSources/09_information/lggr_detector_recovery/DetectorRecovery.lean","dc55468b70deee4f8dd4dd16d4b1fe993c9453fea4b1e3ade59e7420acc147f4"),
+    ("lean4/DerivationSources/09_information/lggr_detector_recovery/Oracle.lean","4c2883c56df5bdec1fc47f61ccf5e852d8535fb20808d0358bf1444cf9266b28"),
     ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean","17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
     ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
     ("code/rust/src/checks/checks_g09/src/lggr_epk/metrics.rs","c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"),
@@ -48,8 +49,8 @@ fn success(r:Compiled,stage:&str)->String { assert!(r.ok(),"{stage}: {}",r.out);
 fn exact_detector_source_recovery() {
     raw_pins_match_archive();
     let root=repo_root();
-    for (p,h) in LF_PINS {assert_eq!(sha256_hex(fs::read_to_string(root.join(p)).unwrap().replace("\r\n","\n").as_bytes()),*h,"input {p}");}
-    for (p,h) in RAW_PINS {assert_eq!(sha256_hex(&fs::read(root.join(p)).unwrap()),*h,"source {p}");}
+    for (p,h) in LF_PINS {assert_eq!(sha256_hex(fs::read_to_string(recorded_path(&root, p)).unwrap().replace("\r\n","\n").as_bytes()),*h,"input {p}");}
+    for (p,h) in RAW_PINS {assert_eq!(sha256_hex(&fs::read(recorded_path(&root, p)).unwrap()),*h,"source {p}");}
     let scratch=root.join(".lake/lggr_detector_recovery").join(format!("{}-{}",std::process::id(),SystemTime::now().duration_since(UNIX_EPOCH).unwrap().as_nanos()));
     fs::create_dir_all(&scratch).unwrap();
     let mut build=Command::new("lake");build.args(["build","WitnessedDifference.EvaluatorGluingDefect"]).current_dir(&root);
@@ -59,8 +60,8 @@ fn exact_detector_source_recovery() {
         let r=lean(&root,&scratch,&["-R",ARCHIVE,"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);
         fs::write(scratch.join(format!("source-{name}.txt")),&r.out).unwrap();success(r,name);
     }
-    let obj=scratch.join("DetectorRecovery.olean");let src=root.join(DIR).join("DetectorRecovery.lean");
-    let r=lean(&root,&scratch,&["-R",DIR,"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);
+    let obj=scratch.join("DetectorRecovery.olean");let src=root.join(LEAN_DIR).join("DetectorRecovery.lean");
+    let r=lean(&root,&scratch,&["-R",LEAN_DIR,"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);
     fs::write(scratch.join("proof.txt"),&r.out).unwrap();let proof=success(r,"recovery");
     for name in ["count_transport","ngd_transport","lrgr_transport","failure_transport","recover_H2a","failure_partition","recover_H2b","absent_red_counts","egd_transport","pgd_transport","egd_partition","recover_H2c","delta_transport","recover_H1_aligned","recover_H1_copied","recover_H1_constants","copied_needs_passing_peer"] {
         let prefix=format!("'LggrDetectorRecovery.{name}' ");
@@ -68,7 +69,7 @@ fn exact_detector_source_recovery() {
         assert!(line.ends_with("does not depend on any axioms") || line.ends_with("depends on axioms: [propext, Quot.sound]") || line.ends_with("depends on axioms: [propext]"),"{line}");
     }
     assert!(!proof.contains("sorryAx") && !proof.contains("Classical.choice"));println!("{proof}");
-    let r=lean(&root,&scratch,&[&format!("{DIR}/Oracle.lean")]);fs::write(scratch.join("oracle.txt"),&r.out).unwrap();let observed=success(r,"oracle");
+    let r=lean(&root,&scratch,&[&format!("{LEAN_DIR}/Oracle.lean")]);fs::write(scratch.join("oracle.txt"),&r.out).unwrap();let observed=success(r,"oracle");
     let mut expected=String::new();let mut green_samples=0;let mut strict_samples=0;let mut aligned_samples=0;
     for n in 0..=4u32 {for code in 0..8usize.pow(n) {
         let triples:Vec<_>=(0..n).map(|k| {let v=(code>>(3*k))&7;((v&1)!=0,(v&2)!=0,(v&4)!=0)}).collect();

@@ -6,7 +6,7 @@
     "lean4/tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/tfqm/legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
+    "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
     "lean4/tfqm/Imported/LegacyTopLevel/PrimitiveDifference.lean": "2a0d7e8d2604f4f691f675ed09fe8d7d3b5abd0ced1117a443d1269d9817d806",
     "lean4/tfqm/Imported/LegacyTopLevel/SLevel.lean": "c181725f4ed9b6e95c7716fb39453136894aebce1dcab8072b53fb9d7a794bc4",
     "lean4/tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
@@ -33,5 +33,5 @@
     "nonseparating_bridge_cannot_decode_target_laws": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

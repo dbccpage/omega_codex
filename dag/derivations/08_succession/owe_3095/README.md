@@ -1,6 +1,6 @@
 # OWE-3095 · How clock error accumulates
 
-A clock reading on a chain has a reference duration, a calibration and an error allowance on each edge. On these terms, the error over any interval is at most the sum of its edge allowances. Grouping adjacent edges leaves the signed error between the surviving endpoints exactly the same. This is a local result for the open queue entry in Omega revision `6308cc88446b147562e2e19c660a8c4175733ce9`. [Queue and source revision](https://github.com/dbccpage/omega_codex/blob/6308cc88446b147562e2e19c660a8c4175733ce9/dag/derivation_dag.json) · [Lean proof](CalibratedChain.lean)
+A clock reading on a chain has a reference duration, a calibration and an error allowance on each edge. On these terms, the error over any interval is at most the sum of its edge allowances. Grouping adjacent edges leaves the signed error between the surviving endpoints exactly the same. This is a local result for the open queue entry in Omega revision `6308cc88446b147562e2e19c660a8c4175733ce9`. [Queue and source revision](https://github.com/dbccpage/omega_codex/blob/6308cc88446b147562e2e19c660a8c4175733ce9/dag/derivation_dag.json) · [Lean proof](../../../../lean4/Owe3095/CalibratedChain.lean)
 
 ## The calculation
 
@@ -15,7 +15,7 @@ For example, the imported rational fixture has calibration 2, endpoint readings 
 
 ## Checks and scope
 
-`lean dag/derivations/08_succession/owe_3095/CalibratedChain.lean` passed on the pinned Lean 4.33.0. `telescope` gives the split identity, `interval_bound` gives the two-sided bound for any rational chain, and `concatenate` composes matching intervals. `coarsen_block` permits a larger coarse allowance. `block_intervals` proves both chains valid with ordered budgets, and `common_discrepancy` bounds the same signed value for both. The algebra in Lean works for any rational multiplier, in particular the positive calibration used by the clock. All six dependency queries report `propext`, `Classical.choice` and `Quot.sound`.
+`lean lean4/Owe3095/CalibratedChain.lean` passed on the pinned Lean 4.33.0. `telescope` gives the split identity, `interval_bound` gives the two-sided bound for any rational chain, and `concatenate` composes matching intervals. `coarsen_block` permits a larger coarse allowance. `block_intervals` proves both chains valid with ordered budgets, and `common_discrepancy` bounds the same signed value for both. The algebra in Lean works for any rational multiplier, in particular the positive calibration used by the clock. All six dependency queries report `propext`, `Classical.choice` and `Quot.sound`.
 
 Five original Rust tests passed on the imported measurement source, Git blob `deaa7cd89d675142633dccf57aaa80e37415ca39`. They exercise all intervals of the four-edge fixture, nontrivial grouping, relaxed versus undersized budgets, malformed and forged data, the empty chain, and exact-duration representation. The replay used the source file as the library target of an isolated Cargo manifest with the repository versions of `num-bigint` (0.4.8), `num-rational` (0.4.2) and `num-traits` (0.2.19), then ran `cargo test --offline --lib`. This exercises the five tests in the source file even though its imported package disables its library test target.
 

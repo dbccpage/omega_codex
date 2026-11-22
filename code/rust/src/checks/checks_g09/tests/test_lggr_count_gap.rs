@@ -1,4 +1,5 @@
 //! E2 source correspondence, integer-sign boundary and actual Lean mutations.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -77,13 +78,13 @@ fn e2_exact_source_correspondence_and_custody() {
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
     );
     let norm = |p: &str| {
-        std::fs::read_to_string(root.join(p))
+        std::fs::read_to_string(recorded_path(&root, p))
             .unwrap()
             .replace("\r\n", "\n")
     };
     for p in m["preserved_files"].as_array().unwrap() {
         assert_eq!(
-            sha256_hex(&std::fs::read(root.join(p["destination"].as_str().unwrap())).unwrap()),
+            sha256_hex(&std::fs::read(recorded_path(&root, p["destination"].as_str().unwrap())).unwrap()),
             p["sha256"].as_str().unwrap()
         );
     }
@@ -94,7 +95,7 @@ fn e2_exact_source_correspondence_and_custody() {
     let active =
         &target[target.find("def isLocalGreenTriple").unwrap()..target.find("end Source").unwrap()];
     assert_eq!(copied.trim(), active.trim());
-    let source_root=norm("dag/derivations/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
+    let source_root=norm("lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean");
     let statement = |s: &str| {
         let tail = &s[s.find("theorem E2_count_gap_eq_delta_sum").unwrap()..];
         tail[..tail.find(":=").unwrap()]
@@ -116,7 +117,7 @@ fn e2_exact_source_correspondence_and_custody() {
     }
     let old = &m["earlier_omega_root"];
     assert_eq!(
-        sha256_hex(&std::fs::read(root.join(old["path"].as_str().unwrap())).unwrap()),
+        sha256_hex(&std::fs::read(recorded_path(&root, old["path"].as_str().unwrap())).unwrap()),
         old["sha256"].as_str().unwrap()
     );
     assert!(target.contains(

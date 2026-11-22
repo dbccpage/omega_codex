@@ -1,4 +1,5 @@
 //! D2: published residual proof custody and real Lean negative controls.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -65,11 +66,11 @@ fn d2_source_proof_reuse_and_custody() {
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
     );
     for p in m["preserved_files"].as_array().unwrap() {
-        let b = std::fs::read(root.join(p["destination"].as_str().unwrap())).unwrap();
+        let b = std::fs::read(recorded_path(&root, p["destination"].as_str().unwrap())).unwrap();
         assert_eq!(sha256_hex(&b), p["sha256"].as_str().unwrap());
     }
     let norm = |p: &str| {
-        std::fs::read_to_string(root.join(p))
+        std::fs::read_to_string(recorded_path(&root, p))
             .unwrap()
             .replace("\r\n", "\n")
     };

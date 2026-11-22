@@ -1,4 +1,5 @@
 //! C1: real Lean mutations and exact source-definition reuse.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -61,11 +62,11 @@ fn c1_source_reuse_and_custody() {
         serde_json::from_slice(&std::fs::read(evidence.join("source_custody.json")).unwrap())
             .unwrap();
     for p in m["preserved_files"].as_array().unwrap() {
-        let bytes = std::fs::read(root.join(p["destination"].as_str().unwrap())).unwrap();
+        let bytes = std::fs::read(recorded_path(&root, p["destination"].as_str().unwrap())).unwrap();
         assert_eq!(sha256_hex(&bytes), p["sha256"].as_str().unwrap());
     }
     let norm = |p: &str| {
-        std::fs::read_to_string(root.join(p))
+        std::fs::read_to_string(recorded_path(&root, p))
             .unwrap()
             .replace("\r\n", "\n")
     };

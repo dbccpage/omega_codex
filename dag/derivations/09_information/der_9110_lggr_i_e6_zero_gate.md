@@ -51,7 +51,7 @@ The exact original source induction compiles but depends on propext,
 Classical.choice and Quot.sound. It therefore cannot enter the active
 constructive registry unchanged. Its archived bytes and full proof text are
 preserved in [source custody](der_9110/evidence/source_custody.json). The
-[audit-only replay](der_9110/evidence/LegacyProofAudit.lean) and its
+[audit-only replay](../../../lean4/DerivationSources/09_information/der_9110/evidence/LegacyProofAudit.lean) and its
 [actual output](der_9110/evidence/legacy_proof_audit.txt) make that distinction
 reproducible. This replay is outside the active registry and is not an active
 E6 proof dependency.
@@ -87,7 +87,7 @@ The [comparison table](der_9110/evidence/comparison.tsv) contains all 37,449
 ordered lists of lengths zero through five, retaining identity, EGD count,
 universal result, three class counts, signed sum and every occurrence's nonzero
 flag. An independently generated fresh Rust table must match those bytes.
-The [actual Lean oracle](der_9110/evidence/E6Oracle.lean) recomputes source and
+The [actual Lean oracle](../../../lean4/DerivationSources/09_information/der_9110/evidence/E6Oracle.lean) recomputes source and
 Omega values and checks every field, row identity and coverage. The all-zero
 counts by length are 1, 4, 16, 64, 256 and 1024. Reversal, concatenation and
 doubling test occurrence semantics separately.
@@ -126,5 +126,5 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test spine_information e6_ -- --include-ignored
 $env:OMEGA_TEST_LEAN_MUTATIONS = '1'
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_lggr_zero_gate -- --nocapture
-lake env lean dag/derivations/09_information/der_9110/evidence/LegacyProofAudit.lean
+lake env lean lean4/DerivationSources/09_information/der_9110/evidence/LegacyProofAudit.lean
 ~~~

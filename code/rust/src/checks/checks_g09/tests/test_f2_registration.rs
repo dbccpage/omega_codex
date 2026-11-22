@@ -1,5 +1,6 @@
 //! DER-9127 registration of the unchanged, scoped F2 interval proof.
 //! Enable the Lean replay with --include-ignored; ordinary execution is custody only.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::Harness;
 use codex_check_common::{repo_root, sha256_hex};
 use serde_json::{json, Value};
@@ -14,7 +15,7 @@ const H: Harness = Harness {
     ..Harness::new(SOURCE, "F2Registration.lean")
 };
 fn read(path: &str) -> String {
-    std::fs::read_to_string(repo_root().join(path))
+    std::fs::read_to_string(recorded_path(&repo_root(), path))
         .unwrap()
         .replace("\r\n", "\n")
 }
@@ -22,7 +23,7 @@ fn data(path: &str) -> Value {
     serde_json::from_str(&read(path)).unwrap()
 }
 fn hash(path: &str) -> String {
-    sha256_hex(&std::fs::read(repo_root().join(path)).unwrap())
+    sha256_hex(&std::fs::read(recorded_path(&repo_root(), path)).unwrap())
 }
 fn names() -> Vec<String> {
     H.original()

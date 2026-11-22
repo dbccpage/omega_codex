@@ -1,4 +1,5 @@
 //! DER-9124: existing quotient, constructive instances, and actual Lean/Rust agreement.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H:Harness=Harness { prebuild:Some("WitnessedDifference.ConstructiveRationalHost"), suffix:"#print axioms WitnessedDifference.ConstructiveRationalHost.ofInt_add\n#print axioms WitnessedDifference.ConstructiveRationalHost.ofInt_neg\n#print axioms WitnessedDifference.ConstructiveRationalHost.zero_ne_one\n#print axioms WitnessedDifference.ConstructiveRationalHost.inv_ne_zero\n#print axioms WitnessedDifference.ConstructiveRationalHost.inv_inv\n#print axioms WitnessedDifference.ConstructiveRationalHost.zpow_neg\n#print axioms WitnessedDifference.ConstructiveRationalHost.le_refl\n#print axioms WitnessedDifference.ConstructiveRationalHost.le_antisymm\n#print axioms WitnessedDifference.ConstructiveRationalHost.le_total\n#print axioms WitnessedDifference.ConstructiveRationalHost.le_trans\n#print axioms WitnessedDifference.ConstructiveRationalHost.lt_iff_sub_pos\n#print axioms WitnessedDifference.ConstructiveRationalHost.field\n#print axioms WitnessedDifference.ConstructiveRationalHost.linearOrder\n#print axioms WitnessedDifference.ConstructiveRationalHost.lawfulLT\n#print axioms WitnessedDifference.ConstructiveRationalHost.orderedAdd\n#print axioms WitnessedDifference.ConstructiveRationalHost.orderedRing\n#print axioms WitnessedDifference.ConstructiveRationalHost.decidableLE\n", ..Harness::new("lean4/WitnessedDifference/ConstructiveRationalHost.lean","RationalHostMutant.lean") };
@@ -316,7 +317,7 @@ fn rational_host_actual_comparison() {
                 "env",
                 "lean",
                 "--run",
-                "dag/derivations/09_information/der_9124/evidence/RationalHostOracle.lean",
+                "lean4/DerivationSources/09_information/der_9124/evidence/RationalHostOracle.lean",
             ])
             .arg(p)
             .current_dir(&root)
@@ -391,7 +392,7 @@ fn rational_host_source_custody() {
     for i in m["inputs"].as_array().unwrap() {
         let p = i["path"].as_str().unwrap();
         assert_eq!(
-            sha256_hex(&std::fs::read(root.join(p)).unwrap()),
+            sha256_hex(&std::fs::read(recorded_path(&root, p)).unwrap()),
             i["sha256"].as_str().unwrap(),
             "{p}"
         );

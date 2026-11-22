@@ -1,4 +1,5 @@
 //! DER-9126: original helper compatibility and an unconditional software-IEEE oracle.
+use codex_check_common::recorded_path;
 use checks_g09::activation_foc::{
     activation_density_foc, activation_density_foc_with_tolerance as evaluate, DEFAULT_TOLERANCE,
 };
@@ -7,6 +8,7 @@ use serde_json::Value;
 use std::{fs, process::Command};
 
 const DIR: &str = "dag/derivations/09_information/der_9126/helper_port/";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/der_9126/helper_port/";
 
 fn specification() -> Value {
     serde_json::from_slice(
@@ -181,7 +183,7 @@ fn actual_lean_software_model_and_table_corruptions() {
         fs::write(&work, text).unwrap();
         let out = Command::new("lake")
             .args(["env", "lean", "--run"])
-            .arg(format!("{DIR}HelperOracle.lean"))
+            .arg(format!("{LEAN_DIR}HelperOracle.lean"))
             .arg(&work)
             .current_dir(&root)
             .output()
@@ -257,7 +259,7 @@ fn source_and_check_inputs_match_custody() {
     for item in custody["inputs"].as_array().unwrap() {
         let p = item["path"].as_str().unwrap();
         assert_eq!(
-            sha256_hex(&fs::read(root.join(p)).unwrap()),
+            sha256_hex(&fs::read(recorded_path(&root, p)).unwrap()),
             item["sha256"].as_str().unwrap(),
             "{p}"
         );

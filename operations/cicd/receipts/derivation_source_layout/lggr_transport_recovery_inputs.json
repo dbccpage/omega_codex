@@ -1,0 +1,141 @@
+{
+  "schema": "lggr-transport-inputs/1",
+  "source_commit": "ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c",
+  "omega_base": "e0783debb165836e5783b1e567ae046e5075ca70",
+  "files": [
+    {
+      "path": "code/rust/Cargo.lock",
+      "raw": false,
+      "sha256": "57b364a0d622b75cba587ff532767324cfe040b358f2610a4479c0d0b99bd9d6"
+    },
+    {
+      "path": "code/rust/Cargo.toml",
+      "raw": false,
+      "sha256": "d69646119160bfb1ce204b2d6b0f37476719b6ea87d588f5f83cb096b6e19169"
+    },
+    {
+      "path": "code/rust/src/checks/checks_g05/Cargo.toml",
+      "raw": false,
+      "sha256": "83aa7672ec633859cccd82cc34df19745665be477ebb880fd06b751ee5c5efe0"
+    },
+    {
+      "path": "code/rust/src/spine/succession/prefix_endpoint.rs",
+      "raw": false,
+      "sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa"
+    },
+    {
+      "path": "code/rust/src/wdp/core_types.rs",
+      "raw": false,
+      "sha256": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7"
+    },
+    {
+      "path": "code/rust/src/wdp/linalg.rs",
+      "raw": false,
+      "sha256": "009b9076d1fe666834483ef2b4e3ec759d12ec7ed58018559974adc53f0b83d7"
+    },
+    {
+      "path": "lean4/DerivationSources/06_wdp/lggr_transport_recovery/Oracle.lean",
+      "raw": false,
+      "sha256": "9de1b507152997bb541b94e6a31d0d42f4ca49ebc19639b2e1515701ab2ed579"
+    },
+    {
+      "path": "lean4/DerivationSources/06_wdp/lggr_transport_recovery/Statements.lean",
+      "raw": false,
+      "sha256": "6c1a6fba8a6a30fc13f3b648234896f572f361744989b6b2c92ea59be54c6d40"
+    },
+    {
+      "path": "lean4/DerivationSources/06_wdp/lggr_transport_recovery/TransportRecovery.lean",
+      "raw": false,
+      "sha256": "d17a12fcec95282938d87f1103381ae2d66991396949d4f50b75d33b357b717e"
+    },
+    {
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source/examples/faithful_transport.json",
+      "raw": true,
+      "sha256": "8225b200e1337c4824a5a2a43e6ccac74fb27c35423b3d375c841c14cd7edbb7"
+    },
+    {
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source/examples/lossy_transport.json",
+      "raw": true,
+      "sha256": "588df99d4cf66b8f1f8e4f216ca3a31320d1a8970acb2ab37e753a9c8a59b51b"
+    },
+    {
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/linear.rs",
+      "raw": true,
+      "sha256": "19e5ab3896d9e5bc69031a2c15ad54ce87f6f0e4a2410df7da93dd5a4cf2afd2"
+    },
+    {
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs",
+      "raw": true,
+      "sha256": "7f0e886892e3f65bc813922eb50da238384ea78ea7f279a436bc6045078b7847"
+    },
+    {
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source_claims.json",
+      "raw": false,
+      "sha256": "c85b766e0e01caaf64405f05fedebf5def7420e1f77223f7f9684aff04d6f124"
+    },
+    {
+      "path": "dag/derivations/06_wdp/lggr_transport_recovery/source_custody.json",
+      "raw": false,
+      "sha256": "8c51260ed751e5cb75dc002e8e06dd585fcde14bbc057b12e55fae43bce23180"
+    },
+    {
+      "path": "dag/derivations/09_information/lggr_collision_recovery/source/LICENSE",
+      "raw": true,
+      "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b"
+    },
+    {
+      "path": "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "raw": true,
+      "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d"
+    },
+    {
+      "path": "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "raw": true,
+      "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"
+    },
+    {
+      "path": "lake-manifest.json",
+      "raw": false,
+      "sha256": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a"
+    },
+    {
+      "path": "lakefile.toml",
+      "raw": false,
+      "sha256": "ddcc84c1c38994e6ee5835b364f735e6c7f66106ec9926122a1e091100fbec41"
+    },
+    {
+      "path": "lean-toolchain",
+      "raw": false,
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "lean4/WitnessedDifference/CochainTransport.lean",
+      "raw": false,
+      "sha256": "6cf8d0cc8b4288d487fbcdf7fdaa47356fe84e01a32830f69b6ae246c4f9d031"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ComponentReports.lean",
+      "raw": false,
+      "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
+    },
+    {
+      "path": "lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean",
+      "raw": false,
+      "sha256": "c3445369b03288fc4e3582a3e34b2fe0e32f58a9cb2a689a878209c7cf51d63c"
+    }
+  ],
+  "current_source_review": {
+    "base_commit": "f69b40ada9d02dadffdf904f5dc17c548bca3802",
+    "previous_manifest": "operations/cicd/receipts/streaming_recovery/lggr_transport_recovery_inputs.json",
+    "previous_manifest_lf_sha256": "38a15226ca47a2e9b0c2daec2954f1fbd1e896fe13801d36574e8c2193fe080c",
+    "changes": [
+      {
+        "path": "lakefile.toml",
+        "previous_sha256": "e0a79856cb4437241e36875aa0b6c0d5a6f560cbfffc1cb76daa1e1dabe4655d",
+        "current_sha256": "568afe24a1b8ac1b1ac744864225199f27dd75dae6f073c36703bf0796ffc1ec"
+      }
+    ],
+    "scope": "Register the two OWE-08 modules in the root Lake project."
+  },
+  "previous_inputs": "operations/cicd/receipts/owe08_probe_registration/lggr_transport_recovery_inputs.json"
+}

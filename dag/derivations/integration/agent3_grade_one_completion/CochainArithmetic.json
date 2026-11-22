@@ -3,12 +3,12 @@
   "source": "lean4/Reasoning/GradeOne/CochainArithmetic.lean",
   "source_sha256": "cf2bb4ee9ce93cc546add31db4d96e332305bf46f0380774b60bdbcf1800d3ac",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Level17HodgeDecomposition.lean": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Level18ZeroFloatLaw.lean": "62414135a2239c7fa944d1998aee48626c7daa461c9b4a7e0eeda9a22f5b87a4"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Level17HodgeDecomposition.lean": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Level18ZeroFloatLaw.lean": "62414135a2239c7fa944d1998aee48626c7daa461c9b4a7e0eeda9a22f5b87a4"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Level17HodgeDecomposition.lean": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Level18ZeroFloatLaw.lean": "62414135a2239c7fa944d1998aee48626c7daa461c9b4a7e0eeda9a22f5b87a4"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Level17HodgeDecomposition.lean": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/Level18ZeroFloatLaw.lean": "62414135a2239c7fa944d1998aee48626c7daa461c9b4a7e0eeda9a22f5b87a4"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -32,5 +32,5 @@
     ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

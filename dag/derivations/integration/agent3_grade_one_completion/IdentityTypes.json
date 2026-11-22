@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/IdentityTypes.lean",
   "source_sha256": "35daff8966edb8053cd04b305da4f41aafbca3e47bb6710176f834363fc87db2",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/IdentityTypes.lean": "d0e55ef5ba198a905491fd149b0a58fdbd4d89d2a5d6d924e40f1baaa9512789"
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/IdentityTypes.lean": "d0e55ef5ba198a905491fd149b0a58fdbd4d89d2a5d6d924e40f1baaa9512789"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/IdentityTypes.lean": "d0e55ef5ba198a905491fd149b0a58fdbd4d89d2a5d6d924e40f1baaa9512789"
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4/IdentityTypes.lean": "d0e55ef5ba198a905491fd149b0a58fdbd4d89d2a5d6d924e40f1baaa9512789"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -19,5 +19,5 @@
     "symm_symm": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }
