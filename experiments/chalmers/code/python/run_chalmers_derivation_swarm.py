@@ -1,0 +1,1597 @@
+#!/usr/bin/env python3
+"""Off-context multi-model derivation & adversarial audit swarm for Chalmers monograph.
+
+Enforces Certificate != Authority:
+  1. Untrusted proposals/critiques fetched from Sakana Fugu (fugu-ultra / fugu-max)
+     and OpenAI (/v1/responses with strict JSON Schema).
+  2. Strict LF ('\\n') byte custody: hashes match raw bytes on disk across OSes.
+  3. Zero-secret scrubbing: blocks sk-*, fish_*, fugu-*, Bearer tokens, and raw .env values.
+  4. Deterministic 2-strike Lean 4 compiler + #print axioms gate (0 Classical.choice, 0 sorryAx)
+     plus optional zero-float Python AST check.
+"""
+
+from __future__ import annotations
+
+import argparse
+import ast
+from concurrent.futures import Future, ThreadPoolExecutor, as_completed
+from dataclasses import dataclass
+from datetime import datetime, timezone
+from enum import Enum
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+import time
+from typing import Mapping, Sequence
+import urllib.error
+import urllib.request
+
+try:
+    import jsonschema  # type: ignore[import-untyped]
+except ImportError:
+    jsonschema = None
+
+# ---------------------------------------------------------------------------
+# Strict JSON Type Aliases (No typing.Any)
+# ---------------------------------------------------------------------------
+
+JsonScalar = str | int | float | bool | None
+JsonValue = JsonScalar | Sequence["JsonValue"] | Mapping[str, "JsonValue"]
+JsonObject = dict[str, JsonValue]
+
+ALLOWED_LEAN_AXIOMS: frozenset[str] = frozenset({"propext", "Quot.sound"})
+FORBIDDEN_LEAN_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("sorry", re.compile(r"\bsorry\b")),
+    ("admit", re.compile(r"\badmit\b")),
+    ("sorryAx", re.compile(r"\bsorryAx\b")),
+    ("Classical.choice", re.compile(r"\bClassical\.choice\b")),
+    ("axiom", re.compile(r"(?m)^\s*(?:private\s+|protected\s+)?axiom\b")),
+    ("unsafe", re.compile(r"\bunsafe\b")),
+    ("partial", re.compile(r"\bpartial\b")),
+    ("#eval", re.compile(r"(?m)^\s*#eval\b")),
+    ("@[extern", re.compile(r"@\[[^\]]*\bextern\b")),
+    ("@[implemented_by", re.compile(r"@\[[^\]]*\bimplemented_by\b")),
+)
+SECRET_PREFIX_PATTERNS: tuple[re.Pattern[str], ...] = (
+    re.compile(r"\bsk-[A-Za-z0-9_-]{12,}\b"),
+    re.compile(r"\bfish_[0-9a-fA-F]{16,}\b"),
+    re.compile(r"\bfugu[-_][A-Za-z0-9_-]{12,}\b", re.IGNORECASE),
+    re.compile(r"Bearer\s+[A-Za-z0-9._\-]{12,}"),
+)
+SECRET_ENV_MARKERS: tuple[str, ...] = ("KEY", "TOKEN", "SECRET", "PASSWORD")
+AXIOM_LINE_RE = re.compile(
+    r"^'([^']+)'\s+depends on axioms:\s+\[([^\]]*)\]\s*$"
+)
+AXIOM_NONE_RE = re.compile(r"^'([^']+)'\s+does not depend on any axioms\s*$")
+
+
+# ---------------------------------------------------------------------------
+# Domain Value Objects & Result Types
+# ---------------------------------------------------------------------------
+
+
+class ProviderKind(str, Enum):
+    OPENAI = "openai"
+    FUGU = "fugu"
+
+
+class WireProtocol(str, Enum):
+    RESPONSES = "responses"
+    CHAT_COMPLETIONS = "chat_completions"
+
+
+class PacketRole(str, Enum):
+    PROPOSER = "proposer"
+    OPPONENT = "opponent"
+    HYGIENE = "hygiene"
+
+
+@dataclass(frozen=True)
+class ProviderEndpoint:
+    provider: ProviderKind
+    wire: WireProtocol
+    base_url: str
+    api_key: str
+
+
+@dataclass(frozen=True)
+class PacketSpec:
+    packet_id: str
+    milestone: str
+    role: PacketRole
+    provider: ProviderKind
+    wire: WireProtocol
+    model: str
+    reasoning_effort: str | None
+    instructions: str
+    prompt: str
+    require_lean_check: bool
+    allowed_imports: tuple[str, ...]
+    require_zero_float_python: bool
+    max_repairs: int = 2
+    timeout_sec: int = 600
+    use_background: bool = False
+    poll_interval_sec: int = 10
+
+
+@dataclass(frozen=True)
+class TokenTelemetry:
+    input_tokens: int
+    output_tokens: int
+    reasoning_tokens: int
+    orchestration_input_tokens: int
+    orchestration_output_tokens: int
+    total_tokens: int
+
+    def to_json(self) -> JsonObject:
+        return {
+            "input_tokens": self.input_tokens,
+            "output_tokens": self.output_tokens,
+            "reasoning_tokens": self.reasoning_tokens,
+            "orchestration_input_tokens": self.orchestration_input_tokens,
+            "orchestration_output_tokens": self.orchestration_output_tokens,
+            "total_tokens": self.total_tokens,
+        }
+
+
+@dataclass(frozen=True)
+class WireCallSuccess:
+    response_id: str
+    raw_response_json: str
+    extracted_output_text: str
+    telemetry: TokenTelemetry
+
+
+@dataclass(frozen=True)
+class WireCallFailure:
+    error_kind: str
+    detail: str
+
+
+WireCallResult = WireCallSuccess | WireCallFailure
+
+
+@dataclass(frozen=True)
+class VerificationVerdict:
+    passed: bool
+    checked_theorems: tuple[str, ...]
+    axiom_census: dict[str, tuple[str, ...]]
+    zero_float_ast_ok: bool
+    diagnostics: str
+
+    def to_json(self) -> JsonObject:
+        return {
+            "passed": self.passed,
+            "checked_theorems": list(self.checked_theorems),
+            "axiom_census": {
+                k: list(v) for k, v in sorted(self.axiom_census.items())
+            },
+            "zero_float_ast_ok": self.zero_float_ast_ok,
+            "diagnostics": self.diagnostics,
+        }
+
+
+@dataclass(frozen=True)
+class AttemptRecord:
+    attempt_index: int
+    response_id: str
+    prompt_relpath: str
+    prompt_sha256: str
+    raw_output_relpath: str
+    raw_output_sha256: str
+    response_relpath: str
+    response_sha256: str
+    telemetry: TokenTelemetry
+    verification: VerificationVerdict
+
+    def to_json(self) -> JsonObject:
+        return {
+            "attempt_index": self.attempt_index,
+            "response_id": self.response_id,
+            "prompt_relpath": self.prompt_relpath,
+            "prompt_sha256": self.prompt_sha256,
+            "raw_output_relpath": self.raw_output_relpath,
+            "raw_output_sha256": self.raw_output_sha256,
+            "response_relpath": self.response_relpath,
+            "response_sha256": self.response_sha256,
+            "telemetry": self.telemetry.to_json(),
+            "verification": self.verification.to_json(),
+        }
+
+
+@dataclass(frozen=True)
+class PacketReceipt:
+    packet_id: str
+    milestone: str
+    role: str
+    provider: str
+    model: str
+    status: str
+    final_attempt_index: int
+    response_id: str
+    prompt_sha256: str
+    raw_output_sha256: str
+    attempts: tuple[AttemptRecord, ...]
+
+    def to_json(self) -> JsonObject:
+        return {
+            "packet_id": self.packet_id,
+            "milestone": self.milestone,
+            "role": self.role,
+            "provider": self.provider,
+            "model": self.model,
+            "status": self.status,
+            "final_attempt_index": self.final_attempt_index,
+            "response_id": self.response_id,
+            "prompt_sha256": self.prompt_sha256,
+            "raw_output_sha256": self.raw_output_sha256,
+            "attempts": [a.to_json() for a in self.attempts],
+        }
+
+
+# ---------------------------------------------------------------------------
+# Structured Output Schema (Shared Across OpenAI & Fugu)
+# ---------------------------------------------------------------------------
+
+DERIVATION_PROPOSAL_SCHEMA: JsonObject = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": [
+        "packet_id",
+        "claim_ids",
+        "lean_module_source",
+        "theorem_names",
+        "python_exact_witness",
+        "falsifier_gate",
+        "adversarial_notes",
+    ],
+    "properties": {
+        "packet_id": {"type": "string"},
+        "claim_ids": {"type": "array", "items": {"type": "string"}},
+        "lean_module_source": {"type": "string"},
+        "theorem_names": {"type": "array", "items": {"type": "string"}},
+        "python_exact_witness": {"type": "string"},
+        "falsifier_gate": {"type": "string"},
+        "adversarial_notes": {"type": "array", "items": {"type": "string"}},
+    },
+}
+
+
+# ---------------------------------------------------------------------------
+# LF Byte Custody & Secret Guard
+# ---------------------------------------------------------------------------
+
+
+def normalize_lf(text: str) -> str:
+    """Normalize CRLF and CR line endings to pure LF ('\\n')."""
+    return text.replace("\r\n", "\n").replace("\r", "\n")
+
+
+def sha256_lf_str(text: str) -> str:
+    """Compute SHA-256 over LF-normalized UTF-8 bytes."""
+    return hashlib.sha256(normalize_lf(text).encode("utf-8")).hexdigest()
+
+
+class SecretGuard:
+    """Scrubs and blocks API keys and secret prefixes prior to disk writes."""
+
+    def __init__(self, raw_secrets: Sequence[str]) -> None:
+        cleaned = sorted(
+            {s.strip() for s in raw_secrets if len(s.strip()) >= 8},
+            key=len,
+            reverse=True,
+        )
+        self._literals: tuple[str, ...] = tuple(cleaned)
+
+    def scrub(self, text: str) -> str:
+        out = text
+        for secret in self._literals:
+            out = out.replace(secret, "[REDACTED_ENV_SECRET]")
+        for pattern in SECRET_PREFIX_PATTERNS:
+            out = pattern.sub("[REDACTED_TOKEN_PREFIX]", out)
+        return out
+
+    def assert_clean(self, text: str, context_label: str) -> None:
+        for secret in self._literals:
+            if secret in text:
+                raise RuntimeError(
+                    f"SecretGuard blocked literal secret in {context_label}"
+                )
+        for pattern in SECRET_PREFIX_PATTERNS:
+            if pattern.search(text) is not None:
+                raise RuntimeError(
+                    f"SecretGuard blocked token prefix pattern in {context_label}"
+                )
+
+
+def write_lf_artifact(
+    path: Path, content: str, guard: SecretGuard, label: str
+) -> str:
+    """Scrub, assert zero secrets, write exact LF UTF-8 bytes, return SHA-256."""
+    scrubbed = normalize_lf(guard.scrub(content))
+    guard.assert_clean(scrubbed, label)
+    raw_bytes = scrubbed.encode("utf-8")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(raw_bytes)
+    return hashlib.sha256(raw_bytes).hexdigest()
+
+
+def load_dotenv_silent(dotenv_path: Path) -> dict[str, str]:
+    """Parse .env without echoing values or mutating existing process vars."""
+    parsed: dict[str, str] = {}
+    if not dotenv_path.is_file():
+        return parsed
+    raw = normalize_lf(dotenv_path.read_text(encoding="utf-8"))
+    for line in raw.splitlines():
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#") or "=" not in stripped:
+            continue
+        key, val = stripped.split("=", 1)
+        k = key.removeprefix("export ").strip()
+        v = val.strip().strip("'").strip('"')
+        if k:
+            parsed[k] = v
+    return parsed
+
+
+def locate_dotenv_paths(repo_root: Path) -> tuple[Path, ...]:
+    """Return candidate .env paths, falling back to git common-dir parent for worktrees."""
+    candidates: list[Path] = []
+    local_env = repo_root / ".env"
+    if local_env.is_file():
+        candidates.append(local_env)
+
+    try:
+        proc = subprocess.run(
+            ["git", "-C", str(repo_root), "rev-parse", "--git-common-dir"],
+            capture_output=True,
+            text=True,
+            timeout=10,
+            check=False,
+        )
+    except (FileNotFoundError, OSError, subprocess.TimeoutExpired):
+        proc = None
+
+    if proc is not None and proc.returncode == 0:
+        common_raw = proc.stdout.strip()
+        if common_raw:
+            common_dir = Path(common_raw)
+            if not common_dir.is_absolute():
+                common_dir = (repo_root / common_dir).resolve()
+            else:
+                common_dir = common_dir.resolve()
+            primary_env = common_dir.parent / ".env"
+            if primary_env.is_file() and primary_env not in candidates:
+                candidates.append(primary_env)
+
+    return tuple(candidates)
+
+
+def resolve_env_endpoints(
+    repo_root: Path,
+) -> tuple[dict[ProviderKind, ProviderEndpoint], SecretGuard]:
+    dotenv_vars: dict[str, str] = {}
+    # Load primary/common .env first, then let worktree-local .env override it.
+    for dotenv_path in reversed(locate_dotenv_paths(repo_root)):
+        dotenv_vars.update(load_dotenv_silent(dotenv_path))
+    merged: dict[str, str] = {**dotenv_vars, **dict(os.environ)}
+
+    secret_candidates: list[str] = []
+    for k, v in merged.items():
+        upper = k.upper()
+        if any(tok in upper for tok in SECRET_ENV_MARKERS):
+            secret_candidates.append(v)
+
+    guard = SecretGuard(secret_candidates)
+    endpoints: dict[ProviderKind, ProviderEndpoint] = {}
+
+    openai_key = merged.get("OPENAI_API_KEY", "").strip()
+    openai_base = (
+        merged.get("OPENAI_BASE_URL", "https://api.openai.com/v1")
+        .strip()
+        .rstrip("/")
+    )
+    if openai_key:
+        endpoints[ProviderKind.OPENAI] = ProviderEndpoint(
+            provider=ProviderKind.OPENAI,
+            wire=WireProtocol.RESPONSES,
+            base_url=openai_base,
+            api_key=openai_key,
+        )
+
+    fugu_key = (
+        merged.get("SAKANA_API_KEY", "").strip()
+        or merged.get("FUGU_API_KEY", "").strip()
+    )
+    fugu_base = (
+        merged.get("SAKANA_BASE_URL", "").strip()
+        or merged.get("FUGU_BASE_URL", "").strip()
+        or "https://api.sakana.ai/v1"
+    ).rstrip("/")
+    if fugu_key:
+        endpoints[ProviderKind.FUGU] = ProviderEndpoint(
+            provider=ProviderKind.FUGU,
+            wire=WireProtocol.RESPONSES,
+            base_url=fugu_base,
+            api_key=fugu_key,
+        )
+
+    return endpoints, guard
+
+
+# ---------------------------------------------------------------------------
+# JSON Validation & Wire Dispatch (OpenAI /v1/responses + Sakana Fugu)
+# ---------------------------------------------------------------------------
+
+
+def as_dict(val: object) -> dict[str, JsonValue] | None:
+    if isinstance(val, dict):
+        return val
+    return None
+
+
+def as_int(val: object, default: int = 0) -> int:
+    if isinstance(val, bool):
+        return default
+    if isinstance(val, int):
+        return val
+    return default
+
+
+def build_wire_payload(
+    spec: PacketSpec, active_prompt: str, wire: WireProtocol
+) -> JsonObject:
+    if wire == WireProtocol.RESPONSES:
+        payload: JsonObject = {
+            "model": spec.model,
+            "instructions": spec.instructions,
+            "input": active_prompt,
+            "store": True if spec.use_background else False,
+            "text": {
+                "format": {
+                    "type": "json_schema",
+                    "name": "chalmers_derivation_proposal",
+                    "strict": True,
+                    "schema": DERIVATION_PROPOSAL_SCHEMA,
+                }
+            },
+        }
+        if spec.use_background:
+            payload["background"] = True
+        if spec.reasoning_effort is not None:
+            payload["reasoning"] = {"effort": spec.reasoning_effort}
+        return payload
+
+    # Fallback OpenAI-compatible /chat/completions wire shape
+    chat_payload: JsonObject = {
+        "model": spec.model,
+        "messages": [
+            {"role": "system", "content": spec.instructions},
+            {"role": "user", "content": active_prompt},
+        ],
+        "response_format": {
+            "type": "json_schema",
+            "json_schema": {
+                "name": "chalmers_derivation_proposal",
+                "strict": True,
+                "schema": DERIVATION_PROPOSAL_SCHEMA,
+            },
+        },
+    }
+    if spec.reasoning_effort is not None:
+        chat_payload["reasoning_effort"] = spec.reasoning_effort
+    return chat_payload
+
+
+def extract_telemetry(resp_obj: Mapping[str, JsonValue]) -> TokenTelemetry:
+    usage = as_dict(resp_obj.get("usage")) or {}
+    in_tok = as_int(usage.get("input_tokens")) or as_int(
+        usage.get("prompt_tokens")
+    )
+    out_tok = as_int(usage.get("output_tokens")) or as_int(
+        usage.get("completion_tokens")
+    )
+    in_details = (
+        as_dict(usage.get("input_tokens_details"))
+        or as_dict(usage.get("prompt_tokens_details"))
+        or {}
+    )
+    out_details = (
+        as_dict(usage.get("output_tokens_details"))
+        or as_dict(usage.get("completion_tokens_details"))
+        or {}
+    )
+    reas_tok = as_int(out_details.get("reasoning_tokens"))
+    # Sakana Fugu emits orchestration_*_tokens inside *_tokens_details (and some gateways at top level).
+    orch_in = as_int(usage.get("orchestration_input_tokens")) or as_int(
+        in_details.get("orchestration_input_tokens")
+    )
+    orch_out = as_int(usage.get("orchestration_output_tokens")) or as_int(
+        out_details.get("orchestration_output_tokens")
+    )
+    total = as_int(usage.get("total_tokens")) or (
+        in_tok + out_tok + orch_in + orch_out
+    )
+    return TokenTelemetry(
+        input_tokens=in_tok,
+        output_tokens=out_tok,
+        reasoning_tokens=reas_tok,
+        orchestration_input_tokens=orch_in,
+        orchestration_output_tokens=orch_out,
+        total_tokens=total,
+    )
+
+
+def extract_output_text(
+    resp_obj: Mapping[str, JsonValue], wire: WireProtocol
+) -> str:
+    if wire == WireProtocol.RESPONSES:
+        top_text = resp_obj.get("output_text")
+        if isinstance(top_text, str) and top_text.strip():
+            return top_text
+        output_items = resp_obj.get("output")
+        if isinstance(output_items, list):
+            chunks: list[str] = []
+            for item in output_items:
+                item_dict = as_dict(item)
+                if item_dict is None or item_dict.get("type") != "message":
+                    continue
+                content_list = item_dict.get("content")
+                if not isinstance(content_list, list):
+                    continue
+                for part in content_list:
+                    part_dict = as_dict(part)
+                    if part_dict is None:
+                        continue
+                    ptype = part_dict.get("type")
+                    if ptype == "refusal":
+                        refusal_msg = part_dict.get("refusal", "Model refusal")
+                        raise ValueError(f"Model refusal: {refusal_msg}")
+                    if ptype in ("output_text", "text"):
+                        txt = part_dict.get("text")
+                        if isinstance(txt, str):
+                            chunks.append(txt)
+            if chunks:
+                return "\n".join(chunks)
+
+    choices = resp_obj.get("choices")
+    if isinstance(choices, list) and choices:
+        first = as_dict(choices[0]) or {}
+        msg = as_dict(first.get("message")) or {}
+        content = msg.get("content")
+        if isinstance(content, str) and content.strip():
+            return content
+
+    raise ValueError("Unable to locate text output in provider JSON response")
+
+
+def _http_json_request(
+    url: str,
+    api_key: str,
+    method: str,
+    body_bytes: bytes | None,
+    timeout_sec: float,
+    guard: SecretGuard,
+) -> dict[str, JsonValue] | WireCallFailure:
+    headers = {
+        "Authorization": f"Bearer {api_key}",
+        "Accept": "application/json",
+    }
+    if body_bytes is not None:
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(
+        url=url,
+        data=body_bytes,
+        method=method,
+        headers=headers,
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=max(1.0, timeout_sec)) as resp:
+            raw_bytes = resp.read()
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")
+        return WireCallFailure(
+            error_kind=f"HTTP_{exc.code}",
+            detail=guard.scrub(err_body)[:1200],
+        )
+    except urllib.error.URLError as exc:
+        return WireCallFailure(
+            error_kind="URL_ERROR",
+            detail=guard.scrub(str(exc.reason))[:800],
+        )
+    except TimeoutError as exc:
+        return WireCallFailure(
+            error_kind="TIMEOUT",
+            detail=guard.scrub(
+                str(exc) or f"Request timed out after {int(timeout_sec)}s"
+            )[:800],
+        )
+    except OSError as exc:
+        return WireCallFailure(
+            error_kind="IO_ERROR",
+            detail=guard.scrub(str(exc))[:800],
+        )
+
+    raw_text = normalize_lf(guard.scrub(raw_bytes.decode("utf-8")))
+    try:
+        parsed = json.loads(raw_text)
+    except json.JSONDecodeError as exc:
+        return WireCallFailure(
+            error_kind="INVALID_RESPONSE_JSON", detail=str(exc)
+        )
+
+    resp_dict = as_dict(parsed)
+    if resp_dict is None:
+        return WireCallFailure(
+            error_kind="NON_OBJECT_RESPONSE",
+            detail="Top-level provider response is not a JSON object",
+        )
+    return resp_dict
+
+
+def dispatch_http_call(
+    endpoint: ProviderEndpoint,
+    wire: WireProtocol,
+    payload: JsonObject,
+    timeout_sec: int,
+    guard: SecretGuard,
+    use_background: bool = False,
+    poll_interval_sec: int = 10,
+) -> WireCallResult:
+    if use_background and wire != WireProtocol.RESPONSES:
+        return WireCallFailure(
+            error_kind="INVALID_WIRE_OPTION",
+            detail="use_background=True requires wire='responses'",
+        )
+
+    route = (
+        "/responses" if wire == WireProtocol.RESPONSES else "/chat/completions"
+    )
+    url = f"{endpoint.base_url}{route}"
+    body_bytes = normalize_lf(
+        json.dumps(payload, ensure_ascii=False, indent=2)
+    ).encode("utf-8")
+
+    started = time.monotonic()
+    first = _http_json_request(
+        url=url,
+        api_key=endpoint.api_key,
+        method="POST",
+        body_bytes=body_bytes,
+        timeout_sec=float(timeout_sec),
+        guard=guard,
+    )
+    if isinstance(first, WireCallFailure):
+        return first
+    resp_dict = first
+
+    resp_id = resp_dict.get("id")
+    if not isinstance(resp_id, str) or not resp_id.strip():
+        return WireCallFailure(
+            error_kind="MISSING_RESPONSE_ID",
+            detail="Provider response lacked string 'id'",
+        )
+
+    if use_background:
+        poll_url = f"{endpoint.base_url}/responses/{resp_id}"
+        while resp_dict.get("status") in ("queued", "in_progress"):
+            elapsed = time.monotonic() - started
+            remaining = float(timeout_sec) - elapsed
+            if remaining <= 0.0:
+                return WireCallFailure(
+                    error_kind="BACKGROUND_TIMEOUT",
+                    detail=(
+                        f"Background response {resp_id} remained "
+                        f"'{resp_dict.get('status')}' after {timeout_sec}s"
+                    ),
+                )
+            time.sleep(min(float(max(1, poll_interval_sec)), remaining))
+            polled = _http_json_request(
+                url=poll_url,
+                api_key=endpoint.api_key,
+                method="GET",
+                body_bytes=None,
+                timeout_sec=min(60.0, max(5.0, float(timeout_sec) - (time.monotonic() - started))),
+                guard=guard,
+            )
+            if isinstance(polled, WireCallFailure):
+                return polled
+            resp_dict = polled
+
+        final_bg_status = resp_dict.get("status")
+        if final_bg_status != "completed":
+            return WireCallFailure(
+                error_kind=f"BACKGROUND_STATUS_{final_bg_status}",
+                detail=guard.scrub(json.dumps(resp_dict.get("error", final_bg_status)))[:1000],
+            )
+    elif wire == WireProtocol.RESPONSES:
+        sync_status = resp_dict.get("status")
+        if isinstance(sync_status, str) and sync_status != "completed":
+            return WireCallFailure(
+                error_kind=f"RESPONSE_STATUS_{sync_status}",
+                detail=guard.scrub(json.dumps(resp_dict.get("error", sync_status)))[:1000],
+            )
+
+    try:
+        out_text = normalize_lf(extract_output_text(resp_dict, wire))
+    except ValueError as exc:
+        return WireCallFailure(
+            error_kind="OUTPUT_EXTRACTION_ERROR", detail=str(exc)
+        )
+
+    canonical_resp = normalize_lf(
+        json.dumps(resp_dict, ensure_ascii=False, indent=2, sort_keys=True)
+    )
+    return WireCallSuccess(
+        response_id=resp_id,
+        raw_response_json=canonical_resp,
+        extracted_output_text=out_text,
+        telemetry=extract_telemetry(resp_dict),
+    )
+
+
+# ---------------------------------------------------------------------------
+# Deterministic Gate: JSON Schema + Zero-Float AST + Lean 4 Axiom Census
+# ---------------------------------------------------------------------------
+
+
+def validate_proposal_schema(raw_output_text: str) -> tuple[JsonObject | None, str]:
+    try:
+        parsed = json.loads(raw_output_text)
+    except json.JSONDecodeError as exc:
+        return None, f"Output text is not valid JSON: {exc}"
+
+    obj = as_dict(parsed)
+    if obj is None:
+        return None, "Output JSON root must be an object."
+
+    if jsonschema is not None:
+        try:
+            jsonschema.validate(instance=obj, schema=DERIVATION_PROPOSAL_SCHEMA)
+        except Exception as exc:  # jsonschema.ValidationError
+            return None, f"JSON Schema validation failed: {exc}"
+    else:
+        req_keys = {
+            "packet_id",
+            "claim_ids",
+            "lean_module_source",
+            "theorem_names",
+            "python_exact_witness",
+            "falsifier_gate",
+            "adversarial_notes",
+        }
+        if set(obj.keys()) != req_keys:
+            return (
+                None,
+                f"Exact required keys mismatch: got {sorted(obj.keys())}",
+            )
+
+    return obj, ""
+
+
+def check_zero_float_python_ast(py_source: str) -> tuple[bool, str]:
+    if not py_source.strip():
+        return True, ""
+    try:
+        tree = ast.parse(py_source)
+    except SyntaxError as exc:
+        return False, f"python_exact_witness SyntaxError: {exc}"
+
+    for node in ast.walk(tree):
+        if isinstance(node, ast.Constant) and isinstance(node.value, float):
+            return (
+                False,
+                f"Forbidden float literal {node.value!r} at line {node.lineno}",
+            )
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
+            if node.func.id == "float":
+                return (
+                    False,
+                    f"Forbidden float() constructor at line {node.lineno}",
+                )
+    return True, ""
+
+
+def sanitized_lean_env(lean_path_env: str | None) -> dict[str, str]:
+    """Build subprocess env for untrusted Lean code without API secret variables."""
+    env = {
+        k: v
+        for k, v in os.environ.items()
+        if not any(tok in k.upper() for tok in SECRET_ENV_MARKERS)
+    }
+    if lean_path_env:
+        env["LEAN_PATH"] = lean_path_env
+    return env
+
+
+def check_lean4_module(
+    lean_source: str,
+    theorem_names: Sequence[str],
+    allowed_imports: Sequence[str],
+    lean_bin: str,
+    lean_path_env: str | None,
+) -> tuple[bool, dict[str, tuple[str, ...]], str]:
+    normalized = normalize_lf(lean_source)
+    for label, pattern in FORBIDDEN_LEAN_PATTERNS:
+        if pattern.search(normalized) is not None:
+            return (
+                False,
+                {},
+                f"Forbidden Lean token '{label}' detected in proposal.",
+            )
+
+    allowed_set = set(allowed_imports) | {"Init"}
+    for line in normalized.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("import "):
+            imported = stripped.removeprefix("import ").strip().split()
+            for mod in imported:
+                if mod not in allowed_set:
+                    return (
+                        False,
+                        {},
+                        f"Disallowed Lean import '{mod}'; allowed: {sorted(allowed_set)}",
+                    )
+
+    if not theorem_names:
+        return False, {}, "Proposal declared zero theorem_names to verify."
+
+    probe_lines = [f"#print axioms {thm}" for thm in theorem_names]
+    probe_source = normalized + "\n\n" + "\n".join(probe_lines) + "\n"
+
+    env = sanitized_lean_env(lean_path_env)
+
+    with tempfile.TemporaryDirectory(prefix="chalmers_lean_gate_") as tmp_dir:
+        probe_file = Path(tmp_dir) / "ProposalProbe.lean"
+        probe_file.write_bytes(probe_source.encode("utf-8"))
+        try:
+            proc = subprocess.run(
+                [lean_bin, str(probe_file)],
+                capture_output=True,
+                text=True,
+                timeout=120,
+                env=env,
+                check=False,
+            )
+        except FileNotFoundError:
+            return (
+                False,
+                {},
+                f"Lean compiler binary '{lean_bin}' not found on PATH.",
+            )
+        except subprocess.TimeoutExpired:
+            return False, {}, "Lean 4 verification timed out after 120s."
+
+    combined_out = normalize_lf((proc.stdout or "") + "\n" + (proc.stderr or "")).strip()
+    if proc.returncode != 0:
+        return False, {}, combined_out[:3800]
+
+    census: dict[str, tuple[str, ...]] = {}
+    for line in combined_out.splitlines():
+        s = line.strip()
+        m_none = AXIOM_NONE_RE.match(s)
+        if m_none is not None:
+            census[m_none.group(1)] = ()
+            continue
+        m_ax = AXIOM_LINE_RE.match(s)
+        if m_ax is not None:
+            ax_list = tuple(
+                a.strip() for a in m_ax.group(2).split(",") if a.strip()
+            )
+            census[m_ax.group(1)] = ax_list
+
+    for thm in theorem_names:
+        if thm not in census:
+            return (
+                False,
+                census,
+                f"Missing '#print axioms' output for declared theorem '{thm}'.",
+            )
+        illegal = [a for a in census[thm] if a not in ALLOWED_LEAN_AXIOMS]
+        if illegal:
+            return (
+                False,
+                census,
+                f"Theorem '{thm}' uses disallowed axioms: {illegal}",
+            )
+
+    return True, census, "OK"
+
+
+def evaluate_proposal(
+    spec: PacketSpec,
+    raw_output_text: str,
+    lean_bin: str,
+    lean_path_env: str | None,
+) -> VerificationVerdict:
+    proposal, schema_err = validate_proposal_schema(raw_output_text)
+    if proposal is None:
+        return VerificationVerdict(
+            passed=False,
+            checked_theorems=(),
+            axiom_census={},
+            zero_float_ast_ok=False,
+            diagnostics=schema_err,
+        )
+
+    py_src = proposal.get("python_exact_witness")
+    py_text = py_src if isinstance(py_src, str) else ""
+    ast_ok = True
+    if spec.require_zero_float_python:
+        ast_ok, ast_err = check_zero_float_python_ast(py_text)
+        if not ast_ok:
+            return VerificationVerdict(
+                passed=False,
+                checked_theorems=(),
+                axiom_census={},
+                zero_float_ast_ok=False,
+                diagnostics=ast_err,
+            )
+
+    if not spec.require_lean_check:
+        return VerificationVerdict(
+            passed=True,
+            checked_theorems=(),
+            axiom_census={},
+            zero_float_ast_ok=ast_ok,
+            diagnostics="SCHEMA_AND_AST_OK",
+        )
+
+    lean_src_val = proposal.get("lean_module_source")
+    lean_src = lean_src_val if isinstance(lean_src_val, str) else ""
+    raw_thms = proposal.get("theorem_names")
+    thm_names: list[str] = []
+    if isinstance(raw_thms, list):
+        for item in raw_thms:
+            if isinstance(item, str) and item.strip():
+                thm_names.append(item.strip())
+
+    lean_ok, census, diag = check_lean4_module(
+        lean_source=lean_src,
+        theorem_names=thm_names,
+        allowed_imports=spec.allowed_imports,
+        lean_bin=lean_bin,
+        lean_path_env=lean_path_env,
+    )
+    return VerificationVerdict(
+        passed=lean_ok,
+        checked_theorems=tuple(thm_names),
+        axiom_census=census,
+        zero_float_ast_ok=ast_ok,
+        diagnostics=diag,
+    )
+
+
+# ---------------------------------------------------------------------------
+# 2-Strike Packet Runner & Receipt Verification
+# ---------------------------------------------------------------------------
+
+
+def build_repair_prompt(
+    original_prompt: str,
+    prior_raw_output: str,
+    diagnostics: str,
+    strike_num: int,
+    max_repairs: int,
+) -> str:
+    trimmed_diag = normalize_lf(diagnostics)[:3500]
+    trimmed_prev = normalize_lf(prior_raw_output)[:6000]
+    return (
+        f"{original_prompt}\n\n"
+        f"--- DETERMINISTIC GATE FAILURE (STRIKE {strike_num} OF {max_repairs}) ---\n"
+        "Your previous proposal failed local deterministic verification.\n"
+        "Fix ONLY the exact compiler/schema/axiom error below while keeping "
+        "0 Classical.choice, 0 sorryAx, and strict JSON Schema compliance.\n\n"
+        f"Previous JSON Proposal:\n{trimmed_prev}\n\n"
+        f"Exact Verifier Diagnostics:\n{trimmed_diag}\n"
+    )
+
+
+def execute_packet_with_repair_loop(
+    spec: PacketSpec,
+    endpoint: ProviderEndpoint,
+    run_root: Path,
+    repo_root: Path,
+    guard: SecretGuard,
+    lean_bin: str,
+    lean_path_env: str | None,
+) -> PacketReceipt:
+    packet_dir = run_root / spec.packet_id
+    attempts: list[AttemptRecord] = []
+    active_prompt = spec.prompt
+    final_status = "FAILED_VERIFICATION"
+
+    for attempt_idx in range(spec.max_repairs + 1):
+        attempt_dir = packet_dir / f"attempt_{attempt_idx:02d}"
+        wire_payload = build_wire_payload(spec, active_prompt, spec.wire)
+        rendered_prompt_str = json.dumps(
+            wire_payload, ensure_ascii=False, indent=2, sort_keys=True
+        )
+        prompt_path = attempt_dir / "rendered_prompt.json"
+        prompt_sha = write_lf_artifact(
+            prompt_path,
+            rendered_prompt_str + "\n",
+            guard,
+            f"{spec.packet_id}:prompt:{attempt_idx}",
+        )
+
+        wire_res = dispatch_http_call(
+            endpoint=endpoint,
+            wire=spec.wire,
+            payload=wire_payload,
+            timeout_sec=spec.timeout_sec,
+            guard=guard,
+            use_background=spec.use_background,
+            poll_interval_sec=spec.poll_interval_sec,
+        )
+
+        if isinstance(wire_res, WireCallFailure):
+            err_json = (
+                json.dumps(
+                    {
+                        "error_kind": wire_res.error_kind,
+                        "detail": wire_res.detail,
+                    },
+                    ensure_ascii=False,
+                    indent=2,
+                )
+                + "\n"
+            )
+            raw_out_path = attempt_dir / "raw_output.txt"
+            resp_path = attempt_dir / "response.json"
+            raw_sha = write_lf_artifact(
+                raw_out_path, err_json, guard, f"{spec.packet_id}:err_out"
+            )
+            resp_sha = write_lf_artifact(
+                resp_path, err_json, guard, f"{spec.packet_id}:err_resp"
+            )
+            verdict = VerificationVerdict(
+                passed=False,
+                checked_theorems=(),
+                axiom_census={},
+                zero_float_ast_ok=False,
+                diagnostics=f"{wire_res.error_kind}: {wire_res.detail}",
+            )
+            attempts.append(
+                AttemptRecord(
+                    attempt_index=attempt_idx,
+                    response_id="ERROR_NO_RESPONSE_ID",
+                    prompt_relpath=prompt_path.relative_to(repo_root).as_posix(),
+                    prompt_sha256=prompt_sha,
+                    raw_output_relpath=raw_out_path.relative_to(repo_root).as_posix(),
+                    raw_output_sha256=raw_sha,
+                    response_relpath=resp_path.relative_to(repo_root).as_posix(),
+                    response_sha256=resp_sha,
+                    telemetry=TokenTelemetry(0, 0, 0, 0, 0, 0),
+                    verification=verdict,
+                )
+            )
+            final_status = "WIRE_ERROR"
+            break
+
+        raw_out_path = attempt_dir / "raw_output.txt"
+        resp_path = attempt_dir / "response.json"
+        raw_sha = write_lf_artifact(
+            raw_out_path,
+            wire_res.extracted_output_text,
+            guard,
+            f"{spec.packet_id}:raw_output:{attempt_idx}",
+        )
+        resp_sha = write_lf_artifact(
+            resp_path,
+            wire_res.raw_response_json + "\n",
+            guard,
+            f"{spec.packet_id}:response:{attempt_idx}",
+        )
+
+        verdict = evaluate_proposal(
+            spec=spec,
+            raw_output_text=wire_res.extracted_output_text,
+            lean_bin=lean_bin,
+            lean_path_env=lean_path_env,
+        )
+        write_lf_artifact(
+            attempt_dir / "verification.json",
+            json.dumps(verdict.to_json(), ensure_ascii=False, indent=2) + "\n",
+            guard,
+            f"{spec.packet_id}:verification:{attempt_idx}",
+        )
+
+        attempts.append(
+            AttemptRecord(
+                attempt_index=attempt_idx,
+                response_id=wire_res.response_id,
+                prompt_relpath=prompt_path.relative_to(repo_root).as_posix(),
+                prompt_sha256=prompt_sha,
+                raw_output_relpath=raw_out_path.relative_to(repo_root).as_posix(),
+                raw_output_sha256=raw_sha,
+                response_relpath=resp_path.relative_to(repo_root).as_posix(),
+                response_sha256=resp_sha,
+                telemetry=wire_res.telemetry,
+                verification=verdict,
+            )
+        )
+
+        # Mirror terminal attempt to top-level <packet_dir>/ for flat-layout parity
+        write_lf_artifact(
+            packet_dir / "rendered_prompt.json",
+            rendered_prompt_str + "\n",
+            guard,
+            f"{spec.packet_id}:top_prompt",
+        )
+        write_lf_artifact(
+            packet_dir / "raw_output.txt",
+            wire_res.extracted_output_text,
+            guard,
+            f"{spec.packet_id}:top_raw_output",
+        )
+        write_lf_artifact(
+            packet_dir / "response.json",
+            wire_res.raw_response_json + "\n",
+            guard,
+            f"{spec.packet_id}:top_response",
+        )
+
+        if verdict.passed:
+            final_status = "VERIFIED"
+            break
+
+        if attempt_idx < spec.max_repairs:
+            active_prompt = build_repair_prompt(
+                original_prompt=spec.prompt,
+                prior_raw_output=wire_res.extracted_output_text,
+                diagnostics=verdict.diagnostics,
+                strike_num=attempt_idx + 1,
+                max_repairs=spec.max_repairs,
+            )
+
+    last = attempts[-1]
+    return PacketReceipt(
+        packet_id=spec.packet_id,
+        milestone=spec.milestone,
+        role=spec.role.value,
+        provider=spec.provider.value,
+        model=spec.model,
+        status=final_status,
+        final_attempt_index=last.attempt_index,
+        response_id=last.response_id,
+        prompt_sha256=last.prompt_sha256,
+        raw_output_sha256=last.raw_output_sha256,
+        attempts=tuple(attempts),
+    )
+
+
+def verify_swarm_receipt(
+    receipt_path: Path, repo_root: Path, guard: SecretGuard
+) -> tuple[bool, list[str]]:
+    """Verify disk bytes, LF discipline, response IDs, JSON validity, and zero secrets."""
+    errors: list[str] = []
+    if not receipt_path.is_file():
+        return False, [f"Receipt file not found: {receipt_path}"]
+
+    raw_receipt_bytes = receipt_path.read_bytes()
+    if b"\r\n" in raw_receipt_bytes:
+        errors.append(f"CRLF detected in receipt file {receipt_path}")
+
+    receipt_text = raw_receipt_bytes.decode("utf-8")
+    try:
+        guard.assert_clean(receipt_text, str(receipt_path))
+    except RuntimeError as exc:
+        errors.append(str(exc))
+
+    try:
+        data = as_dict(json.loads(receipt_text))
+    except json.JSONDecodeError as exc:
+        return False, [f"Receipt is not valid JSON: {exc}"]
+    if data is None:
+        return False, ["Receipt root is not a JSON object"]
+
+    if data.get("AuthorityEffect") != "None":
+        errors.append("Receipt must declare AuthorityEffect == 'None'")
+
+    manifest_rel = data.get("manifest_relpath")
+    manifest_sha = data.get("manifest_sha256")
+    if isinstance(manifest_rel, str) and isinstance(manifest_sha, str):
+        manifest_disk = repo_root / manifest_rel
+        if manifest_disk.is_file():
+            actual_manifest_sha = sha256_lf_str(
+                manifest_disk.read_text(encoding="utf-8")
+            )
+            if actual_manifest_sha != manifest_sha:
+                errors.append(
+                    f"Manifest SHA-256 mismatch on {manifest_rel} "
+                    f"(expected {manifest_sha}, got {actual_manifest_sha})"
+                )
+
+    packets = data.get("packets")
+    if not isinstance(packets, list) or not packets:
+        return False, ["Receipt contains zero packet records"]
+
+    for pkt in packets:
+        pkt_dict = as_dict(pkt)
+        if pkt_dict is None:
+            errors.append("Malformed packet entry in receipt")
+            continue
+        pid = str(pkt_dict.get("packet_id", "UNKNOWN"))
+        attempts = pkt_dict.get("attempts")
+        if not isinstance(attempts, list) or not attempts:
+            errors.append(f"{pid}: missing attempts list")
+            continue
+
+        for att in attempts:
+            att_dict = as_dict(att)
+            if att_dict is None:
+                continue
+            idx = att_dict.get("attempt_index")
+            verif_dict = as_dict(att_dict.get("verification")) or {}
+            attempt_passed = verif_dict.get("passed") is True
+
+            for field_path, field_sha in (
+                ("prompt_relpath", "prompt_sha256"),
+                ("raw_output_relpath", "raw_output_sha256"),
+                ("response_relpath", "response_sha256"),
+            ):
+                rel = att_dict.get(field_path)
+                expected_sha = att_dict.get(field_sha)
+                if not isinstance(rel, str) or not isinstance(expected_sha, str):
+                    errors.append(f"{pid}[{idx}]: missing {field_path}/{field_sha}")
+                    continue
+                disk_path = repo_root / rel
+                if not disk_path.is_file():
+                    errors.append(f"{pid}[{idx}]: missing artifact on disk {rel}")
+                    continue
+                raw_bytes = disk_path.read_bytes()
+                actual_sha = hashlib.sha256(raw_bytes).hexdigest()
+                if actual_sha != expected_sha:
+                    lf_sha = sha256_lf_str(raw_bytes.decode("utf-8", errors="replace"))
+                    if lf_sha == expected_sha:
+                        errors.append(
+                            f"{pid}[{idx}]: CRLF vs LF byte mismatch on {rel} "
+                            "(LF matches receipt, disk has CRLF)"
+                        )
+                    else:
+                        errors.append(
+                            f"{pid}[{idx}]: SHA-256 mismatch on {rel} "
+                            f"(expected {expected_sha}, got {actual_sha})"
+                        )
+                text_content = raw_bytes.decode("utf-8")
+                try:
+                    guard.assert_clean(text_content, rel)
+                except RuntimeError as exc:
+                    errors.append(str(exc))
+
+            # Verify response.json id parity
+            resp_rel = att_dict.get("response_relpath")
+            expected_id = att_dict.get("response_id")
+            if isinstance(resp_rel, str) and (repo_root / resp_rel).is_file():
+                try:
+                    resp_json = as_dict(
+                        json.loads((repo_root / resp_rel).read_text(encoding="utf-8"))
+                    )
+                except json.JSONDecodeError as exc:
+                    errors.append(f"{pid}[{idx}]: response.json invalid JSON ({exc})")
+                    resp_json = None
+                if resp_json is not None and expected_id != "ERROR_NO_RESPONSE_ID":
+                    if resp_json.get("id") != expected_id:
+                        errors.append(
+                            f"{pid}[{idx}]: response_id mismatch "
+                            f"({resp_json.get('id')} != {expected_id})"
+                        )
+
+            # Enforce JSON-object raw_output.txt on verified attempts (failed strikes may hold non-JSON)
+            out_rel = att_dict.get("raw_output_relpath")
+            if attempt_passed and isinstance(out_rel, str) and (repo_root / out_rel).is_file():
+                try:
+                    out_obj = as_dict(
+                        json.loads((repo_root / out_rel).read_text(encoding="utf-8"))
+                    )
+                except json.JSONDecodeError as exc:
+                    errors.append(
+                        f"{pid}[{idx}]: verified raw_output.txt invalid JSON ({exc})"
+                    )
+                    out_obj = None
+                if out_obj is None:
+                    errors.append(
+                        f"{pid}[{idx}]: verified raw_output.txt is not a JSON object"
+                    )
+
+    return len(errors) == 0, errors
+
+
+# ---------------------------------------------------------------------------
+# Manifest Parsing & Starter Template Generator
+# ---------------------------------------------------------------------------
+
+
+def parse_manifest(manifest_path: Path) -> tuple[str, tuple[PacketSpec, ...]]:
+    raw = as_dict(json.loads(manifest_path.read_text(encoding="utf-8")))
+    if raw is None:
+        raise ValueError("Manifest root must be a JSON object")
+    campaign = str(raw.get("campaign", "chalmers_monograph_wave10"))
+    raw_packets = raw.get("packets")
+    if not isinstance(raw_packets, list) or not raw_packets:
+        raise ValueError("Manifest requires non-empty 'packets' array")
+
+    specs: list[PacketSpec] = []
+    for item in raw_packets:
+        d = as_dict(item)
+        if d is None:
+            raise ValueError("Each packet entry must be an object")
+        eff = d.get("reasoning_effort")
+        imports_raw = d.get("allowed_imports", ["Init"])
+        allowed_imports = (
+            tuple(str(x) for x in imports_raw)
+            if isinstance(imports_raw, list)
+            else ("Init",)
+        )
+        specs.append(
+            PacketSpec(
+                packet_id=str(d["packet_id"]),
+                milestone=str(d.get("milestone", "M1b")),
+                role=PacketRole(str(d.get("role", "proposer"))),
+                provider=ProviderKind(str(d["provider"])),
+                wire=WireProtocol(str(d.get("wire", "responses"))),
+                model=str(d["model"]),
+                reasoning_effort=str(eff) if isinstance(eff, str) else None,
+                instructions=str(d["instructions"]),
+                prompt=str(d["prompt"]),
+                require_lean_check=bool(d.get("require_lean_check", True)),
+                allowed_imports=allowed_imports,
+                require_zero_float_python=bool(
+                    d.get("require_zero_float_python", True)
+                ),
+                max_repairs=as_int(d.get("max_repairs"), default=2),
+                timeout_sec=as_int(d.get("timeout_sec"), default=600),
+                use_background=bool(d.get("use_background", False)),
+                poll_interval_sec=max(1, as_int(d.get("poll_interval_sec"), default=10)),
+            )
+        )
+    return campaign, tuple(specs)
+
+
+def emit_sample_manifest(dest: Path, guard: SecretGuard) -> None:
+    sample: JsonObject = {
+        "campaign": "m1b_twolook_junction",
+        "packets": [
+            {
+                "packet_id": "01_proposer_fugu_ultra",
+                "milestone": "M1b",
+                "role": "proposer",
+                "provider": "fugu",
+                "wire": "responses",
+                "model": "fugu-ultra",
+                "reasoning_effort": "high",
+                "require_lean_check": True,
+                "allowed_imports": ["Init"],
+                "require_zero_float_python": True,
+                "max_repairs": 2,
+                "timeout_sec": 1800,
+                "instructions": (
+                    "You are a constructive Lean 4.33.0 formalizer (import Init only, "
+                    "0 Classical.choice, 0 sorryAx). Return strict JSON matching schema."
+                ),
+                "prompt": (
+                    "Formalize in Init-only Lean 4.33.0 the Fin 3 end-exchange-equivariant "
+                    "3-to-2 split-report obstruction (0/8 valid maps) and construct the "
+                    "Bool x Bool 4-to-2 equivariant witness with explicit return-copy choice."
+                ),
+            },
+            {
+                "packet_id": "02_opponent_openai_frontier",
+                "milestone": "M1b",
+                "role": "opponent",
+                "provider": "openai",
+                "wire": "responses",
+                "model": "gpt-6.2-sol",
+                "reasoning_effort": "high",
+                "require_lean_check": True,
+                "allowed_imports": ["Init"],
+                "require_zero_float_python": True,
+                "max_repairs": 2,
+                "timeout_sec": 600,
+                "instructions": (
+                    "You are Black Rod / Symmetry Hunter. Attempt to construct a counterexample "
+                    "or formalize a tighter U x Bool dark-copy lift boundary in Init-only Lean 4."
+                ),
+                "prompt": (
+                    "Test whether Look-1-to-Look-2 retained comparison on fixed (word, verdict) "
+                    "can exceed 1/2 without carried participant locus state, and formalize its "
+                    "U x Bool product-lift invariance."
+                ),
+            },
+            {
+                "packet_id": "03_hygiene_gpt54_mini",
+                "milestone": "M1b",
+                "role": "hygiene",
+                "provider": "openai",
+                "wire": "responses",
+                "model": "gpt-5.4-mini",
+                "reasoning_effort": "low",
+                "require_lean_check": False,
+                "allowed_imports": ["Init"],
+                "require_zero_float_python": True,
+                "max_repairs": 1,
+                "timeout_sec": 300,
+                "instructions": (
+                    "Audit claim-ledger scope and 4-point Claim Hygiene boundaries. "
+                    "Leave lean_module_source empty and theorem_names empty."
+                ),
+                "prompt": (
+                    "Audit UM-02, SD-07, and CH-01 wording so finite formal ceilings are strictly "
+                    "separated from unperformed human tabletop trials."
+                ),
+            },
+        ],
+    }
+    write_lf_artifact(
+        dest,
+        json.dumps(sample, ensure_ascii=False, indent=2) + "\n",
+        guard,
+        "sample_manifest",
+    )
+
+
+# ---------------------------------------------------------------------------
+# CLI Entrypoint
+# ---------------------------------------------------------------------------
+
+
+def main(argv: Sequence[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(
+        description="Deterministic multi-model derivation swarm for experiments/chalmers."
+    )
+    parser.add_argument(
+        "--mode",
+        choices=("run", "verify", "emit-sample-manifest"),
+        default="verify",
+    )
+    parser.add_argument(
+        "--repo-root",
+        type=Path,
+        default=Path(__file__).resolve().parents[4],
+        help="Path to omega_codex repository root (housing .env).",
+    )
+    parser.add_argument(
+        "--manifest",
+        type=Path,
+        default=Path("experiments/chalmers/manifests/m1b_swarm_manifest.json"),
+    )
+    parser.add_argument(
+        "--receipt",
+        type=Path,
+        default=None,
+        help="Explicit receipt path for --mode verify.",
+    )
+    parser.add_argument(
+        "--replay",
+        action="store_true",
+        help="Isolate outputs into runs/<campaign>_replay/ to preserve primary evidence.",
+    )
+    parser.add_argument("--max-workers", type=int, default=4)
+    parser.add_argument("--lean-bin", type=str, default="lean")
+    parser.add_argument("--lean-path", type=str, default=None)
+    args = parser.parse_args(argv)
+
+    repo_root: Path = args.repo_root.resolve()
+    endpoints, guard = resolve_env_endpoints(repo_root)
+
+    if args.mode == "emit-sample-manifest":
+        dest = (
+            args.manifest
+            if args.manifest.is_absolute()
+            else repo_root / args.manifest
+        )
+        emit_sample_manifest(dest, guard)
+        print(f"Wrote LF-normalized sample manifest to {dest}")
+        return 0
+
+    if args.mode == "verify":
+        if args.receipt is None:
+            print("Error: --receipt is required for --mode verify", file=sys.stderr)
+            return 2
+        rcpt = (
+            args.receipt
+            if args.receipt.is_absolute()
+            else repo_root / args.receipt
+        )
+        ok, errs = verify_swarm_receipt(rcpt, repo_root, guard)
+        if not ok:
+            for e in errs:
+                print(f"[FAIL] {e}", file=sys.stderr)
+            return 1
+        print(f"COMPLETED verification: {rcpt} (exact LF byte & digest parity)")
+        return 0
+
+    # --mode run
+    manifest_path = (
+        args.manifest
+        if args.manifest.is_absolute()
+        else repo_root / args.manifest
+    )
+    campaign, specs = parse_manifest(manifest_path)
+
+    missing_providers = {
+        s.provider for s in specs if s.provider not in endpoints
+    }
+    if missing_providers:
+        names = ", ".join(sorted(p.value for p in missing_providers))
+        print(
+            f"Missing API credentials in .env / environment for: {names} "
+            "(expected OPENAI_API_KEY and SAKANA_API_KEY / FUGU_API_KEY).",
+            file=sys.stderr,
+        )
+        return 2
+
+    chalmers_root = repo_root / "experiments" / "chalmers"
+    run_folder_name = f"{campaign}_replay" if args.replay else campaign
+    run_root = chalmers_root / "runs" / run_folder_name
+    receipt_suffix = "_replay_swarm_receipt.json" if args.replay else "_swarm_receipt.json"
+    receipt_out = chalmers_root / "evidence" / f"{campaign}{receipt_suffix}"
+
+    results_by_id: dict[str, PacketReceipt] = {}
+    with ThreadPoolExecutor(max_workers=max(1, args.max_workers)) as pool:
+        future_map: dict[Future[PacketReceipt], PacketSpec] = {
+            pool.submit(
+                execute_packet_with_repair_loop,
+                spec=s,
+                endpoint=endpoints[s.provider],
+                run_root=run_root,
+                repo_root=repo_root,
+                guard=guard,
+                lean_bin=args.lean_bin,
+                lean_path_env=args.lean_path,
+            ): s
+            for s in specs
+        }
+        for fut in as_completed(future_map):
+            pkt_receipt = fut.result()
+            results_by_id[pkt_receipt.packet_id] = pkt_receipt
+            print(
+                f"[{pkt_receipt.status}] {pkt_receipt.packet_id} "
+                f"({pkt_receipt.provider}:{pkt_receipt.model}, "
+                f"attempts={len(pkt_receipt.attempts)})"
+            )
+
+    ordered_receipts = [results_by_id[s.packet_id] for s in specs]
+    all_verified = all(r.status == "VERIFIED" for r in ordered_receipts)
+
+    swarm_receipt_obj: JsonObject = {
+        "AuthorityEffect": "None",
+        "schema_version": "1.0.0",
+        "campaign": campaign,
+        "replay_isolated": args.replay,
+        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
+        "manifest_relpath": manifest_path.relative_to(repo_root).as_posix(),
+        "manifest_sha256": sha256_lf_str(
+            manifest_path.read_text(encoding="utf-8")
+        ),
+        "overall_status": "COMPLETED" if all_verified else "PARTIAL_OR_FAILED",
+        "packet_count": len(ordered_receipts),
+        "verified_count": sum(1 for r in ordered_receipts if r.status == "VERIFIED"),
+        "packets": [r.to_json() for r in ordered_receipts],
+    }
+
+    write_lf_artifact(
+        receipt_out,
+        json.dumps(swarm_receipt_obj, ensure_ascii=False, indent=2) + "\n",
+        guard,
+        "swarm_receipt",
+    )
+
+    ok, errs = verify_swarm_receipt(receipt_out, repo_root, guard)
+    if not ok:
+        for e in errs:
+            print(f"[POST-RUN RECEIPT FAIL] {e}", file=sys.stderr)
+        return 1
+
+    print(f"Wrote & verified LF receipt: {receipt_out}")
+    return 0 if all_verified else 1
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

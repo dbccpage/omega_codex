@@ -1,0 +1,265 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.sustained_difference_calculus.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-22T07:41:29+00:00",
+  "generation_command": "py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py --write-receipt experiments/chalmers/evidence/sustained_difference_calculus_receipt.json",
+  "command": "py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py -v",
+  "python_version": "3.12.10",
+  "arithmetic_domain": "exact_int_bool_fraction_qsqrt2_qsqrt2i_only",
+  "zero_float_ast_verified": true,
+  "source_path": "experiments/chalmers/code/python/sustained_difference_calculus.py",
+  "source_sha256": "08251c3031f6c3bef4d2105863c551e6963fc4299f1e75d9998f3232bb33538f",
+  "generation_tests_run": 7,
+  "generation_tests_passed": 7,
+  "generation_test_names": [
+    "test_advance1_echo_and_presentation_hierarchy",
+    "test_advance2_unified_three_qubit_phase_record_clock_carrier",
+    "test_advance3_target_a_backward_span_and_target_b_defect",
+    "test_advance4_and_5_enacted_process_transport_and_action",
+    "test_advance6_participant_continuity_and_adverbial_binding",
+    "test_semantic_mutants_rejected",
+    "test_zero_float_and_test_hygiene_ast"
+  ],
+  "post_write_binding_check": {
+    "function": "verify_receipt_file",
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "command": "py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py -v",
+    "executed_during_generation": false,
+    "total_test_count": 9,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default"
+    ],
+    "all_test_names": [
+      "test_advance1_echo_and_presentation_hierarchy",
+      "test_advance2_unified_three_qubit_phase_record_clock_carrier",
+      "test_advance3_target_a_backward_span_and_target_b_defect",
+      "test_advance4_and_5_enacted_process_transport_and_action",
+      "test_advance6_participant_continuity_and_adverbial_binding",
+      "test_receipt_binding_when_present",
+      "test_semantic_mutants_rejected",
+      "test_write_receipt_custom_path_with_stale_default",
+      "test_zero_float_and_test_hygiene_ast"
+    ]
+  },
+  "audit_summary": {
+    "advance1": {
+      "pauli_basis_preserved_by_cnot_echo": 16,
+      "zz_idle_vs_echo_mid": [
+        "0",
+        "1"
+      ],
+      "disjoint_3q_linearizations_matched": 6,
+      "overlapping_same_site_commutes": false,
+      "c5_bridge_q_le_2_entries": 180,
+      "c5_plus1_to_minus1_stabilizers_all_flipped": true,
+      "c5_bell_local_assignments_checked": 1024,
+      "c5_bell_local_ceiling": 4,
+      "c5_bell_local_attaining_max_count": 192,
+      "c5_bell_quantum_value": "6",
+      "c5_bell_white_noise_threshold": "2/3",
+      "c5_bell_local_measurement_contexts": 4
+    },
+    "advance2": {
+      "phase_echo_y_q_actual_vs_projected_vs_classical": [
+        "1",
+        "0",
+        "0"
+      ],
+      "branch_flag_visibility_sq": "1",
+      "which_way_local_visibility_sq": "0",
+      "which_way_joint_contrast": "1",
+      "clock_explicit_mu8_state_angles": [
+        "0",
+        "pi/4",
+        "pi/2",
+        "3pi/4",
+        "pi"
+      ],
+      "clock_rational_cosine_only_angles": [
+        "pi/3",
+        "2pi/3"
+      ],
+      "clock_six_angles_v_sq": {
+        "0": "1",
+        "pi/4": "1/2 + (1/4)*sqrt(2)",
+        "pi/3": "3/4",
+        "pi/2": "1/2",
+        "2pi/3": "1/4",
+        "pi": "0"
+      },
+      "static_hold_collision": {
+        "scope_note": "static_hold_proper_time_only_travel_legs_owed",
+        "dtau_rindler": "1/4",
+        "dtau_schwarzschild": "1/4",
+        "rindler_v_sq": "1/2",
+        "schwarzschild_v_sq": "1/2",
+        "rindler_accel_ratio": "2/3",
+        "schwarzschild_accel_ratio": "49/216",
+        "rindler_kretschmann": "0",
+        "schwarzschild_kretschmann_r1": "2187/1024",
+        "schwarzschild_kretschmann_r2": "352947/4194304"
+      }
+    },
+    "advance3": {
+      "backward_closure_z_dims": [
+        2
+      ],
+      "backward_closure_z_work": {
+        "map_vec_apps": 2,
+        "rational_mults_before_elim": 512
+      },
+      "backward_closure_unitary_only_negative_control_dims": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "backward_closure_unitary_only_work": {
+        "map_vec_apps": 28,
+        "rational_mults_before_elim": 7168
+      },
+      "unitary_only_blind_pair_selective_probs_plus": [
+        "3/8",
+        "1/8",
+        "1/8",
+        "3/8"
+      ],
+      "unitary_only_blind_pair_selective_probs_minus": [
+        "1/8",
+        "3/8",
+        "3/8",
+        "1/8"
+      ],
+      "backward_closure_selective_dims": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "backward_closure_selective_steps": 4,
+      "backward_closure_selective_work": {
+        "map_vec_apps": 80,
+        "rational_mults_before_elim": 20480
+      },
+      "selective_branch_tree_ker_perp_leaf_probs": [
+        "1/4",
+        "1/4",
+        "0",
+        "1/2"
+      ],
+      "backward_closure_full_dims": [
+        2,
+        3,
+        5,
+        9,
+        13,
+        15,
+        16
+      ],
+      "backward_closure_full_steps": 6,
+      "backward_closure_full_work": {
+        "map_vec_apps": 315,
+        "rational_mults_before_elim": 80640
+      },
+      "codimension_bound_14_respected": true,
+      "linear_defect_rank": 2,
+      "linear_defect_gauge_covariant": true,
+      "section_sensitivity_rank_shift": [
+        1,
+        0
+      ],
+      "pi_nonlinear_yet_locally_covariant_non_max_mixed": true,
+      "bad_pi_dephase_mutant_rejected": true,
+      "active_vs_passive_score": [
+        "1",
+        "1/2"
+      ],
+      "active_independent_drift_score": "1/2",
+      "active_readout_noise_p1_10_score": "41/50"
+    },
+    "advance4_5": {
+      "s3_rep_homomorphism_pairs_checked": 36,
+      "interferometer_12d_regauge_pairs_verified": 36,
+      "interferometer_12d_commutator_p_plus_fwd_bwd_shadow": [
+        "1/2",
+        "1/2",
+        "1"
+      ],
+      "interferometer_12d_flag_z_expect": "-1",
+      "interferometer_12d_causal_swap_invariant": true,
+      "five_way_transport_calculated_signatures": {
+        "synchronization_coboundary": [
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "flat_twin_turnaround": [
+          false,
+          true,
+          true,
+          false,
+          false
+        ],
+        "rindler_static_hold": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "flat_noncontractible_holonomy": [
+          false,
+          true,
+          false,
+          false,
+          true
+        ],
+        "local_plaquette_curvature": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "coupled_action_k_star_species_a": "7/2",
+      "coupled_action_k_star_species_b": "2",
+      "mass_normalized_shift_equal_vs_unequal": [
+        "1/2",
+        "1/2",
+        "1/200"
+      ],
+      "rational_root_not_integer_witness": "-1/2",
+      "alpha_zero_dichotomy_verified": true
+    },
+    "advance6": {
+      "fission_vacuously_transitive_and_asymmetric": true,
+      "fission_sym_trans_extensions_all_force_lr": 1,
+      "merge_recoverable_vs_blocked_of_16": [
+        4,
+        12
+      ],
+      "token_2state_machines_enumerated_total": 32,
+      "token_2state_machines_fixed_s0": 16,
+      "token_2state_reread_separations": 0,
+      "enacted_locus_reread_vs_fresh": [
+        1,
+        2
+      ],
+      "freshness_resource_bits": {
+        "locus_id_bits_for_2_loci": 1,
+        "writable_stamp_bits_per_locus": 1
+      },
+      "freeze_thaw_separates_from_reload": true,
+      "adverbial_3modes_2scalar_all_collide": true
+    }
+  }
+}
