@@ -1,6 +1,8 @@
 //! Bounded F2 calculus: semantic counterexamples, Lean proof mutants and exact arithmetic agreement.
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{gate_on,Harness,Mutation};
-use codex_check_common::{repo_root,sha256_hex};
+use codex_check_common::repo_root;
 const L: Harness=Harness {prebuild:Some("WitnessedDifference.ActivationScore"),timeout:true,..Harness::new("lean4/WitnessedDifference/LocalCalculus.lean","LocalCalculusMutant.lean")};
 const A: Harness=Harness {prebuild:Some("WitnessedDifference.ActivationScore"),timeout:true,..Harness::new("lean4/WitnessedDifference/ActivationScore.lean","ActivationScoreMutant.lean")};
 const LM: &[Mutation]=&[
@@ -131,7 +133,7 @@ fn table()->String {
  let fresh=root.join(".lake/f2-comparison.tsv"); std::fs::write(&fresh,&good).unwrap();
  let run=|text:&str| {
  std::fs::write(&fresh,text).unwrap();
- let r=std::process::Command::new("lake").args(["env","lean","--run","dag/derivations/09_information/der_9126/evidence/CalculusOracle.lean"]).arg(&fresh).current_dir(&root).output().unwrap();
+ let r=std::process::Command::new("lake").args(["env","lean","--run","lean4/DerivationSources/09_information/der_9126/evidence/CalculusOracle.lean"]).arg(&fresh).current_dir(&root).output().unwrap();
  (r.status.success(),format!("{}{}",String::from_utf8_lossy(&r.stdout),String::from_utf8_lossy(&r.stderr)))
  };
  let r=run(&good);assert!(r.0,"{}",r.1); assert_eq!(r.1.trim(),"F2 VERIFIED: 48 rows; positive and negative nonzero increments");
@@ -147,6 +149,6 @@ fn table()->String {
 }
 #[test] fn source_custody_and_claim_ceiling(){
  let root=repo_root();let m:serde_json::Value=serde_json::from_slice(&std::fs::read(root.join("dag/derivations/09_information/der_9126/evidence/source_custody.json")).unwrap()).unwrap();
- for i in m["inputs"].as_array().unwrap(){let p=i["path"].as_str().unwrap();assert_eq!(sha256_hex(&std::fs::read(root.join(p)).unwrap()),i["sha256"].as_str().unwrap(),"{p}");}
+ for i in m["inputs"].as_array().unwrap(){lggr_custody::check_bytes(&root, i);}
  assert_eq!(m["complete_f2_import"],false);assert_eq!(m["lggr_deletion_eligible"],false);
 }

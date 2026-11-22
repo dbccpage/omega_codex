@@ -16,14 +16,49 @@ from __future__ import annotations
 import argparse
 import ast
 import hashlib
+import importlib.util
 import json
 import os
 import platform
 import re
 import subprocess
 import sys
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
+from types import ModuleType
+
+
+def _load_ghz_probe_module() -> ModuleType:
+    for key in (
+        "experiments.chalmers.code.python.unified_ghz_bell_probe",
+        "unified_ghz_bell_probe",
+    ):
+        existing = sys.modules.get(key)
+        if existing is not None:
+            return existing
+    try:
+        from experiments.chalmers.code.python import unified_ghz_bell_probe as pkg_mod
+
+        return pkg_mod
+    except ImportError:
+        pass
+    mod_name = "unified_ghz_bell_probe"
+    mod_path = Path(__file__).resolve().with_name("unified_ghz_bell_probe.py")
+    spec = importlib.util.spec_from_file_location(mod_name, mod_path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Unable to load {mod_path}")
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[mod_name] = mod
+    try:
+        spec.loader.exec_module(mod)
+    except Exception:
+        sys.modules.pop(mod_name, None)
+        raise
+    return mod
+
+
+verify_ghz_receipt_file = _load_ghz_probe_module().verify_receipt_file
 
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
@@ -66,6 +101,8 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/lean4/README.md",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
+    "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
+    "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
 )
 
 LINK_CHECK_EXPLICIT_FILES = (
@@ -94,6 +131,8 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
     "experiments/chalmers/docs/Chalmers_condensed.md",
+    "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
+    "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
     "experiments/chalmers/code/python/verify_paper.py",
     "experiments/chalmers/code/python/correction_carriers.py",
     "experiments/chalmers/code/python/classical_control.py",
@@ -248,7 +287,7 @@ def check_zero_float_ast() -> dict[str, object]:
     }
 
 
-def verify_wave2_python_receipts() -> dict[str, object]:
+def verify_wave2_python_receipts(sa_replay_tests_ran: int) -> dict[str, object]:
     ghz_receipt_path = CHALMERS_ROOT / "evidence" / "unified_ghz_bell_probe_receipt.json"
     sa_receipt_path = (
         CHALMERS_ROOT / "evidence" / "self_awareness_revision_audit_receipt.json"
@@ -258,31 +297,51 @@ def verify_wave2_python_receipts() -> dict[str, object]:
     if not sa_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 2B receipt: {sa_receipt_path}")
 
-    ghz_payload = json.loads(ghz_receipt_path.read_text(encoding="utf-8"))
-    if ghz_payload.get("status") != "PASS":
-        raise PackageGateError("unified_ghz_bell_probe_receipt.json status != PASS")
-    for rel, expected_sha in ghz_payload.get("sha256", {}).items():
-        target = REPO_ROOT / rel
-        if not target.exists() or sha256_file(target) != expected_sha:
-            raise PackageGateError(
-                f"SHA-256 mismatch in unified_ghz_bell_probe_receipt.json for {rel}"
-            )
+    try:
+        verify_ghz_receipt_file(ghz_receipt_path)
+    except ValueError as exc:
+        raise PackageGateError(str(exc)) from exc
 
     sa_payload = json.loads(sa_receipt_path.read_text(encoding="utf-8"))
     if sa_payload.get("status") != "PASS":
         raise PackageGateError(
             "self_awareness_revision_audit_receipt.json status != PASS"
         )
+    for legacy_key in ("tests_run", "tests_passed", "test_names"):
+        if legacy_key in sa_payload:
+            raise PackageGateError(
+                f"Ambiguous legacy key {legacy_key!r} in self_awareness_revision_audit_receipt.json"
+            )
     sa_src = REPO_ROOT / str(sa_payload.get("source_path", ""))
     if not sa_src.exists() or sha256_file(sa_src) != sa_payload.get("source_sha256"):
         raise PackageGateError(
             "SHA-256 mismatch in self_awareness_revision_audit_receipt.json"
         )
+    gen_run = sa_payload.get("generation_tests_run")
+    gen_passed = sa_payload.get("generation_tests_passed")
+    post_chk = sa_payload.get("post_write_binding_check")
+    replay_meta = sa_payload.get("full_suite_replay")
+    if (
+        gen_run != 8
+        or gen_passed != 8
+        or not isinstance(post_chk, dict)
+        or post_chk.get("verified_target_after_write") is not True
+        or not isinstance(replay_meta, dict)
+        or replay_meta.get("executed_during_generation") is not False
+        or replay_meta.get("total_test_count") != 10
+        or replay_meta.get("replay_only_test_count") != 2
+        or sa_replay_tests_ran != replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in self_awareness_revision_audit_receipt.json"
+        )
 
     return {
         "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
-        "self_awareness_tests_passed": int(sa_payload["tests_passed"]),
+        "self_awareness_generation_tests_passed": int(gen_passed),
+        "self_awareness_post_write_binding_verified": True,
+        "self_awareness_full_replay_tests_passed": int(sa_replay_tests_ran),
     }
 
 
@@ -449,7 +508,11 @@ def check_standalone_lean_modules(
             line_s = out_line.strip()
             if not line_s:
                 continue
-            stdout_lines.append(line_s)
+            if out_line.startswith("'") or not stdout_lines:
+                stdout_lines.append(line_s)
+            else:
+                stdout_lines[-1] = f"{stdout_lines[-1]} {line_s}"
+        for line_s in stdout_lines:
             m_none = re.fullmatch(
                 r"'([^']+)' does not depend on any axioms", line_s
             )
@@ -557,9 +620,20 @@ def check_standalone_lean_modules(
             "modules": receipt_module_entries,
         }
         lean_receipt_path.parent.mkdir(parents=True, exist_ok=True)
-        lean_receipt_path.write_text(
-            json.dumps(lean_receipt_payload, indent=2) + "\n", encoding="utf-8"
-        )
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            dir=lean_receipt_path.parent,
+            prefix=f".{lean_receipt_path.name}.",
+            suffix=".tmp",
+            delete=False,
+        ) as tmp_f:
+            tmp_f.write(json.dumps(lean_receipt_payload, indent=2) + "\n")
+            tmp_lean_path = Path(tmp_f.name)
+        try:
+            tmp_lean_path.replace(lean_receipt_path)
+        finally:
+            tmp_lean_path.unlink(missing_ok=True)
         lean_receipt = json.loads(lean_receipt_path.read_text(encoding="utf-8"))
 
     if lean_receipt.get("status") != "PASS":
@@ -799,7 +873,7 @@ def scan_claim_hygiene_and_terms() -> dict[str, object]:
     for rel in CLAIM_HYGIENE_MARKDOWN_FILES:
         path = REPO_ROOT / rel
         if not path.exists():
-            raise PackageGateError(f"Missing Markdown file for hygiene scan: {rel}")
+            raise PackageGateError(f"Missing file for hygiene scan: {rel}")
         text = path.read_text(encoding="utf-8")
         lines = text.splitlines()
 
@@ -897,12 +971,21 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
 
     executed: list[dict[str, object]] = []
     reunion_claim_rows_verified = 0
+    self_awareness_replay_tests_ran = 0
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
         if label == "reunion_check_paper.py":
             m = re.search(r"Verified\s+(\d+)\s+claim rows", str(res["stdout"]))
             if m:
                 reunion_claim_rows_verified = int(m.group(1))
+        if label == "self_awareness_revision_audit.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 10 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 10 non-skipped tests in self_awareness_revision_audit.py replay, got:\n{combined_out[-300:]}"
+                )
+            self_awareness_replay_tests_ran = int(m_ran.group(1))
         executed.append(
             {
                 "label": label,
@@ -917,6 +1000,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "suites_executed": len(executed),
         "verify_history_enabled": verify_history,
         "reunion_archive_claim_rows_verified": reunion_claim_rows_verified,
+        "self_awareness_replay_tests_ran": self_awareness_replay_tests_ran,
         "suites": executed,
     }
 
@@ -955,6 +1039,79 @@ def build_deterministic_summary(
     }
 
 
+def format_receipt_display_path(receipt_path: Path) -> str:
+    try:
+        return receipt_path.resolve().relative_to(REPO_ROOT).as_posix()
+    except ValueError:
+        return "<custom_path>"
+
+
+def has_raw_host_path(cmd: str) -> bool:
+    if str(REPO_ROOT) in cmd or REPO_ROOT.as_posix() in cmd:
+        return True
+    if re.search(r"[A-Za-z]:[\\/]", cmd):
+        return True
+    return any(tok in cmd for tok in ("/tmp/", "/var/", "/Users/", "/home/"))
+
+
+def verify_package_receipt_file(
+    receipt_path: Path,
+    tracked_sha256: dict[str, str],
+    det_summary: dict[str, object],
+) -> None:
+    if not receipt_path.is_file():
+        raise PackageGateError(f"Missing package receipt file: {receipt_path}")
+    existing = json.loads(receipt_path.read_text(encoding="utf-8"))
+    if (
+        existing.get("AuthorityEffect") != "None"
+        or existing.get("schema") != "omega_codex.chalmers.unified_package_receipt.v1"
+        or existing.get("status") != "PASS"
+    ):
+        raise PackageGateError(f"{receipt_path} header/status invalid")
+    cmd_line = existing.get("command_line")
+    if not isinstance(cmd_line, str) or not cmd_line.strip():
+        raise PackageGateError(f"{receipt_path} missing non-empty command_line")
+    if has_raw_host_path(cmd_line):
+        raise PackageGateError(
+            f"{receipt_path} command_line leaks raw host path: {cmd_line!r}"
+        )
+    file_count = existing.get("tracked_file_count")
+    if isinstance(file_count, bool) or file_count != len(tracked_sha256):
+        raise PackageGateError(
+            f"{receipt_path} tracked_file_count != {len(tracked_sha256)}"
+        )
+    if existing.get("tracked_sha256") != tracked_sha256:
+        raise PackageGateError(f"Tracked file SHA-256 mismatch against {receipt_path}")
+    expected_det = json.loads(json.dumps(det_summary))
+    if existing.get("verification_summary") != expected_det:
+        raise PackageGateError(f"Verification summary mismatch against {receipt_path}")
+
+
+def write_package_receipt_atomic(
+    receipt_path: Path,
+    payload: dict[str, object],
+    tracked_sha256: dict[str, str],
+    det_summary: dict[str, object],
+) -> None:
+    receipt_path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(
+        mode="w",
+        encoding="utf-8",
+        dir=receipt_path.parent,
+        prefix=f".{receipt_path.name}.",
+        suffix=".tmp",
+        delete=False,
+    ) as tmp_f:
+        tmp_f.write(json.dumps(payload, indent=2) + "\n")
+        tmp_path = Path(tmp_f.name)
+    try:
+        verify_package_receipt_file(tmp_path, tracked_sha256, det_summary)
+        tmp_path.replace(receipt_path)
+        verify_package_receipt_file(receipt_path, tracked_sha256, det_summary)
+    finally:
+        tmp_path.unlink(missing_ok=True)
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
@@ -982,8 +1139,10 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     try:
+        if args.write_receipt is not None and not str(args.write_receipt).strip():
+            raise PackageGateError("--write-receipt destination path must not be empty")
         pending_receipt = (
-            Path(args.write_receipt).resolve()
+            Path(str(args.write_receipt).strip()).resolve()
             if args.write_receipt is not None
             else None
         )
@@ -994,7 +1153,9 @@ def main(argv: list[str] | None = None) -> int:
         )
         hygiene_summary = scan_claim_hygiene_and_terms()
         python_suites = run_all_python_suites(verify_history=args.verify_history)
-        wave2_receipts = verify_wave2_python_receipts()
+        wave2_receipts = verify_wave2_python_receipts(
+            sa_replay_tests_ran=int(python_suites["self_awareness_replay_tests_ran"])
+        )
         lean_gate = check_standalone_lean_modules(
             write_lean_receipt=bool(args.write_lean_receipt)
         )
@@ -1011,11 +1172,16 @@ def main(argv: list[str] | None = None) -> int:
 
         if pending_receipt is not None:
             receipt_path = pending_receipt
+            display_out = format_receipt_display_path(receipt_path)
             cmd_parts = [
                 "py -3.12",
                 "experiments/chalmers/code/python/check_unified_package.py",
-                "--write-receipt",
             ]
+            if args.write_lean_receipt:
+                cmd_parts.append("--write-lean-receipt")
+            cmd_parts.append("--write-receipt")
+            if receipt_path != DEFAULT_RECEIPT_PATH.resolve():
+                cmd_parts.append(display_out)
             if args.verify_history:
                 cmd_parts.append("--verify-history")
             payload = {
@@ -1033,32 +1199,24 @@ def main(argv: list[str] | None = None) -> int:
                 "tracked_sha256": tracked_sha256,
                 "verification_summary": det_summary,
             }
-            receipt_path.parent.mkdir(parents=True, exist_ok=True)
-            receipt_path.write_text(
-                json.dumps(payload, indent=2) + "\n", encoding="utf-8"
+            write_package_receipt_atomic(
+                receipt_path=receipt_path,
+                payload=payload,
+                tracked_sha256=tracked_sha256,
+                det_summary=det_summary,
             )
             validate_markdown_links_and_anchors(pending_receipt_path=None)
-            receipt_mode_msg = (
-                f"Wrote receipt: {receipt_path.relative_to(REPO_ROOT).as_posix()}"
-            )
+            receipt_mode_msg = f"Wrote receipt: {display_out}"
         else:
             if not DEFAULT_RECEIPT_PATH.exists():
                 raise PackageGateError(
                     "Missing evidence/unified_package_receipt.json (run with --write-receipt to initialize)"
                 )
-            existing = json.loads(DEFAULT_RECEIPT_PATH.read_text(encoding="utf-8"))
-            if existing.get("status") != "PASS":
-                raise PackageGateError(
-                    "evidence/unified_package_receipt.json status != PASS"
-                )
-            if existing.get("tracked_sha256") != tracked_sha256:
-                raise PackageGateError(
-                    "Tracked file SHA-256 mismatch against evidence/unified_package_receipt.json"
-                )
-            if existing.get("verification_summary") != det_summary:
-                raise PackageGateError(
-                    "Verification summary mismatch against evidence/unified_package_receipt.json"
-                )
+            verify_package_receipt_file(
+                DEFAULT_RECEIPT_PATH,
+                tracked_sha256=tracked_sha256,
+                det_summary=det_summary,
+            )
             receipt_sha = sha256_file(DEFAULT_RECEIPT_PATH)
             receipt_mode_msg = (
                 f"Verified existing receipt: evidence/unified_package_receipt.json "
@@ -1100,7 +1258,7 @@ def main(argv: list[str] | None = None) -> int:
     )
     print(
         f"Claim Hygiene & Terms scan passed: 0 violations across "
-        f"{len(hygiene_summary['files_scanned'])} newly authored/edited Markdown files"
+        f"{len(hygiene_summary['files_scanned'])} newly authored/edited Markdown & YAML files"
     )
     print(f"Receipt custody: {receipt_mode_msg}")
     return 0

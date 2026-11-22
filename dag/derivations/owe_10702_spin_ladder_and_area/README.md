@@ -2,6 +2,8 @@
 
 **Grade 5 · Open proof obligation · Six-month research program**
 
+[Current campaign results, counterexamples and replay commands](campaign.md)
+
 There are two deliverables. First derive the squared raising coefficient `(j−m)(j+m+1)` from a finite carrier with exchange. Then specify an observation of a surface pierced by an edge and establish what would make its positive, dimensionless reading `√(j(j+1))`. The algebraic derivation can succeed even if the surface semantics remain open.
 
 ## Starting evidence and terms

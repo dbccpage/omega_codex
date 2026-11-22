@@ -21,10 +21,10 @@ fixtures are newly archived here. Published papers remain unchanged in LGGR.
 | C09: unsigned collision, signed separation | `unsigned_report_collision`, `signed_report_fiber_constant` | `recover_stream_collision`, `recover_tuple_collision`, `recover_signed_separation` |
 | C10: a prefix breach persists under extension | `prefix_breach_persists` | `recover_breach_persistence` |
 
-[HistoryRecovery.lean](HistoryRecovery.lean) compiles against the actual preserved
+[HistoryRecovery.lean](../../../../lean4/DerivationSources/08_succession/lggr_history_recovery/HistoryRecovery.lean) compiles against the actual preserved
 source definitions. It establishes absolute-value, endpoint, signed/unsigned
 report, query and predicate bridges before applying the canonical theorems.
-[Statements.lean](Statements.lean) prints the checked types; they are retained
+[Statements.lean](../../../../lean4/DerivationSources/08_succession/lggr_history_recovery/Statements.lean) prints the checked types; they are retained
 in the execution evidence. Ten result declarations depend only on `propext` and
 `Quot.sound`; the fixed tuple collision is axiom-free. No `sorryAx` or
 `Classical.choice` is accepted by the test. These are Int statements over arbitrary
@@ -48,7 +48,7 @@ already forces a nonnegative budget; its bridge adds no assumption.
 The test compares 23,436 cases (all histories over -2..2 of length 0..5, each
 budget -1..4), 117,180 one-state extensions, and every monitored step against
 the unchanged source. Independent i128 differences check first-violation indices.
-[Oracle.lean](Oracle.lean) independently reads the same cases and compares
+[Oracle.lean](../../../../lean4/DerivationSources/08_succession/lggr_history_recovery/Oracle.lean) independently reads the same cases and compares
 canonical/source reports, telescope, verdicts and post-step alert sequences.
 The operational monitor sequence has finite replay coverage; the universal Lean
 claim is mathematical prefix persistence, not a verified Rust state machine.

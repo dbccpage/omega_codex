@@ -439,7 +439,7 @@ mod tests {
                 "env",
                 "lean",
                 "--run",
-                "dag/derivations/09_information/der_9105/evidence/E1Oracle.lean",
+                "lean4/DerivationSources/09_information/der_9105/evidence/E1Oracle.lean",
             ])
             .arg(&fresh)
             .current_dir(&root)
@@ -512,7 +512,7 @@ mod tests {
                     "env",
                     "lean",
                     "--run",
-                    "dag/derivations/09_information/der_9105/evidence/E1Oracle.lean",
+                    "lean4/DerivationSources/09_information/der_9105/evidence/E1Oracle.lean",
                 ])
                 .arg(target)
                 .current_dir(&root)

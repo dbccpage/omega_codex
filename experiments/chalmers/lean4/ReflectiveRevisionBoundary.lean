@@ -761,6 +761,61 @@ theorem rung4_two_state_last_answer_mimic_minimal :
   · intro q xNoise vNoise
     rfl
 
+def padReportProb200 (r h b : Bool) : Int :=
+  100 + signInt r * (94 * signInt h * signInt b + 3 * signInt h + 2 * signInt b)
+
+def ballotSameProb100 (rA rB : Bool) : Int :=
+  51 + 48 * signInt rA * signInt rB
+
+def ballotMean100 (rA rB : Bool) : Int :=
+  2 + 96 * signInt rA * signInt rB
+
+def boothReportWeight800 (k r : Bool) : Int :=
+  let cell (l h : Bool) : Int := padReportProb200 r h (h == (l == k))
+  cell false false + cell false true + cell true false + cell true true
+
+def boothSwitchedWeight800 (k r : Bool) : Int :=
+  let cell (l h : Bool) : Int := signInt l * padReportProb200 r h (h == (l == k))
+  cell false false + cell false true + cell true false + cell true true
+
+def rawSameWeight64M (kA kB : Bool) : Int :=
+  let pair (rA rB : Bool) : Int :=
+    boothReportWeight800 kA rA * boothReportWeight800 kB rB * ballotSameProb100 rA rB
+  pair false false + pair false true + pair true false + pair true true
+
+def switchedBallotNum64M (kA kB : Bool) : Int :=
+  let pair (rA rB : Bool) : Int :=
+    boothSwitchedWeight800 kA rA * boothSwitchedWeight800 kB rB * ballotMean100 rA rB
+  pair false false + pair false true + pair true false + pair true true
+
+theorem raw_ballot_same_51_100_hides_phase :
+    (∀ k : Bool,
+      boothReportWeight800 k false = 400 ∧
+      boothReportWeight800 k true = 400) ∧
+    (∀ kA kB : Bool,
+      100 * rawSameWeight64M kA kB = 51 * 64000000 ∧
+      15625 * switchedBallotNum64M kA kB =
+        13254 * 64000000 * signInt kA * signInt kB) ∧
+    (∀ wPP wPM wMP wMM : Int,
+      100 *
+        (wPP * rawSameWeight64M true true +
+         wPM * rawSameWeight64M true false +
+         wMP * rawSameWeight64M false true +
+         wMM * rawSameWeight64M false false) =
+        51 * 64000000 * (wPP + wPM + wMP + wMM)) := by
+  refine ⟨?_, ?_, ?_⟩
+  · intro k
+    cases k <;> decide
+  · intro kA kB
+    cases kA <;> cases kB <;> decide
+  · intro wPP wPM wMP wMM
+    have hTT : rawSameWeight64M true true = 32640000 := by decide
+    have hTF : rawSameWeight64M true false = 32640000 := by decide
+    have hFT : rawSameWeight64M false true = 32640000 := by decide
+    have hFF : rawSameWeight64M false false = 32640000 := by decide
+    rw [hTT, hTF, hFT, hFF]
+    omega
+
 end Chalmers.ReflectiveRevisionBoundary
 
 #print axioms Chalmers.ReflectiveRevisionBoundary.eval_of_fn_policy4
@@ -791,3 +846,4 @@ end Chalmers.ReflectiveRevisionBoundary
 #print axioms Chalmers.ReflectiveRevisionBoundary.secret_gate_fault_separates_internal_probe_from_command_copier
 #print axioms Chalmers.ReflectiveRevisionBoundary.four_case_matched_movie_separates_joint_from_motor_and_frames
 #print axioms Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal
+#print axioms Chalmers.ReflectiveRevisionBoundary.raw_ballot_same_51_100_hides_phase

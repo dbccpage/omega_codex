@@ -2,6 +2,8 @@
 
 **Grade 5 · Open proof obligation · Six-month research program**
 
+[Current campaign results, counterexamples and replay commands](campaign.md)
+
 An instrument receives the two bytes `3C 3E` (`<>`). What entitles the parties to treat that event as one unordered occurrence with two distinct ends? A positive result would construct that interpretation from the stated presentation terms and preserve it under exchanging the ends. Choosing which end comes first is a separate operation.
 
 ## Starting evidence and terms

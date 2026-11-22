@@ -10,12 +10,12 @@ roots = ["AdmissionReplay", "Computation.TagColouring", "Handoffs.LggrForest.For
 
 [[lean_lib]]
 name = "RationalForest"
-srcDir = "dag/derivations/06_wdp/lggr_cochain_recovery"
+srcDir = "lean4/DerivationSources/06_wdp/lggr_cochain_recovery"
 roots = ["RationalForest"]
 
 [[lean_lib]]
 name = "MinimaxRecovery"
-srcDir = "dag/derivations/09_information/lggr_minimax_recovery"
+srcDir = "lean4/DerivationSources/09_information/lggr_minimax_recovery"
 roots = ["MinimaxRecovery"]
 
 [[lean_lib]]

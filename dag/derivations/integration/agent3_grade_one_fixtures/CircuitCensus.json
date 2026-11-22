@@ -6,9 +6,9 @@
     "lean4/Reasoning/FiniteProductObligations.lean": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/19L57G1/Diagonalization.lean": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
-    "dag/derivations/integration/shortlist_44/observer/ObserverHierarchy.lean": "ca40109dcc6947b14e3d3e7ea08f415a1071f1a42d61294bd65f386c9344a4c1",
-    "dag/derivations/integration/shortlist_44/observer/SeparationCapacity.lean": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
+    "lean4/DerivationSources/integration/recovered_sources/19L57G1/Diagonalization.lean": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
+    "lean4/DerivationSources/integration/shortlist_44/observer/ObserverHierarchy.lean": "ca40109dcc6947b14e3d3e7ea08f415a1071f1a42d61294bd65f386c9344a4c1",
+    "lean4/DerivationSources/integration/shortlist_44/observer/SeparationCapacity.lean": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
     "lean4/Reasoning/FiniteProductObligations.lean": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3",
     "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
     "lean4/WitnessedDifference/EditableChordSquare.lean": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
@@ -34,5 +34,5 @@
     "checked_circuit_dependencies": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d2eec9a7d3010ceca719a1f0f16f33b0340e2515def3d5f278d0e6da120376d7"
+  "scoped_lakefile_sha256": "d34de38d8ba6da7f22110cef8e33da8f045f5065aef5b2c378da355d9e486bfe"
 }

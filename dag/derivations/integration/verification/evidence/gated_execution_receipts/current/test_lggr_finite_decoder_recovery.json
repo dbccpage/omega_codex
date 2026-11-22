@@ -18,12 +18,12 @@
   "environment": {
     "OMEGA_TEST_LEAN_MUTATIONS": "1"
   },
-  "commit": "c9093c0202510d4b923dacf7a7db80bcdf6d1a1d",
+  "commit": "f05cfdffa2423bc6ebb62896ca91181dc8540e37",
   "worktree_clean_for_bound_files": true,
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
-  "rustc_version": "1.100.0",
+  "rustc_version": "1.99.0",
   "platform": "linux-x86_64",
-  "recorded_at": "2026-11-20T13:23:36+00:00",
+  "recorded_at": "2026-11-22T01:03:28+00:00",
   "exit_code": 0,
   "tests_run": 1,
   "failures": 0,
@@ -31,8 +31,8 @@
   "skipped": 0,
   "result": "PASS",
   "bound_sha256": {
-    "code/rust/src/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs": "f5d8329ec78563001579381b72664aba54fb9506b7eb5a95b41efc609a1161cb",
-    "dag/derivations/integration/lean_receipts/retention_and_refusal_verification.json": "379f1eb631580a967fd10384d973dad67447ed37f6bbb3e82fc66a69494c79b7",
+    "code/rust/src/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs": "ea0110ad54760843c0828f05dcb80f56b1c3e6b1867720c5eb3f6d61c0e1b786",
+    "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json": "379f1eb631580a967fd10384d973dad67447ed37f6bbb3e82fc66a69494c79b7",
     "lean4/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
     "lean4/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "lean4/RetentionAndRefusal.lean": "2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc",

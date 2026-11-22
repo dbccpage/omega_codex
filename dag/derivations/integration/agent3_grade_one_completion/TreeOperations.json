@@ -3,25 +3,25 @@
   "source": "lean4/Reasoning/GradeOne/TreeOperations.lean",
   "source_sha256": "f8e0405b6ecf5c596b897ffeb03877e7bd9a1dfce832e8269d3cf32eddc9471d",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -81,5 +81,5 @@
     ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/BoundaryRoles.lean",
   "source_sha256": "8991dba3febceec717e9ffc845f2c5a8a386735bdff83b55be1ff735b35cdfa1",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4/FiniteBoundary.lean": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -19,5 +19,5 @@
     "exact_closed_vanishes_laws": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

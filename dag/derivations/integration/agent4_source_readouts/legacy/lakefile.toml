@@ -4,7 +4,7 @@ buildDir = ".lake/agent4_legacy_readouts"
 
 [[lean_lib]]
 name = "OriginalKernel"
-srcDir = "dag/derivations/integration/recovered_sources/tfqm/legacy"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy"
 roots = ["PrimitiveDifference"]
 
 [[lean_lib]]

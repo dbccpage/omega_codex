@@ -54,7 +54,7 @@ files to the pinned LGGR revision, plus the active adapter and check inputs.
 
 The published LGGR root Lean edition differs from the older Omega archive.
 Its exact bytes are therefore preserved as an additional
-[source edition](der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean),
+[source edition](../../../lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean),
 SHA-256 dfd2fe96d17f33468f41c93e45b6a882ecce40eee502ebb0e3b903c952aa5ad0.
 The older Omega root remains unchanged at SHA-256
 841a9395e143ce7d50f38458dc3f265634dab872a21915c3c6cfbf1029c83778.
@@ -72,7 +72,7 @@ negative weights and bounded i128 arithmetic overflow are refused.
 
 The [comparison table](der_9104/evidence/comparison.tsv) covers all 8*8 ordered
 pairs of Boolean triples and all 5*5 pairs of weights from {0,1/3,1,5/2,7}:
-1600 cases. An actual [Lean oracle](der_9104/evidence/D4Oracle.lean) computes the
+1600 cases. An actual [Lean oracle](../../../lean4/DerivationSources/09_information/der_9104/evidence/D4Oracle.lean) computes the
 same fields using the existing Omega defect/count definitions and exact Rat
 arithmetic. The test executes Lean and compares every row, rather than only
 comparing two stored reports. Reversing observations reverses the pointwise

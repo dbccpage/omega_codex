@@ -1,5 +1,7 @@
 # Recovered Lean sources
 
+The [Lean source tree](../../../../lean4/DerivationSources/integration/recovered_sources) uses the relative module paths recorded below. The retrieval records and manifests are kept alongside this guide.
+
 These are reference copies for research, not imports into the Omega build and not an endorsement of their mathematical claims. Dependencies may be missing and versions may differ. No reconstruction or Lean build was attempted. SHA-256 hashes of the copied files are recorded in SHA256SUMS.txt.
 
 ## Archive sources

@@ -99,9 +99,9 @@ omega_dag:
     DER-11514:
       topic: Single-branch residual, harmonicity criterion and formal Gaussian witness
       graph_status: LEAN4_AND_RUST_VERIFIED
-      derivation: dag/derivations/10_quantum_intake/phase_kernels/der_11510_schrodinger_extensions.md
+      derivation: dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md
       lean: lean4/PhaseKernels/ClassicalBranchResidual.lean
-      receipt: dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json
+      receipt: dag/derivations/10_finite_qm_core/phase_kernels/classical_branch_residual/lean.json
       rust: code/rust/src/spine/information/phase_kernels/classical_branch_residual.rs
       cargo_test_target: {package: checks_g07, target: test_phase_kernels_m5_extensions}
       test_at_omega_comparison_base: https://github.com/dbccpage/omega_codex/blob/c9665e6c62639af8194830772e49c2aa2526c7df/code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs

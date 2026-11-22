@@ -14,5 +14,5 @@ roots = ["AutoPFinite.Boundary", "AutoPFinite.Core", "AutoPFinite.Relations", "A
 
 [[lean_lib]]
 name = "RegimeSources"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4"
 roots = ["Derivation.Basic", "Derivation.Bridge", "Derivation.Completion", "Derivation.Constitution", "Derivation.Erasure", "Derivation.HigherStructure", "Derivation.Inertia", "Derivation.InterpreterBoundary", "Derivation.PrimDiff", "Derivation.PrimitiveCore", "Derivation.PrimitivePassage", "Derivation.Refusal", "Derivation.RefusalFrontier", "Derivation.Represented"]

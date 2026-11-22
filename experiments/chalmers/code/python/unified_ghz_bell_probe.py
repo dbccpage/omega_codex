@@ -9,11 +9,16 @@ from __future__ import annotations
 
 import argparse
 import ast
+import contextlib
 import hashlib
+import importlib.util
 import inspect
+import io
 import json
+import re
 import subprocess
 import sys
+import tempfile
 import unittest
 from collections import Counter
 from dataclasses import dataclass
@@ -22,21 +27,38 @@ from fractions import Fraction
 from itertools import combinations, product
 from math import isqrt
 from pathlib import Path
+from types import ModuleType
 
-try:
-    from classical_control import classical_ensemble, probe_distribution
-    from correction_carriers import clock_intervals, erase, memory_history, probe_law
-except ImportError:
-    from experiments.chalmers.code.python.classical_control import (
-        classical_ensemble,
-        probe_distribution,
-    )
-    from experiments.chalmers.code.python.correction_carriers import (
-        clock_intervals,
-        erase,
-        memory_history,
-        probe_law,
-    )
+
+def _load_sibling_module(module_name: str) -> ModuleType:
+    for key in (module_name, f"experiments.chalmers.code.python.{module_name}"):
+        existing = sys.modules.get(key)
+        if existing is not None:
+            sys.modules.setdefault(module_name, existing)
+            return existing
+    mod_path = Path(__file__).resolve().with_name(f"{module_name}.py")
+    spec = importlib.util.spec_from_file_location(module_name, mod_path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Unable to load sibling module {module_name} from {mod_path}")
+    mod = importlib.util.module_from_spec(spec)
+    sys.modules[module_name] = mod
+    try:
+        spec.loader.exec_module(mod)
+    except Exception:
+        sys.modules.pop(module_name, None)
+        raise
+    return mod
+
+
+_CORRECTION_CARRIERS_MOD = _load_sibling_module("correction_carriers")
+_CLASSICAL_CONTROL_MOD = _load_sibling_module("classical_control")
+
+clock_intervals = _CORRECTION_CARRIERS_MOD.clock_intervals
+erase = _CORRECTION_CARRIERS_MOD.erase
+memory_history = _CORRECTION_CARRIERS_MOD.memory_history
+probe_law = _CORRECTION_CARRIERS_MOD.probe_law
+classical_ensemble = _CLASSICAL_CONTROL_MOD.classical_ensemble
+probe_distribution = _CLASSICAL_CONTROL_MOD.probe_distribution
 
 ZERO = Fraction(0, 1)
 ONE = Fraction(1, 1)
@@ -446,6 +468,129 @@ def ghz_quantum_born_table(
 
     avg_win = sum(win_by_input.values(), R_ZERO) / 4
     return table, win_by_input, avg_win
+
+
+def ghz_lossy_born_replay(
+    eta_a: Fraction,
+    eta_b: Fraction,
+    eta_c: Fraction,
+    cue_sign: int = 0,
+) -> tuple[dict[tuple[int, int], QSqrt2], QSqrt2]:
+    """Replay 32-cell GHZ Born table under independent outcome-independent detector efficiencies with bit-0 fallback."""
+    eta_a = _to_fraction(eta_a)
+    eta_b = _to_fraction(eta_b)
+    eta_c = _to_fraction(eta_c)
+    for val in (eta_a, eta_b, eta_c):
+        if not (ZERO <= val <= ONE):
+            raise ValueError(f"Detector efficiency out of [0, 1]: {val}")
+    table, _, _ = ghz_quantum_born_table(cue_sign)
+    win_by_input: dict[tuple[int, int], QSqrt2] = {}
+    for x, y in product(BITS, repeat=2):
+        cell_win = R_ZERO
+        for (a, b, c), born_prob in table[(x, y)].items():
+            for ia, ib, ic in product(BITS, repeat=3):
+                p_click = (
+                    (eta_a if ia == 1 else (ONE - eta_a))
+                    * (eta_b if ib == 1 else (ONE - eta_b))
+                    * (eta_c if ic == 1 else (ONE - eta_c))
+                )
+                rec_a = a if ia == 1 else 0
+                rec_b = b if ib == 1 else 0
+                rec_c = c if ic == 1 else 0
+                if ghz_winning_condition(x, y, rec_a, rec_b, rec_c, cue_sign):
+                    cell_win = cell_win + born_prob * p_click
+        win_by_input[(x, y)] = cell_win
+    avg_win = sum(win_by_input.values(), R_ZERO) / 4
+    closed_form = QSqrt2(
+        (4 + eta_a * eta_b + 2 * (ONE - eta_a) * (ONE - eta_b)) / 8,
+        (eta_a * eta_b * (ONE + eta_c)) / 16,
+    )
+    if avg_win != closed_form:
+        raise ValueError(
+            f"GHZ lossy replay deviated from closed form: {avg_win} != {closed_form}"
+        )
+    return win_by_input, avg_win
+
+
+def verify_ghz_detector_loss_threshold() -> dict[str, object]:
+    """Verify GHZ bit-0 fallback win rate at eta=1, eta=9/10 (< 3/4), and threshold bracket ~91.82%."""
+    eta_90 = Fraction(9, 10)
+    expected_90 = QSqrt2(Fraction(483, 800), Fraction(1539, 16_000))
+    win_in_s0_90, avg_s0_90 = ghz_lossy_born_replay(eta_90, eta_90, eta_90, 0)
+    win_in_s1_90, avg_s1_90 = ghz_lossy_born_replay(eta_90, eta_90, eta_90, 1)
+    if avg_s0_90 != expected_90 or avg_s1_90 != expected_90:
+        raise ValueError(
+            f"Unexpected eta=9/10 GHZ all-issued win rate: s0={avg_s0_90}, s1={avg_s1_90}"
+        )
+    if not (Fraction(739_779, 1_000_000) < avg_s0_90 < Fraction(739_780, 1_000_000)):
+        raise ValueError(f"Expected eta=9/10 GHZ win rate in (0.739779, 0.739780), got {avg_s0_90}")
+    if not (avg_s0_90 < Fraction(3, 4)):
+        raise ValueError("Expected eta=9/10 GHZ win rate below classical ceiling 3/4")
+
+    _, avg_ideal = ghz_lossy_born_replay(ONE, ONE, ONE, 0)
+    _, avg_ideal_s1 = ghz_lossy_born_replay(ONE, ONE, ONE, 1)
+    _, avg_zero = ghz_lossy_born_replay(ZERO, ZERO, ZERO, 0)
+    _, avg_zero_s1 = ghz_lossy_born_replay(ZERO, ZERO, ZERO, 1)
+    if (
+        avg_ideal != QSqrt2(Fraction(5, 8), EIGHTH)
+        or avg_ideal_s1 != avg_ideal
+        or avg_zero != QSqrt2(Fraction(3, 4), ZERO)
+        or avg_zero_s1 != avg_zero
+    ):
+        raise ValueError("Boundary efficiencies eta=1 or eta=0 failed")
+
+    # Asymmetric site efficiencies (eta_A != eta_B != eta_C): cue_sign cancels in 4-setting average
+    # even when (0, 1) and (1, 1) individual input win probabilities shift oppositely with cue_sign.
+    asym_in_s0, asym_avg_s0 = ghz_lossy_born_replay(
+        Fraction(19, 20), Fraction(9, 10), Fraction(4, 5), 0
+    )
+    asym_in_s1, asym_avg_s1 = ghz_lossy_born_replay(
+        Fraction(19, 20), Fraction(9, 10), Fraction(4, 5), 1
+    )
+    if asym_avg_s0 != asym_avg_s1:
+        raise ValueError("Asymmetric GHZ bit-0 fallback average depended on cue_sign")
+    if asym_in_s0[(0, 1)] == asym_in_s1[(0, 1)] or asym_in_s0[(1, 1)] == asym_in_s1[(1, 1)]:
+        raise ValueError("Expected nonzero all-miss cue_sign split on individual y=1 inputs")
+    _, asym_c0_s0 = ghz_lossy_born_replay(ONE, Fraction(9, 10), ZERO, 0)
+    _, asym_c0_s1 = ghz_lossy_born_replay(ONE, Fraction(9, 10), ZERO, 1)
+    if asym_c0_s0 != asym_c0_s1 or asym_c0_s0 != QSqrt2(
+        Fraction(49, 80), Fraction(9, 160)
+    ):
+        raise ValueError("Charlie zero-efficiency asymmetric GHZ check failed")
+
+    eta_lo = Fraction(918_195, 1_000_000)
+    eta_hi = Fraction(918_196, 1_000_000)
+    eta_9182 = Fraction(9_182, 10_000)
+    _, avg_lo = ghz_lossy_born_replay(eta_lo, eta_lo, eta_lo, 0)
+    _, avg_lo_s1 = ghz_lossy_born_replay(eta_lo, eta_lo, eta_lo, 1)
+    _, avg_hi = ghz_lossy_born_replay(eta_hi, eta_hi, eta_hi, 0)
+    _, avg_hi_s1 = ghz_lossy_born_replay(eta_hi, eta_hi, eta_hi, 1)
+    _, avg_9182 = ghz_lossy_born_replay(eta_9182, eta_9182, eta_9182, 0)
+    poly_lo = eta_lo * eta_lo * (ONE + eta_lo) * (ONE + eta_lo) - 2 * (4 - 3 * eta_lo) ** 2
+    poly_hi = eta_hi * eta_hi * (ONE + eta_hi) * (ONE + eta_hi) - 2 * (4 - 3 * eta_hi) ** 2
+    if avg_lo != avg_lo_s1 or avg_hi != avg_hi_s1:
+        raise ValueError("Threshold bracket depended on cue_sign")
+    if not (avg_lo < Fraction(3, 4) < avg_hi < avg_9182):
+        raise ValueError("Threshold bracket around 91.81958% failed on GHZ Born replay")
+    if not (poly_lo < ZERO < poly_hi):
+        raise ValueError("Exact polynomial threshold sign flip failed")
+
+    return {
+        "ideal_unit_efficiency_win": avg_ideal.format_exact(),
+        "eta_9_10_all_issued_win_s0": avg_s0_90.format_exact(),
+        "eta_9_10_all_issued_win_s1": avg_s1_90.format_exact(),
+        "eta_9_10_per_input_s0": {
+            f"{x}{y}": win_in_s0_90[(x, y)].format_exact() for x, y in product(BITS, repeat=2)
+        },
+        "eta_9_10_per_input_s1": {
+            f"{x}{y}": win_in_s1_90[(x, y)].format_exact() for x, y in product(BITS, repeat=2)
+        },
+        "eta_9_10_decimal_enclosure": ["739779/1000000", "739780/1000000"],
+        "eta_9_10_below_local_three_quarters": True,
+        "asymmetric_19_20_9_10_4_5_cue_invariant_win": asym_avg_s0.format_exact(),
+        "violation_threshold_formula": "(sqrt(19 + 22*sqrt(2)) - (1 + 3*sqrt(2))) / 2",
+        "violation_threshold_enclosure": [str(eta_lo), str(eta_hi)],
+    }
 
 
 def alice_probe_det(x: int) -> tuple[int, int]:
@@ -859,12 +1004,14 @@ def switched_pad_exact_models() -> dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2,
     )
 
     results: dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2, QSqrt2], QSqrt2, QSqrt2]] = {}
+    expected_raw_same = QSqrt2(Fraction(51, 100), ZERO)
     for name, raw_cells, report_fn in specs:
         m_cells: list[QSqrt2] = []
         for corr in raw_cells:
             inst_probs = {-1: bin_prob(-1, corr), 1: bin_prob(1, corr)}
             mass = R_ZERO
             switched = R_ZERO
+            raw_same = R_ZERO
             for ka, kb, sw_a, sw_b, ha, hb, ra, rb, dec in product(SIGNS, repeat=9):
                 downstream = (
                     Fraction(1, 32)
@@ -875,8 +1022,14 @@ def switched_pad_exact_models() -> dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2,
                 w = inst_probs[ka * kb] * downstream
                 mass = mass + w
                 switched = switched + w * (sw_a * sw_b * dec)
+                if dec == 1:
+                    raw_same = raw_same + w
             if mass != R_ONE:
                 raise ValueError(f"Conditional trial mass != 1 in {name}: {mass}")
+            if raw_same != expected_raw_same:
+                raise ValueError(
+                    f"Expected raw P(D=SAME) == 51/100 in {name}, got {raw_same}"
+                )
             m_cells.append(switched)
         cells_t = (m_cells[0], m_cells[1], m_cells[2], m_cells[3])
         c_d = cells_t[0] + cells_t[1] + cells_t[2] - cells_t[3]
@@ -1063,9 +1216,111 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
     if not (curved_cd_eta90 > max_abs_cd):
         raise ValueError("Expected eta=9/10 curved C_D to still exceed unattenuated 2|W|")
 
+    eta_asym_a = Fraction(9, 10)
+    eta_asym_b = Fraction(17, 20)
+    asym_rec = R_ZERO
+    p_same_asym = (R_ONE + corr_e00) * HALF
+    p_diff_asym = (R_ONE - corr_e00) * HALF
+    for ka, kb in product(SIGNS, repeat=2):
+        p_id = (p_same_asym if ka == kb else p_diff_asym) * HALF
+        for ia, ib in product(BITS, repeat=2):
+            p_cl = (eta_asym_a if ia == 1 else (ONE - eta_asym_a)) * (
+                eta_asym_b if ib == 1 else (ONE - eta_asym_b)
+            )
+            for xi_a, xi_b in product(SIGNS, repeat=2):
+                ra_rec = ka if ia == 1 else xi_a
+                rb_rec = kb if ib == 1 else xi_b
+                asym_rec = asym_rec + p_id * p_cl * QUARTER * (ra_rec * rb_rec)
+    if asym_rec != corr_e00 * (eta_asym_a * eta_asym_b):
+        raise ValueError("Asymmetric outcome-independent loss deviated from eta_A*eta_B*E_ideal")
+
+    sd_eta_a = ZERO
+    sd_eta_b = ZERO
+    sd_both = ZERO
+    sd_ideal_corr = ZERO
+    sd_rec_corr = ZERO
+    for ka, kb, xi_a, xi_b in product(SIGNS, repeat=4):
+        w_branch = Fraction(1, 16)
+        ia = 1 if ka == 1 else 0
+        ib = 1 if kb == 1 else 0
+        sd_eta_a += w_branch * ia
+        sd_eta_b += w_branch * ib
+        sd_both += w_branch * (ia * ib)
+        sd_ideal_corr += w_branch * (ka * kb)
+        ra_rec = ka if ia == 1 else xi_a
+        rb_rec = kb if ib == 1 else xi_b
+        sd_rec_corr += w_branch * (ra_rec * rb_rec)
+    if (sd_eta_a, sd_eta_b, sd_both, sd_ideal_corr, sd_rec_corr) != (
+        HALF,
+        HALF,
+        QUARTER,
+        ZERO,
+        QUARTER,
+    ):
+        raise ValueError("State-dependent click-on-plus countermodel check failed")
+
+    # Pairwise-independent XOR loss counterexample: I_A fair independent of (K_A, K_B),
+    # I_B = I_A iff K_A == K_B else 1 - I_A -> I_A perp I_B (joint 1/4), I_A perp (K_A, K_B),
+    # and I_B perp (K_A, K_B), yet (I_A, I_B) is not jointly independent of (K_A, K_B) and E_rec = 1/4!
+    pw_eta_a = ZERO
+    pw_eta_b = ZERO
+    pw_both = ZERO
+    pw_rec_corr = ZERO
+    for ka, kb, ia, xi_a, xi_b in product(SIGNS, SIGNS, BITS, SIGNS, SIGNS):
+        w_pw = Fraction(1, 32)
+        ib = ia if ka == kb else (1 - ia)
+        pw_eta_a += w_pw * ia
+        pw_eta_b += w_pw * ib
+        pw_both += w_pw * (ia * ib)
+        ra_rec = ka if ia == 1 else xi_a
+        rb_rec = kb if ib == 1 else xi_b
+        pw_rec_corr += w_pw * (ra_rec * rb_rec)
+    if (pw_eta_a, pw_eta_b, pw_both, pw_rec_corr) != (HALF, HALF, QUARTER, QUARTER):
+        raise ValueError("Pairwise-independent XOR detector-loss countermodel check failed")
+
+    for ka, kb in product(SIGNS, repeat=2):
+        same_cond = ZERO
+        switched_cond = ZERO
+        gen_same_cond = ZERO
+        gen_switched_cond = ZERO
+        e0_a, e0_b = Fraction(1, 20), Fraction(-1, 25)
+        d0, d_a, d_b = Fraction(1, 50), Fraction(1, 40), Fraction(-1, 50)
+        expected_gen_same = (
+            ONE + d0 + d_a * e0_a + d_b * e0_b + Fraction(24, 25) * e0_a * e0_b
+        ) * HALF
+        for sw_a, sw_b, ha, hb, ra, rb in product(SIGNS, repeat=6):
+            ba = ha * sw_a * ka
+            bb = hb * sw_b * kb
+            ea = Fraction(47, 50) * ha * ba + Fraction(3, 100) * ha + Fraction(2, 100) * ba
+            eb = Fraction(47, 50) * hb * bb + Fraction(3, 100) * hb + Fraction(2, 100) * bb
+            p_ra = (ONE + ra * ea) * HALF
+            p_rb = (ONE + rb * eb) * HALF
+            d_mean = Fraction(2, 100) + Fraction(96, 100) * ra * rb
+            p_same_d = (ONE + d_mean) * HALF
+            w_cfg = Fraction(1, 16) * p_ra * p_rb
+            same_cond += w_cfg * p_same_d
+            switched_cond += w_cfg * (sw_a * sw_b * d_mean)
+
+            ea_gen = e0_a + Fraction(47, 50) * ha * ba + Fraction(3, 100) * ha + Fraction(2, 100) * ba
+            eb_gen = e0_b + Fraction(47, 50) * hb * bb - Fraction(1, 50) * hb + Fraction(3, 100) * bb
+            p_ra_gen = (ONE + ra * ea_gen) * HALF
+            p_rb_gen = (ONE + rb * eb_gen) * HALF
+            d_mean_gen = d0 + d_a * ra + d_b * rb + Fraction(24, 25) * ra * rb
+            w_cfg_gen = Fraction(1, 16) * p_ra_gen * p_rb_gen
+            gen_same_cond += w_cfg_gen * ((ONE + d_mean_gen) * HALF)
+            gen_switched_cond += w_cfg_gen * (sw_a * sw_b * d_mean_gen)
+        if same_cond != Fraction(51, 100):
+            raise ValueError(f"Expected P(D=SAME | k_A={ka}, k_B={kb}) == 51/100, got {same_cond}")
+        if switched_cond != w_val * ka * kb:
+            raise ValueError(f"Expected E[ell_A*ell_B*D | k_A, k_B] == W*k_A*k_B, got {switched_cond}")
+        if gen_same_cond != expected_gen_same or gen_switched_cond != w_val * ka * kb:
+            raise ValueError("General nuisance-bias phase invariance / demodulation check failed")
+
     return {
         "bell_local_ceiling_2w": str(max_abs_cd),
         "noisy_rotor_benchmark_2wv": str(2 * w_val * v_val),
+        "raw_ballot_p_same_every_phase": "51/100",
+        "general_nuisance_bias_demodulated_exact": True,
         "shared_sign_countermodel_p_i": "0",
         "shared_sign_countermodel_paired_m00": paired_m00.format_exact(),
         "heldout_cov_shared_sign_vs_indep": [str(max_abs_cov_shared), str(max_abs_cov_indep)],
@@ -1074,6 +1329,10 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
         "missed_click_plus1_flat_cd_at_eta_9_10": str(det_plus1_flat_cd.a),
         "missed_click_fair_flat_cd_at_eta_9_10": "0",
         "missed_click_fair_curved_cd_at_eta_9_10": curved_cd_eta90.format_exact(),
+        "state_dependent_click_on_plus_e_ideal_vs_e_rec": [
+            str(sd_ideal_corr),
+            str(sd_rec_corr),
+        ],
     }
 
 
@@ -1086,6 +1345,7 @@ def build_verification_summary() -> dict[str, object]:
     max_local_1, count_3_1, count_4_1 = ghz_local_strategy_census(1)
     _, win_by_in_0, p_q_0 = ghz_quantum_born_table(0)
     _, _, p_q_1 = ghz_quantum_born_table(1)
+    ghz_loss_diag = verify_ghz_detector_loss_threshold()
     det_seq, seq_table_0, blocked_avg_0 = travelling_probe_sequential_tables(0)
     s_blind_seq = verify_s_blind_sequential_probe_ceiling()
     born_table_0, _, _ = ghz_quantum_born_table(0)
@@ -1122,6 +1382,7 @@ def build_verification_summary() -> dict[str, object]:
             "ghz_quantum_win_average_s0": p_q_0.format_exact(),
             "ghz_quantum_win_average_s1": p_q_1.format_exact(),
             "ghz_quantum_advantage_over_local": (p_q_0 - max_local_0).format_exact(),
+            "ghz_detector_loss_bit0_fallback": ghz_loss_diag,
             "travelling_probe_sequential_deterministic_win": str(det_seq),
             "travelling_probe_sequential_born_cells_matched": 32,
             "travelling_probe_s_blind_sequential_census": s_blind_seq,
@@ -1303,6 +1564,25 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         self.assertEqual(uncond_win / 4, QSqrt2(Fraction(5, 8), Fraction(1, 16)))
         self.assertLess(uncond_win / 4, Fraction(3, 4))
 
+        loss_diag = verify_ghz_detector_loss_threshold()
+        self.assertTrue(loss_diag["eta_9_10_below_local_three_quarters"])
+        self.assertEqual(
+            loss_diag["eta_9_10_all_issued_win_s0"],
+            "483/800 + (1539/16000)*sqrt(2)",
+        )
+        self.assertEqual(
+            loss_diag["eta_9_10_all_issued_win_s1"],
+            "483/800 + (1539/16000)*sqrt(2)",
+        )
+        self.assertEqual(
+            loss_diag["violation_threshold_enclosure"],
+            [str(Fraction(918_195, 1_000_000)), str(Fraction(918_196, 1_000_000))],
+        )
+        with self.assertRaises(ValueError):
+            ghz_lossy_born_replay(Fraction(-1, 10), ONE, ONE, 0)
+        with self.assertRaises(ValueError):
+            ghz_lossy_born_replay(ONE, Fraction(11, 10), ONE, 0)
+
     def test_stage2_travelling_probe_signaling_vs_spacelike(self) -> None:
         self.assertEqual(tuple(inspect.signature(charlie_probe_det).parameters), ("m_bc",))
         self.assertEqual(
@@ -1419,6 +1699,7 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         pad_diag = verify_pad_channel_and_matched_movie()
         self.assertEqual(pad_diag["bell_local_ceiling_2w"], "26508/15625")
         self.assertEqual(pad_diag["noisy_rotor_benchmark_2wv"], "649446/390625")
+        self.assertEqual(pad_diag["raw_ballot_p_same_every_phase"], "51/100")
         self.assertEqual(pad_diag["shared_sign_countermodel_p_i"], "0")
         self.assertEqual(pad_diag["heldout_cov_shared_sign_vs_indep"], ["1", "0"])
         self.assertEqual(pad_diag["two_case_blind_motor_shortcut_rate"], "1")
@@ -1429,6 +1710,9 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
             pad_diag["missed_click_plus1_flat_cd_at_eta_9_10"], "6627/390625"
         )
         self.assertEqual(pad_diag["missed_click_fair_flat_cd_at_eta_9_10"], "0")
+        self.assertEqual(
+            pad_diag["state_dependent_click_on_plus_e_ideal_vs_e_rec"], ["0", "1/4"]
+        )
         self.assertEqual(
             pad["qm_flat_clock"][0], (c_star, -c_star, -c_star, -c_star)
         )
@@ -1562,6 +1846,101 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
             self.assertEqual(dist_by_label[0], dist_by_label[1])
             self.assertEqual(sum(dist_by_label[0].values(), ZERO), ONE)
 
+        repo_root = Path(__file__).resolve().parents[4]
+        dotted_proc = subprocess.run(
+            [
+                sys.executable,
+                "-c",
+                (
+                    "import sys; p = list(sys.path); "
+                    "import experiments.chalmers.code.python.unified_ghz_bell_probe, "
+                    "experiments.chalmers.code.python.check_unified_package; "
+                    "raise SystemExit(0 if sys.path == p else 1)"
+                ),
+            ],
+            cwd=repo_root,
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(dotted_proc.returncode, 0, dotted_proc.stderr)
+
+        with tempfile.TemporaryDirectory() as tmp_dir_str:
+            tmp_dir = Path(tmp_dir_str)
+            out_rec = tmp_dir / "probe_receipt.json"
+            write_receipt(
+                out_rec,
+                f"py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py --write-receipt {out_rec}",
+            )
+            verify_receipt_file(out_rec)
+            written_payload = json.loads(out_rec.read_text(encoding="utf-8"))
+            self.assertIn("<custom_path>", str(written_payload["command_line"]))
+            self.assertNotIn(str(tmp_dir), str(written_payload["command_line"]))
+
+            verb_a, dest_a, cmd_a, targs_a = _parse_probe_cli(
+                ["--write-receipt", str(out_rec), "-v"], repo_root
+            )
+            self.assertEqual((verb_a, dest_a, targs_a), (2, out_rec.resolve(), []))
+            self.assertEqual(
+                cmd_a,
+                "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v --write-receipt <custom_path>",
+            )
+            verb_b, dest_b, cmd_b, targs_b = _parse_probe_cli(
+                ["-v", "--receipt-out", "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json"],
+                repo_root,
+            )
+            self.assertEqual(verb_b, 2)
+            self.assertEqual(targs_b, [])
+            self.assertEqual(
+                dest_b,
+                (repo_root / "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json").resolve(),
+            )
+            self.assertEqual(
+                cmd_b,
+                "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v --receipt-out experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
+            )
+
+            err_sink = io.StringIO()
+            for bad_cli in (
+                ["--write-receipt"],
+                ["--write-receipt", "-v"],
+                ["--receipt-out="],
+                ["--receipt-out", str(out_rec), "--write-receipt", str(tmp_dir / "other.json")],
+                ["--write-receipt", str(out_rec), "test_qsqrt2_ordered_field_axioms"],
+                ["--unknown-flag"],
+            ):
+                with contextlib.redirect_stderr(err_sink):
+                    with self.assertRaises(SystemExit):
+                        _parse_probe_cli(bad_cli, repo_root)
+
+            bad_host = json.loads(out_rec.read_text(encoding="utf-8"))
+            bad_host["command_line"] = "py -3.12 unified_ghz_bell_probe.py --write-receipt C:/temp/raw.json"
+            bad_host_path = tmp_dir / "bad_host.json"
+            bad_host_path.write_text(json.dumps(bad_host), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                verify_receipt_file(bad_host_path)
+
+            bad_sha = json.loads(out_rec.read_text(encoding="utf-8"))
+            bad_sha["sha256"] = {}
+            bad_sha_path = tmp_dir / "bad_sha.json"
+            bad_sha_path.write_text(json.dumps(bad_sha), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                verify_receipt_file(bad_sha_path)
+            bad_sum = json.loads(out_rec.read_text(encoding="utf-8"))
+            bad_sum["verification_summary"] = {}
+            bad_sum_path = tmp_dir / "bad_sum.json"
+            bad_sum_path.write_text(json.dumps(bad_sum), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                verify_receipt_file(bad_sum_path)
+
+
+TRACKED_RECEIPT_REL_PATHS = (
+    "experiments/chalmers/docs/unified_experiment_protocol.md",
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/chalmers/code/python/correction_carriers.py",
+    "experiments/chalmers/code/python/classical_control.py",
+)
+
 
 def _sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -1578,25 +1957,84 @@ def _git_head(repo_root: Path) -> str:
     return proc.stdout.strip()
 
 
+def _format_receipt_rel_or_placeholder(receipt_path: Path, repo_root: Path) -> str:
+    try:
+        return receipt_path.resolve().relative_to(repo_root).as_posix()
+    except ValueError:
+        return "<custom_path>"
+
+
+def _has_raw_host_path(cmd: str, repo_root: Path) -> bool:
+    if str(repo_root) in cmd or repo_root.as_posix() in cmd:
+        return True
+    if re.search(r"[A-Za-z]:[\\/]", cmd):
+        return True
+    return any(tok in cmd for tok in ("/tmp/", "/var/", "/Users/", "/home/"))
+
+
+def _sanitize_command_line(command_line: str, receipt_path: Path, repo_root: Path) -> str:
+    safe_target = _format_receipt_rel_or_placeholder(receipt_path, repo_root)
+    sanitized = command_line
+    resolved = receipt_path.resolve()
+    candidates = [
+        str(resolved),
+        resolved.as_posix(),
+        str(receipt_path),
+        receipt_path.as_posix(),
+    ]
+    for cand in candidates:
+        if cand and cand not in (".", "/"):
+            sanitized = sanitized.replace(cand, safe_target)
+    for root_str in (str(repo_root) + "\\", repo_root.as_posix() + "/", str(repo_root), repo_root.as_posix()):
+        if root_str:
+            sanitized = sanitized.replace(root_str, "")
+    return sanitized
+
+
+def verify_receipt_file(receipt_path: Path) -> None:
+    repo_root = Path(__file__).resolve().parents[4]
+    payload = json.loads(receipt_path.read_text(encoding="utf-8"))
+    exit_code_val = payload.get("exit_code")
+    if (
+        payload.get("status") != "PASS"
+        or isinstance(exit_code_val, bool)
+        or exit_code_val != 0
+    ):
+        raise ValueError(f"Receipt {receipt_path} status/exit_code invalid")
+    cmd_line = payload.get("command_line")
+    if not isinstance(cmd_line, str) or not cmd_line.strip():
+        raise ValueError(f"Receipt {receipt_path} missing non-empty command_line")
+    if _has_raw_host_path(cmd_line, repo_root):
+        raise ValueError(
+            f"Receipt {receipt_path} command_line leaks raw host path: {cmd_line!r}"
+        )
+    sha_map = payload.get("sha256")
+    if not isinstance(sha_map, dict) or set(sha_map) != set(TRACKED_RECEIPT_REL_PATHS):
+        raise ValueError(f"Receipt {receipt_path} sha256 keyset mismatch")
+    for rel in TRACKED_RECEIPT_REL_PATHS:
+        full = repo_root / rel
+        if not full.is_file() or _sha256_file(full) != sha_map[rel]:
+            raise ValueError(f"Receipt {receipt_path} SHA-256 mismatch for {rel}")
+    expected_summary = json.loads(json.dumps(build_verification_summary()))
+    if payload.get("verification_summary") != expected_summary:
+        raise ValueError(f"Receipt {receipt_path} verification_summary mismatch")
+
+
 def write_receipt(receipt_path: Path, command_line: str) -> None:
     repo_root = Path(__file__).resolve().parents[4]
-    tracked_rel_paths = (
-        "experiments/chalmers/docs/unified_experiment_protocol.md",
-        "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
-        "experiments/chalmers/code/python/correction_carriers.py",
-        "experiments/chalmers/code/python/classical_control.py",
-    )
+    safe_cmd = _sanitize_command_line(command_line, receipt_path, repo_root)
     sha256_map = {}
-    for rel in tracked_rel_paths:
+    for rel in TRACKED_RECEIPT_REL_PATHS:
         full = repo_root / rel
-        if full.exists():
-            sha256_map[rel] = _sha256_file(full)
+        if not full.is_file():
+            raise FileNotFoundError(f"Missing tracked receipt file: {rel}")
+        sha256_map[rel] = _sha256_file(full)
 
     payload = {
         "AuthorityEffect": "None",
         "status": "PASS",
         "timestamp_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "command_line": command_line,
+        "command_line": safe_cmd,
         "git_commit": _git_head(repo_root),
         "python_version": sys.version.split()[0],
         "exit_code": 0,
@@ -1604,27 +2042,94 @@ def write_receipt(receipt_path: Path, command_line: str) -> None:
         "verification_summary": build_verification_summary(),
     }
     receipt_path.parent.mkdir(parents=True, exist_ok=True)
-    receipt_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    with tempfile.NamedTemporaryFile(
+        mode="w",
+        encoding="utf-8",
+        dir=receipt_path.parent,
+        prefix=f".{receipt_path.name}.",
+        suffix=".tmp",
+        delete=False,
+    ) as tmp_f:
+        tmp_f.write(json.dumps(payload, indent=2) + "\n")
+        tmp_path = Path(tmp_f.name)
+    try:
+        verify_receipt_file(tmp_path)
+        tmp_path.replace(receipt_path)
+        verify_receipt_file(receipt_path)
+    finally:
+        tmp_path.unlink(missing_ok=True)
+
+
+def _parse_probe_cli(
+    raw_args: list[str], repo_root: Path
+) -> tuple[int, Path | None, str | None, list[str]]:
+    parser = argparse.ArgumentParser(prog="unified_ghz_bell_probe.py")
+    parser.add_argument("--receipt-out", dest="receipt_out", default=None)
+    parser.add_argument("--write-receipt", dest="write_receipt", default=None)
+    parser.add_argument("-v", "--verbose", action="store_true")
+    parser.add_argument("-q", "--quiet", action="store_true")
+    parser.add_argument("targets", nargs="*")
+    parsed = parser.parse_args(raw_args)
+
+    verbosity = 0 if parsed.quiet else (2 if parsed.verbose else 1)
+    out_a = parsed.receipt_out
+    out_b = parsed.write_receipt
+    for flag_label, val in (("--receipt-out", out_a), ("--write-receipt", out_b)):
+        if val is not None:
+            cleaned = str(val).strip()
+            if not cleaned or cleaned.startswith("-"):
+                parser.error(f"{flag_label} requires a destination path")
+
+    receipt_dest: Path | None = None
+    flag_used: str | None = None
+    if out_a is not None and out_b is not None:
+        res_a = Path(str(out_a).strip()).resolve()
+        res_b = Path(str(out_b).strip()).resolve()
+        if res_a != res_b:
+            parser.error("Conflicting paths given to --receipt-out and --write-receipt")
+        receipt_dest = res_b
+        flag_used = "--write-receipt"
+    elif out_b is not None:
+        receipt_dest = Path(str(out_b).strip()).resolve()
+        flag_used = "--write-receipt"
+    elif out_a is not None:
+        receipt_dest = Path(str(out_a).strip()).resolve()
+        flag_used = "--receipt-out"
+
+    targets = list(parsed.targets)
+    if receipt_dest is not None and targets:
+        parser.error("Receipt generation requires running the full test suite without target filters")
+
+    rel_cmd: str | None = None
+    if receipt_dest is not None and flag_used is not None:
+        rel_out = _format_receipt_rel_or_placeholder(receipt_dest, repo_root)
+        cmd_parts = ["py -3.12", "experiments/chalmers/code/python/unified_ghz_bell_probe.py"]
+        if parsed.verbose:
+            cmd_parts.append("-v")
+        cmd_parts.extend([flag_used, rel_out])
+        rel_cmd = " ".join(cmd_parts)
+
+    return verbosity, receipt_dest, rel_cmd, targets
 
 
 def main(argv: list[str] | None = None) -> int:
     raw_args = list(sys.argv[1:] if argv is None else argv)
-    parser = argparse.ArgumentParser(add_help=False)
-    parser.add_argument("--receipt-out", type=Path, default=None)
-    known, remaining = parser.parse_known_args(raw_args)
+    repo_root = Path(__file__).resolve().parents[4]
+    verbosity, receipt_dest, rel_cmd, targets = _parse_probe_cli(raw_args, repo_root)
 
-    suite = unittest.defaultTestLoader.loadTestsFromTestCase(UnifiedGhzBellProbeTests)
-    verbosity = 2 if ("-v" in remaining or "--verbose" in remaining) else 1
+    if targets:
+        suite = unittest.defaultTestLoader.loadTestsFromNames(
+            targets, module=sys.modules[__name__]
+        )
+    else:
+        suite = unittest.defaultTestLoader.loadTestsFromTestCase(UnifiedGhzBellProbeTests)
     runner = unittest.TextTestRunner(verbosity=verbosity)
     result = runner.run(suite)
-    if not result.wasSuccessful():
+    if not result.wasSuccessful() or result.testsRun == 0 or len(result.skipped) != 0:
         return 1
 
-    if known.receipt_out is not None:
-        rel_cmd = "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py " + " ".join(
-            raw_args
-        )
-        write_receipt(known.receipt_out, rel_cmd.strip())
+    if receipt_dest is not None and rel_cmd is not None:
+        write_receipt(receipt_dest, rel_cmd)
     return 0
 
 

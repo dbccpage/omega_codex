@@ -1,14 +1,15 @@
 //! Exact published carrier statements recovered through existing Omega proofs.
+use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use checks_g09::lean_mutation::{run_captured, Compiled};
 use std::{env, fs, path::Path, process::Command, time::{Duration, SystemTime, UNIX_EPOCH}};
-const DIR: &str = "dag/derivations/09_information/lggr_carrier_recovery";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_carrier_recovery";
 const ARCHIVE: &str = "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4";
 // These literals are bound by the standard execution receipt through this test file.
 // Editing a separate manifest cannot silently change the checked proof/oracle/source inputs.
 const PINNED_LF_INPUTS: &[(&str, &str)] = &[
-    ("dag/derivations/09_information/lggr_carrier_recovery/CarrierRecovery.lean", "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"),
-    ("dag/derivations/09_information/lggr_carrier_recovery/Oracle.lean", "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604"),
+    ("lean4/DerivationSources/09_information/lggr_carrier_recovery/CarrierRecovery.lean", "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e"),
+    ("lean4/DerivationSources/09_information/lggr_carrier_recovery/Oracle.lean", "ec4fa45b7111d3c93878707446a46b38d762cd435d41a9a2a7d7ea08bc588604"),
     ("lean4/WitnessedDifference/EvaluatorGluingDefect.lean", "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"),
     ("lean4/WitnessedDifference/FiberMinimaxAcceptor.lean", "6e521df06047e2ad80dae3c39c882ba9faae91211959609239429820d36d265b"),
     ("lean4/ZeroEquivalence.lean", "493f9d4a76a88e0a5648052346f773ff0ad1aa2d3d6d381c4eba2e0c6eb8085d"),
@@ -45,15 +46,15 @@ fn source_carrier_family_recovers_with_actual_lean() {
     raw_pins_match_archive();
     let root = repo_root();
     for (path, digest) in PINNED_LF_INPUTS {
-        let bytes = fs::read_to_string(root.join(path)).unwrap().replace("\r\n", "\n");
+        let bytes = fs::read_to_string(recorded_path(&root, path)).unwrap().replace("\r\n", "\n");
         assert_eq!(sha256_hex(bytes.as_bytes()), *digest, "receipt-bound input changed: {path}");
     }
     for (path, digest) in PINNED_RAW_SOURCES {
-        assert_eq!(sha256_hex(&fs::read(root.join(path)).unwrap()), *digest, "receipt-bound published source changed: {path}");
+        assert_eq!(sha256_hex(&fs::read(recorded_path(&root, path)).unwrap()), *digest, "receipt-bound published source changed: {path}");
     }
     let manifest: serde_json::Value = serde_json::from_slice(&fs::read(root.join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_recovery.json")).unwrap()).unwrap();
     for (path, expected) in manifest["inputs_sha256_lf"].as_object().unwrap() {
-        let source = fs::read_to_string(root.join(path)).unwrap().replace("\r\n", "\n");
+        let source = fs::read_to_string(recorded_path(&root, path)).unwrap().replace("\r\n", "\n");
         assert_eq!(sha256_hex(source.as_bytes()), expected.as_str().unwrap(), "changed checked input {path}");
     }
     for source in manifest["published_sources"].as_array().unwrap() {
@@ -69,9 +70,9 @@ fn source_carrier_family_recovers_with_actual_lean() {
         let object = scratch.join(format!("{name}.olean"));
         ok(lean(&root, &scratch, &["-R", ARCHIVE, "-o", object.to_str().unwrap(), source.to_str().unwrap()]), name);
     }
-    let source = root.join(DIR).join("CarrierRecovery.lean");
+    let source = root.join(LEAN_DIR).join("CarrierRecovery.lean");
     let object = scratch.join("CarrierRecovery.olean");
-    let proof = ok(lean(&root, &scratch, &["-R", DIR, "-o", object.to_str().unwrap(), source.to_str().unwrap()]), "recovery");
+    let proof = ok(lean(&root, &scratch, &["-R", LEAN_DIR, "-o", object.to_str().unwrap(), source.to_str().unwrap()]), "recovery");
     for name in ["from_to", "to_from", "bool_int_transport", "local_product_transport", "delta_transport", "recover_I1", "recover_I2", "recover_I3", "recover_I4", "recover_I5", "recover_I6", "recover_I7a"] {
         assert!(proof.contains(&format!("'LggrCarrierRecovery.{name}' does not depend on any axioms")), "{name}: {proof}");
     }
@@ -79,7 +80,7 @@ fn source_carrier_family_recovers_with_actual_lean() {
     assert!(!proof.contains("sorryAx"));
     fs::write(scratch.join("proof.txt"), &proof).unwrap();
     println!("{proof}");
-    let oracle = lean(&root, &scratch, &[&format!("{DIR}/Oracle.lean")]);
+    let oracle = lean(&root, &scratch, &[&format!("{LEAN_DIR}/Oracle.lean")]);
     fs::write(scratch.join("oracle-output.txt"), &oracle.out).unwrap();
     let observed = ok(oracle, "finite oracle");
     let mut expected = String::new();

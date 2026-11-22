@@ -116,7 +116,7 @@ Registered `lean4/WitnessedDifference/PowerChartSelector.lean` (27 theorems, cor
 
 ## Compression exists with no divisibility terms (Milestone 2)
 
-[DER-12202](atlas_claim_ledger.md#der-12202) discharges [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+[DER-12202](atlas_claim_ledger.md#der-12202) discharges [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp/maps_test/README.md).
 
 ReadoutDescent now carries four further statements, and the module receipt counts 20 theorems, propext only. A compression of (Z/N, step, mod d) onto (Z/m, step, mod d) exists iff m | N and (d | m or m = N), with no divisibility terms. Run 004 records 4,900 claims and 0 disagreements. Thirteen statement mutations of the module fail to compile. Nothing was deleted.
 
@@ -133,7 +133,7 @@ First slice toward a test civilization built from the cognitive warfare actors a
 
 ## Milestone 4.1: the diagonal retraction on Z[i] matrices
 
-[DER-12400](atlas_claim_ledger.md#der-12400), beside [DER-263](atlas_claim_ledger.md#der-263) and feeding [IMG-04](atlas_claim_ledger.md#img-04). [Derivation](../dag/derivations/10_quantum_intake/born_observer/der_12400_diagonal_retraction.md).
+[DER-12400](atlas_claim_ledger.md#der-12400), beside [DER-263](atlas_claim_ledger.md#der-263) and feeding [IMG-04](atlas_claim_ledger.md#img-04). [Derivation](../dag/derivations/10_finite_qm_core/born_observer/der_12400_diagonal_retraction.md).
 
 Registered `lean4/BornObserver/DiagonalRetraction.lean` (27 theorems, core only, axioms within propext and Quot.sound) and the Rust mirror `code/rust/src/spine/information/diagonal_retraction.rs`. Reading the diagonal after building a diagonal matrix gives the population back; the diagonal map is idempotent, additive, commutes with diagonal multiplication on both sides, is unchanged by diagonal unit phases and keeps positivity; the DER-263 phase sum equals its count |G|^n times the diagonal part, and determines it only for a nonempty phase list. Two fixtures mark the limits: the population report has no left inverse, and Hadamard conjugation descends to no map on populations. No Born reading is made; that is slice 4.2.
 ## Count the same observation once (Milestone 10.2)
@@ -150,19 +150,19 @@ Registered `lean4/Reasoning/ClaimTerms.lean` (19 theorems, core only, axioms wit
 
 ## Milestone 5.6: Euler step against Cayley step
 
-[DER-11507](atlas_claim_ledger.md#der-11507) and [DER-11508](atlas_claim_ledger.md#der-11508), with [OWE-9504](atlas_claim_ledger.md#owe-9504); discharges [OWE-4699](atlas_claim_ledger.md#owe-4699), [OWE-4705](atlas_claim_ledger.md#owe-4705), [OWE-4809](atlas_claim_ledger.md#owe-4809) and [OWE-4944](atlas_claim_ledger.md#owe-4944). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+[DER-11507](atlas_claim_ledger.md#der-11507) and [DER-11508](atlas_claim_ledger.md#der-11508), with [OWE-9504](atlas_claim_ledger.md#owe-9504); discharges [OWE-4699](atlas_claim_ledger.md#owe-4699), [OWE-4705](atlas_claim_ledger.md#owe-4705), [OWE-4809](atlas_claim_ledger.md#owe-4809) and [OWE-4944](atlas_claim_ledger.md#owe-4944). [Derivation](../dag/derivations/10_finite_qm_core/phase_kernels/README.md).
 
 Registered `lean4/PhaseKernels/CayleyStep.lean` (41 core theorems, axioms within propext and Quot.sound) and `lean4/PhaseKernels/TransferSums.lean` (16 core theorems, axioms within propext), with the Rust modules `cayley_step.rs` and `transfer_sums.rs` under `code/rust/src/spine/information/phase_kernels/`, 11 checks and 13 statement mutations. On a ring with an involution and a central i (the coefficient host, as terms): the Euler step 1 - i h has U* U = 1 + h h, so it keeps mass only when h h = 0; the Cayley step, given the stated inverse of 1 + i h, is unitary and keeps h exactly; the S-matrix satisfies T - T* = 2i T* T. The terms are met in F9 = (Z/3)[i]. For H = (3/2) Z + 2 X the Cayley step gives -i(3Z + 4X)/5 with flip weight 16/25. Signed closed-path sums are bounded by absolute ones, |Tr T^m| <= Tr |T|^m; the Euler transfer of two fermions on the triangle has eigenvalue -1/3 and six negative paths of 27. The inverse over Q(i) and the matrix model stay owed (OWE-9504). Known results; no novelty is claimed.
 
 ## Milestone 5.4: a potential and site-dependent costs
 
-[DER-11506](atlas_claim_ledger.md#der-11506), with [OWE-9503](atlas_claim_ledger.md#owe-9503). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+[DER-11506](atlas_claim_ledger.md#der-11506), with [OWE-9503](atlas_claim_ledger.md#owe-9503). [Derivation](../dag/derivations/10_finite_qm_core/phase_kernels/README.md).
 
 Registered `lean4/PhaseKernels/SiteCost.lean` (14 core theorems, axioms within propext and Quot.sound) with the Rust module `code/rust/src/spine/information/phase_kernels/site_cost.rs`, 8 checks and 5 statement mutations. When each row carries its own quadratic cost and each site a potential phase, distinct rows pair to zero exactly when the quadratic coefficient is the same mod p at every site and the shifted drift is a bijection of Z/p; the potential and the constant term drop out, so mass keeping does not select a potential. The destination-indexed coefficient is checked by census to p = 7 and stays owed. Known results; no novelty is claimed.
 
 ## Milestone 5: phase kernels and the Gauss-sum norm
 
-[DER-11500](atlas_claim_ledger.md#der-11500) through [DER-11505](atlas_claim_ledger.md#der-11505), with [OWE-9500](atlas_claim_ledger.md#owe-9500) through [OWE-9502](atlas_claim_ledger.md#owe-9502). [Derivation](../dag/derivations/10_quantum_intake/phase_kernels/README.md).
+[DER-11500](atlas_claim_ledger.md#der-11500) through [DER-11505](atlas_claim_ledger.md#der-11505), with [OWE-9500](atlas_claim_ledger.md#owe-9500) through [OWE-9502](atlas_claim_ledger.md#owe-9502). [Derivation](../dag/derivations/10_finite_qm_core/phase_kernels/README.md).
 
 Registered the phase-kernel results of PR #293 (moved from `phase_kernels_swarm/` to `lean4/PhaseKernels/`) and the new Gauss-sum norm, six core Lean modules with 87 theorems, axioms within propext and Quot.sound, and the Rust module `code/rust/src/spine/information/phase_kernels/` with 44 checks and 25 statement mutations. Lean checks that the quadratic step cost keeps mass at every odd prime and that a quadratic Gauss sum times its partner sum is p; the cycle period p; the reduced denominator of the phase per turn; bounded root-order censuses; and a p = 5 kernel that keeps mass outside the fixed-coordinate quadratic family. The converse for every odd prime, every modulus M, and place-dependent kernels beyond p = 5 stay owed. OWE-3123 stays open for prime powers and the sign law. Known results; no novelty is claimed.
 ## Milestone 6, slice 4: a one-component walk cannot mix
@@ -207,7 +207,7 @@ Registered `lean4/Computation/CheckSearchCost.lean` (38 theorems, core only, axi
 
 ## Maps test, first run (Milestone 2)
 
-[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp_presentation/maps_test/README.md).
+[DER-12200](atlas_claim_ledger.md#der-12200), with [OWE-10200](atlas_claim_ledger.md#owe-10200) and [OWE-10201](atlas_claim_ledger.md#owe-10201). Derivation: [maps test](../dag/derivations/06_wdp/maps_test/README.md).
 
 Added the Lean module OmegaCodex.ReadoutDescent (16 theorems, propext only), the Rust checker code/rust/src/presentation/maps_test.rs and its runner, and two run receipts. Run 001 checked 5,146 claims on Z/n, n <= 24, with no disagreement; off the terms all 216 descents with d not dividing m had m = n, which led to the general theorem mod_descends_iff_general, checked in run 002 (5,673 claims, no disagreement). Nothing was deleted.
 
@@ -384,7 +384,7 @@ Added the finite prefix bound, the total-descent negation, checked Bool-pair arc
 
 ## Cheap phases: which booked phases simulate cheaply
 
-[DER-9820 to DER-9824](atlas_claim_ledger.md#der-9820) · [Derivation](../dag/derivations/10_quantum_intake/cheap_phases/README.md).
+[DER-9820 to DER-9824](atlas_claim_ledger.md#der-9820) · [Derivation](../dag/derivations/10_finite_qm_core/cheap_phases/README.md).
 
 Registered the five cheap-phases Lean modules (attack plan M1 to M5) under `lean4/CheapPhases/`, one node each, with receipts (79 theorems, axioms within propext and Quot.sound), a Rust replay that extends the stabilizer-weight check to four registers, and two statement mutations per module. Recovered from the booked half steps, not imported: the single-qubit Clifford group (24 classes, 6 pointing rays), Sp(4, F2) (720), Gottesman-Knill weights (6 and 60 states in Lean; 1080 and 36720 in Rust), the T boundary (H T has infinite order, for every power), and the qutrit Wigner fixtures (12 gluing tables, negative mass 1/3 and 2/9 past them). Status: known results, verified; no novelty is claimed. The complexity reading past the boundary stays conditional and cited.
 
@@ -408,9 +408,9 @@ On 16 November 2026 H3V7N5QF was frozen at pin `e38945d146faaa2c60dcae96cb6b6c6c
 
 ## Booked-phase modules registered as known results
 
-[DER-9800 to DER-9818](atlas_claim_ledger.md#der-9800) · [Derivation](../dag/derivations/10_quantum_intake/booked_phase_registered/README.md).
+[DER-9800 to DER-9818](atlas_claim_ledger.md#der-9800) · [Derivation](../dag/derivations/10_finite_qm_core/booked_phase_registered/README.md).
 
-Registered the 18 booked-phase Lean modules kept in `dag/derivations/10_quantum_intake/booked_phase/` as namespaced copies under `lean4/BookedPhase/`, one node each, with fresh receipts (385 theorems, axioms within propext and Quot.sound), a Rust replay and one statement mutation per module. Status: known results, verified; the referees found no new mathematics (booking size is linear rank or strength, the lower bounds are slice-rank criteria, the equivalence tests are the stabilizer/Choi test). DER-9818 is new: checked wrappers that return a typed invalid verdict for malformed circuits, added after the external review of PR #257. The kept folder is pinned by a retention test, and its scripts are executable again.
+Registered the 18 booked-phase Lean modules kept in `dag/derivations/10_finite_qm_core/booked_phase/` as namespaced copies under `lean4/BookedPhase/`, one node each, with fresh receipts (385 theorems, axioms within propext and Quot.sound), a Rust replay and one statement mutation per module. Status: known results, verified; the referees found no new mathematics (booking size is linear rank or strength, the lower bounds are slice-rank criteria, the equivalence tests are the stabilizer/Choi test). DER-9818 is new: checked wrappers that return a typed invalid verdict for malformed circuits, added after the external review of PR #257. The kept folder is pinned by a retention test, and its scripts are executable again.
 
 ## Rational form transport and the coordinate square criterion
 

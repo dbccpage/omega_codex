@@ -1,0 +1,11 @@
+{
+  "A": [
+    {"frame":"3c3e","receipt_scope":0,"table_scope":0,"bits":[false,true],"index":[0,1],"report":[false,true]}
+  ],
+  "B": [
+    {"frame":"3c3e","receipt_scope":0,"table_scope":0,"bits":[false,true],"index":[0,1],"report":[false,true,false]}
+  ],
+  "C": [
+    {"frame":"3c3e","receipt_scope":0,"table_scope":0,"bits":[false,true],"index":[0,1],"report":[false,false]}
+  ]
+}

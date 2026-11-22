@@ -20,7 +20,7 @@ What the folder holds:
 - `provenance.md`: the provenance and axiom census of `MajoranaCore.lean`, with `test_majorana_boundary.py` and
   `majorana_claim_oracle.py`, the mutation harness that reads that module beside it.
 - Sixteen `qm_*.md` files: Lean text saved as Markdown. They are reading guides that the derivation prose under
-  `dag/derivations/10_finite_qm_core/sources/` names; no Lake target builds them and no replay covers them. Read
+  `dag/derivations/10_finite_qm_core/` names; no Lake target builds them and no replay covers them. Read
   them as plain text.
 - `.gitattributes`: seals the bytes of the `Prompt*Scope` modules.
 

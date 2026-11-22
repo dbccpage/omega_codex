@@ -42,5 +42,5 @@
     "normalized_positive_recovery": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "5d91967c84b6ec170642811442fc3fa8a210c74ea487ef57f21ac78fbb42f669"
+  "scoped_lakefile_sha256": "8751b00448fae39930bdd888db241ca3e4c7fb0aa3cf865d9956817486d39ca4"
 }
