@@ -119,6 +119,24 @@ class EditionControls(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Missing anchor"):
             book.check_link(book.LEDGER, "paper.md#absent-proof")
 
+    def test_rejects_wrong_witness_from_correct_receipt(self):
+        row = next(line for line in self.ledger.splitlines() if line.startswith("| P30 | DER-16203 |"))
+        wrong = row.replace("axis_energy_quadrature", "equal_history_replay")
+        with self.assertRaisesRegex(ValueError, "Claim witnesses differ"):
+            book.check_graph(self.ledger.replace(row, wrong), self.graph, self.claims)
+
+    def test_rejects_missing_counterexample_and_duplicate_witness(self):
+        row = next(line for line in self.ledger.splitlines() if line.startswith("| P26 |")
+                   and "group_ring_cancellation_fails" in line)
+        for replacement, reason in (("", "Claim witnesses differ"), (row + "\n" + row, "Duplicate declaration")):
+            with self.subTest(reason=reason), self.assertRaisesRegex(ValueError, reason):
+                book.check_graph(self.ledger.replace(row, replacement), self.graph, self.claims)
+
+    def test_rejects_missing_scoped_discharge(self):
+        row = "| DER-16216 | extends_to | OWE-49 |"
+        with self.assertRaisesRegex(ValueError, "Missing obligation extensions"):
+            book.check_graph(self.ledger.replace(row, ""), self.graph, self.claims)
+
 
 if __name__ == "__main__":
     unittest.main()

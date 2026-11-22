@@ -17,6 +17,24 @@ ROOT = BOOK.parents[1]
 PAPER = BOOK / "paper.md"
 LEDGER = BOOK / "paper_claim_ledger.md"
 CHAPTERS = {"witness", "refinement", "threads", "owe-10", "pontryagin", "answer-gap", "applications"}
+# These are the witnesses used by the arguments, including their negative controls.
+# A different theorem from the same receipt can have identical Lean dependencies.
+CLAIM_WITNESSES = {
+    "P12": ("DER-16110", ("eventuallyInArc_iff_integer",)),
+    "P19": ("DER-177", ("third_thread_not_integer", "prefix_agrees_with_natural")),
+    "P25": ("DER-174", ("Character.eq_pair", "points_separated")),
+    "P26": ("DER-175", ("nontrivial_sum_zero", "group_ring_cancellation_fails")),
+    "P27": ("DER-176", ("dyadic_normalized_stabilization", "no_integer_fourth_root")),
+    "P28": ("DER-16216", ("exact_tower",)),
+    "P29": ("DER-14703", ("not_twoAdicContinuous_mod3Generator",)),
+    "P30": ("DER-16203", ("axis_energy_quadrature",)),
+    "P31": ("DER-178", ("symmetry_fixes_zero2", "symmetry_preserves_coboundaries",
+                       "noncommuting_map_breaks_cocycle")),
+    "P32": ("DER-179", ("mul_encloses_nonneg", "round_down_le")),
+    "P33": ("DER-180", ("carrier_encloses", "refinement_encloses")),
+    "P34": ("DER-181", ("neville_two_node_exact", "neville_wrong_power")),
+    "P36": ("DER-9700", ("harmonic_separates_uniformities",)),
+}
 TIERS = {
     "### Primary Lean modules": "lean-primary",
     "### Lean context candidates": "lean-context",
@@ -200,15 +218,21 @@ def check_graph(ledger, graph, claims):
             require(receipt["source"] == artifact["lean_file"] and name in receipt["dependencies"],
                     f"Receipt does not bind {second} {name}")
             require(cells[3] == (", ".join(receipt["dependencies"][name]) or "none"), f"Lean dependencies: {name}")
-            declarations.add((first, second, name))
+            witness = (first, second, name)
+            require(witness not in declarations, f"Duplicate declaration row: {witness}")
+            declarations.add(witness)
     require({e for e in edges if e[2] == "OWE-10"} == {e for e in recorded_edges if e[2] == "OWE-10"},
             "Incoming OWE-10 edges differ")
     require(all(a in recorded_nodes and b in recorded_nodes for a, _, b in recorded_edges), "Unlisted edge endpoint")
     carried = ROOT / "dag/derivations/08_finite_to_continuum/integration_2026-11-11/ids.json"
-    require(set(json.loads(carried.read_text(encoding="utf-8")).values()) <= recorded_nodes, "Missing F or G record")
+    slices = json.loads(carried.read_text(encoding="utf-8"))
+    require(set(slices.values()) <= recorded_nodes, "Missing F or G record")
+    obligations = {node for key, node in slices.items() if key.startswith("G")}
+    extensions = {edge for edge in edges if edge[1] == "extends_to" and edge[2] in obligations}
+    require(extensions <= recorded_edges, f"Missing obligation extensions: {sorted(extensions - recorded_edges)}")
     require({node for _, node, _ in declarations} <= recorded_nodes, "Declaration has no listed DAG status")
-    for number in (*range(25, 35), 36):
-        require(any(p == f"P{number}" for p, _, _ in declarations), f"Missing evidence row for P{number}")
+    expected = {(claim, node, name) for claim, (node, names) in CLAIM_WITNESSES.items() for name in names}
+    require(declarations == expected, f"Claim witnesses differ: {sorted(expected ^ declarations)}")
     return len(recorded_nodes), len(recorded_edges), len(declarations), len(receipts)
 
 

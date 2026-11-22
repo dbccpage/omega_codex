@@ -1,5 +1,9 @@
 # Change log for Finite to Continuum in Omega Codex
 
+## PR #503 — Round two, evidence substitution
+
+The original checker accepted an unrelated theorem from the correct receipt, an omitted negative control, and a deleted discharge edge. The corrected checker binds all 22 claim witnesses and checks the extension edges for G1–G4. All 15 tests passed, including regressions for these substitutions and duplicate declarations.
+
 ## PR #503 — Round one, theorem scope
 
 Corrected P13 to state the uniformly continuous extension equivalence and P27 to require scalar cancellation. The rational-square and product-ring examples in Parts II and V exhibit the failed stronger statements. Checked 100 rational input pairs and four finite-field product stages by exact arithmetic.
