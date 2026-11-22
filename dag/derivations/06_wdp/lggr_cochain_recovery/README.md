@@ -33,7 +33,7 @@ exactness or add a new general cohomology construction.
 
 ## Rational weighted cycles
 
-DER-114 already supplies the integer theorem. `RationalCycle.lean` transports
+DER-114 already supplies the integer theorem. `../../../../lean4/DerivationSources/06_wdp/lggr_cochain_recovery/RationalCycle.lean` transports
 it through `MinimaxRecovery.finite_common_scale`, which constructs a common
 positive denominator without `Classical.choice`. Claims, weights and each
 candidate potential are all included in the finite scaling table. Weighted

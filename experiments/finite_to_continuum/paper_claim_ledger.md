@@ -369,4 +369,4 @@ These names and dependency sets come from each DAG node's existing source-bound 
 | P33 | DER-180 | `refinement_encloses` | propext | [Receipt](../../dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json) |
 | P34 | DER-181 | `neville_two_node_exact` | propext, Quot.sound | [Receipt](../../dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json) |
 | P34 | DER-181 | `neville_wrong_power` | propext, Quot.sound | [Receipt](../../dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json) |
-| P36 | DER-9700 | `harmonic_separates_uniformities` | propext, Quot.sound | [Receipt](../../dag/derivations/10_quantum_intake/hilbert_lift_completion/evidence/lean.json) |
+| P36 | DER-9700 | `harmonic_separates_uniformities` | propext, Quot.sound | [Receipt](../../dag/derivations/10_finite_qm_core/hilbert_lift_completion/evidence/lean.json) |

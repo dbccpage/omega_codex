@@ -1,4 +1,5 @@
 //! C19/C20: reuse canonical rational matrix operations and byte-preserved source.
+use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use num_traits::{One, Zero};
 use omega_codex_kernels::{spine::succession::prefix_endpoint, wdp::linalg};
@@ -29,17 +30,18 @@ mod linear;
 mod source;
 use linear::Matrix;
 const DIR: &str = "dag/derivations/06_wdp/lggr_transport_recovery";
-const INPUTS_SHA: &str = "f24e18ea2a4fe15ac0b64ca98893ef9b41b98600bc178ea51621ce4906a99b91";
+const LEAN_DIR: &str = "lean4/DerivationSources/06_wdp/lggr_transport_recovery";
+const INPUTS_SHA: &str = "d5d3c1444852432e8e5b8cd4980e953d888f64279ecf1bf5163eb502b44a858b";
 
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/owe08_probe_registration/lggr_transport_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_transport_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");
     let pins: Value = serde_json::from_str(&raw).unwrap();
     for p in pins["files"].as_array().unwrap() {
-        let b = fs::read(root.join(p["path"].as_str().unwrap())).unwrap();
+        let b = fs::read(recorded_path(&root, p["path"].as_str().unwrap())).unwrap();
         let b = if p["raw"] == true {
             b
         } else {
@@ -387,7 +389,7 @@ fn native_transport_proofs_oracle_and_mutants() {
     for (dir, module) in [
         (srcdir, "LggrVII"),
         (srcdir, "LggrVIII"),
-        (DIR, "TransportRecovery"),
+        (LEAN_DIR, "TransportRecovery"),
     ] {
         let src = format!("{dir}/{module}.lean");
         let obj = scratch.join(format!("{module}.olean"));
@@ -422,14 +424,14 @@ fn native_transport_proofs_oracle_and_mutants() {
         println!("{out}");
     }
     let types = success(
-        lean(&root, &scratch, &[&format!("{DIR}/Statements.lean")]),
+        lean(&root, &scratch, &[&format!("{LEAN_DIR}/Statements.lean")]),
         "actual statements",
     );
     fs::write(scratch.join("statements.txt"), types).unwrap();
     let table = table();
     let path = scratch.join("comparison.tsv");
     fs::write(&path, &table).unwrap();
-    let oracle = format!("{DIR}/Oracle.lean");
+    let oracle = format!("{LEAN_DIR}/Oracle.lean");
     let out = success(
         lean(&root, &scratch, &["--run", &oracle, path.to_str().unwrap()]),
         "native oracle",
@@ -437,7 +439,7 @@ fn native_transport_proofs_oracle_and_mutants() {
     assert!(out.contains("TRANSPORT_VERIFIED 1583"));
     fs::write(scratch.join("oracle.txt"), &out).unwrap();
     println!("{out}");
-    let proof = fs::read_to_string(root.join(DIR).join("TransportRecovery.lean")).unwrap();
+    let proof = fs::read_to_string(root.join(LEAN_DIR).join("TransportRecovery.lean")).unwrap();
     for (name, before, after) in [
         (
             "remove_left_inverse",

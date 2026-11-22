@@ -1,6 +1,6 @@
 # Five matches for the passage and triangle contracts
 
-The retirement intake records the AONF and BQNF declarations at simplex-normal-forms revision `32cd93e9082e0e7b522d0b7183e3fa5b5d654625`. The proof file below restates the five obligations using the local state, step and integer cochain definitions. The DAG points to the existing owners and their source-bound receipts. [AONF contract](../../../normal_forms/nf.derivation.aonf.yaml) · [BQNF contract](../../../normal_forms/nf.mssn.bqnf.yaml) · [Lean proofs and counterexamples](PassageAndFaceContracts.lean)
+The retirement intake records the AONF and BQNF declarations at simplex-normal-forms revision `32cd93e9082e0e7b522d0b7183e3fa5b5d654625`. The proof file below restates the five obligations using the local state, step and integer cochain definitions. The DAG points to the existing owners and their source-bound receipts. [AONF contract](../../../normal_forms/nf.derivation.aonf.yaml) · [BQNF contract](../../../normal_forms/nf.mssn.bqnf.yaml) · [Lean proofs and counterexamples](../../../lean4/DerivationSources/10_snf_retirement/PassageAndFaceContracts.lean)
 
 | Target | Owner | What Lean checks |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ export LEAN_PATH="$out"
 lean -o "$out/PrimitiveDifference.olean" lean4/PrimitiveDifference.lean
 lean -o "$out/WitnessedDifference/PrimitivePassage.olean" lean4/WitnessedDifference/PrimitivePassage.lean
 lean -o "$out/SnfRetirement/BqnfSlice.olean" lean4/SnfRetirement/BqnfSlice.lean
-lean dag/derivations/10_snf_retirement/PassageAndFaceContracts.lean
+lean lean4/DerivationSources/10_snf_retirement/PassageAndFaceContracts.lean
 ```
 
 Each of the five contract theorems uses `propext` and `Quot.sound` in the pinned toolchain. The three finite counterexamples reduce by `decide`.

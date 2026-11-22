@@ -7,7 +7,7 @@
 //! `CayleyStep` (DER-11507, over `Z[i]`), `TransferSums` (DER-11508, integer matrices).
 //!
 //! Legacy source: the phase-kernels swarm of 2026-11-17 (PR #293, evidence formerly under
-//! `dag/derivations/10_quantum_intake/phase_kernels_swarm/`): the standalone test files were
+//! `dag/derivations/10_finite_qm_core/phase_kernels_swarm/`): the standalone test files were
 //! split into these decision procedures and the checks in `checks_g07/tests/`, with the same
 //! cases and expected values.
 //!

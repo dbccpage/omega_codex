@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/DiagonalObstructions.lean",
   "source_sha256": "cd9f8d1e54aa952b6710806ddfe31d215db53551bd7e24810561c23bc60c6abb",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/tfqm/legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
+    "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/tfqm/legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
+    "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy/Level20AutopoieticCohomology.lean": "6e50436e479a18c0741a65ea6fb8d008e5409efe0fb7712cdb3fba27bc13ad20"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -25,5 +25,5 @@
     ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

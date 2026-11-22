@@ -22,7 +22,7 @@ DOCS = ("README.md", "atlas.md", "atlas_claim_ledger.md", "atlas_change_log.md")
 INTEGRATED_SHA256 = {
     "README.md": "42193b5ba2b1a2a28911974299037302025c5cd65bdac870bb7c6cd652f1094e",
     "atlas.md": "b9d7f30276514fd0ca1d6411de5be5c303dd72de6a7859d74d6e5465655b17cd",
-    "atlas_claim_ledger.md": "ddef28a87d2cf7c9844d7d6a2f765bbe32ced871726f2e3dae92967f9cf93aed",
+    "atlas_claim_ledger.md": "9bca0cdfa8d608e8946fff5816cfab803973744c3a5e1786b92ac0be5837bba4",
     "atlas_change_log.md": "b8d2b4a9e5937a2cfb26c40f74a068fa6a699f63be8a42631fa5612490f326eb"
 }
 BORN_COMPANION = "archive/finite_carriers_to_born/references.md"
@@ -80,42 +80,59 @@ def source_documents():
     return {row["source"]: row["source_blob"] for row in source_map["documents"]}
 
 
-def verify_trees():
+SOURCE_PREFIX = "lean4/DerivationSources/tfqm/"
+
+
+def tracked_files(*roots):
     tracked = {}
-    for row in git("ls-files", "--stage", "-z", "--", "atlas", "dag/derivations/tfqm").split(b"\0"):
+    for row in git("ls-files", "--stage", "-z", "--", *roots).split(b"\0"):
         if row:
             header, path = row.decode().split("\t", 1)
             mode, oid, stage = header.split()
             require(stage == "0", f"unmerged path: {path}")
-            tracked[path] = (mode, oid)
+            tracked[path] = mode, oid
+    return tracked
 
+
+def checked_entry(tracked, path):
+    require(path in tracked, f"missing transfer file: {path}")
+    mode, oid = tracked[path]
+    require(blob((ROOT / path).read_bytes()) == oid, f"working bytes differ from index: {path}")
+    return mode, oid
+
+
+def verify_dag_tree():
+    prefix = DAG.relative_to(ROOT).as_posix() + "/"
+    tracked = tracked_files(prefix, SOURCE_PREFIX)
+    entries = {}
+    for path in tracked:
+        if path.startswith(SOURCE_PREFIX):
+            original = path[len(SOURCE_PREFIX):]
+            require(original.endswith(".lean"), f"unexpected relocated TFQM source: {path}")
+        else:
+            original = path[len(prefix):]
+        require(original not in entries, f"duplicate pinned TFQM path: {original}")
+        entries[original] = checked_entry(tracked, path)
+    require(tree_id(entries) == TREE_IDS["dag"], "dag differs from its pinned source tree")
+    return len(entries)
+
+
+def verify_trees():
+    tracked = tracked_files("atlas")
     archive = (HERE / "archive_paths.txt").read_text().splitlines()
     require(len(archive) == len(set(archive)), "duplicate archive path")
-    atlas_paths = {"archive/" + p: EDITIONS.get("atlas/archive/" + p, "atlas/archive/" + p) for p in archive}
-    atlas_paths["PROVENANCE.json"] = "atlas/PROVENANCE.json"
-    prefix = DAG.relative_to(ROOT).as_posix() + "/"
-    dag_paths = {p[len(prefix):]: p for p in tracked if p.startswith(prefix)}
-    counts = {}
-    for domain, paths in (("atlas", atlas_paths), ("dag", dag_paths)):
-        entries = {}
-        for source, dest in paths.items():
-            mode, oid = tracked[dest]
-            require(blob((ROOT / dest).read_bytes()) == oid, f"working bytes differ from index: {dest}")
-            entries[source] = mode, oid
-        if domain == "atlas":
-            # The canonical books have adapted links. Use the source identities recorded
-            # before integration when reconstructing the original TFQM tree.
-            originals = source_documents()
-            require(set(originals) == {"atlas/" + name for name in DOCS}, "incomplete original Atlas inventory")
-            for name in DOCS:
-                archive = "atlas/archive/tfqm/original/" + name
-                mode, oid = tracked[archive]
-                require(oid == originals["atlas/" + name] and blob((ROOT / archive).read_bytes()) == oid,
-                        f"archived original Atlas document differs from the pinned source: {name}")
-                entries[name] = mode, oid
-        require(tree_id(entries) == TREE_IDS[domain], f"{domain} differs from its pinned source tree")
-        counts[domain] = len(entries)
-    return counts
+    entries = {"PROVENANCE.json": checked_entry(tracked, "atlas/PROVENANCE.json")}
+    for name in archive:
+        path = "atlas/archive/" + name
+        entries["archive/" + name] = checked_entry(tracked, EDITIONS.get(path, path))
+    originals = source_documents()
+    require(set(originals) == {"atlas/" + name for name in DOCS}, "incomplete original Atlas inventory")
+    for name in DOCS:
+        entries[name] = checked_entry(tracked, "atlas/archive/tfqm/original/" + name)
+        require(entries[name][1] == originals["atlas/" + name],
+                f"archived original Atlas document differs from the pinned source: {name}")
+    require(tree_id(entries) == TREE_IDS["atlas"], "atlas differs from its pinned source tree")
+    return {"atlas": len(entries), "dag": verify_dag_tree()}
 
 
 def verify_graph():

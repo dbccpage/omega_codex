@@ -3,16 +3,16 @@
   "source": "lean4/Reasoning/CycleGaugeBounds.lean",
   "source_sha256": "09c04364f4e75dded3c2d785f7cdac73e730209ee75a6b3d6ed07dac063a1ad0",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/l1_native_cohomology/l1c_lp_strict_uniqueness.lean": "32fa7244ac1834392ee4f7db151f3eb3d4ae95d1d31ceed8bb967ad4a54eb2cc",
-    "dag/derivations/integration/recovered_sources/l1_native_cohomology/l1c_t02_quotient_norm.lean": "803737d35748a5e75507ae455e15fb67efa9fc6eb75685d09fa5949c12ec4b2e"
+    "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_lp_strict_uniqueness.lean": "32fa7244ac1834392ee4f7db151f3eb3d4ae95d1d31ceed8bb967ad4a54eb2cc",
+    "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t02_quotient_norm.lean": "803737d35748a5e75507ae455e15fb67efa9fc6eb75685d09fa5949c12ec4b2e"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/l1_native_cohomology/l1c_general_certificate.lean": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
-    "dag/derivations/integration/recovered_sources/l1_native_cohomology/l1c_lp_cochains.lean": "0597160e3a4140b1e88dedbaa3f935b18ced813b6fbfdf2c4c3ae8e9e56be51f",
-    "dag/derivations/integration/recovered_sources/l1_native_cohomology/l1c_lp_strict_uniqueness.lean": "32fa7244ac1834392ee4f7db151f3eb3d4ae95d1d31ceed8bb967ad4a54eb2cc",
-    "dag/derivations/integration/recovered_sources/l1_native_cohomology/l1c_t01_attainment.lean": "510146e6686f820a5aa536497d8de080b5995744ff6798a6f1047d118442ecdc",
-    "dag/derivations/integration/recovered_sources/l1_native_cohomology/l1c_t02_quotient_norm.lean": "803737d35748a5e75507ae455e15fb67efa9fc6eb75685d09fa5949c12ec4b2e",
-    "dag/derivations/integration/recovered_sources/l1_native_cohomology/l1c_t03_weak_duality.lean": "e224ec2cbb86e04e5273fe4cc0c878ebc318b0f47bbaca9766db3ef79ace78db"
+    "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_general_certificate.lean": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
+    "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_lp_cochains.lean": "0597160e3a4140b1e88dedbaa3f935b18ced813b6fbfdf2c4c3ae8e9e56be51f",
+    "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_lp_strict_uniqueness.lean": "32fa7244ac1834392ee4f7db151f3eb3d4ae95d1d31ceed8bb967ad4a54eb2cc",
+    "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t01_attainment.lean": "510146e6686f820a5aa536497d8de080b5995744ff6798a6f1047d118442ecdc",
+    "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t02_quotient_norm.lean": "803737d35748a5e75507ae455e15fb67efa9fc6eb75685d09fa5949c12ec4b2e",
+    "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology/l1c_t03_weak_duality.lean": "e224ec2cbb86e04e5273fe4cc0c878ebc318b0f47bbaca9766db3ef79ace78db"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

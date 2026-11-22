@@ -80,7 +80,13 @@ def read_inventory():
 
 
 def check_index(snapshot):
-    inventory = read_inventory()
+    with (ROOT / "dag/derivation_layout.tsv").open(encoding="utf-8", newline="") as source:
+        moves = {r["previous_path"]: r["current_path"] for r in csv.DictReader(source, delimiter="\t")}
+    inventory = {}
+    for original, (tier, prefix) in read_inventory().items():
+        path = moves.get(original, original)
+        require(path not in inventory, f"Discovery sources share an edition path: {path}")
+        inventory[path] = (original, tier, prefix)
     seen = set()
     counts = Counter()
     with (BOOK / "source_review.tsv").open(encoding="utf-8", newline="") as source:
@@ -90,7 +96,7 @@ def check_index(snapshot):
             seen.add(rel)
             historical = inventory.get(rel)
             if historical:
-                expected_tier, prefix = historical
+                original, expected_tier, prefix = historical
                 require(tier == expected_tier and row["snapshot_sha256"].startswith(prefix),
                         f"Inventory revision or tier mismatch: {rel}")
             else:
@@ -99,8 +105,8 @@ def check_index(snapshot):
             raw = local_file(ROOT, rel).read_bytes()
             require(sha(raw.replace(b"\r\n", b"\n")) == row["edition_lf_sha256"], f"Edition source changed: {rel}")
             if snapshot and historical:
-                require(sha(local_file(snapshot, rel).read_bytes()) == row["snapshot_sha256"],
-                        f"Discovery bytes changed: {rel}")
+                require(sha(local_file(snapshot, original).read_bytes()) == row["snapshot_sha256"],
+                        f"Discovery bytes changed: {original}")
             status = row["status"]
             require(status in {"reviewed", "pending"} and row["review_note"].strip(), f"Missing review: {rel}")
             require((row["chapter"] in CHAPTERS) if status == "reviewed" else row["chapter"] == "-",

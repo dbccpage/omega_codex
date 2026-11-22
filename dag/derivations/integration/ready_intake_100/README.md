@@ -388,7 +388,7 @@ For positive rational Hermitian A set L(A)=n v(A/n) with integer n large enough 
 
 Let B map a symmetric form to the vector of projector traces. Every basis sums to I, so trace-one forms lie inside Af=1. For the six- and nine-basis Cabello tables, and the Peres table, rank B=10 and the constraint nullity is 9. The inclusion between affine spaces of dimension nine is equality; the zero kernel on Sym₄ makes the form unique. The three-basis prefix has rank B=8, giving seven affine dimensions and a nontrivial kernel. The rational row-rank calculations work unchanged over the reals.
 
-[test_e2e_frame_function_control.py](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py) · [frame_function_finite_map.md](../../tfqm/derivations/10_finite_qm_core/sources/frame_function_finite_map.md) · [finite_quantum_mechanics.md](../../10_finite_qm_core/sources/finite_quantum_mechanics.md)
+[test_e2e_frame_function_control.py](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py) · [frame_function_finite_map.md](../../tfqm/derivations/10_finite_qm_core/sources/frame_function_finite_map.md) · [finite_quantum_mechanics.md](../../10_finite_qm_core/finite_quantum_mechanics.md)
 
 ## OWE-3165 · Finite positivity gap on two configurations
 
@@ -400,7 +400,7 @@ Evaluating the stated matrix on integer v=(a,b,c,d) gives (b²+c²−ab+bd)/2. T
 
 View each ray as an edge joining its two tetrads. A vertex has independent positive-support incidence columns: a dependence permits perturbations of either sign. A leaf forces its only edge to have weight one and exhausts both endpoints. Other connected support components have minimum degree two and, by column independence, at most as many edges as vertices. They are cycles; even cycles have an alternating dependence, odd cycles force weight one half. Thus it suffices to enumerate doubled edge weights 0,1,2, test all tetrads, and retain independent supports. Solving the ten projector coordinates and computing exact characteristic polynomials gives multiplicities 24,72,2,48. Their least roots are respectively −1/2,(1−√2)/2,−1/2,(1−√3)/4. All 146 are indefinite.
 
-[replay.py](replay.py) · [finite_quantum_mechanics.md](../../10_finite_qm_core/sources/finite_quantum_mechanics.md)
+[replay.py](replay.py) · [finite_quantum_mechanics.md](../../10_finite_qm_core/finite_quantum_mechanics.md)
 
 ## OWE-3167 · Peres 33 and the bounded search
 
@@ -712,4 +712,4 @@ The row (1,i)/√2 gives first output population (ρ₁₁+ρ₂₂+iρ₂₁−
 
 Of the next 500 ready-queue IDs, OWE-3238 through OWE-3787, 149 explicitly cite an existing check. For 44 of those rows a cited local file contains at least one of its named Lean theorems or Rust functions. The shortlist keeps the original queue position, target ID, path and names found. It is a starting point for comparing hypotheses and conclusions. Text matching misses renamed declarations and cannot establish a discharge. [44 candidates in queue order](next_500_candidates.tsv)
 
-Start with **OWE-3271 through OWE-3275**. All five targets name declarations in the same LGGR file. Recompiling the file under Lean 4.33.0 and querying the five declarations succeeded, with only `propext` and `Quot.sound` reported. Their statements and source attribution can now be reviewed together before registering owners. [LggrVIII.lean](../../../../dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean)
+Start with **OWE-3271 through OWE-3275**. All five targets name declarations in the same LGGR file. Recompiling the file under Lean 4.33.0 and querying the five declarations succeeded, with only `propext` and `Quot.sound` reported. Their statements and source attribution can now be reviewed together before registering owners. [LggrVIII.lean](../../../../lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean)

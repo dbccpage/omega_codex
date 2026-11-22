@@ -1,4 +1,5 @@
 //! Cofinal dyadic schedules, Archimedean Q selector, and independent rational checks.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{gate_on, run_captured, Compiled, Harness, Mutation, TempDir};
 use codex_check_common::{repo_root, sha256_hex};
 use std::{process::Command, sync::Once, time::Duration};
@@ -102,7 +103,7 @@ const MUTANTS: &[Mutation] = &[
 ];
 
 fn read(name: &str) -> String {
-    std::fs::read_to_string(repo_root().join(DIR).join(name))
+    std::fs::read_to_string(recorded_path(&repo_root(), std::path::Path::new(DIR).join(name)))
         .unwrap()
         .replace("\r\n", "\n")
 }
@@ -219,7 +220,7 @@ fn source_custody_and_anchors() {
     for i in inputs {
         let p = i["path"].as_str().unwrap();
         assert_eq!(
-            sha256_hex(&std::fs::read(repo_root().join(p)).unwrap()),
+            sha256_hex(&std::fs::read(recorded_path(&repo_root(), p)).unwrap()),
             i["sha256"].as_str().unwrap(),
             "{p}"
         );

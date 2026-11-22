@@ -3,7 +3,7 @@
 LGGR-C14 states three consequences of a supplied dual vector: a lower bound for
 every potential, optimality when the supplied potential attains that bound, and
 nonrepairability when the bound is positive. The source record cites a triangle-grid Rust
-test and no general Lean theorem. [RationalDuality.lean](RationalDuality.lean)
+test and no general Lean theorem. [RationalDuality.lean](../../../../lean4/DerivationSources/09_information/lggr_rational_duality/RationalDuality.lean)
 now proves all three for arbitrary finite rational matrices and vectors. This
 closes the mathematical weak-duality component of LGGR-O02; its multi-point
 minimax component remains open.
@@ -76,7 +76,7 @@ They are not claimed equivalent to the typed Rust API or eligible for removal.
 [The Rust test](../../../../code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs)
 binds [inputs.json](inputs.json), compares source and destination runtime
 results with independent exact arithmetic, freshly compiles the proof, checks
-its eight actual axiom reports and runs [Oracle.lean](Oracle.lean) on the same
+its eight actual axiom reports and runs [Oracle.lean](../../../../lean4/DerivationSources/09_information/lggr_rational_duality/Oracle.lean) on the same
 7,294 cases. These include genuinely rational matrices, weights, potentials
 and duals; invalid boxes/annihilators; empty dimensions; zero weights; and a
 triangle optimum. The Lean oracle independently recomputes all numeric values

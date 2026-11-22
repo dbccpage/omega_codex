@@ -44,12 +44,18 @@ def strings(value):
 
 
 def inventory(revision):
+    ledger = git("show", revision + ":dag/derivation_layout.tsv").decode()
+    relocations = list(csv.DictReader(io.StringIO(ledger), delimiter="\t"))
+    external = {row["current_path"] for row in relocations if row["current_path"].startswith("lean4/")}
     files = {}
     copies = defaultdict(list)
-    for entry in git("ls-tree", "-r", "-l", "-z", revision, "--", "dag").split(b"\0"):
+    roots = ["dag", "lean4"] if external else ["dag"]
+    for entry in git("ls-tree", "-r", "-l", "-z", revision, "--", *roots).split(b"\0"):
         if not entry:
             continue
         info, name = entry.decode().split("\t", 1)
+        if not name.startswith("dag/") and name not in external:
+            continue
         mode, kind, oid, size = info.split()
         if kind != "blob":
             raise ValueError(f"Unexpected Git entry at {name}: {kind}")
@@ -69,9 +75,8 @@ def inventory(revision):
                 owners[path].add(node["id"])
 
     old = defaultdict(list)
-    ledger = git("show", revision + ":dag/derivation_layout.tsv").decode()
     seen = set()
-    for row in csv.DictReader(io.StringIO(ledger), delimiter="\t"):
+    for row in relocations:
         previous, current = row["previous_path"], row["current_path"]
         if previous in seen or previous in files or current not in files:
             raise ValueError(f"Invalid relocation: {previous} -> {current}")
@@ -84,6 +89,8 @@ def inventory(revision):
     for name, (mode, oid, size) in sorted(files.items()):
         path = PurePosixPath(name)
         topic = path.parts[2] if len(path.parts) > 3 and path.parts[1] == "derivations" else "DAG registers"
+        if name in external:
+            topic = PurePosixPath(old[name][-1]).parts[2]
         yield (name, mode, oid, size, topic, file_kind(path), preferred[oid], len(copies[oid]),
                " ".join(sorted(owners[name])), json.dumps(old[name], ensure_ascii=False))
 

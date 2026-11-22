@@ -4,14 +4,14 @@ buildDir = ".lake/agent3_grade_one_completion"
 
 [[lean_lib]]
 name = "RecoverySources0"
-srcDir = "dag/derivations/integration/recovered_sources/archive/core"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/archive/core"
 roots = [
   "core_l025_30_diagonal_shortcut_refusal",
 ]
 
 [[lean_lib]]
 name = "RecoverySources1"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
 roots = [
   "ExactRat",
   "ExactRat.Basic",
@@ -38,7 +38,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources2"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"
 roots = [
   "C750Definitions",
   "C750Purity",
@@ -47,7 +47,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources3"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
 roots = [
   "Bicategory",
   "Braided",
@@ -73,7 +73,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources4"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
 roots = [
   "AnswerKeeping",
   "BoundAxioms",
@@ -112,14 +112,14 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources5"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization"
 roots = [
   "BoundedStabilization",
 ]
 
 [[lean_lib]]
 name = "RecoverySources6"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
 roots = [
   "ConcreteHintDPO",
   "ConcretePromptRewrite",
@@ -134,7 +134,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources7"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop"
 roots = [
   "Kernel",
   "Semantics",
@@ -143,7 +143,7 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources8"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4"
 roots = [
   "AuthorityResidual",
   "ExceptionPipeline",
@@ -153,21 +153,21 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources9"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/005_the_authority_gap/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/005_the_authority_gap/lean4"
 roots = [
   "AuthorityGap",
 ]
 
 [[lean_lib]]
 name = "RecoverySources10"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4"
 roots = [
   "Topology50",
 ]
 
 [[lean_lib]]
 name = "RecoverySources11"
-srcDir = "dag/derivations/integration/recovered_sources/l1_native_cohomology"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology"
 roots = [
   "l1c_general_certificate",
   "l1c_lp_cochains",
@@ -181,35 +181,35 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources12"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4"
 roots = [
   "lp_cochains",
 ]
 
 [[lean_lib]]
 name = "RecoverySources13"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4"
 roots = [
   "Representation",
 ]
 
 [[lean_lib]]
 name = "RecoverySources14"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"
 roots = [
   "Proposal",
 ]
 
 [[lean_lib]]
 name = "RecoverySources15"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4"
 roots = [
   "FiniteBoundary",
 ]
 
 [[lean_lib]]
 name = "RecoverySources16"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4"
 roots = [
   "IdentityTypes",
   "TotalUnimodularity",
@@ -217,14 +217,14 @@ roots = [
 
 [[lean_lib]]
 name = "RecoverySources17"
-srcDir = "dag/derivations/integration/recovered_sources/tfqm"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/tfqm"
 roots = [
   "legacy.PrimitiveDifference",
 ]
 
 [[lean_lib]]
 name = "RecoverySources18"
-srcDir = "dag/derivations/integration/recovered_sources/tfqm/legacy"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy"
 roots = [
   "Level20AutopoieticCohomology",
 ]

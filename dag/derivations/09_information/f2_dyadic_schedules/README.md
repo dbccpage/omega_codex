@@ -101,7 +101,7 @@ verifies:
   weakened Archimedean hypothesis, wrong oriented-affine sign, wrong rational
   schedule mesh bound, and off-by-one rational selector).
 - Exact agreement across 741 rows in [comparison.tsv](comparison.tsv) against
-  [OracleSuffix.lean](OracleSuffix.lean) across dyadic levels `0..=6` (`1..64`
+  [OracleSuffix.lean](../../../../lean4/DerivationSources/09_information/f2_dyadic_schedules/OracleSuffix.lean) across dyadic levels `0..=6` (`1..64`
   cells), zero-length intervals, proper subintervals, signed endpoint reversals,
   nonuniform comparison partitions, and scaled rational Archimedean selector
   inputs, plus rejection of 22 table corruptions.

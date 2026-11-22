@@ -144,7 +144,7 @@ The required command enables them. It builds ActivationScore, freshly compiles
 the scoped interval dependency, and uses the pinned Lean 4.33.0 toolchain.
 
 The independent checked-i128 rational implementation checks 787 rows against
-the actual Lean definitions via [OracleSuffix.lean](OracleSuffix.lean):
+the actual Lean definitions via [OracleSuffix.lean](../../../../lean4/DerivationSources/09_information/f2_fundamental_calculus/OracleSuffix.lean):
 340 partition/function cases, 125 signed endpoint cases, 50 defect cases,
 and 272 shared-refinement cases. The 68 partitions include every subset of six
 interior seventh-grid cuts, two nonuniform grids, a proper subinterval and an

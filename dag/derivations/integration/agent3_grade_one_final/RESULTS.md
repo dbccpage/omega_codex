@@ -2,7 +2,7 @@
 
 Of the 389 original Grade 1 assignments, 329 were already discharged at the start of this review. Of the remaining 60, 27 now have a discharge, 11 have a checked counterexample recorded as a priced obligation, and 22 retain their open status. The table gives the result for every reviewed row. Each constructive receipt permits only `propext` and `Quot.sound` and lists the dependencies of each theorem individually.
 
-The earlier 333-row assignment is a subset of this worksheet. It now has 316 discharges and the 17 open classical-host rows below. [333-row assignment](../agent3_grade_one_fixtures/WORKSHEET.tsv)
+The earlier 333-row assignment is a subset of this worksheet. It now has 316 discharges and the 17 open classical-host rows below. [333-row assignment](../../../../lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv)
 
 | Obligation | Outcome | Derivation or blocker | Evidence |
 |---|---|---|---|

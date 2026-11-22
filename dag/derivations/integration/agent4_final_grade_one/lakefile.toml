@@ -78,7 +78,7 @@ roots = [
 
 [[lean_lib]]
 name = "BasicSource"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4"
 roots = [
   "Derivation.Apartness",
   "Derivation.Attachment",
@@ -147,7 +147,7 @@ roots = [
 
 [[lean_lib]]
 name = "RegulationSource"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"
 roots = [
   "Regulate",
 ]

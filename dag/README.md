@@ -46,7 +46,7 @@ Agent 4’s second grade-one batch closes 16 obligations, with 12 newly register
 
 The first agent 3 grade-one packet registers 52 checked results and discharges 47 obligations. [Proofs, fixture scope and replay commands](derivations/integration/agent3_grade_one/RESULTS.md)
 
-The agent 3 worksheet now has 316 native discharges and 17 proofs replayed on their original classical terms. [All 333 owners](derivations/integration/agent3_grade_one_fixtures/WORKSHEET.tsv) · [Final proofs and replay commands](derivations/integration/agent3_grade_one_fixtures/RESULTS.md)
+The agent 3 worksheet now has 316 native discharges and 17 proofs replayed on their original classical terms. [All 333 owners](../lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv) · [Final proofs and replay commands](derivations/integration/agent3_grade_one_fixtures/RESULTS.md)
 
 An obligation with `PRICED_PROOF_OBLIGATION` cites the specific verified theorems that identify its required term. The November 20 batch records 21 new derivations, the terms used, and the outstanding host-model question. [Derivation report](derivations/08_spine/ready_obligations_2026_11_20.md)
 

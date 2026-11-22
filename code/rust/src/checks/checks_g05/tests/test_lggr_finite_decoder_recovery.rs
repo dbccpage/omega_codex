@@ -1,4 +1,5 @@
 //! Execute the finite decoder recovery and compare actual Lean lookups with both Rust implementations.
+use codex_check_common::recorded_path;
 use codex_check_common::{repo_root,sha256_hex};
 use serde_json::json;
 use std::{env,fs,path::Path,process::{Command,Output},time::{SystemTime,UNIX_EPOCH}};
@@ -7,9 +8,9 @@ use std::{env,fs,path::Path,process::{Command,Output},time::{SystemTime,UNIX_EPO
 pub use target::canon;
 #[allow(dead_code)]
 #[path="../../../../../../dag/derivations/09_information/lggr_collision_recovery/source/rust/descent.rs"] mod source;
-const DIR:&str="dag/derivations/09_information/lggr_finite_decoder_recovery";
-const PINS:&[(&str,&str)]=&[("dag/derivations/09_information/lggr_finite_decoder_recovery/DecoderRecovery.lean","04342053b47efa5337495ad2961cc97d9611d3e06bbcfec17cb8ee85eea2cbfb"),
-("dag/derivations/09_information/lggr_finite_decoder_recovery/Oracle.lean","ca9d4ff9d672e6a414cf51d7cac47b3401353d320a1179f5e32320c5630868ee"),
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_finite_decoder_recovery";
+const PINS:&[(&str,&str)]=&[("lean4/DerivationSources/09_information/lggr_finite_decoder_recovery/DecoderRecovery.lean","04342053b47efa5337495ad2961cc97d9611d3e06bbcfec17cb8ee85eea2cbfb"),
+("lean4/DerivationSources/09_information/lggr_finite_decoder_recovery/Oracle.lean","ca9d4ff9d672e6a414cf51d7cac47b3401353d320a1179f5e32320c5630868ee"),
 ("lean4/RetentionAndRefusal.lean","2734680344a49f7066e784cc9380f43518edb8ec4173f3d898d20d3ed69675bc"),
 ("lean-toolchain","302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"),
 ("code/rust/src/checks/checks_g07/src/lggr_collision.rs","fd77b67ef59c67b54d3e57cde45ab9a446526da30cf1fc5d8a0165851245b703"),
@@ -24,12 +25,12 @@ fn successful(r:Output,where_:&str)->String{let success=r.status.success();let t
 #[test]
 fn occupied_decoder_matches_lean_and_original_source(){
  if env::var("OMEGA_TEST_LEAN_MUTATIONS").as_deref()!=Ok("1"){eprintln!("skipped: set OMEGA_TEST_LEAN_MUTATIONS=1 for actual Lean and Rust recovery replay");return;}
- let root=repo_root();for(p,h)in PINS{let b=if p.contains("/source/"){fs::read(root.join(p)).unwrap()}else{fs::read_to_string(root.join(p)).unwrap().replace("\r\n","\n").into_bytes()};assert_eq!(sha256_hex(&b),*h,"input {p}");}
+ let root=repo_root();for(p,h)in PINS{let b=if p.contains("/source/"){fs::read(recorded_path(&root, p)).unwrap()}else{fs::read_to_string(recorded_path(&root, p)).unwrap().replace("\r\n","\n").into_bytes()};assert_eq!(sha256_hex(&b),*h,"input {p}");}
  let scratch=root.join(".lake/lggr_finite_decoder_recovery").join(format!("{}-{}",std::process::id(),SystemTime::now().duration_since(UNIX_EPOCH).unwrap().as_nanos()));fs::create_dir_all(&scratch).unwrap();
  successful(Command::new("lake").args(["build","RetentionAndRefusal"]).current_dir(&root).output().unwrap(),"canonical build");
- let src=root.join(DIR).join("DecoderRecovery.lean");let obj=scratch.join("DecoderRecovery.olean");let r=lean(&root,&scratch,&["-R",DIR,"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);let proof=successful(r,"recovery");fs::write(scratch.join("proof.txt"),&proof).unwrap();
+ let src=root.join(LEAN_DIR).join("DecoderRecovery.lean");let obj=scratch.join("DecoderRecovery.olean");let r=lean(&root,&scratch,&["-R",LEAN_DIR,"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);let proof=successful(r,"recovery");fs::write(scratch.join("proof.txt"),&proof).unwrap();
  for n in ["recover_finite_decoder_or_collision","decoder_excludes_collision"]{assert!(proof.lines().any(|l|l==format!("'LggrFiniteDecoderRecovery.{n}' does not depend on any axioms")));}assert!(!proof.contains("sorryAx"));println!("{proof}");
- let observed=successful(lean(&root,&scratch,&[&format!("{DIR}/Oracle.lean")]),"oracle");fs::write(scratch.join("oracle.txt"),&observed).unwrap();
+ let observed=successful(lean(&root,&scratch,&[&format!("{LEAN_DIR}/Oracle.lean")]),"oracle");fs::write(scratch.join("oracle.txt"),&observed).unwrap();
  let mut expected=String::new();let(mut tables,mut decodable,mut collisions,mut lookups)=(0usize,0usize,0usize,0usize);
  for n in 0..=5u32{for code in 0..6usize.pow(n){for variant in 0..3{
  let base:Vec<_>=(0..n).collect();let indices=match variant{0=>base.clone(),1=>base.iter().rev().copied().collect(),_=>[base.clone(),base].concat()};

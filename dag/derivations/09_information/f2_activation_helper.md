@@ -50,7 +50,7 @@ reconstruction evidence, not a table published in the paper. Its
 - 625 grid cases with each of D, Cprime, Dprime and C drawn from
   {-1, 0, 1/2, 1, 2}, at the default tolerance.
 
-The [Lean oracle](der_9126/helper_port/HelperOracle.lean) evaluates the Boolean
+The [Lean oracle](../../../lean4/DerivationSources/09_information/der_9126/helper_port/HelperOracle.lean) evaluates the Boolean
 decision using Lean core Float.Model software binary64 operations. It does
 not use the native Float arithmetic externs. It separately evaluates the
 three rational source values through ActivationScore. Exact row identities,

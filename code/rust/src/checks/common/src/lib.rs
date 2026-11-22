@@ -34,65 +34,65 @@ pub fn lean_module_source(module: &str) -> String {
         "ScaleSteps" | "ScopeFence" | "SignedCells" | "SignedTotals" | "SizeKeeping" |
         "StableProfiles" | "StepWeights" | "TablePolynomial" | "TableRoots" | "UnitRows" |
         "UseOnceTerms" | "WeightedUpdate" | "WitnessedTriples" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"),
         "AuthorityGap" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/005_the_authority_gap/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/005_the_authority_gap/lean4"),
         "AuthorityResidual" | "ExceptionPipeline" | "QuotientBoundary" | "RoleFailure" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4"),
         "BoundedStabilization" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization"),
         "Braided" | "CoherenceTheorems" | "CompactlyGenerated" | "DendroidalSet" | "DoubleCategory" |
         "Enriched" | "ModelCategory" | "OperadicNerve" | "Ribbon" | "SimplicialSet" |
         "StableInfinityCategory" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"),
         "Family" | "GrammarCeiling" | "GrammarDepthCeiling" | "Level17HodgeDecomposition" | "Level18ZeroFloatLaw" |
         "LiftPatchSemantics" | "OperationTreeFold" | "RuntimeLimits" | "Sweeper" | "TokenFrontier" |
         "TowerZeta" | "TriggerNotLicense" | "TypedPacketShadow" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"),
         "FiniteBoundary" =>
-            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4"),
         "IdentityTypes" | "TotalUnimodularity" =>
-            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4"),
         "Kernel" | "Semantics" | "Syntax" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop"),
         "Level20AutopoieticCohomology" =>
-            Some("dag/derivations/integration/recovered_sources/tfqm/legacy"),
+            Some("lean4/DerivationSources/integration/recovered_sources/tfqm/legacy"),
         "Representation" =>
-            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4"),
         "Topology50" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4"),
         "core_l025_30_diagonal_shortcut_refusal" =>
-            Some("dag/derivations/integration/recovered_sources/archive/core"),
+            Some("lean4/DerivationSources/integration/recovered_sources/archive/core"),
         "l1c_lp_duality" | "l1c_t04_complementary_slackness" =>
-            Some("dag/derivations/integration/recovered_sources/l1_native_cohomology"),
+            Some("lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology"),
         "legacy.PrimitiveDifference" =>
-            Some("dag/derivations/integration/recovered_sources/tfqm"),
+            Some("lean4/DerivationSources/integration/recovered_sources/tfqm"),
         "lp_cochains" =>
-            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4"),
         _ if module.starts_with("AutoPFinite.") => Some("lean4/autop"),
         "AtpuC5Circuit" => Some("lean4/atpu"),
-        "RationalForest" => Some("dag/derivations/06_wdp/lggr_cochain_recovery"),
-        "MinimaxRecovery" => Some("dag/derivations/09_information/lggr_minimax_recovery"),
+        "RationalForest" => Some("lean4/DerivationSources/06_wdp/lggr_cochain_recovery"),
+        "MinimaxRecovery" => Some("lean4/DerivationSources/09_information/lggr_minimax_recovery"),
         "l1c_t03_weak_duality" | "l1c_general_certificate" | "l1c_t01_attainment" | "l1c_t02_quotient_norm" | "l1c_lp_cochains" | "l1c_lp_strict_uniqueness" =>
-            Some("dag/derivations/integration/recovered_sources/l1_native_cohomology"),
+            Some("lean4/DerivationSources/integration/recovered_sources/l1_native_cohomology"),
         "FiniteAuthority" =>
-            Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"),
         "Regulate" =>
-            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"),
         "DegreeSeparation" =>
-            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"),
         "Proposal" =>
-            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"),
+            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"),
         "ResidualNonCreation" =>
-            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"),
-        "Diagonalization" => Some("dag/derivations/integration/recovered_sources/19L57G1"),
-        "ObserverHierarchy" | "SeparationCapacity" => Some("dag/derivations/integration/shortlist_44/observer"),
+            Some("lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"),
+        "Diagonalization" => Some("lean4/DerivationSources/integration/recovered_sources/19L57G1"),
+        "ObserverHierarchy" | "SeparationCapacity" => Some("lean4/DerivationSources/integration/shortlist_44/observer"),
         _ => None,
     };
     if let Some(dir) = recovered_dir {
         return format!("{dir}/{suffix}");
     }
-    let archive = "dag/derivations/integration/recovered_sources/external_sources";
+    let archive = "lean4/DerivationSources/integration/recovered_sources/external_sources";
     let directory = match module {
         _ if module.starts_with("Derivation.") => "19L57G1/lean4",
         "AntimorphicInvolution" | "Demo3ProtocolInvariants" | "Expressivity"
@@ -122,6 +122,30 @@ pub fn read_json(rel: &str) -> Result<Value, String> {
     let p = repo_path(rel);
     let text = std::fs::read_to_string(&p).map_err(|e| format!("{}: {e}", p.display()))?;
     serde_json::from_str(&text).map_err(|e| format!("{}: {e}", p.display()))
+}
+
+/// Locate the current bytes of a repository-relative input named in an older receipt.
+/// Current files and unrelated paths continue to use their own names.
+pub fn recorded_path(root: &Path, relative: impl AsRef<Path>) -> PathBuf {
+    use std::collections::HashMap;
+    use std::sync::OnceLock;
+
+    let relative = relative.as_ref();
+    let direct = root.join(relative);
+    if direct.exists() {
+        return direct;
+    }
+    static MOVES: OnceLock<HashMap<&str, &str>> = OnceLock::new();
+    let moves = MOVES.get_or_init(|| {
+        include_str!("../../../../../../dag/derivation_layout.tsv").lines().skip(1)
+            .filter_map(|line| {
+                let mut fields = line.split('\t');
+                Some((fields.next()?, fields.next()?))
+            })
+            .collect()
+    });
+    let key = relative.strip_prefix(root).unwrap_or(relative).to_string_lossy().replace('\\', "/");
+    moves.get(key.as_str()).map_or(direct, |target| root.join(target))
 }
 
 /// Lower-case hex SHA-256 of raw bytes.

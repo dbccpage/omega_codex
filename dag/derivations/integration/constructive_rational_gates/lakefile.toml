@@ -22,14 +22,14 @@ roots = [
 
 [[lean_lib]]
 name = "Regulate"
-srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"
 
 [[input_file]]
 name = "originalGateWorksheet"
-path = "dag/derivations/integration/agent3_grade_one_fixtures/WORKSHEET.tsv"
+path = "lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv"
 text = true
 
 [[lean_lib]]
 name = "RationalGatesAudit"
 needs = ["originalGateWorksheet"]
-srcDir = "dag/derivations/integration/constructive_rational_gates"
+srcDir = "lean4/DerivationSources/integration/constructive_rational_gates"

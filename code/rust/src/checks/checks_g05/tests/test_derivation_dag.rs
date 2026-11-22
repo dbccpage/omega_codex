@@ -391,7 +391,7 @@ fn agent4_grade_one_rows_link_to_their_registered_proofs() {
     let source = Source::repo();
     let folder = "dag/derivations/integration/grade_one_agent_4";
     let table = source.read_text(&format!("{folder}/results.tsv")).unwrap();
-    let matches = source.read_text(&format!("{folder}/Matches.lean")).unwrap();
+    let matches = source.read_text("lean4/DerivationSources/integration/grade_one_agent_4/Matches.lean").unwrap();
     let data = canonical();
     let nodes: BTreeMap<_, _> = data.g("nodes").items().iter()
         .map(|n| (n.g("id").as_str().unwrap(), n)).collect();

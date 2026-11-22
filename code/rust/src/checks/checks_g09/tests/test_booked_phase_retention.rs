@@ -1,5 +1,5 @@
 //! Retention invariant for the kept booked-phase folder
-//! `dag/derivations/10_quantum_intake/booked_phase/`.
+//! `dag/derivations/10_finite_qm_core/booked_phase/`.
 //!
 //! `test_file_receipts` checks that every tracked file has a matching row, so deleting the
 //! folder together with its rows would still pass it. This test pins the folder itself: every
@@ -15,7 +15,16 @@ use codex_check_common::sha256_hex;
 use std::path::{Path, PathBuf};
 use std::process::Command;
 
-const DIR: &str = "dag/derivations/10_quantum_intake/booked_phase/";
+const DIR: &str = "dag/derivations/10_finite_qm_core/booked_phase/";
+
+const LEAN_DIR: &str = "lean4/DerivationSources/10_finite_qm_core/booked_phase/lean/";
+
+fn kept_path(relative: &str) -> String {
+    match relative.strip_prefix("lean/") {
+        Some(name) => format!("{LEAN_DIR}{name}"),
+        None => format!("{DIR}{relative}"),
+    }
+}
 
 /// path below DIR, SHA-256 of the LF-normalised contents
 const KEPT: &[(&str, &str)] = &[
@@ -79,7 +88,7 @@ fn lf_sha256(bytes: &[u8]) -> String {
 /// `git ls-files -s` lines for the kept folder: mode, object, stage and path.
 fn tree_entries(root: &Path) -> Vec<(String, String)> {
     let out = Command::new("git")
-        .args(["ls-files", "-s", "--", DIR])
+        .args(["ls-files", "-s", "--", DIR, LEAN_DIR])
         .current_dir(root)
         .output()
         .unwrap_or_else(|e| panic!("git ls-files failed to start: {e}"));
@@ -99,7 +108,7 @@ fn kept_folder_is_complete_and_unchanged() {
     assert_eq!(KEPT.len(), 41);
     let tracked: Vec<String> = tree_entries(&root).into_iter().map(|e| e.1).collect();
     for (rel, sha) in KEPT {
-        let path = format!("{DIR}{rel}");
+        let path = kept_path(rel);
         assert!(tracked.contains(&path), "{path} is no longer tracked; see llm.txt before removing it");
         let bytes = std::fs::read(root.join(&path)).unwrap_or_else(|e| panic!("{path}: {e}"));
         assert_eq!(&lf_sha256(&bytes), sha, "{path} changed; see llm.txt");
@@ -111,7 +120,7 @@ fn build_scripts_stay_executable() {
     let root = repo_root();
     let entries = tree_entries(&root);
     for script in ["lean/build.sh", "lean/mklake.sh"] {
-        let path = format!("{DIR}{script}");
+        let path = kept_path(script);
         let mode = entries.iter().find(|e| e.1 == path).map(|e| e.0.as_str());
         assert_eq!(mode, Some("100755"), "{path} must be executable so `cd lean && ./build.sh` runs");
     }
