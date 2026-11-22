@@ -214,6 +214,11 @@ path = "tests/test_receipt_admission.rs"
 required-features = ["grp_c"]
 
 [[test]]
+name = "test_occurrence_coverage"
+path = "tests/test_occurrence_coverage.rs"
+required-features = ["grp_c"]
+
+[[test]]
 name = "test_receipt_partner_incidence"
 path = "tests/test_receipt_partner_incidence.rs"
 required-features = ["grp_c"]

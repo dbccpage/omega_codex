@@ -175,6 +175,7 @@ roots = [
   "WitnessedDifference.FirstThings",
   "WitnessedDifference.BoundaryReceipt",
   "WitnessedDifference.ReceiptAdmission",
+  "WitnessedDifference.OccurrenceCoverage",
   "WitnessedDifference.ReceiptPartnerIncidence",
   "WitnessedDifference.FourIntervalGluing",
   "WitnessedDifference.SharedCarrierGluing",
@@ -192,6 +193,8 @@ roots = [
   "WitnessedDifference.CornerHolonomy",
   "WitnessedDifference.BoxReggeAction",
   "WitnessedDifference.AreaSpectrumLadder",
+  "WitnessedDifference.SpinSubsetArea",
+  "WitnessedDifference.SpinAreaReadings",
   "WitnessedDifference.RulerTransport",
   "WitnessedDifference.RationalFormTransport",
   "WitnessedDifference.TransportIdentifiability",
@@ -650,6 +653,7 @@ roots = [
   "WitnessedDifference.ConeIntervalCalibration",
   "WitnessedDifference.NonabelianCurvatureShadow",
   "WitnessedDifference.ScalarWalkStepCohomology",
+  "WitnessedDifference.ScalarWalkIdentification",
   "WitnessedDifference.DyadicThreadTopologyPrices",
   "WitnessedDifference.FiniteCorrespondenceGate",
   "WitnessedDifference.DiscreteSchrodingerRefinement",
@@ -867,6 +871,8 @@ roots = [
   "FiniteToContinuum.CyclotomicCharts",
   "FiniteToContinuum.DyadicTower",
   "FiniteToContinuum.DyadicDualThreads",
+  "FiniteToContinuum.Owe10TowerSelection",
+  "FiniteToContinuum.SourceRealizationBoundary",
   "FiniteToContinuum.CochainSymmetry",
   "FiniteToContinuum.EnclosureAlgebra"
 ]
@@ -893,6 +899,7 @@ roots = [
   "Computation.FaultToleranceRecurrences",
   # Spine rung 7 (DER-702, DER-703): reach certificates and their checker; core only.
   "Computation.ReachCertificate",
+  "Computation.PresentationTransportBoundary",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "Computation.SeparatedWordsStateBound",
   "Computation.SortingNetworkObstructions",
