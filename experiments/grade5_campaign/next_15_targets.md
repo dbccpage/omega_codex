@@ -2,7 +2,21 @@
 
 Ranks 14–28 continue the [first thirteen results](../../dag/derivations/integration/grade5_directed_search/thirteen_targets.md). The proof baseline is [commit 05547b05](https://github.com/dbccpage/omega_codex/commit/05547b05045bb9df000909bf22699ced7629dc5c). These are proposed investigations for the same five open OWEs. Start 14–18 in parallel, one per OWE. Later ranks can also start wherever the row names an existing input.
 
+## Results for ranks 14–18
+
+| Rank | Checked outcome | First outstanding term |
+| ---: | --- | --- |
+| 14 · OWE-05 | The accepted positions read 3C and 3E. Two covering, correctly bound Boolean interpretations of the same handoff disagree about the first occupant. On the fixed named Boolean carrier, one additional binary answer reconstructs the whole index and report. | The original carrier, coverage and binding of its readings. [Proof and controls](../../dag/derivations/owe_05_occurrence_license/mark_byte_positions.md) |
+| 15 · OWE-350 | Both disjoint rewrite orders take 1212 to 2121. The native checks reached acceptance in 969 and 971 rewrites. Repeating offset 0 reached refusal in 518. Interchanging disjoint occurrences in any context preserves the named-mark transport. | A native equality on the move lists with the required scope. [Certificates and contextual proof](../../dag/derivations/owe_350_r7_presentation_paths/disjoint_interchange.md) |
+| 16 · OWE-10601 | The periodic scalar Cayley step preserves the amplitude sum. Two walk steps followed by DER-15000's row-scaling matrix on upper component, row 0, give the exact flipped state. Wrong row and wrong component give distinct controls. | The row operation occurs in matrix inversion. Enacting it during the walk needs a site- and component-selective intervention. [Construction and readings](../../dag/derivations/owe_10601_scalar_walk_terms/site_control.md) |
+| 17 · OWE-10 | The C4 settings realize both lifts with forward words of lengths 0–3 and repeat at four. Retaining a supported local outcome makes overlap matching determine a lift that flips the bit after four steps and restores it after eight. | Retention and performance of the local handoff, followed by a source of further growth and realization. [Tables and eight-state lift](../../dag/derivations/owe_10_carriers_and_completion/c4_reachable_lifts.md) |
+| 18 · OWE-10702 | The finite checker recovers spin ½ and 3 from the amplitudes at one and six sites. On two sites it distinguishes a spin-1 state from a nonzero spin-0 singlet. It rejects zero and an explicit mixed-sector input. | A preparation and independently identified crossing binding the finite spin reading to a geometric event. [Operator, controls and scope](../../dag/derivations/owe_10702_spin_ladder_and_area/spin_before_area.md) |
+
+These five modules print 49 Lean declaration audits in total. Across them the reported dependencies are drawn from `propext` and `Quot.sound`. The individual reports identify the declarations that use neither. Ranks 19–28 remain proposed investigations. The separate [OmegaOne experiment](omegaone/README.md) examines the boundary between recognizing the mark and interpreting an occurrence.
+
 ## First five to start
+
+These were the acceptance tests for the first pass.
 
 | Rank | OWE | Question and starting point | Acceptance test |
 | ---: | --- | --- | --- |
