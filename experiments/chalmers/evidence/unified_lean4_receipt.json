@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-22T07:56:42Z",
+  "generated_at_utc": "2026-11-22T21:02:45Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,12 +10,12 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "fd1b0572f8ce37459d210ba59df8915fa66c8fec6b94cd91dc44e631750a1969",
+  "readme_sha256": "6f887873b0a0be74f0f09b75660ae0bf28777446fb242557ea3ad1ed28074018",
   "totals": {
-    "module_count": 5,
-    "theorem_count": 136,
-    "axiom_free_theorem_count": 79,
-    "propext_only_theorem_count": 32,
+    "module_count": 6,
+    "theorem_count": 165,
+    "axiom_free_theorem_count": 102,
+    "propext_only_theorem_count": 38,
     "propext_and_quot_sound_theorem_count": 25,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
@@ -1004,6 +1004,211 @@
         "'Chalmers.EnactedProcessCalculus.report_copy_vs_fresh_use_occurrence' does not depend on any axioms",
         "'Chalmers.EnactedProcessCalculus.freeze_thaw_vs_transcript_reload_separation' does not depend on any axioms",
         "'Chalmers.EnactedProcessCalculus.scalar_summary_collides_adverbial_modes' does not depend on any axioms"
+      ]
+    },
+    {
+      "module": "Prop2DarkCopyResolution",
+      "source_path": "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+      "sha256": "839822ddb6c5813aa055a5e6f1571f25801dd84c6d5512a9c4199ba4d86ec701",
+      "command": "lean experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 29,
+      "theorems": [
+        "Chalmers.Prop2DarkCopyResolution.lifted_mealy_trace_eq_base",
+        "Chalmers.Prop2DarkCopyResolution.lifted_mealy_dark_copy_invariant",
+        "Chalmers.Prop2DarkCopyResolution.classify_mode_exact",
+        "Chalmers.Prop2DarkCopyResolution.mRefl_dark_copy_all_traces_invariant",
+        "Chalmers.Prop2DarkCopyResolution.mRefl_self_audit_detects_perturb_yet_invariant_across_dark_bit",
+        "Chalmers.Prop2DarkCopyResolution.gr_bind_separates_swapped_pairs_yet_dark_copy_invariant",
+        "Chalmers.Prop2DarkCopyResolution.sd08_cross_basis_count_invariant_preserves_dark_copy",
+        "Chalmers.Prop2DarkCopyResolution.physical_parity_stalk_preserves_null_lift",
+        "Chalmers.Prop2DarkCopyResolution.excluding_u_over_parity_excludes_comparator",
+        "Chalmers.Prop2DarkCopyResolution.factors_through_fst_iff_dark_lit_equal",
+        "Chalmers.Prop2DarkCopyResolution.non_factoring_stalk_iff_dark_lit_not_all_equal",
+        "Chalmers.Prop2DarkCopyResolution.fin_any_bool_eq_true_iff",
+        "Chalmers.Prop2DarkCopyResolution.finite_non_factoring_stalk_iff_exists_witness",
+        "Chalmers.Prop2DarkCopyResolution.no_u_factoring_stalk_separates_dark_copy",
+        "Chalmers.Prop2DarkCopyResolution.pullback_separation_entails_non_factoring_stalk",
+        "Chalmers.Prop2DarkCopyResolution.product_factors_preserve_all_step_traces",
+        "Chalmers.Prop2DarkCopyResolution.trace_separation_entails_non_product_coupling",
+        "Chalmers.Prop2DarkCopyResolution.e_flip_only_preserves_physical_traces",
+        "Chalmers.Prop2DarkCopyResolution.pullback_product_rebracket_coexistence",
+        "Chalmers.Prop2DarkCopyResolution.factors_as_product_iff_physical_and_keeps_bit",
+        "Chalmers.Prop2DarkCopyResolution.physical_factors_trace_eq_base",
+        "Chalmers.Prop2DarkCopyResolution.physical_factors_iff_full_trace_invariant",
+        "Chalmers.Prop2DarkCopyResolution.product_factors_iff_full_trace_given_keeps_bit",
+        "Chalmers.Prop2DarkCopyResolution.mute_readout_coupled_step_witness",
+        "Chalmers.Prop2DarkCopyResolution.designated_null_vs_all_null_separation",
+        "Chalmers.Prop2DarkCopyResolution.non_product_readout_separates_witness",
+        "Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel",
+        "Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy",
+        "Chalmers.Prop2DarkCopyResolution.fading_qualia_coherence_requires_psychophysical_law"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.lifted_mealy_trace_eq_base",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.lifted_mealy_dark_copy_invariant",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.classify_mode_exact",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.mRefl_dark_copy_all_traces_invariant",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.mRefl_self_audit_detects_perturb_yet_invariant_across_dark_bit",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.gr_bind_separates_swapped_pairs_yet_dark_copy_invariant",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.sd08_cross_basis_count_invariant_preserves_dark_copy",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.physical_parity_stalk_preserves_null_lift",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.excluding_u_over_parity_excludes_comparator",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.factors_through_fst_iff_dark_lit_equal",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.non_factoring_stalk_iff_dark_lit_not_all_equal",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.fin_any_bool_eq_true_iff",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.finite_non_factoring_stalk_iff_exists_witness",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.no_u_factoring_stalk_separates_dark_copy",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.pullback_separation_entails_non_factoring_stalk",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.product_factors_preserve_all_step_traces",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.trace_separation_entails_non_product_coupling",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.e_flip_only_preserves_physical_traces",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.pullback_product_rebracket_coexistence",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.factors_as_product_iff_physical_and_keeps_bit",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.physical_factors_trace_eq_base",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.physical_factors_iff_full_trace_invariant",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.product_factors_iff_full_trace_given_keeps_bit",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.mute_readout_coupled_step_witness",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.designated_null_vs_all_null_separation",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.non_product_readout_separates_witness",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.Prop2DarkCopyResolution.fading_qualia_coherence_requires_psychophysical_law",
+          "axioms": []
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.Prop2DarkCopyResolution.lifted_mealy_trace_eq_base' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.lifted_mealy_dark_copy_invariant' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.classify_mode_exact' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.mRefl_dark_copy_all_traces_invariant' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.mRefl_self_audit_detects_perturb_yet_invariant_across_dark_bit' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.gr_bind_separates_swapped_pairs_yet_dark_copy_invariant' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.sd08_cross_basis_count_invariant_preserves_dark_copy' depends on axioms: [propext]",
+        "'Chalmers.Prop2DarkCopyResolution.physical_parity_stalk_preserves_null_lift' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.excluding_u_over_parity_excludes_comparator' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.factors_through_fst_iff_dark_lit_equal' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.non_factoring_stalk_iff_dark_lit_not_all_equal' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.fin_any_bool_eq_true_iff' depends on axioms: [propext]",
+        "'Chalmers.Prop2DarkCopyResolution.finite_non_factoring_stalk_iff_exists_witness' depends on axioms: [propext]",
+        "'Chalmers.Prop2DarkCopyResolution.no_u_factoring_stalk_separates_dark_copy' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.pullback_separation_entails_non_factoring_stalk' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.product_factors_preserve_all_step_traces' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.trace_separation_entails_non_product_coupling' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.e_flip_only_preserves_physical_traces' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.pullback_product_rebracket_coexistence' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.factors_as_product_iff_physical_and_keeps_bit' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.physical_factors_trace_eq_base' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.physical_factors_iff_full_trace_invariant' depends on axioms: [propext]",
+        "'Chalmers.Prop2DarkCopyResolution.product_factors_iff_full_trace_given_keeps_bit' depends on axioms: [propext]",
+        "'Chalmers.Prop2DarkCopyResolution.mute_readout_coupled_step_witness' depends on axioms: [propext]",
+        "'Chalmers.Prop2DarkCopyResolution.designated_null_vs_all_null_separation' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.non_product_readout_separates_witness' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy' does not depend on any axioms",
+        "'Chalmers.Prop2DarkCopyResolution.fading_qualia_coherence_requires_psychophysical_law' does not depend on any axioms"
       ]
     },
     {

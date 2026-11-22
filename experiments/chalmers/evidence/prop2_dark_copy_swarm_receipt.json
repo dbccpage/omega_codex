@@ -1,0 +1,378 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.prop2_dark_copy_swarm_receipt.v1",
+  "status": "COMPLETED",
+  "generated_at_utc": "2026-11-22T07:51:16Z",
+  "allowed_providers": [
+    "openai",
+    "sakana"
+  ],
+  "deep_models_used": [
+    "openai:gpt-6.2-astra",
+    "openai:gpt-6.2-sol",
+    "sakana:fugu-ultra"
+  ],
+  "light_models_used": [
+    "openai:gpt-4o-mini",
+    "openai:gpt-5.4-mini"
+  ],
+  "call_count": 8,
+  "raw_runs_dir": "experiments/chalmers/runs/prop2_dark_copy",
+  "packet_sha256": {
+    "experiments/chalmers/packets/prop2_dark_copy_adversary.yaml": "6752896079f71e25cf9ee269ec1ad909876665e4eb808139d37801a5780e7244",
+    "experiments/chalmers/packets/prop2_dark_copy_escapes.yaml": "7f385f7fd09eb9a7760c03d5225234e89c7b7203c1750817a93809bfa881c2d0"
+  },
+  "calls": [
+    {
+      "AuthorityEffect": "None",
+      "call_id": "01_escapes_fugu_ultra",
+      "stage": "stage1_escapes",
+      "role_tier": "deep",
+      "provider": "sakana",
+      "requested_model": "fugu-ultra",
+      "model": "fugu-ultra",
+      "effort": "high",
+      "use_background": false,
+      "max_retries": 0,
+      "response_id": "resp-800a60b99906",
+      "status": "completed",
+      "elapsed_seconds": 372.75,
+      "usage": {
+        "input_tokens": 1710,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "orchestration_input_cached_tokens": 0,
+          "orchestration_input_tokens": 22495
+        },
+        "output_tokens": 7570,
+        "output_tokens_details": {
+          "reasoning_tokens": 3857,
+          "orchestration_output_tokens": 17192
+        },
+        "total_tokens": 9280
+      },
+      "schema_json_parsed": true,
+      "json_decode_error": null,
+      "prompt_sha256": "2b031d0a2bf49f1f605d318ac182f0e616a8f0a5ab165b6681f78a8e10e2e999",
+      "raw_output_sha256": "16cfa36de45a7dcb8604949953dd2f634f29bd4762593ea960d823fdffe0967c"
+    },
+    {
+      "AuthorityEffect": "None",
+      "call_id": "02_escapes_gpt62_astra",
+      "stage": "stage1_escapes",
+      "role_tier": "deep",
+      "provider": "openai",
+      "requested_model": "gpt-6.2-astra",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "use_background": true,
+      "max_retries": 0,
+      "response_id": "resp_01c1181aea0aa9e9006b0298f9054487d28eb0fa43b785d9c1",
+      "status": "completed",
+      "elapsed_seconds": 66.141,
+      "usage": {
+        "input_tokens": 2058,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 2055,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 2055
+          }
+        },
+        "output_tokens": 2514,
+        "output_tokens_details": {
+          "reasoning_tokens": 842
+        },
+        "total_tokens": 4572
+      },
+      "schema_json_parsed": true,
+      "json_decode_error": null,
+      "prompt_sha256": "f3c090d561f3f7e8336ece06be27377349d42289c456bd49b70d5f0b53b362d6",
+      "raw_output_sha256": "0dbdb1167c11b86d5f5077c4d36e96a3922369c352269cee34a6a50546c95720"
+    },
+    {
+      "AuthorityEffect": "None",
+      "call_id": "03_escapes_gpt62_sol",
+      "stage": "stage1_escapes",
+      "role_tier": "deep",
+      "provider": "openai",
+      "requested_model": "gpt-6.2-sol",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "use_background": false,
+      "max_retries": 0,
+      "response_id": "resp_0a030df37bfe18fe006b0298f90cfc87d2b77448d75aa99b3c",
+      "status": "completed",
+      "elapsed_seconds": 65.953,
+      "usage": {
+        "input_tokens": 2048,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 2045,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 2045
+          }
+        },
+        "output_tokens": 5071,
+        "output_tokens_details": {
+          "reasoning_tokens": 3247
+        },
+        "total_tokens": 7119
+      },
+      "schema_json_parsed": true,
+      "json_decode_error": null,
+      "prompt_sha256": "6ca6dea151606adf6cb394115dd15385d09fb4095d4a73bff52d6c1642722a13",
+      "raw_output_sha256": "7cba7dbc2cd60680cf8326765ab95f7b3e4339176493e89f87b93e45ffcdbec3"
+    },
+    {
+      "AuthorityEffect": "None",
+      "call_id": "04_adversary_fugu_ultra",
+      "stage": "stage2_adversary",
+      "role_tier": "deep",
+      "provider": "sakana",
+      "requested_model": "fugu-ultra",
+      "model": "fugu-ultra",
+      "effort": "high",
+      "use_background": false,
+      "max_retries": 0,
+      "response_id": "resp-410845a6633c",
+      "status": "completed",
+      "elapsed_seconds": 1152.063,
+      "usage": {
+        "input_tokens": 1519,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "orchestration_input_cached_tokens": 1284,
+          "orchestration_input_tokens": 55402
+        },
+        "output_tokens": 17422,
+        "output_tokens_details": {
+          "reasoning_tokens": 7085,
+          "orchestration_output_tokens": 77511
+        },
+        "total_tokens": 18941
+      },
+      "schema_json_parsed": true,
+      "json_decode_error": null,
+      "prompt_sha256": "54958a592c8ad563f4663b96d7769c490e89112a457d27c795270ced42adf30c",
+      "raw_output_sha256": "17bcb1e6b3b904054026f4a718cf85ccdfe2a4815f6582aced364c2bd0e27cd5"
+    },
+    {
+      "AuthorityEffect": "None",
+      "call_id": "05_adversary_gpt62_sol",
+      "stage": "stage2_adversary",
+      "role_tier": "deep",
+      "provider": "openai",
+      "requested_model": "gpt-6.2-sol",
+      "model": "gpt-6.2-sol",
+      "effort": "high",
+      "use_background": false,
+      "max_retries": 0,
+      "response_id": "resp_01ac352edd74ceb3006b029a6a1c5087d288300a8898b4c89d",
+      "status": "completed",
+      "elapsed_seconds": 116.875,
+      "usage": {
+        "input_tokens": 1700,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1697,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1697
+          }
+        },
+        "output_tokens": 10110,
+        "output_tokens_details": {
+          "reasoning_tokens": 5758
+        },
+        "total_tokens": 11810
+      },
+      "schema_json_parsed": true,
+      "json_decode_error": null,
+      "prompt_sha256": "b4987047ee2161e6381bd8f37fda613c2198b73a5b175f05f1d0b2fd8e2e2596",
+      "raw_output_sha256": "ca72571c0cf4ab08697d03f9b3d4aca43ce039d31b144cad59bedd421f24b09d"
+    },
+    {
+      "AuthorityEffect": "None",
+      "call_id": "06_adversary_gpt62_astra",
+      "stage": "stage2_adversary",
+      "role_tier": "deep",
+      "provider": "openai",
+      "requested_model": "gpt-6.2-astra",
+      "model": "gpt-6.2-astra",
+      "effort": "high",
+      "use_background": true,
+      "max_retries": 0,
+      "response_id": "resp_089484eeb4130718006b029a6a169087d2aa709a71ec52656a",
+      "status": "completed",
+      "elapsed_seconds": 183.203,
+      "usage": {
+        "input_tokens": 1710,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 1707,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1707
+          }
+        },
+        "output_tokens": 10627,
+        "output_tokens_details": {
+          "reasoning_tokens": 5462
+        },
+        "total_tokens": 12337
+      },
+      "schema_json_parsed": true,
+      "json_decode_error": null,
+      "prompt_sha256": "c78da64234a90ae62a69465154898afb0351b386f7e41100568969036833c0ce",
+      "raw_output_sha256": "df5c1362a570bc88dc9e3ff997b2365628ffe6393c83a8da5b2500c2a25f9c8d"
+    },
+    {
+      "AuthorityEffect": "None",
+      "call_id": "07_triage_gpt54_mini",
+      "stage": "stage3_light_triage",
+      "role_tier": "light",
+      "provider": "openai",
+      "requested_model": "gpt-5.4-mini",
+      "model": "gpt-5.4-mini-2026-03-17",
+      "effort": "low",
+      "use_background": false,
+      "max_retries": 0,
+      "response_id": "resp_07715c4d4980a4de006b029eeaf79487d2b05da542bdb394f5",
+      "status": "completed",
+      "elapsed_seconds": 7.578,
+      "usage": {
+        "input_tokens": 4889,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 1186,
+        "output_tokens_details": {
+          "reasoning_tokens": 159
+        },
+        "total_tokens": 6075
+      },
+      "schema_json_parsed": true,
+      "json_decode_error": null,
+      "prompt_sha256": "d2792de4ba8216b5b80fedbb5df9f20b3a331b53971f6bfb8731f72592daa883",
+      "raw_output_sha256": "7127ffec29c97b925c0bdb1997d1eb9cad7ce0d393ad847163032de43f527352"
+    },
+    {
+      "AuthorityEffect": "None",
+      "call_id": "08_hygiene_gpt4o_mini",
+      "stage": "stage3_light_triage",
+      "role_tier": "light",
+      "provider": "openai",
+      "requested_model": "gpt-4o-mini",
+      "model": "gpt-4o-mini-2024-07-18",
+      "effort": "none",
+      "use_background": false,
+      "max_retries": 0,
+      "response_id": "resp_07e0c1fe05f76c49006b029ef222b887d2997dd0b1150fcf9b",
+      "status": "completed",
+      "elapsed_seconds": 2.313,
+      "usage": {
+        "input_tokens": 1439,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 151,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1590
+      },
+      "schema_json_parsed": true,
+      "json_decode_error": null,
+      "prompt_sha256": "5ffba0d9159d8c1a8ad85f212efaa1d9f978b1883a94d6a6bd7b5832341ec3b4",
+      "raw_output_sha256": "d8a1e15ce3028ff4bd0526642d980cd49436b9b60de56893fc8995b84d30f600"
+    }
+  ],
+  "light_triage_summary": {
+    "authority_effect": "None",
+    "sd08_vs_ums08_summary": "Across the six outputs, SD-08 is treated as a separate Genesis/PGW-style count term and UMS-08 as the separate dark-copy / OPEN_BRIDGE identifier; the models do not identify them. The comparison stays at the level of declared terms, not host certification.",
+    "escape_matrix": [
+      {
+        "escape_route": "SD-08 vs UMS-08",
+        "fugu_ultra_status": "PASS on disambiguation; no identification used",
+        "astra_status": "PASS on disambiguation; separate identifiers preserved",
+        "sol_status": "not directly stated, but the reported bridge terms keep SD-08 and UMS-08 separate",
+        "obstruction_or_premise": "Identity between the two is rejected in the provided terms; they are treated as distinct labels/bridges."
+      },
+      {
+        "escape_route": "X_reprobe",
+        "fugu_ultra_status": "OBSTRUCTED by missing map into V and unspecified transition table",
+        "astra_status": "OBSTRUCTED/unsupported as an extra undeclared audit term; no further signature supplied",
+        "sol_status": "OBSTRUCTED where the seed does not define the named audit terms or transition signatures",
+        "obstruction_or_premise": "No supplied witness gives an index-sensitive physical measurement or a constitutive rule linking re-probing to null exclusion."
+      },
+      {
+        "escape_route": "referential answerability",
+        "fugu_ultra_status": "OBSTRUCTED; answerability is not enough to infer exclusion without an added bridge",
+        "astra_status": "OBSTRUCTED; parity alone does not force exclusion of bot or P_D(c,O)",
+        "sol_status": "OBSTRUCTED; a converse from readout to noticing would need an undeclared observation term",
+        "obstruction_or_premise": "Referential/answerability terms are present, but the outputs say they do not by themselves close the bridge to experiential exclusion."
+      },
+      {
+        "escape_route": "M_refl 9-state self-audit",
+        "fugu_ultra_status": "OBSTRUCTED; M_refl transition table unspecified",
+        "astra_status": "not directly resolved; self-audit tokens are preserved in the declared parity checks",
+        "sol_status": "OBSTRUCTED; the seed does not define the named audit terms or full U-state observation",
+        "obstruction_or_premise": "The 9-state self-audit is not fully specified in the provided witnesses, so no closure is derived from it alone."
+      },
+      {
+        "escape_route": "GR-BIND tuple incidence",
+        "fugu_ultra_status": "OBSTRUCTED; incidence data are described as unspecified",
+        "astra_status": "not directly resolved; declared readouts agree on the two-point fibre, but no separate GR-BIND term is defined",
+        "sol_status": "OBSTRUCTED/unsupported as an undeclared audit term",
+        "obstruction_or_premise": "Tuple incidence appears only as declared finite data; no supplied witness converts it into a constitutive exclusion or equivalence."
+      },
+      {
+        "escape_route": "fading/dancing qualia coherence",
+        "fugu_ultra_status": "OBSTRUCTED; the outputs keep the qualifier as an external premise, not a derivation",
+        "astra_status": "OBSTRUCTED; physical parity does not yield experiential character for duplicates",
+        "sol_status": "OBSTRUCTED; readout invariance versus state-difference requires an added noticing premise",
+        "obstruction_or_premise": "The packet preserves coherence language only as a term-level distinction; it does not supply a bridge from trace invariance to qualia change."
+      },
+      {
+        "escape_route": "SD-08-style cross-basis counts",
+        "fugu_ultra_status": "PASS on the declared count/bridge separation, but FAIL for the requested non-circular exclusion",
+        "astra_status": "PASS on product-count compatibility, but no exclusion of bot is inferred",
+        "sol_status": "OBSTRUCTED; finite countermodels preserve the declared U-factored tests while leaving bot realization open",
+        "obstruction_or_premise": "Cross-basis count invariance is treated as compatible with dark-copy parity, not as a sufficient exclusion witness."
+      },
+      {
+        "escape_route": "non-product physical constraints",
+        "fugu_ultra_status": "OBSTRUCTED; candidate 5 marks departures from product assumptions, but no witness both preserves full duplicate parity and excludes null experience",
+        "astra_status": "OBSTRUCTED; an e-sensitive physical witness could defeat parity, but none is supplied",
+        "sol_status": "OBSTRUCTED; a non-product constraint may break parity for a specified coupled copy, but without a link to bot it does not exclude null characterization",
+        "obstruction_or_premise": "Non-product constraints are acknowledged as possible parity-breakers, but the outputs say they do not by themselves establish the desired experiential exclusion."
+      }
+    ],
+    "consensus_equivalence_statement": "The six outputs converge on a single limited conclusion: the declared physical and count-based terms are compatible with dark-copy / pullback parity, but they do not, by themselves, entail null-exclusion, P_D(c,O), or any stronger psychophysical identification. Where a stronger equivalence is claimed, the packets either mark it as conditional on extra premises or obstruct it at IDEAL_NON_CIRCULAR_BRIDGE_CHECK."
+  },
+  "light_hygiene_prescreen": {
+    "authority_effect": "None",
+    "forbidden_claim_hygiene_hits": 0,
+    "forbidden_terms_hits": 0,
+    "flagged_snippets": [],
+    "four_point_draft": {
+      "supports": "The declared physical and count-based terms are compatible with dark-copy / pullback parity.",
+      "does_not_support": "The outputs do not entail null-exclusion, P_D(c,O), or any stronger psychophysical identification.",
+      "narrowest_defensible_claim": "The outputs show that while terms are compatible, additional premises are required for stronger claims.",
+      "next_test_needed": "Clarification and definition of the additional premises required for establishing stronger equivalence."
+    }
+  }
+}
