@@ -95123,7 +95123,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Collapsed pair passes",
-      "statement": "The original proposition for collapsed_pair_passes depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24649. Native Lean discharge remains open. Recovered claim (low value): Collapsed pair passes Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), collapsed_pair_passes. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:collapsed_pair_passes) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for collapsed_pair_passes depends on Classical.choice through Rat.mul on stock Lean 4.33.0. Original-host proof registered at DER-24649. The stock-host obligation remains open. In the scoped multiplication and Regulate proof repair the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Collapsed pair passes Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), collapsed_pair_passes. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:collapsed_pair_passes) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -95140,7 +95140,8 @@
           "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_regulate_mul/README.md"
         ]
       }
     },
@@ -95151,7 +95152,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Deletion-shaped step passes",
-      "statement": "The original proposition for deletion_shaped_passes depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24650. Native Lean discharge remains open. Recovered claim (low value): Deletion-shaped step passes Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), deletion_shaped_passes. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:deletion_shaped_passes) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for deletion_shaped_passes depends on Classical.choice through Rat.mul on stock Lean 4.33.0. Original-host proof registered at DER-24650. The stock-host obligation remains open. In the scoped multiplication and Regulate proof repair the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Deletion-shaped step passes Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), deletion_shaped_passes. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:deletion_shaped_passes) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -95168,7 +95169,8 @@
           "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_regulate_mul/README.md"
         ]
       }
     },
@@ -95397,7 +95399,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Infinite ratio rejects",
-      "statement": "The original proposition for ratio_infinite_rejects depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24659. Native Lean discharge remains open. Recovered claim (low value): Infinite ratio rejects Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), ratio_infinite_rejects. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:ratio_infinite_rejects) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for ratio_infinite_rejects depends on Classical.choice through Rat.mul on stock Lean 4.33.0. Original-host proof registered at DER-24659. The stock-host obligation remains open. In the scoped multiplication and Regulate proof repair the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Infinite ratio rejects Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), ratio_infinite_rejects. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:ratio_infinite_rejects) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -95414,7 +95416,8 @@
           "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_regulate_mul/README.md"
         ]
       }
     },
@@ -95425,7 +95428,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Positive ratio within threshold admits",
-      "statement": "The original proposition for ratio_positive_admits depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24660. Native Lean discharge remains open. Recovered claim (low value): Positive ratio within threshold admits Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), ratio_positive_admits. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:ratio_positive_admits) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for ratio_positive_admits depends on Classical.choice through Rat.mul on stock Lean 4.33.0. Original-host proof registered at DER-24660. The stock-host obligation remains open. In the scoped multiplication and Regulate proof repair the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Positive ratio within threshold admits Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), ratio_positive_admits. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:ratio_positive_admits) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -95442,7 +95445,8 @@
           "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_regulate_mul/README.md"
         ]
       }
     },
@@ -95453,7 +95457,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Positive ratio above threshold rejects",
-      "statement": "The original proposition for ratio_positive_rejects depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24661. Native Lean discharge remains open. Recovered claim (low value): Positive ratio above threshold rejects Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), ratio_positive_rejects. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:ratio_positive_rejects) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for ratio_positive_rejects depends on Classical.choice through Rat.mul on stock Lean 4.33.0. Original-host proof registered at DER-24661. The stock-host obligation remains open. In the scoped multiplication and Regulate proof repair the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Positive ratio above threshold rejects Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), ratio_positive_rejects. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:ratio_positive_rejects) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -95470,7 +95474,8 @@
           "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_regulate_mul/README.md"
         ]
       }
     },
@@ -95481,7 +95486,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Tearing classified after descent",
-      "statement": "The original proposition for tearing_after_descent depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24662. Native Lean discharge remains open. Recovered claim (low value): Tearing classified after descent Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), tearing_after_descent. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:tearing_after_descent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for tearing_after_descent depends on Classical.choice through Rat.mul on stock Lean 4.33.0. Original-host proof registered at DER-24662. The stock-host obligation remains open. In the scoped multiplication and Regulate proof repair the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Tearing classified after descent Read in lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean (sha256 ae143c0e9942), tearing_after_descent. A check exists (papers_lean_recovery/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:tearing_after_descent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -95498,7 +95503,8 @@
           "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_regulate_mul/README.md"
         ]
       }
     },
