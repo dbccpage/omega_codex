@@ -94798,7 +94798,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Guardrail rejection takes precedence over primary score",
-      "statement": "The original proposition for guardrail_rejects_before_primary depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24640. Native Lean discharge remains open. Recovered claim (low value): Guardrail rejection takes precedence over primary score Read in dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (sha256 f88694fc02e8), guardrail_rejects_before_primary. A check exists (papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:guardrail_rejects_before_primary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for guardrail_rejects_before_primary depends on Classical.choice through Rat.sub on stock Lean 4.33.0. Original-host proof registered at DER-24640. The stock-host obligation remains open. With the scoped rational and Lifts proof repairs, the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Guardrail rejection takes precedence over primary score Read in dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (sha256 f88694fc02e8), guardrail_rejects_before_primary. A check exists (papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:guardrail_rejects_before_primary) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -94815,7 +94815,8 @@
           "dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_lifts_sub/README.md"
         ]
       }
     },
@@ -94878,7 +94879,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Primary decrease is accepted",
-      "statement": "The original proposition for primary_decrease_accepts depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24643. Native Lean discharge remains open. Recovered claim (low value): Primary decrease is accepted Read in dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (sha256 f88694fc02e8), primary_decrease_accepts. A check exists (papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:primary_decrease_accepts) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for primary_decrease_accepts depends on Classical.choice through Rat.sub on stock Lean 4.33.0. Original-host proof registered at DER-24643. The stock-host obligation remains open. With the scoped rational and Lifts proof repairs, the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Primary decrease is accepted Read in dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (sha256 f88694fc02e8), primary_decrease_accepts. A check exists (papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:primary_decrease_accepts) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -94895,7 +94896,8 @@
           "dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_lifts_sub/README.md"
         ]
       }
     },
@@ -94906,7 +94908,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Primary increase is rejected",
-      "statement": "The original proposition for primary_increase_rejects depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24644. Native Lean discharge remains open. Recovered claim (low value): Primary increase is rejected Read in dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (sha256 f88694fc02e8), primary_increase_rejects. A check exists (papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:primary_increase_rejects) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for primary_increase_rejects depends on Classical.choice through Rat.sub on stock Lean 4.33.0. Original-host proof registered at DER-24644. The stock-host obligation remains open. With the scoped rational and Lifts proof repairs, the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Primary increase is rejected Read in dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (sha256 f88694fc02e8), primary_increase_rejects. A check exists (papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:primary_increase_rejects) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -94923,7 +94925,8 @@
           "dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_lifts_sub/README.md"
         ]
       }
     },
@@ -94934,7 +94937,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Secondary increase is rejected",
-      "statement": "The original proposition for secondary_increase_rejects depends transitively on Classical.choice through the rational arithmetic host. Replacing proof tactics cannot remove an axiom in the statement itself. Original-host proof registered at DER-24645. Native Lean discharge remains open. Recovered claim (low value): Secondary increase is rejected Read in dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (sha256 f88694fc02e8), secondary_increase_rejects. A check exists (papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:secondary_increase_rejects) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "The original proposition for secondary_increase_rejects depends on Classical.choice through Rat.sub on stock Lean 4.33.0. Original-host proof registered at DER-24645. The stock-host obligation remains open. With the scoped rational and Lifts proof repairs, the original public proposition and proof both use exactly propext and Quot.sound. Recovered claim (low value): Secondary increase is rejected Read in dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean (sha256 f88694fc02e8), secondary_increase_rejects. A check exists (papers_lean_recovery/120_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean:secondary_increase_rejects) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -94951,7 +94954,8 @@
           "dag/derivations/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
           "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
           "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+          "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+          "dag/derivations/integration/original_lifts_sub/README.md"
         ]
       }
     },
