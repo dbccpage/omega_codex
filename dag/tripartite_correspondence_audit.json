@@ -184039,12 +184039,13 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 5,
           "doc_files": [
             "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-            "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+            "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+            "dag/derivations/integration/original_lifts_sub/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -184241,12 +184242,13 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 5,
           "doc_files": [
             "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-            "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+            "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+            "dag/derivations/integration/original_lifts_sub/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -184311,12 +184313,13 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 5,
           "doc_files": [
             "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-            "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+            "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+            "dag/derivations/integration/original_lifts_sub/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -184381,12 +184384,13 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 4,
+          "doc_files_count": 5,
           "doc_files": [
             "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/013_operator_lifts_trace_metrics_and_representation_limits/lean4/Lifts.lean",
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
-            "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean"
+            "lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean",
+            "dag/derivations/integration/original_lifts_sub/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
