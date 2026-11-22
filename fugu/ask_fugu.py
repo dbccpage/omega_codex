@@ -209,6 +209,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
 def main(argv: list[str] | None = None) -> int:
     """CLI entrypoint."""
     args = parse_args(argv)
+    if not args.name or args.name in (".", "..") or any(c in args.name for c in "/\\:"):
+        raise ValueError("run name must be a single file name")
     prompt_text = (
         args.prompt_file.read_text(encoding="utf-8")
         if args.prompt_file is not None
@@ -224,6 +226,10 @@ def main(argv: list[str] | None = None) -> int:
     )
     RESPONSES_DIR.mkdir(parents=True, exist_ok=True)
     receipt_path = RESPONSES_DIR / f"{args.name}_receipt.json"
+    if (RESPONSES_DIR / f"{args.name}_response.md").exists():
+        raise FileExistsError(f"Response already exists for {args.name}")
+    with receipt_path.open("x", encoding="utf-8") as receipt:
+        json.dump({"status": "STARTED", "provider": args.provider, "requested_model": args.model}, receipt)
     try:
         response, elapsed, used_max_tokens = call_fugu(
             prompt_text,
@@ -271,7 +277,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"Completed in {elapsed:.2f}s", flush=True)
     print(f"Response saved: {response_path}", flush=True)
     print(f"Receipt saved:  {receipt_path}", flush=True)
-    return 0
+    return 0 if response.status == "completed" else 1
 
 
 if __name__ == "__main__":

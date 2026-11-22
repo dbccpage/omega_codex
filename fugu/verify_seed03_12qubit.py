@@ -1,9 +1,8 @@
-"""Independent host verifier on the full 2^12 = 4096-dimensional 12-qubit space (NumPy + exact SymPy)."""
+"""Independent host verifier on the full 2^12 = 4096-dimensional 12-qubit space using NumPy."""
 
 from __future__ import annotations
 
 import numpy as np
-import sympy as sp
 
 
 def build_lab_povm_numpy(v_name: str) -> list[tuple[int, str, np.ndarray]]:
@@ -140,7 +139,7 @@ def build_lab_povm_numpy(v_name: str) -> list[tuple[int, str, np.ndarray]]:
 
 
 def build_12qubit_state(phi_ab: float, phi_bc: float, phi_ca: float) -> np.ndarray:
-    """Build exact 4096-dim state in qubit order:
+    """Build the 4096-dimensional state in qubit order:
     A: (CA1_A, CA2_A, AB1_A, AB2_A) [bits 11..8]
     B: (AB1_B, AB2_B, BC1_B, BC2_B) [bits 7..4]
     C: (BC1_C, BC2_C, CA1_C, CA2_C) [bits 3..0]
@@ -203,10 +202,13 @@ def main() -> None:
         for name, eff in (("A", eff_A), ("B", eff_B), ("C", eff_C)):
             S = sum(np.outer(v, v.conj()) for _, _, v in eff)
             err = np.max(np.abs(S - np.eye(16)))
-            if err > 1e-12:
-                print(f"FAIL completeness at {name}: {err}")
+            if not err <= 1e-12:
+                raise ValueError(f"Incomplete POVM at {name}, error {err}")
+            for n, label, vector in eff:
+                if any(abs(v) > 1e-12 for i, v in enumerate(vector) if i.bit_count() != n):
+                    raise ValueError(f"Wrong local-number sector at {name}, outcome {label}")
         print(f"\n--- Mode: {mode} ---")
-        print("Completeness I_16 & local-number conservation at A, B, C: PASS (<1e-15)")
+        print("Completeness I_16 & local-number conservation at A, B, C: PASS (tolerance 1e-12)")
 
         # 2. Contract all 18 x 18 x 18 = 5832 outcomes against 4096-dim states!
         VA = np.stack([v.conj() for _, _, v in eff_A], axis=0)  # (18, 16)
@@ -218,10 +220,14 @@ def main() -> None:
 
         p0 = np.abs(amp0) ** 2
         ppi = np.abs(amppi) ** 2
+        if not all(abs(total - 1) <= 1e-12 for total in (p0.sum(), ppi.sum())):
+            raise ValueError("Outcome probabilities do not sum to one")
         print(f"Total prob sum: H_0={p0.sum():.15f}, H_pi={ppi.sum():.15f}")
 
         total_l1 = np.sum(np.abs(p0 - ppi))
         psucc = 0.5 + 0.25 * total_l1
+        if not abs(psucc - target) <= 1e-12:
+            raise ValueError(f"Global discrimination probability {psucc} differs from {target}")
         print(f"Global P_succ: {psucc:.15f} vs (9+3*sqrt(2))/16 = {target:.15f} (diff = {abs(psucc - target):.3e})")
 
         # Per-sector breakdown for the 7 informative sectors!
@@ -237,6 +243,9 @@ def main() -> None:
             w = sub0.sum()
             sec_psucc = 0.5 + 0.25 * np.sum(np.abs(sub0 - subpi)) / w
             exp_psucc = 0.9 if sec == (2, 2, 2) else (0.5 + np.sqrt(2.0) / 3.0)
+            expected_weight = (10 if sec == (2, 2, 2) else 6) / 64
+            if not (abs(w - expected_weight) <= 1e-12 and abs(sec_psucc - exp_psucc) <= 1e-12):
+                raise ValueError(f"Incorrect weight or success probability for sector {sec}")
             print(f"  Sector {sec}: weight={w:.6f} ({w*64:.1f}/64), P_succ={sec_psucc:.15f} (expected {exp_psucc:.15f}, diff={abs(sec_psucc-exp_psucc):.2e})")
 
 

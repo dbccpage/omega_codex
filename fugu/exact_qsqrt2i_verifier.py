@@ -212,7 +212,8 @@ def main() -> None:
     ok_A = verify_completeness_exact(eff_A)
     ok_B = verify_completeness_exact(eff_B)
     ok_C = verify_completeness_exact(eff_C)
-    assert ok_A and ok_B and ok_C, "Exact completeness failed!"
+    if not (ok_A and ok_B and ok_C):
+        raise ValueError("Exact completeness failed!")
 
     # Build sparse 64-term exact 12-qubit states |Psi_0> and |Psi_pi>
     # Norm factor = (1/sqrt(2))^6 = 1/8
@@ -291,7 +292,8 @@ def main() -> None:
 
         total_l1_a += sec_l1_a
         total_l1_b += sec_l1_b
-        assert sec_w_b == ZERO, f"Irrational sector weight in {sec}"
+        if sec_w_b != ZERO:
+            raise ValueError(f"Irrational sector weight in {sec}")
         # Conditional P_succ = 1/2 + (sec_l1_a + sec_l1_b*sqrt(2)) / (4 * sec_w_a)
         cond_a = HALF + sec_l1_a / (4 * sec_w_a)
         cond_b = sec_l1_b / (4 * sec_w_a)
@@ -300,13 +302,16 @@ def main() -> None:
             "cond_psucc": f"{cond_a} + ({cond_b})*sqrt(2)",
         }
 
-    assert total_p0 == (ONE, ZERO), f"Total p0 != 1: {total_p0}"
-    assert total_ppi == (ONE, ZERO), f"Total ppi != 1: {total_ppi}"
+    if total_p0 != (ONE, ZERO):
+        raise ValueError(f"Total p0 != 1: {total_p0}")
+    if total_ppi != (ONE, ZERO):
+        raise ValueError(f"Total ppi != 1: {total_ppi}")
 
     psucc_a = HALF + QUARTER * total_l1_a
     psucc_b = QUARTER * total_l1_b
     print(f"EXACT ZERO-FLOAT GLOBAL P_SUCC = {psucc_a} + ({psucc_b})*sqrt(2)")
-    assert psucc_a == Fraction(9, 16) and psucc_b == Fraction(3, 16), "Did not match (9 + 3*sqrt(2))/16!"
+    if not (psucc_a == Fraction(9, 16) and psucc_b == Fraction(3, 16)):
+        raise ValueError("Did not match (9 + 3*sqrt(2))/16!")
     print("CERTIFIED EXACT IDENTITY OVER Q(sqrt(2), i): P_SUCC == 9/16 + (3/16)*sqrt(2)")
 
     receipt_path = (
@@ -315,29 +320,30 @@ def main() -> None:
         / "seed_03_openai_gpt62_sol"
         / "host_exact_qsqrt2i_receipt.json"
     )
-    receipt_path.write_text(
-        json.dumps(
-            {
-                "AuthorityEffect": "None",
-                "verifier": "fugu/exact_qsqrt2i_verifier.py",
-                "domain": "Q(sqrt(2), i) over fractions.Fraction (zero floating-point operations)",
-                "hilbert_space_dim": 4096,
-                "outcomes_per_lab": 18,
-                "joint_outcomes_checked": 5832,
-                "completeness_A_I16": ok_A,
-                "completeness_B_I16": ok_B,
-                "completeness_C_I16": ok_C,
-                "total_prob_H0": "1",
-                "total_prob_Hpi": "1",
-                "global_psucc_exact": f"{psucc_a} + ({psucc_b})*sqrt(2)",
-                "matches_joint_benchmark_9_plus_3sqrt2_over_16": True,
-                "sectors": sector_results,
-            },
-            indent=2,
-        ),
-        encoding="utf-8",
-    )
-    print(f"Saved exact rational/algebraic receipt: {receipt_path}")
+    receipt = {
+        "AuthorityEffect": "None",
+        "verifier": "fugu/exact_qsqrt2i_verifier.py",
+        "domain": "Q(sqrt(2), i) over fractions.Fraction (zero floating-point operations)",
+        "hilbert_space_dim": 4096,
+        "outcomes_per_lab": 18,
+        "joint_outcomes_checked": 5832,
+        "completeness_A_I16": ok_A,
+        "completeness_B_I16": ok_B,
+        "completeness_C_I16": ok_C,
+        "total_prob_H0": "1",
+        "total_prob_Hpi": "1",
+        "global_psucc_exact": f"{psucc_a} + ({psucc_b})*sqrt(2)",
+        "matches_joint_benchmark_9_plus_3sqrt2_over_16": True,
+        "sectors": sector_results,
+    }
+    if receipt_path.is_file():
+        if json.loads(receipt_path.read_text(encoding="utf-8")) != receipt:
+            raise ValueError(f"Exact replay differs from archived receipt {receipt_path}")
+        print(f"Verified archived exact receipt: {receipt_path}")
+    else:
+        with receipt_path.open("x", encoding="utf-8") as output:
+            json.dump(receipt, output, indent=2)
+        print(f"Saved exact receipt: {receipt_path}")
 
 
 if __name__ == "__main__":
