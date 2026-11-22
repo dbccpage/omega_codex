@@ -20041,10 +20041,11 @@ Recovered claim (medium value): Budget 1: total backlog 253 at 24 rounds, 1081 a
 
 ## OWE-3698 · On the 4-renaming glyph carrier (dividers<=2, data<=3), held-set containment is necessary and sufficient …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): On the 4-renaming glyph carrier (dividers&lt;=2, data&lt;=3), held-set containment is necessary and sufficient for an equivariant rule carrying one inscription to another: 30,625 pairs, 0 disagreements. Legacy source: research/symmetry_floor/floor.py:containment_matches_constructibility; test_symmetry_floor.py:test_containment_is_necessary_and_sufficient. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-containment-characterisation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33698](../dag/derivations/integration/agent2_glyph_renamings/README.md) through Action.pair_extension_iff and the comparison of all 30,625 source-target pairs.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-03](#der-03)
 
@@ -20052,10 +20053,11 @@ Recovered claim (medium value): On the 4-renaming glyph carrier (dividers&lt;=2,
 
 ## OWE-3699 · Over a closed 8-inscription carrier, exactly 128 of 16,777,216 maps are equivariant, matching the …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): Over a closed 8-inscription carrier, exactly 128 of 16,777,216 maps are equivariant, matching the stabilizer-containment count. Legacy source: research/symmetry_floor/floor.py:counted_rule_count; test_exhaustion_over_every_map. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-map-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33698](../dag/derivations/integration/agent2_glyph_renamings/README.md) through the independent exhaustive and orbit counts of 128 equivariant maps on eight inscriptions.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-03](#der-03)
 
@@ -20063,10 +20065,11 @@ Recovered claim (medium value): Over a closed 8-inscription carrier, exactly 128
 
 ## OWE-3700 · On the 175-inscription price carrier, invariant offered sets need >=2 successors to break one non-identity …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): On the 175-inscription price carrier, invariant offered sets need &gt;=2 successors to break one non-identity renaming and &gt;=4 to break all three. Legacy source: research/symmetry_floor/floor.py:price_of_a_break. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-price-of-break; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33698](../dag/derivations/integration/agent2_glyph_renamings/README.md) through the minimum invariant-offer costs 2, 2, 2 and 4 on 175 inscriptions.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-03](#der-03)
 
