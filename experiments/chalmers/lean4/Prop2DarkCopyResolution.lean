@@ -56,7 +56,7 @@ def evalReflMode : ReflMode → Bool → Bool → Bool
 
 inductive ReflInput where
   | eval (x z : Bool)
-  | warrant (x z auth : Bool)
+  | warrant (vAtX1 auth : Bool)
   | perturb (target : ReflMode)
   | selfAudit
   deriving DecidableEq, Repr
@@ -66,18 +66,13 @@ structure ReflState9 where
   selfTag : ReflMode
   deriving DecidableEq, Repr
 
-inductive ReflOutput where
-  | bit (v : Bool)
-  | tag (m : ReflMode)
-  | ack
-  deriving DecidableEq, Repr
+abbrev ReflOutput := Option (Bool × ReflMode)
 
+-- ReflectiveRevisionBoundary.stepInternalProbe9 uses these two x = true probes.
 def classifyMode (rho : ReflMode) : ReflMode :=
-  let b00 := evalReflMode rho false false
-  let b01 := evalReflMode rho false true
-  match b00, b01 with
-  | false, false => .direct
-  | true, true => .inverted
+  match evalReflMode rho true false, evalReflMode rho true true with
+  | true, true => .direct
+  | false, false => .inverted
   | false, true => .faultZ
   | true, false => .direct
 
@@ -85,21 +80,17 @@ def mRefl : Mealy ReflState9 ReflInput ReflOutput where
   step s i :=
     match i with
     | .eval _ _ => s
-    | .warrant x z auth =>
+    | .warrant vAtX1 auth =>
         if auth then
-          if z == !x then
-            { rho := if z then .direct else .inverted
-              selfTag := if z then .direct else .inverted }
-          else s
+          let newRho := if vAtX1 then ReflMode.direct else .inverted
+          ⟨newRho, classifyMode newRho⟩
         else s
     | .perturb target => { s with rho := target }
     | .selfAudit => { s with selfTag := classifyMode s.rho }
   out s i :=
     match i with
-    | .eval x z => .bit (evalReflMode s.rho x z)
-    | .warrant _ _ _ => .ack
-    | .perturb _ => .ack
-    | .selfAudit => .tag (classifyMode s.rho)
+    | .eval x z => some (evalReflMode s.rho x z, s.selfTag)
+    | _ => none
 
 theorem classify_mode_exact (m : ReflMode) : classifyMode m = m := by
   cases m <;> rfl
@@ -110,9 +101,9 @@ theorem mRefl_dark_copy_all_traces_invariant (s : ReflState9) (w : List ReflInpu
 
 theorem mRefl_self_audit_detects_perturb_yet_invariant_across_dark_bit :
     runMealy (liftMealy mRefl) (⟨.direct, .direct⟩, false) [.perturb .faultZ, .selfAudit, .eval false true] =
-      [.ack, .tag .faultZ, .bit true] ∧
+      [none, none, some (true, .faultZ)] ∧
     runMealy (liftMealy mRefl) (⟨.direct, .direct⟩, true) [.perturb .faultZ, .selfAudit, .eval false true] =
-      [.ack, .tag .faultZ, .bit true] := by
+      [none, none, some (true, .faultZ)] := by
   decide
 
 -- ============================================================================
@@ -185,6 +176,15 @@ def InImage {α β : Type} (f : α → β) (pred : α → Prop) (y : β) : Prop 
 
 def CompatibleNullLift {U V X : Type} (r : U → X) (s : V → X) (nullSet : V → Prop) (u : U) : Prop :=
   ∃ p : Pullback U V X r s, p.phys = u ∧ nullSet p.phen
+
+theorem compatible_null_lift_iff_in_image
+    {U V X : Type} (r : U → X) (s : V → X) (nullSet : V → Prop) (u : U) :
+    CompatibleNullLift r s nullSet u ↔ InImage s nullSet (r u) := by
+  constructor
+  · rintro ⟨p, hp, hnull⟩
+    exact ⟨p.phen, hnull, p.compat.symm.trans (congrArg r hp)⟩
+  · rintro ⟨v, hnull, hv⟩
+    exact ⟨⟨u, v, hv.symm⟩, rfl, hnull⟩
 
 def FactorsThrough {U P X : Type} (phys : U → P) (r : U → X) : Prop :=
   ∀ u₁ u₂ : U, phys u₁ = phys u₂ → r u₁ = r u₂
@@ -303,20 +303,17 @@ theorem no_u_factoring_stalk_separates_dark_copy
   physical_parity_stalk_preserves_null_lift Prod.fst r s nullSet hfac (u, false) (u, true) rfl
 
 theorem pullback_separation_entails_non_factoring_stalk
-    {U V X : Type} (r : U × Bool → X) (s : V → X) (nullSet : V → Prop) (u : U)
-    (hdark : CompatibleNullLift r s nullSet (u, false))
-    (hlit : ¬ CompatibleNullLift r s nullSet (u, true)) :
-    r (u, false) ≠ r (u, true) ∧ ¬ FactorsThrough Prod.fst r := by
-  have hnfac : ¬ FactorsThrough Prod.fst r := by
-    intro hfac
-    exact hlit ((no_u_factoring_stalk_separates_dark_copy r s nullSet hfac u).mp hdark)
-  have hrne : r (u, false) ≠ r (u, true) := by
-    intro hreq
-    rcases hdark with ⟨p, hpu, hv0⟩
-    have hcomp : r (u, true) = s p.phen :=
-      hreq.symm.trans ((congrArg r hpu).symm.trans p.compat)
-    exact hlit ⟨⟨(u, true), p.phen, hcomp⟩, rfl, hv0⟩
-  exact ⟨hrne, hnfac⟩
+    {U V X : Type} (r : U × Bool → X) (s : V → X) (nullSet : V → Prop)
+    (u : U) (b : Bool)
+    (hasNull : CompatibleNullLift r s nullSet (u, b))
+    (excludesNull : ¬ CompatibleNullLift r s nullSet (u, !b)) :
+    r (u, b) ≠ r (u, !b) ∧ ¬ FactorsThrough Prod.fst r := by
+  have hne : r (u, b) ≠ r (u, !b) := by
+    intro heq
+    have himage := (compatible_null_lift_iff_in_image r s nullSet (u, b)).mp hasNull
+    rw [heq] at himage
+    exact excludesNull ((compatible_null_lift_iff_in_image r s nullSet (u, !b)).mpr himage)
+  exact ⟨hne, fun hfac => hne (hfac (u, b) (u, !b) rfl)⟩
 
 -- ============================================================================
 -- Section 4: Non-Product Coupling Equivalence for Adaptive Protocols
@@ -706,7 +703,7 @@ def darkSiliconUnnoticedModel : QualiaCoherenceModel where
   noticedShift := False
   coherenceLaw := fun hlaw _ => False.elim hlaw
 
-theorem fading_qualia_coherence_requires_psychophysical_law :
+theorem coherence_clause_allows_unnoticed_gap_without_law :
     darkBothModel.siliconLevel = .bot ∧
     darkSiliconUnnoticedModel.bioLevel = .vividRim ∧
     darkSiliconUnnoticedModel.siliconLevel = .bot ∧
@@ -722,6 +719,7 @@ end Chalmers.Prop2DarkCopyResolution
 #print axioms Chalmers.Prop2DarkCopyResolution.mRefl_self_audit_detects_perturb_yet_invariant_across_dark_bit
 #print axioms Chalmers.Prop2DarkCopyResolution.gr_bind_separates_swapped_pairs_yet_dark_copy_invariant
 #print axioms Chalmers.Prop2DarkCopyResolution.sd08_cross_basis_count_invariant_preserves_dark_copy
+#print axioms Chalmers.Prop2DarkCopyResolution.compatible_null_lift_iff_in_image
 #print axioms Chalmers.Prop2DarkCopyResolution.physical_parity_stalk_preserves_null_lift
 #print axioms Chalmers.Prop2DarkCopyResolution.excluding_u_over_parity_excludes_comparator
 #print axioms Chalmers.Prop2DarkCopyResolution.factors_through_fst_iff_dark_lit_equal
@@ -743,4 +741,4 @@ end Chalmers.Prop2DarkCopyResolution
 #print axioms Chalmers.Prop2DarkCopyResolution.non_product_readout_separates_witness
 #print axioms Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel
 #print axioms Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy
-#print axioms Chalmers.Prop2DarkCopyResolution.fading_qualia_coherence_requires_psychophysical_law
+#print axioms Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law

@@ -43,6 +43,11 @@ if str(PYTHON_DIR) not in sys.path:
     sys.path.insert(0, str(PYTHON_DIR))
 
 import run_prop2_dark_copy_swarm as swarm  # noqa: E402
+from self_awareness_revision_audit import (  # noqa: E402
+    RULE_FAULT_Z,
+    SIGMA_6,
+    build_reflective_and_mimic_systems,
+)
 
 ZERO = Fraction(0, 1)
 ONE = Fraction(1, 1)
@@ -67,6 +72,8 @@ def audit_pullback_non_factoring_equivalence() -> dict[str, Any]:
     separating_count = 0
     non_u_factoring_non_separating_count = 0
     equivalence_holds = True
+    excluding_dark_retaining_lit_null_count = 0
+    lit_nonnull_with_both_null_excluded_count = 0
 
     for r_vals in product((0, 1), repeat=4):
         total_stalks += 1
@@ -83,13 +90,24 @@ def audit_pullback_non_factoring_equivalence() -> dict[str, Any]:
             separating_count += 1
         elif not factors_through_u:
             non_u_factoring_non_separating_count += 1
-        # Whenever a stalk separates (u, 0) from (u, 1), it cannot factor through U
-        if separates_dark_lit and factors_through_u:
-            equivalence_holds = False
-        # Conversely, with s(bot)=0 != 1=s(vivid), separating at some u iff r(u,0)=0 and r(u,1)=1
-        expected_sep = any(r_map[(u, 0)] == 0 and r_map[(u, 1)] == 1 for u in u_elems)
-        if separates_dark_lit != expected_sep:
-            equivalence_holds = False
+        for bit in bits:
+            separates = any(
+                has_null_lift((u, bit)) and not has_null_lift((u, 1 - bit)) for u in u_elems
+            )
+            expected = any(r_map[(u, bit)] == 0 and r_map[(u, 1 - bit)] == 1 for u in u_elems)
+            if separates != expected or (separates and factors_through_u):
+                equivalence_holds = False
+            if bit == 1 and separates:
+                excluding_dark_retaining_lit_null_count += 1
+
+        # A compatible non-null lift at the lit bit need not separate null availability.
+        if any(
+            not has_null_lift((u, 0))
+            and not has_null_lift((u, 1))
+            and r_map[(u, 1)] == s_map["vivid"]
+            for u in u_elems
+        ):
+            lit_nonnull_with_both_null_excluded_count += 1
 
     return {
         "total_stalks_checked": total_stalks,
@@ -97,6 +115,8 @@ def audit_pullback_non_factoring_equivalence() -> dict[str, Any]:
         "separating_stalks": separating_count,
         "non_u_factoring_non_separating_stalks": non_u_factoring_non_separating_count,
         "equivalence_holds": equivalence_holds,
+        "excluding_dark_retaining_lit_null_count": excluding_dark_retaining_lit_null_count,
+        "lit_nonnull_with_both_null_excluded_count": lit_nonnull_with_both_null_excluded_count,
     }
 
 
@@ -142,102 +162,45 @@ def audit_reprobe_comparator_horn() -> dict[str, Any]:
 
 
 def audit_m_refl_18_state_dark_copy() -> dict[str, Any]:
-    """Verify 9-state M_refl lifted to 18 states S_refl x {0, 1} preserves all traces."""
-    modes = ("DIRECT", "INVERTED", "FAULT_Z")
+    """Check the product lift of the existing 108-transition reflective machine."""
+    machine = build_reflective_and_mimic_systems()["reflective_system"]
 
-    def eval_mode(rho: str, x: int, z: int) -> int:
-        if rho == "DIRECT":
-            return x
-        if rho == "INVERTED":
-            return 1 - x
-        return z
-
-    def classify_mode(rho: str) -> str:
-        b00 = eval_mode(rho, 0, 0)
-        b01 = eval_mode(rho, 0, 1)
-        if b00 == 0 and b01 == 0:
-            return "DIRECT"
-        if b00 == 1 and b01 == 1:
-            return "INVERTED"
-        return "FAULT_Z"
-
-    def step_m_refl(state: tuple[str, str], inp: tuple[Any, ...]) -> tuple[tuple[str, str], Any]:
-        rho, self_tag = state
-        op = inp[0]
-        if op == "EVAL":
-            return state, eval_mode(rho, inp[1], inp[2])
-        if op == "WARRANT":
-            x, z, auth = inp[1], inp[2], inp[3]
-            if auth and z == (1 - x):
-                new_rho = "DIRECT" if z == 1 else "INVERTED"
-                return (new_rho, new_rho), "ACK"
-            return state, "ACK"
-        if op == "PERTURB":
-            return (inp[1], self_tag), "ACK"
-        if op == "SELF_AUDIT":
-            synced = classify_mode(rho)
-            return (rho, synced), ("TAG", synced)
-        raise ValueError(f"Unknown input op: {op}")
-
-    def step_m_refl_lifted(
-        state_eb: tuple[tuple[str, str], int], inp: tuple[Any, ...]
-    ) -> tuple[tuple[str, str], int]:
-        cur_s, cur_e = state_eb
-        next_s, _out = step_m_refl(cur_s, inp)
-        return (next_s, cur_e)
-
-    def out_m_refl_lifted(
-        state_eb: tuple[tuple[str, str], int], inp: tuple[Any, ...]
-    ) -> Any:
-        cur_s, _cur_e = state_eb
-        _next_s, out = step_m_refl(cur_s, inp)
-        return out
-
-    def run_lifted(
-        s0: tuple[str, str], e_bit: int, word: tuple[tuple[Any, ...], ...]
-    ) -> tuple[tuple[Any, ...], int]:
-        cur_state = (s0, e_bit)
-        outputs: list[Any] = []
+    def run_lifted(s0, bit: int, word):
+        state = (s0, bit)
+        outputs = []
         for sym in word:
-            outputs.append(out_m_refl_lifted(cur_state, sym))
-            cur_state = step_m_refl_lifted(cur_state, sym)
-        return tuple(outputs), cur_state[1]
-
-    states_9 = tuple((r, t) for r in modes for t in modes)
-    sample_inputs: tuple[tuple[Any, ...], ...] = (
-        ("EVAL", 0, 1),
-        ("EVAL", 1, 0),
-        ("WARRANT", 0, 1, True),
-        ("PERTURB", "FAULT_Z"),
-        ("PERTURB", "INVERTED"),
-        ("SELF_AUDIT",),
-    )
+            next_state, out = machine.transitions[state[0], sym]
+            state = (next_state, state[1])
+            outputs.append(out)
+        return state, tuple(outputs)
 
     words_checked = 0
     all_traces_match = True
-    for s0 in states_9:
-        for w_len in (1, 2, 3):
-            for word in product(sample_inputs, repeat=w_len):
+    for start in machine.states:
+        for length in (1, 2, 3):
+            for word in product(SIGMA_6, repeat=length):
                 words_checked += 1
-                tr0, end_e0 = run_lifted(s0, 0, word)
-                tr1, end_e1 = run_lifted(s0, 1, word)
-                if tr0 != tr1 or end_e0 != 0 or end_e1 != 1:
-                    all_traces_match = False
+                expected_outputs = []
+                end = start
+                for sym in word:
+                    end, out = machine.transitions[end, sym]
+                    expected_outputs.append(out)
+                for bit in (0, 1):
+                    result = run_lifted(start, bit, word)
+                    if result != ((end, bit), tuple(expected_outputs)):
+                        all_traces_match = False
 
-    # Confirm SELF_AUDIT still detects PERTURB within U while remaining dark/lit identical
-    probe_word = (("PERTURB", "FAULT_Z"), ("SELF_AUDIT",), ("EVAL", 0, 1))
-    trace_dark, dark_e = run_lifted(("DIRECT", "DIRECT"), 0, probe_word)
-    trace_lit, lit_e = run_lifted(("DIRECT", "DIRECT"), 1, probe_word)
-    detects_fault_z = (
-        trace_dark == ("ACK", ("TAG", "FAULT_Z"), 1)
-        and trace_dark == trace_lit
-        and dark_e == 0
-        and lit_e == 1
+    probe_word = (("PERTURB", RULE_FAULT_Z), ("SELF_AUDIT",), ("EVAL", 0, 1))
+    detects_fault_z = all(
+        run_lifted(machine.initial_state, bit, probe_word)
+        == (((RULE_FAULT_Z, RULE_FAULT_Z), bit), (None, None, (1, RULE_FAULT_Z)))
+        for bit in (0, 1)
     )
-
     return {
-        "base_states": len(states_9),
-        "lifted_states": len(states_9) * 2,
+        "base_states": len(machine.states),
+        "input_symbols": len(SIGMA_6),
+        "base_transitions": len(machine.transitions),
+        "lifted_states": len(machine.states) * 2,
         "state_word_pairs_checked": words_checked,
         "all_dark_lit_traces_identical": all_traces_match,
         "self_audit_detects_fault_z_equally": detects_fault_z,
@@ -524,7 +487,10 @@ def audit_lexical_revision_qualia_coherence_and_non_product() -> dict[str, Any]:
                     for u in range(nu)
                 )
                 keeps_bit = all(step_fn(u, b)[1] == b for u, b in carrier)
-                prod_fac = phys_fac and keeps_bit
+                prod_fac = all(
+                    step_fn(u, b) == (step_fn(u, 0)[0], b) and out_fn(u, b) == out_fn(u, 0)
+                    for u, b in carrier
+                )
 
                 # Exact full-state trace equivalence check up to product-pair cycle bound
                 full_inv = True
@@ -539,10 +505,9 @@ def audit_lexical_revision_qualia_coherence_and_non_product() -> dict[str, Any]:
                             raw_readout_inv = False
                         if (left[0], out_fn(*left)) != (right[0], out_fn(*right)):
                             full_inv = False
-                            break
                         left = step_fn(*left)
                         right = step_fn(*right)
-                if phys_fac != full_inv:
+                if phys_fac != full_inv or prod_fac != (phys_fac and keeps_bit):
                     full_trace_iff_holds = False
                 if keeps_bit and (prod_fac != full_inv):
                     full_trace_iff_holds = False
@@ -600,6 +565,8 @@ class Prop2DarkCopyAuditTests(unittest.TestCase):
         self.assertEqual(res["separating_stalks"], 7)
         self.assertEqual(res["non_u_factoring_non_separating_stalks"], 5)
         self.assertTrue(res["equivalence_holds"])
+        self.assertEqual(res["excluding_dark_retaining_lit_null_count"], 7)
+        self.assertEqual(res["lit_nonnull_with_both_null_excluded_count"], 7)
 
     def test_reprobe_comparator_horn(self) -> None:
         res = audit_reprobe_comparator_horn()
@@ -613,7 +580,9 @@ class Prop2DarkCopyAuditTests(unittest.TestCase):
         res = audit_m_refl_18_state_dark_copy()
         self.assertEqual(res["base_states"], 9)
         self.assertEqual(res["lifted_states"], 18)
-        self.assertGreater(res["state_word_pairs_checked"], 2000)
+        self.assertEqual(res["input_symbols"], 12)
+        self.assertEqual(res["base_transitions"], 108)
+        self.assertEqual(res["state_word_pairs_checked"], 16_956)
         self.assertTrue(res["all_dark_lit_traces_identical"])
         self.assertTrue(res["self_audit_detects_fault_z_equally"])
 
@@ -802,76 +771,59 @@ class Prop2DarkCopyAuditTests(unittest.TestCase):
         dirty = {
             "msg": f"error with key={synthetic_secret}",
             "nested": [synthetic_secret, "clean"],
+            synthetic_secret: "redact keys as well",
         }
         cleaned = swarm.sanitize_json_obj(dirty, extra_secrets=[synthetic_secret])
         serialized = json.dumps(cleaned)
         self.assertNotIn(synthetic_secret, serialized)
         self.assertIn("[REDACTED_SECRET]", serialized)
 
-        # Synthetic receipt check + tamper failure + LF write_text parity
+        # Negative controls replay the real eight-call metadata in a scratch tree.
+        archived = swarm.verify_swarm_receipt(SWARM_RECEIPT_PATH, repo_root=REPO_ROOT)
         with tempfile.TemporaryDirectory() as tmp:
             tmp_path = Path(tmp)
-            pkt_path = tmp_path / "pkt.yaml"
-            pkt_text = "packet_id: TEST\nline_two: ok\n"
-            pkt_path.write_text(pkt_text, encoding="utf-8", newline="\n")
-            self.assertEqual(sha256_file(pkt_path), swarm.sha256_text(pkt_text))
-            valid_receipt = {
-                "AuthorityEffect": "None",
-                "status": "COMPLETED",
-                "allowed_providers": ["openai", "sakana"],
-                "packet_sha256": {"pkt.yaml": sha256_file(pkt_path)},
-                "calls": [
-                    {
-                        "call_id": "c1",
-                        "stage": "stage1_escapes",
-                        "provider": "sakana",
-                        "requested_model": "fugu-ultra",
-                        "role_tier": "deep",
-                        "effort": "high",
-                        "max_retries": 0,
-                        "use_background": False,
-                        "status": "completed",
-                        "schema_json_parsed": True,
-                    }
-                ],
-            }
+            for rel in archived["packet_sha256"]:
+                target = tmp_path / rel
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_bytes((REPO_ROOT / rel).read_bytes())
             rec_path = tmp_path / "receipt.json"
-            rec_text = json.dumps(valid_receipt, indent=2) + "\n"
-            rec_path.write_text(rec_text, encoding="utf-8", newline="\n")
-            self.assertEqual(sha256_file(rec_path), swarm.sha256_text(rec_text))
-            verified = swarm.verify_swarm_receipt(rec_path, repo_root=tmp_path)
-            self.assertEqual(verified["status"], "COMPLETED")
 
-            tampered = dict(valid_receipt)
-            tampered["packet_sha256"] = {"pkt.yaml": "0" * 64}
-            rec_path.write_text(json.dumps(tampered), encoding="utf-8", newline="\n")
-            with self.assertRaises(swarm.SwarmPolicyError):
-                swarm.verify_swarm_receipt(rec_path, repo_root=tmp_path)
+            def verify(data):
+                rec_path.write_text(json.dumps(data), encoding="utf-8", newline="\n")
+                return swarm.verify_swarm_receipt(rec_path, repo_root=tmp_path)
 
-            failed_call_receipt = json.loads(json.dumps(valid_receipt))
-            failed_call_receipt["calls"][0]["status"] = "failed"
-            rec_path.write_text(
-                json.dumps(failed_call_receipt), encoding="utf-8", newline="\n"
-            )
-            with self.assertRaises(swarm.SwarmPolicyError):
-                swarm.verify_swarm_receipt(rec_path, repo_root=tmp_path)
+            self.assertEqual(verify(archived)["call_count"], 8)
+            for mutation in ("missing_call", "duplicated_call", "missing_packet", "bad_digest", "wrong_tier"):
+                with self.subTest(mutation=mutation):
+                    altered = json.loads(json.dumps(archived))
+                    if mutation == "missing_call":
+                        altered["calls"].pop()
+                    elif mutation == "duplicated_call":
+                        altered["calls"][1] = altered["calls"][0]
+                    elif mutation == "missing_packet":
+                        altered["packet_sha256"].pop(next(iter(altered["packet_sha256"])))
+                    elif mutation == "bad_digest":
+                        altered["calls"][0]["raw_output_sha256"] = "invalid"
+                    else:
+                        altered["calls"][0]["role_tier"] = "light"
+                    with self.assertRaises(swarm.SwarmPolicyError):
+                        verify(altered)
 
-            bad_tier_receipt = json.loads(json.dumps(valid_receipt))
-            bad_tier_receipt["calls"][0]["stage"] = "stage3_light_triage"
-            rec_path.write_text(
-                json.dumps(bad_tier_receipt), encoding="utf-8", newline="\n"
-            )
-            with self.assertRaises(swarm.SwarmPolicyError):
-                swarm.verify_swarm_receipt(rec_path, repo_root=tmp_path)
+            raw = tmp_path / archived["raw_runs_dir"] / archived["calls"][0]["call_id"] / "raw_output.txt"
+            raw.parent.mkdir(parents=True)
+            raw.write_text("Substituted output", encoding="utf-8")
+            with self.assertRaisesRegex(swarm.SwarmPolicyError, "raw_output.txt SHA-256 mismatch"):
+                verify(archived)
+            raw.unlink()
 
-        # Unconditionally verify the committed swarm receipt on disk
-        self.assertTrue(
-            SWARM_RECEIPT_PATH.exists(),
-            f"Missing committed swarm receipt: {SWARM_RECEIPT_PATH}",
-        )
-        live_payload = swarm.verify_swarm_receipt(SWARM_RECEIPT_PATH, repo_root=REPO_ROOT)
-        self.assertEqual(live_payload["status"], "COMPLETED")
-        self.assertEqual(live_payload["allowed_providers"], ["openai", "sakana"])
+            packet = tmp_path / next(iter(archived["packet_sha256"]))
+            packet.write_bytes(packet.read_bytes() + b"# changed\n")
+            with self.assertRaisesRegex(swarm.SwarmPolicyError, "Packet SHA-256 mismatch"):
+                verify(archived)
+
+        schema = {"type": "object", "properties": {"checked": {"type": "boolean"}}, "required": ["checked"]}
+        self.assertTrue(swarm._parse_json_output('{"checked": true}', schema)[0])
+        self.assertFalse(swarm._parse_json_output('{}', schema)[0])
 
     def test_audit_receipt_binding_when_present(self) -> None:
         self.assertTrue(
@@ -913,7 +865,7 @@ def write_receipt(receipt_path: Path = DEFAULT_RECEIPT_PATH) -> dict[str, Any]:
     )
     runner = unittest.TextTestRunner(verbosity=0, stream=sys.stderr)
     pre_result = runner.run(pre_suite)
-    if not pre_result.wasSuccessful():
+    if not pre_result.wasSuccessful() or pre_result.skipped or pre_result.testsRun != len(all_test_names) - 1:
         raise RuntimeError(
             "prop2_dark_copy_audit functional tests failed; refusing receipt generation"
         )
@@ -944,7 +896,7 @@ def write_receipt(receipt_path: Path = DEFAULT_RECEIPT_PATH) -> dict[str, Any]:
             Prop2DarkCopyAuditTests
         )
         full_result = runner.run(full_suite)
-        if not full_result.wasSuccessful() or full_result.testsRun != len(all_test_names):
+        if not full_result.wasSuccessful() or full_result.skipped or full_result.testsRun != len(all_test_names):
             raise RuntimeError(
                 "Post-write full audit verification failed against sealed receipt"
             )

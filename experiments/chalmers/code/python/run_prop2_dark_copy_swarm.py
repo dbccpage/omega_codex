@@ -29,6 +29,7 @@ from concurrent.futures import ThreadPoolExecutor
 import hashlib
 import json
 import os
+import re
 import sys
 import time
 from dataclasses import dataclass
@@ -37,8 +38,6 @@ from pathlib import Path
 from typing import Any
 
 import yaml
-from dotenv import load_dotenv
-from openai import APITimeoutError, OpenAI, RateLimitError
 
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
@@ -46,6 +45,8 @@ REPO_ROOT = SCRIPT_PATH.parents[4]
 PACKETS_DIR = CHALMERS_ROOT / "packets"
 RUNS_DIR = CHALMERS_ROOT / "runs" / "prop2_dark_copy"
 DEFAULT_RECEIPT_PATH = CHALMERS_ROOT / "evidence" / "prop2_dark_copy_swarm_receipt.json"
+REPLAY_RUNS_DIR = RUNS_DIR.with_name("prop2_dark_copy_replay")
+REPLAY_RECEIPT_PATH = REPLAY_RUNS_DIR / "swarm_receipt.json"
 FUGU_TEMPLATES_DIR = REPO_ROOT / "fugu"
 
 ALLOWED_PROVIDERS: frozenset[str] = frozenset({"sakana", "openai"})
@@ -84,6 +85,7 @@ STAGE_ROLE_TIERS: dict[str, str] = {
 
 MAX_SWARM_CALLS = 8
 POLL_INTERVAL_SECONDS = 10
+RECEIPT_SCHEMA = "omega_codex.chalmers.prop2_dark_copy_swarm_receipt.v1"
 
 
 class SwarmPolicyError(ValueError):
@@ -355,6 +357,8 @@ def validate_dispatch_policy(
 def load_repo_env(repo_root: Path = REPO_ROOT) -> None:
     env_path = repo_root / ".env"
     if env_path.is_file():
+        from dotenv import load_dotenv
+
         load_dotenv(env_path, override=False)
 
 
@@ -396,7 +400,7 @@ def sanitize_json_obj(obj: Any, extra_secrets: list[str] | None = None) -> Any:
         return [sanitize_json_obj(x, extra_secrets=extra_secrets) for x in obj]
     if isinstance(obj, dict):
         return {
-            str(k): sanitize_json_obj(v, extra_secrets=extra_secrets)
+            redact_secrets(str(k), extra_secrets=extra_secrets): sanitize_json_obj(v, extra_secrets=extra_secrets)
             for k, v in obj.items()
         }
     return obj
@@ -541,7 +545,7 @@ def _to_serializable(obj: Any) -> Any:
     return str(obj)
 
 
-def _parse_json_output(raw_text: str) -> tuple[bool, Any, str | None]:
+def _parse_json_output(raw_text: str, schema: dict[str, Any]) -> tuple[bool, Any, str | None]:
     cleaned = raw_text.strip()
     if cleaned.startswith("```"):
         lines = cleaned.splitlines()
@@ -550,10 +554,14 @@ def _parse_json_output(raw_text: str) -> tuple[bool, Any, str | None]:
         if lines and lines[-1].strip() == "```":
             lines = lines[:-1]
         cleaned = "\n".join(lines).strip()
+    from jsonschema import ValidationError, validate
+
     try:
-        return True, json.loads(cleaned), None
-    except json.JSONDecodeError as exc:
-        return False, None, str(exc)
+        parsed = json.loads(cleaned)
+        validate(instance=parsed, schema=schema)
+        return True, parsed, None
+    except (json.JSONDecodeError, ValidationError) as exc:
+        return False, None, exc.message if isinstance(exc, ValidationError) else str(exc)
 
 
 def execute_single_call(
@@ -594,18 +602,23 @@ def execute_single_call(
     }
     prompt_text = json.dumps(prompt_payload, indent=2) + "\n"
     prompt_hash = sha256_text(prompt_text)
-    if resume and (call_dir / "receipt.json").is_file() and (call_dir / "response.json").is_file():
-        existing_receipt = json.loads((call_dir / "receipt.json").read_text(encoding="utf-8"))
+    receipt_file = call_dir / "receipt.json"
+    raw_file = call_dir / "raw_output.txt"
+    if resume and receipt_file.is_file() and raw_file.is_file():
+        existing = json.loads(receipt_file.read_text(encoding="utf-8"))
+        raw = raw_file.read_bytes()
         if (
-            existing_receipt.get("status") == "completed"
-            and existing_receipt.get("schema_json_parsed") is True
-            and existing_receipt.get("prompt_sha256") == prompt_hash
+            existing.get("status") == "completed"
+            and existing.get("schema_json_parsed") is True
+            and existing.get("prompt_sha256") == prompt_hash
+            and existing.get("raw_output_sha256") == sha256_bytes(raw)
         ):
-            parsed_existing = json.loads((call_dir / "response.json").read_text(encoding="utf-8"))
-            print(f"[{spec.call_id}] reused cached completed call (prompt_sha256 match)", flush=True)
-            resumed = dict(existing_receipt)
-            resumed["parsed_json"] = parsed_existing
-            return resumed
+            valid, parsed, _ = _parse_json_output(raw.decode("utf-8"), schema_cfg["schema"])
+            if valid:
+                print(f"[{spec.call_id}] reused cached completed call (prompt and output hashes match)", flush=True)
+                return {**existing, "parsed_json": parsed}
+
+    from openai import APIError, APITimeoutError, OpenAI, RateLimitError
 
     api_key = resolve_api_key(spec.provider, repo_root=repo_root)
     cfg = PROVIDER_ENDPOINTS[spec.provider]
@@ -655,15 +668,21 @@ def execute_single_call(
                     raise TimeoutError(f"{spec.call_id} background polling exceeded {timeout}s")
                 time.sleep(POLL_INTERVAL_SECONDS)
                 resp = client.responses.retrieve(response_id=resp.id)
-    except (APITimeoutError, TimeoutError) as exc:
+    except (APIError, TimeoutError) as exc:
         elapsed = round(time.monotonic() - started, 3)
+        if isinstance(exc, (APITimeoutError, TimeoutError)):
+            status = "TIMEOUT"
+        elif isinstance(exc, RateLimitError):
+            status = "RATE_LIMITED"
+        else:
+            status = "API_ERROR"
         err_meta = sanitize_json_obj(
             {
                 "call_id": spec.call_id,
                 "provider": spec.provider,
                 "model": spec.model,
                 "role_tier": spec.role_tier,
-                "status": "TIMEOUT",
+                "status": status,
                 "elapsed_seconds": elapsed,
                 "message": str(exc),
             },
@@ -672,25 +691,7 @@ def execute_single_call(
         (call_dir / "receipt.json").write_text(
             json.dumps(err_meta, indent=2) + "\n", encoding="utf-8", newline="\n"
         )
-        raise RuntimeError(f"{spec.call_id} timed out after {elapsed}s") from exc
-    except RateLimitError as exc:
-        elapsed = round(time.monotonic() - started, 3)
-        err_meta = sanitize_json_obj(
-            {
-                "call_id": spec.call_id,
-                "provider": spec.provider,
-                "model": spec.model,
-                "role_tier": spec.role_tier,
-                "status": "RATE_LIMITED",
-                "elapsed_seconds": elapsed,
-                "message": str(exc),
-            },
-            extra_secrets=[api_key],
-        )
-        (call_dir / "receipt.json").write_text(
-            json.dumps(err_meta, indent=2) + "\n", encoding="utf-8", newline="\n"
-        )
-        raise RuntimeError(f"{spec.call_id} rate limited") from exc
+        raise RuntimeError(f"{spec.call_id} failed ({status}) after {elapsed}s") from None
 
     elapsed = round(time.monotonic() - started, 3)
     resp_status = getattr(resp, "status", None)
@@ -702,7 +703,7 @@ def execute_single_call(
     raw_text = redact_secrets(getattr(resp, "output_text", "") or "", extra_secrets=[api_key])
     (call_dir / "raw_output.txt").write_text(raw_text, encoding="utf-8", newline="\n")
 
-    ok_json, parsed_obj, json_err = _parse_json_output(raw_text)
+    ok_json, parsed_obj, json_err = _parse_json_output(raw_text, schema_cfg["schema"])
     if ok_json:
         parsed_obj = sanitize_json_obj(parsed_obj, extra_secrets=[api_key])
         (call_dir / "response.json").write_text(
@@ -739,60 +740,76 @@ def execute_single_call(
         json.dumps(receipt_summary, indent=2) + "\n", encoding="utf-8", newline="\n"
     )
     print(f"[{spec.call_id}] status={call_meta['status']} elapsed={elapsed}s json_ok={ok_json}", flush=True)
+    if not ok_json:
+        raise SwarmPolicyError(f"{spec.call_id} response failed JSON Schema validation")
     return call_meta
 
 
 def verify_swarm_receipt(receipt_path: Path, repo_root: Path = REPO_ROOT) -> dict[str, Any]:
-    """Offline check of a committed swarm execution receipt (no network calls)."""
-    if not receipt_path.exists():
-        raise FileNotFoundError(f"Missing swarm receipt: {receipt_path}")
+    """Verify the archived run plan, packet bytes, and any locally available raw artifacts."""
     payload = json.loads(receipt_path.read_text(encoding="utf-8"))
-    if payload.get("AuthorityEffect") != "None":
-        raise SwarmPolicyError("Swarm receipt must declare AuthorityEffect == 'None'")
-    if payload.get("status") != "COMPLETED":
-        raise SwarmPolicyError(f"Swarm receipt status != COMPLETED: {payload.get('status')}")
-    if sorted(payload.get("allowed_providers", [])) != sorted(ALLOWED_PROVIDERS):
-        raise SwarmPolicyError("Swarm receipt allowed_providers mismatch")
+    if (
+        payload.get("schema") != RECEIPT_SCHEMA
+        or payload.get("AuthorityEffect") != "None"
+        or payload.get("status") != "COMPLETED"
+        or payload.get("allowed_providers") != sorted(ALLOWED_PROVIDERS)
+    ):
+        raise SwarmPolicyError("Unexpected swarm receipt header")
 
-    calls = payload.get("calls", [])
-    if not calls or len(calls) > MAX_SWARM_CALLS:
-        raise SwarmPolicyError(f"Unexpected call count in swarm receipt: {len(calls)}")
+    calls = payload.get("calls")
+    if (
+        not isinstance(calls, list)
+        or len(calls) != len(DEFAULT_SWARM_PLAN)
+        or payload.get("call_count") != len(calls)
+    ):
+        raise SwarmPolicyError("Swarm receipt must account for all eight planned calls")
 
+    packet_paths = {spec.packet_rel for spec in DEFAULT_SWARM_PLAN if spec.packet_rel}
     packet_sha_map = payload.get("packet_sha256")
-    if not isinstance(packet_sha_map, dict) or not packet_sha_map:
-        raise SwarmPolicyError("Swarm receipt must include non-empty packet_sha256 map")
+    if not isinstance(packet_sha_map, dict) or set(packet_sha_map) != packet_paths:
+        raise SwarmPolicyError("Swarm receipt must bind both dispatched packets")
     for pkt_rel, expected_sha in packet_sha_map.items():
-        pkt_path = repo_root / pkt_rel
-        if not pkt_path.exists() or sha256_file(pkt_path) != expected_sha:
+        if sha256_file(repo_root / pkt_rel) != expected_sha:
             raise SwarmPolicyError(f"Packet SHA-256 mismatch for {pkt_rel}")
 
-    for call in calls:
-        if "stage" not in call or not str(call.get("stage", "")).strip():
-            raise SwarmPolicyError(f"Call {call.get('call_id')} missing required 'stage'")
-        validate_dispatch_policy(
-            provider=str(call["provider"]),
-            model=str(call["requested_model"]),
-            role_tier=str(call["role_tier"]),
-            effort=str(call["effort"]),
-            max_retries=int(call["max_retries"]),
-            use_background=bool(call["use_background"]),
-            stage=str(call["stage"]),
-        )
-        if call.get("status") != "completed":
-            raise SwarmPolicyError(
-                f"Call {call.get('call_id')} status != 'completed': {call.get('status')!r}"
-            )
-        if not call.get("schema_json_parsed"):
-            raise SwarmPolicyError(f"Call {call.get('call_id')} failed schema_json_parsed")
+    raw_runs_dir = payload.get("raw_runs_dir")
+    raw_directories = {d.relative_to(REPO_ROOT).as_posix() for d in (RUNS_DIR, REPLAY_RUNS_DIR)}
+    if raw_runs_dir not in raw_directories:
+        raise SwarmPolicyError("Unexpected raw-run directory in swarm receipt")
+    for spec, call in zip(DEFAULT_SWARM_PLAN, calls, strict=True):
+        expected = {
+            "call_id": spec.call_id, "stage": spec.stage, "role_tier": spec.role_tier,
+            "provider": spec.provider, "requested_model": spec.model, "effort": spec.effort,
+            "AuthorityEffect": "None", "status": "completed", "json_decode_error": None,
+        }
+        if (
+            any(call.get(k) != v for k, v in expected.items())
+            or call.get("use_background") is not spec.use_background
+            or type(call.get("max_retries")) is not int
+            or call["max_retries"] != 0
+            or call.get("schema_json_parsed") is not True
+        ):
+            raise SwarmPolicyError(f"Swarm call differs from the recorded plan at {spec.call_id}")
+        for artifact, field in (("rendered_prompt.json", "prompt_sha256"), ("raw_output.txt", "raw_output_sha256")):
+            digest = call.get(field)
+            if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-f]{64}", digest):
+                raise SwarmPolicyError(f"{spec.call_id} has an invalid {field}")
+            local = repo_root / raw_runs_dir / spec.call_id / artifact
+            if local.is_file() and sha256_file(local) != digest:
+                raise SwarmPolicyError(f"{spec.call_id} {artifact} SHA-256 mismatch")
 
+    for tier in ("deep", "light"):
+        models = {f"{spec.provider}:{spec.model}" for spec in DEFAULT_SWARM_PLAN if spec.role_tier == tier}
+        if payload.get(f"{tier}_models_used") != sorted(models):
+            raise SwarmPolicyError(f"Swarm receipt {tier} model summary mismatch")
     return payload
 
 
 def run_swarm(
     *,
     plan: tuple[SwarmCallSpec, ...] = DEFAULT_SWARM_PLAN,
-    runs_dir: Path = RUNS_DIR,
-    receipt_path: Path = DEFAULT_RECEIPT_PATH,
+    runs_dir: Path = REPLAY_RUNS_DIR,
+    receipt_path: Path = REPLAY_RECEIPT_PATH,
     dry_run: bool = False,
     timeout: float = 1800.0,
     resume: bool = False,
@@ -851,6 +868,8 @@ def run_swarm(
             "calls": rendered,
         }
 
+    if receipt_path.resolve() == DEFAULT_RECEIPT_PATH.resolve() or runs_dir.resolve() == RUNS_DIR.resolve():
+        raise SwarmPolicyError("Select a separate directory for a new run and its receipt")
     load_repo_env(REPO_ROOT)
     runs_dir.mkdir(parents=True, exist_ok=True)
     deep_results: list[dict[str, Any]] = []
@@ -896,7 +915,7 @@ def run_swarm(
     receipt_payload = sanitize_json_obj(
         {
             "AuthorityEffect": "None",
-            "schema": "omega_codex.chalmers.prop2_dark_copy_swarm_receipt.v1",
+            "schema": RECEIPT_SCHEMA,
             "status": "COMPLETED",
             "generated_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "allowed_providers": sorted(ALLOWED_PROVIDERS),
@@ -923,13 +942,16 @@ def main(argv: list[str] | None = None) -> int:
     mode = parser.add_mutually_exclusive_group(required=True)
     mode.add_argument("--dry-run", action="store_true", help="Validate policy and render prompts without network calls.")
     mode.add_argument("--run-swarm", action="store_true", help="Execute the bounded 8-call 2-provider swarm live.")
-    mode.add_argument("--verify-receipt", action="store_true", help="Verify existing swarm receipt offline.")
+    mode.add_argument(
+        "--verify-receipt", nargs="?", type=Path, const=DEFAULT_RECEIPT_PATH,
+        help="Verify the archived receipt (or a supplied receipt path) offline.",
+    )
     parser.add_argument("--timeout", type=float, default=1800.0)
-    parser.add_argument("--resume", action="store_true", help="Reuse already-completed calls with matching prompt_sha256.")
+    parser.add_argument("--resume", action="store_true", help="Reuse completed calls with matching prompt and output digests.")
     args = parser.parse_args(argv)
 
     if args.verify_receipt:
-        payload = verify_swarm_receipt(DEFAULT_RECEIPT_PATH)
+        payload = verify_swarm_receipt(args.verify_receipt)
         print(f"Swarm receipt verified: {payload['call_count']} calls, status={payload['status']}")
         return 0
 

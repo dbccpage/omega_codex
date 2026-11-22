@@ -2,13 +2,13 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.prop2_dark_copy_audit.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-22T08:10:20Z",
+  "checked_at_utc": "2026-11-22T21:52:31Z",
   "command": "py -3.12 experiments/chalmers/code/python/prop2_dark_copy_audit.py -v",
-  "python_version": "3.12.10",
+  "python_version": "3.12.14",
   "arithmetic_domain": "exact_int_bool_fraction_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
-  "source_sha256": "43e710914b8827d147da6d7665f7dab5782507d0e985c7ffa7a91789f3b2576e",
+  "source_sha256": "bbc2fa62f5e2d323e6232757442fb2786938d44529042dbf79be136b2711adbe",
   "tests_run": 9,
   "tests_passed": 9,
   "test_names": [
@@ -28,7 +28,9 @@
       "u_factoring_stalks": 4,
       "separating_stalks": 7,
       "non_u_factoring_non_separating_stalks": 5,
-      "equivalence_holds": true
+      "equivalence_holds": true,
+      "excluding_dark_retaining_lit_null_count": 7,
+      "lit_nonnull_with_both_null_excluded_count": 7
     },
     "reprobe_comparator_horn": {
       "total_models": 16,
@@ -39,8 +41,10 @@
     },
     "m_refl_18_state_dark_copy": {
       "base_states": 9,
+      "input_symbols": 12,
+      "base_transitions": 108,
       "lifted_states": 18,
-      "state_word_pairs_checked": 2322,
+      "state_word_pairs_checked": 16956,
       "all_dark_lit_traces_identical": true,
       "self_audit_detects_fault_z_equally": true
     },

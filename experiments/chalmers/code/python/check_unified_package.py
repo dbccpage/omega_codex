@@ -412,8 +412,12 @@ def verify_wave2_python_receipts(
     prop2_payload = json.loads(prop2_receipt_path.read_text(encoding="utf-8"))
     if prop2_payload.get("status") != "PASS":
         raise PackageGateError("prop2_dark_copy_audit_receipt.json status != PASS")
-    prop2_src = REPO_ROOT / str(prop2_payload.get("source_path", ""))
-    if not prop2_src.exists() or sha256_file(prop2_src) != prop2_payload.get("source_sha256"):
+    prop2_source_path = "experiments/chalmers/code/python/prop2_dark_copy_audit.py"
+    prop2_src = REPO_ROOT / prop2_source_path
+    if (
+        prop2_payload.get("source_path") != prop2_source_path
+        or sha256_file(prop2_src) != prop2_payload.get("source_sha256")
+    ):
         raise PackageGateError(
             "SHA-256 mismatch in prop2_dark_copy_audit_receipt.json"
         )
