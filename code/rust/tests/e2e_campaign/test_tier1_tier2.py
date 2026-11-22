@@ -1417,33 +1417,33 @@ def scan_ap_rs_006_diff(repo_root: Path, base_commit: str = BASELINE_COMMIT) -> 
     return parse_ap_rs_006_diff_text(proc.stdout, repo_root=repo_root)
 
 
-def check_foreign_wip_diff(repo_root: Path, base_commit: str = BASELINE_COMMIT) -> list[str]:
-    """Verify foreign WIP paths have zero committed diffs since base_commit."""
-    proc = subprocess.run(
-        ["git", "-C", str(repo_root), "diff", "--name-only", base_commit, "--", *FOREIGN_WIP_PATHS],
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        check=False,
-    )
-    if proc.returncode != 0:
-        return [f"git diff failed ({proc.returncode}): {proc.stderr.strip()}"]
-    # Note: operations/vector_store/vector_store_workflow.py and atlas/constraint_closure/code/* were
-    # already dirty in working tree at base_commit; check `git diff HEAD --` vs committed changes.
-    # Specifically verify no commit on the current branch touched any FOREIGN_WIP_PATHS since base_commit.
-    log_proc = subprocess.run(
-        ["git", "-C", str(repo_root), "log", "--name-only", "--pretty=format:", f"{base_commit}..HEAD", "--", *FOREIGN_WIP_PATHS],
-        capture_output=True,
-        text=True,
-        encoding="utf-8",
-        errors="replace",
-        check=False,
-    )
-    if log_proc.returncode != 0:
-        return [f"git log failed ({log_proc.returncode}): {log_proc.stderr.strip()}"]
-    touched = [line.strip() for line in log_proc.stdout.splitlines() if line.strip()]
-    return touched
+def check_foreign_wip_diff(repo_root: Path, base_commit: str | None = None) -> list[str]:
+    """Check the committed migration changes, including paths touched and later reverted."""
+    git = ["git", "-C", str(repo_root)]
+    if base_commit is None:
+        # A separate PR may legitimately add or edit the protected files on main.
+        # Compare the candidate to its common base with main, even after an upstream merge.
+        for ref in ("refs/remotes/origin/main", "refs/heads/main"):
+            base = subprocess.run([*git, "merge-base", ref, "HEAD"], capture_output=True, text=True)
+            if base.returncode == 0:
+                base_commit = base.stdout.strip()
+                break
+        else:
+            base_commit = BASELINE_COMMIT
+
+    touched = set()
+    for command in (
+        ["diff", "--name-only", base_commit, "HEAD"],
+        ["log", "--no-merges", "--name-only", "--pretty=format:", f"{base_commit}..HEAD"],
+    ):
+        proc = subprocess.run(
+            [*git, *command, "--", *FOREIGN_WIP_PATHS],
+            capture_output=True, text=True, encoding="utf-8", errors="replace",
+        )
+        if proc.returncode:
+            return [f"git {command[0]} failed ({proc.returncode}): {proc.stderr.strip()}"]
+        touched.update(line for line in proc.stdout.splitlines() if line)
+    return sorted(touched)
 
 
 # ---------------------------------------------------------------------------
