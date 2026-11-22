@@ -7,8 +7,7 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Zero};
 
-use theory_of_finite_qm::crate_root_inventory_holds;
-use theory_of_finite_qm::fqcd::{
+use omega_qed::fqcd::{
     a5_cubic_character_invariants, area_law_decay_bound_rational,
     baryon_vs_gluon_casimir_and_mednykh_2d_towers, beta0_rational_approx,
     beta0_rational_bounds, binary_icosahedral_2i_invariants, check_geometric_cluster_series_bound,
@@ -496,7 +495,9 @@ fn test_binary_icosahedral_2i_and_valentiner_sigma1080_and_freezing_defects() {
 
 #[test]
 fn test_crate_root_inventory_integrity() {
-    assert!(crate_root_inventory_holds().is_ok());
+    assert!(tfqm_fsp::fsp_crate_invariants_hold()
+        .and_then(|()| engine_quantum_physics::domain::domain_invariants_hold())
+        .is_ok());
 }
 
 #[test]

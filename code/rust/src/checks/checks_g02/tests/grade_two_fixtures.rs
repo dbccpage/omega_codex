@@ -41,7 +41,7 @@ fn named_quantum_and_probability_fixtures() {
             "campaigns::busch_effects::tests::test_state_recovery_all_10_combinations",
             1,
         ),
-        ("tfqm_finite_probability", "entropy_exact::tests::", 3),
+        ("engine_finite_probability", "entropy_exact::tests::", 3),
     ] {
         let out = cargo(&[
             "test",

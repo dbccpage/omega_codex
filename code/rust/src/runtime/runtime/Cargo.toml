@@ -30,6 +30,8 @@ engine_types = { path = "../../core/types", features = ["linalg"] }
 engine_homology = { path = "../../homology" }
 engine_wdp = { path = "../../wdp_engine" }
 engine_policy = { path = "../../core/policy" }
+engine_quantum_physics = { path = "../../quantum_physics" }
+engine_number_theory = { path = "../../number_theory" }
 sha2 = "0.10"
 
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
@@ -48,3 +50,14 @@ path = "src/examples/benchmarks.rs"
 [[example]]
 name = "replays"
 path = "src/examples/replays.rs"
+
+[dev-dependencies]
+num-rational = "0.4"
+
+[[test]]
+name = "engine_bridge_domain"
+path = "tests/engine_bridge_domain.rs"
+
+[[test]]
+name = "engine_bridge_tests"
+path = "../../../tests/engine_bridge_tests.rs"

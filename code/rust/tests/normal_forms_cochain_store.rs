@@ -16,8 +16,8 @@
 //! case `evaluator_session_wraps_a_store_and_aliases_repair` tests the evaluator
 //! itself and is left out.
 
-use theory_of_finite_qm::qm::normal_forms::cochain::store::{sqlite_sum, ExtremaRepairLogRow};
-use theory_of_finite_qm::qm::normal_forms::cochain::{
+use normal_forms::cochain::store::{sqlite_sum, ExtremaRepairLogRow};
+use normal_forms::cochain::{
     accumulate_delta, apply_addition, apply_removal, base_cell, cochain_add, cochain_remove,
     ensure_extrema_repair_log_table, NormalFormsStore, PyError, PyErrorKind, RegionCache,
     RegionDelta, RepairTally,

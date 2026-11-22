@@ -6,8 +6,8 @@
 //! Copied from omega_codex code/rust/checks/normal_forms/tests/cochain_bqnf_fsign.rs.
 //! AuthorityEffect: None.
 
-use theory_of_finite_qm::qm::normal_forms::cochain::pyval::fraction_str;
-use theory_of_finite_qm::qm::normal_forms::cochain::{
+use normal_forms::cochain::pyval::fraction_str;
+use normal_forms::cochain::{
     exp_minus_rational_bounds, verify_bqnf_fsign, verify_c3_exact_gap, BqnfFsignCertificateGate, BqnfFsignResult,
     FsignError, TERMINAL_ACTION_MAP,
 };

@@ -1,4 +1,4 @@
-use theory_of_finite_qm::packet_protocol::{terminalize, PacketRefusal, RealizationPacket};
+use engine_quantum_physics::packet_protocol::{terminalize, PacketRefusal, RealizationPacket};
 const PROVENANCE: &str = "Origin: code/rust/src/qm/packet_protocol.rs Claim: urn:fqm:packet-protocol:absent-packet-refuses-physical-carrier AuthorityEffect: None";
 const SAMPLE: i64 = 1;
 const EXPECTED: i64 = 1;

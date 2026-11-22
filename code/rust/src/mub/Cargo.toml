@@ -52,7 +52,16 @@ path = "../../tests/mub/test_target_3_normalized_triples.rs"
 name = "dita_torus_replay"
 path = "../../tests/mub/test_dita_torus_replay.rs"
 
+[[example]]
+name = "grade_one_remaining"
+path = "examples/grade_one_remaining.rs"
+
+[[example]]
+name = "grade_two_agent_six"
+path = "examples/grade_two_agent_six/main.rs"
+
 [dev-dependencies]
+engine_category_theory = { path = "../category_theory" }
 syn = { version = "2", features = ["full", "visit"] }
 proc-macro2 = { version = "1", features = ["span-locations"] }
 

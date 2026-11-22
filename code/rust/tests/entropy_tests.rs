@@ -5,8 +5,8 @@
 //! AuthorityEffect: None
 
 use engine_number_theory::rational::ri;
-use theory_of_finite_qm::entropy_bounds::{mobius, running_balance, splitting_degree_2};
-use theory_of_finite_qm::entropy_solver::{
+use engine_quantum_physics::entropy_bounds::{mobius, running_balance, splitting_degree_2};
+use engine_quantum_physics::entropy_solver::{
     generate_c750_b01_parity_receipt, parse_exact_rational, r_frac, r_int,
     reduce_multiplicative_dependence,
 };

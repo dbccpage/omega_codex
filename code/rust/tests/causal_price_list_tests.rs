@@ -1,4 +1,4 @@
-use theory_of_finite_qm::causal_prices::build_field_extension_census;
+use engine_quantum_physics::causal_prices::build_field_extension_census;
 const PROVENANCE: &str = "Origin: code/rust/src/qm/causal_prices.rs Claim: urn:fqm:causal-price:cyclotomic-degree-sum-nineteen AuthorityEffect: None";
 const SAMPLE: i64 = 12;
 const EXPECTED: i64 = 19;

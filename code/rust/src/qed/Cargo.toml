@@ -27,3 +27,10 @@ num-integer = "0.1"
 num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
 thiserror = "2"
+
+[dev-dependencies]
+tfqm_fsp = { path = "../fsp" }
+
+[[test]]
+name = "fqcd_strong_coupling_area_law_test"
+path = "../../tests/fqcd_strong_coupling_area_law_test.rs"

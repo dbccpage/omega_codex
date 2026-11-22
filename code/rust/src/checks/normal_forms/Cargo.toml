@@ -11,3 +11,27 @@ sha2 = "0.10"
 num-rational = "0.4"
 num-bigint = "0.4"
 num-traits = "0.2"
+
+[[test]]
+name = "normal_forms_cochain_bqnf_fsign"
+path = "../../../tests/normal_forms_cochain_bqnf_fsign.rs"
+
+[[test]]
+name = "normal_forms_cochain_pyval"
+path = "../../../tests/normal_forms_cochain_pyval.rs"
+
+[[test]]
+name = "normal_forms_cochain_quantile_boundaries"
+path = "../../../tests/normal_forms_cochain_quantile_boundaries.rs"
+
+[[test]]
+name = "normal_forms_cochain_store"
+path = "../../../tests/normal_forms_cochain_store.rs"
+
+[[test]]
+name = "normal_forms_cochain_streams"
+path = "../../../tests/normal_forms_cochain_streams.rs"
+
+[[test]]
+name = "normal_forms_quantum_forms_reference"
+path = "../../../tests/normal_forms_quantum_forms_reference.rs"

@@ -9,6 +9,8 @@ pub mod obstruction_metrics;
 pub mod obstruction_runtime;
 pub mod operator_algebra_engine;
 // prompt_intake_engine: not a default engines module (archive/host; see Cargo.toml).
+pub mod qm_engine_bridge;
+pub use qm_engine_bridge as engine_bridge;
 pub mod quantum;
 
 // Exact invariant envelope.

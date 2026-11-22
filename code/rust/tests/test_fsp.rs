@@ -266,13 +266,14 @@ fn test_normal_forms_rref_quotient_and_graph_switching() {
 #[test]
 fn test_root_barrel_integration_and_inventory() {
     // Verify that crate root exports fsp and inventory mass holds
-    use theory_of_finite_qm::fsp;
-    assert!(fsp::fsp_crate_invariants_hold().is_ok());
+    assert!(tfqm_fsp::fsp_crate_invariants_hold().is_ok());
 
-    let w = fsp::witness();
+    let w = tfqm_fsp::witness();
     assert_eq!(w.hop_product, -1);
     assert_eq!(w.z_u, 0);
     assert_eq!(w.n_u, 2);
 
-    assert!(theory_of_finite_qm::crate_root_inventory_holds().is_ok());
+    assert!(tfqm_fsp::fsp_crate_invariants_hold()
+        .and_then(|()| engine_quantum_physics::domain::domain_invariants_hold())
+        .is_ok());
 }

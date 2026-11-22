@@ -1,16 +1,16 @@
 //! Exact witnesses for recovered DAG claims. Include the two self-contained WDP
 //! kernels so their original private unit tests also run on this target.
 #[allow(dead_code)]
-#[path = "../src/tfqm_import/wdp/derivation_controls/wdp_appw_all_m_inertia.rs"]
+#[path = "../src/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs"]
 mod inertia;
 #[allow(dead_code)]
-#[path = "../src/tfqm_import/wdp/po000_exact.rs"]
+#[path = "../src/wdp_engine/src/po000_exact.rs"]
 mod spectrum;
 
-use engine_quantum_physics::stabilizer_code_distance::{
+use omega_quantum_physics::stabilizer_code_distance::{
     pauli_string, pauli_weight, StabilizerCode,
 };
-use engine_solvers::solver_sat_dpll::BooleanOutcome;
+use omega_solvers::solver_sat_dpll::BooleanOutcome;
 use linear_algebra::gauge_pair_transport::{GaugeDescent, GaugePairTransport};
 use num_rational::BigRational;
 
@@ -89,7 +89,7 @@ fn gradient_descent_criterion() {
 
 #[test]
 fn rational_sphere_colouring() {
-    use theory_of_finite_qm::qm::born_effect_valuation::{
+    use omega_quantum_physics::born_effect_valuation::{
         parity_frame_check, parity_quadratic_system, LinearSystemOutcome, PARITY_WITNESS_RAYS,
     };
     let frames = parity_frame_check(5).unwrap();
@@ -102,7 +102,7 @@ fn rational_sphere_colouring() {
 
 #[test]
 fn peres_and_cabello() {
-    let system = engine_quantum_physics::kochen_specker::peres_33().unwrap();
+    let system = omega_quantum_physics::kochen_specker::peres_33().unwrap();
     assert_eq!(
         (system.rays.len(), system.pairs.len(), system.contexts.len()),
         (33, 72, 16)
@@ -111,7 +111,7 @@ fn peres_and_cabello() {
         system.decide(1_000_000).unwrap(),
         BooleanOutcome::Unsat { .. }
     ));
-    let w = theory_of_finite_qm::qm::campaigns::gleason::verify_non_psd_cabello_witness();
+    let w = omega_quantum_physics::campaigns::gleason::verify_non_psd_cabello_witness();
     assert_eq!(w.trace, BigRational::from_integer(1.into()));
     assert_eq!(w.ray_expectations.len(), 18);
     assert!(
@@ -126,10 +126,10 @@ fn peres_and_cabello() {
 #[test]
 fn helstrom_transport() {
     use engine_number_theory::{cyclotomic::GaussianRat, rational::rq};
-    use engine_quantum_physics::{
+    use linear_algebra::exact_field::matrix;
+    use omega_quantum_physics::{
         difference_transport_channel::DifferenceTransport, trace_norm_certificate::SignCertificate,
     };
-    use linear_algebra::exact_field::matrix;
     let diagonal = |a, b| {
         matrix::diagonal(&[GaussianRat::from_rational(a), GaussianRat::from_rational(b)]).unwrap()
     };
@@ -143,7 +143,7 @@ fn helstrom_transport() {
 
 #[test]
 fn rotation_half_step() {
-    use theory_of_finite_qm::qm::discrete_time_stone::{
+    use omega_quantum_physics::discrete_time_stone::{
         commutant_half_step_candidates, has_rational_half_step, r345,
     };
     assert!(commutant_half_step_candidates(&r345())

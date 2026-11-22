@@ -93,6 +93,10 @@ path = "src/examples/replay_gauge_appendix.rs"
 name = "validate_claim_dag"
 path = "src/examples/validate_claim_dag.rs"
 
+[[example]]
+name = "grade_one_quadratic_encoding"
+path = "examples/grade_one_quadratic_encoding.rs"
+
 [[test]]
 name = "test_finite_routing"
 path = "tests/test_finite_routing.rs"

@@ -1,4 +1,4 @@
-use theory_of_finite_qm::tower_walk::{validate_tower_walk, ForcedLiftPrerequisites};
+use engine_quantum_physics::tower_walk::{validate_tower_walk, ForcedLiftPrerequisites};
 const PROVENANCE: &str = "Origin: code/rust/src/qm/tower_walk.rs Claim: urn:fqm:tower-walk:five-missing-prerequisites-refuse AuthorityEffect: None";
 const SAMPLE: i64 = 5;
 const EXPECTED: i64 = 5;
