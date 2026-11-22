@@ -23,8 +23,8 @@
 
 | Edition | File Count |
 |---|---|
-| `active_codex` | 447 |
-| `historical_intake` | 35 |
+| `active_codex` | 446 |
+| `historical_intake` | 36 |
 | `recovered_source` | 8 |
 | `tfqm_pinned` | 142 |
 
@@ -119,15 +119,15 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
 
 ### `OWE-17` · sqrt 2-Homogeneity of a Readout on Pair Scalars as a Priced Admission
 
-- **Code**: `OWS-SQRT2-HOMOGENEITY-ADMISSION` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `sqrt2_homogeneity_terms`
+- **Code**: `OWS-SQRT2-HOMOGENEITY-ADMISSION` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16116` · **Holds On (`holds_on`)**: `sqrt2_homogeneity_terms`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16116 on the stated terms. Every pair-valued readout on Z[sqrt(2)] satisfying the parallelogram identity and monotonicity along positive scalar rays satisfies Sqrt2Homogeneous. Both integer Pell comparisons and the Archimedean argument use the actual ordered pair carrier. Squaring the first coordinate satisfies the law alone and refutes the conclusion at one. Historical obligation: OWED: Sqrt2Homogeneous g := forall x, g (sqrt2 * x) = 2 * g x on pair scalars (lean/OmegaCodex/Bridge.lean) enters as an admission for an abstract readout or capacity that satisfies the law. Price: one identity for one scalar; it is needed only where the normalized comparison (division by sqrt 2) is used; it is refuted by any readout failing it. Where it is derived: the quadratic readout (DER-85: quadratic_readout_sqrt2_homogeneous); where it is witnessed: the conjugate readout on the 25-pair grid (DER-85: conjugate_sqrt2_homogeneous_on_grid). The ordering argument that would force it for every law-satisfying readout is not written natively.
   *Terms required*: `sqrt2_homogeneity_terms`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-85` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Quadratic readout satisfies sqrt 2-homogeneity; abstract law requires OWE-17.*
-  - `DER-16116` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16116 answers the stated obligation on the documented domain.*
+  - `DER-85` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Quadratic readout satisfies sqrt 2-homogeneity; abstract law requires OWE-17.*
+  - `DER-16116` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16116 answers the stated obligation on the documented domain.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`sqrt2_homogeneity_terms`) required to discharge it: Discharged by DER-16116 on the stated terms. Every pair-valued readout on Z[sqrt(2)] satisfying the parallelogram identity and monotonicity along positive scalar rays satisfies Sqrt2Homogeneous. Both integer Pell comparisons and the Archimedean argument use the actual ordered pair carrier. Squaring the first coordinate satisfies the law alone and refutes the conclusion at one. Historical obligation: OWED: Sqrt2Homogeneous g := forall x, g (sqrt2 * x) = 2 * g x on pair scalars (lean/OmegaCodex/Bridge.lean) enters as an admission for an abstract readout or capacity that satisfies the law. Price: one identity for one scalar; it is needed only where the normalized comparison (division by sqrt 2) is used; it is refuted by any readout failing it. Where it is derived: the quadratic readout (DER-85: quadratic_readout_sqrt2_homogeneous); where it is witnessed: the conjugate readout on the 25-pair grid (DER-85: conjugate_sqrt2_homogeneous_on_grid). The ordering argument that would force it for every law-satisfying readout is not written natively.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`sqrt2_homogeneity_terms`) by `DER-16116` (`DER-16116` (`WitnessedDifference.OrderedPairReadout`: `ext`, `law_zero`, `scale_succ`, `unscale_step`)). Retrieve `DER-16116` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16116 on the stated terms. Every pair-valued readout on Z[sqrt(2)] satisfying the parallelogram identity and monotonicity along positive scalar rays satisfies Sqrt2Homogeneous. Both integer Pell comparisons and the Archimedean argument use the actual ordered pair carrier. Squaring the first coordinate satisfies the law alone and refutes the conclusion at one. Historical obligation: OWED: Sqrt2Homogeneous g := forall x, g (sqrt2 * x) = 2 * g x on pair scalars (lean/OmegaCodex/Bridge.lean) enters as an admission for an abstract readout or capacity that satisfies the law. Price: one identity for one scalar; it is needed only where the normalized comparison (division by sqrt 2) is used; it is refuted by any readout failing it. Where it is derived: the quadratic readout (DER-85: quadratic_readout_sqrt2_homogeneous); where it is witnessed: the conjugate readout on the 25-pair grid (DER-85: conjugate_sqrt2_homogeneous_on_grid). The ordering argument that would force it for every law-satisfying readout is not written natively.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (3)**: `quadratic_readout_sqrt2_homogeneous`, `quadratic_readout_is_sqrt2_homogeneous`, `conjugate_sqrt2_homogeneous_on_grid`
   - **Lean verification receipt**: `dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_bridge_verification.json`
@@ -135,7 +135,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/08_spine/one_way_of_seeing/02_glossary.md`, `dag/derivations/08_spine/one_way_of_seeing/seam_slices.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`sqrt2_homogeneity_terms`) by `DER-16116`. Retrieve `DER-16116` for its exact statement, terms, and evidence.
 
 ---
 
@@ -163,224 +163,224 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
 
 ### `OWE-23` · Readings of the stake rules E2, E5, E6, E7 and E9 and their invariance under regime isomorphism
 
-- **Code**: `STAKE-RULES-E2-E5-E6-E7-E9-READINGS-ISO-INVARIANCE` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `stake_rule_readings_terms`
+- **Code**: `STAKE-RULES-E2-E5-E6-E7-E9-READINGS-ISO-INVARIANCE` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16039` · **Holds On (`holds_on`)**: `stake_rule_readings_terms`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16039. The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair.
   *Terms required*: `stake_rule_readings_terms`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-135` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The genesis transport module carries readings for four of the nine rules and records the other five as having none.*
-  - `DER-16039` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair.*
+  - `DER-135` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The genesis transport module carries readings for four of the nine rules and records the other five as having none.*
+  - `DER-16039` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`stake_rule_readings_terms`) required to discharge it: Discharged by DER-16039. The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`stake_rule_readings_terms`) by `DER-16039` (`DER-16039` (`WitnessedDifference.StakeMenuTransport`: `unique_spec`, `mem_profile`, `profile_le`, `profile_card_iso`)). Retrieve `DER-16039` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16039. The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16039`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16039``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16039`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`, `dag/derivations/06_wdp/stake_menu_and_demand.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`stake_rule_readings_terms`) by `DER-16039`. Retrieve `DER-16039` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-25` · Label-map capability separating stake rules that read one observable (finer capability count)
 
-- **Code**: `RULE-LABEL-MAP-CAPABILITY-FINER-COUNT` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `rule_label_map_capability_terms`
+- **Code**: `RULE-LABEL-MAP-CAPABILITY-FINER-COUNT` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16039` · **Holds On (`holds_on`)**: `rule_label_map_capability_terms`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16039. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1.
   *Terms required*: `rule_label_map_capability_terms`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-135` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The module states that E3 and E4 differ in demand verdicts while giving them one observable, which a finer capability count would have to separate.*
-  - `DER-74` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The engine declaration module counts observables per rule and so gives E3 and E4 equal counts.*
-  - `DER-16039` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1.*
+  - `DER-135` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The module states that E3 and E4 differ in demand verdicts while giving them one observable, which a finer capability count would have to separate.*
+  - `DER-74` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The engine declaration module counts observables per rule and so gives E3 and E4 equal counts.*
+  - `DER-16039` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`rule_label_map_capability_terms`) required to discharge it: Discharged by DER-16039. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`rule_label_map_capability_terms`) by `DER-16039` (`DER-16039` (`WitnessedDifference.StakeMenuTransport`: `unique_spec`, `mem_profile`, `profile_le`, `profile_card_iso`)). Retrieve `DER-16039` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16039. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16039`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16039``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16039`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`, `dag/derivations/06_wdp/stake_menu_and_demand.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`rule_label_map_capability_terms`) by `DER-16039`. Retrieve `DER-16039` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-28` · Holonomy Criterion for Natural Sections Without the Constant-Roots Hypothesis (Choice-Priced)
 
-- **Code**: `NATURAL-SECTION-HOLONOMY-WITHOUT-ROOT-CHOICE` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `holonomy_root_choice_terms`
+- **Code**: `NATURAL-SECTION-HOLONOMY-WITHOUT-ROOT-CHOICE` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16040` · **Holds On (`holds_on`)**: `holonomy_root_choice_terms`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16040. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.
   *Terms required*: `holonomy_root_choice_terms`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-132` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The holonomy criterion section_iff_loops_fixed carries a constant-roots hypothesis and leaves the statement without it uncarried.*
-  - `DER-361` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Gives a conditional construction and a lower bound on unrestricted gluing.*
-  - `DER-14502` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Establishes unrestrictedGluing_on_signFamilies_iff_wlem and the 5-element Fork5 Heyting separation, retiring holonomy_root_choice_terms as PRICED (WLEM / DER-14502) while leaving sufficiency on arbitrary HFamily open.*
-  - `DER-16040` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.*
+  - `DER-132` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The holonomy criterion section_iff_loops_fixed carries a constant-roots hypothesis and leaves the statement without it uncarried.*
+  - `DER-361` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Gives a conditional construction and a lower bound on unrestricted gluing.*
+  - `DER-14502` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Establishes unrestrictedGluing_on_signFamilies_iff_wlem and the 5-element Fork5 Heyting separation, retiring holonomy_root_choice_terms as PRICED (WLEM / DER-14502) while leaving sufficiency on arbitrary HFamily open.*
+  - `DER-16040` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`holonomy_root_choice_terms`) required to discharge it: Discharged by DER-16040. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`holonomy_root_choice_terms`) by `DER-16040` (`DER-16040` (`WitnessedDifference.TraceAndGluing`: `no_trace_classifier`, `overlapping_allocation`, `independent_iff_disjoint`, `independent_ten_slot_floor`)). Retrieve `DER-16040` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16040. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16040`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16040``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16040`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/08_spine/der_361_component_holonomy_and_weak_excluded_middle.md`, `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`, `dag/derivations/08_spine/der_14500_cohomology_stage5.md`, `dag/derivations/06_wdp/visible_trace_and_component_gluing.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`holonomy_root_choice_terms`) by `DER-16040`. Retrieve `DER-16040` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-39` · Whether two-way demand transport along every rung isomorphism forces a uniform stake
 
-- **Code**: `STAKE-UNIFORM-NECESSITY-FOR-TWO-WAY-DEMAND-TRANSPORT` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `stake_weaker_than_uniform_terms`
+- **Code**: `STAKE-UNIFORM-NECESSITY-FOR-TWO-WAY-DEMAND-TRANSPORT` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16039` · **Holds On (`holds_on`)**: `stake_weaker_than_uniform_terms`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16039. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.
   *Terms required*: `stake_weaker_than_uniform_terms`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-106` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *RungIso carries demand transport under Uniform and the forward direction under LabelPreserved, and leaves undecided whether Uniform is necessary.*
-  - `DER-16039` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.*
+  - `DER-106` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *RungIso carries demand transport under Uniform and the forward direction under LabelPreserved, and leaves undecided whether Uniform is necessary.*
+  - `DER-16039` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`stake_weaker_than_uniform_terms`) required to discharge it: Discharged by DER-16039. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`stake_weaker_than_uniform_terms`) by `DER-16039` (`DER-16039` (`WitnessedDifference.StakeMenuTransport`: `unique_spec`, `mem_profile`, `profile_le`, `profile_card_iso`)). Retrieve `DER-16039` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16039. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16039`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16039``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16039`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md`, `dag/derivations/06_wdp/stake_menu_and_demand.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`stake_weaker_than_uniform_terms`) by `DER-16039`. Retrieve `DER-16039` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-110` · Operational bridge for the exchange sign: an observation that does not contain the character determines which character it realises
 
-- **Code**: `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `exchange_observation_character_connector`
+- **Code**: `ASS-OBSERVATION-TO-CHARACTER-CONNECTOR` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16101` · **Holds On (`holds_on`)**: `exchange_observation_character_connector`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16101 on the stated terms. For the stated sum/difference port model a record returns a character exactly when its fit is unique. Equal nonzero arms with a dark sum port select the sign. A one-arm record fits both characters. The result uses the declared measurement model and asserts no performed experiment. Historical obligation: OWED: DER-330 classifies the exchange characters (exactly the trivial one and the sign) and shows that the character laws do not select the sign; its equivalences (operational_nontrivial_iff_faithful, operational_nontrivial_iff_labels_separate) relate readings of one supplied character. Not established: which character an observation realises. Discharge requires a declared observation type whose values do not contain a character, a map from observations to ExchangeCharacter (or to the DER-174 index below 2) defined without reference to the desired value, and core Lean statements that the map is determined by the observation and that a declared class of observations yields OperationalNontrivial; or, for an observation that does not determine the character, an explicit unresolved result instead of a default to the sign. Supplying the sign, nontriviality, faithfulness or label separation as an input does not discharge this node. Source: adversarial review of PR #52 (2026-11-11), finding 3; 19L57G1 ASS-11 keeps the end-to-end connector open. Until met, DER-330 is a classification over supplied characters and is not an operational or physical derivation of the sign.
   *Terms required*: `exchange_observation_character_connector`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-330` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the classification leaves open which character an observation realises; the equivalences of DER-330 read one supplied character.*
-  - `DER-16101` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16101 answers the stated obligation on the documented domain.*
+  - `DER-330` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the classification leaves open which character an observation realises; the equivalences of DER-330 read one supplied character.*
+  - `DER-16101` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16101 answers the stated obligation on the documented domain.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`exchange_observation_character_connector`) required to discharge it: Discharged by DER-16101 on the stated terms. For the stated sum/difference port model a record returns a character exactly when its fit is unique. Equal nonzero arms with a dark sum port select the sign. A one-arm record fits both characters. The result uses the declared measurement model and asserts no performed experiment. Historical obligation: OWED: DER-330 classifies the exchange characters (exactly the trivial one and the sign) and shows that the character laws do not select the sign; its equivalences (operational_nontrivial_iff_faithful, operational_nontrivial_iff_labels_separate) relate readings of one supplied character. Not established: which character an observation realises. Discharge requires a declared observation type whose values do not contain a character, a map from observations to ExchangeCharacter (or to the DER-174 index below 2) defined without reference to the desired value, and core Lean statements that the map is determined by the observation and that a declared class of observations yields OperationalNontrivial; or, for an observation that does not determine the character, an explicit unresolved result instead of a default to the sign. Supplying the sign, nontriviality, faithfulness or label separation as an input does not discharge this node. Source: adversarial review of PR #52 (2026-11-11), finding 3; 19L57G1 ASS-11 keeps the end-to-end connector open. Until met, DER-330 is a classification over supplied characters and is not an operational or physical derivation of the sign.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`exchange_observation_character_connector`) by `DER-16101` (`DER-16101` (`WitnessedDifference.ExchangePortObservation`: `inferred_iff_unique`, `dark_sum_selects`, `dark_sum_nontrivial`, `other_port_selects_trivial`)). Retrieve `DER-16101` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16101 on the stated terms. For the stated sum/difference port model a record returns a character exactly when its fit is unique. Equal nonzero arms with a dark sum port select the sign. A one-arm record fits both characters. The result uses the declared measurement model and asserts no performed experiment. Historical obligation: OWED: DER-330 classifies the exchange characters (exactly the trivial one and the sign) and shows that the character laws do not select the sign; its equivalences (operational_nontrivial_iff_faithful, operational_nontrivial_iff_labels_separate) relate readings of one supplied character. Not established: which character an observation realises. Discharge requires a declared observation type whose values do not contain a character, a map from observations to ExchangeCharacter (or to the DER-174 index below 2) defined without reference to the desired value, and core Lean statements that the map is determined by the observation and that a declared class of observations yields OperationalNontrivial; or, for an observation that does not determine the character, an explicit unresolved result instead of a default to the sign. Supplying the sign, nontriviality, faithfulness or label separation as an input does not discharge this node. Source: adversarial review of PR #52 (2026-11-11), finding 3; 19L57G1 ASS-11 keeps the end-to-end connector open. Until met, DER-330 is a classification over supplied characters and is not an operational or physical derivation of the sign.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16101`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16101``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16101`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`exchange_observation_character_connector`) by `DER-16101`. Retrieve `DER-16101` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-111` · Marked-neighbourhood graph model: the definitions of DER-332 against the text of arXiv:hep-th/9203041 v1
 
-- **Code**: `TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_source_text`
+- **Code**: `TAW-LEIBNIZIAN-GRAPH-SOURCE-TEXT` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16041` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_source_text`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16041. Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two.
   *Terms required*: `marked_neighbourhood_graph_source_text`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-332` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the definitions are Supplied from a paraphrase of the source.*
-  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two.*
+  - `DER-332` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the definitions are Supplied from a paraphrase of the source.*
+  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`marked_neighbourhood_graph_source_text`) required to discharge it: Discharged by DER-16041. Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_source_text`) by `DER-16041` (`DER-16041` (`WitnessedDifference.MarkedGraphBounds`: `mem_ball`, `self_within`, `stable`, `ball_growth`)). Retrieve `DER-16041` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16041. Barbour and Smolin v1, section 4, specifies the connections between vertices in the marked ball. The source note pairs all five definitions with text or equation (5), and identifies the graph extension of the ring terminology. On the triangle-tail example Lean computes both induced and traversed-edge readings, giving first distinctions at one and two.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16041`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16041``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16041`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md`, `dag/derivations/06_wdp/marked_graph_obligations.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_source_text`) by `DER-16041`. Retrieve `DER-16041` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-112` · Marked-neighbourhood graph model: the bound n - 1 on the first telling-apart step and a decision procedure better than a search of all maps
 
-- **Code**: `TAW-LEIBNIZIAN-GRAPH-STEP-BOUND` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_step_bound`
+- **Code**: `TAW-LEIBNIZIAN-GRAPH-STEP-BOUND` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16041` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_step_bound`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16041. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball.
   *Terms required*: `marked_neighbourhood_graph_step_bound`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-332` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *K_ij exists by a search of all maps; its bound n - 1 and a faster procedure are open.*
-  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball.*
+  - `DER-332` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *K_ij exists by a search of all maps; its bound n - 1 and a faster procedure are open.*
+  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`marked_neighbourhood_graph_step_bound`) required to discharge it: Discharged by DER-16041. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_step_bound`) by `DER-16041` (`DER-16041` (`WitnessedDifference.MarkedGraphBounds`: `mem_ball`, `self_within`, `stable`, `ball_growth`)). Retrieve `DER-16041` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16041. Every reachable vertex is within n−1 steps. Any common covering radius bounds K. The certified markedDecision enumerates b^(a−1) assignments on balls of sizes a,b, fixes the mark and reconstructs an inverse by scanning the source ball.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16041`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16041``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16041`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md`, `dag/derivations/06_wdp/marked_graph_obligations.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_step_bound`) by `DER-16041`. Retrieve `DER-16041` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-113` · Marked-neighbourhood graph model: told apart iff no symmetry, for graphs that are not connected
 
-- **Code**: `TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_not_connected`
+- **Code**: `TAW-LEIBNIZIAN-GRAPH-NOT-CONNECTED` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16041` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_not_connected`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16041. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph.
   *Terms required*: `marked_neighbourhood_graph_not_connected`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-332` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the converse is stated for connected graphs only; the component-extension argument is written, not checked.*
-  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph.*
+  - `DER-332` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the converse is stated for connected graphs only; the component-extension argument is written, not checked.*
+  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`marked_neighbourhood_graph_not_connected`) required to discharge it: Discharged by DER-16041. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_not_connected`) by `DER-16041` (`DER-16041` (`WitnessedDifference.MarkedGraphBounds`: `mem_ball`, `self_within`, `stable`, `ball_growth`)). Retrieve `DER-16041` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16041. Component isomorphisms at radius n−1 extend to automorphisms by acting inside a component or interchanging two components and fixing the rest. Rigidity and being told apart are equivalent on every finite simple graph.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16041`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16041``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16041`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md`, `dag/derivations/06_wdp/marked_graph_obligations.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_not_connected`) by `DER-16041`. Retrieve `DER-16041` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-114` · Marked-neighbourhood graph model: 'told apart' against the behavioural quotient of DER-39
 
-- **Code**: `TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_behavioural_quotient`
+- **Code**: `TAW-LEIBNIZIAN-GRAPH-BEHAVIOURAL-QUOTIENT` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16041` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_behavioural_quotient`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16041. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart.
   *Terms required*: `marked_neighbourhood_graph_behavioural_quotient`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-332` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the behavioural-quotient reading is computed for two readings and not stated in Lean.*
-  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart.*
+  - `DER-332` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the behavioural-quotient reading is computed for two readings and not stated in Lean.*
+  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`marked_neighbourhood_graph_behavioural_quotient`) required to discharge it: Discharged by DER-16041. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_behavioural_quotient`) by `DER-16041` (`DER-16041` (`WitnessedDifference.MarkedGraphBounds`: `mem_ball`, `self_within`, `stable`, `ball_growth`)). Retrieve `DER-16041` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16041. For the deterministic DER-39 action increasing the radius and reading cumulative ball size, discreteness of behavioral equivalence on the initial vertex states implies every distinct pair is told apart.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16041`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16041``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16041`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md`, `dag/derivations/06_wdp/marked_graph_obligations.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_behavioural_quotient`) by `DER-16041`. Retrieve `DER-16041` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-115` · Marked-neighbourhood graph model: the variety for large n, maximising graphs, and an action built from it
 
-- **Code**: `TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_large_n_variety`
+- **Code**: `TAW-LEIBNIZIAN-GRAPH-LARGE-N-VARIETY` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16041` · **Holds On (`holds_on`)**: `marked_neighbourhood_graph_large_n_variety`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16041. The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.
   *Terms required*: `marked_neighbourhood_graph_large_n_variety`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-332` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *only V' <= n is stated; large-n statements and the other variety are open.*
-  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.*
+  - `DER-332` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *only V' <= n is stated; large-n statements and the other variety are open.*
+  - `DER-16041` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`marked_neighbourhood_graph_large_n_variety`) required to discharge it: Discharged by DER-16041. The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_large_n_variety`) by `DER-16041` (`DER-16041` (`WitnessedDifference.MarkedGraphBounds`: `mem_ball`, `self_within`, `stable`, `ball_growth`)). Retrieve `DER-16041` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16041. The exact reciprocal-radius score lies between n/(n−1) and n. A connected maximizer exists for every n≥6 and the maximum at six is six. The static finite action is the score. The other variety is represented by powers of the adjacency table and a list of exact square-root radicands, evaluated on the three-vertex path.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16041`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16041``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16041`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md`, `dag/derivations/06_wdp/marked_graph_obligations.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`marked_neighbourhood_graph_large_n_variety`) by `DER-16041`. Retrieve `DER-16041` for its exact statement, terms, and evidence.
 
 ---
 
@@ -391,10 +391,10 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   Lean checks cyclic Fisher variation and the exact mixed-pair term lost when both particle indices are restricted to the horizon. The restriction is exact iff there are no exterior indices or the visible sum of squares is zero. The literal continuum integral (27) with (29) has a different scaling from (30), even at constant density, and a density-dependent leading term in dimension one. A smooth periodic quantile sample gives an explicit Fisher term and order-N^(-2) correction on its stated sampling law. Recovering a proposed general particle law requires a specified treatment of mixed pairs, normalisation and quantitative quadrature. Equations (31) and (52) were transcribed from the supplied v1 PDF. Historical obligation: OWED: DER-336 states, for integer tables, the exact change of the sum of squared differences of neighbouring entries when one interior entry of a chain is moved, and three identities comparing ways to write one term from the squares of the entries. Not established: (1) eqs. (31) and (52) of arXiv:1506.02938 v1 against the published text word for word; they were read from a text extraction; discharge: the exact quotations recorded in dag/derivations/06_wdp/notes/wdp_discrete_fisher.md; (2) the step identity for a closed ring as a core Lean statement; the finite check finds no failure on 1080 rings of 3 to 6 points, but no Lean statement exists; (3) a core Lean statement of the first-order change per unit of rho_j as -4 times the second difference of a over a_j, which needs rational numbers or a cross-multiplied form with a declared positivity hypothesis; (4) the particle form of the source's variety (its eqs. 6 to 9) and its relation to the integrand of eq. (31), including the term of order N^(-2/d); (5) which of the three ways of writing a term, if any, the source intends, and a price for the remainders of the forward and mean forms beyond the finite counts; (6) any statement about a limit of many points, a continuum density, an equation of motion, or whether the remainders factor through the relative holonomy of DER-195. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge this node.
   *Terms required*: `discrete_fisher_form_open_items`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-336` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the step is stated for a chain of integers and the three forms term by term; the source text, the closed ring, the quotient, the particle form, the choice of form and every limit stay open.*
-  - `DER-16113` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16113 answers the stated obligation on the documented domain.*
+  - `DER-336` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the step is stated for a chain of integers and the three forms term by term; the source text, the closed ring, the quotient, the particle form, the choice of form and every limit stay open.*
+  - `DER-16113` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16113 answers the stated obligation on the documented domain.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`PRICED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`discrete_fisher_form_open_items`) required to discharge it: Lean checks cyclic Fisher variation and the exact mixed-pair term lost when both particle indices are restricted to the horizon. The restriction is exact iff there are no exterior indices or the visible sum of squares is zero. The literal continuum integral (27) with (29) has a different scaling from (30), even at constant density, and a density-dependent leading term in dimension one. A smooth periodic quantile sample gives an explicit Fisher term and order-N^(-2) correction on its stated sampling law. Recovering a proposed general particle law requires a specified treatment of mixed pairs, normalisation and quantitative quadrature. Equations (31) and (52) were transcribed from the supplied v1 PDF. Historical obligation: OWED: DER-336 states, for integer tables, the exact change of the sum of squared differences of neighbouring entries when one interior entry of a chain is moved, and three identities comparing ways to write one term from the squares of the entries. Not established: (1) eqs. (31) and (52) of arXiv:1506.02938 v1 against the published text word for word; they were read from a text extraction; discharge: the exact quotations recorded in dag/derivations/06_wdp/notes/wdp_discrete_fisher.md; (2) the step identity for a closed ring as a core Lean statement; the finite check finds no failure on 1080 rings of 3 to 6 points, but no Lean statement exists; (3) a core Lean statement of the first-order change per unit of rho_j as -4 times the second difference of a over a_j, which needs rational numbers or a cross-multiplied form with a declared positivity hypothesis; (4) the particle form of the source's variety (its eqs. 6 to 9) and its relation to the integrand of eq. (31), including the term of order N^(-2/d); (5) which of the three ways of writing a term, if any, the source intends, and a price for the remainders of the forward and mean forms beyond the finite counts; (6) any statement about a limit of many points, a continuum density, an equation of motion, or whether the remainders factor through the relative holonomy of DER-195. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge this node.
+  Priced bridge obligation (`status_detail: PRICED_PROOF_OBLIGATION`). Defines or prices the explicit bridge terms (`discrete_fisher_form_open_items`) required by conditional downstream results, paired with separating countermodels when those terms are omitted: Lean checks cyclic Fisher variation and the exact mixed-pair term lost when both particle indices are restricted to the horizon. The restriction is exact iff there are no exterior indices or the visible sum of squares is zero. The literal continuum integral (27) with (29) has a different scaling from (30), even at constant density, and a density-dependent leading term in dimension one. A smooth periodic quantile sample gives an explicit Fisher term and order-N^(-2) correction on its stated sampling law. Recovering a proposed general particle law requires a specified treatment of mixed pairs, normalisation and quantitative quadrature. Equations (31) and (52) were transcribed from the supplied v1 PDF. Historical obligation: OWED: DER-336 states, for integer tables, the exact change of the sum of squared differences of neighbouring entries when one interior entry of a chain is moved, and three identities comparing ways to write one term from the squares of the entries. Not established: (1) eqs. (31) and (52) of arXiv:1506.02938 v1 against the published text word for word; they were read from a text extraction; discharge: the exact quotations recorded in dag/derivations/06_wdp/notes/wdp_discrete_fisher.md; (2) the step identity for a closed ring as a core Lean statement; the finite check finds no failure on 1080 rings of 3 to 6 points, but no Lean statement exists; (3) a core Lean statement of the first-order change per unit of rho_j as -4 times the second difference of a over a_j, which needs rational numbers or a cross-multiplied form with a declared positivity hypothesis; (4) the particle form of the source's variety (its eqs. 6 to 9) and its relation to the integrand of eq. (31), including the term of order N^(-2/d); (5) which of the three ways of writing a term, if any, the source intends, and a price for the remainders of the forward and mean forms beyond the finite counts; (6) any statement about a limit of many points, a continuum density, an equation of motion, or whether the remainders factor through the relative holonomy of DER-195. Supplying a limit, a continuum identity, or the choice of the mid form as an input does not discharge this node.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -402,7 +402,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_discrete_fisher.md`, `dag/derivations/09_information/owe_116_discrete_fisher_open_items.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Remains open (`bucket: OWED`, `status_detail: PRICED_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`discrete_fisher_form_open_items`) plus a source-bound verification receipt.
+  Priced bridge obligation (`bucket: OWED`, `status_detail: PRICED_PROOF_OBLIGATION`). Supplies the priced term(s) (`discrete_fisher_form_open_items`) to conditional downstream derivations; discharging the bridge unconditionally requires a constructive derivation of `discrete_fisher_form_open_items` from weaker upstream terms.
 
 ---
 
@@ -413,9 +413,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   OWED: SelD (a licence of x to y needs a licensor distinct from both, Omnisyndetics Vol I v2.1 section 1.9) is an admission of the side branch DER-337 only; the main line does not make it. What DER-337 decides is its price given an asserted licence, irreflexivity and the no-both-orientations law: one more place than the two-point floor of DER-102, and one more pointing where a unique map out is wanted. Not established: (1) the question the source raises before SelD, recorded as open and not as a result: does the inability to articulate witness without contrast show that witness depends on contrast, or only that articulation does? The source (sections 1.5 to 1.8) argues that when equality and inequality are not distinguished the situation is unresolved, with both alternatives still available in potential, and concludes that contrast is irreducible. That treats 'neither answer has been settled'. It does not treat 'what would make these answers, this question, or settlement available has not been admitted', and it does not show the second must contain the first. In the source, distinction comes first and witness enters later as certification of closure (section 2.2); in the Codex, witness is the provisional name for what might precede the ability to distinguish. These are two roles for one word and DER-337 is about neither. Also open on the Codex side: what gives witness any content before it can identify, distinguish, register a difference or support an attribution; (2) whether any later step of the Codex (observer, readout, retention) forces an external witness; DER-86 reduces possible witnessing to irreflexivity through the identity readout, which SelD forbids, and one reading holds that an off-diagonal witness need not be a third simultaneous place because retention could supply it; both are readings, not statements; (3) the source's closure layer (Inv, Ret, Pres with a unique external unit, truth tokens) as Lean statements; (4) fidelity to the source, read from a PDF text extraction; the source defines NoRev and Nons twice (pinned in DER-337) and its Model A (section 0.3) fails its axiom C0 of section 1.9; (5) a comparison of the two floors' bills inside one common class of objects, stated as a minimum with a task, a comparison class and a cost measure. Admitting SelD on the main line, citing the source's prose, or naming an observer does not discharge this node.
   *Terms required*: `external_witness_selD`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-337` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *SelD is priced on the branch; whether a later step forces it, the source's closure layer, source fidelity and a common-class comparison stay open.*
+  - `DER-337` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *SelD is priced on the branch; whether a later step forces it, the source's closure layer, source fidelity and a common-class comparison stay open.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`external_witness_selD`) required to discharge it: OWED: SelD (a licence of x to y needs a licensor distinct from both, Omnisyndetics Vol I v2.1 section 1.9) is an admission of the side branch DER-337 only; the main line does not make it. What DER-337 decides is its price given an asserted licence, irreflexivity and the no-both-orientations law: one more place than the two-point floor of DER-102, and one more pointing where a unique map out is wanted. Not established: (1) the question the source raises before SelD, recorded as open and not as a result: does the inability to articulate witness without contrast show that witness depends on contrast, or only that articulation does? The source (sections 1.5 to 1.8) argues that when equality and inequality are not distinguished the situation is unresolved, with both alternatives still available in potential, and concludes that contrast is irreducible. That treats 'neither answer has been settled'. It does not treat 'what would make these answers, this question, or settlement available has not been admitted', and it does not show the second must contain the first. In the source, distinction comes first and witness enters later as certification of closure (section 2.2); in the Codex, witness is the provisional name for what might precede the ability to distinguish. These are two roles for one word and DER-337 is about neither. Also open on the Codex side: what gives witness any content before it can identify, distinguish, register a difference or support an attribution; (2) whether any later step of the Codex (observer, readout, retention) forces an external witness; DER-86 reduces possible witnessing to irreflexivity through the identity readout, which SelD forbids, and one reading holds that an off-diagonal witness need not be a third simultaneous place because retention could supply it; both are readings, not statements; (3) the source's closure layer (Inv, Ret, Pres with a unique external unit, truth tokens) as Lean statements; (4) fidelity to the source, read from a PDF text extraction; the source defines NoRev and Nons twice (pinned in DER-337) and its Model A (section 0.3) fails its axiom C0 of section 1.9; (5) a comparison of the two floors' bills inside one common class of objects, stated as a minimum with a task, a comparison class and a cost measure. Admitting SelD on the main line, citing the source's prose, or naming an observer does not discharge this node.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`external_witness_selD`) required to resolve it: OWED: SelD (a licence of x to y needs a licensor distinct from both, Omnisyndetics Vol I v2.1 section 1.9) is an admission of the side branch DER-337 only; the main line does not make it. What DER-337 decides is its price given an asserted licence, irreflexivity and the no-both-orientations law: one more place than the two-point floor of DER-102, and one more pointing where a unique map out is wanted. Not established: (1) the question the source raises before SelD, recorded as open and not as a result: does the inability to articulate witness without contrast show that witness depends on contrast, or only that articulation does? The source (sections 1.5 to 1.8) argues that when equality and inequality are not distinguished the situation is unresolved, with both alternatives still available in potential, and concludes that contrast is irreducible. That treats 'neither answer has been settled'. It does not treat 'what would make these answers, this question, or settlement available has not been admitted', and it does not show the second must contain the first. In the source, distinction comes first and witness enters later as certification of closure (section 2.2); in the Codex, witness is the provisional name for what might precede the ability to distinguish. These are two roles for one word and DER-337 is about neither. Also open on the Codex side: what gives witness any content before it can identify, distinguish, register a difference or support an attribution; (2) whether any later step of the Codex (observer, readout, retention) forces an external witness; DER-86 reduces possible witnessing to irreflexivity through the identity readout, which SelD forbids, and one reading holds that an off-diagonal witness need not be a third simultaneous place because retention could supply it; both are readings, not statements; (3) the source's closure layer (Inv, Ret, Pres with a unique external unit, truth tokens) as Lean statements; (4) fidelity to the source, read from a PDF text extraction; the source defines NoRev and Nons twice (pinned in DER-337) and its Model A (section 0.3) fails its axiom C0 of section 1.9; (5) a comparison of the two floors' bills inside one common class of objects, stated as a minimum with a task, a comparison class and a cost measure. Admitting SelD on the main line, citing the source's prose, or naming an observer does not discharge this node.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -581,7 +581,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
 - **2. Input Nodes and Typed Edges**:
   - No upstream DAG edges (root term, intake boundary, or self-contained floor node).
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`SUPPLIED_HOST_TERMS`). The statement specifies the exact mathematical or operational target and the terms (`path_amplitude_carrier`) required to discharge it: Supplied for DER-344. AmpCarrier extends the PhaseCarrier of DER-343, whose product is associative with a unit. It adds an associative, commutative sum with zero as identity. The product distributes over the sum on both sides and zero annihilates the product on both sides. These laws supply the addition of alternative path weights for the finite sum and its composition law. The list of middle configurations and the one-step kernel are separate parameters. The admission is local to the path-sum construction and does not select a carrier or a physical amplitude rule.
+  Supplied host term or unfreezing choice boundary (`status_detail: SUPPLIED_HOST_TERMS`). Declares the explicit agreement terms (`path_amplitude_carrier`) supplied to downstream derivations rather than an open proof target: Supplied for DER-344. AmpCarrier extends the PhaseCarrier of DER-343, whose product is associative with a unit. It adds an associative, commutative sum with zero as identity. The product distributes over the sum on both sides and zero annihilates the product on both sides. These laws supply the addition of alternative path weights for the finite sum and its composition law. The list of middle configurations and the one-step kernel are separate parameters. The admission is local to the path-sum construction and does not select a carrier or a physical amplitude rule.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -589,7 +589,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_path_sum.md`, `dag/derivations/08_succession/der_344_path_sum_composition.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Remains open (`bucket: OWED`, `status_detail: SUPPLIED_HOST_TERMS`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`path_amplitude_carrier`) plus a source-bound verification receipt.
+  Supplied agreement term boundary (`bucket: OWED`, `status_detail: SUPPLIED_HOST_TERMS`). Holds by explicit agreement between the parties on terms (`path_amplitude_carrier`).
 
 ---
 
@@ -619,29 +619,29 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
 
 ### `OWE-120` · The Continuum of the Finite Action Chain: A Phase for a Real Action, the Path Sum as an Integral, Stationary Phase beyond the Quadratic Cost, and Stationarity under Every Variation
 
-- **Code**: `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `action_continuum_bridge_terms`
+- **Code**: `ACT-CONTINUUM-OF-FINITE-ACTION-CHAIN` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16112` · **Holds On (`holds_on`)**: `action_continuum_bridge_terms`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16112 on the stated terms. Signed dyadic phase refinement, addition and accumulated per-step quantization error are checked in core Lean. On the stated real-analysis and complex-amplitude terms, a normalized finite refresh process converges weakly to a composable endpoint amplitude on real polygonal paths. The derivation gives a nonstationary cancellation bound and the variational equation for smooth stationary paths. OWE-46 separately tracks the conserved charge. Historical obligation: OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_terms.
   *Terms required*: `action_continuum_bridge_terms`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-343` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the phase is a power of a supplied element for a natural-number action; a phase for a real action is owed.*
-  - `DER-344` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the path sum and its composition law are over finite lists; a limit with a normalisation is owed.*
-  - `DER-347` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the exact law holds for the quadratic cost only; cancellation away from a stationary configuration for other costs is owed.*
-  - `DER-348` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *stationarity is for one relabelling and a finite difference; stationarity under every variation with a derivative is owed.*
-  - `DER-15000` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Provides finite dyadic Cayley consistency bounds while keeping continuum wavepacket identification on OWE-120 open.*
-  - `DER-15001` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Separates normalized dense modular-action iteration from fixed-time Cayley evolution while keeping OWE-120 open.*
-  - `DER-15002` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Separates explicit-gap linear-action cancellation from gapless non-cancellation while keeping OWE-120 item 3 open.*
-  - `DER-16112` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16112 answers the stated obligation on the documented domain.*
+  - `DER-343` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the phase is a power of a supplied element for a natural-number action; a phase for a real action is owed.*
+  - `DER-344` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the path sum and its composition law are over finite lists; a limit with a normalisation is owed.*
+  - `DER-347` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the exact law holds for the quadratic cost only; cancellation away from a stationary configuration for other costs is owed.*
+  - `DER-348` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *stationarity is for one relabelling and a finite difference; stationarity under every variation with a derivative is owed.*
+  - `DER-15000` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Provides finite dyadic Cayley consistency bounds while keeping continuum wavepacket identification on OWE-120 open.*
+  - `DER-15001` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Separates normalized dense modular-action iteration from fixed-time Cayley evolution while keeping OWE-120 open.*
+  - `DER-15002` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Separates explicit-gap linear-action cancellation from gapless non-cancellation while keeping OWE-120 item 3 open.*
+  - `DER-16112` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16112 answers the stated obligation on the documented domain.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`action_continuum_bridge_terms`) required to discharge it: Discharged by DER-16112 on the stated terms. Signed dyadic phase refinement, addition and accumulated per-step quantization error are checked in core Lean. On the stated real-analysis and complex-amplitude terms, a normalized finite refresh process converges weakly to a composable endpoint amplitude on real polygonal paths. The derivation gives a nonstationary cancellation bound and the variational equation for smooth stationary paths. OWE-46 separately tracks the conserved charge. Historical obligation: OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_terms.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`action_continuum_bridge_terms`) by `DER-16112` (`DER-16112` (`WitnessedDifference.ActionPhaseRefinement`: `error_eq_remainders`, `accumulated_rounding`, `refinement_preserves_phase`, `join_cost`)). Retrieve `DER-16112` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16112 on the stated terms. Signed dyadic phase refinement, addition and accumulated per-step quantization error are checked in core Lean. On the stated real-analysis and complex-amplitude terms, a normalized finite refresh process converges weakly to a composable endpoint amplitude on real polygonal paths. The derivation gives a nonstationary cancellation bound and the variational equation for smooth stationary paths. OWE-46 separately tracks the conserved charge. Historical obligation: OWED: give a bridge from the finite action chain to a continuum amplitude over a declared space of real paths. (1) Extend the finite phase laws of DER-343 and DER-347 to a declared real action and a circle-valued phase. State compatibility of the finite phase carriers, the scaling of cost per turn, and how the circle is obtained. OWE-49 concerns the dyadic tower and OWE-48 supplies the separate circle and integration obligation. (2) Start from the finite path sum and composition of DER-344 under the supplied amplitude carrier OWE-118. Specify the discretizations, normalization, notion of convergence and hypotheses, and establish a well-defined limit and its relation to composition. (3) For costs beyond the quadratic special case of DER-345 and DER-347, state the regularity, phase and scaling hypotheses and establish a nonstationary cancellation bound. (4) Relate the finite differences for one relabelling in DER-348 and the integer polynomial variation in DER-107 to a derivative under a declared class of variations. Give the hypotheses under which its vanishing yields the proposed equation of motion. (5) The real one-parameter conserved charge remains OWE-46. Discharge requires explicit approximation statements and convergence proofs connecting the finite results to each continuum claim under a declared analysis host. No continuum, physical or probability claim is established here. Admission reserved for the bridge: action_continuum_bridge_terms.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16112`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16112``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16112`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_action_continuum_owed.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Historical obligation (`status_detail: DISCHARGED_PROOF_OBLIGATION`), linked to downstream node(s) in the DAG.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`action_continuum_bridge_terms`) by `DER-16112`. Retrieve `DER-16112` for its exact statement, terms, and evidence.
 
 ---
 
@@ -1344,7 +1344,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - `TFQ-0553` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Uses ObserverResolution.not_injective_fin_of_lt to turn the eight-label injection into the lower bound for Fin n.*
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Uses the constructive host and the input data named in the derivation.*
   - `DER-9147` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Instantiates the exact four-step orbit and two-even-arrival criterion.*
-  - `DER-9150` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Local partners motivate a separate supplied pair of compositions on one common carrier.*
+  - `DER-9150` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Local partners motivate a separate supplied pair of compositions on one common carrier.*
 - **3. Argument, Construction, or Counterexample**:
   Constructed and checked in Lean module `WitnessedDifference.PairedPartnerReturn` (`lean4/WitnessedDifference/PairedPartnerReturn.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: For two supplied fixed-point-free involutions on one carrier, the composite is invertible, is the identity exactly when the partners agree, and squares to the identity exactly when they commute. An exact four-step orbit injects eight labels into the carrier. This gives a sharp bound among indexed finite carriers, attained on eight positions, and specializes the two-even-arrival criterion of DER-9147. Rust checks 11,261 ordered matching pairs through size eight, including 5,040 with exact four-step seeds.
 - **4. Named Theorems, Executable Checks, and Receipts**:
@@ -1370,7 +1370,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - `DER-9138` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Extends chart overlap across all attainable values including ties.*
   - `DER-9139` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Uses signed price-weighted circulation and its absolute cost.*
   - `DER-9142` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Uses exact finite normalization.*
-  - `DER-9150` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Supplied incidence gluing motivates the separate chart compatibility test.*
+  - `DER-9150` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Supplied incidence gluing motivates the separate chart compatibility test.*
 - **3. Argument, Construction, or Counterexample**:
   Constructed and checked in Lean module `WitnessedDifference.RepairMassBridge` (`lean4/WitnessedDifference/RepairMassBridge.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: For two supplied weighted integer cycle charts sharing the root and one other vertex, separately minimal repair costs are attainable together exactly when the intervals of admissible relative values intersect, including ties and zero prices. The checked chart transport preserves circulation and declared costs, disjoint aggregation commutes with normalization, and unit-price shared-root cycles realize every supplied finite nonnegative rational profile with a positive common denominator and positive total. Rust checks 8,748 chart cases and 252 profiles. Chart and price selection remain supplied.
 - **4. Named Theorems, Executable Checks, and Receipts**:
@@ -1422,7 +1422,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - `DER-9137` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Uses the common attaining cycle potential and sector weights.*
   - `DER-9139` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Identifies the charge magnitudes with weights.*
   - `DER-9124` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Uses the constructive rational field instance.*
-  - `DER-9200` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Records the difference between a rational refinement and a single coordinate.*
+  - `DER-9200` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Records the difference between a rational refinement and a single coordinate.*
   - `DER-9153` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Transfers the closed-return rotation into the coordinate-pair algebra.*
 - **3. Argument, Construction, or Counterexample**:
   Constructed and checked in Lean module `WitnessedDifference.ConditionalCoordinateLift` (`lean4/WitnessedDifference/ConditionalCoordinateLift.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: For a supplied scalar field, nonzero total, roots of the normalized weights, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the single-coordinate representation over the rationals agrees sector by sector with the refinement when the required roots and unit pairs are supplied. On encoded signed return charges, a closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.
@@ -1535,10 +1535,10 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-85` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-85.*
-  - `DER-16307` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Original-host proof registered at DER-16307. Native Lean discharge remains open.*
+  - `DER-85` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-85.*
+  - `DER-16307` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Original-host proof registered at DER-16307. Native Lean discharge remains open.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Original-host proof registered at DER-16307. Native Lean discharge remains open. Recovered claim (high value): Upstream (R): norm conservation on three sectors forces an additive (quadratic) readout (three_sector_norm_conservation_implies_quadratic_additivity) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 last row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Original-host proof registered at DER-16307. Native Lean discharge remains open. Recovered claim (high value): Upstream (R): norm conservation on three sectors forces an additive (quadratic) readout (three_sector_norm_conservation_implies_quadratic_additivity) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 last row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1546,7 +1546,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`, `dag/derivations/integration/ready_intake_50/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1558,9 +1558,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `OWE-14` (`OWED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to OWE-14.*
+  - `OWE-14` (`OWED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to OWE-14.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (high value): Upstream (R) counterexample: a hexagon norm on two sectors satisfies reciprocity (Radon) without Ficken symmetry/the law and reaches CHSH S = 3 (hexagon_radon_reciprocity_without_ficken_reaches_three); so Move 1 alone does not give the 2sqrt2 bound Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 last-but-one row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (high value): Upstream (R) counterexample: a hexagon norm on two sectors satisfies reciprocity (Radon) without Ficken symmetry/the law and reaches CHSH S = 3 (hexagon_radon_reciprocity_without_ficken_reaches_three); so Move 1 alone does not give the 2sqrt2 bound Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 last-but-one row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1568,7 +1568,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1580,10 +1580,10 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-85` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-85.*
-  - `DER-16308` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Original-host proof registered at DER-16308. Native Lean discharge remains open.*
+  - `DER-85` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-85.*
+  - `DER-16308` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Original-host proof registered at DER-16308. Native Lean discharge remains open.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Original-host proof registered at DER-16308. Native Lean discharge remains open. Recovered claim (high value): Upstream (R): Q(sqrt2) Hadamard quadratic readout family and monotonicity squeeze selecting the quadratic readout (qsqrt2_hadamard_quadratic_family_and_monotonicity_squeeze); explicitly not ported Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 qsqrt2 row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Original-host proof registered at DER-16308. Native Lean discharge remains open. Recovered claim (high value): Upstream (R): Q(sqrt2) Hadamard quadratic readout family and monotonicity squeeze selecting the quadratic readout (qsqrt2_hadamard_quadratic_family_and_monotonicity_squeeze); explicitly not ported Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 qsqrt2 row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1591,30 +1591,30 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`, `dag/derivations/integration/ready_intake_50/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-3022` · Graph-only forest exactness: for an edge list that is Acyclic (removing any edge occurrence leaves no …
 
-- **Code**: `INTAKE-3022` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-3022` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16204` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Recovered claim (high value): Graph-only forest exactness: for an edge list that is Acyclic (removing any edge occurrence leaves no return walk between its endpoints; no peeling order assumed), every integer and every rational edge weighting is exact (acyclic_integer_exact, acyclic_rational_exact); loops, parallel edges and... Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:acyclic_rational_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed. Reconstruction: DER-16204 checks the following result. If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-214` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-214.*
-  - `DER-16204` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Integer and rational potentials on a graph forest on the stated carrier.*
+  - `DER-214` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-214.*
+  - `DER-16204` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Integer and rational potentials on a graph forest on the stated carrier.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (high value): Graph-only forest exactness: for an edge list that is Acyclic (removing any edge occurrence leaves no return walk between its endpoints; no peeling order assumed), every integer and every rational edge weighting is exact (acyclic_integer_exact, acyclic_rational_exact); loops, parallel edges and... Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:acyclic_rational_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed. Reconstruction: DER-16204 checks the following result. If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16204` (`DER-16204` (`WitnessedDifference.ForestCutPotential`: `potential`, `integer_exact`, `rational_exact`)). Retrieve `DER-16204` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Recovered claim (high value): Graph-only forest exactness: for an edge list that is Acyclic (removing any edge occurrence leaves no return walk between its endpoints; no peeling order assumed), every integer and every rational edge weighting is exact (acyclic_integer_exact, acyclic_rational_exact); loops, parallel edges and... Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:acyclic_rational_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed. Reconstruction: DER-16204 checks the following result. If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16204`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16204``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16204`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/lggr_forest_handoff/README.md`, `dag/derivations/08_spine/obligation_derivations/repair.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16204`. Retrieve `DER-16204` for its exact statement, terms, and evidence.
 
 ---
 
@@ -1626,9 +1626,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9154` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9154.*
+  - `DER-9154` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9154.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): [model] On refined hosts, sector readout descends iff each block T_k=M_k*M_k is scalar on input fibres and zero between fibres; row-sparsity neither necessary nor sufficient (diag(1,0) vs 3-4-5 rotation). Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): [model] On refined hosts, sector readout descends iff each block T_k=M_k*M_k is scalar on input fibres and zero between fibres; row-sparsity neither necessary nor sufficient (diag(1,0) vs 3-4-5 rotation). Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1636,7 +1636,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1648,9 +1648,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9154` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9154.*
+  - `DER-9154` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9154.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): [model] Square updates on a one-coordinate host that both descend and preserve the total are exactly permutations with norm-one phases. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): [model] Square updates on a one-coordinate host that both descend and preserve the total are exactly permutations with norm-one phases. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1658,7 +1658,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1670,9 +1670,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `OWE-14` (`OWED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to OWE-14.*
+  - `OWE-14` (`OWED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to OWE-14.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): Upstream (R): Ficken symmetry follows from the parallelogram law, fails for l1, and implies Birkhoff-James symmetry and homogeneous isosceles orthogonality Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Ficken row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): Upstream (R): Ficken symmetry follows from the parallelogram law, fails for l1, and implies Birkhoff-James symmetry and homogeneous isosceles orthogonality Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Ficken row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1680,7 +1680,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1692,9 +1692,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-85` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-85.*
+  - `DER-85` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-85.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): Upstream (R): SO(2) two-mode reversibility implies upper parallelogram, law and CHSH <= 2sqrt2; l1 fails it (continuous premise kept Supplied; finite B3 ported) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 SO2 row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): Upstream (R): SO(2) two-mode reversibility implies upper parallelogram, law and CHSH <= 2sqrt2; l1 fails it (continuous premise kept Supplied; finite B3 ported) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 SO2 row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1702,7 +1702,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1714,9 +1714,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-81` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-81.*
+  - `DER-81` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-81.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): Upstream (R): Holder self-duality holds iff p = 2 (holder_self_dual_iff_p_eq_two) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 holder row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): Upstream (R): Holder self-duality holds iff p = 2 (holder_self_dual_iff_p_eq_two) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 holder row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1724,7 +1724,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1736,9 +1736,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-257` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-257.*
+  - `DER-257` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-257.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): Upstream (R): Schur complement Gram PSD iff Tsirelson; l1 cosine Gram fails PSD Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 schur row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): Upstream (R): Schur complement Gram PSD iff Tsirelson; l1 cosine Gram fails PSD Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 schur row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1746,7 +1746,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1758,9 +1758,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-383` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-383.*
+  - `DER-383` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-383.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): Process replay of Anomalon record_log: the no-effect and effect-before-store cuts leave byte-identical journal segment and head pin, both recover as Orphan; keyed serve_once retry after a pre-ack crash returns Executed (2 effects), then Stored Read in dag/derivations/06_wdp/effect_ack_crash/README.md (sha256 0de1a37ed137), table. The reader could not decide whether a node carries it (DER-383 (replay is external-code evidence; Rust test checks_g08/test_effect_ack_crash checks the abstract decision only)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): Process replay of Anomalon record_log: the no-effect and effect-before-store cuts leave byte-identical journal segment and head pin, both recover as Orphan; keyed serve_once retry after a pre-ack crash returns Executed (2 effects), then Stored Read in dag/derivations/06_wdp/effect_ack_crash/README.md (sha256 0de1a37ed137), table. The reader could not decide whether a node carries it (DER-383 (replay is external-code evidence; Rust test checks_g08/test_effect_ack_crash checks the abstract decision only)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1768,7 +1768,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/effect_ack_crash/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1780,9 +1780,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-383` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-383.*
+  - `DER-383` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-383.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): Asserts: intent-only and effect-before-store runs have byte-identical segment and head pin, effect counts 0 and 1, both recover Orphan; stored run recovers then completes with count 1; keyed retry executes again (count 2) then returns Stored Read in dag/derivations/06_wdp/effect_ack_crash/replay_harness.rs (sha256 939887816e4f), main(). The reader could not decide whether a node carries it (DER-383). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): Asserts: intent-only and effect-before-store runs have byte-identical segment and head pin, effect counts 0 and 1, both recover Orphan; stored run recovers then completes with count 1; keyed retry executes again (count 2) then returns Stored Read in dag/derivations/06_wdp/effect_ack_crash/replay_harness.rs (sha256 939887816e4f), main(). The reader could not decide whether a node carries it (DER-383). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1790,53 +1790,53 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/effect_ack_crash/replay_harness.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-3257` · An explicit unordered path satisfies the graph Acyclic predicate but fails the supplied-order Peel …
 
-- **Code**: `INTAKE-3257` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-3257` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16380` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16380. Recovered claim (medium value): An explicit unordered path satisfies the graph Acyclic predicate but fails the supplied-order Peel predicate (unordered_path_is_acyclic_not_peel) Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:unordered_path_is_acyclic_not_peel) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-214` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-214.*
-  - `DER-16380` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Discharges the target on its stated terms.*
+  - `DER-214` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-214.*
+  - `DER-16380` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Discharges the target on its stated terms.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Discharged by DER-16380. Recovered claim (medium value): An explicit unordered path satisfies the graph Acyclic predicate but fails the supplied-order Peel predicate (unordered_path_is_acyclic_not_peel) Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:unordered_path_is_acyclic_not_peel) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16380` (`DER-16380` (`Reasoning.ForestObstructions`: `unordered_path_is_acyclic_not_peel`)). Retrieve `DER-16380` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16380. Recovered claim (medium value): An explicit unordered path satisfies the graph Acyclic predicate but fails the supplied-order Peel predicate (unordered_path_is_acyclic_not_peel) Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:unordered_path_is_acyclic_not_peel) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16380`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16380``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16380`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/lggr_forest_handoff/README.md`, `dag/derivations/integration/shortlist_44/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16380`. Retrieve `DER-16380` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-3258` · Component roots equal iff undirected connectivity (roots_eq_iff_connected), reusing DER-192
 
-- **Code**: `INTAKE-3258` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-3258` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16381` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16381. Recovered claim (medium value): Component roots equal iff undirected connectivity (roots_eq_iff_connected), reusing DER-192 Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:roots_eq_iff_connected) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-192` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-192.*
-  - `DER-16381` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Discharges the target on its stated terms.*
+  - `DER-192` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-192.*
+  - `DER-16381` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Discharges the target on its stated terms.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Discharged by DER-16381. Recovered claim (medium value): Component roots equal iff undirected connectivity (roots_eq_iff_connected), reusing DER-192 Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:roots_eq_iff_connected) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16381` (`DER-16381` (`Reasoning.ForestObstructions`: `roots_eq_iff_connected`)). Retrieve `DER-16381` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16381. Recovered claim (medium value): Component roots equal iff undirected connectivity (roots_eq_iff_connected), reusing DER-192 Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:roots_eq_iff_connected) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16381`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16381``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16381`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/lggr_forest_handoff/README.md`, `dag/derivations/integration/shortlist_44/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16381`. Retrieve `DER-16381` for its exact statement, terms, and evidence.
 
 ---
 
@@ -1848,9 +1848,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-15` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-15.*
+  - `DER-15` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-15.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): Legacy 19L57G1 source: flip observer family has no natural choice and no adapter kernel; report section does not determine natural choice and conversely (five theorems); left out Read in dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md (sha256 571f0a02330a), correspondence table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): Legacy 19L57G1 source: flip observer family has no natural choice and no adapter kernel; report section does not determine natural choice and conversely (five theorems); left out Read in dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md (sha256 571f0a02330a), correspondence table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1858,7 +1858,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -1870,9 +1870,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-344` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-344.*
+  - `DER-344` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-344.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): Quadratic Gauss sum: sum of zeta^(y^2) over Z/N vanishes when N = 2 mod 4 (only N = 2 shown, as sign_single_sum_zero); general statement from a requester note Read in dag/derivations/06_wdp/notes/wdp_path_sum.md (sha256 5e4ef6f7ef1b), A correction .... Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (medium value): Quadratic Gauss sum: sum of zeta^(y^2) over Z/N vanishes when N = 2 mod 4 (only N = 2 shown, as sign_single_sum_zero); general statement from a requester note Read in dag/derivations/06_wdp/notes/wdp_path_sum.md (sha256 5e4ef6f7ef1b), A correction .... Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1880,145 +1880,145 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_path_sum.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-3261` · WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O …
 
-- **Code**: `INTAKE-3261` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-3261` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-705` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Recovered claim (medium value): WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O implies W and D, O excludes Bs, and non-implications O vs A, Bs, Bc, Bl, C, E, F and W, A, Bs, Bc, Bl, C, D, E vs O (o_excludes_bs, nimp_o_*, nimp_*_o) Read in dag/derivations/06_wdp/notes/wdp_pointing_floor.md (sha256 164b00b871e2), Not claimed / Against the source file. Discharged by DER-705.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-705` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-705 discharges the section B one-way census.*
+  - `DER-705` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-705 discharges the section B one-way census.*
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-103` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-103.*
+  - `DER-103` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-103.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (medium value): WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O implies W and D, O excludes Bs, and non-implications O vs A, Bs, Bc, Bl, C, E, F and W, A, Bs, Bc, Bl, C, D, E vs O (o_excludes_bs, nimp_o_*, nimp_*_o) Read in dag/derivations/06_wdp/notes/wdp_pointing_floor.md (sha256 164b00b871e2), Not claimed / Against the source file. Discharged by DER-705.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-705` (`DER-705` (`WitnessedDifference.OneWayReading`: `imp_o_w`, `imp_o_d`, `o_excludes_bs`, `oLoop_o`)). Retrieve `DER-705` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Recovered claim (medium value): WirPrimitiveChecks section B: the one-way property O as a tenth reading against DER-103's matrix: O implies W and D, O excludes Bs, and non-implications O vs A, Bs, Bc, Bl, C, E, F and W, A, Bs, Bc, Bl, C, D, E vs O (o_excludes_bs, nimp_o_*, nimp_*_o) Read in dag/derivations/06_wdp/notes/wdp_pointing_floor.md (sha256 164b00b871e2), Not claimed / Against the source file. Discharged by DER-705.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-705`
+  - **Lean verification receipt**: `see discharging node(s) `DER-705``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-705`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_pointing_floor.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-705`. Retrieve `DER-705` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4021` · Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared …
 
-- **Code**: `INTAKE-4021` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4021` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31918` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31918 (clock_witness). Recovered claim (low value): Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared interval 16 elapse 4+4=8; rational boost ((5t-3x)/4,(5x-3t)/4) preserves t^2-x^2 and sends (0,4) to (-3,5). Read in dag/derivations/06_wdp/clock_comparison/README.md (sha256 cdec01b383bf), Where relativity enters. A check exists (code/rust/tests/port/wdp/clock_comparison.rs (squared_interval / boosted_dt asserts)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-384` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-384.*
-  - `DER-31918` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31918 (clock_witness).*
+  - `DER-384` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-384.*
+  - `DER-31918` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31918 (clock_witness).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31918 (clock_witness). Recovered claim (low value): Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared interval 16 elapse 4+4=8; rational boost ((5t-3x)/4,(5x-3t)/4) preserves t^2-x^2 and sends (0,4) to (-3,5). Read in dag/derivations/06_wdp/clock_comparison/README.md (sha256 cdec01b383bf), Where relativity enters. A check exists (code/rust/tests/port/wdp/clock_comparison.rs (squared_interval / boosted_dt asserts)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31918` (`DER-31918` (`Reasoning.ExactRationalReplays`: `clock_witness`, `neville_moments`, `affine_stages`, `weighted_sum_zero`)). Retrieve `DER-31918` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31918 (clock_witness). Recovered claim (low value): Minkowski proper-time control (c=1): direct leg (0,0)->(10,0) elapses 10, via (5,3) legs of squared interval 16 elapse 4+4=8; rational boost ((5t-3x)/4,(5x-3t)/4) preserves t^2-x^2 and sends (0,4) to (-3,5). Read in dag/derivations/06_wdp/clock_comparison/README.md (sha256 cdec01b383bf), Where relativity enters. A check exists (code/rust/tests/port/wdp/clock_comparison.rs (squared_interval / boosted_dt asserts)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31918`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31918``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31918`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/clock_comparison/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31918`. Retrieve `DER-31918` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4022` · [model] Matched products: for nonnegative costs min of product = product of minima (control (2,3),(5,7) -> …
 
-- **Code**: `INTAKE-4022` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4022` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31997` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31997 (attained_products, signed_product_control). Recovered claim (low value): [model] Matched products: for nonnegative costs min of product = product of minima (control (2,3),(5,7) -> 10); fails with negative costs ((-1,2),(-3,1)). Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9137` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9137.*
-  - `DER-31997` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31997 (attained_products, signed_product_control).*
+  - `DER-9137` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9137.*
+  - `DER-31997` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31997 (attained_products, signed_product_control).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31997 (attained_products, signed_product_control). Recovered claim (low value): [model] Matched products: for nonnegative costs min of product = product of minima (control (2,3),(5,7) -> 10); fails with negative costs ((-1,2),(-3,1)). Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31997` (`DER-31997` (`Reasoning.OrderedPolynomialControls`: `atom_val`, `add_val`, `sub_val`, `mul_val`)). Retrieve `DER-31997` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31997 (attained_products, signed_product_control). Recovered claim (low value): [model] Matched products: for nonnegative costs min of product = product of minima (control (2,3),(5,7) -> 10); fails with negative costs ((-1,2),(-3,1)). Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31997`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31997``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31997`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31997`. Retrieve `DER-31997` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4023` · [model] Least joint-attainment failure c1=(0,1), c2=(1,0): capacity min(N(v1),N(v2)) violates …
 
-- **Code**: `INTAKE-4023` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4023` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16609` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16609. Recovered claim (low value): [model] Least joint-attainment failure c1=(0,1), c2=(1,0): capacity min(N(v1),N(v2)) violates parallelogram law so admits no pairing. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9137` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9137.*
-  - `DER-16609` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Discharges this target on the terms of its named Lean declaration.*
+  - `DER-9137` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9137.*
+  - `DER-16609` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Discharges this target on the terms of its named Lean declaration.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Discharged by DER-16609. Recovered claim (low value): [model] Least joint-attainment failure c1=(0,1), c2=(1,0): capacity min(N(v1),N(v2)) violates parallelogram law so admits no pairing. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16609` (`DER-16609` (`Reasoning.SmallObstructions`: `incompatible_minima`, `capacity_fails_parallelogram`, `capacity_is_no_pairing_diagonal`)). Retrieve `DER-16609` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16609. Recovered claim (low value): [model] Least joint-attainment failure c1=(0,1), c2=(1,0): capacity min(N(v1),N(v2)) violates parallelogram law so admits no pairing. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md (sha256 c0e9aedd4abf), sec 7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16609`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16609``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16609`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-coordinate-lift-fable.answer.md`, `dag/derivations/integration/next_thousand/results.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16609`. Retrieve `DER-16609` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4024` · [model] Conjugate pairing via q=(1+i)/2: z+=q a_i, z-=conj(q a_i) gives paired coordinates with sector …
 
-- **Code**: `INTAKE-4024` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4024` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31997` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31997 (paired_sector_mass). Recovered claim (low value): [model] Conjugate pairing via q=(1+i)/2: z+=q a_i, z-=conj(q a_i) gives paired coordinates with sector mass p_i without sqrt 2. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9154` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9154.*
-  - `DER-31997` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31997 (paired_sector_mass).*
+  - `DER-9154` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9154.*
+  - `DER-31997` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31997 (paired_sector_mass).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31997 (paired_sector_mass). Recovered claim (low value): [model] Conjugate pairing via q=(1+i)/2: z+=q a_i, z-=conj(q a_i) gives paired coordinates with sector mass p_i without sqrt 2. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31997` (`DER-31997` (`Reasoning.OrderedPolynomialControls`: `atom_val`, `add_val`, `sub_val`, `mul_val`)). Retrieve `DER-31997` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31997 (paired_sector_mass). Recovered claim (low value): [model] Conjugate pairing via q=(1+i)/2: z+=q a_i, z-=conj(q a_i) gives paired coordinates with sector mass p_i without sqrt 2. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31997`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31997``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31997`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31997`. Retrieve `DER-31997` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4025` · [model] Normalized composition p_i = sum_k alpha_k p_i^(k) with alpha_k proportional to w_k A_k (weight …
 
-- **Code**: `INTAKE-4025` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4025` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31997` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31997 (mass_mixture). Recovered claim (low value): [model] Normalized composition p_i = sum_k alpha_k p_i^(k) with alpha_k proportional to w_k A_k (weight times component total), not to w_k alone. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9154` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9154.*
-  - `DER-31997` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31997 (mass_mixture).*
+  - `DER-9154` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9154.*
+  - `DER-31997` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31997 (mass_mixture).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31997 (mass_mixture). Recovered claim (low value): [model] Normalized composition p_i = sum_k alpha_k p_i^(k) with alpha_k proportional to w_k A_k (weight times component total), not to w_k alone. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31997` (`DER-31997` (`Reasoning.OrderedPolynomialControls`: `atom_val`, `add_val`, `sub_val`, `mul_val`)). Retrieve `DER-31997` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31997 (mass_mixture). Recovered claim (low value): [model] Normalized composition p_i = sum_k alpha_k p_i^(k) with alpha_k proportional to w_k A_k (weight times component total), not to w_k alone. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md (sha256 b80bcd64729d), sec 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31997`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31997``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31997`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-adversary.answer.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31997`. Retrieve `DER-31997` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2030,9 +2030,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9154` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9154.*
+  - `DER-9154` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9154.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): [model] Conjugate duplication with half-weight readout Q_pair(E(z)) = Q(z) preserved by permutations commuting with the pairing involution. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md (sha256 df8850e17bb4), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): [model] Conjugate duplication with half-weight readout Q_pair(E(z)) = Q(z) preserved by permutations commuting with the pairing involution. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md (sha256 df8850e17bb4), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2040,7 +2040,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2052,9 +2052,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9154` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9154.*
+  - `DER-9154` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9154.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): [model] Theorem E grouping/flattening: q_ij = p_i t_ij and S(A_i B_ij)=q_ij for nested jointly attained minima. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md (sha256 df8850e17bb4), sec 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): [model] Theorem E grouping/flattening: q_ij = p_i t_ij and S(A_i B_ij)=q_ij for nested jointly attained minima. Read in dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md (sha256 df8850e17bb4), sec 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2062,7 +2062,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/conditional_coordinate_lift/evidence/model_reviews/route-wave5-sol-design.answer.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2074,9 +2074,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-40` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-40.*
+  - `DER-40` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-40.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Prose 1.2 claims run_empty, context_kernel_refl, enlarged_words_refine_kernel, multi_step_horizon_lower_bound, pair-resolution budget lower bounds; none of these declarations exist in ContextReflection.lean. Read in dag/derivations/06_wdp/der_40_wdp_context_reflection_kernel_refinement.md (sha256 32a1f13dbe89), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Prose 1.2 claims run_empty, context_kernel_refl, enlarged_words_refine_kernel, multi_step_horizon_lower_bound, pair-resolution budget lower bounds; none of these declarations exist in ContextReflection.lean. Read in dag/derivations/06_wdp/der_40_wdp_context_reflection_kernel_refinement.md (sha256 32a1f13dbe89), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2084,7 +2084,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_40_wdp_context_reflection_kernel_refinement.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2096,9 +2096,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-41` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-41.*
+  - `DER-41` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-41.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Prose: faithful state-to-profile representation, injective descent to profile quotient, 3-state countermodels separating static faithfulness from dynamic congruence. Read in dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md (sha256 1daef195a4e8), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Prose: faithful state-to-profile representation, injective descent to profile quotient, 3-state countermodels separating static faithfulness from dynamic congruence. Read in dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md (sha256 1daef195a4e8), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2106,7 +2106,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2118,9 +2118,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-43` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-43.*
+  - `DER-43` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-43.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Prose: readout/update map descends across a quotient iff kernel inclusion, uniqueness via Quotient.ind, cross-fiber obstruction witnesses. Read in dag/derivations/06_wdp/der_43_wdp_observer_descent_kernel_factors.md (sha256 80a8bc5c97b1), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Prose: readout/update map descends across a quotient iff kernel inclusion, uniqueness via Quotient.ind, cross-fiber obstruction witnesses. Read in dag/derivations/06_wdp/der_43_wdp_observer_descent_kernel_factors.md (sha256 80a8bc5c97b1), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2128,7 +2128,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_43_wdp_observer_descent_kernel_factors.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2140,9 +2140,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-47` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-47.*
+  - `DER-47` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-47.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Prose: every 1-cochain is gauge-equivalent via a unique rooted potential to one vanishing on all spanning-tree edges; fundamental chords capture holonomy. Read in dag/derivations/06_wdp/der_47_wdp_root_gauge_normalization_spanning_tree.md (sha256 8985736b3fda), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Prose: every 1-cochain is gauge-equivalent via a unique rooted potential to one vanishing on all spanning-tree edges; fundamental chords capture holonomy. Read in dag/derivations/06_wdp/der_47_wdp_root_gauge_normalization_spanning_tree.md (sha256 8985736b3fda), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2150,7 +2150,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_47_wdp_root_gauge_normalization_spanning_tree.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2162,9 +2162,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-70` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-70.*
+  - `DER-70` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-70.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Prose: budget conservation initial_budget = remaining_budget + spent_admissions on accepted runs. Read in dag/derivations/06_wdp/der_70_wdp_admission_count_and_substrate_budget_accounting.md (sha256 ceff95fb5cd2), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Prose: budget conservation initial_budget = remaining_budget + spent_admissions on accepted runs. Read in dag/derivations/06_wdp/der_70_wdp_admission_count_and_substrate_budget_accounting.md (sha256 ceff95fb5cd2), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2172,7 +2172,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_70_wdp_admission_count_and_substrate_budget_accounting.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2184,9 +2184,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-72` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-72.*
+  - `DER-72` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-72.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Prose: multi-step transport composition identities, guarded trace concatenation invariants, quotient coherence lemmas. Read in dag/derivations/06_wdp/der_72_wdp_batch_10_canonical_transport_synthesis.md (sha256 b9964893527e), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Prose: multi-step transport composition identities, guarded trace concatenation invariants, quotient coherence lemmas. Read in dag/derivations/06_wdp/der_72_wdp_batch_10_canonical_transport_synthesis.md (sha256 b9964893527e), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2194,7 +2194,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_72_wdp_batch_10_canonical_transport_synthesis.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2206,9 +2206,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-73` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-73.*
+  - `DER-73` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-73.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Prose: finite-window obstruction bounds, local-global overlap compatibility certificates, additive defect subadditivity. Read in dag/derivations/06_wdp/der_73_wdp_batch_11_obstruction_and_window_synthesis.md (sha256 2cbbe5157b73), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Prose: finite-window obstruction bounds, local-global overlap compatibility certificates, additive defect subadditivity. Read in dag/derivations/06_wdp/der_73_wdp_batch_11_obstruction_and_window_synthesis.md (sha256 2cbbe5157b73), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2216,7 +2216,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_73_wdp_batch_11_obstruction_and_window_synthesis.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2228,9 +2228,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-74` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-74.*
+  - `DER-74` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-74.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Prose: simplicial Bianchi conservation identities, curvature-holonomy coupling, discrete Gauss-Bonnet invariant checks in WdpBatch12. Read in dag/derivations/06_wdp/der_74_wdp_batch_12_higher_cohomology_and_curvature_synthesis.md (sha256 375319badc72), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Prose: simplicial Bianchi conservation identities, curvature-holonomy coupling, discrete Gauss-Bonnet invariant checks in WdpBatch12. Read in dag/derivations/06_wdp/der_74_wdp_batch_12_higher_cohomology_and_curvature_synthesis.md (sha256 375319badc72), 1.2. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2238,30 +2238,30 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_74_wdp_batch_12_higher_cohomology_and_curvature_synthesis.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4036` · Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq)
 
-- **Code**: `INTAKE-4036` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4036` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31997` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31997 (four_readout_bound). Recovered claim (low value): Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-84` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-84.*
-  - `DER-31997` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31997 (four_readout_bound).*
+  - `DER-84` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-84.*
+  - `DER-31997` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31997 (four_readout_bound).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31997 (four_readout_bound). Recovered claim (low value): Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31997` (`DER-31997` (`Reasoning.OrderedPolynomialControls`: `atom_val`, `add_val`, `sub_val`, `mul_val`)). Retrieve `DER-31997` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31997 (four_readout_bound). Recovered claim (low value): Upstream (R): S^2 <= 4 sum E^2 (chsh_sq_le_four_mul_sum_sq) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31997`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31997``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31997`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31997`. Retrieve `DER-31997` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2273,9 +2273,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-84` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-84.*
+  - `DER-84` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-84.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Upstream (R): Apollonius and Frechet identities are each equivalent to the parallelogram law and fail for l1 Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Apollonius row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Upstream (R): Apollonius and Frechet identities are each equivalent to the parallelogram law and fail for l1 Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Apollonius row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2283,7 +2283,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2295,9 +2295,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-84` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-84.*
+  - `DER-84` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-84.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Upstream (R): Birkhoff-James orthogonality iff inner = 0 under parallelogram; BJ symmetry fails for l1 (Move 1 in normed form) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 BirkhoffJames row. The reader could not decide whether a node carries it (DER-84:independent_iff_pol_zero). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Upstream (R): Birkhoff-James orthogonality iff inner = 0 under parallelogram; BJ symmetry fails for l1 (Move 1 in normed form) Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 BirkhoffJames row. The reader could not decide whether a node carries it (DER-84:independent_iff_pol_zero). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2305,30 +2305,30 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4039` · Upstream (R): Ptolemy inequality fails for l1 and l-infinity
 
-- **Code**: `INTAKE-4039` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4039` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31753` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31753 (ptolemy_witnesses). Recovered claim (low value): Upstream (R): Ptolemy inequality fails for l1 and l-infinity Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Ptolemy row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-85` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-85.*
-  - `DER-31753` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31753 (ptolemy_witnesses).*
+  - `DER-85` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-85.*
+  - `DER-31753` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31753 (ptolemy_witnesses).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31753 (ptolemy_witnesses). Recovered claim (low value): Upstream (R): Ptolemy inequality fails for l1 and l-infinity Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Ptolemy row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31753` (`DER-31753` (`Reasoning.ArithmeticControls`: `kitaev_cases`, `ptolemy_witnesses`, `flat_projection`, `neville_interval`)). Retrieve `DER-31753` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31753 (ptolemy_witnesses). Recovered claim (low value): Upstream (R): Ptolemy inequality fails for l1 and l-infinity Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 Ptolemy row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31753`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31753``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31753`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31753`. Retrieve `DER-31753` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2340,9 +2340,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-85` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-85.*
+  - `DER-85` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-85.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Upstream (R): l2 has Schoenberg four-point negative type, l1 fails it; Cayley-Menger four-point determinant vanishes for l2 and fails for l1 Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 schoenberg/cayley rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Upstream (R): l2 has Schoenberg four-point negative type, l1 fails it; Cayley-Menger four-point determinant vanishes for l2 and fails for l1 Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 schoenberg/cayley rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2350,7 +2350,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2362,9 +2362,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-85` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-85.*
+  - `DER-85` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-85.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Upstream (R): spin-factor Jordan algebra trace form satisfies the parallelogram law; Euler four-square and Hopf/Bloch norm identities Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 spinFactor/euler rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Upstream (R): spin-factor Jordan algebra trace form satisfies the parallelogram law; Euler four-square and Hopf/Bloch norm identities Read in dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md (sha256 8ace8550e724), §2 spinFactor/euler rows. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2372,30 +2372,30 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/der_85/evidence/06_upstream_map.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4042` · Rust finite census: of all 81 ternary four-position rows exactly nine are fixed under a half turn
 
-- **Code**: `INTAKE-4042` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4042` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31730` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31730 (half_turn). Recovered claim (low value): Rust finite census: of all 81 ternary four-position rows exactly nine are fixed under a half turn Read in dag/derivations/06_wdp/four_return_repair/README.md (sha256 9f475e533e4c), Checks. A check exists (code/rust/src/checks/checks_g09 test_four_return_repair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9145` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9145.*
-  - `DER-31730` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31730 (half_turn).*
+  - `DER-9145` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9145.*
+  - `DER-31730` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31730 (half_turn).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31730 (half_turn). Recovered claim (low value): Rust finite census: of all 81 ternary four-position rows exactly nine are fixed under a half turn Read in dag/derivations/06_wdp/four_return_repair/README.md (sha256 9f475e533e4c), Checks. A check exists (code/rust/src/checks/checks_g09 test_four_return_repair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31730` (`DER-31730` (`Reasoning.BudgetAndCountEvidence`: `total_budget`, `bounded_budget`, `indexed_steps`, `half_turn`)). Retrieve `DER-31730` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31730 (half_turn). Recovered claim (low value): Rust finite census: of all 81 ternary four-position rows exactly nine are fixed under a half turn Read in dag/derivations/06_wdp/four_return_repair/README.md (sha256 9f475e533e4c), Checks. A check exists (code/rust/src/checks/checks_g09 test_four_return_repair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31730`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31730``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31730`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/four_return_repair/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31730`. Retrieve `DER-31730` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2407,9 +2407,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9200` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9200.*
+  - `DER-9200` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9200.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Rust census: 167,445 integer triples checked against 3(a^2+b^2)=k d^2 for k=1,2 with no solution; packing lengths 0..15 Read in dag/derivations/06_wdp/gaussian_weight_width/README.md (sha256 f30aa1ab23c3), Checks. A check exists (code/rust/src/checks/checks_g09 test_gaussian_weight_width) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Rust census: 167,445 integer triples checked against 3(a^2+b^2)=k d^2 for k=1,2 with no solution; packing lengths 0..15 Read in dag/derivations/06_wdp/gaussian_weight_width/README.md (sha256 f30aa1ab23c3), Checks. A check exists (code/rust/src/checks/checks_g09 test_gaussian_weight_width) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2417,30 +2417,30 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/gaussian_weight_width/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4044` · Axiom audit: acyclic_integer_exact, acyclic_rational_exact etc
 
-- **Code**: `INTAKE-4044` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4044` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31829` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31829 (audited_acyclic_integer_exact, audited_acyclic_rational_exact, audited_parallel_edges_rejected, audited_triangle_rejected). Recovered claim (low value): Axiom audit: acyclic_integer_exact, acyclic_rational_exact etc. use only propext/Quot.sound; parallel_edges_rejected and triangle_rejected axiom-free Read in dag/derivations/06_wdp/lggr_forest_handoff/forest_draft/draft_4.txt (sha256 0060b2c9fe7f), whole file. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-214` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-214.*
-  - `DER-31829` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31829 (audited_acyclic_integer_exact, audited_acyclic_rational_exact, audited_parallel_edges_rejected, audited_triangle_rejected).*
+  - `DER-214` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-214.*
+  - `DER-31829` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31829 (audited_acyclic_integer_exact, audited_acyclic_rational_exact, audited_parallel_edges_rejected, audited_triangle_rejected).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31829 (audited_acyclic_integer_exact, audited_acyclic_rational_exact, audited_parallel_edges_rejected, audited_triangle_rejected). Recovered claim (low value): Axiom audit: acyclic_integer_exact, acyclic_rational_exact etc. use only propext/Quot.sound; parallel_edges_rejected and triangle_rejected axiom-free Read in dag/derivations/06_wdp/lggr_forest_handoff/forest_draft/draft_4.txt (sha256 0060b2c9fe7f), whole file. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31829` (`DER-31829` (`Reasoning.ArchivedGradeOne`: `circle_generator`, `midpoint`, `pair_bound`, `audited_acyclic_integer_exact`)). Retrieve `DER-31829` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31829 (audited_acyclic_integer_exact, audited_acyclic_rational_exact, audited_parallel_edges_rejected, audited_triangle_rejected). Recovered claim (low value): Axiom audit: acyclic_integer_exact, acyclic_rational_exact etc. use only propext/Quot.sound; parallel_edges_rejected and triangle_rejected axiom-free Read in dag/derivations/06_wdp/lggr_forest_handoff/forest_draft/draft_4.txt (sha256 0060b2c9fe7f), whole file. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31829`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31829``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31829`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/lggr_forest_handoff/forest_draft/draft_4.txt`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31829`. Retrieve `DER-31829` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2452,9 +2452,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-38` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-38.*
+  - `DER-38` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-38.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): A rational left inverse of F exists iff rank F = number of columns (admits_left_inverse); executable only, not formalized Read in dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs (sha256 7f0e886892e3), admits_left_inverse. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): A rational left inverse of F exists iff rank F = number of columns (admits_left_inverse); executable only, not formalized Read in dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs (sha256 7f0e886892e3), admits_left_inverse. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2462,30 +2462,30 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/lggr_transport_recovery/source/rust/transport.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4046` · Legacy 19L57G1 source: two coordinates of a triple presentation do not determine the third …
 
-- **Code**: `INTAKE-4046` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4046` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-32046` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-32046 (two_coordinates_do_not_determine_third). Recovered claim (low value): Legacy 19L57G1 source: two coordinates of a triple presentation do not determine the third (two_coordinates_do_not_determine_third); left out Read in dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md (sha256 571f0a02330a), correspondence table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-330` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-330.*
-  - `DER-32046` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-32046 (two_coordinates_do_not_determine_third).*
+  - `DER-330` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-330.*
+  - `DER-32046` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-32046 (two_coordinates_do_not_determine_third).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-32046 (two_coordinates_do_not_determine_third). Recovered claim (low value): Legacy 19L57G1 source: two coordinates of a triple presentation do not determine the third (two_coordinates_do_not_determine_third); left out Read in dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md (sha256 571f0a02330a), correspondence table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-32046` (`DER-32046` (`Reasoning.TriplePresentationEvidence`: `two_coordinates_do_not_determine_third`)). Retrieve `DER-32046` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-32046 (two_coordinates_do_not_determine_third). Recovered claim (low value): Legacy 19L57G1 source: two coordinates of a triple presentation do not determine the third (two_coordinates_do_not_determine_third); left out Read in dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md (sha256 571f0a02330a), correspondence table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-32046`
+  - **Lean verification receipt**: `see discharging node(s) `DER-32046``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-32046`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-32046`. Retrieve `DER-32046` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2497,9 +2497,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-330` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-330.*
+  - `DER-330` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-330.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Legacy 19L57G1 source: conditional_mixing_separation and count/calibration/mixing readouts; left out (registry REFERENCE) Read in dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md (sha256 571f0a02330a), correspondence table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Legacy 19L57G1 source: conditional_mixing_separation and count/calibration/mixing readouts; left out (registry REFERENCE) Read in dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md (sha256 571f0a02330a), correspondence table. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2507,30 +2507,30 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4048` · Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its …
 
-- **Code**: `INTAKE-4048` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4048` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-34048` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-34048. The only point in the supplied singleton with empty distinction has no successor, so C0 fails on the stated Model A. Volume I v2.1 specifies the model on PDF page 11 and states the axiom on PDF pages 26 and 38. The side branch’s separate licensor obligation remains open. Historical intake: Recovered claim (low value): Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its own axiom C0 (forall x exists y D(x,y)) of sections 1.9 and 2.2 Read in dag/derivations/06_wdp/notes/wdp_external_witness.md (sha256 b8ce39de8a5f), Open item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `OWE-117` (`OWED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to OWE-117.*
-  - `DER-34048` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-34048 supplies singleton_fails_c0.*
+  - `OWE-117` (`OWED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to OWE-117.*
+  - `DER-34048` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-34048 supplies singleton_fails_c0.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Discharged by DER-34048. The only point in the supplied singleton with empty distinction has no successor, so C0 fails on the stated Model A. Volume I v2.1 specifies the model on PDF page 11 and states the axiom on PDF pages 26 and 38. The side branch’s separate licensor obligation remains open. Historical intake: Recovered claim (low value): Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its own axiom C0 (forall x exists y D(x,y)) of sections 1.9 and 2.2 Read in dag/derivations/06_wdp/notes/wdp_external_witness.md (sha256 b8ce39de8a5f), Open item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-34048` (`DER-34048` (`Reasoning.AgentFour.Remainder`: `singleton_fails_c0`)). Retrieve `DER-34048` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-34048. The only point in the supplied singleton with empty distinction has no successor, so C0 fails on the stated Model A. Volume I v2.1 specifies the model on PDF page 11 and states the axiom on PDF pages 26 and 38. The side branch’s separate licensor obligation remains open. Historical intake: Recovered claim (low value): Source fidelity finding: Omnisyndetics Vol I Model A (one point, empty distinction, section 0.3) fails its own axiom C0 (forall x exists y D(x,y)) of sections 1.9 and 2.2 Read in dag/derivations/06_wdp/notes/wdp_external_witness.md (sha256 b8ce39de8a5f), Open item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-34048`
+  - **Lean verification receipt**: `see discharging node(s) `DER-34048``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-34048`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_external_witness.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-34048`. Retrieve `DER-34048` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2542,9 +2542,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-335` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-335.*
+  - `DER-335` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-335.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Legacy 19L57G1 bounded morphism table over objects of carrier size at most 4 (entry morphism-table-bounded); not carried, finite check here stops at 3 Read in dag/derivations/06_wdp/notes/wdp_morphism_classes.md (sha256 c1e05b561405), Scope. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Legacy 19L57G1 bounded morphism table over objects of carrier size at most 4 (entry morphism-table-bounded); not carried, finite check here stops at 3 Read in dag/derivations/06_wdp/notes/wdp_morphism_classes.md (sha256 c1e05b561405), Scope. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2552,7 +2552,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_morphism_classes.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2564,9 +2564,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-345` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-345.*
+  - `DER-345` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-345.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Rust: exact phase-exponent counts for every odd period through 37 over all signed endpoint pairs in [-N,N); all 16 two-state sign kernels for permutation/relabelling/gauge Read in dag/derivations/06_wdp/notes/wdp_path_sum_extensions.md (sha256 dbe2943b74d8), last paragraph. The reader could not decide whether a node carries it (DER-345 (statement does not mention the period-37 sweep)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Rust: exact phase-exponent counts for every odd period through 37 over all signed endpoint pairs in [-N,N); all 16 two-state sign kernels for permutation/relabelling/gauge Read in dag/derivations/06_wdp/notes/wdp_path_sum_extensions.md (sha256 dbe2943b74d8), last paragraph. The reader could not decide whether a node carries it (DER-345 (statement does not mention the period-37 sweep)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2574,7 +2574,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_path_sum_extensions.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -2586,9 +2586,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-348` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-348.*
+  - `DER-348` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-348.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Rust: 19683 tables on 3 residues and 65536 on 4 residues against rotations; 342 kept table-rotation pairs exercised Read in dag/derivations/06_wdp/notes/wdp_relabel_noether.md (sha256 9023869cca25), Finite check. The reader could not decide whether a node carries it (DER-348). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Rust: 19683 tables on 3 residues and 65536 on 4 residues against rotations; 342 kept table-rotation pairs exercised Read in dag/derivations/06_wdp/notes/wdp_relabel_noether.md (sha256 9023869cca25), Finite check. The reader could not decide whether a node carries it (DER-348). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2596,30 +2596,30 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_relabel_noether.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4052` · Derived (prose): a path whose steps all carry the same charge has a stationary interior (converse of …
 
-- **Code**: `INTAKE-4052` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4052` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16610` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16610. Recovered claim (low value): Derived (prose): a path whose steps all carry the same charge has a stationary interior (converse of charge_conserved), via stationary_iff_charge_kept at each interior point Read in dag/derivations/06_wdp/notes/wdp_relabel_noether.md (sha256 9023869cca25), Statements, last row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-348` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-348.*
-  - `DER-16610` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Discharges this target on the terms of its named Lean declaration.*
+  - `DER-348` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-348.*
+  - `DER-16610` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Discharges this target on the terms of its named Lean declaration.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Discharged by DER-16610. Recovered claim (low value): Derived (prose): a path whose steps all carry the same charge has a stationary interior (converse of charge_conserved), via stationary_iff_charge_kept at each interior point Read in dag/derivations/06_wdp/notes/wdp_relabel_noether.md (sha256 9023869cca25), Statements, last row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16610` (`DER-16610` (`Reasoning.RegisterCorollaries`: `stationary_of_constant_charge`)). Retrieve `DER-16610` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16610. Recovered claim (low value): Derived (prose): a path whose steps all carry the same charge has a stationary interior (converse of charge_conserved), via stationary_iff_charge_kept at each interior point Read in dag/derivations/06_wdp/notes/wdp_relabel_noether.md (sha256 9023869cca25), Statements, last row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16610`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16610``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16610`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_relabel_noether.md`, `dag/derivations/integration/next_thousand/results.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16610`. Retrieve `DER-16610` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2631,9 +2631,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-195` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-195.*
+  - `DER-195` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-195.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Written argument (not a theorem): on one cycle the cost with one orientation bit determines the class Read in dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md (sha256 afa8469e12e3), Not shown. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Written argument (not a theorem): on one cycle the cost with one orientation bit determines the class Read in dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md (sha256 afa8469e12e3), Not shown. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2641,53 +2641,53 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4054` · Swapping action costs turns the M1 cost change 0->10 into 10->0: witnesses alone cannot distinguish the …
 
-- **Code**: `INTAKE-4054` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4054` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31772` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31772 (reversed_cost). Recovered claim (low value): Swapping action costs turns the M1 cost change 0->10 into 10->0: witnesses alone cannot distinguish the two price comparisons Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Manipulation and cost, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-366` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-366.*
-  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31772 (reversed_cost).*
+  - `DER-366` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-366.*
+  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31772 (reversed_cost).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31772 (reversed_cost). Recovered claim (low value): Swapping action costs turns the M1 cost change 0->10 into 10->0: witnesses alone cannot distinguish the two price comparisons Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Manipulation and cost, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772` (`DER-31772` (`Reasoning.ElementaryGradeOne`: `sum_scaled`, `cluster_factor`, `meron_vanishes`, `no_merons`)). Retrieve `DER-31772` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31772 (reversed_cost). Recovered claim (low value): Swapping action costs turns the M1 cost change 0->10 into 10->0: witnesses alone cannot distinguish the two price comparisons Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Manipulation and cost, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31772`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31772``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31772`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/observer_readout/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772`. Retrieve `DER-31772` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4055` · In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w …
 
-- **Code**: `INTAKE-4055` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4055` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16790` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16790. Recovered claim (low value): In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w forces b = r); three values suffice for both Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Worked claims, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-366` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-366.*
-  - `DER-16790` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-16790 (binary_and_ternary_faults). Discharges the target on the terms of the corresponding Lean declaration.*
+  - `DER-366` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-366.*
+  - `DER-16790` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-16790 (binary_and_ternary_faults). Discharges the target on the terms of the corresponding Lean declaration.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Discharged by DER-16790. Recovered claim (low value): In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w forces b = r); three values suffice for both Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Worked claims, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16790` (`DER-16790` (`Reasoning.BinaryReceiptControls`: `binary_and_ternary_faults`)). Retrieve `DER-16790` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16790. Recovered claim (low value): In a binary census memory fault and forecast fault cannot both occur (b, r both differ from binary w forces b = r); three values suffice for both Read in dag/derivations/06_wdp/observer_readout/README.md (sha256 91d75b11cc9d), Worked claims, Derived. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16790`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16790``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16790`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/observer_readout/README.md`, `dag/derivations/integration/grade_one_receipts/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16790`. Retrieve `DER-16790` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2699,9 +2699,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9144` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9144.*
+  - `DER-9144` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9144.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Rust: normalized-potential enumeration over 81 pairs of weighted two-edge sources and their four-edge product cycles Read in dag/derivations/06_wdp/paired_cycle_repair/README.md (sha256 2e47c0b75e65), Checks. The reader could not decide whether a node carries it (DER-9144 (statement does not mention the 81-pair sweep)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Rust: normalized-potential enumeration over 81 pairs of weighted two-edge sources and their four-edge product cycles Read in dag/derivations/06_wdp/paired_cycle_repair/README.md (sha256 2e47c0b75e65), Checks. The reader could not decide whether a node carries it (DER-9144 (statement does not mention the 81-pair sweep)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2709,53 +2709,53 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/paired_cycle_repair/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4057` · Squared-minimum weights differ from linear weights: minima (1,2) normalize to (1/5,4/5) vs (1/3,2/3)
 
-- **Code**: `INTAKE-4057` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4057` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31772` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31772 (price_witness). Recovered claim (low value): Squared-minimum weights differ from linear weights: minima (1,2) normalize to (1/5,4/5) vs (1/3,2/3) Read in dag/derivations/06_wdp/resolved_repair_capacity/README.md (sha256 daa3488adea8), para 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9203` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9203.*
-  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31772 (price_witness).*
+  - `DER-9203` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9203.*
+  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31772 (price_witness).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31772 (price_witness). Recovered claim (low value): Squared-minimum weights differ from linear weights: minima (1,2) normalize to (1/5,4/5) vs (1/3,2/3) Read in dag/derivations/06_wdp/resolved_repair_capacity/README.md (sha256 daa3488adea8), para 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772` (`DER-31772` (`Reasoning.ElementaryGradeOne`: `sum_scaled`, `cluster_factor`, `meron_vanishes`, `no_merons`)). Retrieve `DER-31772` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31772 (price_witness). Recovered claim (low value): Squared-minimum weights differ from linear weights: minima (1,2) normalize to (1/5,4/5) vs (1/3,2/3) Read in dag/derivations/06_wdp/resolved_repair_capacity/README.md (sha256 daa3488adea8), para 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31772`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31772``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31772`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/resolved_repair_capacity/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772`. Retrieve `DER-31772` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4058` · Rust: 5,039 permutation and starting-state pairs on carriers 1..6 exhausted
 
-- **Code**: `INTAKE-4058` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4058` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31662` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31662 (permutation_starts). Recovered claim (low value): Rust: 5,039 permutation and starting-state pairs on carriers 1..6 exhausted Read in dag/derivations/06_wdp/return_orbit/README.md (sha256 a5351e650e28), Checks. The reader could not decide whether a node carries it (DER-9147 (statement omits the sweep size)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9147` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9147.*
-  - `DER-31662` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31662 (permutation_starts).*
+  - `DER-9147` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9147.*
+  - `DER-31662` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31662 (permutation_starts).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31662 (permutation_starts). Recovered claim (low value): Rust: 5,039 permutation and starting-state pairs on carriers 1..6 exhausted Read in dag/derivations/06_wdp/return_orbit/README.md (sha256 a5351e650e28), Checks. The reader could not decide whether a node carries it (DER-9147 (statement omits the sweep size)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31662` (`DER-31662` (`Reasoning.FiniteAuditControls`: `fair_bit_information`, `supplied_name_collision`, `missing_adapter`, `failure_partition`)). Retrieve `DER-31662` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31662 (permutation_starts). Recovered claim (low value): Rust: 5,039 permutation and starting-state pairs on carriers 1..6 exhausted Read in dag/derivations/06_wdp/return_orbit/README.md (sha256 a5351e650e28), Checks. The reader could not decide whether a node carries it (DER-9147 (statement omits the sweep size)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31662`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31662``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31662`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/return_orbit/README.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31662`. Retrieve `DER-31662` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2767,9 +2767,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-9153` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-9153.*
+  - `DER-9153` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-9153.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Rust: 27 stage pairs on a three-sector fixture with a zero charge; 49 Gaussian-rational rows, exactly 25 with two nonzero entries, each rejecting descent Read in dag/derivations/06_wdp/return_pairing_bridge/README.md (sha256 2fe014834ee6), Checks. The reader could not decide whether a node carries it (DER-9153 (statement omits counts)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Rust: 27 stage pairs on a three-sector fixture with a zero charge; 49 Gaussian-rational rows, exactly 25 with two nonzero entries, each rejecting descent Read in dag/derivations/06_wdp/return_pairing_bridge/README.md (sha256 2fe014834ee6), Checks. The reader could not decide whether a node carries it (DER-9153 (statement omits counts)). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2777,145 +2777,145 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/return_pairing_bridge/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4060` · Old-form re-collapse control: on three data, adding an instance of the existing form at datum 2 loses …
 
-- **Code**: `INTAKE-4060` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4060` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31772` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31772 (recollapse). Recovered claim (low value): Old-form re-collapse control: on three data, adding an instance of the existing form at datum 2 loses separation of (0,2) while a fresh form keeps old separations and adds (1,2) Read in dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md (sha256 9da0c8709c7c), Executed checks, last paragraph. The reader could not decide whether a node carries it (DER-33 (fresh_response_has_history); re-collapse example not explicit in statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-33` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-33.*
-  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31772 (recollapse).*
+  - `DER-33` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-33.*
+  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31772 (recollapse).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31772 (recollapse). Recovered claim (low value): Old-form re-collapse control: on three data, adding an instance of the existing form at datum 2 loses separation of (0,2) while a fresh form keeps old separations and adds (1,2) Read in dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md (sha256 9da0c8709c7c), Executed checks, last paragraph. The reader could not decide whether a node carries it (DER-33 (fresh_response_has_history); re-collapse example not explicit in statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772` (`DER-31772` (`Reasoning.ElementaryGradeOne`: `sum_scaled`, `cluster_factor`, `meron_vanishes`, `no_merons`)). Retrieve `DER-31772` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31772 (recollapse). Recovered claim (low value): Old-form re-collapse control: on three data, adding an instance of the existing form at datum 2 loses separation of (0,2) while a fresh form keeps old separations and adds (1,2) Read in dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md (sha256 9da0c8709c7c), Executed checks, last paragraph. The reader could not decide whether a node carries it (DER-33 (fresh_response_has_history); re-collapse example not explicit in statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31772`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31772``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31772`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/route/2026-11-06-admission-replay-report.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772`. Retrieve `DER-31772` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4061` · Bounded census: over the 25 vectors in {-2..2}^2, 32 ordered pairs have equal initial squared weights and …
 
-- **Code**: `INTAKE-4061` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4061` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31746` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31746 (mixed_weights). Recovered claim (low value): Bounded census: over the 25 vectors in {-2..2}^2, 32 ordered pairs have equal initial squared weights and different mixed squared weights (Python check) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), Checks and provenance. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-173` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-173.*
-  - `DER-31746` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31746 (mixed_weights).*
+  - `DER-173` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-173.*
+  - `DER-31746` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31746 (mixed_weights).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31746 (mixed_weights). Recovered claim (low value): Bounded census: over the 25 vectors in {-2..2}^2, 32 ordered pairs have equal initial squared weights and different mixed squared weights (Python check) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), Checks and provenance. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31746` (`DER-31746` (`Reasoning.FiniteTableWitnesses`: `arc_cover`, `pr_obstruction`, `mixed_weights`, `no_common_scalar`)). Retrieve `DER-31746` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31746 (mixed_weights). Recovered claim (low value): Bounded census: over the 25 vectors in {-2..2}^2, 32 ordered pairs have equal initial squared weights and different mixed squared weights (Python check) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), Checks and provenance. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31746`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31746``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31746`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31746`. Retrieve `DER-31746` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4062` · Declared unit-weight integer triangle: face-evaluation lower bound on L1 residual of any integer vertex …
 
-- **Code**: `INTAKE-4062` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4062` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-32062` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-32062 (distance_at_least, meet_neg, meet_nonneg). Recovered claim (low value): Declared unit-weight integer triangle: face-evaluation lower bound on L1 residual of any integer vertex potential, attained by explicit repairs (PregenesisWdpHandoffToL1) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 5. The reader could not decide whether a node carries it (TFQ-0558 covers WDP handoff to L1; exact attainment theorem not confirmed). Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0558` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0558.*
-  - `DER-32062` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-32062 (distance_at_least, meet_neg, meet_nonneg).*
+  - `TFQ-0558` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0558.*
+  - `DER-32062` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-32062 (distance_at_least, meet_neg, meet_nonneg).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-32062 (distance_at_least, meet_neg, meet_nonneg). Recovered claim (low value): Declared unit-weight integer triangle: face-evaluation lower bound on L1 residual of any integer vertex potential, attained by explicit repairs (PregenesisWdpHandoffToL1) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 5. The reader could not decide whether a node carries it (TFQ-0558 covers WDP handoff to L1; exact attainment theorem not confirmed). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-32062` (`DER-32062` (`Reasoning.ClosedTriangleEvidence`: `iabs_neg`, `iabs_add`, `iabs_three`, `l1_ge_face`)). Retrieve `DER-32062` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-32062 (distance_at_least, meet_neg, meet_nonneg). Recovered claim (low value): Declared unit-weight integer triangle: face-evaluation lower bound on L1 residual of any integer vertex potential, attained by explicit repairs (PregenesisWdpHandoffToL1) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 5. The reader could not decide whether a node carries it (TFQ-0558 covers WDP handoff to L1; exact attainment theorem not confirmed). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-32062`
+  - **Lean verification receipt**: `see discharging node(s) `DER-32062``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-32062`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-32062`. Retrieve `DER-32062` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4063` · The two phase-blind witnesses (1,1) and (1,-1) are not related by a single Gaussian-integer scalar (TFQM …
 
-- **Code**: `INTAKE-4063` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4063` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31746` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31746 (no_common_scalar). Recovered claim (low value): The two phase-blind witnesses (1,1) and (1,-1) are not related by a single Gaussian-integer scalar (TFQM PhaseFiber.lean:61) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-173` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-173.*
-  - `DER-31746` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31746 (no_common_scalar).*
+  - `DER-173` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-173.*
+  - `DER-31746` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31746 (no_common_scalar).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31746 (no_common_scalar). Recovered claim (low value): The two phase-blind witnesses (1,1) and (1,-1) are not related by a single Gaussian-integer scalar (TFQM PhaseFiber.lean:61) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31746` (`DER-31746` (`Reasoning.FiniteTableWitnesses`: `arc_cover`, `pr_obstruction`, `mixed_weights`, `no_common_scalar`)). Retrieve `DER-31746` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31746 (no_common_scalar). Recovered claim (low value): The two phase-blind witnesses (1,1) and (1,-1) are not related by a single Gaussian-integer scalar (TFQM PhaseFiber.lean:61) Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31746`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31746``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31746`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31746`. Retrieve `DER-31746` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4064` · Sign-removal negative control: removing the sign difference removes the difference in mixed outputs
 
-- **Code**: `INTAKE-4064` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4064` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31746` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31746 (mixed_weights). Recovered claim (low value): Sign-removal negative control: removing the sign difference removes the difference in mixed outputs Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 6. The reader could not decide whether a node carries it (upstream TFQM InterferenceNonDescent.lean; not located in this repo). Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-173` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-173.*
-  - `DER-31746` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31746 (mixed_weights).*
+  - `DER-173` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-173.*
+  - `DER-31746` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31746 (mixed_weights).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31746 (mixed_weights). Recovered claim (low value): Sign-removal negative control: removing the sign difference removes the difference in mixed outputs Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 6. The reader could not decide whether a node carries it (upstream TFQM InterferenceNonDescent.lean; not located in this repo). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31746` (`DER-31746` (`Reasoning.FiniteTableWitnesses`: `arc_cover`, `pr_obstruction`, `mixed_weights`, `no_common_scalar`)). Retrieve `DER-31746` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31746 (mixed_weights). Recovered claim (low value): Sign-removal negative control: removing the sign difference removes the difference in mixed outputs Read in dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md (sha256 27829c7fdacd), section 6. The reader could not decide whether a node carries it (upstream TFQM InterferenceNonDescent.lean; not located in this repo). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31746`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31746``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31746`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31746`. Retrieve `DER-31746` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4065` · Rust control: constant-false comparison (non-reflexive) allows identical profiles for distinct inputs and …
 
-- **Code**: `INTAKE-4065` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4065` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31746` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31746 (failed_comparison). Recovered claim (low value): Rust control: constant-false comparison (non-reflexive) allows identical profiles for distinct inputs and failed self-comparison Read in dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md (sha256 c008f5cbbe22), Rust paragraph. A check exists (code/rust/tests/port/wdp/modules.rs:failed_sameness_not_interchangeable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0536` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0536.*
-  - `DER-31746` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31746 (failed_comparison).*
+  - `TFQ-0536` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0536.*
+  - `DER-31746` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31746 (failed_comparison).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31746 (failed_comparison). Recovered claim (low value): Rust control: constant-false comparison (non-reflexive) allows identical profiles for distinct inputs and failed self-comparison Read in dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md (sha256 c008f5cbbe22), Rust paragraph. A check exists (code/rust/tests/port/wdp/modules.rs:failed_sameness_not_interchangeable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31746` (`DER-31746` (`Reasoning.FiniteTableWitnesses`: `arc_cover`, `pr_obstruction`, `mixed_weights`, `no_common_scalar`)). Retrieve `DER-31746` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31746 (failed_comparison). Recovered claim (low value): Rust control: constant-false comparison (non-reflexive) allows identical profiles for distinct inputs and failed self-comparison Read in dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md (sha256 c008f5cbbe22), Rust paragraph. A check exists (code/rust/tests/port/wdp/modules.rs:failed_sameness_not_interchangeable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31746`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31746``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31746`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31746`. Retrieve `DER-31746` for its exact statement, terms, and evidence.
 
 ---
 
@@ -2927,9 +2927,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0537` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0537.*
+  - `TFQ-0537` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0537.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Rust exhaustive census of all 4,674 pointed relations on Fin 1, Fin 2, Fin 3 matches closed forms, with zero related equal endpoints under irreflexivity Read in dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md (sha256 f0459bc93de4), Rust paragraph. A check exists (code/rust/tests/port/wdp/chapters.rs:ch01_census_matches_enumeration) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Rust exhaustive census of all 4,674 pointed relations on Fin 1, Fin 2, Fin 3 matches closed forms, with zero related equal endpoints under irreflexivity Read in dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md (sha256 f0459bc93de4), Rust paragraph. A check exists (code/rust/tests/port/wdp/chapters.rs:ch01_census_matches_enumeration) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -2937,99 +2937,99 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4067` · Quotient defect Def(q) = |X| - |q(X)| vanishes iff q is injective on finite X
 
-- **Code**: `INTAKE-4067` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4067` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-32067` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-32067 (image_mem, image_bound, defect_iff_injective). Recovered claim (low value): Quotient defect Def(q) = |X| - |q(X)| vanishes iff q is injective on finite X Read in dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md (sha256 a8abd7a171b3), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0538` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0538.*
-  - `DER-32067` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-32067 (image_mem, image_bound, defect_iff_injective).*
+  - `TFQ-0538` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0538.*
+  - `DER-32067` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-32067 (image_mem, image_bound, defect_iff_injective).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-32067 (image_mem, image_bound, defect_iff_injective). Recovered claim (low value): Quotient defect Def(q) = |X| - |q(X)| vanishes iff q is injective on finite X Read in dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md (sha256 a8abd7a171b3), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-32067` (`DER-32067` (`Reasoning.FiniteImageAndRoots`: `image_mem`, `image_bound`, `full_image`, `defect_zero`)). Retrieve `DER-32067` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-32067 (image_mem, image_bound, defect_iff_injective). Recovered claim (low value): Quotient defect Def(q) = |X| - |q(X)| vanishes iff q is injective on finite X Read in dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md (sha256 a8abd7a171b3), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-32067`
+  - **Lean verification receipt**: `see discharging node(s) `DER-32067``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-32067`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-32067`. Retrieve `DER-32067` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4068` · Seven witness roles; all 42 off-diagonal role coercions refuse with SCOPE_VIOLATION without a declared adapter
 
-- **Code**: `INTAKE-4068` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4068` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31662` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31662 (missing_adapter). Recovered claim (low value): Seven witness roles; all 42 off-diagonal role coercions refuse with SCOPE_VIOLATION without a declared adapter Read in dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md (sha256 169dbc197dec), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0539` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0539.*
-  - `DER-31662` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31662 (missing_adapter).*
+  - `TFQ-0539` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0539.*
+  - `DER-31662` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31662 (missing_adapter).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31662 (missing_adapter). Recovered claim (low value): Seven witness roles; all 42 off-diagonal role coercions refuse with SCOPE_VIOLATION without a declared adapter Read in dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md (sha256 169dbc197dec), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31662` (`DER-31662` (`Reasoning.FiniteAuditControls`: `fair_bit_information`, `supplied_name_collision`, `missing_adapter`, `failure_partition`)). Retrieve `DER-31662` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31662 (missing_adapter). Recovered claim (low value): Seven witness roles; all 42 off-diagonal role coercions refuse with SCOPE_VIOLATION without a declared adapter Read in dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md (sha256 169dbc197dec), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31662`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31662``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31662`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31662`. Retrieve `DER-31662` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4069` · For any closed edge path gamma, the circulation <gamma, d0 f> is zero (telescoping)
 
-- **Code**: `INTAKE-4069` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4069` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31772` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31772 (closed_path). Recovered claim (low value): For any closed edge path gamma, the circulation <gamma, d0 f> is zero (telescoping) Read in dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md (sha256 f784420b77b2), 1.2, 1.5. The reader could not decide whether a node carries it (generic telescoping in DER-31 (Path.vertexBoundary_telescopes); not the listed Lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0542` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0542.*
-  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31772 (closed_path).*
+  - `TFQ-0542` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0542.*
+  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31772 (closed_path).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31772 (closed_path). Recovered claim (low value): For any closed edge path gamma, the circulation <gamma, d0 f> is zero (telescoping) Read in dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md (sha256 f784420b77b2), 1.2, 1.5. The reader could not decide whether a node carries it (generic telescoping in DER-31 (Path.vertexBoundary_telescopes); not the listed Lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772` (`DER-31772` (`Reasoning.ElementaryGradeOne`: `sum_scaled`, `cluster_factor`, `meron_vanishes`, `no_merons`)). Retrieve `DER-31772` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31772 (closed_path). Recovered claim (low value): For any closed edge path gamma, the circulation <gamma, d0 f> is zero (telescoping) Read in dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md (sha256 f784420b77b2), 1.2, 1.5. The reader could not decide whether a node carries it (generic telescoping in DER-31 (Path.vertexBoundary_telescopes); not the listed Lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31772`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31772``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31772`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772`. Retrieve `DER-31772` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4070` · If C2 = {0} every 1-cochain is closed, so Gamma2 = ||d1 delta||_1 vanishes and obstruction detection needs …
 
-- **Code**: `INTAKE-4070` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4070` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31772` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31772 (empty_faces). Recovered claim (low value): If C2 = {0} every 1-cochain is closed, so Gamma2 = ||d1 delta||_1 vanishes and obstruction detection needs degree-2 cells Read in dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md (sha256 0dd369f983cb), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0545` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0545.*
-  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31772 (empty_faces).*
+  - `TFQ-0545` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0545.*
+  - `DER-31772` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31772 (empty_faces).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31772 (empty_faces). Recovered claim (low value): If C2 = {0} every 1-cochain is closed, so Gamma2 = ||d1 delta||_1 vanishes and obstruction detection needs degree-2 cells Read in dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md (sha256 0dd369f983cb), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772` (`DER-31772` (`Reasoning.ElementaryGradeOne`: `sum_scaled`, `cluster_factor`, `meron_vanishes`, `no_merons`)). Retrieve `DER-31772` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31772 (empty_faces). Recovered claim (low value): If C2 = {0} every 1-cochain is closed, so Gamma2 = ||d1 delta||_1 vanishes and obstruction detection needs degree-2 cells Read in dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md (sha256 0dd369f983cb), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31772`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31772``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31772`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31772`. Retrieve `DER-31772` for its exact statement, terms, and evidence.
 
 ---
 
@@ -3041,9 +3041,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0550` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0550.*
+  - `TFQ-0550` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0550.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Succession reachability is irreflexive iff the directed event graph has no directed cycle; Tarjan condensation yields an acyclic poset of SCCs Read in dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md (sha256 5af4787f54e0), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Succession reachability is irreflexive iff the directed event graph has no directed cycle; Tarjan condensation yields an acyclic poset of SCCs Read in dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md (sha256 5af4787f54e0), 1.2, 1.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -3051,53 +3051,53 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4072` · Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + …
 
-- **Code**: `INTAKE-4072` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4072` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31918` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31918 (affine_stages). Recovered claim (low value): Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + eta_k (evaluated as declared; soundness not shown) Read in dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md (sha256 e22b8c889fa6), 1.2. A check exists (code/rust/src/wdp/chapters/ch13_measurement_extension.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0590` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0590.*
-  - `DER-31918` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31918 (affine_stages).*
+  - `TFQ-0590` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0590.*
+  - `DER-31918` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31918 (affine_stages).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31918 (affine_stages). Recovered claim (low value): Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + eta_k (evaluated as declared; soundness not shown) Read in dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md (sha256 e22b8c889fa6), 1.2. A check exists (code/rust/src/wdp/chapters/ch13_measurement_extension.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31918` (`DER-31918` (`Reasoning.ExactRationalReplays`: `clock_witness`, `neville_moments`, `affine_stages`, `weighted_sum_zero`)). Retrieve `DER-31918` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31918 (affine_stages). Recovered claim (low value): Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + eta_k (evaluated as declared; soundness not shown) Read in dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md (sha256 e22b8c889fa6), 1.2. A check exists (code/rust/src/wdp/chapters/ch13_measurement_extension.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31918`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31918``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31918`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31918`. Retrieve `DER-31918` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4073` · On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive …
 
-- **Code**: `INTAKE-4073` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4073` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31918` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31918 (weighted_sum_zero). Recovered claim (low value): On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive interference) Read in dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md (sha256 093cd4ba47c4), 1.2, 1.5. The reader could not decide whether a node carries it (integer analogue lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean:fsum_eq_zero_iff; rational check in code/rust/src/wdp/chapters/ch17_weighted_histories.rs; not in TFQ-0594 statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0594` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0594.*
-  - `DER-31918` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31918 (weighted_sum_zero).*
+  - `TFQ-0594` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0594.*
+  - `DER-31918` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31918 (weighted_sum_zero).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31918 (weighted_sum_zero). Recovered claim (low value): On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive interference) Read in dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md (sha256 093cd4ba47c4), 1.2, 1.5. The reader could not decide whether a node carries it (integer analogue lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean:fsum_eq_zero_iff; rational check in code/rust/src/wdp/chapters/ch17_weighted_histories.rs; not in TFQ-0594 statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31918` (`DER-31918` (`Reasoning.ExactRationalReplays`: `clock_witness`, `neville_moments`, `affine_stages`, `weighted_sum_zero`)). Retrieve `DER-31918` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31918 (weighted_sum_zero). Recovered claim (low value): On Q>=0, a finite sum of weights is zero iff every term is zero (zero-sum-free semiring, no destructive interference) Read in dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md (sha256 093cd4ba47c4), 1.2, 1.5. The reader could not decide whether a node carries it (integer analogue lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean:fsum_eq_zero_iff; rational check in code/rust/src/wdp/chapters/ch17_weighted_histories.rs; not in TFQ-0594 statement). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31918`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31918``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31918`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31918`. Retrieve `DER-31918` for its exact statement, terms, and evidence.
 
 ---
 
@@ -3109,9 +3109,9 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `TFQ-0597` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to TFQ-0597.*
+  - `TFQ-0597` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to TFQ-0597.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): Every query evaluates to exactly one of five statuses; the five statuses partition the query set. Read in dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md (sha256 33c137be89fa), sec. 1.2. A check exists (code/rust/src/wdp/chapters/ch20_relative_completeness.rs:QueryStatus/evaluate_ch20) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): Every query evaluates to exactly one of five statuses; the five statuses partition the query set. Read in dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md (sha256 33c137be89fa), sec. 1.2. A check exists (code/rust/src/wdp/chapters/ch20_relative_completeness.rs:QueryStatus/evaluate_ch20) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -3119,7 +3119,7 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
@@ -3147,48 +3147,48 @@ Every claim assigned primarily to `dag/derivations/06_wdp/` is documented below 
 
 ### `OWE-10200` · Maps test on the other number families: Z[zeta_N], Z[sqrt2], Q and the dyadic tower
 
-- **Code**: `MAPS-TEST-OTHER-NUMBER-FAMILIES` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `S0_lean_core_host`
+- **Code**: `MAPS-TEST-OTHER-NUMBER-FAMILIES` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16220` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
   DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase histograms with the reports Z[x]/(Phi_p) and F_l, including PR #293's Z[zeta_5] against F_11 pair. Still owed, per Milestone 2 sub-derivations 1 and 2: typed inclusions and Galois maps for Z[zeta_N] (with ring structure, not only the normal form), Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, which readouts descend along each, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: DER-16220 checks the following result. Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Lean core host for the other number families.*
-  - `DER-12200` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The maps test is run only on Z/n; the other families of Milestone 2 stay owed.*
-  - `DER-12201` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Settles the cyclotomic against finite-field piece for histograms; Galois maps, Z[sqrt2], Q and the dyadic tower stay owed.*
-  - `DER-16220` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Cyclotomic and real-quadratic chart maps and common readout transport on the stated carrier.*
+  - `DER-12200` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The maps test is run only on Z/n; the other families of Milestone 2 stay owed.*
+  - `DER-12201` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Settles the cyclotomic against finite-field piece for histograms; Galois maps, Z[sqrt2], Q and the dyadic tower stay owed.*
+  - `DER-16220` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Cyclotomic and real-quadratic chart maps and common readout transport on the stated carrier.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase histograms with the reports Z[x]/(Phi_p) and F_l, including PR #293's Z[zeta_5] against F_11 pair. Still owed, per Milestone 2 sub-derivations 1 and 2: typed inclusions and Galois maps for Z[zeta_N] (with ring structure, not only the normal form), Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, which readouts descend along each, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: DER-16220 checks the following result. Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16220` (`DER-16220` (`FiniteToContinuum.CyclotomicCharts`: `eval_sub`, `eval_power`, `eqChart`, `pull_ring`)). Retrieve `DER-16220` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase histograms with the reports Z[x]/(Phi_p) and F_l, including PR #293's Z[zeta_5] against F_11 pair. Still owed, per Milestone 2 sub-derivations 1 and 2: typed inclusions and Galois maps for Z[zeta_N] (with ring structure, not only the normal form), Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, which readouts descend along each, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: DER-16220 checks the following result. Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16220`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16220``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16220`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/maps_test/README.md`, `dag/derivations/08_spine/milestones/top_ten_milestones.md`, `dag/derivations/08_spine/obligation_derivations/algebra.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16220`. Retrieve `DER-16220` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-10201` · Existence of a compression of the cyclic presentation without the divisibility terms
 
-- **Code**: `MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `S0_lean_core_host`
+- **Code**: `MAPS-TEST-ZMOD-EXISTENCE-OFF-TERMS` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-12202` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-12202. compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n <= 12 and all 1 <= m, d <= n off those terms and found a compression (Z/N, step, mod d) -> (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). DER-12202 checks, for all N, m, d, the statement conjectured from that finite run: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Lean core host for the existence statement off the terms.*
-  - `DER-12200` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Run 002 found only identity compressions off the terms; DER-12202 discharges the general statement.*
-  - `DER-12202` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *The receipt on the derived result discharges this obligation.*
+  - `DER-12200` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Run 002 found only identity compressions off the terms; DER-12202 discharges the general statement.*
+  - `DER-12202` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *The receipt on the derived result discharges this obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Discharged by DER-12202. compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n <= 12 and all 1 <= m, d <= n off those terms and found a compression (Z/N, step, mod d) -> (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). DER-12202 checks, for all N, m, d, the statement conjectured from that finite run: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-12202` (`DER-12202` (`OmegaCodex.ReadoutDescent`: `dvd_of_compression`, `compression_exists_iff_general`, `fixture_six_four_none`, `fixture_four_four_three`)). Retrieve `DER-12202` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-12202. compression_exists_iff in DER-12200 needs m | N and d | N. Run 002 searched every carrier map for n <= 12 and all 1 <= m, d <= n off those terms and found a compression (Z/N, step, mod d) -> (Z/m, step, mod d) only for the identity at m = N (43 cases, 484 refuted). DER-12202 checks, for all N, m, d, the statement conjectured from that finite run: a compression exists iff m | N and (d | m or m = N). Finite runs are evidence for the cases run only.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-12202`
+  - **Lean verification receipt**: `see discharging node(s) `DER-12202``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-12202`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/06_wdp/maps_test/README.md`, `dag/derivations/06_wdp/maps_test/evidence/zmod_run_002.json`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-12202`. Retrieve `DER-12202` for its exact statement, terms, and evidence.
 
 ---
 

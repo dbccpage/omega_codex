@@ -31,8 +31,8 @@ Across `1024` tracked files in `dag/derivations/09_information/` (prior to addin
 
 | Edition | File Count |
 |---|---|
-| `active_codex` | 1001 |
-| `historical_intake` | 13 |
+| `active_codex` | 998 |
+| `historical_intake` | 16 |
 | `recovered_source` | 10 |
 
 ### File DAG Status Breakdown
@@ -40,12 +40,13 @@ Across `1024` tracked files in `dag/derivations/09_information/` (prior to addin
 | File DAG Status | File Count |
 |---|---|
 | `DERIVED` | 236 |
-| `DERIVED_CONDITIONALLY` | 12 |
-| `OWED` | 8 |
-| `SUPPORT_ARTIFACT` | 768 |
+| `DERIVED_CONDITIONALLY` | 15 |
+| `DISCHARGED_PROOF_OBLIGATION` | 4 |
+| `OWED` | 4 |
+| `SUPPORT_ARTIFACT` | 765 |
 
 ## 3. Canonical Claim Records (Five Questions)
 
 This folder is the primary home for **181** DAG claims (`DERIVED`: 57, `OWED`: 124; status breakdown: `DERIVED_CONDITIONALLY`: 5, `DISCHARGED_PROOF_OBLIGATION`: 112, `LEAN4_AND_RUST_VERIFIED`: 48, `LEAN4_VERIFIED`: 2, `OPEN_PROOF_OBLIGATION`: 12, `RUST_VERIFIED`: 2) and is referenced by **223** total DAG claims.
 
-To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument, Lean/Rust verification and receipts, and conditional/open scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md).
+To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument or discharging result, Lean/Rust verification and receipts, and conditional/open/discharged scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md).

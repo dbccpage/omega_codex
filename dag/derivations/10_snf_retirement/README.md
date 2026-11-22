@@ -36,11 +36,12 @@ Across `154` tracked files in `dag/derivations/10_snf_retirement/` (prior to add
 | File DAG Status | File Count |
 |---|---|
 | `DERIVED` | 6 |
-| `OWED` | 7 |
+| `DISCHARGED_PROOF_OBLIGATION` | 1 |
+| `OWED` | 6 |
 | `SUPPORT_ARTIFACT` | 141 |
 
 ## 3. Canonical Claim Records (Five Questions)
 
 This folder is the primary home for **89** DAG claims (`DERIVED`: 19, `OWED`: 70; status breakdown: `DISCHARGED_PROOF_OBLIGATION`: 11, `LEAN4_AND_RUST_VERIFIED`: 13, `OPEN_PROOF_OBLIGATION`: 59, `RUST_VERIFIED`: 6) and is referenced by **91** total DAG claims.
 
-To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument, Lean/Rust verification and receipts, and conditional/open scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md).
+To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument or discharging result, Lean/Rust verification and receipts, and conditional/open/discharged scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md).

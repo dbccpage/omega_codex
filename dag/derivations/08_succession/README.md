@@ -39,7 +39,8 @@ Across `125` tracked files in `dag/derivations/08_succession/` (prior to adding 
 | File DAG Status | File Count |
 |---|---|
 | `DERIVED` | 60 |
-| `OWED` | 7 |
+| `DISCHARGED_PROOF_OBLIGATION` | 5 |
+| `OWED` | 2 |
 | `SUPPORT_ARTIFACT` | 58 |
 
 ## 3. Canonical Claim Records (Five Questions)
@@ -140,47 +141,47 @@ This folder is the primary home for **9** DAG claims (`DERIVED`: 5, `OWED`: 4; s
 
 ### `OWE-3095` · For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets …
 
-- **Code**: `INTAKE-3095` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-3095` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16813` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16813. Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| <= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s<=i<t} d_i| <= sum_{s<=i<t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-384` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-384.*
-  - `DER-16813` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Deduction on finite traces and exact rational checks discharge the recovered mathematical claim.*
+  - `DER-384` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-384.*
+  - `DER-16813` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Deduction on finite traces and exact rational checks discharge the recovered mathematical claim.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Discharged by DER-16813. Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| <= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s<=i<t} d_i| <= sum_{s<=i<t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16813` (`DER-16813` (`Owe3095.IndexedIntervals`: `Trace.segment`, `Trace.between`, `Trace.every_interval`, `duration_positive`)). Retrieve `DER-16813` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16813. Recovered claim (medium value): For a calibrated chain with positive durations d_i, readings r_i, calibration kappa > 0 and edge budgets beta_i with |kappa(r_{i+1} - r_i) - d_i| <= beta_i, every interval [s,t] satisfies |kappa(r_t - r_s) - sum_{s<=i<t} d_i| <= sum_{s<=i<t} beta_i. Endpoint-preserving coarsening (block sums) keeps the clock valid, and a refinement whose block budget sums are at most the coarse budgets gives identical interval discrepancies. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/chain-clock-telescoping; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16813`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16813``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16813`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/FILE_RECEIPTS.tsv`, `dag/derivations/integration/ready_intake_100/README.md`, `dag/derivations/integration/ready_intake_100/results.json`, `dag/derivations/08_succession/owe_3095/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16813`. Retrieve `DER-16813` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-4079` · General exclusivity of the outcomes 'nothing left' and 'uncleared' for any change (size equations …
 
-- **Code**: `INTAKE-4079` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4079` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31959` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31959 (leftover_exclusive). Recovered claim (low value): General exclusivity of the outcomes 'nothing left' and 'uncleared' for any change (size equations H.size=G.size+1 and H.size+1=G.size cannot both hold); stated in prose as unformalised Read in dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md (sha256 de52699d25bf), §2 Classification, §7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-146` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-146.*
-  - `DER-31959` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31959 (leftover_exclusive).*
+  - `DER-146` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-146.*
+  - `DER-31959` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31959 (leftover_exclusive).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31959 (leftover_exclusive). Recovered claim (low value): General exclusivity of the outcomes 'nothing left' and 'uncleared' for any change (size equations H.size=G.size+1 and H.size+1=G.size cannot both hold); stated in prose as unformalised Read in dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md (sha256 de52699d25bf), §2 Classification, §7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31959` (`DER-31959` (`Reasoning.RegimeControls`: `linear_price`, `multi_hole_price`, `single_hole_price`, `malformed_derivable`)). Retrieve `DER-31959` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31959 (leftover_exclusive). Recovered claim (low value): General exclusivity of the outcomes 'nothing left' and 'uncleared' for any change (size equations H.size=G.size+1 and H.size+1=G.size cannot both hold); stated in prose as unformalised Read in dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md (sha256 de52699d25bf), §2 Classification, §7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31959`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31959``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31959`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31959`. Retrieve `DER-31959` for its exact statement, terms, and evidence.
 
 ---
 
@@ -192,9 +193,9 @@ This folder is the primary home for **9** DAG claims (`DERIVED`: 5, `OWED`: 4; s
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `OWE-36` (`OWED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to OWE-36.*
+  - `OWE-36` (`OWED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to OWE-36.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Recovered claim (low value): For identification of distinct in-range terms, totality follows from deciding Bare G u or Bare G v (remark of the paper, not carried). Read in dag/derivations/08_succession/owe_36_leftover_classification_totality.md (sha256 97529e9bd8f5), §3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`recovered_claim_intake_2026_11_16`) required to resolve it: Recovered claim (low value): For identification of distinct in-range terms, totality follows from deciding Bare G u or Bare G v (remark of the paper, not carried). Read in dag/derivations/08_succession/owe_36_leftover_classification_totality.md (sha256 97529e9bd8f5), §3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -202,30 +203,30 @@ This folder is the primary home for **9** DAG claims (`DERIVED`: 5, `OWED`: 4; s
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/08_succession/owe_36_leftover_classification_totality.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`recovered_claim_intake_2026_11_16`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-4081` · Outcomes nothingLeft and uncleared are mutually exclusive in general (H.size = G.size+1 contradicts …
 
-- **Code**: `INTAKE-4081` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
+- **Code**: `INTAKE-4081` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-31959` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
   Resolved by DER-31959 (leftover_exclusive). Recovered claim (low value): Outcomes nothingLeft and uncleared are mutually exclusive in general (H.size = G.size+1 contradicts H.size+1 = G.size); stated as immediate but no general Lean theorem. Read in dag/derivations/08_succession/owe_36_leftover_classification_totality.md (sha256 97529e9bd8f5), §3, §8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
-  - `DER-146` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Recovered claim that belongs next to DER-146.*
-  - `DER-31959` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Resolved by DER-31959 (leftover_exclusive).*
+  - `DER-146` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Recovered claim that belongs next to DER-146.*
+  - `DER-31959` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Resolved by DER-31959 (leftover_exclusive).*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`recovered_claim_intake_2026_11_16`) required to discharge it: Resolved by DER-31959 (leftover_exclusive). Recovered claim (low value): Outcomes nothingLeft and uncleared are mutually exclusive in general (H.size = G.size+1 contradicts H.size+1 = G.size); stated as immediate but no general Lean theorem. Read in dag/derivations/08_succession/owe_36_leftover_classification_totality.md (sha256 97529e9bd8f5), §3, §8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31959` (`DER-31959` (`Reasoning.RegimeControls`: `linear_price`, `multi_hole_price`, `single_hole_price`, `malformed_derivable`)). Retrieve `DER-31959` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Resolved by DER-31959 (leftover_exclusive). Recovered claim (low value): Outcomes nothingLeft and uncleared are mutually exclusive in general (H.size = G.size+1 contradicts H.size+1 = G.size); stated as immediate but no general Lean theorem. Read in dag/derivations/08_succession/owe_36_leftover_classification_totality.md (sha256 97529e9bd8f5), §3, §8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-31959`
+  - **Lean verification receipt**: `see discharging node(s) `DER-31959``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-31959`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/08_succession/owe_36_leftover_classification_totality.md`, `dag/derivations/integration/agent2_grade_one_remaining/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-3000`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-31959`. Retrieve `DER-31959` for its exact statement, terms, and evidence.
 
 ---
 
@@ -238,7 +239,7 @@ This folder is the primary home for **9** DAG claims (`DERIVED`: 5, `OWED`: 4; s
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Supplies the Lean verification host for the ordered-scale theorem.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `Owe3095.IndexedIntervals` (`lean4/Owe3095/IndexedIntervals.lean`) and Rust implementation `code/rust/src/tfqm_import/engine/engine_measurement/src/finite_chain_clock.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: For any ordered pair of indices on one supplied finite trace, its signed calibrated reading discrepancy lies between the negative and positive sums of the intervening edge allowances. Strict endpoint partitions with summed durations give valid coarse traces. At every pair of retained indices, matching readings and block durations give identical signed discrepancies, and blockwise budget domination gives fine budget at most coarse budget. The registered Lean result uses explicit ordered arithmetic laws; the Rust check exercises the exact rational implementation. The native Lean Rat edition has a separate dependency census.
+  Constructed and checked in Lean module `Owe3095.IndexedIntervals` (`lean4/Owe3095/IndexedIntervals.lean`) and Rust implementation `code/rust/src/core/measurement/src/finite_chain_clock.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: For any ordered pair of indices on one supplied finite trace, its signed calibrated reading discrepancy lies between the negative and positive sums of the intervening edge allowances. Strict endpoint partitions with summed durations give valid coarse traces. At every pair of retained indices, matching readings and block durations give identical signed discrepancies, and blockwise budget domination gives fine budget at most coarse budget. The registered Lean result uses explicit ordered arithmetic laws; the Rust check exercises the exact rational implementation. The native Lean Rat edition has a separate dependency census.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (11)**: `Trace.segment`, `Trace.between`, `Trace.every_interval`, `duration_positive`, `Trace.retained_block`, `Partition.monotone`, `spanSum_append`, `sumBetween_add`, `Partition.sum_blocks`, `spanSum_mono`, `Trace.refinement_intervals`
   - **Lean verification receipt**: `dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json`

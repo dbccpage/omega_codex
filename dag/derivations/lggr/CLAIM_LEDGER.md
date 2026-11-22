@@ -42,7 +42,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node DER-16001 requires explicit admission(s) provided by OWE-01.*
-  - `DER-162` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *DER-16001 extends previous Boolean evaluator defect reconstruction in DER-162 to the unified sub-DAG.*
+  - `DER-162` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *DER-16001 extends previous Boolean evaluator defect reconstruction in DER-162 to the unified sub-DAG.*
 - **3. Argument, Construction, or Counterexample**:
   Constructed and checked in Lean module `none` (`none`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: If p(x) = p(y) and q(x) != q(y), no map D with D(p(z)) = q(z) for all z exists.
 - **4. Named Theorems, Executable Checks, and Receipts**:
@@ -878,10 +878,10 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8101 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16032` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16032 extends to empirical observation OWE-8101.*
-  - `DER-16034` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16034 extends to empirical observation OWE-8101.*
+  - `DER-16032` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16032 extends to empirical observation OWE-8101.*
+  - `DER-16034` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16034 extends to empirical observation OWE-8101.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: At 4 verification units, C - B = +0.268 correct decisions per (instance, draw), 95% CI [0.225, 0.309], p < 1e-4 (cap-sensitivity rerun: +0.271).
+  Quarantined historical archive or empirical workflow record (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: At 4 verification units, C - B = +0.268 correct decisions per (instance, draw), 95% CI [0.225, 0.309], p < 1e-4 (cap-sensitivity rerun: +0.271).
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -889,7 +889,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -901,9 +901,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8102 requires explicit admission(s) provided by OWE-01.*
-  - `OWE-8101` (`OWED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *OWE-8101 extends to empirical observation OWE-8102.*
+  - `OWE-8101` (`OWED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *OWE-8101 extends to empirical observation OWE-8102.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: With Haiku 5.5 controllers, L-C - L-B = -0.001, 95% CI [-0.013, 0.013], p = 0.95 (absorbed by the agent); about 85% correct whatever note is given.
+  Quarantined historical archive or empirical workflow record (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: With Haiku 5.5 controllers, L-C - L-B = -0.001, 95% CI [-0.013, 0.013], p = 0.95 (absorbed by the agent); about 85% correct whatever note is given.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -911,7 +911,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -923,10 +923,10 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8103 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16032` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16032 extends to empirical observation OWE-8103.*
-  - `DER-16033` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16033 extends to empirical observation OWE-8103.*
+  - `DER-16032` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16032 extends to empirical observation OWE-8103.*
+  - `DER-16033` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16033 extends to empirical observation OWE-8103.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Agent false accepts: L-0 16, L-B 42, L-C 46; host-rule false accepts on the same evidence: 16 / 42 / 45; none on clean or malformed-evidence instances.
+  Quarantined historical archive or empirical workflow record (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Agent false accepts: L-0 16, L-B 42, L-C 46; host-rule false accepts on the same evidence: 16 / 42 / 45; none on clean or malformed-evidence instances.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -934,7 +934,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -946,9 +946,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8104 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16023` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16023 extends to empirical observation OWE-8104.*
+  - `DER-16023` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16023 extends to empirical observation OWE-8104.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); paired sign test p = 0.29.
+  Quarantined historical archive or empirical workflow record (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); paired sign test p = 0.29.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -956,7 +956,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -969,7 +969,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8105 requires explicit admission(s) provided by OWE-01.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Of three completed paired feasible-fault trials, conventional feedback recovered 3 and LGGR feedback 2; no invalid SQLite executions in any arm (a property of the shared gate).
+  Quarantined historical archive or empirical workflow record (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Of three completed paired feasible-fault trials, conventional feedback recovered 3 and LGGR feedback 2; no invalid SQLite executions in any arm (a property of the shared gate).
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -977,7 +977,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -990,7 +990,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8106 requires explicit admission(s) provided by OWE-01.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: The serial live pilot produced real failures and recoveries but did not show an LGGR advantage over complete-contract checking.
+  Quarantined historical archive or empirical workflow record (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: The serial live pilot produced real failures and recoveries but did not show an LGGR advantage over complete-contract checking.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -998,7 +998,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1010,10 +1010,10 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8107 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16005` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16005 extends to empirical observation OWE-8107.*
-  - `DER-16030` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16030 extends to empirical observation OWE-8107.*
+  - `DER-16005` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16005 extends to empirical observation OWE-8107.*
+  - `DER-16030` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16030 extends to empirical observation OWE-8107.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: In constructed 3- and 4-module codebases every module passes its own unit tests while integration fails (Delta_E = -1); on several single seeds the LGGR directive arm resolved in fewer waves (e.g. seed 6102: 1 wave vs 2).
+  Quarantined historical archive or empirical workflow record (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: In constructed 3- and 4-module codebases every module passes its own unit tests while integration fails (Delta_E = -1); on several single seeds the LGGR directive arm resolved in fewer waves (e.g. seed 6102: 1 wave vs 2).
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1021,30 +1021,30 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: UNRECONSTRUCTED_EMPIRICAL_WORKFLOW`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
 ### `OWE-8108` · LGGR General finite decoder-or-collision theorem in Lean
 
-- **Code**: `LGGR-O01-GENERAL-FINITE-DECODER-OR-COLLISION-THEO` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `S0_lean_core_host`
+- **Code**: `LGGR-O01-GENERAL-FINITE-DECODER-OR-COLLISION-THEO` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16600`, `DER-16002` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-16600. derive the finite-table dichotomy (LGGR-C02) constructively in Lean for every finite carrier, not only as the classical pair alternative.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8108 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16002` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16002 extends to open obligation OWE-8108.*
-  - `DER-16600` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Discharges this target on the terms of its named Lean declaration.*
+  - `DER-16002` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16002 extends to open obligation OWE-8108.*
+  - `DER-16600` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Discharges this target on the terms of its named Lean declaration.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Discharged by DER-16600. derive the finite-table dichotomy (LGGR-C02) constructively in Lean for every finite carrier, not only as the classical pair alternative.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16600`, `DER-16002` (`DER-16600` (`Reasoning.FiniteTable`: `finite_table_dichotomy`, `collision_excludes_decoder`), `DER-16002`). Retrieve `DER-16600`, `DER-16002` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-16600. derive the finite-table dichotomy (LGGR-C02) constructively in Lean for every finite carrier, not only as the classical pair alternative.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-16600`, `DER-16002`
+  - **Lean verification receipt**: `see discharging node(s) `DER-16600`, `DER-16002``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-16600`, `DER-16002`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`, `dag/derivations/integration/next_thousand/results.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-16600`, `DER-16002`. Retrieve `DER-16600`, `DER-16002` for its exact statement, terms, and evidence.
 
 ---
 
@@ -1057,7 +1057,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8110 requires explicit admission(s) provided by OWE-01.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: 47 Lean theorems here depend on Classical.choice (see lean_inventory). Omega Codex admits only propext and Quot.sound; removing Classical.choice is open.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`S0_lean_core_host`) required to resolve it: 47 Lean theorems here depend on Classical.choice (see lean_inventory). Omega Codex admits only propext and Quot.sound; removing Classical.choice is open.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1065,7 +1065,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
 ---
 
@@ -1077,10 +1077,10 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8111 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16027` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16027 extends to open obligation OWE-8111.*
-  - `DER-16028` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16028 extends to open obligation OWE-8111.*
+  - `DER-16027` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16027 extends to open obligation OWE-8111.*
+  - `DER-16028` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16028 extends to open obligation OWE-8111.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Port the exact rational primal/dual LP certificates behind LGGR-C28 (and the isotropic CHSH/Mermin families) from the archived paper code to Rust.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`S0_lean_core_host`) required to resolve it: Port the exact rational primal/dual LP certificates behind LGGR-C28 (and the isotropic CHSH/Mermin families) from the archived paper code to Rust.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1088,7 +1088,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
 ---
 
@@ -1100,9 +1100,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8112 requires explicit admission(s) provided by OWE-01.*
-  - `OWE-8107` (`OWED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *OWE-8107 extends to open obligation OWE-8112.*
+  - `OWE-8107` (`OWED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *OWE-8107 extends to open obligation OWE-8112.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: The retired Python codebase monitors have preserved Lean instance audits and historical workflow receipts, but their full mathematical/runtime replay has no Rust replacement. Source is pinned at c3d1ee80c5f902dfe55d0f20a9ea5190bdabf035 in the retirement inventory; selective kernel extraction does not close this obligation.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`S0_lean_core_host`) required to resolve it: The retired Python codebase monitors have preserved Lean instance audits and historical workflow receipts, but their full mathematical/runtime replay has no Rust replacement. Source is pinned at c3d1ee80c5f902dfe55d0f20a9ea5190bdabf035 in the retirement inventory; selective kernel extraction does not close this obligation.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1110,7 +1110,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`S0_lean_core_host`) plus a source-bound verification receipt.
 
 ---
 
@@ -1122,9 +1122,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8113 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16038` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16038 constructive inventory isolates choice-bearing declarations in OWE-8113.*
+  - `DER-16038` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16038 constructive inventory isolates choice-bearing declarations in OWE-8113.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`SUPPLIED_HOST_TERMS`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Declarations in lean4/LGGR relying on Classical.choice or non-constructive pair alternatives are retained as unported host admissions pending constructive reconstruction.
+  Supplied host term or unfreezing choice boundary (`status_detail: SUPPLIED_HOST_TERMS`). Declares the explicit agreement terms (`S0_lean_core_host`) supplied to downstream derivations rather than an open proof target: Declarations in lean4/LGGR relying on Classical.choice or non-constructive pair alternatives are retained as unported host admissions pending constructive reconstruction.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1132,7 +1132,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: SUPPLIED_HOST_TERMS`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Supplied agreement term boundary (`bucket: OWED`, `status_detail: SUPPLIED_HOST_TERMS`). Holds by explicit agreement between the parties on terms (`S0_lean_core_host`).
 
 ---
 
@@ -1144,9 +1144,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8114 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8114.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8114.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper I (010_lggr_i_evaluated_path_kernels), containing 87 files and 62 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper I (010_lggr_i_evaluated_path_kernels), containing 87 files and 62 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1154,7 +1154,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1166,9 +1166,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8115 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8115.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8115.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper II (020_lggr_ii_organizational_gluing), containing 50 files and 19 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper II (020_lggr_ii_organizational_gluing), containing 50 files and 19 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1176,7 +1176,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1188,9 +1188,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8116 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8116.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8116.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper III (030_lggr_iii_epk_gtla_overlay), containing 53 files and 33 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper III (030_lggr_iii_epk_gtla_overlay), containing 53 files and 33 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1198,7 +1198,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1210,9 +1210,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8117 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8117.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8117.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper IV (040_lggr_iv_finite_presentations_completion_relative), containing 40 files and 26 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper IV (040_lggr_iv_finite_presentations_completion_relative), containing 40 files and 26 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1220,7 +1220,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1232,9 +1232,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8118 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8118.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8118.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper V (050_lggr_v_local_green_global_red), containing 56 files and 18 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper V (050_lggr_v_local_green_global_red), containing 56 files and 18 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1242,7 +1242,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/050_lggr_v_local_green_global_red/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1254,9 +1254,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8119 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8119.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8119.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper VI (060_lggr_vi_nonlinear_aggregation_and_adjoint_probing), containing 45 files and 14 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper VI (060_lggr_vi_nonlinear_aggregation_and_adjoint_probing), containing 45 files and 14 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1264,7 +1264,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1276,9 +1276,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8120 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8120.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8120.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper VII (070_lggr_vii_projection_residuals_and_witness_composition), containing 14 files and 31 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper VII (070_lggr_vii_projection_residuals_and_witness_composition), containing 14 files and 31 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1286,7 +1286,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1298,9 +1298,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8121 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8121.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8121.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper VIII (080_lggr_viii_online_streaming_discovery_and_runtime_gluing), containing 20 files and 35 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper VIII (080_lggr_viii_online_streaming_discovery_and_runtime_gluing), containing 20 files and 35 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1308,7 +1308,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1320,9 +1320,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8122 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8122.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8122.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 003 (090_representation_abundance_is_not_physical_authority), containing 46 files and 20 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 003 (090_representation_abundance_is_not_physical_authority), containing 46 files and 20 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1330,7 +1330,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/090_representation_abundance_is_not_physical_authority/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1342,9 +1342,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8123 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8123.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8123.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 004 (100_role_non_impersonation_and_authority_preservation), containing 62 files and 17 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 004 (100_role_non_impersonation_and_authority_preservation), containing 62 files and 17 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1352,7 +1352,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/100_role_non_impersonation_and_authority_preservation/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1364,9 +1364,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8124 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8124.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8124.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 009 (110_conditional_density_lift_and_dual_witness_xi_functional), containing 79 files and 15 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 009 (110_conditional_density_lift_and_dual_witness_xi_functional), containing 79 files and 15 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1374,7 +1374,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/110_conditional_density_lift_and_dual_witness_xi_functional/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1386,9 +1386,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8125 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8125.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8125.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 013 (120_operator_lifts_trace_metrics_and_representation_limits), containing 45 files and 17 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 013 (120_operator_lifts_trace_metrics_and_representation_limits), containing 45 files and 17 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1396,7 +1396,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/120_operator_lifts_trace_metrics_and_representation_limits/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1408,9 +1408,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8126 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8126.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8126.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 018 (130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics), containing 49 files and 11 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 018 (130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics), containing 49 files and 11 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1418,7 +1418,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1430,9 +1430,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8127 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8127.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8127.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 019 (140_observer_robust_control_of_obstruction_diagnostics), containing 78 files and 13 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 019 (140_observer_robust_control_of_obstruction_diagnostics), containing 78 files and 13 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1440,7 +1440,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/140_observer_robust_control_of_obstruction_diagnostics/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1452,9 +1452,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8128 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8128.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8128.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 026 (150_operator_proposal_layer_for_finite_l1_obstruction_systems), containing 78 files and 17 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 026 (150_operator_proposal_layer_for_finite_l1_obstruction_systems), containing 78 files and 17 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1462,7 +1462,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1474,9 +1474,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8129 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8129.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8129.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 027 (160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems), containing 36 files and 43 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 027 (160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems), containing 36 files and 43 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1484,7 +1484,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1496,9 +1496,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8130 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8130.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8130.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 028 (170_finite_authority_and_non_terminal_computation), containing 36 files and 57 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 028 (170_finite_authority_and_non_terminal_computation), containing 36 files and 57 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1506,7 +1506,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/170_finite_authority_and_non_terminal_computation/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1518,9 +1518,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8131 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8131.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8131.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 029 (180_the_anomalon_boundary), containing 37 files and 27 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 029 (180_the_anomalon_boundary), containing 37 files and 27 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1528,7 +1528,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/180_the_anomalon_boundary/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
 ---
 
@@ -1540,9 +1540,9 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Node OWE-8132 requires explicit admission(s) provided by OWE-01.*
-  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-16001 registers archive paper package obligation OWE-8132.*
+  - `DER-16001` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-16001 registers archive paper package obligation OWE-8132.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`ARCHIVED_UNREPLAYED_PAPER`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Preserved byte-locked archive package for Paper 030 (190_authority_firewall_and_verification_limits), containing 26 files and 16 source claims retained as unverified historical source records.
+  Quarantined historical archive or empirical workflow record (`status_detail: ARCHIVED_UNREPLAYED_PAPER`). Retained for provenance on terms (`S0_lean_core_host`) and excluded from supplying active proof premises until re-derived and replayed: Preserved byte-locked archive package for Paper 030 (190_authority_firewall_and_verification_limits), containing 26 files and 16 source claims retained as unverified historical source records.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1550,4 +1550,4 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/archive/070_pea/190_authority_firewall_and_verification_limits/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: ARCHIVED_UNREPLAYED_PAPER`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.

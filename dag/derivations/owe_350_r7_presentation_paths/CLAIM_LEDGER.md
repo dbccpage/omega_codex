@@ -3,7 +3,7 @@
 - **Folder Path**: `dag/derivations/owe_350_r7_presentation_paths/`
 - **Place in the Derivation**: Rung 7 presentation paths obligation dossier (`OWE-350`)
 - **Canonical Reading Entry**: [`dag/derivations/owe_350_r7_presentation_paths/README.md`](README.md)
-- **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `owe_350_r7_presentation_paths/README.md` for `OWE-350`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `README.md`)
+- **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `owe_350_r7_presentation_paths/README.md` for `OWE-350`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `campaign.md`)
 - **Primary DAG Claims Covered**: 1 (`OWED`: 1; status details: `OPEN_PROOF_OBLIGATION`: 1)
 
 ## File Inventory Summary
@@ -12,13 +12,14 @@
 
 | Role | File Count |
 |---|---|
-| `derivation_text` | 1 |
+| `derivation_text` | 4 |
 
 ### Edition Breakdown
 
 | Edition | File Count |
 |---|---|
-| `active_codex` | 1 |
+| `active_codex` | 3 |
+| `historical_intake` | 1 |
 
 ## Five-Question Canonical Claim Records
 
@@ -38,10 +39,10 @@ Every claim assigned primarily to `dag/derivations/owe_350_r7_presentation_paths
   Partially discharged. DER-14302 prices the built-in Lean equality obstruction and supplies witnessed groupoid paths. In safe Cubical Agda, ObserverIdentity establishes (P ≡ Q) ≃ ExplicitPresIso P Q for varying set-valued carriers and readouts, with explicit inverses, all preservation fields, unit and inverse laws, associativity and distinct XOR loops. Checked with Agda 2.8.0.1-001a4ed and Cubical v0.9. Whether the R7 syntax and checker themselves yield this identification remains open.
   *Terms required*: `univalent_identity_host_terms`.
 - **2. Input Nodes and Typed Edges**:
-  - `DER-701` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *the truncated form is stated in Lean; the untruncated form needs univalent identity types, which Lean does not have.*
-  - `DER-14302` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Establishes untruncated WPath univalence at zero extra host terms and HostEqUnivalentAt A A <-> IsSetPres A, retiring univalent_identity_host_terms as NEEDED DER-14302 specifically for host-Eq univalence.*
+  - `DER-701` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *the truncated form is stated in Lean; the untruncated form needs univalent identity types, which Lean does not have.*
+  - `DER-14302` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Establishes untruncated WPath univalence at zero extra host terms and HostEqUnivalentAt A A <-> IsSetPres A, retiring univalent_identity_host_terms as NEEDED DER-14302 specifically for host-Eq univalence.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`univalent_identity_host_terms`) required to discharge it: Partially discharged. DER-14302 prices the built-in Lean equality obstruction and supplies witnessed groupoid paths. In safe Cubical Agda, ObserverIdentity establishes (P ≡ Q) ≃ ExplicitPresIso P Q for varying set-valued carriers and readouts, with explicit inverses, all preservation fields, unit and inverse laws, associativity and distinct XOR loops. Checked with Agda 2.8.0.1-001a4ed and Cubical v0.9. Whether the R7 syntax and checker themselves yield this identification remains open.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`univalent_identity_host_terms`) required to resolve it: Partially discharged. DER-14302 prices the built-in Lean equality obstruction and supplies witnessed groupoid paths. In safe Cubical Agda, ObserverIdentity establishes (P ≡ Q) ≃ ExplicitPresIso P Q for varying set-valued carriers and readouts, with explicit inverses, all preservation fields, unit and inverse laws, associativity and distinct XOR loops. Checked with Agda 2.8.0.1-001a4ed and Cubical v0.9. Whether the R7 syntax and checker themselves yield this identification remains open.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`

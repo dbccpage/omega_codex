@@ -1,16 +1,44 @@
 #!/usr/bin/env python3
-"""Repeatable local Vertex AI Markdown export for Omega Codex derivations.
+"""Repeatable local Research Memory & Markdown/Source Exporter for Omega Codex.
 
-Reads the committed Git tree at `--revision` (defaults to `HEAD`) and produces:
-- `vertex_ai_sections.jsonl` (UTF-8 JSONL): chunked Markdown sections with stable
-  document and section IDs (independent of content edits), content SHA-256 digests,
-  source revision, source path, heading breadcrumb, line span, role, edition,
-  DAG status, claim IDs, `holds_on` terms, bucket, status_detail, evidence refs,
-  and retrievable text prefixed with claim terms/context.
-- `vertex_ai_manifest.jsonl` and `vertex_ai_manifest.tsv`: one coverage row for
-  every tracked Markdown path under `dag/derivations/`, recording role, owners,
-  edition, disposition, and either `exported_section_count` (>0), a resolvable
-  `alias_target`, or a specific `exclusion_reason`.
+Addresses all 7 PR #515 review findings (A through G + receipt scope honesty):
+- A. Discharged obligations (`DISCHARGED_PROOF_OBLIGATION`) explicitly resolve their
+     discharging `DER-*` result (`discharged_by`) and effective status (`DISCHARGED`).
+- B. Separates `document_owner_claims`, `asserted_claims` (claims defined/asserted in
+     this specific section), and `mentioned_claims` (claims merely referenced in prose).
+     Section `section_status` is derived strictly from `asserted_claims` (never bleeding
+     a file-level `DERIVED` label onto an `OWED` section), and `claims_by_id` keeps
+     `holds_on`, `bucket`, `status_detail`, and `discharged_by` attached to each
+     individual claim rather than flattening unrelated terms together.
+- C. Collision-free identity contract:
+     - `doc_id`: `doc:<source_path>`
+     - `section_id`: `sec:<source_path>#s<4-digit-ordinal>` (with `heading_slug` kept as
+       display metadata, preventing `# A`, `# A`, `# A-2` collisions).
+     - `chunk_id`: `chk:<source_path>#s<4-digit-ordinal>:c<3-digit-ordinal>`
+     Enforces strict uniqueness of `doc_id`, `section_id`, and `chunk_id` before writing.
+- D. CommonMark-compliant fence parser: tracks opening fence character (backtick vs tilde)
+     and exact opening fence length (`>= 3`), closing a fenced block only on a line with
+     the same character and length `>= open_len` and no trailing info string.
+- E. Bounded retrieval chunks beneath complete parent sections:
+     - `vertex_ai_sections.jsonl` stores complete parent sections (`parent_section_id = section_id`).
+     - `vertex_ai_chunks.jsonl` splits any section exceeding `--max-chunk-words` (default 320
+       words, fitting comfortably inside a 512-token embedding window such as FastEmbed)
+       into bounded child chunks that retain `parent_section_id` and carry the asserted
+       claim's exact statement and `holds_on` terms so any retrieved chunk expands cleanly.
+- F. Revision-independent content & embedding hashes:
+     - `source_blob_sha256`: exact SHA-256 of the original file bytes.
+     - `embedding_text_sha256`: SHA-256 of the revision-independent `embedding_text`
+       (excludes `snapshot_revision` so unrelated Git commits never invalidate embeddings).
+     - `content_sha256`: alias of `embedding_text_sha256` for backward compatibility.
+     - `record_sha256`: SHA-256 of content + versioned metadata (`snapshot_revision`).
+     - `snapshot_revision`: full 40-hex commit SHA of the selected corpus snapshot.
+- G. Explicit source categories, full evidence lists, receipt-scope metadata, and portable
+     `--output-dir` (required or defaults to `<repo_root>/build/omega_memory_export`):
+     - Source categories: `current_derivations`, `historical_and_superseded`,
+       `external_papers_and_sources`, `lean_rust_python_source`, `research_experiments`.
+     - Includes ALL `rust_checks` (no `[:4]` truncation) and records explicit
+       `receipt_binding_scope` (`TOP_LEVEL_TEST_AND_LEAN_INPUTS_ONLY`) on gated receipts.
+     - Emits `result_cards.jsonl` (one compact Layer-2 Result Card per DAG node).
 """
 import argparse
 import csv
@@ -27,27 +55,81 @@ def slugify(text: str) -> str:
     return s or "section"
 
 
-def classify_md(rel_path: str, owners: list[str], nodes_by_id: dict) -> tuple[str, str, str, str]:
+def resolve_discharging_nodes(nid: str, nodes_by_id: dict, in_edges: dict) -> list[str]:
+    n = nodes_by_id.get(nid, {})
+    if n.get("status_detail") != "DISCHARGED_PROOF_OBLIGATION":
+        return []
+    stmt = n.get("statement", "")
+    inc_ext = [
+        e["from"] for e in in_edges.get(nid, [])
+        if e.get("kind") in {"extends_to", "discharges", "derives"}
+        and nodes_by_id.get(e["from"], {}).get("bucket") == "DERIVED"
+    ]
+    cited = []
+    for m in re.finditer(r"(?:Discharged[^.\n]*by|Reconstruction:\s*|discharging[^.\n]*)\s*(DER-[0-9]+)", stmt, re.IGNORECASE):
+        if m.group(1) in nodes_by_id:
+            cited.append(m.group(1))
+    if not cited and not inc_ext:
+        for d in re.findall(r"\b(DER-[0-9]+)\b", stmt):
+            if d in nodes_by_id:
+                cited.append(d)
+    ordered = []
+    seen = set()
+    for d in cited + inc_ext:
+        if d not in seen:
+            seen.add(d)
+            ordered.append(d)
+    return ordered
+
+
+def classify_source_file(rel_path: str, owners: list[str], nodes_by_id: dict) -> tuple[str, str, str, str, str]:
+    """Return (source_category, role, edition, file_status, disposition)."""
     p = Path(rel_path)
+    ext = p.suffix.lower()
     parts = rel_path.split("/")
-    top = parts[2] if len(parts) > 3 else "<root>"
+    top = parts[2] if (rel_path.startswith("dag/derivations/") and len(parts) > 3) else (parts[0] if parts else "<root>")
     name_low = p.name.lower()
 
-    # Edition
-    if top == "tfqm" or "/tfqm/" in rel_path or name_low.startswith("tfq"):
+    # Edition & Source Category
+    if rel_path.startswith(("lean4/", "code/rust/", "agda/")):
+        if "/recovered_sources/" in rel_path:
+            edition = "recovered_source"
+            source_category = "historical_and_superseded"
+        else:
+            edition = "active_codex"
+            source_category = "lean_rust_python_source"
+    elif rel_path.startswith("experiments/"):
+        edition = "active_codex"
+        source_category = "research_experiments"
+    elif rel_path.startswith("atlas/archive/"):
+        edition = "archive_snapshot"
+        source_category = "external_papers_and_sources"
+    elif rel_path.startswith("atlas/"):
+        edition = "active_codex"
+        source_category = "current_derivations"
+    elif top == "tfqm" or "/tfqm/" in rel_path or name_low.startswith("tfq"):
         edition = "tfqm_pinned"
+        source_category = "historical_and_superseded"
     elif "/recovered_sources/" in rel_path or "/source/" in rel_path or "/original/" in rel_path:
         edition = "recovered_source"
-    elif "/historical/" in rel_path or "/before_" in rel_path or top == "archive_review":
+        source_category = "external_papers_and_sources"
+    elif "/historical/" in rel_path or "/before_" in rel_path or top == "archive_review" or "/legacy_" in rel_path:
         edition = "archive_snapshot"
-    elif any(o.startswith(("OWE-3", "OWE-4", "OWE-6")) for o in owners):
+        source_category = "historical_and_superseded"
+    elif any(o.startswith(("OWE-3", "OWE-4", "OWE-6")) for o in owners) and not any(o.startswith("DER-") for o in owners):
         edition = "historical_intake"
+        source_category = "historical_and_superseded"
     else:
         edition = "active_codex"
+        source_category = "current_derivations"
 
     # Role
     if name_low == "claim_ledger.md":
         role = "generated_index"
+    elif ext == ".lean" or ext == ".agda":
+        role = "proof_source"
+    elif ext in {".rs", ".py"}:
+        role = "executable_check"
     elif "review" in name_low or "audit" in name_low or "assessment" in name_low or top in {"architecture_review", "archive_review"}:
         role = "review"
     elif edition == "tfqm_pinned":
@@ -57,26 +139,24 @@ def classify_md(rel_path: str, owners: list[str], nodes_by_id: dict) -> tuple[st
     else:
         role = "derivation_text"
 
-    # DAG status
+    # File-level status summary (mixed if owners span multiple statuses)
     if owners:
         statuses = set()
         for o in owners:
             n = nodes_by_id.get(o)
             if n:
-                if n.get("status_detail") == "DERIVED_CONDITIONALLY":
-                    statuses.add("DERIVED_CONDITIONALLY")
+                sd = n.get("status_detail", "")
+                b = n.get("bucket", "")
+                if sd in {"DERIVED_CONDITIONALLY", "DISCHARGED_PROOF_OBLIGATION"}:
+                    statuses.add(sd)
                 else:
-                    statuses.add(n.get("bucket", ""))
-        if "DERIVED_CONDITIONALLY" in statuses:
-            dag_status = "DERIVED_CONDITIONALLY"
-        elif "DERIVED" in statuses:
-            dag_status = "DERIVED"
-        elif "OWED" in statuses:
-            dag_status = "OWED"
-        elif "IMAGINED" in statuses:
-            dag_status = "IMAGINED"
+                    statuses.add(b)
+        if len(statuses) == 1:
+            file_status = next(iter(statuses))
+        elif len(statuses) > 1:
+            file_status = "MIXED_MULTI_CLAIM"
         else:
-            dag_status = "SUPPORT_ARTIFACT"
+            file_status = "SUPPORT_ARTIFACT"
     else:
         m = re.match(r"^(der|owe|tfq|img)[-_]([0-9]+)", name_low)
         if m:
@@ -85,19 +165,23 @@ def classify_md(rel_path: str, owners: list[str], nodes_by_id: dict) -> tuple[st
             cand_raw = f"{prefix}-{num}"
             n = nodes_by_id.get(cand) or nodes_by_id.get(cand_raw)
             if n:
-                dag_status = "DERIVED_CONDITIONALLY" if n.get("status_detail") == "DERIVED_CONDITIONALLY" else n["bucket"]
+                sd = n.get("status_detail", "")
+                file_status = sd if sd in {"DERIVED_CONDITIONALLY", "DISCHARGED_PROOF_OBLIGATION"} else n["bucket"]
             elif prefix == "TFQ":
-                dag_status = "TFQM_STAGE_RECORD"
+                file_status = "TFQM_STAGE_RECORD"
             else:
-                dag_status = "SUPPORT_ARTIFACT"
+                file_status = "SUPPORT_ARTIFACT"
         elif edition == "tfqm_pinned":
-            dag_status = "TFQM_STAGE_RECORD"
+            file_status = "TFQM_STAGE_RECORD"
         else:
-            dag_status = "SUPPORT_ARTIFACT"
+            file_status = "SUPPORT_ARTIFACT"
 
-    # Disposition
     if role == "generated_index" or (name_low == "readme.md" and edition == "active_codex"):
         disposition = "exported_canonical_index"
+    elif source_category == "lean_rust_python_source":
+        disposition = "exported_code_wrapper"
+    elif source_category == "research_experiments":
+        disposition = "exported_experiment_record"
     elif edition in {"tfqm_pinned", "recovered_source", "archive_snapshot", "historical_intake"}:
         disposition = "exported_historical_or_pinned_edition"
     elif owners:
@@ -105,12 +189,14 @@ def classify_md(rel_path: str, owners: list[str], nodes_by_id: dict) -> tuple[st
     else:
         disposition = "exported_support_or_stage_dossier"
 
-    return role, edition, dag_status, disposition
+    return source_category, role, edition, file_status, disposition
 
 
 def split_markdown_sections(md_text: str) -> list[dict]:
-    """Split Markdown at meaningful heading boundaries (#, ##, ###) while keeping
-    fenced code blocks (``` / ~~~), display math blocks ($$), and tables intact.
+    """Split Markdown at meaningful heading boundaries (#, ##, ###) while tracking
+    CommonMark code fences (character ` or ~ and exact opening length >= 3) and
+    display math blocks ($$) accurately so headings inside code examples are never
+    misread as document structure.
     """
     lines = md_text.splitlines()
     if not lines:
@@ -123,9 +209,10 @@ def split_markdown_sections(md_text: str) -> list[dict]:
 
     sections = []
     in_fence = False
-    fence_marker = ""
+    fence_char = ""
+    fence_len = 0
     in_math = False
-    heading_stack = {}  # level -> heading text
+    heading_stack = {}
 
     cur_start = 1
     cur_lines = []
@@ -133,24 +220,35 @@ def split_markdown_sections(md_text: str) -> list[dict]:
     cur_path = ["Preamble"]
 
     heading_re = re.compile(r"^(#{1,3})\s+(.+?)\s*$")
+    fence_open_re = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
 
     for idx, line in enumerate(lines, start=1):
         stripped = line.strip()
-        # Toggle code fence
-        if stripped.startswith("```") or stripped.startswith("~~~"):
-            marker = stripped[:3]
-            if not in_fence:
-                in_fence = True
-                fence_marker = marker
-            elif stripped.startswith(fence_marker):
-                in_fence = False
-                fence_marker = ""
-            cur_lines.append(line)
-            continue
 
-        # Toggle display math block $$
+        # Check CommonMark fence open / close
+        m_fence = fence_open_re.match(line)
+        if m_fence:
+            run, tail = m_fence.group(1), m_fence.group(2)
+            ch = run[0]
+            rlen = len(run)
+            if not in_fence:
+                # Opening fence (backtick fence info string cannot contain backticks)
+                if not (ch == "`" and "`" in tail):
+                    in_fence = True
+                    fence_char = ch
+                    fence_len = rlen
+                    cur_lines.append(line)
+                    continue
+            else:
+                # Closing fence must use same char, length >= opening length, and empty tail
+                if ch == fence_char and rlen >= fence_len and tail.strip() == "":
+                    in_fence = False
+                    fence_char = ""
+                    fence_len = 0
+                    cur_lines.append(line)
+                    continue
+
         if not in_fence and stripped.startswith("$$"):
-            # If line is just $$ or opens/closes block math
             if stripped == "$$" or stripped.count("$$") == 1:
                 in_math = not in_math
             cur_lines.append(line)
@@ -159,7 +257,6 @@ def split_markdown_sections(md_text: str) -> list[dict]:
         if not in_fence and not in_math:
             m = heading_re.match(line)
             if m:
-                # Flush previous section if non-empty
                 body_text = "\n".join(cur_lines).strip()
                 if body_text:
                     sections.append({
@@ -194,261 +291,704 @@ def split_markdown_sections(md_text: str) -> list[dict]:
     return sections
 
 
-def extract_claim_ids(text: str, file_owners: list[str], rel_path: str) -> list[str]:
-    found = set(file_owners)
-    for m in re.finditer(r"\b(DER|OWE|TFQ|IMG)[-_]([0-9]{1,5})\b", text, re.IGNORECASE):
-        prefix = m.group(1).upper()
-        num = m.group(2)
-        if prefix in {"DER", "OWE", "IMG"} and len(num) == 1:
-            cid = f"{prefix}-0{num}"
+def split_section_into_bounded_chunks(body: str, max_words: int) -> list[str]:
+    """Split a section body into retrieval chunks of at most `max_words` words while
+    preserving paragraph / code-fence / display-math integrity when possible.
+    """
+    words = body.split()
+    if len(words) <= max_words:
+        return [body]
+
+    # Split into atomic blocks (fenced code blocks, math blocks, or paragraphs)
+    blocks = []
+    cur_block = []
+    in_fence = False
+    fence_char = ""
+    fence_len = 0
+    fence_open_re = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
+
+    for line in body.splitlines():
+        m_fence = fence_open_re.match(line)
+        if m_fence:
+            run, tail = m_fence.group(1), m_fence.group(2)
+            ch, rlen = run[0], len(run)
+            if not in_fence and not (ch == "`" and "`" in tail):
+                in_fence = True
+                fence_char = ch
+                fence_len = rlen
+            elif in_fence and ch == fence_char and rlen >= fence_len and tail.strip() == "":
+                in_fence = False
+                fence_char = ""
+                fence_len = 0
+        if not in_fence and line.strip() == "":
+            if cur_block:
+                blocks.append("\n".join(cur_block))
+                cur_block = []
         else:
-            cid = f"{prefix}-{num}"
-        found.add(cid)
+            cur_block.append(line)
+    if cur_block:
+        blocks.append("\n".join(cur_block))
+
+    chunks = []
+    acc = []
+    acc_words = 0
+
+    for blk in blocks:
+        bw = blk.split()
+        if len(bw) > max_words:
+            if acc:
+                chunks.append("\n\n".join(acc))
+                acc = []
+                acc_words = 0
+            # Slice oversized single block on max_words boundaries
+            for i in range(0, len(bw), max_words):
+                chunks.append(" ".join(bw[i : i + max_words]))
+        elif acc_words + len(bw) > max_words and acc:
+            chunks.append("\n\n".join(acc))
+            acc = [blk]
+            acc_words = len(bw)
+        else:
+            acc.append(blk)
+            acc_words += len(bw)
+
+    if acc:
+        chunks.append("\n\n".join(acc))
+
+    return chunks if chunks else [body]
+
+
+def normalize_claim_token(prefix: str, num: str) -> str:
+    prefix = prefix.upper()
+    if prefix in {"DER", "OWE", "IMG"} and len(num) == 1:
+        return f"{prefix}-0{num}"
+    if prefix in {"DER", "OWE", "IMG"} and len(num) == 2 and num.startswith("0"):
+        return f"{prefix}-{num}"
+    return f"{prefix}-{int(num):02d}" if (prefix in {"DER", "OWE", "IMG"} and len(num) <= 2) else f"{prefix}-{num}"
+
+
+def classify_section_claims(
+    heading_path: list[str],
+    body: str,
+    doc_owners: list[str],
+    rel_path: str,
+    nodes_by_id: dict,
+) -> tuple[list[str], list[str], list[str], str]:
+    """Separate claims into:
+    - document_owner_claims: claims that own or describe the document in the DAG
+    - asserted_claims: claims defined or asserted as the subject of this section
+    - mentioned_claims: claims merely referenced or cited in the body of this section
+    - section_status: status derived strictly from asserted_claims (or single-owner doc if no other claim is asserted)
+    """
+    claim_re = re.compile(r"\b(DER|OWE|TFQ|IMG)[-_]([0-9]{1,5})\b", re.IGNORECASE)
+
+    # 1. Claims in the section's immediate heading (or parent heading if immediate heading has no claim ID)
+    immediate_heading = heading_path[-1] if heading_path else ""
+    heading_claims = []
+    for m in claim_re.finditer(immediate_heading):
+        cid = normalize_claim_token(m.group(1), m.group(2))
+        if cid not in heading_claims:
+            heading_claims.append(cid)
+
+    if not heading_claims and len(heading_path) > 1:
+        for h in reversed(heading_path[:-1]):
+            for m in claim_re.finditer(h):
+                cid = normalize_claim_token(m.group(1), m.group(2))
+                if cid not in heading_claims:
+                    heading_claims.append(cid)
+            if heading_claims:
+                break
+
+    # 2. Check filename claim ID if file is dedicated to a single claim
+    file_claim = None
     m_file = re.match(r"^(der|owe|tfq|img)[-_]([0-9]+)", Path(rel_path).name.lower())
     if m_file:
-        prefix = m_file.group(1).upper()
-        num = m_file.group(2)
-        if prefix in {"DER", "OWE", "IMG"} and len(num) == 1:
-            found.add(f"{prefix}-0{num}")
-        else:
-            found.add(f"{prefix}-{num}")
-    return sorted(found)
+        file_claim = normalize_claim_token(m_file.group(1), m_file.group(2))
+
+    # 3. All claims appearing in the section body
+    body_claims = []
+    for m in claim_re.finditer(body):
+        cid = normalize_claim_token(m.group(1), m.group(2))
+        if cid not in body_claims:
+            body_claims.append(cid)
+
+    # Determine asserted_claims vs mentioned_claims
+    if heading_claims:
+        asserted = list(heading_claims)
+    elif file_claim and (not body_claims or file_claim in body_claims or len(doc_owners) <= 1):
+        asserted = [file_claim]
+    elif len(doc_owners) == 1 and (not body_claims or doc_owners[0] in body_claims):
+        asserted = list(doc_owners)
+    elif len(body_claims) == 1 and body_claims[0] in doc_owners:
+        asserted = list(body_claims)
+    else:
+        asserted = []
+
+    asserted_set = set(asserted)
+    mentioned = [c for c in body_claims if c not in asserted_set]
+
+    # Derive section_status strictly from asserted_claims (never bleeding DERIVED from other file owners!)
+    target_for_status = asserted if asserted else (body_claims if len(body_claims) == 1 else (doc_owners if len(doc_owners) == 1 else []))
+    statuses = []
+    for cid in target_for_status:
+        n = nodes_by_id.get(cid)
+        if n:
+            sd = n.get("status_detail", "")
+            b = n.get("bucket", "")
+            if sd in {"DERIVED_CONDITIONALLY", "DISCHARGED_PROOF_OBLIGATION", "OPEN_PROOF_OBLIGATION", "PRICED_PROOF_OBLIGATION", "SUPPLIED_HOST_TERMS", "UNFREEZING_CHOICE", "ARCHIVED_UNREPLAYED_PAPER", "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW"}:
+                statuses.append(sd)
+            else:
+                statuses.append(b)
+        elif cid.startswith("TFQ-"):
+            statuses.append("TFQM_STAGE_RECORD")
+
+    unique_st = sorted(set(statuses))
+    if len(unique_st) == 1:
+        section_status = unique_st[0]
+    elif len(unique_st) > 1:
+        section_status = "MIXED_SECTION_CLAIMS"
+    else:
+        section_status = "UNSCOPED_SECTION"
+
+    return sorted(doc_owners), asserted, mentioned, section_status
+
+
+def build_claim_contract(cid: str, nodes_by_id: dict, audit_by_id: dict, in_edges: dict) -> dict:
+    n = nodes_by_id.get(cid)
+    if not n:
+        return {
+            "id": cid,
+            "bucket": "TFQM_STAGE_RECORD" if cid.startswith("TFQ-") else "EXTERNAL_REF",
+            "status_detail": "TFQM_STAGE_RECORD" if cid.startswith("TFQ-") else "UNREGISTERED",
+            "effective_status": "HISTORICAL_STAGE_RECORD" if cid.startswith("TFQ-") else "UNREGISTERED",
+            "holds_on": [],
+            "defines_terms": [],
+            "discharged_by": [],
+            "evidence_refs": [],
+        }
+    an = audit_by_id.get(cid, {})
+    sd = n.get("status_detail", "")
+    b = n.get("bucket", "")
+    dischargers = resolve_discharging_nodes(cid, nodes_by_id, in_edges)
+    if sd == "DISCHARGED_PROOF_OBLIGATION":
+        eff = "DISCHARGED"
+    elif sd == "DERIVED_CONDITIONALLY":
+        eff = "DERIVED_CONDITIONALLY"
+    elif b == "DERIVED":
+        eff = "ESTABLISHED"
+    elif sd in {"SUPPLIED_HOST_TERMS", "UNFREEZING_CHOICE"}:
+        eff = "SUPPLIED_TERMS"
+    elif sd == "PRICED_PROOF_OBLIGATION":
+        eff = "PRICED_OPEN"
+    elif sd in {"ARCHIVED_UNREPLAYED_PAPER", "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW"}:
+        eff = "QUARANTINED_UNVERIFIED"
+    elif b == "OWED":
+        eff = "OPEN"
+    else:
+        eff = b
+
+    arts = n.get("artifacts", {})
+    ev = []
+    for k in ("lean_file", "receipt_json"):
+        if arts.get(k):
+            ev.append(arts[k])
+    # Include ALL rust_checks (no [:4] truncation!)
+    for rc in arts.get("rust_checks", []):
+        if rc not in ev:
+            ev.append(rc)
+    for g in an.get("gated_checks", []):
+        if g.get("receipt") and g["receipt"] not in ev:
+            ev.append(g["receipt"])
+
+    return {
+        "id": cid,
+        "code": n.get("code", ""),
+        "title": n.get("title", ""),
+        "bucket": b,
+        "status_detail": sd,
+        "effective_status": eff,
+        "holds_on": n.get("holds_on", []),
+        "defines_terms": n.get("defines_terms", []),
+        "discharged_by": dischargers,
+        "evidence_refs": ev,
+        "receipt_binding_scope": (
+            "TOP_LEVEL_TEST_AND_LEAN_INPUTS_ONLY"
+            if an.get("gated_checks")
+            else ("LEAN_AND_UNGATED_RUST" if arts.get("rust_checks") else "LEAN_OR_PROSE_ONLY")
+        ),
+    }
+
+
+def build_result_cards(
+    dag: dict,
+    nodes_by_id: dict,
+    audit_by_id: dict,
+    in_edges: dict,
+    out_edges: dict,
+    term_definitions: dict,
+    commit_sha: str,
+) -> list[dict]:
+    """Build compact Layer-2 Result Cards for every DAG node."""
+    cards = []
+    for n in dag["nodes"]:
+        nid = n["id"]
+        contract = build_claim_contract(nid, nodes_by_id, audit_by_id, in_edges)
+        an = audit_by_id.get(nid, {})
+        arts = n.get("artifacts", {})
+
+        # Resolve term definitions for holds_on
+        holds_on_defs = {}
+        for t in n.get("holds_on", []):
+            sup_ids = term_definitions.get(t, [])
+            sup_entries = []
+            for sid in sup_ids:
+                sn = nodes_by_id.get(sid, {})
+                sup_entries.append({
+                    "supplier_id": sid,
+                    "title": sn.get("title", ""),
+                    "status_detail": sn.get("status_detail", ""),
+                    "statement": sn.get("statement", ""),
+                })
+            holds_on_defs[t] = sup_entries
+
+        # Counterexamples / excluded scope note
+        stmt = n.get("statement", "")
+        counterexamples = []
+        for sent in re.split(r"(?<=[.;])\s+", stmt):
+            if any(k in sent.lower() for k in ("countermodel", "counterexample", "refut", "fails", "cannot", "no ", "obstruct", "near variant", "ablation", "open", "conditional")):
+                counterexamples.append(sent.strip())
+
+        cards.append({
+            "result_id": nid,
+            "code": n.get("code", ""),
+            "title": n.get("title", ""),
+            "layer": n.get("layer", ""),
+            "bucket": contract["bucket"],
+            "status_detail": contract["status_detail"],
+            "effective_status": contract["effective_status"],
+            "tripartite_classification": an.get("classification", "NON_PERFECTED"),
+            "statement": stmt,
+            "holds_on": contract["holds_on"],
+            "holds_on_definitions": holds_on_defs,
+            "defines_terms": contract["defines_terms"],
+            "discharged_by": contract["discharged_by"],
+            "incoming_dependencies": [
+                {"from": e["from"], "kind": e.get("kind"), "note": e.get("reason") or e.get("note") or ""}
+                for e in in_edges.get(nid, [])
+            ],
+            "outgoing_dependencies": [
+                {"to": e["to"], "kind": e.get("kind"), "note": e.get("reason") or e.get("note") or ""}
+                for e in out_edges.get(nid, [])
+            ],
+            "lean_module": arts.get("lean_module"),
+            "lean_file": arts.get("lean_file"),
+            "lean_theorems": arts.get("lean_theorems", []),
+            "lean_receipt": arts.get("receipt_json"),
+            "rust_checks": arts.get("rust_checks", []),
+            "rust_modules": arts.get("rust_modules", []),
+            "doc_refs": arts.get("doc_refs", []),
+            "verification_mode": an.get("gated_execution_summary", "NONE"),
+            "receipt_binding_scope": contract["receipt_binding_scope"],
+            "counterexamples_and_excluded_scope": counterexamples[:6],
+            "snapshot_revision": commit_sha,
+        })
+    return cards
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Build local Vertex AI Markdown export from committed revision.")
+    parser = argparse.ArgumentParser(description="Build local Research Memory & Markdown/Source export from committed revision.")
     parser.add_argument("--revision", default="HEAD", help="Git revision to export (default: HEAD)")
     parser.add_argument(
         "--output-dir",
-        default="/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/cae1a95f-4b7a-4f1c-8ae0-e0b0cd7fc3f4/scratch/vertex_ai_export",
-        help="Output directory outside derivation source tree",
+        default=None,
+        help="Output directory outside derivation source tree (defaults to <repo_root>/build/omega_memory_export)",
+    )
+    parser.add_argument(
+        "--repo-root",
+        default=None,
+        help="Optional explicit Git repository root (defaults to parent of ops/atlas/ or current working directory)",
+    )
+    parser.add_argument(
+        "--max-chunk-words",
+        type=int,
+        default=320,
+        help="Maximum words per child retrieval chunk (default: 320, fitting within 512-token embedding models)",
+    )
+    parser.add_argument(
+        "--include-code-and-experiments",
+        action="store_true",
+        default=True,
+        help="Also export retrieval wrappers for cited Lean/Rust/Python sources and experiments/ Markdown (default: True)",
+    )
+    parser.add_argument(
+        "--markdown-only",
+        action="store_true",
+        default=False,
+        help="Restrict export strictly to tracked Markdown under dag/derivations/",
     )
     args = parser.parse_args()
 
-    repo_root = Path(__file__).resolve().parents[2]
+    if args.repo_root:
+        repo_root = Path(args.repo_root).resolve()
+    else:
+        cand = Path(__file__).resolve().parents[2]
+        repo_root = cand if (cand / ".git").exists() else Path.cwd().resolve()
+
+    out_dir = Path(args.output_dir).resolve() if args.output_dir else (repo_root / "build" / "omega_memory_export")
+    out_dir.mkdir(parents=True, exist_ok=True)
+
     commit_sha = subprocess.check_output(
         ["git", "rev-parse", args.revision], cwd=repo_root, text=True
     ).strip()
 
-    dag_raw = subprocess.check_output(
-        ["git", "show", f"{commit_sha}:dag/derivation_dag.json"], cwd=repo_root
-    ).decode("utf-8")
-    dag = json.loads(dag_raw)
-    nodes_by_id = {n["id"]: n for n in dag["nodes"]}
+    # Load DAG, tripartite audit, and relocations if present in repo (gracefully handle small test fixture repos!)
+    def git_show_json(rel_p: str, default_val):
+        try:
+            raw = subprocess.check_output(
+                ["git", "show", f"{commit_sha}:{rel_p}"],
+                cwd=repo_root,
+                stderr=subprocess.DEVNULL,
+            ).decode("utf-8")
+            return json.loads(raw)
+        except Exception:
+            return default_val
 
-    reloc_raw = subprocess.check_output(
-        ["git", "show", f"{commit_sha}:dag/derivations/lean_receipt_relocations.json"], cwd=repo_root
-    ).decode("utf-8")
-    reloc_map = json.loads(reloc_raw)
+    dag = git_show_json("dag/derivation_dag.json", {"nodes": [], "edges": []})
+    audit = git_show_json("dag/tripartite_correspondence_audit.json", {"nodes": []})
+    reloc_map = git_show_json("dag/derivations/lean_receipt_relocations.json", {})
+
+    nodes_by_id = {n["id"]: n for n in dag.get("nodes", [])}
+    audit_by_id = {n["id"]: n for n in audit.get("nodes", [])}
+
+    in_edges = defaultdict(list)
+    out_edges = defaultdict(list)
+    for e in dag.get("edges", []):
+        in_edges[e["to"]].append(e)
+        out_edges[e["from"]].append(e)
+
+    term_definitions = defaultdict(list)
+    for n in dag.get("nodes", []):
+        for t in n.get("defines_terms", []):
+            term_definitions[t].append(n["id"])
+
     reloc_rev = defaultdict(list)
     for k, v in reloc_map.items():
         reloc_rev[v].append(k)
 
-    # Map file -> owners from derivation_dag.json
     file_owners = defaultdict(set)
-    for n in dag["nodes"]:
+    cited_code_paths = set()
+    for n in dag.get("nodes", []):
         nid = n["id"]
         arts = n.get("artifacts", {})
         for d in arts.get("doc_refs", []):
             file_owners[d].add(nid)
         if arts.get("derivation_md"):
             file_owners[arts["derivation_md"]].add(nid)
+        if arts.get("lean_file"):
+            file_owners[arts["lean_file"]].add(nid)
+            cited_code_paths.add(arts["lean_file"])
+        for rc in arts.get("rust_checks", []):
+            file_owners[rc].add(nid)
+            cited_code_paths.add(rc)
+        for rm in arts.get("rust_modules", []):
+            file_owners[rm].add(nid)
+            cited_code_paths.add(rm)
         if arts.get("receipt_json"):
             r = arts["receipt_json"]
             file_owners[r].add(nid)
             for orig in reloc_rev.get(r, []):
                 file_owners[orig].add(nid)
 
-    # Enumerate tracked Markdown files under dag/derivations/ at commit_sha
+    # Enumerate tracked files at commit_sha
     ls_out = subprocess.check_output(
-        ["git", "ls-tree", "-r", "-z", commit_sha, "--", "dag/derivations/"],
+        ["git", "ls-tree", "-r", "-z", commit_sha],
         cwd=repo_root,
     ).decode("utf-8")
 
-    md_entries = []
+    target_entries = []
     for entry in ls_out.split("\0"):
         if not entry:
             continue
         meta, path = entry.split("\t", 1)
-        if path.lower().endswith(".md"):
-            _, _, blob_sha = meta.split(" ")
-            md_entries.append((path, blob_sha))
-    md_entries.sort(key=lambda x: x[0])
+        _, _, blob_sha = meta.split(" ")
+        p_low = path.lower()
+        if path.startswith("dag/derivations/") and p_low.endswith(".md"):
+            target_entries.append((path, blob_sha))
+        elif not args.markdown_only and args.include_code_and_experiments:
+            if (path.startswith(("experiments/", "atlas/")) and p_low.endswith(".md")) or (path in cited_code_paths and p_low.endswith((".lean", ".rs", ".py", ".agda"))):
+                target_entries.append((path, blob_sha))
 
-    # First pass: compute SHA-256 and owners/edition per path to detect byte-identical copies
+    target_entries.sort(key=lambda x: x[0])
+
     path_bytes = {}
     path_sha256 = {}
     sha_to_paths = defaultdict(list)
-    for path, _ in md_entries:
-        raw = subprocess.check_output(
-            ["git", "show", f"{commit_sha}:{path}"], cwd=repo_root
-        )
+    for path, _ in target_entries:
+        raw = subprocess.check_output(["git", "show", f"{commit_sha}:{path}"], cwd=repo_root)
         path_bytes[path] = raw
         h = hashlib.sha256(raw).hexdigest()
         path_sha256[path] = h
         sha_to_paths[h].append(path)
 
-    out_dir = Path(args.output_dir)
-    out_dir.mkdir(parents=True, exist_ok=True)
     sections_path = out_dir / "vertex_ai_sections.jsonl"
+    chunks_path = out_dir / "vertex_ai_chunks.jsonl"
+    cards_path = out_dir / "result_cards.jsonl"
     manifest_jsonl_path = out_dir / "vertex_ai_manifest.jsonl"
     manifest_tsv_path = out_dir / "vertex_ai_manifest.tsv"
 
-    total_sections = 0
-    manifest_rows = []
+    seen_doc_ids = set()
+    seen_section_ids = set()
+    seen_chunk_ids = set()
 
-    with sections_path.open("w", encoding="utf-8", newline="\n") as sec_f:
-        for path, _ in md_entries:
+    total_sections = 0
+    total_chunks = 0
+    manifest_rows = []
+    category_counts = defaultdict(int)
+
+    with (
+        sections_path.open("w", encoding="utf-8", newline="\n") as sec_f,
+        chunks_path.open("w", encoding="utf-8", newline="\n") as chk_f,
+    ):
+        for path, _ in target_entries:
             raw = path_bytes[path]
             h = path_sha256[path]
             owners = sorted(file_owners.get(path, set()))
-            role, edition, dag_status, disposition = classify_md(path, owners, nodes_by_id)
+            source_category, role, edition, file_status, disposition = classify_source_file(path, owners, nodes_by_id)
+            category_counts[source_category] += 1
 
-            # Check if this file is a byte-identical copy of an earlier path with the SAME owners and SAME edition
             dup_group = sha_to_paths[h]
             canonical_dup = dup_group[0]
             alias_target = None
             if path != canonical_dup:
                 canon_owners = sorted(file_owners.get(canonical_dup, set()))
-                _, canon_edition, _, _ = classify_md(canonical_dup, canon_owners, nodes_by_id)
+                _, _, canon_edition, _, _ = classify_source_file(canonical_dup, canon_owners, nodes_by_id)
                 if owners == canon_owners and edition == canon_edition:
                     alias_target = canonical_dup
 
             doc_id = f"doc:{path}"
+            if doc_id in seen_doc_ids:
+                raise ValueError(f"Duplicate doc_id detected: {doc_id}")
+            seen_doc_ids.add(doc_id)
+
             text_str = raw.decode("utf-8", errors="replace")
 
             if not text_str.strip():
                 manifest_rows.append({
                     "path": path,
                     "doc_id": doc_id,
-                    "source_revision": commit_sha,
-                    "sha256": h,
+                    "snapshot_revision": commit_sha,
+                    "source_blob_sha256": h,
+                    "source_category": source_category,
                     "role": role,
                     "owners": owners,
                     "edition": edition,
-                    "dag_status": dag_status,
-                    "disposition": "excluded_empty_markdown",
+                    "file_status": file_status,
+                    "disposition": "excluded_empty_file",
                     "exported_section_count": 0,
+                    "exported_chunk_count": 0,
                     "alias_target": None,
-                    "exclusion_reason": "Empty Markdown file (0 non-whitespace bytes)",
+                    "exclusion_reason": "Empty file (0 non-whitespace bytes)",
                 })
                 continue
 
             if alias_target is not None:
-                # Byte-identical duplicate with identical owners and edition: resolve via alias_target
                 manifest_rows.append({
                     "path": path,
                     "doc_id": doc_id,
-                    "source_revision": commit_sha,
-                    "sha256": h,
+                    "snapshot_revision": commit_sha,
+                    "source_blob_sha256": h,
+                    "source_category": source_category,
                     "role": role,
                     "owners": owners,
                     "edition": edition,
-                    "dag_status": dag_status,
+                    "file_status": file_status,
                     "disposition": "aliased_byte_identical_copy",
                     "exported_section_count": 0,
+                    "exported_chunk_count": 0,
                     "alias_target": alias_target,
                     "exclusion_reason": None,
                 })
                 continue
 
-            raw_sections = split_markdown_sections(text_str)
-            slug_counts = defaultdict(int)
-            exported_count = 0
+            # For code files (.lean, .rs, .py, .agda), wrap in a structured section so symbols are retrievable
+            ext = Path(path).suffix.lower()
+            if ext in {".lean", ".rs", ".py", ".agda"}:
+                lang = {".lean": "lean", ".rs": "rust", ".py": "python", ".agda": "agda"}[ext]
+                raw_sections = [{
+                    "heading_path": [f"{Path(path).name} ({lang} source)"],
+                    "heading": f"{Path(path).name} ({lang} source)",
+                    "line_span": [1, len(text_str.splitlines()) or 1],
+                    "body": f"```{lang}\n{text_str.strip()}\n```",
+                }]
+            else:
+                raw_sections = split_markdown_sections(text_str)
 
-            for sec in raw_sections:
-                base_slug = slugify("-".join(sec["heading_path"]))
-                slug_counts[base_slug] += 1
-                occ = slug_counts[base_slug]
-                sec_slug = base_slug if occ == 1 else f"{base_slug}-{occ}"
-                section_id = f"{doc_id}#{sec_slug}"
+            exported_sec_count = 0
+            exported_chk_count = 0
 
-                sec_claims = extract_claim_ids(sec["body"], owners, path)
-                # Gather holds_on terms, buckets, status_details, and evidence_refs across relevant claims
-                holds_on_set = []
-                holds_seen = set()
-                claim_statuses = {}
-                evidence_refs = []
-                ev_seen = set()
+            for sec_idx, sec in enumerate(raw_sections, start=1):
+                heading_slug = slugify("-".join(sec["heading_path"]))
+                # Collision-free ordinal section_id (#s0001, #s0002, ...)
+                section_id = f"sec:{path}#s{sec_idx:04d}"
+                if section_id in seen_section_ids:
+                    raise ValueError(f"Duplicate section_id detected: {section_id}")
+                seen_section_ids.add(section_id)
 
-                for cid in sec_claims:
-                    cn = nodes_by_id.get(cid)
-                    if not cn:
-                        continue
-                    for term in cn.get("holds_on", []):
-                        if term not in holds_seen:
-                            holds_seen.add(term)
-                            holds_on_set.append(term)
-                    claim_statuses[cid] = {
-                        "bucket": cn.get("bucket"),
-                        "status_detail": cn.get("status_detail"),
-                        "holds_on": cn.get("holds_on", []),
-                    }
-                    arts = cn.get("artifacts", {})
-                    for k in ("lean_file", "receipt_json"):
-                        val = arts.get(k)
-                        if val and val not in ev_seen:
-                            ev_seen.add(val)
-                            evidence_refs.append(val)
-                    for rc in arts.get("rust_checks", [])[:4]:
-                        if rc not in ev_seen:
-                            ev_seen.add(rc)
-                            evidence_refs.append(rc)
-
-                terms_banner = ", ".join(holds_on_set) if holds_on_set else "none declared"
-                claims_banner = ", ".join(
-                    f"{cid} ({claim_statuses[cid]['bucket']}:{claim_statuses[cid]['status_detail']})"
-                    if cid in claim_statuses else cid
-                    for cid in sec_claims[:12]
-                ) or "none"
-                if len(sec_claims) > 12:
-                    claims_banner += f" (+{len(sec_claims) - 12} more)"
-
-                context_header = (
-                    f"[Source: {path} (lines {sec['line_span'][0]}-{sec['line_span'][1]}) | "
-                    f"Revision: {commit_sha[:12]} | Edition: {edition} | Role: {role} | "
-                    f"Evidential Status: {dag_status} | Claims: {claims_banner} | "
-                    f"Terms (holds_on): {terms_banner}]\n\n"
+                doc_owner_claims, asserted_claims, mentioned_claims, section_status = classify_section_claims(
+                    sec["heading_path"], sec["body"], owners, path, nodes_by_id
                 )
-                retrievable_text = context_header + sec["body"]
-                content_digest = hashlib.sha256(retrievable_text.encode("utf-8")).hexdigest()
 
-                record = {
+                # Build per-claim contract dictionary so holds_on stays attached to its own claim!
+                relevant_cids = []
+                for c in asserted_claims + mentioned_claims + doc_owner_claims:
+                    if c not in relevant_cids:
+                        relevant_cids.append(c)
+
+                claims_by_id = {
+                    cid: build_claim_contract(cid, nodes_by_id, audit_by_id, in_edges)
+                    for cid in relevant_cids
+                }
+
+                # Attach holds_on at the section top level ONLY for asserted_claims (never merging unrelated file owners' terms!)
+                asserted_holds_on = []
+                for cid in asserted_claims:
+                    for t in claims_by_id[cid]["holds_on"]:
+                        if t not in asserted_holds_on:
+                            asserted_holds_on.append(t)
+
+                asserted_evidence = []
+                for cid in (asserted_claims or doc_owner_claims):
+                    for ev in claims_by_id[cid]["evidence_refs"]:
+                        if ev not in asserted_evidence:
+                            asserted_evidence.append(ev)
+
+                # Format per-claim banner showing each asserted claim with its own status, terms, and discharge target
+                asserted_banner_parts = []
+                for cid in asserted_claims[:8]:
+                    cc = claims_by_id[cid]
+                    t_str = ",".join(cc["holds_on"]) if cc["holds_on"] else "[]"
+                    d_str = f" -> discharged_by:{','.join(cc['discharged_by'])}" if cc["discharged_by"] else ""
+                    asserted_banner_parts.append(
+                        f"{cid} ({cc['bucket']}:{cc['status_detail']}{d_str} | holds_on:{t_str})"
+                    )
+                asserted_banner = "; ".join(asserted_banner_parts) if asserted_banner_parts else "none"
+                mentioned_banner = ", ".join(mentioned_claims[:10]) if mentioned_claims else "none"
+
+                # Revision-independent context header (so unrelated commits do NOT change embedding_text_sha256!)
+                embedding_header = (
+                    f"[Source: {path} (lines {sec['line_span'][0]}-{sec['line_span'][1]}) | "
+                    f"Category: {source_category} | Edition: {edition} | Role: {role} | "
+                    f"Section Status: {section_status} | Asserted Claims: {asserted_banner} | "
+                    f"Mentioned Claims: {mentioned_banner}]\n\n"
+                )
+                embedding_text = embedding_header + sec["body"]
+                embedding_text_sha256 = hashlib.sha256(embedding_text.encode("utf-8")).hexdigest()
+
+                record_payload = f"{commit_sha}:{h}:{section_id}:{section_status}:{embedding_text_sha256}"
+                record_sha256 = hashlib.sha256(record_payload.encode("utf-8")).hexdigest()
+
+                child_bodies = split_section_into_bounded_chunks(sec["body"], args.max_chunk_words)
+                child_chunk_ids = [f"chk:{path}#s{sec_idx:04d}:c{c_idx:03d}" for c_idx in range(1, len(child_bodies) + 1)]
+
+                sec_record = {
                     "doc_id": doc_id,
                     "section_id": section_id,
+                    "section_ordinal": sec_idx,
+                    "heading_slug": heading_slug,
+                    "snapshot_revision": commit_sha,
                     "source_revision": commit_sha,
                     "source_path": path,
                     "source_blob_sha256": h,
+                    "source_category": source_category,
                     "heading_path": sec["heading_path"],
                     "line_span": sec["line_span"],
                     "role": role,
                     "edition": edition,
-                    "dag_status": dag_status,
-                    "claim_ids": sec_claims,
-                    "claim_statuses": claim_statuses,
-                    "holds_on": holds_on_set,
-                    "evidence_refs": evidence_refs,
-                    "content_sha256": content_digest,
-                    "text": retrievable_text,
+                    "file_status": file_status,
+                    "section_status": section_status,
+                    "dag_status": section_status,
+                    "document_owner_claims": doc_owner_claims,
+                    "asserted_claims": asserted_claims,
+                    "mentioned_claims": mentioned_claims,
+                    "claim_ids": asserted_claims if asserted_claims else mentioned_claims,
+                    "claims_by_id": claims_by_id,
+                    "holds_on": asserted_holds_on,
+                    "evidence_refs": asserted_evidence,
+                    "child_chunk_ids": child_chunk_ids,
+                    "word_count": len(sec["body"].split()),
+                    "embedding_text_sha256": embedding_text_sha256,
+                    "content_sha256": embedding_text_sha256,
+                    "record_sha256": record_sha256,
+                    "text": embedding_text,
                 }
-                sec_f.write(json.dumps(record, ensure_ascii=False, sort_keys=True) + "\n")
-                exported_count += 1
+                sec_f.write(json.dumps(sec_record, ensure_ascii=False, sort_keys=True) + "\n")
+                exported_sec_count += 1
                 total_sections += 1
+
+                # Write bounded child chunks
+                for c_idx, (cid_str, c_body) in enumerate(zip(child_chunk_ids, child_bodies), start=1):
+                    if cid_str in seen_chunk_ids:
+                        raise ValueError(f"Duplicate chunk_id detected: {cid_str}")
+                    seen_chunk_ids.add(cid_str)
+
+                    chunk_embedding_text = (
+                        f"[Chunk {c_idx}/{len(child_bodies)} of {section_id} | "
+                        f"Source: {path} (lines {sec['line_span'][0]}-{sec['line_span'][1]}) | "
+                        f"Edition: {edition} | Section Status: {section_status} | "
+                        f"Asserted Claims: {asserted_banner}]\n\n{c_body}"
+                    )
+                    chk_emb_sha = hashlib.sha256(chunk_embedding_text.encode("utf-8")).hexdigest()
+                    chk_rec_sha = hashlib.sha256(f"{commit_sha}:{h}:{cid_str}:{chk_emb_sha}".encode("utf-8")).hexdigest()
+
+                    chk_record = {
+                        "chunk_id": cid_str,
+                        "parent_section_id": section_id,
+                        "doc_id": doc_id,
+                        "chunk_ordinal": c_idx,
+                        "total_chunks_in_section": len(child_bodies),
+                        "snapshot_revision": commit_sha,
+                        "source_path": path,
+                        "source_blob_sha256": h,
+                        "source_category": source_category,
+                        "heading_path": sec["heading_path"],
+                        "line_span": sec["line_span"],
+                        "role": role,
+                        "edition": edition,
+                        "section_status": section_status,
+                        "asserted_claims": asserted_claims,
+                        "mentioned_claims": mentioned_claims,
+                        "claims_by_id": {k: claims_by_id[k] for k in asserted_claims if k in claims_by_id},
+                        "holds_on": asserted_holds_on,
+                        "word_count": len(c_body.split()),
+                        "embedding_text_sha256": chk_emb_sha,
+                        "record_sha256": chk_rec_sha,
+                        "text": chunk_embedding_text,
+                    }
+                    chk_f.write(json.dumps(chk_record, ensure_ascii=False, sort_keys=True) + "\n")
+                    exported_chk_count += 1
+                    total_chunks += 1
 
             manifest_rows.append({
                 "path": path,
                 "doc_id": doc_id,
-                "source_revision": commit_sha,
-                "sha256": h,
+                "snapshot_revision": commit_sha,
+                "source_blob_sha256": h,
+                "source_category": source_category,
                 "role": role,
                 "owners": owners,
                 "edition": edition,
-                "dag_status": dag_status,
+                "file_status": file_status,
                 "disposition": disposition,
-                "exported_section_count": exported_count,
+                "exported_section_count": exported_sec_count,
+                "exported_chunk_count": exported_chk_count,
                 "alias_target": None,
                 "exclusion_reason": None,
             })
+
+    # Write compact Layer-2 Result Cards
+    cards = build_result_cards(dag, nodes_by_id, audit_by_id, in_edges, out_edges, term_definitions, commit_sha)
+    with cards_path.open("w", encoding="utf-8", newline="\n") as cf:
+        for card in cards:
+            cf.write(json.dumps(card, ensure_ascii=False, sort_keys=True) + "\n")
 
     with manifest_jsonl_path.open("w", encoding="utf-8", newline="\n") as mf:
         for r in manifest_rows:
@@ -457,37 +997,52 @@ def main():
     with manifest_tsv_path.open("w", encoding="utf-8", newline="\n") as tf:
         writer = csv.writer(tf, delimiter="\t", lineterminator="\n")
         writer.writerow([
-            "path", "doc_id", "source_revision", "sha256", "role", "owners",
-            "edition", "dag_status", "disposition", "exported_section_count",
-            "alias_target", "exclusion_reason"
+            "path", "doc_id", "snapshot_revision", "source_blob_sha256", "source_category",
+            "role", "owners", "edition", "file_status", "disposition",
+            "exported_section_count", "exported_chunk_count", "alias_target", "exclusion_reason"
         ])
         for r in manifest_rows:
             writer.writerow([
                 r["path"],
                 r["doc_id"],
-                r["source_revision"],
-                r["sha256"],
+                r["snapshot_revision"],
+                r["source_blob_sha256"],
+                r["source_category"],
                 r["role"],
                 ",".join(r["owners"]),
                 r["edition"],
-                r["dag_status"],
+                r["file_status"],
                 r["disposition"],
                 r["exported_section_count"],
+                r["exported_chunk_count"],
                 r["alias_target"] or "",
                 r["exclusion_reason"] or "",
             ])
 
     sec_sha = hashlib.sha256(sections_path.read_bytes()).hexdigest()
+    chk_sha = hashlib.sha256(chunks_path.read_bytes()).hexdigest()
+    crd_sha = hashlib.sha256(cards_path.read_bytes()).hexdigest()
     man_sha = hashlib.sha256(manifest_jsonl_path.read_bytes()).hexdigest()
     summary = {
-        "source_revision": commit_sha,
-        "tracked_markdown_files": len(md_entries),
+        "snapshot_revision": commit_sha,
+        "declared_input_scope": (
+            "tracked_markdown_under_dag_derivations_only"
+            if args.markdown_only
+            else "dag_derivations_md_plus_atlas_experiments_and_dag_cited_lean_rust_python_sources"
+        ),
+        "max_chunk_words": args.max_chunk_words,
+        "total_target_files": len(target_entries),
         "manifest_rows": len(manifest_rows),
         "exported_files": sum(1 for r in manifest_rows if r["exported_section_count"] > 0),
         "aliased_files": sum(1 for r in manifest_rows if r["alias_target"]),
         "excluded_files": sum(1 for r in manifest_rows if r["exclusion_reason"]),
+        "source_category_file_counts": dict(sorted(category_counts.items())),
         "total_exported_sections": total_sections,
+        "total_exported_chunks": total_chunks,
+        "total_result_cards": len(cards),
         "sections_jsonl_sha256": sec_sha,
+        "chunks_jsonl_sha256": chk_sha,
+        "result_cards_jsonl_sha256": crd_sha,
         "manifest_jsonl_sha256": man_sha,
     }
     (out_dir / "export_summary.json").write_text(

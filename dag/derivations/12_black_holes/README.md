@@ -62,24 +62,24 @@ This folder is the primary home for **4** DAG claims (`DERIVED`: 3, `OWED`: 1; s
 
 ### `OWE-10800` · Fibre sizes of a report are kept by a reversible step on every finite carrier
 
-- **Code**: `FINITE-HORIZON-FIBRE-SIZES` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `S0_lean_core_host`
+- **Code**: `FINITE-HORIZON-FIBRE-SIZES` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-12802` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
   Discharged by DER-12802. DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Lean core host terms for the general fibre count.*
-  - `DER-12800` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *Fibre sizes are checked on the fixture and in Rust for n at most 5; the statement for every finite carrier stays owed.*
-  - `DER-12802` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *Discharges OWE-10800 on every finite duplicate-free state list.*
+  - `DER-12800` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *Fibre sizes are checked on the fixture and in Rust for n at most 5; the statement for every finite carrier stays owed.*
+  - `DER-12802` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Discharges OWE-10800 on every finite duplicate-free state list.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`S0_lean_core_host`) required to discharge it: Discharged by DER-12802. DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-12802` (`DER-12802` (`BlackHoles.FibreSizeInvariance`: `mem_split`, `mem_append_of_mem_cons_ne`, `length_append_cons`, `nodup_sub_length_le`)). Retrieve `DER-12802` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: Discharged by DER-12802. DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
-  - **Executable Rust checks (0)**: none
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-12802`
+  - **Lean verification receipt**: `see discharging node(s) `DER-12802``
+  - **Executable Rust checks (0)**: see discharging node(s) `DER-12802`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/12_black_holes/der_12800_report_fibre.md`, `atlas/atlas_claim_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`S0_lean_core_host`) by `DER-12802`. Retrieve `DER-12802` for its exact statement, terms, and evidence.
 
 ---
 

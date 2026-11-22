@@ -42,9 +42,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7000 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10051` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The contract evaluator replays the 0NF to 1NF normalization of nf.classical.1nf against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10051` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The contract evaluator replays the 0NF to 1NF normalization of nf.classical.1nf against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.1nf declares obligation 1nf.set_semantics_and_domain_admissibility with declared status theorem_shaped. A 1NF relvar is a set of tuples over the declared scalar domains, with identity given by a candidate key. Domain scalarity is the schema's operator declaration. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.1nf declares obligation 1nf.set_semantics_and_domain_admissibility with declared status theorem_shaped. A 1NF relvar is a set of tuples over the declared scalar domains, with identity given by a candidate key. Domain scalarity is the schema's operator declaration. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -52,7 +52,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -65,7 +65,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7001 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.2nf declares obligation 2nf.partial_dependency_elimination with declared status theorem_shaped. Membership is first normal form plus the absence of a non-prime attribute that depends on a proper subset of a candidate key. The Heath split on that dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.2nf declares obligation 2nf.partial_dependency_elimination with declared status theorem_shaped. Membership is first normal form plus the absence of a non-prime attribute that depends on a proper subset of a candidate key. The Heath split on that dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -73,7 +73,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -86,7 +86,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7002 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.3nf declares obligation 3nf.zaniolo_membership with declared status theorem_shaped. Under functional dependencies, Codd's transitive-dependence condition and Zaniolo's superkey-or-prime condition define the same schemas. The Lean checker is_3nf_compliant implements the second condition on a caller-supplied list of non-trivial dependencies. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.3nf declares obligation 3nf.zaniolo_membership with declared status theorem_shaped. Under functional dependencies, Codd's transitive-dependence condition and Zaniolo's superkey-or-prime condition define the same schemas. The Lean checker is_3nf_compliant implements the second condition on a caller-supplied list of non-trivial dependencies. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -94,7 +94,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -106,9 +106,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7003 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10053` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The relational port replays the 4NF checks and the multivalued dependency chase against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10053` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The relational port replays the 4NF checks and the multivalued dependency chase against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.4nf declares obligation 4nf.fagin_multivalued_dependency_theorem with declared status theorem_shaped. Every non-trivial multivalued dependency has a superkey determinant. The Fagin split on a violating multivalued dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.4nf declares obligation 4nf.fagin_multivalued_dependency_theorem with declared status theorem_shaped. Every non-trivial multivalued dependency has a superkey determinant. The Fagin split on a violating multivalued dependency is lossless. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -116,7 +116,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -128,9 +128,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7004 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10051` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The contract evaluator replays the 5NF project-join integrity check of nf.classical.5nf against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10051` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The contract evaluator replays the 5NF project-join integrity check of nf.classical.5nf against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.5nf declares obligation 5nf.fagin_project_join_theorem with declared status theorem_shaped. Fifth normal form means every non-trivial join dependency implied by the constraints is logically implied by the candidate keys. The superkey component screen defines SKNF and is strictly weaker than 5NF. Constraints that are not join dependencies remain the subject of domain-key normal form. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.5nf declares obligation 5nf.fagin_project_join_theorem with declared status theorem_shaped. Fifth normal form means every non-trivial join dependency implied by the constraints is logically implied by the candidate keys. The superkey component screen defines SKNF and is strictly weaker than 5NF. Constraints that are not join dependencies remain the subject of domain-key normal form. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -138,7 +138,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -151,7 +151,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7005 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.6nf declares obligation 6nf.trivial_jd_characterization with declared status theorem_shaped. A relvar is in sixth normal form when every join dependency it satisfies is trivial. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.6nf declares obligation 6nf.trivial_jd_characterization with declared status theorem_shaped. A relvar is in sixth normal form when every join dependency it satisfies is trivial. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -159,7 +159,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -171,10 +171,10 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7006 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10053` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The relational port replays the BCNF superkey checks against pinned Python outputs; this does not discharge the obligation.*
-  - `OWE-4378` (`OWED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *OWE-4378 records the source Lean theorem bcnf_implies_3nf that this contract cites.*
+  - `DER-10053` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The relational port replays the BCNF superkey checks against pinned Python outputs; this does not discharge the obligation.*
+  - `OWE-4378` (`OWED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *OWE-4378 records the source Lean theorem bcnf_implies_3nf that this contract cites.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.bcnf declares obligation bcnf.functional_dependency_superkey_condition with declared status theorem_shaped. Every non-trivial functional dependency has a superkey determinant. The source Lean theorem bcnf_implies_3nf, recorded open as OWE-4378, shows that a list passing the Boyce-Codd checker also passes the third-normal-form checker. Dependency preservation across a decomposition is a separate obligation and can fail. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.bcnf declares obligation bcnf.functional_dependency_superkey_condition with declared status theorem_shaped. Every non-trivial functional dependency has a superkey determinant. The source Lean theorem bcnf_implies_3nf, recorded open as OWE-4378, shows that a list passing the Boyce-Codd checker also passes the third-normal-form checker. Dependency preservation across a decomposition is a separate obligation and can fail. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -182,7 +182,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -195,7 +195,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7007 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.dknf declares obligation dknf.fagin_ultimate_normal_form with declared status theorem_shaped. Fagin's theorem: a schema in which every constraint follows from domains and keys has no insertion or deletion anomaly expressible by those constraints. Membership for an arbitrary constraint language is not a decision procedure. The source table's enclosure phrase names this consequence relation, not an algorithm that always produces the form. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.dknf declares obligation dknf.fagin_ultimate_normal_form with declared status theorem_shaped. Fagin's theorem: a schema in which every constraint follows from domains and keys has no insertion or deletion anomaly expressible by those constraints. Membership for an arbitrary constraint language is not a decision procedure. The source table's enclosure phrase names this consequence relation, not an algorithm that always produces the form. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -203,7 +203,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -216,7 +216,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7008 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.eknf declares obligation eknf.subsumption_of_3nf with declared status theorem_shaped. Every relvar in EKNF is in 3NF, and every relvar in BCNF is in EKNF The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.eknf declares obligation eknf.subsumption_of_3nf with declared status theorem_shaped. Every relvar in EKNF is in 3NF, and every relvar in BCNF is in EKNF The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -224,7 +224,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -237,7 +237,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7009 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.etnf declares obligation etnf.between_4nf_and_5nf with declared status theorem_shaped. For functional and join dependencies, essential tuple normal form holds exactly when every implied non-trivial join dependency has at least one superkey component. Fifth normal form implies this form, and this form implies fourth normal form. Both inclusions are strict in the literature. This tree does not establish those inclusions. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.etnf declares obligation etnf.between_4nf_and_5nf with declared status theorem_shaped. For functional and join dependencies, essential tuple normal form holds exactly when every implied non-trivial join dependency has at least one superkey component. Fifth normal form implies this form, and this form implies fourth normal form. Both inclusions are strict in the literature. This tree does not establish those inclusions. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -245,7 +245,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -257,9 +257,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7010 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10053` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The relational port replays the nest and unnest cases of partitioned normal form against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10053` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The relational port replays the nest and unnest cases of partitioned normal form against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.classical.nf2 declares obligation nf2.nest_unnest_algebraic_isomorphism with declared status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.classical.nf2 declares obligation nf2.nest_unnest_algebraic_isomorphism with declared status theorem_shaped. On partitioned normal form, nest and unnest are inverse. Outside that class, unnest need not be inverted by nest. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -267,7 +267,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -280,7 +280,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7050 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.epistemic.nar_nf declares this proof obligation, whitespace collapsed: id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.epistemic.nar_nf declares this proof obligation, whitespace collapsed: id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -288,95 +288,95 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m2_epistemic_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-7100` · Open AONF obligation on the two-rule at an active obstruction
 
-- **Code**: `SNF-M3-AONF-TWO-RULE` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M3-AONF-TWO-RULE` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-250` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7100 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-250` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.*
+  - `DER-250` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-250` (`DER-250` (`WitnessedDifference.PrimitivePassage`: `zeroP_cons`, `obstP_factors`, `obst_of_gates`, `gates_of_obst`)). Retrieve `DER-250` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.two_rule_at_an_active_obstruction, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. With an active obstruction, distinct indices and the first index in bounds, two_rule gives a repair or a proposed singleton extension when repairs are exhausted. Discharged by DER-250.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-250`
+  - **Lean verification receipt**: `see discharging node(s) `DER-250``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-250`. Retrieve `DER-250` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-7101` · Open AONF obligation on a proposal that is not execution
 
-- **Code**: `SNF-M3-AONF-PROPOSAL` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M3-AONF-PROPOSAL` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-250` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7101 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-250` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.*
+  - `DER-250` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-250` (`DER-250` (`WitnessedDifference.PrimitivePassage`: `zeroP_cons`, `obstP_factors`, `obst_of_gates`, `gates_of_obst`)). Retrieve `DER-250` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-250`
+  - **Lean verification receipt**: `see discharging node(s) `DER-250``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-250`. Retrieve `DER-250` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-7102` · Open AONF obligation on extension resolution
 
-- **Code**: `SNF-M3-AONF-EXTENSION` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M3-AONF-EXTENSION` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-250` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7102 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-250` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.*
+  - `DER-250` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-250` (`DER-250` (`WitnessedDifference.PrimitivePassage`: `zeroP_cons`, `obstP_factors`, `obst_of_gates`, `gates_of_obst`)). Retrieve `DER-250` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.extension_resolves, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. extension_resolves clears the pair when a live, licensed, funded state executes a valid separating column. Discharged by DER-250.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-250`
+  - **Lean verification receipt**: `see discharging node(s) `DER-250``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-250`. Retrieve `DER-250` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-7103` · Open AONF obligation on an inert refusal
 
-- **Code**: `SNF-M3-AONF-REFUSAL` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M3-AONF-REFUSAL` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-250` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7103 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-250` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.*
+  - `DER-250` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-250` (`DER-250` (`WitnessedDifference.PrimitivePassage`: `zeroP_cons`, `obstP_factors`, `obst_of_gates`, `gates_of_obst`)). Retrieve `DER-250` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.refusal_inert_terminal_absorbing, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. refusal_object_inert preserves the five object fields, refusal_not_terminal preserves the halt bit, and terminal_absorbing fixes every successor after halt. Discharged by DER-250.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-250`
+  - **Lean verification receipt**: `see discharging node(s) `DER-250``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-250`. Retrieve `DER-250` for its exact statement, terms, and evidence.
 
 ---
 
@@ -389,7 +389,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7104 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.station_order_is_supplied_not_derived, status declared_upstream, ref 19L57G1, section paper/primitive_difference_passage.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.station_order_is_supplied_not_derived, status declared_upstream, ref 19L57G1, section paper/primitive_difference_passage.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -397,7 +397,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -410,7 +410,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7105 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.indist_equivalence_theorem, status upstream_theorem, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean, section lean4/Derivation/Apartness.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.indist_equivalence_theorem, status upstream_theorem, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/lean4/Derivation/Apartness.lean, section lean4/Derivation/Apartness.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -418,7 +418,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -431,7 +431,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7106 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.minimal_countermodel_exhaustion, status finite_computation, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/code/derivation/apartness.py, section finite relation-table exhaustion; inspect the source enumeration bound. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.apnf declares this proof obligation, whitespace collapsed: id apnf.minimal_countermodel_exhaustion, status finite_computation, ref https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/code/derivation/apartness.py, section finite relation-table exhaustion; inspect the source enumeration bound. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -439,73 +439,73 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-7107` · Open OBNF obligation on identification as a collision
 
-- **Code**: `SNF-M3-OBNF-COLLIDE` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M3-OBNF-COLLIDE` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-37107` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. Identifying the endpoints of an asserted pair gives a diagonal pair in the pushed relation. Discharged by DER-37107.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7107 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-37107` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-37107 supplies identifying_collision.*
+  - `DER-37107` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-37107 supplies identifying_collision.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. Identifying the endpoints of an asserted pair gives a diagonal pair in the pushed relation. Discharged by DER-37107.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-37107` (`DER-37107` (`Reasoning.AgentFour.Remainder`: `identifying_collision`)). Retrieve `DER-37107` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.identification_always_collides, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. Identifying the endpoints of an asserted pair gives a diagonal pair in the pushed relation. Discharged by DER-37107.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-37107`
+  - **Lean verification receipt**: `see discharging node(s) `DER-37107``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-37107`. Retrieve `DER-37107` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-7108` · Open OBNF obligation on a collision under irreflexivity
 
-- **Code**: `SNF-M3-OBNF-IRREFL` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M3-OBNF-IRREFL` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-143` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. An identifying map sends the asserted pair to a diagonal pair, contradicting irreflexivity of the pushed relation. Discharged by DER-143.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7108 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-143` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-143 supplies obstruction_under_irrefl.*
+  - `DER-143` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-143 supplies obstruction_under_irrefl.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. An identifying map sends the asserted pair to a diagonal pair, contradicting irreflexivity of the pushed relation. Discharged by DER-143.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-143` (`DER-143` (`InterpreterVerdict`: `bool_not_ne_self`, `quiescent_reads_guard`, `obstructed_reads_guard`, `interp_not_step`)). Retrieve `DER-143` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. An identifying map sends the asserted pair to a diagonal pair, contradicting irreflexivity of the pushed relation. Discharged by DER-143.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-143`
+  - **Lean verification receipt**: `see discharging node(s) `DER-143``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-143`. Retrieve `DER-143` for its exact statement, terms, and evidence.
 
 ---
 
 ### `OWE-7110` · Open PDNF obligation on a subsingleton with no witness
 
-- **Code**: `SNF-M3-PDNF-SUBSINGLETON` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M3-PDNF-SUBSINGLETON` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-103` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. An irreflexive relation on a subsingleton has no witnessed pair. Discharged by DER-103.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7110 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-103` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-103 supplies no_witness_on_subsingleton.*
+  - `DER-103` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-103 supplies no_witness_on_subsingleton.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. An irreflexive relation on a subsingleton has no witnessed pair. Discharged by DER-103.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-103` (`DER-103` (`WitnessedDifference.NineReadings`: `factors_through_point_iff`, `D_iff_ne`, `irrefl_witness_ne`, `no_witness_on_subsingleton`)). Retrieve `DER-103` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.no_witness_on_subsingleton, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. An irreflexive relation on a subsingleton has no witnessed pair. Discharged by DER-103.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-103`
+  - **Lean verification receipt**: `see discharging node(s) `DER-103``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-103`. Retrieve `DER-103` for its exact statement, terms, and evidence.
 
 ---
 
@@ -518,7 +518,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7111 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.two_element_realization_classification, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.two_element_realization_classification, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimDiff.lean. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -526,7 +526,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -539,7 +539,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7112 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.horn_axiom_lattice_classification, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.horn_axiom_lattice_classification, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -547,7 +547,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -560,7 +560,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7113 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.morphism_class_initiality, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.morphism_class_initiality, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -568,7 +568,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -581,7 +581,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7114 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.proof_relevant_witness_types, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.pdnf declares this proof obligation, whitespace collapsed: id pdnf.proof_relevant_witness_types, status open_upstream, ref 19L57G1, section S9. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -589,7 +589,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -602,7 +602,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7116 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.presentation_is_not_admission, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.presentation_is_not_admission, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -610,7 +610,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -623,7 +623,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7117 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.reading_of_admission_unresolved, status open_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.rpnf declares this proof obligation, whitespace collapsed: id rpnf.reading_of_admission_unresolved, status open_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -631,7 +631,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -643,9 +643,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7118 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10052` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The SN forms port replays the nf.derivation.scnf fixtures against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10052` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The SN forms port replays the nf.derivation.scnf fixtures against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.first_separation_costs_two_items, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.first_separation_costs_two_items, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -653,7 +653,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -666,7 +666,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7119 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.item_count_measure_admits_tied_minimizers, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.item_count_measure_admits_tied_minimizers, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -674,7 +674,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -687,7 +687,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7120 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.lexicographic_measure_is_unique_up_to_isomorphism, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.lexicographic_measure_is_unique_up_to_isomorphism, status upstream_theorem, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -695,7 +695,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -708,7 +708,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7121 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.measures_are_declared_not_derived, status declared_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.scnf declares this proof obligation, whitespace collapsed: id scnf.measures_are_declared_not_derived, status declared_upstream, ref 19L57G1, section paper/paper.md. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -716,7 +716,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -729,7 +729,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7122 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.derivation.sernf declares this proof obligation, whitespace collapsed: id sernf.split_retraction_identity, status upstream_theorem, ref 002_s_n, section grammar/sn.ebnf. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.derivation.sernf declares this proof obligation, whitespace collapsed: id sernf.split_retraction_identity, status upstream_theorem, ref 002_s_n, section grammar/sn.ebnf. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -737,7 +737,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -749,9 +749,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7300 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-91` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *DER-91 states list-cell boundary-of-boundary cancellation in core Lean.*
+  - `DER-91` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *DER-91 states list-cell boundary-of-boundary cancellation in core Lean.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.stokes_nilpotence_identity, status upstream_theorem, ref 19L57G1, section lean4/Derivation/BoundaryCancellation.lean. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.stokes_nilpotence_identity, status upstream_theorem, ref 19L57G1, section lean4/Derivation/BoundaryCancellation.lean. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -759,7 +759,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -772,7 +772,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7301 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.coboundary_repair_soundness, status upstream_theorem, ref coda_all_universe/mssn_sn_tower/lean/normal_forms_core.lean, statement An exact defect (omega = d0 alpha) preserves target state invariants under incremental repair. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.coboundary_repair_soundness, status upstream_theorem, ref coda_all_universe/mssn_sn_tower/lean/normal_forms_core.lean, statement An exact defect (omega = d0 alpha) preserves target state invariants under incremental repair. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -780,29 +780,29 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-7302` · Open MSSN boundary-quotient obligation on nilpotence
 
-- **Code**: `SNF-M5-MSSN-BQNF-NIL` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M5-MSSN-BQNF-NIL` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-10003` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7302 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10003` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.*
+  - `DER-10003` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-10003` (`DER-10003` (`SnfRetirement.BqnfSlice`: `d1_d0_of_declared_face`)). Retrieve `DER-10003` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-10003`
+  - **Lean verification receipt**: `see discharging node(s) `DER-10003``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-10003`. Retrieve `DER-10003` for its exact statement, terms, and evidence.
 
 ---
 
@@ -815,7 +815,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7303 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.exactness_solvability, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13 (finite examples; general exact-solver obligations remain separate). The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.exactness_solvability, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13 (finite examples; general exact-solver obligations remain separate). The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -823,7 +823,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -835,9 +835,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7304 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10054` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The composition port replays the unverified certificate example, where a stored verified outcome creates no authority, against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10054` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The composition port replays the unverified certificate example, where a stored verified outcome creates no authority, against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.receipt_unverified_firewall, status theorem_shaped, ref ow/omega_engine_pfp_v0.2/grammar/README.md, section Source and wire boundaries. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.receipt_unverified_firewall, status theorem_shaped, ref ow/omega_engine_pfp_v0.2/grammar/README.md, section Source and wire boundaries. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -845,7 +845,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -858,7 +858,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7305 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.coda.eqnf declares this proof obligation, whitespace collapsed: id eqnf.claim_hygiene_invariant, status declared_upstream, ref AGENTS.md, section Claim Hygiene Rule. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.coda.eqnf declares this proof obligation, whitespace collapsed: id eqnf.claim_hygiene_invariant, status declared_upstream, ref AGENTS.md, section Claim Hygiene Rule. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -866,7 +866,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -879,7 +879,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7306 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.permission_soundness_precondition, status open_proof_obligation, note Independent verification that pi_U correctly implements declared authorization policy. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.permission_soundness_precondition, status open_proof_obligation, note Independent verification that pi_U correctly implements declared authorization policy. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -887,7 +887,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -900,7 +900,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7307 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.typed_commutation_square, status theorem_shaped, statement pi_{U, t+1} o Delta_t = Delta_{U, t} o pi_{U, t} holds on all valid transitions under verified sound projections. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.security.efnf declares this proof obligation, whitespace collapsed: id efnf.typed_commutation_square, status theorem_shaped, statement pi_{U, t+1} o Delta_t = Delta_{U, t} o pi_{U, t} holds on all valid transitions under verified sound projections. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -908,7 +908,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -920,9 +920,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7308 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10051` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The schema totality port replays the null-totality fences of nf.operational.schema-totality against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10051` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The schema totality port replays the null-totality fences of nf.operational.schema-totality against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.operational.schema-totality declares this proof obligation, whitespace collapsed: id sql_totality.semantic_nf4_nf5_nf6, status open, statement Declare complete semantic domains, MVDs, and JDs before stronger normalization certification.. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.operational.schema-totality declares this proof obligation, whitespace collapsed: id sql_totality.semantic_nf4_nf5_nf6, status open, statement Declare complete semantic domains, MVDs, and JDs before stronger normalization certification.. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -930,7 +930,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -942,9 +942,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7309 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-91` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *DER-91 states list-cell boundary-of-boundary cancellation in core Lean.*
+  - `DER-91` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *DER-91 states list-cell boundary-of-boundary cancellation in core Lean.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.boundary_nilpotence_identity, status machine_checked, ref coda_all_universe/1_the_tower/2_mathematics/lean4/k_simplex_homology.lean, statement Boundary of boundary vanishes identically on any oriented k-simplex. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.boundary_nilpotence_identity, status machine_checked, ref coda_all_universe/1_the_tower/2_mathematics/lean4/k_simplex_homology.lean, statement Boundary of boundary vanishes identically on any oriented k-simplex. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in lean4/WitnessedDifference/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -952,7 +952,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -965,7 +965,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7310 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.euler_poincare_invariance, status open_proof_obligation, ref coda_all_universe/1_the_tower/2_mathematics/lean4/integral_homology_torsion.lean, note Formal proof pending integration into repo NormalFormsCore target. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.euler_poincare_invariance, status open_proof_obligation, ref coda_all_universe/1_the_tower/2_mathematics/lean4/integral_homology_torsion.lean, note Formal proof pending integration into repo NormalFormsCore target. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -973,7 +973,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -986,7 +986,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7311 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.ai.ascnf declares this proof obligation, whitespace collapsed: id ascnf.sheaf_gluing_exactness, status theorem_shaped. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.ai.ascnf declares this proof obligation, whitespace collapsed: id ascnf.sheaf_gluing_exactness, status theorem_shaped. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -994,7 +994,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1007,7 +1007,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7312 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.fsp.bssnf declares this proof obligation, whitespace collapsed: id bssnf.holonomy_soundness, status theorem_shaped, ref ../demos/demo_2/sign_switching.py, section 4. Binary graph switching. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.fsp.bssnf declares this proof obligation, whitespace collapsed: id bssnf.holonomy_soundness, status theorem_shaped, ref ../demos/demo_2/sign_switching.py, section 4. Binary graph switching. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1015,7 +1015,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1028,7 +1028,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7313 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.fsp.micnf declares this proof obligation, whitespace collapsed: id micnf.involution_cancellation_soundness, status theorem_shaped, ref ../demos/demo_2/meron_witness.py, section Meron pairing gate. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.fsp.micnf declares this proof obligation, whitespace collapsed: id micnf.involution_cancellation_soundness, status theorem_shaped, ref ../demos/demo_2/meron_witness.py, section Meron pairing gate. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1036,7 +1036,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1049,7 +1049,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7314 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.split_extension_retraction, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.1 (chain-retraction obstruction). The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.split_extension_retraction, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.1 (chain-retraction obstruction). The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1057,7 +1057,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1070,7 +1070,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7315 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.rent_rule_diagonal_avoidance, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 15 (repair obligations; no general diagonal-avoidance theorem claimed). The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.rent_rule_diagonal_avoidance, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 15 (repair obligations; no general diagonal-avoidance theorem claimed). The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1078,7 +1078,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1091,7 +1091,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7316 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.syntactic_firewall_soundness, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 14 (grammar recognition and its semantic limits). The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.syntactic_firewall_soundness, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 14 (grammar recognition and its semantic limits). The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1099,7 +1099,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1112,7 +1112,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7317 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.radical_void_container_refusal, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 1 (input distinctions; no object-level void-generation theorem). The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.radical_void_container_refusal, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 1 (input distinctions; no object-level void-generation theorem). The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1120,7 +1120,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1133,7 +1133,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7318 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.motion.horizon_emission declares this proof obligation, whitespace collapsed: id henf.exterior_authority_soundness, statement exterior authority is limited to emitted packets and declared finite lifts, status deferred. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.motion.horizon_emission declares this proof obligation, whitespace collapsed: id henf.exterior_authority_soundness, statement exterior authority is limited to emitted packets and declared finite lifts, status deferred. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1141,7 +1141,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1154,7 +1154,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7319 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.motion.locality_lrb declares this proof obligation, whitespace collapsed: id lrbnf.finite_locality_bound, statement finite propagation bound is sound for the declared graph metric and dependency radius, status deferred. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.motion.locality_lrb declares this proof obligation, whitespace collapsed: id lrbnf.finite_locality_bound, statement finite propagation bound is sound for the declared graph metric and dependency radius, status deferred. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1162,7 +1162,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1175,7 +1175,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7320 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.runtime.zfnf declares this proof obligation, whitespace collapsed: id zfnf.zero_float_optimality, status theorem_shaped, ref ../math/18_math_zero_float_law_and_exact_rational_lp_solvers.md, section 1. The Zero-Float Law and Exact Duality. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.runtime.zfnf declares this proof obligation, whitespace collapsed: id zfnf.zero_float_optimality, status theorem_shaped, ref ../math/18_math_zero_float_law_and_exact_rational_lp_solvers.md, section 1. The Zero-Float Law and Exact Duality. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1183,7 +1183,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1196,7 +1196,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7321 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.experimental.7nf declares this proof obligation, whitespace collapsed: status Experimental conjecture, item define executable observer-separation checks before any promotion from research status. The entry has no id. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.experimental.7nf declares this proof obligation, whitespace collapsed: status Experimental conjecture, item define executable observer-separation checks before any promotion from research status. The entry has no id. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1204,29 +1204,29 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-7322` · Open WDNF obligation on a support-size floor
 
-- **Code**: `SNF-M5-WDNF-FLOOR` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M5-WDNF-FLOOR` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-37322` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. A support list containing both endpoints of a witnessed irreflexive relation has length at least two. Discharged by DER-37322.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7322 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-37322` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-37322 supplies support_size_floor.*
+  - `DER-37322` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-37322 supplies support_size_floor.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. A support list containing both endpoints of a witnessed irreflexive relation has length at least two. Discharged by DER-37322.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-37322` (`DER-37322` (`Reasoning.AgentFour.Remainder`: `support_size_floor`)). Retrieve `DER-37322` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The contract nf.wdp.wdnf declares this proof obligation, whitespace collapsed: id wdnf.support_size_floor, status upstream_theorem, ref 070_witnessed_difference_programme_wdp, section levels/level_00_admitted_cut.md. The declaration does not discharge the obligation. A support list containing both endpoints of a witnessed irreflexive relation has length at least two. Discharged by DER-37322.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-37322`
+  - **Lean verification receipt**: `see discharging node(s) `DER-37322``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-37322`. Retrieve `DER-37322` for its exact statement, terms, and evidence.
 
 ---
 
@@ -1239,7 +1239,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7323 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.pfp.pfnf declares this proof obligation, whitespace collapsed: id pfnf.base_retraction_invariance, status upstream_theorem, ref 030_the_symbol_game_proposal_fidelity_protocol_pfp, section 0_how_to_play_the_symbol_game. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.pfp.pfnf declares this proof obligation, whitespace collapsed: id pfnf.base_retraction_invariance, status upstream_theorem, ref 030_the_symbol_game_proposal_fidelity_protocol_pfp, section 0_how_to_play_the_symbol_game. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1247,7 +1247,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1260,7 +1260,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7324 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.bridge.wir_relvar declares this proof obligation, whitespace collapsed: id bridge.lossless_relvar_encoding, status theorem_shaped, statement Bridging WIR into a relvar preserves all adjacency facts and introduces zero spurious tuples. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.bridge.wir_relvar declares this proof obligation, whitespace collapsed: id bridge.lossless_relvar_encoding, status theorem_shaped, statement Bridging WIR into a relvar preserves all adjacency facts and introduces zero spurious tuples. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1268,7 +1268,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1280,10 +1280,10 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7325 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10052` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The BQNF validator port replays the boundary exactness verdicts of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation.*
-  - `DER-10054` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The composition port replays the paid revenue BQNF example against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10052` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The BQNF validator port replays the boundary exactness verdicts of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10054` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The composition port replays the paid revenue BQNF example against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_exactness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.1. The index record is bqnf.obligation.boundary_exactness. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_exactness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.1. The index record is bqnf.obligation.boundary_exactness. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1291,7 +1291,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1303,10 +1303,10 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7326 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10051` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The contract evaluator replays the BQNF incremental repair of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation.*
-  - `DER-10052` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The BQNF repair port replays the boundary repair cases of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10051` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The contract evaluator replays the BQNF incremental repair of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10052` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The BQNF repair port replays the boundary repair cases of nf.change.bqnf against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_repair_soundness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.2. The index record is bqnf.obligation.boundary_repair_soundness. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The contract nf.change.bqnf declares this proof obligation, whitespace collapsed: id bqnf.boundary_repair_soundness, status theorem_shaped, ref coda_all_universe/1_the_tower/normal_forms/contracts/_paper_a_bqnf_incremental_repair.md, section 6.2. The index record is bqnf.obligation.boundary_repair_soundness. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1314,7 +1314,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1326,9 +1326,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7600 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10053` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The tower parser port replays the golden corpus round trip of parse and serialize against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10053` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The tower parser port replays the golden corpus round trip of parse and serialize against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The tower grammar module states Obligation #2: serialize composed after parse is the identity on the AST. The tower parser module states that serialize_packet(parse_packet(s)) == s for every valid wire string. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1336,7 +1336,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1348,9 +1348,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7601 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10053` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The tower parser port replays the refusal of trailing content after one outer packet against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10053` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The tower parser port replays the refusal of trailing content after one outer packet against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The tower grammar module states parsing law 1: a complete input is exactly one outer packet. The tower parser module states Parsing Law 1: exactly one complete outer packet, and trailing content after that packet is refused. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1358,7 +1358,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1371,7 +1371,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7602 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1379,29 +1379,29 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-7603` · Open tower obligation on maximal prefix recognition
 
-- **Code**: `SNF-M6-TOWER-LAW6` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M6-TOWER-LAW6` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-37603` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch. Discharged by DER-37603.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7603 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-37603` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-37603 supplies maximal_op_prefix.*
+  - `DER-37603` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-37603 supplies maximal_op_prefix.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch. Discharged by DER-37603.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-37603` (`DER-37603` (`Reasoning.AgentFour.Remainder`: `maximal_op_prefix`)). Retrieve `DER-37603` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The tower grammar module states parsing law 6: the parser uses maximal recognition of the reserved prefix op<. The declaration does not discharge the obligation. At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch. Discharged by DER-37603.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-37603`
+  - **Lean verification receipt**: `see discharging node(s) `DER-37603``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-37603`. Retrieve `DER-37603` for its exact statement, terms, and evidence.
 
 ---
 
@@ -1413,9 +1413,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7604 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10055` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The IR wiring port replays the sequential associativity cases against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10055` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The IR wiring port replays the sequential associativity cases against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The wiring module states sequential associativity: eval(seq(seq(A, B), C)) == eval(seq(A, seq(B, C))) == eval(seq(A, B, C)). The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1423,30 +1423,30 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
 ### `OWE-7605` · Open wiring obligation on severity-join commutativity
 
-- **Code**: `SNF-M6-WIRE-JOIN` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
+- **Code**: `SNF-M6-WIRE-JOIN` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-37605` · **Holds On (`holds_on`)**: `snf_retirement_intake_2026_11_17`
 - **1. Statement and Terms (`holds_on`)**:
   The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses. Discharged by DER-37605.
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7605 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10055` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The IR wiring port replays the parallel severity join cases against pinned Python outputs; this does not discharge the obligation.*
-  - `DER-37605` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that this node generalizes or extends to a broader carrier or stage) — *DER-37605 supplies severity_join, stable_key_tie.*
+  - `DER-10055` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The IR wiring port replays the parallel severity join cases against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-37605` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *DER-37605 supplies severity_join, stable_key_tie.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`DISCHARGED_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses. Discharged by DER-37605.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-37605` (`DER-37605` (`Reasoning.AgentFour.Remainder`: `severity_join`, `stable_key_tie`)). Retrieve `DER-37605` for the active formal proof, exact theorem statement, terms, and verification receipt. Record summary: The wiring module states commutativity of the terminal severity join and commutativity of counterexample and loss-chain merging in a parallel composition. The declaration does not discharge the obligation. Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses. Discharged by DER-37605.
 - **4. Named Theorems, Executable Checks, and Receipts**:
-  - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
-  - **Lean verification receipt**: `none`
+  - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-37605`
+  - **Lean verification receipt**: `see discharging node(s) `DER-37605``
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: DISCHARGED_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`snf_retirement_intake_2026_11_17`) by `DER-37605`. Retrieve `DER-37605` for its exact statement, terms, and evidence.
 
 ---
 
@@ -1458,9 +1458,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7606 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10055` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The IR wiring port replays the loss-chain accumulation across lossy hops against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10055` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The IR wiring port replays the loss-chain accumulation across lossy hops against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The wiring module states Merkle loss-chain accumulation across multi-hop lossy projections, with each hop binding the previous head, the contract id, the erased attributes, and the ledger digest. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1468,7 +1468,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1480,9 +1480,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7607 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10055` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The IR wiring port replays the fail-closed short-circuit of sequential passes against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10055` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The IR wiring port replays the fail-closed short-circuit of sequential passes against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The wiring module states fail-closed short-circuiting in a sequential composition on the first blocking terminal among Recompute, Invalidate, Reject, and Refuse. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1490,7 +1490,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1502,9 +1502,9 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   *Terms required*: `snf_retirement_intake_2026_11_17`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-7999` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *OWE-7608 takes the simplex normal forms intake admission from OWE-7999 and stays off the seven rungs.*
-  - `DER-10055` (`DERIVED`) via `motivates_bridge` (typed edge `motivates_bridge`) — *The IR wiring port replays the guard pass authorization cases against pinned Python outputs; this does not discharge the obligation.*
+  - `DER-10055` (`DERIVED`) via `motivates_bridge` (supplies an upstream derivation or boundary that motivates this bridge or obligation) — *The IR wiring port replays the guard pass authorization cases against pinned Python outputs; this does not discharge the obligation.*
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module in this repo states it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: The wiring module states that leaf, sequential, and parallel passes emit authorized false, and that only a guard pass whose verifier identity differs from the producer identity and whose outcome is authorized sets authorized true. certified_implies_authorized stays false. The declaration does not discharge the obligation. No Lean module in this repo states it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1512,7 +1512,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: OPEN_PROOF_OBLIGATION`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-7999`. All formal statements are scoped to the finite/constructive models checked in `none`; no unconstructed continuum or external physical closure is claimed.
+  Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
 ---
 
@@ -1525,7 +1525,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - No upstream DAG edges (root term, intake boundary, or self-contained floor node).
 - **3. Argument, Construction, or Counterexample**:
-  Recorded as an open or priced obligation (`OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target and the terms (`snf_retirement_intake_2026_11_17`) required to discharge it: Every file tracked at simplex-normal-forms 17a9adf was hashed and read for the retirement into this repo (dag/derivations/10_snf_retirement/source_file_receipts.md). Each proof obligation that a source contract declares and no node states is registered as one OWED node in OWE-7000 to OWE-7608, off the main line. Registering it establishes nothing: it is an obligation to state the claim in Lean or Rust and register it, or to record why the graph does not need it.
+  Open proof obligation (`status_detail: OPEN_PROOF_OBLIGATION`). The statement specifies the exact mathematical or operational target still at issue and the terms (`snf_retirement_intake_2026_11_17`) required to resolve it: Every file tracked at simplex-normal-forms 17a9adf was hashed and read for the retirement into this repo (dag/derivations/10_snf_retirement/source_file_receipts.md). Each proof obligation that a source contract declares and no node states is registered as one OWED node in OWE-7000 to OWE-7608, off the main line. Registering it establishes nothing: it is an obligation to state the claim in Lean or Rust and register it, or to record why the graph does not need it.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
