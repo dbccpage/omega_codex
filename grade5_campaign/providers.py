@@ -195,8 +195,10 @@ def measured_micro_usd(route, usage):
         units = 20 * (ins - read - writes) + read + 25 * early + 50 * late
         return (units * route.input_rate + 19) // 20 + outs * route.output_rate
     if route.name == "fugu":
-        inputs = usage.get("input_tokens_details") or {}
-        outputs = usage.get("output_tokens_details") or {}
+        inputs = usage.get("input_tokens_details")
+        outputs = usage.get("output_tokens_details")
+        if not isinstance(inputs, dict) or not isinstance(outputs, dict):
+            return None
         extra = (
             inputs.get("orchestration_input_tokens"),
             outputs.get("orchestration_output_tokens"),

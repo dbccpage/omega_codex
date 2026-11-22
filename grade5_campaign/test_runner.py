@@ -343,6 +343,14 @@ class CampaignTests(unittest.TestCase):
             )
         )
 
+        for key in ("input_tokens_details", "output_tokens_details"):
+            with self.subTest(key=key):
+                self.assertIsNone(
+                    providers.measured_micro_usd(
+                        providers.ROUTES["fugu"], {**usage, key: ["malformed"]}
+                    )
+                )
+
     def test_redirect_and_dated_model_rules(self):
         self.assertIsNone(
             providers.NoRedirect().redirect_request(
