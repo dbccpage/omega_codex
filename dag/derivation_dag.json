@@ -171762,7 +171762,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean"
         ]
       }
     },
@@ -171796,7 +171796,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean"
         ]
       }
     },
@@ -171828,7 +171828,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Composing.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Composing.lean"
         ]
       }
     },
@@ -171862,8 +171862,8 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean",
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean"
         ]
       }
     },
@@ -171895,7 +171895,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean"
         ]
       }
     },
@@ -171928,7 +171928,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/EndogenousFidelityGenerator.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/EndogenousFidelityGenerator.lean"
         ]
       }
     },
@@ -171960,7 +171960,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/InterpreterBoundary.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/InterpreterBoundary.lean"
         ]
       }
     },
@@ -171992,7 +171992,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/LadderGeneral.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/LadderGeneral.lean"
         ]
       }
     },
@@ -172023,7 +172023,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean"
         ]
       }
     },
@@ -172054,7 +172054,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
         ]
       }
     },
@@ -172087,7 +172087,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean"
         ]
       }
     },
@@ -172119,7 +172119,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean"
         ]
       }
     },
@@ -172156,7 +172156,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean"
         ]
       }
     },
@@ -172220,8 +172220,8 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Attachment.lean",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Attachment.lean",
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean"
         ]
       }
     },
@@ -172254,7 +172254,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
         ]
       }
     },
@@ -172294,7 +172294,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
         ]
       }
     },
@@ -172329,7 +172329,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean"
         ]
       }
     },
@@ -172363,7 +172363,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
         ]
       }
     },
@@ -172396,7 +172396,7 @@
         "doc_refs": [
           "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
           "dag/derivations/integration/agent4_grade_two_genesis/README.md",
-          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
+          "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
         ]
       }
     }
