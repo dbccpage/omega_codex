@@ -1,0 +1,1004 @@
+"""Single offline verification gate for the consolidated experiments/chalmers package.
+
+Standard library only, deterministic, zero floating-point operations, zero network calls.
+Runs all preserved v1 and Reunion verifiers, both Wave 2 exact Python verifiers, AST
+zero-float hygiene checks, direct standalone Lean 4.33.0 compilation and #print axioms
+audits (never running lake build), unified claim-ledger and relative-link validation,
+Claim Hygiene and Terms lexicon scans, and SHA-256 receipt verification.
+
+Usage from repository root:
+    py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt --verify-history
+    py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history
+"""
+
+from __future__ import annotations
+
+import argparse
+import ast
+import hashlib
+import json
+import os
+import platform
+import re
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+SCRIPT_PATH = Path(__file__).resolve()
+CHALMERS_ROOT = SCRIPT_PATH.parents[2]
+REPO_ROOT = SCRIPT_PATH.parents[4]
+DEFAULT_RECEIPT_PATH = CHALMERS_ROOT / "evidence" / "unified_package_receipt.json"
+
+ALLOWED_LEAN_AXIOMS = frozenset({"propext", "Quot.sound"})
+
+REQUIRED_LEDGER_STATUSES = frozenset(
+    {
+        "REUSED",
+        "LEAN4_CHECKED",
+        "EXACT_PY_CHECKED",
+        "BENCHMARK",
+        "CANDIDATE",
+        "EMPIRICAL_HYPOTHESIS",
+        "OPEN_BRIDGE",
+    }
+)
+
+LEAN_MODULES = (
+    "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
+    "experiments/chalmers/lean4/GhzBellSeparation.lean",
+    "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
+)
+
+ZERO_FLOAT_PYTHON_FILES = (
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/chalmers/code/python/self_awareness_revision_audit.py",
+    "experiments/chalmers/code/python/check_unified_package.py",
+)
+
+CLAIM_HYGIENE_MARKDOWN_FILES = (
+    "experiments/chalmers/paper.md",
+    "experiments/chalmers/paper_claim_ledger.md",
+    "experiments/chalmers/paper_change_log.md",
+    "experiments/chalmers/README.md",
+    "experiments/chalmers/reviews/README.md",
+    "experiments/chalmers/code/rust/README.md",
+    "experiments/chalmers/lean4/README.md",
+    "experiments/chalmers/docs/unified_experiment_protocol.md",
+    "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
+)
+
+LINK_CHECK_EXPLICIT_FILES = (
+    "experiments/chalmers/paper.md",
+    "experiments/chalmers/paper_claim_ledger.md",
+    "experiments/chalmers/paper_change_log.md",
+    "experiments/chalmers/README.md",
+    "experiments/chalmers/lean4/README.md",
+    "experiments/chalmers/reviews/README.md",
+    "experiments/chalmers/code/rust/README.md",
+)
+
+TRACKED_PACKAGE_FILES = (
+    "experiments/chalmers/paper.md",
+    "experiments/chalmers/paper_claim_ledger.md",
+    "experiments/chalmers/paper_change_log.md",
+    "experiments/chalmers/README.md",
+    "experiments/chalmers/reviews/README.md",
+    "experiments/chalmers/code/rust/README.md",
+    "experiments/chalmers/lean4/README.md",
+    "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
+    "experiments/chalmers/lean4/GhzBellSeparation.lean",
+    "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
+    "experiments/chalmers/docs/unified_experiment_protocol.md",
+    "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
+    "experiments/chalmers/docs/antibody_catalog.md",
+    "experiments/chalmers/docs/correction_carriers.md",
+    "experiments/chalmers/docs/Chalmers_condensed.md",
+    "experiments/chalmers/code/python/verify_paper.py",
+    "experiments/chalmers/code/python/correction_carriers.py",
+    "experiments/chalmers/code/python/classical_control.py",
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/chalmers/code/python/self_awareness_revision_audit.py",
+    "experiments/chalmers/code/python/check_unified_package.py",
+    "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
+    "experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json",
+    "experiments/chalmers/evidence/unified_lean4_receipt.json",
+    "experiments/chalmers/sources/chalmers_v1/paper_v1.md",
+    "experiments/chalmers/sources/gerunds_reunion_astra/paper.md",
+    "experiments/chalmers/sources/gerunds_reunion_astra/paper_claim_ledger.md",
+    "experiments/chalmers/sources/gerunds_reunion_astra/tools/check_paper.py",
+)
+
+FORBIDDEN_CLAIM_HYGIENE_PATTERNS = (
+    r"\bproves\b",
+    r"\bprove\b",
+    r"\bproved\b",
+    r"\bproving\b",
+    r"\bguarantees\b",
+    r"\bmathematically\s+verifies\b",
+    r"\bfundamentally\b",
+    r"\btrue\s+intelligence\b",
+    r"\bimpossible\b",
+    r"\buniversal\b",
+    r"\bflawless\b",
+    r"\bperfectly\b",
+    r"\bclearly\b",
+    r"\bobviously\b",
+    r"\bsimply\b",
+    r"\bmerely\b",
+    r"\bweaponized\b",
+)
+
+FORBIDDEN_TERMS_PATTERNS = (
+    r"\badmission\b",
+    r"\badmissions\b",
+    r"\bpresupposition\b",
+    r"\bpresuppositions\b",
+    r"\bknown\s+condition\b",
+    r"\bfirst\s+principles\b",
+    r"\btranscendental\b",
+)
+
+
+class PackageGateError(RuntimeError):
+    """Raised when any deterministic verification check fails."""
+
+
+def sha256_file(path: Path) -> str:
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def git_head(repo_root: Path) -> str:
+    proc = subprocess.run(
+        ["git", "rev-parse", "HEAD"],
+        cwd=repo_root,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        check=False,
+    )
+    if proc.returncode != 0:
+        raise PackageGateError(f"git rev-parse HEAD failed: {proc.stderr.strip()}")
+    return proc.stdout.strip()
+
+
+def run_checked_command(label: str, argv: list[str], cwd: Path) -> dict[str, object]:
+    env = dict(os.environ)
+    env["PYTHONUTF8"] = "1"
+    env["PYTHONIOENCODING"] = "utf-8"
+    proc = subprocess.run(
+        argv,
+        cwd=cwd,
+        env=env,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
+        check=False,
+    )
+    if proc.returncode != 0:
+        combined = (proc.stdout + "\n" + proc.stderr).strip()
+        tail = "\n".join(combined.splitlines()[-30:])
+        raise PackageGateError(
+            f"{label} failed with exit code {proc.returncode}:\n{tail}"
+        )
+    return {
+        "label": label,
+        "command": argv,
+        "exit_code": proc.returncode,
+        "stdout": proc.stdout,
+        "stderr": proc.stderr,
+    }
+
+
+def check_zero_float_ast() -> dict[str, object]:
+    forbidden_type_names = ("fl" + "oat", "complex")
+    checked_files: list[str] = []
+    for rel in ZERO_FLOAT_PYTHON_FILES:
+        path = REPO_ROOT / rel
+        if not path.exists():
+            raise PackageGateError(f"Missing Python verifier for AST gate: {rel}")
+        source = path.read_text(encoding="utf-8")
+        tree = ast.parse(source, filename=rel)
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Constant) and (
+                type(node.value).__name__ in forbidden_type_names
+            ):
+                raise PackageGateError(
+                    f"Forbidden non-exact constant in {rel}:{getattr(node, 'lineno', '?')}: {node.value!r}"
+                )
+            if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
+                if node.func.id in forbidden_type_names:
+                    raise PackageGateError(
+                        f"Forbidden non-exact constructor call in {rel}:{getattr(node, 'lineno', '?')}"
+                    )
+
+        if rel.endswith("unified_ghz_bell_probe.py"):
+            for top in tree.body:
+                if isinstance(top, ast.ClassDef) and top.name == "UnifiedGhzBellProbeTests":
+                    for method in top.body:
+                        if (
+                            isinstance(method, ast.FunctionDef)
+                            and method.name == "test_zero_float_ast_gate"
+                        ):
+                            continue
+                        for sub in ast.walk(method):
+                            if isinstance(sub, ast.Name) and sub.id in forbidden_type_names:
+                                raise PackageGateError(
+                                    f"Forbidden non-exact identifier in {rel}:{getattr(sub, 'lineno', '?')}"
+                                )
+                elif isinstance(top, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+                    for sub in ast.walk(top):
+                        if isinstance(sub, ast.Name) and sub.id in forbidden_type_names:
+                            raise PackageGateError(
+                                f"Forbidden non-exact identifier in {rel}:{getattr(sub, 'lineno', '?')}"
+                            )
+        else:
+            for node in ast.walk(tree):
+                if isinstance(node, ast.Name) and node.id in forbidden_type_names:
+                    raise PackageGateError(
+                        f"Forbidden non-exact identifier in {rel}:{getattr(node, 'lineno', '?')}"
+                    )
+
+        checked_files.append(rel)
+
+    return {
+        "files_checked": checked_files,
+        "zero_non_exact_ast_nodes": True,
+    }
+
+
+def verify_wave2_python_receipts() -> dict[str, object]:
+    ghz_receipt_path = CHALMERS_ROOT / "evidence" / "unified_ghz_bell_probe_receipt.json"
+    sa_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "self_awareness_revision_audit_receipt.json"
+    )
+    if not ghz_receipt_path.exists():
+        raise PackageGateError(f"Missing Wave 2A receipt: {ghz_receipt_path}")
+    if not sa_receipt_path.exists():
+        raise PackageGateError(f"Missing Wave 2B receipt: {sa_receipt_path}")
+
+    ghz_payload = json.loads(ghz_receipt_path.read_text(encoding="utf-8"))
+    if ghz_payload.get("status") != "PASS":
+        raise PackageGateError("unified_ghz_bell_probe_receipt.json status != PASS")
+    for rel, expected_sha in ghz_payload.get("sha256", {}).items():
+        target = REPO_ROOT / rel
+        if not target.exists() or sha256_file(target) != expected_sha:
+            raise PackageGateError(
+                f"SHA-256 mismatch in unified_ghz_bell_probe_receipt.json for {rel}"
+            )
+
+    sa_payload = json.loads(sa_receipt_path.read_text(encoding="utf-8"))
+    if sa_payload.get("status") != "PASS":
+        raise PackageGateError(
+            "self_awareness_revision_audit_receipt.json status != PASS"
+        )
+    sa_src = REPO_ROOT / str(sa_payload.get("source_path", ""))
+    if not sa_src.exists() or sha256_file(sa_src) != sa_payload.get("source_sha256"):
+        raise PackageGateError(
+            "SHA-256 mismatch in self_awareness_revision_audit_receipt.json"
+        )
+
+    return {
+        "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
+        "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
+        "self_awareness_tests_passed": int(sa_payload["tests_passed"]),
+    }
+
+
+def strip_lean_comments(text: str) -> str:
+    out: list[str] = []
+    i = 0
+    n = len(text)
+    block_depth = 0
+    in_string = False
+    while i < n:
+        ch = text[i]
+        nxt = text[i + 1] if i + 1 < n else ""
+        if block_depth > 0:
+            if ch == "/" and nxt == "-":
+                block_depth += 1
+                i += 2
+                continue
+            if ch == "-" and nxt == "/":
+                block_depth -= 1
+                i += 2
+                continue
+            if ch == "\n":
+                out.append("\n")
+            i += 1
+            continue
+        if in_string:
+            out.append(ch)
+            if ch == "\\" and i + 1 < n:
+                out.append(text[i + 1])
+                i += 2
+                continue
+            if ch == '"':
+                in_string = False
+            i += 1
+            continue
+        if ch == '"':
+            in_string = True
+            out.append(ch)
+            i += 1
+            continue
+        if ch == "/" and nxt == "-":
+            block_depth = 1
+            i += 2
+            continue
+        if ch == "-" and nxt == "-":
+            while i < n and text[i] != "\n":
+                i += 1
+            continue
+        out.append(ch)
+        i += 1
+    if block_depth != 0:
+        raise PackageGateError("Unclosed block comment in Lean module")
+    return "".join(out)
+
+
+def check_standalone_lean_modules() -> dict[str, object]:
+    ver_run = run_checked_command("lean --version", ["lean", "--version"], REPO_ROOT)
+    lean_version_line = ver_run["stdout"].splitlines()[0].strip()
+    if "4.33.0" not in lean_version_line:
+        raise PackageGateError(
+            f"Expected Lean 4.33.0 toolchain, got: {lean_version_line}"
+        )
+
+    module_summaries: list[dict[str, object]] = []
+    total_theorems = 0
+    axiom_free_count = 0
+    propext_only_count = 0
+    propext_quot_count = 0
+
+    for rel in LEAN_MODULES:
+        path = REPO_ROOT / rel
+        if not path.exists():
+            raise PackageGateError(f"Missing standalone Lean module: {rel}")
+        raw = path.read_text(encoding="utf-8")
+        cleaned = strip_lean_comments(raw)
+
+        imports = re.findall(r"^\s*import\s+([A-Za-z0-9_.]+)", cleaned, flags=re.M)
+        if imports != ["Init"]:
+            raise PackageGateError(
+                f"{rel} must use 'import Init' only, found imports: {imports}"
+            )
+
+        for bad_tok in (r"\bsorry\b", r"\bsorryAx\b", r"\badmit\b", r"^\s*axiom\b"):
+            if re.search(bad_tok, cleaned, flags=re.M):
+                raise PackageGateError(
+                    f"Forbidden token matching {bad_tok} found in {rel}"
+                )
+
+        ns_matches = re.findall(r"^\s*namespace\s+([A-Za-z0-9_.]+)", cleaned, flags=re.M)
+        if not ns_matches:
+            raise PackageGateError(f"No namespace declaration found in {rel}")
+        primary_ns = ns_matches[0]
+
+        declared_theorems: list[str] = []
+        active_ns: list[str] = []
+        for line in cleaned.splitlines():
+            ns_open = re.match(r"^\s*namespace\s+([A-Za-z0-9_.]+)\s*$", line)
+            if ns_open:
+                active_ns.append(ns_open.group(1))
+                continue
+            ns_end = re.match(r"^\s*end\s+([A-Za-z0-9_.]+)\s*$", line)
+            if ns_end and active_ns:
+                ended = ns_end.group(1)
+                if active_ns[-1] == ended:
+                    active_ns.pop()
+                continue
+            thm_match = re.match(
+                r"^\s*(?:protected\s+)?theorem\s+([A-Za-z0-9_']+)\b", line
+            )
+            if thm_match:
+                prefix = ".".join(active_ns)
+                full_name = (
+                    f"{prefix}.{thm_match.group(1)}" if prefix else thm_match.group(1)
+                )
+                declared_theorems.append(full_name)
+
+        if not declared_theorems:
+            raise PackageGateError(f"Zero theorems found in {rel}")
+
+        run = run_checked_command(f"lean {rel}", ["lean", rel], REPO_ROOT)
+        if str(run["stderr"]).strip():
+            raise PackageGateError(
+                f"Non-empty stderr from lean {rel}: {run['stderr']}"
+            )
+
+        printed_axioms: dict[str, list[str]] = {}
+        for out_line in str(run["stdout"]).splitlines():
+            line_s = out_line.strip()
+            if not line_s:
+                continue
+            m_none = re.fullmatch(
+                r"'([^']+)' does not depend on any axioms", line_s
+            )
+            if m_none:
+                printed_axioms[m_none.group(1)] = []
+                continue
+            m_some = re.fullmatch(
+                r"'([^']+)' depends on axioms: \[([^\]]+)\]", line_s
+            )
+            if m_some:
+                axs = [a.strip() for a in m_some.group(2).split(",") if a.strip()]
+                printed_axioms[m_some.group(1)] = axs
+                continue
+            raise PackageGateError(
+                f"Unexpected stdout line from lean {rel}: {line_s}"
+            )
+
+        missing_prints = [t for t in declared_theorems if t not in printed_axioms]
+        if missing_prints:
+            raise PackageGateError(
+                f"Theorems in {rel} missing #print axioms audit: {missing_prints}"
+            )
+
+        for thm_name, axs in printed_axioms.items():
+            disallowed = [a for a in axs if a not in ALLOWED_LEAN_AXIOMS]
+            if disallowed:
+                raise PackageGateError(
+                    f"Disallowed axioms on {thm_name} in {rel}: {disallowed}"
+                )
+            ax_set = set(axs)
+            if not ax_set:
+                axiom_free_count += 1
+            elif ax_set == {"propext"}:
+                propext_only_count += 1
+            elif ax_set == {"propext", "Quot.sound"}:
+                propext_quot_count += 1
+            else:
+                # Quot.sound alone is also within ALLOWED_LEAN_AXIOMS
+                propext_quot_count += 1
+
+        total_theorems += len(declared_theorems)
+        module_summaries.append(
+            {
+                "path": rel,
+                "namespace": primary_ns,
+                "sha256": sha256_file(path),
+                "theorem_count": len(declared_theorems),
+            }
+        )
+
+    lean_receipt_path = CHALMERS_ROOT / "evidence" / "unified_lean4_receipt.json"
+    if not lean_receipt_path.exists():
+        raise PackageGateError(f"Missing Wave 2C Lean receipt: {lean_receipt_path}")
+    lean_receipt = json.loads(lean_receipt_path.read_text(encoding="utf-8"))
+    if lean_receipt.get("status") != "PASS":
+        raise PackageGateError("unified_lean4_receipt.json status != PASS")
+    if int(lean_receipt.get("totals", {}).get("theorem_count", -1)) != total_theorems:
+        raise PackageGateError("Theorem count mismatch vs unified_lean4_receipt.json")
+    for mod_entry in lean_receipt.get("modules", []):
+        mod_src = REPO_ROOT / str(mod_entry["source_path"])
+        if sha256_file(mod_src) != mod_entry["sha256"]:
+            raise PackageGateError(
+                f"SHA-256 mismatch vs unified_lean4_receipt.json for {mod_entry['source_path']}"
+            )
+
+    return {
+        "lean_version": lean_version_line,
+        "module_count": len(module_summaries),
+        "theorem_count": total_theorems,
+        "axiom_free_theorem_count": axiom_free_count,
+        "propext_only_theorem_count": propext_only_count,
+        "propext_and_quot_sound_theorem_count": propext_quot_count,
+        "disallowed_axiom_count": 0,
+        "modules": module_summaries,
+    }
+
+
+def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, object]]:
+    ledger_path = CHALMERS_ROOT / "paper_claim_ledger.md"
+    if not ledger_path.exists():
+        raise PackageGateError("Missing experiments/chalmers/paper_claim_ledger.md")
+    lines = ledger_path.read_text(encoding="utf-8").splitlines()
+
+    claims: list[dict[str, str]] = []
+    seen_ids: set[str] = set()
+    status_counts: dict[str, int] = {st: 0 for st in sorted(REQUIRED_LEDGER_STATUSES)}
+
+    row_prefix_re = re.compile(r"^\|\s*(?:CH|GR|QP|UM)-")
+    id_cell_re = re.compile(r"^((?:CH|GR|QP|UM)-[A-Z0-9-]+)\s+<a id=\"([^\"]+)\"></a>$")
+
+    for line_no, line in enumerate(lines, 1):
+        if not row_prefix_re.match(line):
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split(" | ")]
+        if len(cells) != 5 or any(not cell for cell in cells):
+            raise PackageGateError(
+                f"Malformed 5-column claim row at paper_claim_ledger.md:{line_no}: {line[:80]}"
+            )
+        id_cell, statement, status, evidence, defeater = cells
+        m = id_cell_re.fullmatch(id_cell)
+        if not m:
+            raise PackageGateError(
+                f"Invalid ID/anchor cell at paper_claim_ledger.md:{line_no}: {id_cell}"
+            )
+        claim_id, anchor_id = m.group(1), m.group(2)
+        if anchor_id != claim_id.lower():
+            raise PackageGateError(
+                f"Anchor {anchor_id!r} != lowercase ID {claim_id.lower()!r} at line {line_no}"
+            )
+        if claim_id in seen_ids:
+            raise PackageGateError(f"Duplicate claim ID in ledger: {claim_id}")
+        if status not in REQUIRED_LEDGER_STATUSES:
+            raise PackageGateError(
+                f"Unknown status {status!r} on {claim_id} at line {line_no}"
+            )
+        if "*task:*" in statement:
+            has_class = ("*class:*" in statement) or ("*classes:*" in statement)
+            has_cost = ("*cost:*" in statement) or ("*score:*" in statement)
+            if not (has_class and has_cost):
+                raise PackageGateError(
+                    f"Lower-bound row {claim_id} missing *class:* or *cost:*/score:* triple"
+                )
+
+        seen_ids.add(claim_id)
+        status_counts[status] += 1
+        claims.append(
+            {
+                "id": claim_id,
+                "anchor": anchor_id,
+                "claim": statement,
+                "status": status,
+                "evidence": evidence,
+                "defeater": defeater,
+            }
+        )
+
+    if not claims:
+        raise PackageGateError("Zero claim rows found in paper_claim_ledger.md")
+
+    missing_statuses = [
+        st for st, cnt in status_counts.items() if cnt == 0
+    ]
+    if missing_statuses:
+        raise PackageGateError(
+            f"paper_claim_ledger.md missing required status categories: {missing_statuses}"
+        )
+
+    for prefix in ("CH-", "GR-", "QP-", "UM-"):
+        if not any(c["id"].startswith(prefix) for c in claims):
+            raise PackageGateError(
+                f"paper_claim_ledger.md missing claim family {prefix}*"
+            )
+
+    return claims, {
+        "claim_count": len(claims),
+        "status_counts": status_counts,
+    }
+
+
+def gfm_heading_slug(heading_text: str) -> str:
+    text = re.sub(r"<[^>]+>", "", heading_text)
+    text = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+    text = text.replace("`", "").replace("*", "").replace("_", "")
+    text = text.strip().lower()
+    cleaned_chars: list[str] = []
+    for ch in text:
+        if ch.isalnum() or ch in (" ", "-"):
+            cleaned_chars.append(ch)
+    return "".join(cleaned_chars).replace(" ", "-")
+
+
+def collect_markdown_anchors(md_path: Path, check_unique_html_ids: bool) -> set[str]:
+    text = md_path.read_text(encoding="utf-8")
+    anchors: set[str] = set()
+    seen_html_ids: set[str] = set()
+
+    for m in re.finditer(r'<a\s+id="([^"]+)"\s*>\s*</a>', text):
+        aid = m.group(1)
+        if check_unique_html_ids and aid in seen_html_ids:
+            rel = md_path.relative_to(REPO_ROOT).as_posix()
+            raise PackageGateError(f"Duplicate <a id={aid!r}> anchor in {rel}")
+        seen_html_ids.add(aid)
+        anchors.add(aid)
+
+    in_fence = False
+    slug_counts: dict[str, int] = {}
+    for line in text.splitlines():
+        stripped = line.lstrip()
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_fence = not in_fence
+            continue
+        if in_fence:
+            continue
+        hm = re.match(r"^#{1,6}\s+(.+?)\s*$", line)
+        if hm:
+            base = gfm_heading_slug(hm.group(1))
+            if not base:
+                continue
+            count = slug_counts.get(base, 0)
+            slug_counts[base] = count + 1
+            anchors.add(base if count == 0 else f"{base}-{count}")
+
+    return anchors
+
+
+def strip_fenced_code_blocks(md_text: str) -> str:
+    out: list[str] = []
+    in_fence = False
+    for line in md_text.splitlines():
+        stripped = line.lstrip()
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_fence = not in_fence
+            out.append("")
+            continue
+        out.append("" if in_fence else line)
+    return "\n".join(out)
+
+
+def validate_markdown_links_and_anchors(
+    pending_receipt_path: Path | None = None,
+) -> dict[str, object]:
+    docs_md_rels = sorted(
+        p.relative_to(REPO_ROOT).as_posix()
+        for p in (CHALMERS_ROOT / "docs").glob("*.md")
+    )
+    all_md_rels: list[str] = []
+    for rel in (*LINK_CHECK_EXPLICIT_FILES, *docs_md_rels):
+        if rel not in all_md_rels:
+            all_md_rels.append(rel)
+
+    anchor_cache: dict[Path, set[str]] = {}
+    total_relative_links = 0
+
+    link_re = re.compile(r"(?<!!)\[[^\]]+\]\(([^)]+)\)")
+
+    for rel in all_md_rels:
+        md_path = (REPO_ROOT / rel).resolve()
+        if not md_path.exists():
+            raise PackageGateError(f"Missing Markdown file for link validation: {rel}")
+        anchor_cache[md_path] = collect_markdown_anchors(
+            md_path, check_unique_html_ids=True
+        )
+
+        un_fenced = strip_fenced_code_blocks(md_path.read_text(encoding="utf-8"))
+        for line_no, line in enumerate(un_fenced.splitlines(), 1):
+            line_no_inline_code = re.sub(r"`[^`]*`", "CODE", line)
+            for match in link_re.finditer(line_no_inline_code):
+                raw_target = match.group(1).strip()
+                if not raw_target or raw_target.startswith(
+                    ("http://", "https://", "mailto:")
+                ):
+                    continue
+                total_relative_links += 1
+                path_part, has_hash, fragment = raw_target.partition("#")
+                target_path = (
+                    (md_path.parent / path_part).resolve()
+                    if path_part
+                    else md_path
+                )
+                if not target_path.exists() and target_path != pending_receipt_path:
+                    raise PackageGateError(
+                        f"Broken relative link in {rel}:{line_no} -> {raw_target}"
+                    )
+                if has_hash and fragment:
+                    if target_path.suffix.lower() != ".md":
+                        raise PackageGateError(
+                            f"Unexpected anchor on non-Markdown target in {rel}:{line_no} -> {raw_target}"
+                        )
+                    if target_path not in anchor_cache:
+                        anchor_cache[target_path] = collect_markdown_anchors(
+                            target_path, check_unique_html_ids=False
+                        )
+                    if fragment not in anchor_cache[target_path]:
+                        raise PackageGateError(
+                            f"Missing target anchor #{fragment} in {rel}:{line_no} -> {raw_target}"
+                        )
+
+    return {
+        "markdown_files_checked": all_md_rels,
+        "relative_links_verified": total_relative_links,
+    }
+
+
+def scan_claim_hygiene_and_terms() -> dict[str, object]:
+    for rel in CLAIM_HYGIENE_MARKDOWN_FILES:
+        path = REPO_ROOT / rel
+        if not path.exists():
+            raise PackageGateError(f"Missing Markdown file for hygiene scan: {rel}")
+        text = path.read_text(encoding="utf-8")
+        lines = text.splitlines()
+
+        for pat in FORBIDDEN_CLAIM_HYGIENE_PATTERNS:
+            for m in re.finditer(pat, text, flags=re.IGNORECASE):
+                line_idx = text[: m.start()].count("\n")
+                snippet = lines[line_idx].strip() if line_idx < len(lines) else ""
+                raise PackageGateError(
+                    f"Claim Hygiene violation in {rel}:{line_idx + 1} ({m.group(0)!r}): {snippet}"
+                )
+
+        for pat in FORBIDDEN_TERMS_PATTERNS:
+            for m in re.finditer(pat, text, flags=re.IGNORECASE):
+                line_idx = text[: m.start()].count("\n")
+                snippet = lines[line_idx].strip() if line_idx < len(lines) else ""
+                raise PackageGateError(
+                    f"Terms lexicon violation in {rel}:{line_idx + 1} ({m.group(0)!r}): {snippet}"
+                )
+
+    return {
+        "files_scanned": list(CLAIM_HYGIENE_MARKDOWN_FILES),
+        "claim_hygiene_pattern_count": len(FORBIDDEN_CLAIM_HYGIENE_PATTERNS),
+        "terms_pattern_count": len(FORBIDDEN_TERMS_PATTERNS),
+        "forbidden_claim_hygiene_hits": 0,
+        "forbidden_terms_lexicon_hits": 0,
+    }
+
+
+def run_all_python_suites(verify_history: bool) -> dict[str, object]:
+    py = sys.executable
+    commands: list[tuple[str, list[str]]] = [
+        (
+            "verify_paper.py",
+            [py, "experiments/chalmers/code/python/verify_paper.py", "-v"],
+        ),
+        (
+            "correction_carriers.py",
+            [py, "experiments/chalmers/code/python/correction_carriers.py"],
+        ),
+        (
+            "classical_control.py",
+            [py, "experiments/chalmers/code/python/classical_control.py"],
+        ),
+        (
+            "reunion_replay.py",
+            [
+                py,
+                "experiments/chalmers/sources/gerunds_reunion_astra/code/python/replay.py",
+            ],
+        ),
+        (
+            "reunion_unittest_suite",
+            [
+                py,
+                "-m",
+                "unittest",
+                "discover",
+                "-s",
+                "experiments/chalmers/sources/gerunds_reunion_astra/code/python",
+                "-p",
+                "test_*.py",
+                "-v",
+            ],
+        ),
+    ]
+
+    check_paper_cmd = [
+        py,
+        "experiments/chalmers/sources/gerunds_reunion_astra/tools/check_paper.py",
+    ]
+    if verify_history:
+        check_paper_cmd.append("--verify-history")
+    commands.append(("reunion_check_paper.py", check_paper_cmd))
+
+    commands.extend(
+        [
+            (
+                "unified_ghz_bell_probe.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
+                    "-v",
+                ],
+            ),
+            (
+                "self_awareness_revision_audit.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/self_awareness_revision_audit.py",
+                    "-v",
+                ],
+            ),
+        ]
+    )
+
+    executed: list[dict[str, object]] = []
+    reunion_claim_rows_verified = 0
+    for label, argv in commands:
+        res = run_checked_command(label, argv, REPO_ROOT)
+        if label == "reunion_check_paper.py":
+            m = re.search(r"Verified\s+(\d+)\s+claim rows", str(res["stdout"]))
+            if m:
+                reunion_claim_rows_verified = int(m.group(1))
+        executed.append(
+            {
+                "label": label,
+                "command": " ".join(
+                    ["py -3.12" if i == 0 else part for i, part in enumerate(argv)]
+                ),
+                "exit_code": 0,
+            }
+        )
+
+    return {
+        "suites_executed": len(executed),
+        "verify_history_enabled": verify_history,
+        "reunion_archive_claim_rows_verified": reunion_claim_rows_verified,
+        "suites": executed,
+    }
+
+
+def compute_tracked_sha256() -> dict[str, str]:
+    digests: dict[str, str] = {}
+    for rel in TRACKED_PACKAGE_FILES:
+        path = REPO_ROOT / rel
+        if not path.exists():
+            raise PackageGateError(f"Tracked package file missing: {rel}")
+        digests[rel] = sha256_file(path)
+    return digests
+
+
+def build_deterministic_summary(
+    python_suites: dict[str, object],
+    ast_gate: dict[str, object],
+    wave2_receipts: dict[str, object],
+    lean_gate: dict[str, object],
+    ledger_summary: dict[str, object],
+    link_summary: dict[str, object],
+    hygiene_summary: dict[str, object],
+) -> dict[str, object]:
+    # Normalize suite summary independent of --verify-history flag toggle on check_paper.py
+    return {
+        "python_suites_count": python_suites["suites_executed"],
+        "reunion_archive_claim_rows_verified": python_suites[
+            "reunion_archive_claim_rows_verified"
+        ],
+        "zero_float_ast": ast_gate,
+        "wave2_receipt_bindings": wave2_receipts,
+        "standalone_lean4": lean_gate,
+        "unified_claim_ledger": ledger_summary,
+        "markdown_links_and_anchors": link_summary,
+        "claim_hygiene_and_terms_gate": hygiene_summary,
+    }
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--verify-history",
+        action="store_true",
+        help="Verify historical Git blobs in sources/gerunds_reunion_astra/tools/check_paper.py.",
+    )
+    parser.add_argument(
+        "--write-receipt",
+        nargs="?",
+        const=str(DEFAULT_RECEIPT_PATH),
+        default=None,
+        help="Write (or overwrite) the unified package receipt JSON.",
+    )
+    parser.add_argument(
+        "--claims-json",
+        action="store_true",
+        help="Print parsed unified claim rows as JSON after passing all gates.",
+    )
+    args = parser.parse_args(argv)
+
+    try:
+        pending_receipt = (
+            Path(args.write_receipt).resolve()
+            if args.write_receipt is not None
+            else None
+        )
+        ast_gate = check_zero_float_ast()
+        claims, ledger_summary = parse_and_validate_claim_ledger()
+        link_summary = validate_markdown_links_and_anchors(
+            pending_receipt_path=pending_receipt
+        )
+        hygiene_summary = scan_claim_hygiene_and_terms()
+        python_suites = run_all_python_suites(verify_history=args.verify_history)
+        wave2_receipts = verify_wave2_python_receipts()
+        lean_gate = check_standalone_lean_modules()
+        tracked_sha256 = compute_tracked_sha256()
+        det_summary = build_deterministic_summary(
+            python_suites=python_suites,
+            ast_gate=ast_gate,
+            wave2_receipts=wave2_receipts,
+            lean_gate=lean_gate,
+            ledger_summary=ledger_summary,
+            link_summary=link_summary,
+            hygiene_summary=hygiene_summary,
+        )
+
+        if pending_receipt is not None:
+            receipt_path = pending_receipt
+            cmd_parts = [
+                "py -3.12",
+                "experiments/chalmers/code/python/check_unified_package.py",
+                "--write-receipt",
+            ]
+            if args.verify_history:
+                cmd_parts.append("--verify-history")
+            payload = {
+                "AuthorityEffect": "None",
+                "schema": "omega_codex.chalmers.unified_package_receipt.v1",
+                "status": "PASS",
+                "generated_at_utc": datetime.now(timezone.utc).strftime(
+                    "%Y-%m-%dT%H:%M:%SZ"
+                ),
+                "command_line": " ".join(cmd_parts),
+                "git_commit": git_head(REPO_ROOT),
+                "python_version": platform.python_version(),
+                "verify_history_checked": bool(args.verify_history),
+                "tracked_file_count": len(tracked_sha256),
+                "tracked_sha256": tracked_sha256,
+                "verification_summary": det_summary,
+            }
+            receipt_path.parent.mkdir(parents=True, exist_ok=True)
+            receipt_path.write_text(
+                json.dumps(payload, indent=2) + "\n", encoding="utf-8"
+            )
+            validate_markdown_links_and_anchors(pending_receipt_path=None)
+            receipt_mode_msg = (
+                f"Wrote receipt: {receipt_path.relative_to(REPO_ROOT).as_posix()}"
+            )
+        else:
+            if not DEFAULT_RECEIPT_PATH.exists():
+                raise PackageGateError(
+                    "Missing evidence/unified_package_receipt.json (run with --write-receipt to initialize)"
+                )
+            existing = json.loads(DEFAULT_RECEIPT_PATH.read_text(encoding="utf-8"))
+            if existing.get("status") != "PASS":
+                raise PackageGateError(
+                    "evidence/unified_package_receipt.json status != PASS"
+                )
+            if existing.get("tracked_sha256") != tracked_sha256:
+                raise PackageGateError(
+                    "Tracked file SHA-256 mismatch against evidence/unified_package_receipt.json"
+                )
+            if existing.get("verification_summary") != det_summary:
+                raise PackageGateError(
+                    "Verification summary mismatch against evidence/unified_package_receipt.json"
+                )
+            receipt_sha = sha256_file(DEFAULT_RECEIPT_PATH)
+            receipt_mode_msg = (
+                f"Verified existing receipt: evidence/unified_package_receipt.json "
+                f"(sha256={receipt_sha[:16]}...)"
+            )
+
+    except PackageGateError as exc:
+        sys.stderr.write(f"UNIFIED PACKAGE CHECK FAILED: {exc}\n")
+        return 1
+
+    if args.claims_json:
+        print(json.dumps(claims, indent=2))
+        return 0
+
+    print("status: PASS")
+    print(
+        f"Python suites passed: {python_suites['suites_executed']}/8 "
+        f"(verify_history={args.verify_history}, "
+        f"reunion_claims={python_suites['reunion_archive_claim_rows_verified']})"
+    )
+    print(
+        f"Zero-float AST gate passed: {len(ast_gate['files_checked'])}/3 Python verifiers"
+    )
+    print(
+        f"Standalone Lean 4.33.0 passed: {lean_gate['module_count']} modules, "
+        f"{lean_gate['theorem_count']} public theorems "
+        f"({lean_gate['axiom_free_theorem_count']} [], "
+        f"{lean_gate['propext_only_theorem_count']} [propext], "
+        f"{lean_gate['propext_and_quot_sound_theorem_count']} [propext, Quot.sound], "
+        f"0 Classical.choice, 0 sorryAx)"
+    )
+    print(
+        f"Unified claim ledger verified: {ledger_summary['claim_count']} rows across "
+        f"{len(ledger_summary['status_counts'])} statuses"
+    )
+    print(
+        f"Markdown links & anchors verified: {link_summary['relative_links_verified']} "
+        f"relative links across {len(link_summary['markdown_files_checked'])} files"
+    )
+    print(
+        f"Claim Hygiene & Terms scan passed: 0 violations across "
+        f"{len(hygiene_summary['files_scanned'])} newly authored/edited Markdown files"
+    )
+    print(f"Receipt custody: {receipt_mode_msg}")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

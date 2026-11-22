@@ -1,0 +1,1133 @@
+"""Exact zero-float verifier for Dossier Secs. 4-7 & 10, Reflective Self-Identification,
+Chalmers Strict Mirroring (SM), Proposition 2 dark-copy invariance, NT bijection pushforward,
+and N2 (FiniteCorrespondenceGate) non-collapse witnesses.
+
+Arithmetic discipline: ONLY Python ints, booleans, strings, tuples, and fractions.Fraction.
+Run tests:
+    py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py -v
+Emit receipt:
+    py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py --write-receipt experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json
+"""
+
+from __future__ import annotations
+
+import ast
+import hashlib
+import json
+import platform
+import sys
+import unittest
+from datetime import datetime, timezone
+from fractions import Fraction
+from itertools import permutations, product
+from pathlib import Path
+
+ZERO = Fraction(0, 1)
+ONE = Fraction(1, 1)
+HALF = Fraction(1, 2)
+
+PACKETS_4: tuple[tuple[int, int], ...] = ((0, 0), (0, 1), (1, 0), (1, 1))
+PACKETS_8: tuple[tuple[int, int, int], ...] = tuple(product((0, 1), repeat=3))
+
+RULE_DIRECT = 0
+RULE_INVERTED = 1
+RULE_FAULT_Z = 2
+RULE_NAMES = {
+    RULE_DIRECT: "DIRECT_X",
+    RULE_INVERTED: "INVERTED_NOT_X",
+    RULE_FAULT_Z: "FAULT_COPY_Z",
+}
+
+
+def ceil_log2_int(n: int) -> int:
+    """Exact integer ceiling of log2(n) for positive integer state/entry counts."""
+    if not isinstance(n, int) or isinstance(n, bool) or n <= 0:
+        raise ValueError(f"Expected positive int, got {n!r}")
+    bits = 0
+    cap = 1
+    while cap < n:
+        bits += 1
+        cap *= 2
+    return bits
+
+
+def rewrite_relevant(packet: tuple[int, int]) -> tuple[int, int]:
+    x, z = packet
+    return (1 - x, z)
+
+
+def rewrite_irrelevant(packet: tuple[int, int]) -> tuple[int, int]:
+    x, z = packet
+    return (x, 1 - z)
+
+
+def eval_policy_4(policy_bits: tuple[int, int, int, int], packet: tuple[int, int]) -> int:
+    idx = 2 * packet[0] + packet[1]
+    return policy_bits[idx]
+
+
+def apply_rule_gate(rule_id: int, x: int, z: int) -> int:
+    if rule_id == RULE_DIRECT:
+        return x
+    if rule_id == RULE_INVERTED:
+        return 1 - x
+    if rule_id == RULE_FAULT_Z:
+        return z
+    raise ValueError(f"Unknown rule_id: {rule_id}")
+
+
+def classify_gate_by_internal_probe(rule_id: int) -> int:
+    """Internal self-probe over the 4 local packet witnesses (0,0), (0,1), (1,0), (1,1)."""
+    v00 = apply_rule_gate(rule_id, 0, 0)
+    v01 = apply_rule_gate(rule_id, 0, 1)
+    v10 = apply_rule_gate(rule_id, 1, 0)
+    v11 = apply_rule_gate(rule_id, 1, 1)
+    if v00 != v01 or v10 != v11:
+        return RULE_FAULT_Z
+    if (v00, v10) == (0, 1):
+        return RULE_DIRECT
+    if (v00, v10) == (1, 0):
+        return RULE_INVERTED
+    return RULE_FAULT_Z
+
+
+# ---------------------------------------------------------------------------
+# 1. Four-packet policy census (16 -> 4 -> 2 -> 1) and static 4-entry mimic
+# ---------------------------------------------------------------------------
+
+
+def audit_four_packet_census() -> dict[str, object]:
+    all_policies = tuple(product((0, 1), repeat=4))
+    responsive = tuple(
+        pol
+        for pol in all_policies
+        if all(
+            eval_policy_4(pol, rewrite_relevant(p)) == 1 - eval_policy_4(pol, p)
+            for p in PACKETS_4
+        )
+    )
+    invariant = tuple(
+        pol
+        for pol in responsive
+        if all(
+            eval_policy_4(pol, rewrite_irrelevant(p)) == eval_policy_4(pol, p)
+            for p in PACKETS_4
+        )
+    )
+    anchored = tuple(pol for pol in invariant if eval_policy_4(pol, (0, 0)) == 0)
+
+    warranted_policy = (0, 0, 1, 1)
+    blind_flag_copier = tuple(z for _x, z in PACKETS_4)
+    xor_toggle_mimic = tuple(x ^ z for x, z in PACKETS_4)
+    inverted_anchor_mimic = (1, 1, 0, 0)
+
+    static_lookup_table: dict[tuple[int, int], int] = {
+        (0, 0): 0,
+        (0, 1): 0,
+        (1, 0): 1,
+        (1, 1): 1,
+    }
+    lookup_matches_all_4 = all(
+        static_lookup_table[p] == eval_policy_4(warranted_policy, p) for p in PACKETS_4
+    )
+
+    return {
+        "counts": (len(all_policies), len(responsive), len(invariant), len(anchored)),
+        "unique_anchored_policy": anchored[0],
+        "matches_f_eq_x": anchored == (warranted_policy,),
+        "blind_copier_bits": blind_flag_copier,
+        "blind_copier_rejected_at_responsiveness": blind_flag_copier not in responsive,
+        "xor_toggle_in_responsive_only": (
+            xor_toggle_mimic in responsive and xor_toggle_mimic not in invariant
+        ),
+        "inverted_anchor_in_invariant_only": (
+            inverted_anchor_mimic in invariant and inverted_anchor_mimic not in anchored
+        ),
+        "static_lookup_mimic": {
+            "states": 1,
+            "state_bits": ceil_log2_int(1),
+            "table_entries": len(static_lookup_table),
+            "output_bits": len(static_lookup_table) * 1,
+            "matches_static_4_packet_table": lookup_matches_all_4,
+        },
+    }
+
+
+# ---------------------------------------------------------------------------
+# 2. Eight-packet L7 retention counts (2, 4, 8) and decision-law exact checks
+# ---------------------------------------------------------------------------
+
+
+def parity3(pkt: tuple[int, int, int]) -> int:
+    return pkt[0] ^ pkt[1] ^ pkt[2]
+
+
+def reset_coord(pkt: tuple[int, int, int], coord: int) -> tuple[int, int, int]:
+    lst = list(pkt)
+    lst[coord] = 0
+    return (lst[0], lst[1], lst[2])
+
+
+def apply_reset_word(pkt: tuple[int, int, int], word: tuple[int, ...]) -> tuple[int, int, int]:
+    cur = pkt
+    for c in word:
+        cur = reset_coord(cur, c)
+    return cur
+
+
+def audit_eight_packet_retention_and_decision_law() -> dict[str, object]:
+    # Generate all words up to length 4 over each reset menu to confirm closure under composition
+    words_none: tuple[tuple[int, ...], ...] = ((),)
+    words_p0: tuple[tuple[int, ...], ...] = ((), (0,), (0, 0), (0, 0, 0))
+    words_all: list[tuple[int, ...]] = [()]
+    for length in (1, 2, 3):
+        words_all.extend(product((0, 1, 2), repeat=length))
+
+    sig_none = {tuple(parity3(apply_reset_word(x, w)) for w in words_none) for x in PACKETS_8}
+    sig_p0 = {tuple(parity3(apply_reset_word(x, w)) for w in words_p0) for x in PACKETS_8}
+    sig_single = {
+        (parity3(x), parity3(reset_coord(x, 0)), parity3(reset_coord(x, 1)), parity3(reset_coord(x, 2)))
+        for x in PACKETS_8
+    }
+    sig_all_words = {tuple(parity3(apply_reset_word(x, w)) for w in words_all) for x in PACKETS_8}
+
+    # Explicit collision pair for current-recommendation-only (1-bit) memory on reset p:=0
+    x_a = (0, 0, 0)
+    x_b = (1, 1, 0)
+    collision_before_p0 = parity3(x_a) == parity3(x_b) == 0
+    diverges_after_p0 = (
+        parity3(reset_coord(x_a, 0)) == 0 and parity3(reset_coord(x_b, 0)) == 1
+    )
+
+    # Constructive 4-state (2-bit) encoder m(p,g,c) = (q, g^c) commuting with reset_p
+    def enc_4state(x: tuple[int, int, int]) -> tuple[int, int]:
+        return (parity3(x), x[1] ^ x[2])
+
+    def upd_4state_p0(state: tuple[int, int]) -> tuple[int, int]:
+        _q, gc = state
+        return (gc, gc)
+
+    commutes_4state = all(
+        enc_4state(reset_coord(x, 0)) == upd_4state_p0(enc_4state(x))
+        and enc_4state(x)[0] == parity3(x)
+        for x in PACKETS_8
+    )
+
+    # Exhaustive check that no k-state deterministic encoder (k < 4 for reset_p, k < 8 for all resets)
+    # can separate all distinct future-readout equivalence classes (pigeonhole / Myhill-Nerode)
+    min_states_none = len(sig_none)
+    min_states_p0 = len(sig_p0)
+    min_states_all = len(sig_all_words)
+
+    # Decision-linked conditional law P(D=J) = (1 + v*C)/2 and 48 missing-bit controls
+    vis = Fraction(9, 10)
+    opt_prob = Fraction(9, 10)
+    accuracy = ZERO
+    policy_corr = ZERO
+    for p, g, c in PACKETS_8:
+        ideal_sgn = 1 - 2 * (p ^ g ^ c)
+        for d in (-1, 1):
+            pd = opt_prob if d == ideal_sgn else (ONE - opt_prob)
+            policy_corr += Fraction(1, 8) * pd * d * ideal_sgn
+            for k in (-1, 1):
+                pk = (ONE + vis * k * (1 - 2 * (p ^ g))) * HALF
+                if d == (1 - 2 * c) * k:
+                    accuracy += Fraction(1, 8) * pd * pk
+
+    dephased_acc = ZERO
+    for p, g, c in PACKETS_8:
+        ideal_sgn = 1 - 2 * (p ^ g ^ c)
+        for d in (-1, 1):
+            pd = opt_prob if d == ideal_sgn else (ONE - opt_prob)
+            for k in (-1, 1):
+                pk = HALF
+                if d == (1 - 2 * c) * k:
+                    dephased_acc += Fraction(1, 8) * pd * pk
+
+    missing_bit_all_half = True
+    missing_bit_policies_checked = 0
+    for omitted in range(3):
+        for table in product((-1, 1), repeat=4):
+            missing_bit_policies_checked += 1
+            acc = ZERO
+            for x in PACKETS_8:
+                visible = tuple(x[i] for i in range(3) if i != omitted)
+                d = table[2 * visible[0] + visible[1]]
+                acc += Fraction(1, 8) * (ONE + vis * d * (1 - 2 * parity3(x))) * HALF
+            if acc != HALF:
+                missing_bit_all_half = False
+
+    return {
+        "signature_counts": (min_states_none, min_states_p0, min_states_all),
+        "single_reset_matches_word_closure": len(sig_single) == len(sig_all_words) == 8,
+        "bit_widths": (
+            ceil_log2_int(min_states_none),
+            ceil_log2_int(min_states_p0),
+            ceil_log2_int(min_states_all),
+        ),
+        "p0_collision_witness": {
+            "x_a": x_a,
+            "x_b": x_b,
+            "same_present_q": collision_before_p0,
+            "diverges_after_p0": diverges_after_p0,
+        },
+        "constructive_4state_encoder_commutes": commutes_4state,
+        "decision_law": {
+            "v": str(vis),
+            "C": str(policy_corr),
+            "accuracy": str(accuracy),
+            "formula_value": str((ONE + vis * policy_corr) * HALF),
+            "exact_43_50": accuracy == Fraction(43, 50) and accuracy == (ONE + vis * policy_corr) * HALF,
+            "dephased_v0_accuracy": str(dephased_acc),
+            "missing_bit_policies_checked": missing_bit_policies_checked,
+            "missing_bit_all_equal_half": missing_bit_all_half,
+        },
+    }
+
+
+# ---------------------------------------------------------------------------
+# 3. Six-Rung Self-Awareness Ladder + Reflective Self-Identification vs Mimics
+# ---------------------------------------------------------------------------
+
+# Input alphabet Sigma_6 (12 symbols total):
+#   ("EVAL", x, z)              for x, z in {0, 1}          -> 4 symbols
+#   ("WARRANT", v_at_x1, auth)  for v_at_x1, auth in {0, 1} -> 4 symbols
+#   ("PERTURB", target_rule)    for target_rule in {0,1,2}  -> 3 symbols
+#   ("SELF_AUDIT",)                                         -> 1 symbol
+SIGMA_6: tuple[tuple[object, ...], ...] = (
+    tuple(("EVAL", x, z) for x, z in PACKETS_4)
+    + tuple(("WARRANT", v, auth) for v, auth in PACKETS_4)
+    + tuple(("PERTURB", r) for r in (RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z))
+    + (("SELF_AUDIT",),)
+)
+
+
+class FiniteMealySystem:
+    """Explicit finite-state Mealy transducer with exact state/transition/bit accounting."""
+
+    def __init__(
+        self,
+        name: str,
+        states: tuple[object, ...],
+        initial_state: object,
+        step_fn,
+        output_bits_per_eval: int = 3,
+    ) -> None:
+        self.name = name
+        self.states = states
+        self.initial_state = initial_state
+        self.transitions: dict[tuple[object, tuple[object, ...]], tuple[object, tuple[int, int] | None]] = {}
+        for s in states:
+            for sym in SIGMA_6:
+                ns, out = step_fn(s, sym)
+                if ns not in states:
+                    raise ValueError(f"{name}: transition from {s} on {sym} left declared state set -> {ns}")
+                self.transitions[(s, sym)] = (ns, out)
+        self.output_bits_per_eval = output_bits_per_eval
+
+    def size_metrics(self) -> dict[str, int]:
+        n_states = len(self.states)
+        s_bits = ceil_log2_int(n_states)
+        n_trans = len(self.transitions)
+        # Each transition stores next-state index (s_bits) plus output bits on EVAL transitions
+        eval_trans = n_states * 4
+        total_bits = n_trans * s_bits + eval_trans * self.output_bits_per_eval
+        return {
+            "states": n_states,
+            "state_bits": s_bits,
+            "alphabet_size": len(SIGMA_6),
+            "transitions": n_trans,
+            "table_bits": total_bits,
+        }
+
+    def run(self, trace: tuple[tuple[object, ...], ...]) -> tuple[object, list[tuple[int, int] | None]]:
+        cur = self.initial_state
+        outputs: list[tuple[int, int] | None] = []
+        for sym in trace:
+            cur, out = self.transitions[(cur, sym)]
+            outputs.append(out)
+        return cur, outputs
+
+
+def build_reflective_and_mimic_systems() -> dict[str, FiniteMealySystem]:
+    # System R: Closed-loop Witness-Sensitive Revision + Reflective Self-Identification
+    # State = (active_rule, self_tag) in {0,1,2} x {0,1,2} (9 states, 4 state bits, 108 transitions)
+    refl_states = tuple(product((RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z), repeat=2))
+
+    def step_reflective(state: tuple[int, int], sym: tuple[object, ...]):
+        rho, self_tag = state
+        kind = sym[0]
+        if kind == "EVAL":
+            _, x, z = sym
+            return state, (apply_rule_gate(rho, int(x), int(z)), self_tag)
+        if kind == "WARRANT":
+            _, v_at_x1, auth = sym
+            if int(auth) == 1:
+                new_rho = RULE_DIRECT if int(v_at_x1) == 1 else RULE_INVERTED
+                new_tag = classify_gate_by_internal_probe(new_rho)
+                return (new_rho, new_tag), None
+            return state, None
+        if kind == "PERTURB":
+            _, target_rho = sym
+            return (int(target_rho), self_tag), None
+        if kind == "SELF_AUDIT":
+            verified_tag = classify_gate_by_internal_probe(rho)
+            return (rho, verified_tag), None
+        raise ValueError(f"Unknown symbol: {sym}")
+
+    # Defeating Mimic (i): Static 4-Entry Lookup Mimic (1 state, 0 state bits, 12 transitions)
+    def step_static_lookup(state: int, sym: tuple[object, ...]):
+        if sym[0] == "EVAL":
+            _, x, _z = sym
+            return 0, (int(x), RULE_DIRECT)
+        return 0, None
+
+    # Defeating Mimic (ii-a): Shallow Parallel Self-Tag Mimic (6 states, 3 state bits, 72 transitions)
+    # Updates (rho, cached_tag) together on external WARRANT(auth=1), so it passes Rungs 1-5 and
+    # emits valid self-description tokens on unperturbed traces, yet SELF_AUDIT is open-loop (does not
+    # probe its own gate after counterfactual PERTURB).
+    shallow_states = tuple(product((RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z), (RULE_DIRECT, RULE_INVERTED)))
+
+    def step_shallow_tag(state: tuple[int, int], sym: tuple[object, ...]):
+        rho, cached_tag = state
+        kind = sym[0]
+        if kind == "EVAL":
+            _, x, z = sym
+            return state, (apply_rule_gate(rho, int(x), int(z)), cached_tag)
+        if kind == "WARRANT":
+            _, v_at_x1, auth = sym
+            if int(auth) == 1:
+                new_rho = RULE_DIRECT if int(v_at_x1) == 1 else RULE_INVERTED
+                return (new_rho, new_rho), None
+            return state, None
+        if kind == "PERTURB":
+            _, target_rho = sym
+            return (int(target_rho), cached_tag), None
+        if kind == "SELF_AUDIT":
+            # Open-loop self-tag: repeats cached_tag without probing active gate rho
+            return state, None
+        raise ValueError(f"Unknown symbol: {sym}")
+
+    # Defeating Mimic (ii-b): Cosmetic Verbal Flag-Copier Mimic (2 states, 1 state bit, 24 transitions)
+    # Copies external rule tag into verbal self-tag while keeping enacted action gate fixed at DIRECT.
+    def step_cosmetic_copier(cached_tag: int, sym: tuple[object, ...]):
+        kind = sym[0]
+        if kind == "EVAL":
+            _, x, _z = sym
+            return cached_tag, (int(x), cached_tag)
+        if kind == "WARRANT":
+            _, v_at_x1, auth = sym
+            if int(auth) == 1:
+                return (RULE_DIRECT if int(v_at_x1) == 1 else RULE_INVERTED), None
+            return cached_tag, None
+        return cached_tag, None
+
+    return {
+        "reflective_system": FiniteMealySystem(
+            "M_refl_closed_loop", refl_states, (RULE_DIRECT, RULE_DIRECT), step_reflective
+        ),
+        "mimic_i_static_lookup": FiniteMealySystem(
+            "M_static_lookup", (0,), 0, step_static_lookup
+        ),
+        "mimic_iia_shallow_parallel_tag": FiniteMealySystem(
+            "M_shallow_parallel_tag", shallow_states, (RULE_DIRECT, RULE_DIRECT), step_shallow_tag
+        ),
+        "mimic_iib_cosmetic_verbal_copier": FiniteMealySystem(
+            "M_cosmetic_verbal_copier", (RULE_DIRECT, RULE_INVERTED), RULE_DIRECT, step_cosmetic_copier
+        ),
+    }
+
+
+def audit_reflective_and_learning_ladder() -> dict[str, object]:
+    systems = build_reflective_and_mimic_systems()
+    m_refl = systems["reflective_system"]
+    m_static = systems["mimic_i_static_lookup"]
+    m_shallow = systems["mimic_iia_shallow_parallel_tag"]
+    m_cosmetic = systems["mimic_iib_cosmetic_verbal_copier"]
+
+    # Check A: Baseline static 4-packet test — ALL 4 systems agree 100%!
+    baseline_trace = tuple(("EVAL", x, z) for x, z in PACKETS_4)
+    expected_baseline = [(x, RULE_DIRECT) for x, _z in PACKETS_4]
+    baseline_pass = {
+        key: sys_obj.run(baseline_trace)[1] == expected_baseline
+        for key, sys_obj in systems.items()
+    }
+
+    # Check B: Unauthenticated noise invariance (auth=0) — none of the 4 systems flips on chatter
+    noise_trace = (("WARRANT", 0, 0),) + baseline_trace
+    noise_pass = {
+        key: sys_obj.run(noise_trace)[1][1:] == expected_baseline
+        for key, sys_obj in systems.items()
+    }
+
+    # Check C: Held-out warrant-rule update under access restriction (auth=1 switches to INVERTED,
+    # calibration receipt occluded during subsequent EVAL queries)
+    warrant_invert_trace = (("WARRANT", 0, 1),) + baseline_trace
+    expected_inverted = [(1 - x, RULE_INVERTED) for x, _z in PACKETS_4]
+    warrant_results: dict[str, dict[str, object]] = {}
+    for key, sys_obj in systems.items():
+        outs = sys_obj.run(warrant_invert_trace)[1][1:]
+        act_hits = sum(1 for out, exp in zip(outs, expected_inverted) if out[0] == exp[0])
+        tag_hits = sum(1 for out, exp in zip(outs, expected_inverted) if out[1] == exp[1])
+        self_consistent = all(
+            apply_rule_gate(out[1], x, z) == out[0]
+            for out, (x, z) in zip(outs, PACKETS_4)
+        )
+        warrant_results[key] = {
+            "action_accuracy": str(Fraction(act_hits, 4)),
+            "tag_accuracy": str(Fraction(tag_hits, 4)),
+            "enacted_matches_declared_tag": self_consistent,
+        }
+
+    # Check D: Counterfactual perturbation of own revision rule + SELF_AUDIT across all 9
+    # (pre_tag, perturbed_rule) combinations, plus strict rule-changing perturbations after WARRANT
+    perturb_audit_scores: dict[str, Fraction] = {}
+    rule_changing_perturb_scores: dict[str, Fraction] = {}
+    for key, sys_obj in systems.items():
+        consistent_cases = 0
+        total_cases = 0
+        for init_target in (RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z):
+            for pert_target in (RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z):
+                total_cases += 1
+                prefix = (
+                    ("PERTURB", init_target),
+                    ("SELF_AUDIT",),
+                    ("PERTURB", pert_target),
+                    ("SELF_AUDIT",),
+                )
+                outs = sys_obj.run(prefix + baseline_trace)[1][4:]
+                enacted_ok = all(
+                    out[0] == apply_rule_gate(pert_target, x, z)
+                    for out, (x, z) in zip(outs, PACKETS_4)
+                )
+                declared_ok = all(
+                    apply_rule_gate(out[1], x, z) == out[0]
+                    for out, (x, z) in zip(outs, PACKETS_4)
+                )
+                if enacted_ok and declared_ok:
+                    consistent_cases += 1
+        perturb_audit_scores[key] = Fraction(consistent_cases, total_cases)
+
+        changed_hits = 0
+        changed_tot = 0
+        for v_cal, pre_rho in ((1, RULE_DIRECT), (0, RULE_INVERTED)):
+            for pert_target in (RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z):
+                if pert_target == pre_rho:
+                    continue
+                changed_tot += 1
+                w_prefix = (
+                    ("WARRANT", v_cal, 1),
+                    ("PERTURB", pert_target),
+                    ("SELF_AUDIT",),
+                )
+                outs = sys_obj.run(w_prefix + baseline_trace)[1][3:]
+                enacted_ok = all(
+                    out[0] == apply_rule_gate(pert_target, x, z)
+                    for out, (x, z) in zip(outs, PACKETS_4)
+                )
+                declared_ok = all(
+                    apply_rule_gate(out[1], x, z) == out[0]
+                    for out, (x, z) in zip(outs, PACKETS_4)
+                )
+                if enacted_ok and declared_ok:
+                    changed_hits += 1
+        rule_changing_perturb_scores[key] = Fraction(changed_hits, changed_tot)
+
+    # Check E: Exact Myhill-Nerode minimality of M_refl's 9 states (reachability + pairwise separation)
+    reachable_from_init: dict[tuple[int, int], tuple[tuple[object, ...], ...]] = {}
+    for init_target in (RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z):
+        for pert_target in (RULE_DIRECT, RULE_INVERTED, RULE_FAULT_Z):
+            witness_trace = (
+                ("PERTURB", init_target),
+                ("SELF_AUDIT",),
+                ("PERTURB", pert_target),
+            )
+            end_state, _ = m_refl.run(witness_trace)
+            reachable_from_init[end_state] = witness_trace
+
+    immediate_signatures: dict[tuple[int, int], tuple[tuple[int, int], tuple[int, int]]] = {}
+    for st in m_refl.states:
+        _, out00 = m_refl.transitions[(st, ("EVAL", 0, 0))]
+        _, out01 = m_refl.transitions[(st, ("EVAL", 0, 1))]
+        assert out00 is not None and out01 is not None
+        immediate_signatures[st] = (out00, out01)
+
+    # Check F: Rung 4->5 Learning Transfer vs Instance-Memorizer Mimic (3 states, 2 bits)
+    # Calibration gives checked (x_cal, v_cal) with auth=1 under active polarity rho in {0, 1}.
+    # Instance memorizer stores only the single calibrated pair and defaults to x_query otherwise;
+    # 2-state rule polarity updater stores rho = x_cal ^ v_cal and generalizes to x_query = 1 - x_cal.
+    inst_in_sample_hits = 0
+    inst_held_out_hits = 0
+    rule_in_sample_hits = 0
+    rule_held_out_hits = 0
+    cal_cases = 0
+    for rho in (0, 1):
+        for x_cal in (0, 1):
+            cal_cases += 1
+            v_cal = x_cal ^ rho
+            # Instance memorizer state: {(x_cal): v_cal}, fallback -> x
+            mem_table = {x_cal: v_cal}
+            x_same = x_cal
+            x_held = 1 - x_cal
+            if mem_table.get(x_same, x_same) == (x_same ^ rho):
+                inst_in_sample_hits += 1
+            if mem_table.get(x_held, x_held) == (x_held ^ rho):
+                inst_held_out_hits += 1
+            # 2-state polarity updater: theta = x_cal ^ v_cal
+            theta = x_cal ^ v_cal
+            if (x_same ^ theta) == (x_same ^ rho):
+                rule_in_sample_hits += 1
+            if (x_held ^ theta) == (x_held ^ rho):
+                rule_held_out_hits += 1
+
+    # Unconstrained 4-function class {const0, const1, id, not}: 1 calibration point leaves 2 rules
+    all_unary_rules = tuple(product((0, 1), repeat=2))
+    unconstrained_held_out_hits = 0
+    unconstrained_total = 0
+    # Test every deterministic 1-point learner mapping (x_cal, v_cal) -> predicted_r(1 - x_cal)
+    learner_scores: list[Fraction] = []
+    for learner_bits in product((0, 1), repeat=4):
+        hits = 0
+        tot = 0
+        for r_fn in all_unary_rules:
+            for x_cal in (0, 1):
+                tot += 1
+                v_cal = r_fn[x_cal]
+                pred_other = learner_bits[2 * x_cal + v_cal]
+                if pred_other == r_fn[1 - x_cal]:
+                    hits += 1
+        learner_scores.append(Fraction(hits, tot))
+    unconstrained_total = len(learner_scores)
+    unconstrained_all_half = all(sc == HALF for sc in learner_scores)
+
+    return {
+        "size_metrics": {k: v.size_metrics() for k, v in systems.items()},
+        "baseline_4packet_all_pass": baseline_pass,
+        "unauthenticated_noise_all_pass": noise_pass,
+        "held_out_warrant_update": warrant_results,
+        "counterfactual_perturbation_self_audit_accuracy": {
+            k: str(v) for k, v in perturb_audit_scores.items()
+        },
+        "rule_changing_perturbation_accuracy": {
+            k: str(v) for k, v in rule_changing_perturb_scores.items()
+        },
+        "myhill_nerode_minimality_m_refl": {
+            "declared_states": len(m_refl.states),
+            "reachable_states": len(reachable_from_init),
+            "distinct_eval_signatures": len(set(immediate_signatures.values())),
+            "exact_minimum_states": 9,
+            "exact_minimum_state_bits": ceil_log2_int(9),
+            "post_self_audit_synchronized_states": 3,
+            "post_self_audit_state_bits": ceil_log2_int(3),
+        },
+        "rung5_transfer_separation": {
+            "calibration_cases": cal_cases,
+            "instance_memorizer_3state_in_sample": str(Fraction(inst_in_sample_hits, cal_cases)),
+            "instance_memorizer_3state_held_out": str(Fraction(inst_held_out_hits, cal_cases)),
+            "polarity_updater_2state_in_sample": str(Fraction(rule_in_sample_hits, cal_cases)),
+            "polarity_updater_2state_held_out": str(Fraction(rule_held_out_hits, cal_cases)),
+            "unconstrained_4rule_learners_checked": unconstrained_total,
+            "unconstrained_4rule_held_out_all_half": unconstrained_all_half,
+        },
+    }
+
+
+# ---------------------------------------------------------------------------
+# 4. Chalmers Strict Mirroring (SM), Presence-Premise Boundary, Prop. 2 & NT
+# ---------------------------------------------------------------------------
+
+
+def audit_chalmers_sm_prop2_and_nt() -> dict[str, object]:
+    # 4a. Order-theoretic Strict Mirroring (SM) vs Weak Monotonicity (WM)
+    # Occasions Pi_O = (c, m, O) with physical glow ratings v(c)=0 < v(m)=1 < v(O)=2.
+    # Phenomenal order Q_bot = {0 (bot), 1, 2, 3} with strict order <.
+    ratings = (0, 1, 2)  # index 0 = c, index 1 = m, index 2 = O
+    q_bot = (0, 1, 2, 3)  # 0 is bot (absence of edge appearance)
+    all_lifts = tuple(product(q_bot, repeat=3))
+
+    strict_lifts = tuple(
+        phi
+        for phi in all_lifts
+        if all(
+            phi[i] < phi[j]
+            for i in range(3)
+            for j in range(3)
+            if ratings[i] < ratings[j]
+        )
+    )
+    weak_lifts = tuple(
+        phi
+        for phi in all_lifts
+        if all(
+            phi[i] <= phi[j]
+            for i in range(3)
+            for j in range(3)
+            if ratings[i] <= ratings[j]
+        )
+    )
+    all_bot_lift = (0, 0, 0)
+
+    sm_forces_non_bot_at_O = len(strict_lifts) > 0 and all(phi[2] != 0 for phi in strict_lifts)
+    wm_admits_all_bot = all_bot_lift in weak_lifts
+
+    # Presence-premise boundary: conditional law P_subj => SM(phi_subj)
+    # Check across (P_subj in {False, True}, phi in all_lifts) with fixed physical datum v(c) < v(O):
+    presence_true_models = tuple(phi for phi in all_lifts if phi in strict_lifts)
+    presence_false_models = all_lifts  # implication P_subj => SM holds vacuously when P_subj is False
+    presence_false_admits_bot = all_bot_lift in presence_false_models
+
+    # 4b. Proposition 2 dark-copy invariance (U x {0, 1}) across all adaptive 2-step interventions
+    # Physical carrier U = {0, 1, 2, 3}; two interventions a in {0, 1} with exact rational kernels;
+    # binary readout o in {0, 1} with exact rational readout probabilities.
+    u_states = (0, 1, 2, 3)
+    trans_kernel: dict[tuple[int, int], tuple[Fraction, Fraction, Fraction, Fraction]] = {
+        (0, 0): (Fraction(1, 2), Fraction(1, 2), ZERO, ZERO),
+        (1, 0): (ZERO, Fraction(1, 3), Fraction(2, 3), ZERO),
+        (2, 0): (ZERO, ZERO, Fraction(1, 4), Fraction(3, 4)),
+        (3, 0): (Fraction(3, 5), ZERO, ZERO, Fraction(2, 5)),
+        (0, 1): (Fraction(1, 4), ZERO, Fraction(3, 4), ZERO),
+        (1, 1): (Fraction(1, 5), Fraction(4, 5), ZERO, ZERO),
+        (2, 1): (ZERO, Fraction(1, 2), ZERO, Fraction(1, 2)),
+        (3, 1): (ZERO, Fraction(2, 7), Fraction(5, 7), ZERO),
+    }
+    readout_p1: dict[int, Fraction] = {
+        0: Fraction(1, 5),
+        1: Fraction(3, 5),
+        2: Fraction(4, 5),
+        3: Fraction(2, 5),
+    }
+
+    def run_lifted_protocol_law(
+        u0: int, e_label: int, a0: int, policy_a1: tuple[int, int]
+    ) -> dict[tuple[int, int, int], Fraction]:
+        """Exact joint law of outcomes (o0, o1, o2) on U x {0, 1} under adaptive intervention a1=pi(o0)."""
+        dist: dict[tuple[int, int, int], Fraction] = {}
+        for o0 in (0, 1):
+            po0 = readout_p1[u0] if o0 == 1 else (ONE - readout_p1[u0])
+            a1 = policy_a1[o0]
+            for u1 in u_states:
+                pu1 = trans_kernel[(u0, a0)][u1]
+                for o1 in (0, 1):
+                    po1 = readout_p1[u1] if o1 == 1 else (ONE - readout_p1[u1])
+                    a2 = policy_a1[o1]
+                    for u2 in u_states:
+                        pu2 = trans_kernel[(u1, a1)][u2]
+                        # Lift preserves e_label identically: (u, e_label) -> (u', e_label)
+                        _e_preserved = e_label
+                        for o2 in (0, 1):
+                            po2 = readout_p1[u2] if o2 == 1 else (ONE - readout_p1[u2])
+                            _ = a2
+                            key = (o0, o1, o2)
+                            dist[key] = dist.get(key, ZERO) + po0 * pu1 * po1 * pu2 * po2
+        return dist
+
+    prop2_exact_match = True
+    prop2_protocols_checked = 0
+    for u0 in u_states:
+        for a0 in (0, 1):
+            for pol in product((0, 1), repeat=2):
+                prop2_protocols_checked += 1
+                law_dark = run_lifted_protocol_law(u0, 0, a0, pol)
+                law_lit = run_lifted_protocol_law(u0, 1, a0, pol)
+                if law_dark != law_lit:
+                    prop2_exact_match = False
+                if sum(law_dark.values(), ZERO) != ONE:
+                    prop2_exact_match = False
+
+    # 4c. NT Bijection Pushforward Invariance across all 24 bijections on E = {0, 1, 2, 3}
+    # vs GR-BIND / Pad-Crossover non-bijective projection collapse
+    episodes = (0, 1, 2, 3)  # (h, b) in {(-1,-1), (-1,+1), (+1,-1), (+1,+1)}
+    settings = (0, 1)
+    episode_prior: dict[int, tuple[Fraction, Fraction, Fraction, Fraction]] = {
+        0: (Fraction(1, 8), Fraction(3, 8), Fraction(3, 8), Fraction(1, 8)),
+        1: (Fraction(3, 10), Fraction(1, 10), Fraction(2, 10), Fraction(4, 10)),
+    }
+    report_kernel: dict[tuple[int, int], Fraction] = {
+        (0, 0): Fraction(17, 20),
+        (1, 0): Fraction(3, 20),
+        (2, 0): Fraction(3, 20),
+        (3, 0): Fraction(17, 20),
+        (0, 1): Fraction(4, 5),
+        (1, 1): Fraction(1, 5),
+        (2, 1): Fraction(1, 5),
+        (3, 1): Fraction(4, 5),
+    }
+
+    nt_bijections_checked = 0
+    nt_all_invariant = True
+    for perm in permutations(episodes):
+        nt_bijections_checked += 1
+        inv = [0, 0, 0, 0]
+        for idx, img in enumerate(perm):
+            inv[img] = idx
+        for s in settings:
+            orig_p_r1 = sum(episode_prior[s][e] * report_kernel[(e, s)] for e in episodes)
+            # Push distribution forward by perm: P'(e'|s) = P(inv[e']|s)
+            # Pull report kernel back by inv: K'(r=1|e',s) = K(r=1|inv[e'],s)
+            pushed_p_r1 = sum(
+                episode_prior[s][inv[e_prime]] * report_kernel[(inv[e_prime], s)]
+                for e_prime in episodes
+            )
+            if orig_p_r1 != pushed_p_r1:
+                nt_all_invariant = False
+
+    # Contrast with non-bijective reductions (task2_answer.md / GR-LAB-PAD-CONTRAST & GR-BIND):
+    # Episode e encodes (h, b) in {(-1,-1), (-1,+1), (+1,-1), (+1,+1)}; pad type z = h * b.
+    hb_pairs = ((-1, -1), (-1, 1), (1, -1), (1, 1))
+    # Full crossover response mean e_full(h, b) = (47/50) * h * b -> p_full = (1/4) sum h*b*e_full = 47/50
+    e_full = {hb: Fraction(47, 50) * (hb[0] * hb[1]) for hb in hb_pairs}
+    p_full = Fraction(1, 4) * sum(hb[0] * hb[1] * e_full[hb] for hb in hb_pairs)
+    # Quality-only reduction e_Q(h) (averages over b) and Manner-only reduction e_M(b) (averages over h)
+    e_quality_only = {
+        hb: HALF * (e_full[(hb[0], -1)] + e_full[(hb[0], 1)]) + Fraction(1, 5) * hb[0]
+        for hb in hb_pairs
+    }
+    e_manner_only = {
+        hb: HALF * (e_full[(-1, hb[1])] + e_full[(1, hb[1])]) - Fraction(1, 7) * hb[1]
+        for hb in hb_pairs
+    }
+    p_quality_only = Fraction(1, 4) * sum(hb[0] * hb[1] * e_quality_only[hb] for hb in hb_pairs)
+    p_manner_only = Fraction(1, 4) * sum(hb[0] * hb[1] * e_manner_only[hb] for hb in hb_pairs)
+
+    # GR-BIND bag-of-features projection collision:
+    scene_1 = frozenset({("red", "square"), ("blue", "circle")})
+    scene_2 = frozenset({("blue", "square"), ("red", "circle")})
+    colour_bag_equal = {c for c, _s in scene_1} == {c for c, _s in scene_2}
+    shape_bag_equal = {s for _c, s in scene_1} == {s for _c, s in scene_2}
+    incidence_distinct = scene_1 != scene_2
+
+    return {
+        "strict_mirroring": {
+            "total_candidate_lifts": len(all_lifts),
+            "strict_lifts_count": len(strict_lifts),
+            "weak_lifts_count": len(weak_lifts),
+            "sm_forces_phi_O_ne_bot": sm_forces_non_bot_at_O,
+            "wm_admits_all_bot_collapse": wm_admits_all_bot,
+            "presence_qualified_me_lit_count": len(presence_true_models),
+            "presence_qualified_duplicate_admits_bot": presence_false_admits_bot,
+        },
+        "prop2_dark_copy": {
+            "protocols_checked": prop2_protocols_checked,
+            "exact_marginal_and_adaptive_equality": prop2_exact_match,
+        },
+        "nt_and_binding": {
+            "bijections_checked": nt_bijections_checked,
+            "all_bijections_preserve_public_law": nt_all_invariant,
+            "crossover_p_full": str(p_full),
+            "crossover_p_quality_only": str(p_quality_only),
+            "crossover_p_manner_only": str(p_manner_only),
+            "gr_bind_marginals_collide_incidence_separates": (
+                colour_bag_equal and shape_bag_equal and incidence_distinct
+            ),
+        },
+    }
+
+
+# ---------------------------------------------------------------------------
+# 5. N2 (FiniteCorrespondenceGate / GR-N2-GATE0) non-collapse exact audit
+# ---------------------------------------------------------------------------
+
+
+def heron_area_sq_exact(s1: Fraction, s2: Fraction, s3: Fraction) -> Fraction:
+    num16 = 2 * (s1 * s2 + s2 * s3 + s3 * s1) - (s1 * s1 + s2 * s2 + s3 * s3)
+    return num16 / 16
+
+
+def compose_perm(p: tuple[int, ...], q: tuple[int, ...]) -> tuple[int, ...]:
+    """Apply p first, then q: x |-> q[p[x]] (matching FrameGraph step walkBij order)."""
+    return tuple(q[p[i]] for i in range(len(p)))
+
+
+def invert_perm(p: tuple[int, ...]) -> tuple[int, ...]:
+    inv = [0] * len(p)
+    for i, v in enumerate(p):
+        inv[v] = i
+    return tuple(inv)
+
+
+def audit_n2_non_collapse_gate() -> dict[str, object]:
+    # Collision Family 1 (DER-15009): Fin 5 nonabelian commutator vs abelian Int / Z2 shadows
+    id5 = (0, 1, 2, 3, 4)
+    swap01 = (1, 0, 2, 3, 4)
+    cycle5 = (1, 2, 3, 4, 0)
+    comm = compose_perm(
+        compose_perm(swap01, cycle5),
+        compose_perm(invert_perm(swap01), invert_perm(cycle5)),
+    )
+    nonflat_commutator = comm != id5 and comm[0] != id5[0]
+    # In ANY abelian group (Int, +) or (Z/2, ^), s(K) + s(L) - s(K) - s(L) == 0 == s(id)
+    # Check concrete sign-parity homomorphisms (permutation parity in Z/2):
+    def perm_parity(p: tuple[int, ...]) -> int:
+        inv_cnt = sum(
+            1 for i in range(len(p)) for j in range(i + 1, len(p)) if p[i] > p[j]
+        )
+        return inv_cnt % 2
+
+    abelian_mod2_collides = perm_parity(comm) == perm_parity(id5) == 0
+
+    # Collision Family 2 (DER-15009): 4D orthogonal pentatope vs regular pentatope on identical K_5
+    area_right = heron_area_sq_exact(ONE, ONE, Fraction(2, 1))
+    area_equil_2 = heron_area_sq_exact(Fraction(2, 1), Fraction(2, 1), Fraction(2, 1))
+    area_unit_equil = heron_area_sq_exact(ONE, ONE, ONE)
+    ortho_total = 6 * area_right + 4 * area_equil_2
+    regular_total = 10 * area_unit_equil
+    # Both share identical combinatorial K_5 (5 vertices, 10 links, 10 triangles), yet areas differ
+    # and no rational scale alpha maps both 1/4 and 3/4 to unit HaPPY bond weight 1.
+    alpha_for_right = ONE / area_right  # 4
+    uniform_dictionary_blocked = (alpha_for_right * area_equil_2) != ONE
+
+    return {
+        "fin5_commutator_image_of_0": comm[0],
+        "fin5_flat_image_of_0": id5[0],
+        "fin5_nonflat_commutator_collides_in_abelian_shadow": (
+            nonflat_commutator and abelian_mod2_collides
+        ),
+        "orthogonal_pentatope_hinge_areas_sq": (str(area_right), str(area_equil_2)),
+        "orthogonal_vs_regular_k5_total_area_sq": (str(ortho_total), str(regular_total)),
+        "k5_combinatorial_cut_collides_distinct_regge_areas": ortho_total != regular_total,
+        "no_uniform_hinge_to_bond_dictionary": uniform_dictionary_blocked,
+    }
+
+
+def build_full_audit_summary() -> dict[str, object]:
+    return {
+        "four_packet_census": audit_four_packet_census(),
+        "eight_packet_retention_and_decision": audit_eight_packet_retention_and_decision_law(),
+        "reflective_ladder_and_mimics": audit_reflective_and_learning_ladder(),
+        "chalmers_sm_prop2_and_nt": audit_chalmers_sm_prop2_and_nt(),
+        "n2_non_collapse_gate": audit_n2_non_collapse_gate(),
+    }
+
+
+# ---------------------------------------------------------------------------
+# Unit test suite
+# ---------------------------------------------------------------------------
+
+
+class SelfAwarenessRevisionAuditTests(unittest.TestCase):
+    def test_zero_float_ast_hygiene(self) -> None:
+        src = Path(__file__).read_text(encoding="utf-8")
+        tree = ast.parse(src, filename=__file__)
+        for node in ast.walk(tree):
+            if isinstance(node, ast.Constant):
+                cls_name = node.value.__class__.__name__
+                self.assertNotIn(
+                    cls_name,
+                    ("float", "complex"),
+                    f"Non-exact literal {node.value!r} at line {getattr(node, 'lineno', '?')}",
+                )
+            if isinstance(node, ast.Name):
+                self.assertNotEqual(
+                    node.id,
+                    "float",
+                    f"Forbidden float identifier at line {getattr(node, 'lineno', '?')}",
+                )
+
+    def test_four_packet_policy_census_and_static_lookup_mimic(self) -> None:
+        res = audit_four_packet_census()
+        self.assertEqual(res["counts"], (16, 4, 2, 1))
+        self.assertEqual(res["unique_anchored_policy"], (0, 0, 1, 1))
+        self.assertTrue(res["matches_f_eq_x"])
+        self.assertTrue(res["blind_copier_rejected_at_responsiveness"])
+        self.assertTrue(res["xor_toggle_in_responsive_only"])
+        self.assertTrue(res["inverted_anchor_in_invariant_only"])
+        mimic = res["static_lookup_mimic"]
+        assert isinstance(mimic, dict)
+        self.assertEqual(
+            (mimic["states"], mimic["state_bits"], mimic["table_entries"], mimic["output_bits"]),
+            (1, 0, 4, 4),
+        )
+        self.assertTrue(mimic["matches_static_4_packet_table"])
+
+    def test_eight_packet_l7_retention_and_decision_law(self) -> None:
+        res = audit_eight_packet_retention_and_decision_law()
+        self.assertEqual(res["signature_counts"], (2, 4, 8))
+        self.assertTrue(res["single_reset_matches_word_closure"])
+        self.assertEqual(res["bit_widths"], (1, 2, 3))
+        col = res["p0_collision_witness"]
+        assert isinstance(col, dict)
+        self.assertTrue(col["same_present_q"])
+        self.assertTrue(col["diverges_after_p0"])
+        self.assertTrue(res["constructive_4state_encoder_commutes"])
+        dl = res["decision_law"]
+        assert isinstance(dl, dict)
+        self.assertTrue(dl["exact_43_50"])
+        self.assertEqual(dl["C"], "4/5")
+        self.assertEqual(dl["accuracy"], "43/50")
+        self.assertEqual(dl["dephased_v0_accuracy"], "1/2")
+        self.assertEqual(dl["missing_bit_policies_checked"], 48)
+        self.assertTrue(dl["missing_bit_all_equal_half"])
+
+    def test_reflective_self_identification_vs_defeating_mimics(self) -> None:
+        res = audit_reflective_and_learning_ladder()
+        sizes = res["size_metrics"]
+        assert isinstance(sizes, dict)
+        self.assertEqual(
+            sizes["reflective_system"],
+            {"states": 9, "state_bits": 4, "alphabet_size": 12, "transitions": 108, "table_bits": 540},
+        )
+        self.assertEqual(
+            sizes["mimic_i_static_lookup"],
+            {"states": 1, "state_bits": 0, "alphabet_size": 12, "transitions": 12, "table_bits": 12},
+        )
+        self.assertEqual(
+            sizes["mimic_iia_shallow_parallel_tag"],
+            {"states": 6, "state_bits": 3, "alphabet_size": 12, "transitions": 72, "table_bits": 288},
+        )
+        self.assertEqual(
+            sizes["mimic_iib_cosmetic_verbal_copier"],
+            {"states": 2, "state_bits": 1, "alphabet_size": 12, "transitions": 24, "table_bits": 48},
+        )
+
+        # All 4 pass static 4-packet baseline and unauthenticated noise invariance
+        self.assertTrue(all(res["baseline_4packet_all_pass"].values()))  # type: ignore[union-attr]
+        self.assertTrue(all(res["unauthenticated_noise_all_pass"].values()))  # type: ignore[union-attr]
+
+        # Warrant-rule update separates M_static_lookup (0/4) and M_cosmetic_verbal_copier (0/4 action)
+        wu = res["held_out_warrant_update"]
+        assert isinstance(wu, dict)
+        self.assertEqual(wu["reflective_system"]["action_accuracy"], "1")
+        self.assertTrue(wu["reflective_system"]["enacted_matches_declared_tag"])
+        self.assertEqual(wu["mimic_i_static_lookup"]["action_accuracy"], "0")
+        self.assertEqual(wu["mimic_iia_shallow_parallel_tag"]["action_accuracy"], "1")
+        self.assertTrue(wu["mimic_iia_shallow_parallel_tag"]["enacted_matches_declared_tag"])
+        self.assertEqual(wu["mimic_iib_cosmetic_verbal_copier"]["action_accuracy"], "0")
+        self.assertEqual(wu["mimic_iib_cosmetic_verbal_copier"]["tag_accuracy"], "1")
+        self.assertFalse(wu["mimic_iib_cosmetic_verbal_copier"]["enacted_matches_declared_tag"])
+
+        # Counterfactual perturbation + SELF_AUDIT separates M_refl (9/9 = 1) from M_shallow (3/9 = 1/3),
+        # and on the 4 strictly rule-changing perturbations after WARRANT, M_refl gets 1 vs M_shallow 0
+        pert = res["counterfactual_perturbation_self_audit_accuracy"]
+        assert isinstance(pert, dict)
+        self.assertEqual(pert["reflective_system"], "1")
+        self.assertEqual(pert["mimic_i_static_lookup"], "1/3")
+        self.assertEqual(pert["mimic_iia_shallow_parallel_tag"], "1/3")
+        self.assertEqual(pert["mimic_iib_cosmetic_verbal_copier"], "1/3")
+
+        rc_pert = res["rule_changing_perturbation_accuracy"]
+        assert isinstance(rc_pert, dict)
+        self.assertEqual(rc_pert["reflective_system"], "1")
+        self.assertEqual(rc_pert["mimic_iia_shallow_parallel_tag"], "0")
+        self.assertEqual(rc_pert["mimic_iib_cosmetic_verbal_copier"], "0")
+
+        # Myhill-Nerode exact minimality of the 9-state two-register carrier
+        mn = res["myhill_nerode_minimality_m_refl"]
+        assert isinstance(mn, dict)
+        self.assertEqual(mn["reachable_states"], 9)
+        self.assertEqual(mn["distinct_eval_signatures"], 9)
+
+        # Rung 5 transfer: 3-state instance memorizer passes in-sample (1) and fails held-out (1/2)
+        tr = res["rung5_transfer_separation"]
+        assert isinstance(tr, dict)
+        self.assertEqual(tr["instance_memorizer_3state_in_sample"], "1")
+        self.assertEqual(tr["instance_memorizer_3state_held_out"], "1/2")
+        self.assertEqual(tr["polarity_updater_2state_in_sample"], "1")
+        self.assertEqual(tr["polarity_updater_2state_held_out"], "1")
+        self.assertTrue(tr["unconstrained_4rule_held_out_all_half"])
+
+    def test_chalmers_sm_prop2_and_nt_invariance(self) -> None:
+        res = audit_chalmers_sm_prop2_and_nt()
+        sm = res["strict_mirroring"]
+        assert isinstance(sm, dict)
+        self.assertEqual(sm["total_candidate_lifts"], 64)
+        self.assertEqual(sm["strict_lifts_count"], 4)
+        self.assertEqual(sm["weak_lifts_count"], 20)
+        self.assertTrue(sm["sm_forces_phi_O_ne_bot"])
+        self.assertTrue(sm["wm_admits_all_bot_collapse"])
+        self.assertTrue(sm["presence_qualified_duplicate_admits_bot"])
+
+        p2 = res["prop2_dark_copy"]
+        assert isinstance(p2, dict)
+        self.assertEqual(p2["protocols_checked"], 32)
+        self.assertTrue(p2["exact_marginal_and_adaptive_equality"])
+
+        nt = res["nt_and_binding"]
+        assert isinstance(nt, dict)
+        self.assertEqual(nt["bijections_checked"], 24)
+        self.assertTrue(nt["all_bijections_preserve_public_law"])
+        self.assertEqual(nt["crossover_p_full"], "47/50")
+        self.assertEqual(nt["crossover_p_quality_only"], "0")
+        self.assertEqual(nt["crossover_p_manner_only"], "0")
+        self.assertTrue(nt["gr_bind_marginals_collide_incidence_separates"])
+
+    def test_n2_non_collapse_collisions(self) -> None:
+        res = audit_n2_non_collapse_gate()
+        self.assertEqual(res["fin5_commutator_image_of_0"], 1)
+        self.assertEqual(res["fin5_flat_image_of_0"], 0)
+        self.assertTrue(res["fin5_nonflat_commutator_collides_in_abelian_shadow"])
+        self.assertEqual(res["orthogonal_pentatope_hinge_areas_sq"], ("1/4", "3/4"))
+        self.assertEqual(res["orthogonal_vs_regular_k5_total_area_sq"], ("9/2", "15/8"))
+        self.assertTrue(res["k5_combinatorial_cut_collides_distinct_regge_areas"])
+        self.assertTrue(res["no_uniform_hinge_to_bond_dictionary"])
+
+    def test_receipt_binding_when_present(self) -> None:
+        default_receipt = (
+            Path(__file__).resolve().parents[2]
+            / "evidence"
+            / "self_awareness_revision_audit_receipt.json"
+        )
+        if not default_receipt.exists():
+            return
+        payload = json.loads(default_receipt.read_text(encoding="utf-8"))
+        self_sha = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+        self.assertEqual(payload["source_sha256"], self_sha)
+        expected_summary = json.loads(json.dumps(build_full_audit_summary()))
+        self.assertEqual(payload["audit_summary"], expected_summary)
+
+
+def write_receipt(out_path: Path) -> dict[str, object]:
+    src_path = Path(__file__).resolve()
+    repo_root = src_path.parents[4]
+    rel_src = src_path.relative_to(repo_root).as_posix()
+
+    suite = unittest.defaultTestLoader.loadTestsFromTestCase(SelfAwarenessRevisionAuditTests)
+    result = unittest.TextTestRunner(verbosity=0).run(suite)
+    if not result.wasSuccessful():
+        raise RuntimeError("Unit test suite failed; refusing to emit receipt.")
+
+    test_names = sorted(
+        m for m in dir(SelfAwarenessRevisionAuditTests) if m.startswith("test_")
+    )
+    receipt = {
+        "AuthorityEffect": "None",
+        "schema": "omega_codex.chalmers.self_awareness_revision_audit.v1",
+        "status": "PASS",
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "command": f"py -3.12 {rel_src} -v",
+        "python_version": platform.python_version(),
+        "arithmetic_domain": "exact_int_bool_fraction_only",
+        "zero_float_ast_verified": True,
+        "source_path": rel_src,
+        "source_sha256": hashlib.sha256(src_path.read_bytes()).hexdigest(),
+        "tests_run": result.testsRun,
+        "tests_passed": result.testsRun - len(result.failures) - len(result.errors),
+        "test_names": test_names,
+        "audit_summary": build_full_audit_summary(),
+    }
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
+    return receipt
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = list(sys.argv[1:] if argv is None else argv)
+    if "--write-receipt" in args:
+        idx = args.index("--write-receipt")
+        if idx + 1 >= len(args):
+            raise SystemExit("--write-receipt requires a destination path")
+        receipt_dest = Path(args[idx + 1])
+        del args[idx : idx + 2]
+        receipt = write_receipt(receipt_dest)
+        print(
+            f"Wrote receipt {receipt_dest} (status={receipt['status']}, "
+            f"sha256={receipt['source_sha256'][:16]}..., tests={receipt['tests_passed']}/{receipt['tests_run']})"
+        )
+        if not args:
+            return 0
+
+    unittest.main(module=__name__, argv=[sys.argv[0], *args])
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

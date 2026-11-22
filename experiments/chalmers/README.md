@@ -1,0 +1,69 @@
+# Chalmers Consolidation — Unified Experiment, Four-Pillar Synthesis, and Preserved Sources
+
+**AuthorityEffect:** None.
+
+## Experimental Scope and Mainline Promotion Status
+
+Per [`../README.md`](../README.md), `experiments/chalmers/` is an **experimental research package**: nothing inside `experiments/` counts as a promoted repository result until promoted slice by slice into `dag/derivation_dag.json`, `lean4/`, or `code/rust/` with its committed receipt.
+
+- **Already landed in mainline Omega Codex:** The legwise passage-clock calibration (`DER-16570`, [`../../lean4/Reasoning/EncounterClocks.lean`](../../lean4/Reasoning/EncounterClocks.lean)) and pre-review sealed testimony controls (`DER-16571`, [`../../lean4/Reasoning/EncounterTestimony.lean`](../../lean4/Reasoning/EncounterTestimony.lean)) are promoted mainline results documented in [`../../dag/derivations/integration/encounter_and_replay/README.md`](../../dag/derivations/integration/encounter_and_replay/README.md). Mainline theorems from `DER-01`, `DER-200`, `DER-333`, `DER-13002..13004`, `DER-14502`, `DER-15009` ([`FiniteCorrespondenceGate.lean`](../../lean4/WitnessedDifference/FiniteCorrespondenceGate.lean)), `DER-15020..15022`, `DER-15050`, and Rust suite `checks_g03::test_report_closure` are reused by reference (`REUSED` in [`paper_claim_ledger.md`](paper_claim_ledger.md)).
+- **Experimental in this folder (pending author review):** The unified manuscript [`paper.md`](paper.md), unified four-stage protocol [`docs/unified_experiment_protocol.md`](docs/unified_experiment_protocol.md), four-pillar synthesis [`docs/ultimate_mystery_synthesis.md`](docs/ultimate_mystery_synthesis.md), exact zero-float Python verifiers under `code/python/`, and three standalone Lean `4.33.0` modules under [`lean4/`](lean4/README.md).
+
+---
+
+## Package Entry Table
+
+| To inspect | Start here |
+| --- | --- |
+| **Unified manuscript, claim register (`32` rows), and history** | [`paper.md`](paper.md) · [`paper_claim_ledger.md`](paper_claim_ledger.md) · [`paper_change_log.md`](paper_change_log.md) |
+| **Unified Four-Stage Experiment (GR clocks, GHZ `D = (Z - X)/sqrt(2)`, colour pad, pullback)** | [`docs/unified_experiment_protocol.md`](docs/unified_experiment_protocol.md) · [`code/python/unified_ghz_bell_probe.py`](code/python/unified_ghz_bell_probe.py) · [`evidence/unified_ghz_bell_probe_receipt.json`](evidence/unified_ghz_bell_probe_receipt.json) |
+| **Ultimate Mystery Four-Pillar Synthesis (QM, GR, 6-rung Self-Awareness `M_refl`, Qualia, `N2`)** | [`docs/ultimate_mystery_synthesis.md`](docs/ultimate_mystery_synthesis.md) · [`code/python/self_awareness_revision_audit.py`](code/python/self_awareness_revision_audit.py) · [`evidence/self_awareness_revision_audit_receipt.json`](evidence/self_awareness_revision_audit_receipt.json) |
+| **Standalone Lean `4.33.0` formalizations (`69` theorems in `{propext, Quot.sound}`)** | [`lean4/README.md`](lean4/README.md) · [`lean4/UnifiedPullbackObstruction.lean`](lean4/UnifiedPullbackObstruction.lean) · [`lean4/GhzBellSeparation.lean`](lean4/GhzBellSeparation.lean) · [`lean4/ReflectiveRevisionBoundary.lean`](lean4/ReflectiveRevisionBoundary.lean) · [`evidence/unified_lean4_receipt.json`](evidence/unified_lean4_receipt.json) |
+| **Mainline & preserved Rust controls** | [`code/rust/README.md`](code/rust/README.md) · [`sources/gerunds_reunion_astra/code/rust/tests/README.md`](sources/gerunds_reunion_astra/code/rust/tests/README.md) |
+| **Red-team antibody catalog (`36` failure modes) & PFP review record** | [`docs/antibody_catalog.md`](docs/antibody_catalog.md) · [`reviews/README.md`](reviews/README.md) · [`packets/chalmers_stalk_adversary.yaml`](packets/chalmers_stalk_adversary.yaml) · [`packets/ultimate_mystery_four_pillar_audit.yaml`](packets/ultimate_mystery_four_pillar_audit.yaml) |
+| **Preserved v1 calculators & notes** | [`code/python/verify_paper.py`](code/python/verify_paper.py) · [`code/python/correction_carriers.py`](code/python/correction_carriers.py) · [`code/python/classical_control.py`](code/python/classical_control.py) · [`docs/correction_carriers.md`](docs/correction_carriers.md) · [`docs/Chalmers_condensed.md`](docs/Chalmers_condensed.md) |
+| **Byte-preserved consolidated source archives (`c609ca44...`)** | [`sources/chalmers_v1/paper_v1.md`](sources/chalmers_v1/paper_v1.md) · [`sources/gerunds_reunion_astra/README.md`](sources/gerunds_reunion_astra/README.md) · [`sources/qualia_qm_gr_probe/task2_answer.md`](sources/qualia_qm_gr_probe/task2_answer.md) · [`sources/qualia_qm_gr_probe/thought_experience_research_dossier_v2.md`](sources/qualia_qm_gr_probe/thought_experience_research_dossier_v2.md) |
+| **Single offline package gate & master receipt** | [`code/python/check_unified_package.py`](code/python/check_unified_package.py) · [`evidence/unified_package_receipt.json`](evidence/unified_package_receipt.json) |
+
+---
+
+## Offline Reproduction Commands
+
+Run from the repository root (`c:\Users\a343o\source\repos\omega_codex`) with Python `3.12` and standalone Lean `4.33.0` on `PATH` (zero network calls; direct `lean` invocation, never `lake build`):
+
+```powershell
+# 1. Run the complete read-only offline package gate (including Git blob history verification)
+py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history
+
+# 2. Individual exact zero-float Python verifiers
+py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v
+py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py -v
+
+# 3. Preserved v1 and Reunion Python suites
+py -3.12 experiments/chalmers/code/python/verify_paper.py -v
+py -3.12 experiments/chalmers/code/python/correction_carriers.py
+py -3.12 experiments/chalmers/code/python/classical_control.py
+py -3.12 experiments/chalmers/sources/gerunds_reunion_astra/code/python/replay.py
+py -3.12 -m unittest discover -s experiments/chalmers/sources/gerunds_reunion_astra/code/python -p "test_*.py" -v
+py -3.12 experiments/chalmers/sources/gerunds_reunion_astra/tools/check_paper.py --verify-history
+
+# 4. Direct standalone Lean 4.33.0 kernel checks (import Init only; do NOT run lake build)
+lean experiments/chalmers/lean4/UnifiedPullbackObstruction.lean
+lean experiments/chalmers/lean4/GhzBellSeparation.lean
+lean experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean
+```
+
+To regenerate [`evidence/unified_package_receipt.json`](evidence/unified_package_receipt.json) after an authorized edit, pass `--write-receipt`:
+
+```powershell
+py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt --verify-history
+```
+
+---
+
+## Four-Point Claim Hygiene Summary
+
+1. **What this package supports:** One self-contained, offline-verifiable consolidation of the Chalmers no-zombie manuscript, the Reunion / Living Decision encounter archive, and the Qualia–QM–GR research dossier, backed by exact zero-float Python verifiers, `69` standalone Lean `4.33.0` theorems in `{propext, Quot.sound}`, and `32` machine-checked unified claim rows on declared terms.
+2. **What this package does not support:** It contains no performed human psychophysical or relativistic flight measurements, does not treat experimental `experiments/chalmers/` files as promoted mainline DAG results beyond `DER-16570` and `DER-16571`, and does not close the constitutive zombie bridge by physical predictions alone.
+3. **The narrowest defensible claim:** Every file, digest, relative link, claim anchor, lexicon guard, zero-float AST invariant, Python test suite, and standalone Lean `4.33.0` theorem in `experiments/chalmers/` is verified offline by `check_unified_package.py --verify-history` against [`evidence/unified_package_receipt.json`](evidence/unified_package_receipt.json).
+4. **The next test needed:** Author review of [`paper.md`](paper.md) and [`paper_claim_ledger.md`](paper_claim_ledger.md) to select which standalone Lean theorems or finite protocol verifiers should advance as small promotion slices into `dag/`, `lean4/`, or `code/rust/`.
