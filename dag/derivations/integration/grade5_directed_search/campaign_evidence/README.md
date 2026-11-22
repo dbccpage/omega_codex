@@ -1,5 +1,7 @@
 # Grade 5 proof campaign
 
+[November 22 midnight Eastern checkpoint, provider totals and branch reconciliation](2026-11-22-midnight.md)
+
 All five original OWEs remain open. **OWE-10702(a) is proved on a declared finite carrier**. Integer subset flips give the raising and lowering multiplicities, the squared coefficient, and the symmetric-sector Casimir. The surface interpretation in part (b) still owes an independent measurement. The other four tracks each have a positive implication and a counterexample identifying terms that implication needs.
 
 | OWE | Checked advance | Remaining source obligation |
