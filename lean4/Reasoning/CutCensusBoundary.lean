@@ -10,9 +10,10 @@ with the subsets of the other `n - 1` labels. At `n = 0`, natural subtraction
 makes `2 ^ (n - 2)` equal to one while the census is zero.
 
 The two definitions match Omega's imported HigherStructure definitions. The
-proofs are reproduced from the pinned source under the local namespace.
+four statements use the constructive proofs from the source's final recovery under the local namespace.
 [Definitions](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/attempts/definitions_v1/CutDefinitions.lean) ·
-[Proofs](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/attempts/general_targets_v2/CutTheorems.lean)
+[Proofs](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/attempts/constructive_targets_v3/CutTheorems.lean) ·
+[Source axiom reports](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/blob/8050c66900899771766f33e8f5fdd200b7dd9120/papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/final_v3/actual_axiom_reports.json)
 -/
 
 namespace Reasoning.CutCensusBoundary
@@ -30,6 +31,44 @@ def includeCount (xs : List Nat) (a : Nat) : Nat :=
 
 def pairCount (xs : List Nat) (a b : Nat) : Nat :=
   ((subsetsOf xs).filter (fun s => (decide (a ∈ s)) && !(decide (b ∈ s)))).length
+
+theorem filter_false_all {α : Type} {xs : List α} {p : α → Bool}
+    (h : ∀ x, x ∈ xs → p x = false) : xs.filter p = [] := by
+  induction xs with
+  | nil => rfl
+  | cons x xs ih =>
+    have head := h x (by simp)
+    have tail : ∀ y, y ∈ xs → p y = false := fun y hy => h y (List.mem_cons_of_mem x hy)
+    simp [head, ih tail]
+
+theorem positive_length {xs : List Nat} {a : Nat} (h : a ∈ xs) : 0 < xs.length := by
+  cases xs with
+  | nil => cases h
+  | cons x xs => exact Nat.succ_pos _
+
+theorem nodup_succ_map {xs : List Nat} (h : xs.Nodup) : (xs.map Nat.succ).Nodup := by
+  induction xs with
+  | nil => simp
+  | cons x xs ih =>
+    obtain ⟨hx, ht⟩ := List.nodup_cons.mp h
+    rw [List.map_cons, List.nodup_cons]
+    constructor
+    · intro hm
+      obtain ⟨y, hy, eq⟩ := List.mem_map.mp hm
+      have eq' : y = x := Nat.succ.inj eq
+      exact hx (eq' ▸ hy)
+    · exact ih ht
+
+theorem range_nodup (n : Nat) : (List.range n).Nodup := by
+  induction n with
+  | zero => simp
+  | succ n ih =>
+    rw [List.range_succ_eq_map, List.nodup_cons]
+    constructor
+    · intro hm
+      obtain ⟨x, hx, eq⟩ := List.mem_map.mp hm
+      omega
+    · exact nodup_succ_map ih
 
 theorem subsets_length (xs : List Nat) : (subsetsOf xs).length = 2 ^ xs.length := by
   induction xs with
@@ -52,7 +91,7 @@ theorem include_absent {xs : List Nat} {a : Nat} (ha : a ∉ xs) :
     includeCount xs a = 0 := by
   unfold includeCount
   have empty : (subsetsOf xs).filter (fun s => decide (a ∈ s)) = [] := by
-    apply List.filter_eq_nil_iff.mpr
+    apply filter_false_all
     intro s hs
     have absent : a ∉ s := fun h => ha (subset_member hs h)
     simp [absent]
@@ -80,7 +119,7 @@ theorem include_present {xs : List Nat} {a : Nat} (hn : xs.Nodup) (ha : a ∈ xs
     · have hat : a ∈ xs := by simpa [hax] using ha
       rw [include_cons_other xs hax, ih htail hat, ← Nat.mul_two, ← Nat.pow_succ]
       congr 1
-      have positive := List.length_pos_of_mem hat
+      have positive := positive_length hat
       simp only [List.length_cons]
       omega
 
@@ -89,7 +128,7 @@ theorem pair_absent {xs : List Nat} {a b : Nat} (ha : a ∉ xs) :
   unfold pairCount
   have empty : (subsetsOf xs).filter
       (fun s => (decide (a ∈ s)) && !(decide (b ∈ s))) = [] := by
-    apply List.filter_eq_nil_iff.mpr
+    apply filter_false_all
     intro s hs
     have absent : a ∉ s := fun h => ha (subset_member hs h)
     simp [absent]
@@ -106,7 +145,14 @@ theorem pair_excluded_absent {xs : List Nat} {a b : Nat} (hb : b ∉ xs) :
   simp [absent]
 
 theorem equal_pair (n a : Nat) : cutCensus n a a = 0 := by
-  simp [cutCensus]
+  unfold cutCensus
+  have empty : (subsetsOf (List.range n)).filter
+      (fun s => (decide (a ∈ s)) && !(decide (a ∈ s))) = [] := by
+    apply filter_false_all
+    intro s hs
+    cases decide (a ∈ s) <;> rfl
+  rw [empty]
+  rfl
 
 theorem first_outside (n a b : Nat) (ha : n ≤ a) : cutCensus n a b = 0 := by
   apply pair_absent
@@ -117,7 +163,7 @@ theorem second_outside (n a b : Nat) (ha : a < n) (hb : n ≤ b) :
     cutCensus n a b = 2 ^ (n - 1) := by
   change pairCount (List.range n) a b = _
   rw [pair_excluded_absent (by simp only [List.mem_range]; omega)]
-  simpa using include_present List.nodup_range (List.mem_range.mpr ha)
+  simpa using include_present (range_nodup n) (List.mem_range.mpr ha)
 
 theorem poison_no_lower_bound : cutCensus 0 0 1 ≠ 2 ^ (0 - 2) := by decide
 
