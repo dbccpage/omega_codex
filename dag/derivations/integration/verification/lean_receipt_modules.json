@@ -2,6 +2,61 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.GradeTwo.NoetherLadderCensus",
+      "namespace": "Reasoning.GradeTwo.NoetherLadderCensus",
+      "allowed_axioms": ["Quot.sound", "propext"],
+      "imports": ["WitnessedDifference.DiscreteNoetherLadder"],
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/ladder/NoetherLadderCensus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.ChordSquareCensus",
+      "namespace": "Reasoning.GradeTwo.ChordSquareCensus",
+      "allowed_axioms": ["Quot.sound", "propext"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/ChordSquareCensus.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Agent2ArchivedTables",
+      "namespace": "Reasoning.GradeTwo.Agent2ArchivedTables",
+      "allowed_axioms": ["Quot.sound", "propext"],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2ArchivedTables.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Agent2FiniteModels",
+      "namespace": "Reasoning.GradeTwo.Agent2FiniteModels",
+      "allowed_axioms": ["Quot.sound", "propext"],
+      "imports": ["Reasoning.SideFreeExamples"],
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2FiniteModels.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.HollowTriangle",
+      "namespace": "Reasoning.GradeTwo.HollowTriangle",
+      "allowed_axioms": ["Quot.sound", "propext"],
+      "imports": ["Reasoning.GradeTwo.MatrixFixtures"],
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/HollowTriangle.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Agent2ProbeOwners",
+      "namespace": "Reasoning.GradeTwo.Agent2ProbeOwners",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "ClassOperations",
+        "Reasoning.AgentFour.Legacy.Chains",
+        "ReviewCountermodels"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.CutCensusBoundary",
       "namespace": "Reasoning.CutCensusBoundary",
       "allowed_axioms": [

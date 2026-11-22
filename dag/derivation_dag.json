@@ -9879,6 +9879,72 @@
         "propext"
       ],
       "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.NoetherLadderCensus",
+      "source": "lean4/Reasoning/GradeTwo/NoetherLadderCensus.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/ladder/NoetherLadderCensus.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.ChordSquareCensus",
+      "source": "lean4/Reasoning/GradeTwo/ChordSquareCensus.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/ChordSquareCensus.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Agent2ArchivedTables",
+      "source": "lean4/Reasoning/GradeTwo/Agent2ArchivedTables.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2ArchivedTables.json",
+      "theorems_checked": 2,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Agent2FiniteModels",
+      "source": "lean4/Reasoning/GradeTwo/Agent2FiniteModels.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2FiniteModels.json",
+      "theorems_checked": 10,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.HollowTriangle",
+      "source": "lean4/Reasoning/GradeTwo/HollowTriangle.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/HollowTriangle.json",
+      "theorems_checked": 12,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Agent2ProbeOwners",
+      "source": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+      "theorems_checked": 18,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
     }
   ],
   "nodes": [
@@ -69772,10 +69838,10 @@
       "id": "OWE-3665",
       "code": "INTAKE-3665",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "RelationallyAligned (transformation property) and RelationalAlignment (model with internalEvaluation < N) …",
-      "statement": "Recovered claim (medium value): RelationallyAligned (transformation property) and RelationalAlignment (model with internalEvaluation < N) are not equivalent; the threshold is not invariant under relabelling scores (0,1)->(100,101). Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R10, R11. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/alignment-encodings-differ; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33665. The archived successor is structurally aligned and lacks report-grounded dominance. On the numeric model with bound 2, fixed signature 9 and no refusal, scores 0 and 1 meet the threshold while 100 and 101 fail it. Adding 100 preserves order. A shift-invariant test cannot coincide with the model threshold on every score in this family. Recovered claim (medium value): RelationallyAligned (transformation property) and RelationalAlignment (model with internalEvaluation < N) are not equivalent; the threshold is not invariant under relabelling scores (0,1)->(100,101). Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R10, R11. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/alignment-encodings-differ; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69789,7 +69855,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -69800,7 +69867,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "D1_E0b_citation_graph: two edges into one step carry the same defect, which cancels around a cycle, giving …",
-      "statement": "Recovered claim (medium value): D1_E0b_citation_graph: two edges into one step carry the same defect, which cancels around a cycle, giving false green on M3, H1, H6 (900/3,000; CP95 ub 0.314). Legacy source: pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md:Results. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/da-citation-graph-cancellation; main carries only a special case or weaker form (DER-214 DetectorCarrierCollapse.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Open after the Stage A recount. Missing is an extraction trace binding the actual mutant relations and an equal-weight incoming pair to the tested cycle and green verdict. DER-214 owns the structural in-star identity. Recovered claim (medium value): D1_E0b_citation_graph: two edges into one step carry the same defect, which cancels around a cycle, giving false green on M3, H1, H6 (900/3,000; CP95 ub 0.314). Legacy source: pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md:Results. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/da-citation-graph-cancellation; main carries only a special case or weaker form (DER-214 DetectorCarrierCollapse.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69814,7 +69881,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -69822,10 +69890,10 @@
       "id": "OWE-3667",
       "code": "INTAKE-3667",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "omega'=U(omega+d alpha)U*: gauge addition fixes harmonic gamma, conjugation sends it to U gamma U*; on the …",
-      "statement": "Recovered claim (medium value): omega'=U(omega+d alpha)U*: gauge addition fixes harmonic gamma, conjugation sends it to U gamma U*; on the hollow triangle cycle with coefficient sigma_y, U=sigma_x negates it. Legacy source: pfp/documentation/qddc_finite_calculus.md:Finite deformation. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/qddc-unitary-negates-harmonic; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33667. For Gaussian-rational matrix coefficients on the oriented hollow triangle, vertex coboundaries have zero cycle sum. Taking the harmonic cycle mean commutes with a common matrix sandwich. Thus after vertex gauge addition and common conjugation by U and its adjoint the harmonic is U gamma U*. For the constant Pauli Y cycle, conjugation by Pauli X gives the negative harmonic. Recovered claim (medium value): omega'=U(omega+d alpha)U*: gauge addition fixes harmonic gamma, conjugation sends it to U gamma U*; on the hollow triangle cycle with coefficient sigma_y, U=sigma_x negates it. Legacy source: pfp/documentation/qddc_finite_calculus.md:Finite deformation. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/qddc-unitary-negates-harmonic; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69839,7 +69907,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -69872,10 +69941,10 @@
       "id": "OWE-3669",
       "code": "INTAKE-3669",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On the 6-corner 10-patch closed surface over F2, the front/back-edge square of a test 1-cocycle has class …",
-      "statement": "Recovered claim (medium value): On the 6-corner 10-patch closed surface over F2, the front/back-edge square of a test 1-cocycle has class independent of representative, is natural under a declared self-map, and is not a coboundary. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/class_operations/lean/ClassOperations.lean:pos_test_cocycles,pos_class_kept,pos_natural. Listed in the legacy claim map legacy_2026-11-10/PFP-30.map.json as PFP-30/cup-square-rp2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33669. On the declared six-corner, ten-face F2 complex the mask 4262 is a cocycle whose front/back-edge cup square is outside the coboundary span. DER-16456 supplies the existing representative-change and naturality results. Recovered claim (medium value): On the 6-corner 10-patch closed surface over F2, the front/back-edge square of a test 1-cocycle has class independent of representative, is natural under a declared self-map, and is not a coboundary. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/class_operations/lean/ClassOperations.lean:pos_test_cocycles,pos_class_kept,pos_natural. Listed in the legacy claim map legacy_2026-11-10/PFP-30.map.json as PFP-30/cup-square-rp2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69889,7 +69958,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -69897,10 +69967,10 @@
       "id": "OWE-3670",
       "code": "INTAKE-3670",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Grid 25 points, c in -2..2: 9375 dual evals exact; anisotropic weight fails invariance on 400/625; all …",
-      "statement": "Recovered claim (medium value): Grid 25 points, c in -2..2: 9375 dual evals exact; anisotropic weight fails invariance on 400/625; all 3125 generated 8-point histories keep charge; 1528/2197 arbitrary 3-point histories move it. Legacy source: research/conservation_ladder/ladder.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/ladder-finite-census; main carries only a special case or weaker form (DER-107 / DiscreteNoetherLadder.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33670. With the 25-point integer grid and five coefficients, the dual and directional equality covers 9375 evaluations and all 3125 generated eight-point histories conserve the exact charge. Enumeration gives 400 anisotropic rotation failures on 625 pairs and 1528 moving charges on 2197 arbitrary triples from the stride-two grid. Recovered claim (medium value): Grid 25 points, c in -2..2: 9375 dual evals exact; anisotropic weight fails invariance on 400/625; all 3125 generated 8-point histories keep charge; 1528/2197 arbitrary 3-point histories move it. Legacy source: research/conservation_ladder/ladder.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/ladder-finite-census; main carries only a special case or weaker form (DER-107 / DiscreteNoetherLadder.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69914,7 +69984,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -69922,10 +69993,10 @@
       "id": "OWE-3671",
       "code": "INTAKE-3671",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Z_N, N in {2,3,4}: brute-force potential existence agrees with two-face criterion on all N^5 assignments; …",
-      "statement": "Recovered claim (medium value): Z_N, N in {2,3,4}: brute-force potential existence agrees with two-face criterion on all N^5 assignments; N^2 gauge classes each of size N^3; support price trichotomy matches. Legacy source: research/natural_sections/two_complex.py, quotient_mass.py, receipts/two_complex.json, receipts/quotient_mass.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-13.map.json as L57-research-13/faces-repair-census; main carries only a special case or weaker form (DER-133 / check_chord_square_repair_census.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33671. The two flux coordinates and three free edge coordinates give the finite chord-square census. The potential image is the flat class and each flux pair has N^3 assignments. Task is repair to a potential coboundary, comparison class is gauge-equivalent residuals of the fixed five-edge square over the same modulus, and cost counts nonzero edges. Class counts at prices 0, 1 and 2 are (1,3,0), (1,6,2), (1,9,6). DER-133 owns the structural repair bounds and DER-170 replays the full finite search. Recovered claim (medium value): Z_N, N in {2,3,4}: brute-force potential existence agrees with two-face criterion on all N^5 assignments; N^2 gauge classes each of size N^3; support price trichotomy matches. Legacy source: research/natural_sections/two_complex.py, quotient_mass.py, receipts/two_complex.json, receipts/quotient_mass.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-13.map.json as L57-research-13/faces-repair-census; main carries only a special case or weaker form (DER-133 / check_chord_square_repair_census.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69939,7 +70010,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -69947,10 +70019,10 @@
       "id": "OWE-3672",
       "code": "INTAKE-3672",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "58 of 219 priced-out availability rows answer a same demand, refuting the mechanism that an addition …",
-      "statement": "Recovered claim (medium value): 58 of 219 priced-out availability rows answer a same demand, refuting the mechanism that an addition landing on both members cannot serve a same demand (R1-9 MISS). Legacy source: research/second_stream/CLAIM_LEDGER.md:ST-16,ST-17; receipts/stream.json:prediction_detail.R1-9. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/stream-same-mechanism-refuted; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33672. The pinned second-stream export contains 58 same demands among 219 priced-out availability rows. For answering the same demand on L/parity/mu1 node 7 and pair (0,2), the valid two-item fresh-datum response costs more than the one-item retained minimum. The comparison uses the options at this node and demand, with cost the item count. This finite witness refutes the exclusion of same demands from the fresh-datum mechanism. Recovered claim (medium value): 58 of 219 priced-out availability rows answer a same demand, refuting the mechanism that an addition landing on both members cannot serve a same demand (R1-9 MISS). Legacy source: research/second_stream/CLAIM_LEDGER.md:ST-16,ST-17; receipts/stream.json:prediction_detail.R1-9. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/stream-same-mechanism-refuted; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69964,7 +70036,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -70049,10 +70122,10 @@
       "id": "OWE-3676",
       "code": "INTAKE-3676",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Reading E (no closure member identifies endpoints) iff no op word identifies them iff no word of length <= …",
-      "statement": "Recovered claim (medium value): Reading E (no closure member identifies endpoints) iff no op word identifies them iff no word of length <= n*n does; decidable NoChain. Legacy source: research/setting_translation/lean/Chains.lean:E_iff,E_iff_noChain,word_in_clos,clos_word,shorten,cut. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/st-chain-criterion; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33676. On the presented finite setting, E holds exactly when no operation word identifies the designated pair. Cycle shortening bounds the search by the square of the number of states. The bounded NoChain condition is decidable. Recovered claim (medium value): Reading E (no closure member identifies endpoints) iff no op word identifies them iff no word of length <= n*n does; decidable NoChain. Legacy source: research/setting_translation/lean/Chains.lean:E_iff,E_iff_noChain,word_in_clos,clos_word,shorten,cut. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/st-chain-criterion; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70066,7 +70139,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -70074,10 +70148,10 @@
       "id": "OWE-3677",
       "code": "INTAKE-3677",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Readings W,A,Bs,Bc,Bl,C,D,F of the presented setting are each equivalent to a decidable statement about …",
-      "statement": "Recovered claim (medium value): Readings W,A,Bs,Bc,Bl,C,D,F of the presented setting are each equivalent to a decidable statement about derivable instances of encode F at the designated pair; Bl = A by located_of_decidable. Legacy source: research/setting_translation/lean/Translation.lean:W_iff,A_iff,Bs_iff,Bc_iff,Bl_iff,C_iff,D_iff,F_iff. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/st-readings-on-encoding; main carries only a special case or weaker form (DER-103). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33677. For the declared finite presentation, W, A, Bs, Bc, Bl, C, D and F are equivalent to the eight respective decidable conditions on derivable encoded instances. Bl and A share the same condition. Recovered claim (medium value): Readings W,A,Bs,Bc,Bl,C,D,F of the presented setting are each equivalent to a decidable statement about derivable instances of encode F at the designated pair; Bl = A by located_of_decidable. Legacy source: research/setting_translation/lean/Translation.lean:W_iff,A_iff,Bs_iff,Bc_iff,Bl_iff,C_iff,D_iff,F_iff. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/st-readings-on-encoding; main carries only a special case or weaker form (DER-103). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70091,7 +70165,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -70203,10 +70278,10 @@
       "id": "OWE-3682",
       "code": "INTAKE-3682",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Task: separate the two retained marks; class: 4 declared side-free candidates; cost mu1 (capabilities)",
-      "statement": "Recovered claim (medium value): Task: separate the two retained marks; class: 4 declared side-free candidates; cost mu1 (capabilities). Minimum 1, unique: withdraw_mark_permutations, satisfying by unfolding. Legacy source: research/side_free/STATUS.md:The answer; receipts/side_free.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/sf-side-free-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33682. Task is to separate the two retained marks. The four declared candidates are base, extra mark, keep labels and withdrawal of mark permutations. Cost mu1 counts changed capabilities. Only withdrawal separates the marks, giving a unique minimum of one. Recovered claim (medium value): Task: separate the two retained marks; class: 4 declared side-free candidates; cost mu1 (capabilities). Minimum 1, unique: withdraw_mark_permutations, satisfying by unfolding. Legacy source: research/side_free/STATUS.md:The answer; receipts/side_free.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/sf-side-free-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70220,7 +70295,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -70279,10 +70355,10 @@
       "id": "OWE-3685",
       "code": "INTAKE-3685",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Countermodel: a declared signed walk list has twisted total equal to plain total at an obstructed member, …",
-      "statement": "Recovered claim (medium value): Countermodel: a declared signed walk list has twisted total equal to plain total at an obstructed member, so equality of totals does not imply a section. Legacy source: research/sign_slice/test_sign_slice.py:test_negative_twisted_equals_total_is_not_sufficient. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/ss-sum-blindness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33685. The checked closed path of two occupied sites of the square transports the two labels by exchange and forbids any natural section. Two copies with weights +1 and -1 have equal plain and twisted totals for any multiplier on that exchange. Recovered claim (medium value): Countermodel: a declared signed walk list has twisted total equal to plain total at an obstructed member, so equality of totals does not imply a section. Legacy source: research/sign_slice/test_sign_slice.py:test_negative_twisted_equals_total_is_not_sufficient. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/ss-sum-blindness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70296,7 +70372,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -70746,10 +70823,10 @@
       "id": "OWE-3703",
       "code": "INTAKE-3703",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "In the declared space difference->datum, difference->thing, thing->datum hold; bare datum refutes …",
-      "statement": "Recovered claim (medium value): In the declared space difference->datum, difference->thing, thing->datum hold; bare datum refutes datum->thing; asymmetric tie refutes thing->difference; 2-cycle: irreflexive not asymmetric. Legacy source: research/thinghood/thing.py:implication_lattice, law_order_report. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/th-lattice; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33703. An asserted pair is required to belong to its relation. Difference implies datum and thing, and thing implies datum. The asserted loop with no law and asymmetric tie separate the two reverse directions. A two-cycle separates irreflexivity from asymmetry. Recovered claim (medium value): In the declared space difference->datum, difference->thing, thing->datum hold; bare datum refutes datum->thing; asymmetric tie refutes thing->difference; 2-cycle: irreflexive not asymmetric. Legacy source: research/thinghood/thing.py:implication_lattice, law_order_report. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/th-lattice; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70763,7 +70840,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -70821,10 +70899,10 @@
       "id": "OWE-3706",
       "code": "INTAKE-3706",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Under total_apart, growth from a demand-free state yields at most one demand (sometimes none); refutes …",
-      "statement": "Recovered claim (medium value): Under total_apart, growth from a demand-free state yields at most one demand (sometimes none); refutes per-growth count n off the viewless state. Legacy source: research/two_sided_commitment/receipts/two_sided_commitment.json:Q3,Q7; CLAIM_LEDGER.md:TS-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/ts-growth-at-most-one; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33706. All 156 growth parents in the four pinned total_apart trees are demand-free and their children have at most one demand. There are 134 one-demand children and 22 zero-demand children. A parent with two data and a recorded instance has a one-demand child, refuting the off-viewless per-growth count n. Recovered claim (medium value): Under total_apart, growth from a demand-free state yields at most one demand (sometimes none); refutes per-growth count n off the viewless state. Legacy source: research/two_sided_commitment/receipts/two_sided_commitment.json:Q3,Q7; CLAIM_LEDGER.md:TS-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/ts-growth-at-most-one; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70838,7 +70916,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
         ]
       }
     },
@@ -172845,6 +172924,381 @@
           "dag/derivations/integration/agent2_grade_two_first20/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-33665",
+      "code": "ALIGNMENT-SCORE-RELABEL",
+      "title": "Structural alignment and the score-shift countermodel",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The archived successor is structurally aligned and lacks report-grounded dominance. On the numeric model with bound 2, fixed signature 9 and no refusal, scores 0 and 1 meet the threshold while 100 and 101 fail it. Adding 100 preserves order. A shift-invariant test cannot coincide with the model threshold on every score in this family.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+        "lean_theorems": [
+          "structural_alignment_example",
+          "structural_alignment_lacks_report_grounding",
+          "score_pair_aligned",
+          "shifted_score_pair_refused",
+          "score_shift_preserves_order",
+          "no_shift_invariant_alignment_test"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33667",
+      "code": "HOLLOW-TRIANGLE-GAUGE",
+      "title": "Hollow-triangle harmonic transport and the Pauli fixture",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For Gaussian-rational matrix coefficients on the oriented hollow triangle, vertex coboundaries have zero cycle sum. Taking the harmonic cycle mean commutes with a common matrix sandwich. Thus after vertex gauge addition and common conjugation by U and its adjoint the harmonic is U gamma U*. For the constant Pauli Y cycle, conjugation by Pauli X gives the negative harmonic.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/HollowTriangle.lean",
+        "lean_module": "Reasoning.GradeTwo.HollowTriangle",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/HollowTriangle.json",
+        "lean_theorems": [
+          "coboundary_sums_to_zero",
+          "sum_after_gauge",
+          "mul_add_right",
+          "mul_add_left",
+          "mul_scale_right",
+          "mul_scale_left",
+          "sandwich_preserves_addition",
+          "sandwich_preserves_scalar_multiplication",
+          "gauge_fixes_harmonic",
+          "gauge_and_conjugation_transport",
+          "pauli_conjugation_negates_harmonic",
+          "pauli_harmonic_is_nonzero"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33669",
+      "code": "CUP-SQUARE-NONBOUNDARY",
+      "title": "Non-boundary cup square on the six-corner specimen",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the declared six-corner, ten-face F2 complex the mask 4262 is a cocycle whose front/back-edge cup square is outside the coboundary span. DER-16456 supplies the existing representative-change and naturality results.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+        "lean_theorems": [
+          "nonboundary_cup_square"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33670",
+      "code": "NOETHER-LADDER-GRID-CENSUS",
+      "title": "Exact Noether ladder grid and history census",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "With the 25-point integer grid and five coefficients, the dual and directional equality covers 9375 evaluations and all 3125 generated eight-point histories conserve the exact charge. Enumeration gives 400 anisotropic rotation failures on 625 pairs and 1528 moving charges on 2197 arbitrary triples from the stride-two grid.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/NoetherLadderCensus.lean",
+        "lean_module": "Reasoning.GradeTwo.NoetherLadderCensus",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/ladder/NoetherLadderCensus.json",
+        "lean_theorems": [
+          "exact_dual_evaluation",
+          "generated_eight_point_histories",
+          "declared_grid_counts",
+          "moving_charge_and_invariance_census"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33671",
+      "code": "CHORD-SQUARE-NATIVE-CENSUS",
+      "title": "Native chord-square census over moduli 2, 3 and 4",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The two flux coordinates and three free edge coordinates give the finite chord-square census. The potential image is the flat class and each flux pair has N^3 assignments. Task is repair to a potential coboundary, comparison class is gauge-equivalent residuals of the fixed five-edge square over the same modulus, and cost counts nonzero edges. Class counts at prices 0, 1 and 2 are (1,3,0), (1,6,2), (1,9,6). DER-133 owns the structural repair bounds and DER-170 replays the full finite search.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/ChordSquareCensus.lean",
+        "lean_module": "Reasoning.GradeTwo.ChordSquareCensus",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/ChordSquareCensus.json",
+        "lean_theorems": [
+          "coordinates_two",
+          "coordinates_three",
+          "coordinates_four",
+          "potential_and_price_census",
+          "support_price_counts"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33672",
+      "code": "PRICED-OUT-SAME-WITNESS",
+      "title": "Same demands among priced-out availability rows",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The pinned second-stream export contains 58 same demands among 219 priced-out availability rows. For answering the same demand on L/parity/mu1 node 7 and pair (0,2), the valid two-item fresh-datum response costs more than the one-item retained minimum. The comparison uses the options at this node and demand, with cost the item count. This finite witness refutes the exclusion of same demands from the fresh-datum mechanism.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2ArchivedTables.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2ArchivedTables",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2ArchivedTables.json",
+        "lean_theorems": [
+          "priced_out_same_census"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33676",
+      "code": "BOUNDED-CHAIN-WORDS",
+      "title": "Bounded word search for reading E",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On the presented finite setting, E holds exactly when no operation word identifies the designated pair. Cycle shortening bounds the search by the square of the number of states. The bounded NoChain condition is decidable.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+        "lean_theorems": [
+          "all_words_criterion",
+          "bounded_words_criterion"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33677",
+      "code": "PRESENTED-READINGS-ENCODING",
+      "title": "Presented readings on the finite encoding",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For the declared finite presentation, W, A, Bs, Bc, Bl, C, D and F are equivalent to the eight respective decidable conditions on derivable encoded instances. Bl and A share the same condition.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2ProbeOwners",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.json",
+        "lean_theorems": [
+          "reading_w",
+          "reading_a",
+          "reading_bs",
+          "reading_bc",
+          "reading_bl",
+          "reading_c",
+          "reading_d",
+          "reading_f",
+          "located_reading_iff_a"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33682",
+      "code": "SIDE-FREE-FOUR-CANDIDATE-MIN",
+      "title": "Unique side-free minimum over four capability settings",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Task is to separate the two retained marks. The four declared candidates are base, extra mark, keep labels and withdrawal of mark permutations. Cost mu1 counts changed capabilities. Only withdrawal separates the marks, giving a unique minimum of one.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2FiniteModels.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2FiniteModels",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2FiniteModels.json",
+        "lean_theorems": [
+          "only_withdrawal_separates",
+          "four_candidate_minimum"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33685",
+      "code": "SIGNED-SQUARE-SUM-BLINDNESS",
+      "title": "Opposite weights mask the obstructed square exchange",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The checked closed path of two occupied sites of the square transports the two labels by exchange and forbids any natural section. Two copies with weights +1 and -1 have equal plain and twisted totals for any multiplier on that exchange.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2FiniteModels.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2FiniteModels",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2FiniteModels.json",
+        "lean_theorems": [
+          "square_exchange_hops",
+          "square_exchange_has_no_section",
+          "signed_exchange_totals"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33703",
+      "code": "THINGHOOD-LAW-LATTICE",
+      "title": "Implications and counterexamples for the asserted-pair law model",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "An asserted pair is required to belong to its relation. Difference implies datum and thing, and thing implies datum. The asserted loop with no law and asymmetric tie separate the two reverse directions. A two-cycle separates irreflexivity from asymmetry.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2FiniteModels.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2FiniteModels",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2FiniteModels.json",
+        "lean_theorems": [
+          "thinghood_implications",
+          "bare_asserted_pair",
+          "asymmetric_law_is_distinct",
+          "asymmetric_implies_irreflexive",
+          "irreflexive_two_cycle"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33706",
+      "code": "TOTAL-APART-GROWTH-CENSUS",
+      "title": "Demand count along the pinned total-apart growth edges",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "6_OWED_BRIDGES",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "All 156 growth parents in the four pinned total_apart trees are demand-free and their children have at most one demand. There are 134 one-demand children and 22 zero-demand children. A parent with two data and a recorded instance has a one-demand child, refuting the off-viewless per-growth count n.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/Agent2ArchivedTables.lean",
+        "lean_module": "Reasoning.GradeTwo.Agent2ArchivedTables",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_native_follow_up/Agent2ArchivedTables.json",
+        "lean_theorems": [
+          "total_apart_growth_census"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -239183,6 +239637,180 @@
       "to": "OWE-3697",
       "kind": "extends_to",
       "note": "With budget one, the total queue ends at 253 and 1081 on its two checkpoints and the bounded queue clears on all three."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33665",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-33665",
+      "to": "OWE-3665",
+      "kind": "extends_to",
+      "note": "The archived successor is structurally aligned and lacks report-grounded dominance. On the numeric model with bound 2, fixed signature 9 and no refusal, scores 0 and 1 meet the threshold while 100 and 101 fail it. Adding 100 preserves order. A shift-invariant test cannot coincide with the model threshold on every score in this family."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33667",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-33667",
+      "to": "OWE-3667",
+      "kind": "extends_to",
+      "note": "For Gaussian-rational matrix coefficients on the oriented hollow triangle, vertex coboundaries have zero cycle sum. Taking the harmonic cycle mean commutes with a common matrix sandwich. Thus after vertex gauge addition and common conjugation by U and its adjoint the harmonic is U gamma U*. For the constant Pauli Y cycle, conjugation by Pauli X gives the negative harmonic."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33669",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-16456",
+      "to": "DER-33669",
+      "kind": "motivates_bridge",
+      "note": "Supplies the existing proof or independent replay used by this finite result."
+    },
+    {
+      "from": "DER-33669",
+      "to": "OWE-3669",
+      "kind": "extends_to",
+      "note": "On the declared six-corner, ten-face F2 complex the mask 4262 is a cocycle whose front/back-edge cup square is outside the coboundary span. DER-16456 supplies the existing representative-change and naturality results."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33670",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-107",
+      "to": "DER-33670",
+      "kind": "motivates_bridge",
+      "note": "Supplies the existing proof or independent replay used by this finite result."
+    },
+    {
+      "from": "DER-33670",
+      "to": "OWE-3670",
+      "kind": "extends_to",
+      "note": "With the 25-point integer grid and five coefficients, the dual and directional equality covers 9375 evaluations and all 3125 generated eight-point histories conserve the exact charge. Enumeration gives 400 anisotropic rotation failures on 625 pairs and 1528 moving charges on 2197 arbitrary triples from the stride-two grid."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33671",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-133",
+      "to": "DER-33671",
+      "kind": "motivates_bridge",
+      "note": "Supplies the existing proof or independent replay used by this finite result."
+    },
+    {
+      "from": "DER-170",
+      "to": "DER-33671",
+      "kind": "motivates_bridge",
+      "note": "Supplies the existing proof or independent replay used by this finite result."
+    },
+    {
+      "from": "DER-33671",
+      "to": "OWE-3671",
+      "kind": "extends_to",
+      "note": "The two flux coordinates and three free edge coordinates give the finite chord-square census. The potential image is the flat class and each flux pair has N^3 assignments. Task is repair to a potential coboundary, comparison class is gauge-equivalent residuals of the fixed five-edge square over the same modulus, and cost counts nonzero edges. Class counts at prices 0, 1 and 2 are (1,3,0), (1,6,2), (1,9,6). DER-133 owns the structural repair bounds and DER-170 replays the full finite search."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33672",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-33672",
+      "to": "OWE-3672",
+      "kind": "extends_to",
+      "note": "The pinned second-stream export contains 58 same demands among 219 priced-out availability rows. For answering the same demand on L/parity/mu1 node 7 and pair (0,2), the valid two-item fresh-datum response costs more than the one-item retained minimum. The comparison uses the options at this node and demand, with cost the item count. This finite witness refutes the exclusion of same demands from the fresh-datum mechanism."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33676",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-33676",
+      "to": "OWE-3676",
+      "kind": "extends_to",
+      "note": "On the presented finite setting, E holds exactly when no operation word identifies the designated pair. Cycle shortening bounds the search by the square of the number of states. The bounded NoChain condition is decidable."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33677",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-33677",
+      "to": "OWE-3677",
+      "kind": "extends_to",
+      "note": "For the declared finite presentation, W, A, Bs, Bc, Bl, C, D and F are equivalent to the eight respective decidable conditions on derivable encoded instances. Bl and A share the same condition."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33682",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-31683",
+      "to": "DER-33682",
+      "kind": "motivates_bridge",
+      "note": "Supplies the existing proof or independent replay used by this finite result."
+    },
+    {
+      "from": "DER-33682",
+      "to": "OWE-3682",
+      "kind": "extends_to",
+      "note": "Task is to separate the two retained marks. The four declared candidates are base, extra mark, keep labels and withdrawal of mark permutations. Cost mu1 counts changed capabilities. Only withdrawal separates the marks, giving a unique minimum of one."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33685",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-33685",
+      "to": "OWE-3685",
+      "kind": "extends_to",
+      "note": "The checked closed path of two occupied sites of the square transports the two labels by exchange and forbids any natural section. Two copies with weights +1 and -1 have equal plain and twisted totals for any multiplier on that exchange."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33703",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-33703",
+      "to": "OWE-3703",
+      "kind": "extends_to",
+      "note": "An asserted pair is required to belong to its relation. Difference implies datum and thing, and thing implies datum. The asserted loop with no law and asymmetric tie separate the two reverse directions. A two-cycle separates irreflexivity from asymmetry."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33706",
+      "kind": "supplies_terms",
+      "note": "Constructive Lean 4.33.0 core host."
+    },
+    {
+      "from": "DER-33706",
+      "to": "OWE-3706",
+      "kind": "extends_to",
+      "note": "All 156 growth parents in the four pinned total_apart trees are demand-free and their children have at most one demand. There are 134 one-demand children and 22 zero-demand children. A parent with two data and a recorded instance has a one-demand child, refuting the off-viewless per-growth count n."
     }
   ],
   "terms_catalog": {
@@ -239305,7 +239933,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2055,
+      "count": 2067,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -239318,9 +239946,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2055 derived results (checked by 22245 constructive Lean 4.33.0 theorems across 933 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1365 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4756-node derivation DAG is explicitly typed as DERIVED (2055), OWED (2691), or IMAGINED (10), all 22245 theorems across 933 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2067 derived results (checked by 22296 constructive Lean 4.33.0 theorems across 939 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1353 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4768-node derivation DAG is explicitly typed as DERIVED (2067), OWED (2691), or IMAGINED (10), all 22296 theorems across 939 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {
