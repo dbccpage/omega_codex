@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-22T06:39:42Z",
+  "generated_at_utc": "2026-11-22T07:56:42Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,13 +10,13 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "a28d04c3033da334e76637dc027f4fb428327b584dc25b2004058b88091c9e8d",
+  "readme_sha256": "fd1b0572f8ce37459d210ba59df8915fa66c8fec6b94cd91dc44e631750a1969",
   "totals": {
     "module_count": 5,
-    "theorem_count": 128,
+    "theorem_count": 136,
     "axiom_free_theorem_count": 79,
-    "propext_only_theorem_count": 27,
-    "propext_and_quot_sound_theorem_count": 22,
+    "propext_only_theorem_count": 32,
+    "propext_and_quot_sound_theorem_count": 25,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -658,13 +658,13 @@
     {
       "module": "EnactedProcessCalculus",
       "source_path": "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
-      "sha256": "ec865ecb50a572cc18764830ddc233b8e8485c8ba834998b544d5629b05b996f",
+      "sha256": "04bdc0472e58bd94fa0962559facf32904df51149ff5703512443d16c7a27044",
       "command": "lean experiments/chalmers/lean4/EnactedProcessCalculus.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 35,
+      "theorem_count": 43,
       "theorems": [
         "Chalmers.EnactedProcessCalculus.gaussInt_ext",
         "Chalmers.EnactedProcessCalculus.gVec4_ext",
@@ -677,8 +677,13 @@
         "Chalmers.EnactedProcessCalculus.phase_echo_actual_vs_projected_gap",
         "Chalmers.EnactedProcessCalculus.branch_flag_preserves_visibility_vs_which_way_erasure",
         "Chalmers.EnactedProcessCalculus.clock_record_visibility_exact_angles",
+        "Chalmers.EnactedProcessCalculus.rindler_vs_schwarzschild_static_hold_clock_collision",
+        "Chalmers.EnactedProcessCalculus.c5_bell_local_ceiling_four_vs_quantum_six",
         "Chalmers.EnactedProcessCalculus.backward_closure_stabilizes_le_codim",
+        "Chalmers.EnactedProcessCalculus.backward_closure_plateau_permanent_and_minimal",
+        "Chalmers.EnactedProcessCalculus.adaptive_tree_leaf_prob_agrees_on_invariant_closure",
         "Chalmers.EnactedProcessCalculus.two_qubit_cnot_pullback_exits_local_subspace",
+        "Chalmers.EnactedProcessCalculus.two_qubit_selective_measurement_separates_unitary_only_blind_pair",
         "Chalmers.EnactedProcessCalculus.mMul_assoc",
         "Chalmers.EnactedProcessCalculus.mId_mul",
         "Chalmers.EnactedProcessCalculus.mMul_id",
@@ -690,10 +695,13 @@
         "Chalmers.EnactedProcessCalculus.defect_depends_on_reconstruction_section",
         "Chalmers.EnactedProcessCalculus.marginal_product_nonlinear_yet_locally_covariant",
         "Chalmers.EnactedProcessCalculus.active_syndrome_repair_sustains_capacity_vs_passive_trace",
-        "Chalmers.EnactedProcessCalculus.repPerm3_id",
-        "Chalmers.EnactedProcessCalculus.repPerm3_comp",
-        "Chalmers.EnactedProcessCalculus.nonabelian_transport_commutator_lost_in_abelian_shadow",
-        "Chalmers.EnactedProcessCalculus.enacted_process_joint_gauge_invariance",
+        "Chalmers.EnactedProcessCalculus.s3_group_laws",
+        "Chalmers.EnactedProcessCalculus.repS3_id",
+        "Chalmers.EnactedProcessCalculus.repS3_comp",
+        "Chalmers.EnactedProcessCalculus.repS3_orthogonal",
+        "Chalmers.EnactedProcessCalculus.signS3_nontrivial_hom_and_commutator_loss",
+        "Chalmers.EnactedProcessCalculus.enacted_interferometer_full_compatibility_and_gauge_invariance",
+        "Chalmers.EnactedProcessCalculus.enacted_interferometer_commutator_vs_shadow_and_mutant_rejection",
         "Chalmers.EnactedProcessCalculus.five_way_transport_diagnostic_separation",
         "Chalmers.EnactedProcessCalculus.coupled_stiffness_action_vs_zero_stiffness_degeneracy",
         "Chalmers.EnactedProcessCalculus.branching_fission_not_equivalence",
@@ -759,13 +767,38 @@
           "axioms": []
         },
         {
+          "theorem": "Chalmers.EnactedProcessCalculus.rindler_vs_schwarzschild_static_hold_clock_collision",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.c5_bell_local_ceiling_four_vs_quantum_six",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
           "theorem": "Chalmers.EnactedProcessCalculus.backward_closure_stabilizes_le_codim",
           "axioms": [
             "propext"
           ]
         },
         {
+          "theorem": "Chalmers.EnactedProcessCalculus.backward_closure_plateau_permanent_and_minimal",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.adaptive_tree_leaf_prob_agrees_on_invariant_closure",
+          "axioms": []
+        },
+        {
           "theorem": "Chalmers.EnactedProcessCalculus.two_qubit_cnot_pullback_exits_local_subspace",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.two_qubit_selective_measurement_separates_unitary_only_blind_pair",
           "axioms": []
         },
         {
@@ -840,36 +873,62 @@
         },
         {
           "theorem": "Chalmers.EnactedProcessCalculus.active_syndrome_repair_sustains_capacity_vs_passive_trace",
-          "axioms": []
-        },
-        {
-          "theorem": "Chalmers.EnactedProcessCalculus.repPerm3_id",
           "axioms": [
             "propext",
             "Quot.sound"
           ]
         },
         {
-          "theorem": "Chalmers.EnactedProcessCalculus.repPerm3_comp",
+          "theorem": "Chalmers.EnactedProcessCalculus.s3_group_laws",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.repS3_id",
           "axioms": [
             "propext",
             "Quot.sound"
           ]
         },
         {
-          "theorem": "Chalmers.EnactedProcessCalculus.nonabelian_transport_commutator_lost_in_abelian_shadow",
-          "axioms": []
-        },
-        {
-          "theorem": "Chalmers.EnactedProcessCalculus.enacted_process_joint_gauge_invariance",
+          "theorem": "Chalmers.EnactedProcessCalculus.repS3_comp",
           "axioms": [
             "propext",
             "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.repS3_orthogonal",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.signS3_nontrivial_hom_and_commutator_loss",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.enacted_interferometer_full_compatibility_and_gauge_invariance",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.enacted_interferometer_commutator_vs_shadow_and_mutant_rejection",
+          "axioms": [
+            "propext"
           ]
         },
         {
           "theorem": "Chalmers.EnactedProcessCalculus.five_way_transport_diagnostic_separation",
-          "axioms": []
+          "axioms": [
+            "propext"
+          ]
         },
         {
           "theorem": "Chalmers.EnactedProcessCalculus.coupled_stiffness_action_vs_zero_stiffness_degeneracy",
@@ -913,8 +972,13 @@
         "'Chalmers.EnactedProcessCalculus.phase_echo_actual_vs_projected_gap' does not depend on any axioms",
         "'Chalmers.EnactedProcessCalculus.branch_flag_preserves_visibility_vs_which_way_erasure' depends on axioms: [propext]",
         "'Chalmers.EnactedProcessCalculus.clock_record_visibility_exact_angles' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.rindler_vs_schwarzschild_static_hold_clock_collision' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.c5_bell_local_ceiling_four_vs_quantum_six' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.EnactedProcessCalculus.backward_closure_stabilizes_le_codim' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.backward_closure_plateau_permanent_and_minimal' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.adaptive_tree_leaf_prob_agrees_on_invariant_closure' does not depend on any axioms",
         "'Chalmers.EnactedProcessCalculus.two_qubit_cnot_pullback_exits_local_subspace' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.two_qubit_selective_measurement_separates_unitary_only_blind_pair' does not depend on any axioms",
         "'Chalmers.EnactedProcessCalculus.mMul_assoc' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.EnactedProcessCalculus.mId_mul' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.EnactedProcessCalculus.mMul_id' depends on axioms: [propext, Quot.sound]",
@@ -925,12 +989,15 @@
         "'Chalmers.EnactedProcessCalculus.linear_continuation_defect_factorization_and_covariance' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.EnactedProcessCalculus.defect_depends_on_reconstruction_section' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.EnactedProcessCalculus.marginal_product_nonlinear_yet_locally_covariant' depends on axioms: [propext, Quot.sound]",
-        "'Chalmers.EnactedProcessCalculus.active_syndrome_repair_sustains_capacity_vs_passive_trace' does not depend on any axioms",
-        "'Chalmers.EnactedProcessCalculus.repPerm3_id' depends on axioms: [propext, Quot.sound]",
-        "'Chalmers.EnactedProcessCalculus.repPerm3_comp' depends on axioms: [propext, Quot.sound]",
-        "'Chalmers.EnactedProcessCalculus.nonabelian_transport_commutator_lost_in_abelian_shadow' does not depend on any axioms",
-        "'Chalmers.EnactedProcessCalculus.enacted_process_joint_gauge_invariance' depends on axioms: [propext, Quot.sound]",
-        "'Chalmers.EnactedProcessCalculus.five_way_transport_diagnostic_separation' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.active_syndrome_repair_sustains_capacity_vs_passive_trace' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.s3_group_laws' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.repS3_id' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.repS3_comp' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.repS3_orthogonal' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.signS3_nontrivial_hom_and_commutator_loss' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.enacted_interferometer_full_compatibility_and_gauge_invariance' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.enacted_interferometer_commutator_vs_shadow_and_mutant_rejection' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.five_way_transport_diagnostic_separation' depends on axioms: [propext]",
         "'Chalmers.EnactedProcessCalculus.coupled_stiffness_action_vs_zero_stiffness_degeneracy' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.EnactedProcessCalculus.branching_fission_not_equivalence' depends on axioms: [propext]",
         "'Chalmers.EnactedProcessCalculus.merge_origin_recovery_iff_retained' does not depend on any axioms",

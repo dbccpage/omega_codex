@@ -380,13 +380,13 @@ def verify_wave2_python_receipts(
     sd_post_chk = sd_payload.get("post_write_binding_check")
     sd_replay_meta = sd_payload.get("full_suite_replay")
     if (
-        sd_gen_run != 6
-        or sd_gen_passed != 6
+        sd_gen_run != 7
+        or sd_gen_passed != 7
         or not isinstance(sd_post_chk, dict)
         or sd_post_chk.get("verified_target_after_write") is not True
         or not isinstance(sd_replay_meta, dict)
         or sd_replay_meta.get("executed_during_generation") is not False
-        or sd_replay_meta.get("total_test_count") != 8
+        or sd_replay_meta.get("total_test_count") != 9
         or sd_replay_meta.get("replay_only_test_count") != 2
         or sd_replay_tests_ran != sd_replay_meta.get("total_test_count")
     ):
@@ -1091,9 +1091,9 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         if label == "sustained_difference_calculus.py":
             combined_out = f"{res['stdout']}\n{res['stderr']}"
             m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 8 or "skipped" in combined_out.lower():
+            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
                 raise PackageGateError(
-                    f"Expected 8 non-skipped tests in sustained_difference_calculus.py replay, got:\n{combined_out[-300:]}"
+                    f"Expected 9 non-skipped tests in sustained_difference_calculus.py replay, got:\n{combined_out[-300:]}"
                 )
             sustained_difference_replay_tests_ran = int(m_ran.group(1))
         executed.append(
