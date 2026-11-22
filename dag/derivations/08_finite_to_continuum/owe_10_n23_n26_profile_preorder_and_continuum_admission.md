@@ -32,6 +32,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # OWE-10: Profile Preorder, Unconditional Closure, and Continuum Completeness Bridge (N23, N25, N26)
 
+The [working paper](../../../experiments/finite_to_continuum/paper.md) traces comparison tables, retention and exchange to the original terms, then tests whether nested reading fibres have a common actual state. Its [claim ledger](../../../experiments/finite_to_continuum/paper_claim_ledger.md) gives the proofs and countermodels, and its [change log](../../../experiments/finite_to_continuum/paper_change_log.md) records the revisions.
+
 The [OWE-08 dependency check](owe_10_finite_terms.md) tests the split lift and overlapping probes separately. It proves the set-level inverse-limit property for the specified dyadic tower in Lean's thread type and identifies the remaining carrier and continuum questions.
 
 The [CODA paper discussion](owe_10_paper_zoom_conversation.md) records the conversation about Pontryagin, finite marks and calculus, and traces the shrinking answer gap to the original CS, CS-Q and Q terms. The [ten-turn Fugu Ultra V2 review](evidence/owe_10_fugu_ultra_v2/README.md) checks when fine-stage characters factor through a coarse reading and audits the remaining topology, realization and carrier questions.
