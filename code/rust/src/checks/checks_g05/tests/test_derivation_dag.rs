@@ -459,7 +459,7 @@ fn source_readout_table_matches_each_discharge() {
                 && e.g("kind").as_str() == Some("extends_to")
         }), "missing discharge from {owner} to {target}");
     }
-    let expected = [4853, 4855, 4856, 4912, 4913, 4920, 4924, 4929, 4930, 4943,
+    let expected = [4853, 4855, 4856, 4912, 4913, 4920, 4924, 4929, 4930, 4931,
         4932, 4933, 4939, 4940, 4941, 4942, 4945, 4947, 4962, 4973].map(|n| format!("OWE-{n}"));
     assert_eq!(seen, expected.iter().map(String::as_str).collect());
 }
