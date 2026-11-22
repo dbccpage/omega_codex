@@ -14,7 +14,7 @@ Each of the 32 mathematical task IDs has a receipt with its exact scoped stateme
 
 ## Replay
 
-From the repository root use the pinned Lean toolchain and the Rust workspace. Start with the specific module and test in the OWE report. Before starting a build, compare existing receipts and check for active jobs on the machine. The index verifier checks task coverage, links between the DAG claim and its evidence, and content hashes. Lean 4.33.0 checked the nine campaign modules. Of the 109 displayed theorem dependency reports, the finite-list realization proof uses `Classical.choice` as well as `propext` and `Quot.sound`. The other 108 use at most `propext` and `Quot.sound`. Seventeen Rust tests cover the five focused targets. Each report gives the command and the class of inputs tested.
+From the repository root use the pinned Lean toolchain and the Rust workspace. Start with the specific module and test in the OWE report. Before starting a build, compare existing receipts and check for active jobs on the machine. The index verifier checks task coverage, links between the DAG claim and its evidence, and content hashes. Lean 4.33.0 checked the nine campaign modules. Of the 109 displayed theorem dependency reports, the finite-list realization proof uses `Classical.choice` as well as `propext` and `Quot.sound`. The other 108 use at most `propext` and `Quot.sound`. Seventeen new Rust tests cover the five focused targets. Each report gives the command and the class of inputs tested. All six path-selected repository gates passed, including the full default Lake build (1,039 jobs). [Native gate receipts](native_gates.json)
 
 ```sh
 python3 dag/derivations/integration/grade5_directed_search/campaign_evidence/verify.py
