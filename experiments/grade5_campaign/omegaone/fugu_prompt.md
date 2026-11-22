@@ -1,0 +1,15 @@
+# From a received mark to an unpointed occurrence
+
+What, if anything, can be more primitive than U0 and `<>` while still licensing the same observable result between the parties? Could Lean, Agda, or a different system express it? Would a tiny new checker called OmegaOne buy a rule its users can inspect or a result the existing hosts cannot express? Give the strongest defensible answer, including a case against building it. Aim for one compact proposal and one refutation, under 1400 words.
+
+Repository facts at dbccpage/omega_codex 34910544298f5798ba48bbb7c90ab14c186c427c:
+* OWE-203 supplies a type H and swap on H. The Lean record includes involution, freeness (swap x differs from x), and one-orbit coverage in Prop (there exists a, every x is a or swap a). DER-801 already recovers involution from freeness and this coverage. DER-800 quotients the two orders of a covering pair, DER-802 separately supplies a chosen end. Merely deleting involution would repeat an existing proof.
+* DER-9148 accepts precisely two framed bytes 0x3c 0x3e and emits a mark event. Reading offsets in the buffer distinguishes two positions. DER-9149 needs an independently bound report on an intended carrier X. An unseen third occupant can preserve every indexed bit and equality test. OWE-01 records the cost of the formal host.
+* Cubical Agda in this repo formalizes observer-presentation paths, including a nontrivial XOR automorphism. The outer R7 rewrite machine can check a supplied certificate. Neither source by itself identifies an original, performed occurrence. Terms obtain between the parties. Do not start with an omniscient external observer.
+
+Tasks:
+1. Define exactly one sense of weaker or more primitive, its comparison class, cost and target. Distinguish an unoriented single occurrence from merely a boundary event, two byte positions, an oriented pair, and global coverage of X. Consider a relation-only or exchange-free starting point. Show where inequality, existence, identity, memory, scope or coverage enters. Give maps in both directions if calling two bases equivalent; give two models sharing observations if a proposed implication fails. Do not claim absolute minimality.
+2. Sketch the smallest checkable statement in Lean and Agda (including whether endpoints are available as data or only propositionally), plus one genuinely different candidate formalism to test. Say what it can check and what its meta-language still supplies. Do not assume a formalism is new to the project without evidence.
+3. Specify a concrete OmegaOne v0 rule and verifier input/output. Give one positive and two negative transcripts including the hidden-occupant or endpoint-exchange case. Identify its trusted boundary, a falsifiable comparison with Lean, and what no implementation can infer from the given bytes. Keep the object checker, its soundness argument, and the parties actually performing the handoff distinct.
+
+Return JSON with string fields claim, artifact, falsifier and a list of strings remaining. Put the reasoning and transcripts in artifact. You have not executed the proofs.

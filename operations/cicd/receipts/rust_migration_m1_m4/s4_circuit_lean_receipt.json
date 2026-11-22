@@ -51,7 +51,7 @@
     "code/rust/src/atpu/atpu_c5_protocol/src/lib.rs": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1",
     "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv": "19ef28ea750b4da7c3da1974f604fbf2535dca0267e303aad49bb54dda1b3fab",
     "lake-manifest.json": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
-    "lakefile.toml": "0d74478e536a397ec7686479325fae7313238fa14f2d1ec4dca475a0b410904e",
+    "lakefile.toml": "0603a713d3122607579ee5fd5327638d17d72c3a1ab85c0b61138978b6e4a7c5",
     "lean-toolchain": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
     "lean4/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
     "lean4/WitnessedDifference/EditableChordSquare.lean": "6be0daf36750e150c93b866a530ef062d05d06d2f81a250bf22cb03bda9fa64f",
