@@ -9781,6 +9781,17 @@
         "propext"
       ],
       "standalone": true
+    },
+    {
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+      "receipt": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+      "theorems_checked": 83,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -101774,10 +101785,10 @@
       "id": "OWE-4914",
       "code": "INTAKE-4914",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Apartness: oriented D2 and its reverse have the same symmetrization but differ as data; closure-of-family …",
-      "statement": "Recovered claim (low value): Apartness: oriented D2 and its reverse have the same symmetrization but differ as data; closure-of-family statements clos_oriented_iff, oriented_family_trivial. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Apartness row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean:orientations_same_apartness, clos_oriented_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44914. Opposite directed pairs have the same symmetrization and differ as directed data. Closure preserves orientation exactly when every generator does. Each member of such a Boolean endofunction family is the identity. Historical intake: Recovered claim (low value): Apartness: oriented D2 and its reverse have the same symmetrization but differ as data; closure-of-family statements clos_oriented_iff, oriented_family_trivial. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Apartness row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean:orientations_same_apartness, clos_oriented_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101791,7 +101802,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -101799,10 +101811,10 @@
       "id": "OWE-4915",
       "code": "INTAKE-4915",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no …",
-      "statement": "Recovered claim (low value): Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no witness; admission order visible to metatheory but erased at object level. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Bridge row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean:single_token_carrier_bound, order_erased_at_object_level) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44915. Successful single-token histories starting with at most that token retain at most one token. Without any form-admitting event an initially empty form store stays empty, so no form witness arises on those terms. The two specified admission orders have distinct detailed replays and equal object-level erasures. Historical intake: Recovered claim (low value): Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no witness; admission order visible to metatheory but erased at object level. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Bridge row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean:single_token_carrier_bound, order_erased_at_object_level) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101816,7 +101828,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -101824,10 +101837,10 @@
       "id": "OWE-4916",
       "code": "INTAKE-4916",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Composing: degenerate webs witness failure of existence, uniqueness and relational associativity of …",
-      "statement": "Recovered claim (low value): Composing: degenerate webs witness failure of existence, uniqueness and relational associativity of composites. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Composing row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Composing.lean:skew_not_relAssoc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44916. The empty composition web has a composable pair with no composite. A second web admits distinct composites of the same pair. The specified skew web fails relational associativity. Historical intake: Recovered claim (low value): Composing: degenerate webs witness failure of existence, uniqueness and relational associativity of composites. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Composing row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Composing.lean:skew_not_relAssoc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101841,7 +101854,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -101849,10 +101863,10 @@
       "id": "OWE-4917",
       "code": "INTAKE-4917",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Constitution/Horizon: driver output equals supplied tower history (driver_reproduces_tower); generated …",
-      "statement": "Recovered claim (low value): Constitution/Horizon: driver output equals supplied tower history (driver_reproduces_tower); generated world at every stage is specWorld k (worldAt_spec); budget trichotomy for 64 descriptors. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Constitution and Horizon rows. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean:worldAt_spec; Constitution.lean:driver_reproduces_tower) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44917. The supplied tower policy reproduces the given event history at every stage, and its world equals the specified world. The list of 64 descriptors is exhaustive. At each event the budget stays fixed, decreases by saturating subtraction of one, or takes the explicit set-budget value. Historical intake: Recovered claim (low value): Constitution/Horizon: driver output equals supplied tower history (driver_reproduces_tower); generated world at every stage is specWorld k (worldAt_spec); budget trichotomy for 64 descriptors. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Constitution and Horizon rows. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean:worldAt_spec; Constitution.lean:driver_reproduces_tower) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101866,7 +101880,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -101874,10 +101889,10 @@
       "id": "OWE-4918",
       "code": "INTAKE-4918",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "ContactKernel: WitnessedDiff kernels require a chosen nonzero pair, pair choice non-unique, no terminal …",
-      "statement": "Recovered claim (low value): ContactKernel: WitnessedDiff kernels require a chosen nonzero pair, pair choice non-unique, no terminal collector (kernel_no_terminal_collector). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), ContactKernel row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean:kernel_from_obs_iff_pair, kernel_no_terminal_collector) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44918. A kernel with the observer's difference and zero predicate exists exactly when there is a nonzero pair. The Boolean equality observer admits two distinct such kernels. No single target kernel receives a unique homomorphism of the specified apartness objects from every kernel. Historical intake: Recovered claim (low value): ContactKernel: WitnessedDiff kernels require a chosen nonzero pair, pair choice non-unique, no terminal collector (kernel_no_terminal_collector). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), ContactKernel row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean:kernel_from_obs_iff_pair, kernel_no_terminal_collector) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101891,7 +101906,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -101899,10 +101915,10 @@
       "id": "OWE-4919",
       "code": "INTAKE-4919",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "EndogenousFidelityGenerator: fidelity relation is the least equivalence containing admitted steps; no …",
-      "statement": "Recovered claim (low value): EndogenousFidelityGenerator: fidelity relation is the least equivalence containing admitted steps; no coherent path retains multiplicity. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), EndogenousFidelityGenerator row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/EndogenousFidelityGenerator.lean:fidelity_is_least_equivalence_containing_admitted_steps) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44919. The fidelity relation is an equivalence. Every admitted step gives a fidelity path. Every equivalence containing the admitted steps contains the fidelity relation. With no coherent path the two quotient classes are distinct even though their images in the indiscrete quotient agree. Historical intake: Recovered claim (low value): EndogenousFidelityGenerator: fidelity relation is the least equivalence containing admitted steps; no coherent path retains multiplicity. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), EndogenousFidelityGenerator row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/EndogenousFidelityGenerator.lean:fidelity_is_least_equivalence_containing_admitted_steps) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101916,7 +101932,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -101950,10 +101967,10 @@
       "id": "OWE-4921",
       "code": "INTAKE-4921",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "InterpreterBoundary: family_missed and boundarySetting i5 boundary model satisfies A and F (declared).",
-      "statement": "Recovered claim (low value): InterpreterBoundary: family_missed and boundarySetting i5 boundary model satisfies A and F (declared). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), InterpreterBoundary row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/InterpreterBoundary.lean:family_missed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44921. Some world-event interpreter differs from every interpreter in the descriptor list. In the supplied two-endpoint boundary setting the declared relations satisfy predicates A and F, including the specified retention and protection. Historical intake: Recovered claim (low value): InterpreterBoundary: family_missed and boundarySetting i5 boundary model satisfies A and F (declared). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), InterpreterBoundary row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/InterpreterBoundary.lean:family_missed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101967,7 +101984,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -101975,10 +101993,10 @@
       "id": "OWE-4922",
       "code": "INTAKE-4922",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "LadderGeneral: passing shell guard admits the cell and strictly changes the complex …",
-      "statement": "Recovered claim (low value): LadderGeneral: passing shell guard admits the cell and strictly changes the complex (uniform_guarded_filler); failing guard leaves it unchanged; well-formedness invariant wf_nreplay. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), LadderGeneral row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/LadderGeneral.lean:uniform_guarded_filler, wf_nreplay) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44922. At any dimension a passing shell guard inserts its cell and changes the complex. A failing guard preserves the complex. Finite replay preserves well-formedness starting with a well-formed complex. Historical intake: Recovered claim (low value): LadderGeneral: passing shell guard admits the cell and strictly changes the complex (uniform_guarded_filler); failing guard leaves it unchanged; well-formedness invariant wf_nreplay. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), LadderGeneral row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/LadderGeneral.lean:uniform_guarded_filler, wf_nreplay) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -101992,7 +102010,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -102000,10 +102019,10 @@
       "id": "OWE-4923",
       "code": "INTAKE-4923",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "NoOutside: certificate negation iff panel equivalence (certNeg_iff_panelEquiv); a unanimous panel can …",
-      "statement": "Recovered claim (low value): NoOutside: certificate negation iff panel equivalence (certNeg_iff_panelEquiv); a unanimous panel can certify a pair an outside column separates (certC_ceiling). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), NoOutside row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean:certNeg_iff_panelEquiv, certC_ceiling) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44923. A negative certificate holds exactly when the evaluator panel is nonempty and its evaluations agree on the pair. The displayed unanimous panel certifies endpoints zero and one while an outside column separates them. Historical intake: Recovered claim (low value): NoOutside: certificate negation iff panel equivalence (certNeg_iff_panelEquiv); a unanimous panel can certify a pair an outside column separates (certC_ceiling). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), NoOutside row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean:certNeg_iff_panelEquiv, certC_ceiling) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -102017,7 +102036,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -102051,10 +102071,10 @@
       "id": "OWE-4925",
       "code": "INTAKE-4925",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "PresentationNaturality: four-element observer with fixed pair has a natural section …",
-      "statement": "Recovered claim (low value): PresentationNaturality: four-element observer with fixed pair has a natural section (card4_natural_section); many-object no_natural_section_of_endo. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), PresentationNaturality row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean:card4_natural_section, no_natural_section_of_endo) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44925. The chosen section of the four-element observer is natural for the supplied automorphism family. An endomorphism fixing no nonzero pair at one object prevents a natural section of the entire heterogeneous family. Historical intake: Recovered claim (low value): PresentationNaturality: four-element observer with fixed pair has a natural section (card4_natural_section); many-object no_natural_section_of_endo. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), PresentationNaturality row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean:card4_natural_section, no_natural_section_of_endo) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -102068,7 +102088,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -102076,10 +102097,10 @@
       "id": "OWE-4926",
       "code": "INTAKE-4926",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Refusal: non-reifying modes keep the carrier within one token; untagged reify equals occurrence admission; …",
-      "statement": "Recovered claim (low value): Refusal: non-reifying modes keep the carrier within one token; untagged reify equals occurrence admission; markers invisible. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Refusal row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean:nonreify_carrier_bound, reifyUntagged_eq_occurrence) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44926. If every token admission uses the same token, silent, meta-marker and fact modes preserve the single-token bound along any finite history. Untagged reification and occurrence admission have equal replays. Deleting markers preserves the replay in every mode. Historical intake: Recovered claim (low value): Refusal: non-reifying modes keep the carrier within one token; untagged reify equals occurrence admission; markers invisible. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Refusal row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean:nonreify_carrier_bound, reifyUntagged_eq_occurrence) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -102093,7 +102114,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -102101,10 +102123,10 @@
       "id": "OWE-4927",
       "code": "INTAKE-4927",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "RefusalFrontier: silent repetition of present tokens is inert for any history length …",
-      "statement": "Recovered claim (low value): RefusalFrontier: silent repetition of present tokens is inert for any history length (silent_repetition_inert); trace erasure; judgment carrier bound. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), RefusalFrontier row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean:silent_repetition_inert) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44927. In silent mode repeating admissions of tokens already present leaves the state unchanged. Dropping the trace from one traced step gives the silent state update. Judging only zero preserves the empty-or-singleton-zero carrier bound. Historical intake: Recovered claim (low value): RefusalFrontier: silent repetition of present tokens is inert for any history length (silent_repetition_inert); trace erasure; judgment carrier bound. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), RefusalFrontier row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean:silent_repetition_inert) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -102118,7 +102140,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -102126,10 +102149,10 @@
       "id": "OWE-4928",
       "code": "INTAKE-4928",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "RenamingStructure: renamings of fixed size form a group acting on live states; act respects composition …",
-      "statement": "Recovered claim (low value): RenamingStructure: renamings of fixed size form a group acting on live states; act respects composition for n <= occ length; Up-block replay commutes with composed renaming (act_up_comm_comp). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), RenamingStructure row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean:act_comp, act_up_comm_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44928. Fixed-size renamings have associative composition, identity and two-sided inverses. Their action respects identity and composition on the specified size bounds. Replaying an attachment commutes with a composed renaming for a live well-formed state of the same size and an in-range attachment point. Historical intake: Recovered claim (low value): RenamingStructure: renamings of fixed size form a group acting on live states; act respects composition for n <= occ length; Up-block replay commutes with composed renaming (act_up_comm_comp). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), RenamingStructure row. A check exists (lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean:act_comp, act_up_comm_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -102143,7 +102166,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -102281,10 +102305,10 @@
       "id": "OWE-4934",
       "code": "INTAKE-4934",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes …",
-      "statement": "Recovered claim (low value): uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes budget-stop claims. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md (sha256 dc75aae7ec4b), Finding 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44934. Inspect the first three of four candidates with costs 4, 3, 5 and 1. Every inspected candidate fails to repair. The fourth repairs at cost 1, strictly below every inspected cost and the prefix minimum of 3. Historical intake: Recovered claim (low value): uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes budget-stop claims. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md (sha256 dc75aae7ec4b), Finding 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -102298,7 +102322,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md"
+          "dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -103190,10 +103215,10 @@
       "id": "OWE-4970",
       "code": "INTAKE-4970",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 …",
-      "statement": "Recovered claim (low value): Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 trees are non-isomorphic though equal size and cost, so cost supplies no law. Legacy source: lean4/Derivation/Attachment.lean:up_iff_legal,act_up_comm,path4_star4_not_isomorphic,equal_cost_non_isomorphic_extensions; RenamingStructure.lean:equal_cost_supplies_no_law. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/attachment-ladder; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44970. The up family consists exactly of the specified legal one-edge extensions and attachment commutes with renaming on its stated terms. Extending the same three-vertex tree at two different positions yields nonisomorphic four-vertex path and star trees using equal-length event blocks. Historical intake: Recovered claim (low value): Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 trees are non-isomorphic though equal size and cost, so cost supplies no law. Legacy source: lean4/Derivation/Attachment.lean:up_iff_legal,act_up_comm,path4_star4_not_isomorphic,equal_cost_non_isomorphic_extensions; RenamingStructure.lean:equal_cost_supplies_no_law. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/attachment-ladder; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -103207,7 +103232,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -103215,10 +103241,10 @@
       "id": "OWE-4971",
       "code": "INTAKE-4971",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "StrictSim (preserves genesis and liveness) excludes constants but is still not unique (invariant-twist …",
-      "statement": "Recovered claim (low value): StrictSim (preserves genesis and liveness) excludes constants but is still not unique (invariant-twist countermodel); any two strict simulations agree on every genesis-reachable state. Legacy source: lean4/Derivation/ControllerCategory.lean:strict_not_unique/strict_agree_on_reachable/sim_pinned. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-strict-uniqueness-on-orbit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44971. Strict simulations exclude constants into halted states. Between the full and no-refusal controllers an admitted occurrence excludes every constant. Two distinct strict simulations exist between those controllers, and all strict simulations between them agree on every history from genesis. Historical intake: Recovered claim (low value): StrictSim (preserves genesis and liveness) excludes constants but is still not unique (invariant-twist countermodel); any two strict simulations agree on every genesis-reachable state. Legacy source: lean4/Derivation/ControllerCategory.lean:strict_not_unique/strict_agree_on_reachable/sim_pinned. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-strict-uniqueness-on-orbit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -103232,7 +103258,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -103240,10 +103267,10 @@
       "id": "OWE-4972",
       "code": "INTAKE-4972",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "ResponseLive (refine+addCol+setBudget) is exactly the two-rule support (128 live controllers); full and …",
-      "statement": "Recovered claim (low value): ResponseLive (refine+addCol+setBudget) is exactly the two-rule support (128 live controllers); full and no-refuse controllers agree off refusal events but differ at a certified obstruction. Legacy source: lean4/Derivation/ControllerCategory.lean:tworule_executable_of_live/nonrefuse_agree/refuse_distinguishes/dead_without_addcol. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-live-family-nonunique; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44972. Exactly 128 of the 1024 descriptors enable refinement, column addition and budgeting. These three flags are necessary and sufficient for the two specified repairs together. Disabling each flag has its own obstruction witness. Full and no-refusal controllers agree away from refusal and differ on a refusal at the certified obstruction. Historical intake: Recovered claim (low value): ResponseLive (refine+addCol+setBudget) is exactly the two-rule support (128 live controllers); full and no-refuse controllers agree off refusal events but differ at a certified obstruction. Legacy source: lean4/Derivation/ControllerCategory.lean:tworule_executable_of_live/nonrefuse_agree/refuse_distinguishes/dead_without_addcol. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-live-family-nonunique; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -103257,7 +103284,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -103291,10 +103319,10 @@
       "id": "OWE-4974",
       "code": "INTAKE-4974",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "worldAt n meets its spec, is quiescent and WF at every stage; budget saturation is a no-op and pins …",
-      "statement": "Recovered claim (low value): worldAt n meets its spec, is quiescent and WF at every stage; budget saturation is a no-op and pins interp_budget_bound across all descriptors. Legacy source: lean4/Derivation/Horizon.lean:worldAt_spec,worldAt_quiescent,worldAt_wf,interp_budget_bound,budget_saturation_noop. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/horizon-lawfulness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44974. At every natural stage the generated world meets its specification, is quiescent and is well formed. The budget trichotomy holds for every descriptor and event. All 64 descriptors leave the zero-budget audit world unchanged on the specified mark. Historical intake: Recovered claim (low value): worldAt n meets its spec, is quiescent and WF at every stage; budget saturation is a no-op and pins interp_budget_bound across all descriptors. Legacy source: lean4/Derivation/Horizon.lean:worldAt_spec,worldAt_quiescent,worldAt_wf,interp_budget_bound,budget_saturation_noop. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/horizon-lawfulness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -103308,7 +103336,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -103316,10 +103345,10 @@
       "id": "OWE-4975",
       "code": "INTAKE-4975",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On positive totals, SameProfile l w v iff exists a,b>0 with a*w p = b*v p for p in l (a projective ray); …",
-      "statement": "Recovered claim (low value): On positive totals, SameProfile l w v iff exists a,b>0 with a*w p = b*v p for p in l (a projective ray); profile preserves support and order, forgets total. Legacy source: lean4/Derivation/WeightProfile.lean:profile_iff_ray,profile_equivalence_positive,profile_support,profile_order,profile_forgets_total. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/weight-profile; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44975. On a finite list with both totals positive, equality of profiles is equivalent to proportionality by positive integer factors on the list. It is an equivalence on positive totals, preserves support and weak order there, and can hold for unequal totals. Historical intake: Recovered claim (low value): On positive totals, SameProfile l w v iff exists a,b>0 with a*w p = b*v p for p in l (a projective ray); profile preserves support and order, forgets total. Legacy source: lean4/Derivation/WeightProfile.lean:profile_iff_ray,profile_equivalence_positive,profile_support,profile_order,profile_forgets_total. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/weight-profile; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -103333,7 +103362,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -103341,10 +103371,10 @@
       "id": "OWE-4976",
       "code": "INTAKE-4976",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is …",
-      "statement": "Recovered claim (low value): Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is false; square readout descends iff a*b = 0. Legacy source: lean4/Derivation/WeightProfile.lean:signed_square_presentations_split,claimedReadOutUniqueness_false,descent_iff_subsingleton_support,unsigned_decoration_determined. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/signed-square-readout; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Discharged by DER-44976. Equal unsigned squares can give different signed mix sums. The stated readout uniqueness proposition fails. Squaring the readout descends through modulus-blind equivalence exactly when the product of the two integer coefficients is zero. Historical intake: Recovered claim (low value): Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is false; square readout descends iff a*b = 0. Legacy source: lean4/Derivation/WeightProfile.lean:signed_square_presentations_split,claimedReadOutUniqueness_false,descent_iff_subsingleton_support,unsigned_decoration_determined. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/signed-square-readout; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -103358,7 +103388,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
         ]
       }
     },
@@ -171701,6 +171732,673 @@
           "dag/derivations/integration/agent2_glyph_renamings/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-44914",
+      "code": "A4-GENESIS-4914",
+      "title": "Orientation and closure on two points",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Opposite directed pairs have the same symmetrization and differ as directed data. Closure preserves orientation exactly when every generator does. Each member of such a Boolean endofunction family is the identity.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "orientations_same_apartness",
+          "orientations_differ",
+          "clos_oriented_iff",
+          "oriented_family_trivial"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44915",
+      "code": "A4-GENESIS-4915",
+      "title": "What a single-token history can record",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Successful single-token histories starting with at most that token retain at most one token. Without any form-admitting event an initially empty form store stays empty, so no form witness arises on those terms. The two specified admission orders have distinct detailed replays and equal object-level erasures.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "single_token_carrier_bound",
+          "no_admitForm_no_forms",
+          "no_forms_no_witness",
+          "order_visible_to_metatheory",
+          "order_erased_at_object_level"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44916",
+      "code": "A4-GENESIS-4916",
+      "title": "Three counterexamples to composite laws",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The empty composition web has a composable pair with no composite. A second web admits distinct composites of the same pair. The specified skew web fails relational associativity.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "composition_may_fail",
+          "composite_may_be_nonunique",
+          "skew_not_relAssoc"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Composing.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44917",
+      "code": "A4-GENESIS-4917",
+      "title": "Tower reproduction and the descriptor budget",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The supplied tower policy reproduces the given event history at every stage, and its world equals the specified world. The list of 64 descriptors is exhaustive. At each event the budget stays fixed, decreases by saturating subtraction of one, or takes the explicit set-budget value.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "driver_reproduces_tower",
+          "allDescs_length",
+          "allDescs_complete",
+          "worldAt_spec",
+          "interp_budget_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44918",
+      "code": "A4-GENESIS-4918",
+      "title": "Nonzero pairs and kernel collectors",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A kernel with the observer's difference and zero predicate exists exactly when there is a nonzero pair. The Boolean equality observer admits two distinct such kernels. No single target kernel receives a unique homomorphism of the specified apartness objects from every kernel.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "kernel_from_obs_iff_pair",
+          "pair_choice_not_unique",
+          "kernel_no_terminal_collector"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44919",
+      "code": "A4-GENESIS-4919",
+      "title": "Fidelity generated by coherent steps",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The fidelity relation is an equivalence. Every admitted step gives a fidelity path. Every equivalence containing the admitted steps contains the fidelity relation. With no coherent path the two quotient classes are distinct even though their images in the indiscrete quotient agree.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "fidelity_equivalence",
+          "admitted_step_has_fidelity_path",
+          "fidelity_is_least_equivalence_containing_admitted_steps",
+          "no_coherent_path_retains_multiplicity"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/EndogenousFidelityGenerator.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44921",
+      "code": "A4-GENESIS-4921",
+      "title": "A missed interpreter and a declared boundary",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Some world-event interpreter differs from every interpreter in the descriptor list. In the supplied two-endpoint boundary setting the declared relations satisfy predicates A and F, including the specified retention and protection.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "family_missed",
+          "i5_boundary_is_A",
+          "i5_boundary_is_F"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/InterpreterBoundary.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44922",
+      "code": "A4-GENESIS-4922",
+      "title": "Shell guards and replay well-formedness",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "At any dimension a passing shell guard inserts its cell and changes the complex. A failing guard preserves the complex. Finite replay preserves well-formedness starting with a well-formed complex.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "uniform_guarded_filler",
+          "shell_refuses_general",
+          "wf_nreplay"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/LadderGeneral.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44923",
+      "code": "A4-GENESIS-4923",
+      "title": "Panel certificates and outside separation",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A negative certificate holds exactly when the evaluator panel is nonempty and its evaluations agree on the pair. The displayed unanimous panel certifies endpoints zero and one while an outside column separates them.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "certNeg_iff_panelEquiv",
+          "certC_ceiling"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44925",
+      "code": "A4-GENESIS-4925",
+      "title": "Natural sections on specified observer families",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The chosen section of the four-element observer is natural for the supplied automorphism family. An endomorphism fixing no nonzero pair at one object prevents a natural section of the entire heterogeneous family.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "card4_natural_section",
+          "no_natural_section_of_endo"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44926",
+      "code": "A4-GENESIS-4926",
+      "title": "Carrier bounds and erasure for refusal histories",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "If every token admission uses the same token, silent, meta-marker and fact modes preserve the single-token bound along any finite history. Untagged reification and occurrence admission have equal replays. Deleting markers preserves the replay in every mode.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "nonreify_carrier_bound",
+          "reifyUntagged_replay_eq_occurrence",
+          "markers_invisible",
+          "nonreifying_history_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44927",
+      "code": "A4-GENESIS-4927",
+      "title": "Silent repetition and judgment stores",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "In silent mode repeating admissions of tokens already present leaves the state unchanged. Dropping the trace from one traced step gives the silent state update. Judging only zero preserves the empty-or-singleton-zero carrier bound.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "silent_repetition_inert",
+          "trace_erasure",
+          "judgment_carrier_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44928",
+      "code": "A4-GENESIS-4928",
+      "title": "Group action and attachment under renaming",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Fixed-size renamings have associative composition, identity and two-sided inverses. Their action respects identity and composition on the specified size bounds. Replaying an attachment commutes with a composed renaming for a live well-formed state of the same size and an in-range attachment point.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "comp_id",
+          "id_comp",
+          "comp_assoc",
+          "inv_comp",
+          "comp_inv",
+          "act_id",
+          "act_comp",
+          "act_up_comm_comp"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44934",
+      "code": "A4-GENESIS-4934",
+      "title": "A four-candidate counterexample to a budget stop",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Inspect the first three of four candidates with costs 4, 3, 5 and 1. Every inspected candidate fails to repair. The fourth repairs at cost 1, strictly below every inspected cost and the prefix minimum of 3.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "unchecked_tail"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "lean4/tfqm/PregenesisLiftChecklist.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44970",
+      "code": "A4-GENESIS-4970",
+      "title": "Legal tree extensions of equal cost",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "The up family consists exactly of the specified legal one-edge extensions and attachment commutes with renaming on its stated terms. Extending the same three-vertex tree at two different positions yields nonisomorphic four-vertex path and star trees using equal-length event blocks.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "up_iff_legal",
+          "act_up_comm",
+          "path4_star4_not_isomorphic",
+          "equal_cost_non_isomorphic_extensions",
+          "equal_cost_supplies_no_law"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Attachment.lean",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44971",
+      "code": "A4-GENESIS-4971",
+      "title": "Strict simulations on reachable states",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Strict simulations exclude constants into halted states. Between the full and no-refusal controllers an admitted occurrence excludes every constant. Two distinct strict simulations exist between those controllers, and all strict simulations between them agree on every history from genesis.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "const_not_strict",
+          "strict_not_unique",
+          "strict_agree_on_reachable",
+          "reachable_step_excludes_constants"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44972",
+      "code": "A4-GENESIS-4972",
+      "title": "Two response rules and refusal on 1024 controllers",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Exactly 128 of the 1024 descriptors enable refinement, column addition and budgeting. These three flags are necessary and sufficient for the two specified repairs together. Disabling each flag has its own obstruction witness. Full and no-refusal controllers agree away from refusal and differ on a refusal at the certified obstruction.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "allKinds_length",
+          "allKinds_complete",
+          "obst5_certified",
+          "live_census",
+          "tworule_executable_of_live",
+          "dead_without_addcol",
+          "dead_without_budget",
+          "dead_without_refine",
+          "nonrefuse_agree",
+          "refuse_distinguishes",
+          "live_iff_both_repairs"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44974",
+      "code": "A4-GENESIS-4974",
+      "title": "World lawfulness and budget saturation",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "At every natural stage the generated world meets its specification, is quiescent and is well formed. The budget trichotomy holds for every descriptor and event. All 64 descriptors leave the zero-budget audit world unchanged on the specified mark.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "worldAt_spec",
+          "worldAt_quiescent",
+          "worldAt_wf",
+          "interp_budget_bound",
+          "budget_saturation_noop",
+          "mark_saturation_all_descs"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44975",
+      "code": "A4-GENESIS-4975",
+      "title": "Projective profiles of positive finite weights",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "On a finite list with both totals positive, equality of profiles is equivalent to proportionality by positive integer factors on the list. It is an equivalence on positive totals, preserves support and weak order there, and can hold for unequal totals.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "profile_iff_ray",
+          "profile_equivalence_positive",
+          "profile_support",
+          "profile_order",
+          "profile_forgets_total"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
+        ]
+      }
+    },
+    {
+      "id": "DER-44976",
+      "code": "A4-GENESIS-4976",
+      "title": "The signed square-readout boundary",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Equal unsigned squares can give different signed mix sums. The stated readout uniqueness proposition fails. Squaring the readout descends through modulus-blind equivalence exactly when the product of the two integer coefficients is zero.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+        "lean_module": "Reasoning.AgentFour.GenesisResults",
+        "receipt_json": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+        "lean_theorems": [
+          "signed_square_presentations_split",
+          "claimedReadOutUniqueness_false",
+          "descent_iff_subsingleton_support",
+          "unsigned_decoration_determined"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+          "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+          "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
+        ]
+      }
     }
   ],
   "edges": [
@@ -237631,6 +238329,246 @@
       "to": "OWE-3700",
       "kind": "extends_to",
       "note": "Resolved by DER-33698 through the minimum invariant-offer costs 2, 2, 2 and 4 on 175 inscriptions."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44914",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44914",
+      "to": "OWE-4914",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44915",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44915",
+      "to": "OWE-4915",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44916",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44916",
+      "to": "OWE-4916",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44917",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44917",
+      "to": "OWE-4917",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44918",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44918",
+      "to": "OWE-4918",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44919",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44919",
+      "to": "OWE-4919",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44921",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44921",
+      "to": "OWE-4921",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44922",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44922",
+      "to": "OWE-4922",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44923",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44923",
+      "to": "OWE-4923",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44925",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44925",
+      "to": "OWE-4925",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44926",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44926",
+      "to": "OWE-4926",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44927",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44927",
+      "to": "OWE-4927",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44928",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44928",
+      "to": "OWE-4928",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44934",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44934",
+      "to": "OWE-4934",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44970",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44970",
+      "to": "OWE-4970",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44971",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44971",
+      "to": "OWE-4971",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44972",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44972",
+      "to": "OWE-4972",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44974",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44974",
+      "to": "OWE-4974",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44975",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44975",
+      "to": "OWE-4975",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44976",
+      "kind": "supplies_terms",
+      "note": "Supplies the Lean core host for the registered declarations."
+    },
+    {
+      "from": "DER-44976",
+      "to": "OWE-4976",
+      "kind": "extends_to",
+      "note": "Discharges the historical claim on the terms of the cited declarations."
     }
   ],
   "terms_catalog": {
@@ -237753,7 +238691,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2026,
+      "count": 2046,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -237766,9 +238704,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2026 derived results (checked by 22069 constructive Lean 4.33.0 theorems across 924 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1393 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4727-node derivation DAG is explicitly typed as DERIVED (2026), OWED (2691), or IMAGINED (10), all 22069 theorems across 924 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2046 derived results (checked by 22152 constructive Lean 4.33.0 theorems across 925 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1373 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4747-node derivation DAG is explicitly typed as DERIVED (2046), OWED (2691), or IMAGINED (10), all 22152 theorems across 925 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {
