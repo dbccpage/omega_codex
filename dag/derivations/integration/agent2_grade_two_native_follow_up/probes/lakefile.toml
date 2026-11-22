@@ -1,0 +1,92 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/agent4_final_grade_one"
+
+[[lean_lib]]
+name = "Agent2ProbeOwners"
+srcDir = "lean4"
+roots = ["Reasoning.GradeTwo.Agent2ProbeOwners", "Reasoning.AgentFour.Legacy.Chains", "Reasoning.AgentFour.Legacy.Translation"]
+
+[[lean_lib]]
+name = "BasicSource"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+roots = [
+  "Derivation.Apartness",
+  "Derivation.Attachment",
+  "Derivation.Basic",
+  "Derivation.BoundaryCancellation",
+  "Derivation.Breaking",
+  "Derivation.Bridge",
+  "Derivation.CapacityBound",
+  "Derivation.ClosureSymmetry",
+  "Derivation.Completion",
+  "Derivation.Compression",
+  "Derivation.Constitution",
+  "Derivation.ContactBridge",
+  "Derivation.ContactKernel",
+  "Derivation.ControllerCategory",
+  "Derivation.CountTransport",
+  "Derivation.Counting",
+  "Derivation.DiffInterface",
+  "Derivation.EndogenousFidelityGenerator",
+  "Derivation.Erasure",
+  "Derivation.Ext",
+  "Derivation.FidelityClosure",
+  "Derivation.G1Class",
+  "Derivation.Generator",
+  "Derivation.GraphGenesis",
+  "Derivation.HigherStructure",
+  "Derivation.Horizon",
+  "Derivation.Inertia",
+  "Derivation.Initiality",
+  "Derivation.InterpreterBoundary",
+  "Derivation.LadderGeneral",
+  "Derivation.LocalStrategy",
+  "Derivation.Mention",
+  "Derivation.Minimality",
+  "Derivation.MinimalityF",
+  "Derivation.NoOutside",
+  "Derivation.NoOutsideFidelity",
+  "Derivation.ObsDescent",
+  "Derivation.ObserverInventory",
+  "Derivation.Pigeonhole",
+  "Derivation.PresentationDescent",
+  "Derivation.PresentationNaturality",
+  "Derivation.PresentationRelativity",
+  "Derivation.PrimDiff",
+  "Derivation.PrimitiveCats",
+  "Derivation.PrimitiveContact",
+  "Derivation.PrimitiveCore",
+  "Derivation.PrimitivePassage",
+  "Derivation.Progress",
+  "Derivation.Quot",
+  "Derivation.QuotientRetention",
+  "Derivation.Refusal",
+  "Derivation.RefusalFrontier",
+  "Derivation.RenamingStructure",
+  "Derivation.Represented",
+  "Derivation.ResidualClosure",
+  "Derivation.Rounds",
+  "Derivation.RuleBridge",
+  "Derivation.SeparationCapacity",
+  "Derivation.StableContent",
+  "Derivation.TraceAlgebra",
+  "Derivation.TransitionAlphabet",
+  "Derivation.TransitionTransport",
+  "Derivation.WeightProfile",
+]
+
+[[lean_lib]]
+name = "ExactProbeCoefficients"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+roots = ["ExactRat"]
+
+[[lean_lib]]
+name = "ClassOperationsSource"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+roots = ["ClassOperations"]
+
+[[lean_lib]]
+name = "AlignmentProbeSource"
+srcDir = "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4"
+roots = ["RelationalRsiNoGo", "RsiImpossible", "ReviewCountermodels"]

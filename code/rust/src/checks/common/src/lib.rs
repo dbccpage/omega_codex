@@ -87,6 +87,8 @@ pub fn lean_module_source(module: &str) -> String {
             Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4"),
         "Diagonalization" => Some("dag/derivations/integration/recovered_sources/19L57G1"),
         "ObserverHierarchy" | "SeparationCapacity" => Some("dag/derivations/integration/shortlist_44/observer"),
+        "RelationalRsiNoGo" | "RsiImpossible" | "ReviewCountermodels" =>
+            Some("atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4"),
         _ => None,
     };
     if let Some(dir) = recovered_dir {

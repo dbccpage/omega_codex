@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 1365. Ready now: 1081. Second wave: 0. Still blocked: 284.
+Open obligations: 1353. Ready now: 1069. Second wave: 0. Still blocked: 284.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Open obligations: 1365. Ready now: 1081. Second wave: 0. Still blocked: 284.
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
 | NONE | 51 | 0 |
-| B-INTAKE | 1021 | 0 |
+| B-INTAKE | 1009 | 0 |
 
 ## R2
 
@@ -138,4 +138,4 @@ Open obligations: 1365. Ready now: 1081. Second wave: 0. Still blocked: 284.
 | OWE-3055 | 0 | 2 | CAR 4-site ring Trotter response matrix G over 8M labels has signature (4M, 1, 4M-1) for M=1..4 (not PSD); … |
 | OWE-3056 | 0 | 2 | Any trace-zero Hermitian Y with //Y//_1 <= //X//_1 is reached from X != 0 by an explicit … |
 
-996 more ready in B-INTAKE.
+984 more ready in B-INTAKE.
