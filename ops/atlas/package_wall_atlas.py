@@ -41,6 +41,8 @@ def main():
     sources = {"lean-toolchain", "lean4/WitnessedDifference/FiniteHostPrinciples.lean"}
     relocated = {path for path in files if path.startswith("lean4/")}
     sources.update(relocated)
+    if "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json" in files:
+        sources.update(("lean4/WitnessedDifference/EdgeWithoutNodes.lean", "lean4/IncidenceIdentity.lean"))
     queue = "dag/derivations/integration/grade_one_agent_1/queue.tsv"
     if queue in files:
         contents = subprocess.check_output(["git", "show", f"{edition}:{queue}"], cwd=ROOT, text=True)
