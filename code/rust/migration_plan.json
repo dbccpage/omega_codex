@@ -717,7 +717,7 @@
         "codex_check_common"
       ],
       "dev_dependencies": [],
-      "role": "Checks G09 (duplicate test_single_crossing_registered.rs cleaned)."
+      "role": "Checks G09 retains the historical and DER-9132 registered single-crossing test targets."
     },
     {
       "tier": "L2_algebra_categories_and_core",
@@ -1867,11 +1867,9 @@
       "group_id": "Q-03",
       "sha256": "174c803a61efc4e6454a45a5f0495ff8e79d7f909de12eb8564bab88aad6711e",
       "kind": "in_tree_exact_duplicate",
-      "action": "DEDUPLICATE_TEST_FILE",
-      "keep": "checks/checks_g09/tests/test_single_crossing.rs",
-      "delete": [
-        "checks/checks_g09/tests/test_single_crossing_registered.rs"
-      ],
+      "action": "PRESERVE_REGISTERED_TEST_AND_HISTORY",
+      "keep": "checks/checks_g09/tests/test_single_crossing_registered.rs",
+      "delete": [],
       "all_paths": [
         "checks/checks_g09/tests/test_single_crossing.rs",
         "checks/checks_g09/tests/test_single_crossing_registered.rs"

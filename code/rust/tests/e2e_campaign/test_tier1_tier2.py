@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import collections
+import hashlib
 import json
 import os
 import re
@@ -1326,6 +1327,10 @@ class Tier1Tests(unittest.TestCase):
         still_present = []
         missing_keep = []
         for g in groups:
+            if g["group_id"] == "Q-03":
+                for rel in g["all_paths"]:
+                    with self.subTest(target=rel):
+                        self.assertEqual(hashlib.sha256((src_dir / rel).read_bytes()).hexdigest(), g["sha256"])
             for del_rel in g["delete"]:
                 if (src_dir / del_rel).exists():
                     still_present.append((g["group_id"], del_rel))

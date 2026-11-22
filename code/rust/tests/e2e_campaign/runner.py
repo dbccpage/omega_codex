@@ -200,6 +200,12 @@ LEGACY_CRATE_IMPORT_HEADS = frozenset({
     "number_theory",
     "tfqm_import",
 })
+# DER-9132 registers one Cargo target and preserves the other as historical evidence.
+Q03_SINGLE_CROSSING_SHA256 = "174c803a61efc4e6454a45a5f0495ff8e79d7f909de12eb8564bab88aad6711e"
+Q03_SINGLE_CROSSING_PATHS = {
+    "checks/checks_g09/tests/test_single_crossing.rs",
+    "checks/checks_g09/tests/test_single_crossing_registered.rs",
+}
 Q04_BUILD_RS_SHA256 = "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13"
 
 
@@ -250,7 +256,12 @@ def _evaluate_source_inventory_results(
                 and len(paths) > 0
                 and all(p.endswith("/build.rs") and "tfqm_import" not in p for p in paths)
             )
-            if not is_q04_non_tfqm:
+            is_registered_pair = (
+                sha == Q03_SINGLE_CROSSING_SHA256
+                and len(paths) == 2
+                and set(paths) == Q03_SINGLE_CROSSING_PATHS
+            )
+            if not (is_registered_pair or is_q04_non_tfqm):
                 unexpected_byte_identical.append({"sha256": sha, "paths": paths})
 
     ok = (
