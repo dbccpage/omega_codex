@@ -2,6 +2,12 @@
 
 **AuthorityEffect:** None.
 
+## 2026-11-22 (Wave 10 Plan) — Monograph Completion Plan (`M0`–`M6`) & Off-Context Swarm Architecture
+
+Added [`docs/monograph_completion_plan.md`](docs/monograph_completion_plan.md) (`AuthorityEffect: None`, `ExecutionAuthority: NONE`) specifying the bounded `M0 -> M6` worktree wave schedule, off-context `sakana`/`openai` swarm verification firewall (`Certificate != Authority`, `max_retries=0`, `max_repairs=2`), hybrid ephemeral `.olean` `ChalmersCore.lean` shared-kernel architecture, reusable `chalmers-slice-executor` workspace skill specification, and deferred `M6` mainline `lean4/` + `code/rust/` + `DER-*` DAG graduation for completing *"QM, GR, SR, QUALIA, MIND — Many Shadows, One Primitive Model"* from `b55840202`; registered the plan in [`README.md`](README.md) and [`code/python/check_unified_package.py`](code/python/check_unified_package.py) (`51` tracked files) and re-sealed [`evidence/unified_package_receipt.json`](evidence/unified_package_receipt.json).
+
+---
+
 ## 2026-11-22 (Wave 9) — Proposition 2 Dark-Copy Resolution (`CH-11`, `UM-07`, `SD-08`, `UMS-08`)
 
 Completed the bounded two-provider swarm and independent host Lean `4.33.0` + exact zero-float Python analysis of Proposition 2's dark-copy boundary (`CH-11`, `UM-07`, `SD-08`, `UMS-08`, with explicit Genesis Rung-8 `CleanBasisIso` disambiguation) without supplying an independent constitutive law:
