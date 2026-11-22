@@ -65,7 +65,7 @@ private structure Profile where
   proofBlob : String
   roots : Nat
   -- The flag records whether the historical proof passes with just the core repair.
-  rows : List (Nat × String × Bool)
+  rows : List (Nat × Nat × String × Bool)
   controlRows : Stage → List (String × Bool)
 
 private def liftsProfile : Profile where
@@ -80,8 +80,8 @@ private def liftsProfile : Profile where
   proofPatch := "lifts-proofs.patch"
   proofBlob := "ee74a7b805eddbe5e53747dd6dbf29829ac39ec6"
   roots := 14
-  rows := [(4640, "guardrail_rejects_before_primary", true), (4643, "primary_decrease_accepts", true),
-    (4644, "primary_increase_rejects", false), (4645, "secondary_increase_rejects", false)]
+  rows := [(4640, 24640, "guardrail_rejects_before_primary", true), (4643, 24643, "primary_decrease_accepts", true),
+    (4644, 24644, "primary_increase_rejects", false), (4645, 24645, "secondary_increase_rejects", false)]
   controlRows := fun stage =>
     let core := stage != .stock
     [("Rat.normalize.reduced", core), ("Rat.sub", core), ("admits", core),
@@ -102,9 +102,9 @@ private def regulateProfile : Profile where
   proofPatch := "regulate-proofs.patch"
   proofBlob := "3c8a0ce472aa117139dbdb8d07498a4cba3a4bdf"
   roots := 17
-  rows := [(4649, "collapsed_pair_passes", false), (4650, "deletion_shaped_passes", false),
-    (4659, "ratio_infinite_rejects", false), (4660, "ratio_positive_admits", false),
-    (4661, "ratio_positive_rejects", false), (4662, "tearing_after_descent", true)]
+  rows := [(4649, 24649, "collapsed_pair_passes", false), (4650, 24650, "deletion_shaped_passes", false),
+    (4659, 24659, "ratio_infinite_rejects", false), (4660, 24660, "ratio_positive_admits", false),
+    (4661, 24661, "ratio_positive_rejects", false), (4662, 24662, "tearing_after_descent", true)]
   controlRows := fun stage =>
     let core := stage != .stock
     [("Rat.mul", core), ("Rat.sub", core), ("ratioAdmits", core), ("passesGuards", core),
@@ -118,16 +118,16 @@ private def Stage.label (stage : Stage) (host : String) : String := match stage 
 
 private def checkOwners (profile : Profile) (worksheet : FilePath) (receipt : String) : IO Unit := do
   let rows := (← IO.FS.readFile worksheet).splitOn "\n" |>.map (fun row => row.trimAscii.toString.splitOn "\t")
-  for (id, name, _) in profile.rows do
+  for (id, der, name, _) in profile.rows do
     let assigned := rows.filter fun fields => fields.head? == some s!"OWE-{id}"
-    let [[_, _, "original-host", path, label]] := assigned
+    let [[_, owner, "original-host", path, label]] := assigned
       | throw <| IO.userError s!"missing, duplicate or malformed worksheet assignment for OWE-{id}"
-    unless path == receipt && label == name do
-      throw <| IO.userError s!"incorrect receipt or declaration for OWE-{id}: {path}, {label}"
+    unless owner == s!"DER-{der}" && path == receipt && label == name do
+      throw <| IO.userError s!"incorrect owner, receipt or declaration for OWE-{id}: {owner}, {path}, {label}"
 
 private def expectedAudit (profile : Profile) (stage : Stage) : List String := Id.run do
   let core := stage != .stock
-  let rows := profile.rows.flatMap fun (id, name, unchanged) =>
+  let rows := profile.rows.flatMap fun (id, _, name, unchanged) =>
     [(s!"{profile.ns}.prop{id}", core), (name, stage == .repaired || (core && unchanged))]
   return (profile.controlRows stage ++ rows).map fun (name, clean) =>
     let deps := if clean then "[propext, Quot.sound]" else "[propext, Classical.choice, Quot.sound]"
