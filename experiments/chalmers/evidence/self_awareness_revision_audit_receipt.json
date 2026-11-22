@@ -1,0 +1,295 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.self_awareness_revision_audit.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-22T02:37:03+00:00",
+  "command": "py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py -v",
+  "python_version": "3.12.10",
+  "arithmetic_domain": "exact_int_bool_fraction_only",
+  "zero_float_ast_verified": true,
+  "source_path": "experiments/chalmers/code/python/self_awareness_revision_audit.py",
+  "source_sha256": "3a812f338e906440d2855c49d162b4788867ba70322b93827da52fc227f41d52",
+  "tests_run": 10,
+  "tests_passed": 10,
+  "test_names": [
+    "test_chalmers_sm_prop2_and_nt_invariance",
+    "test_eight_packet_l7_retention_and_decision_law",
+    "test_four_packet_policy_census_and_static_lookup_mimic",
+    "test_n2_non_collapse_collisions",
+    "test_occurrence_freshness_vs_reread_separation",
+    "test_receipt_binding_when_present",
+    "test_reflective_self_identification_vs_defeating_mimics",
+    "test_secret_gate_fault_vs_command_id_copier",
+    "test_write_receipt_custom_path_with_stale_default",
+    "test_zero_float_ast_hygiene"
+  ],
+  "audit_summary": {
+    "four_packet_census": {
+      "counts": [
+        16,
+        4,
+        2,
+        1
+      ],
+      "unique_anchored_policy": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "matches_f_eq_x": true,
+      "blind_copier_bits": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "blind_copier_rejected_at_responsiveness": true,
+      "xor_toggle_in_responsive_only": true,
+      "inverted_anchor_in_invariant_only": true,
+      "static_lookup_mimic": {
+        "states": 1,
+        "state_bits": 0,
+        "table_entries": 4,
+        "output_bits": 4,
+        "matches_static_4_packet_table": true
+      }
+    },
+    "eight_packet_retention_and_decision": {
+      "signature_counts": [
+        2,
+        4,
+        8
+      ],
+      "single_reset_matches_word_closure": true,
+      "bit_widths": [
+        1,
+        2,
+        3
+      ],
+      "p0_collision_witness": {
+        "x_a": [
+          0,
+          0,
+          0
+        ],
+        "x_b": [
+          1,
+          1,
+          0
+        ],
+        "same_present_q": true,
+        "diverges_after_p0": true
+      },
+      "constructive_4state_encoder_commutes": true,
+      "decision_law": {
+        "v": "9/10",
+        "C": "4/5",
+        "accuracy": "43/50",
+        "formula_value": "43/50",
+        "exact_43_50": true,
+        "dephased_v0_accuracy": "1/2",
+        "missing_bit_policies_checked": 48,
+        "missing_bit_all_equal_half": true
+      }
+    },
+    "reflective_ladder_and_mimics": {
+      "size_metrics": {
+        "reflective_system": {
+          "states": 9,
+          "state_bits": 4,
+          "alphabet_size": 12,
+          "transitions": 108,
+          "table_bits": 540
+        },
+        "mimic_i_static_lookup": {
+          "states": 1,
+          "state_bits": 0,
+          "alphabet_size": 12,
+          "transitions": 12,
+          "table_bits": 12
+        },
+        "mimic_iia_shallow_parallel_tag": {
+          "states": 6,
+          "state_bits": 3,
+          "alphabet_size": 12,
+          "transitions": 72,
+          "table_bits": 288
+        },
+        "mimic_iib_cosmetic_verbal_copier": {
+          "states": 2,
+          "state_bits": 1,
+          "alphabet_size": 12,
+          "transitions": 24,
+          "table_bits": 48
+        },
+        "mimic_iii_command_id_copier": {
+          "states": 9,
+          "state_bits": 4,
+          "alphabet_size": 12,
+          "transitions": 108,
+          "table_bits": 540
+        }
+      },
+      "baseline_4packet_all_pass": {
+        "reflective_system": true,
+        "mimic_i_static_lookup": true,
+        "mimic_iia_shallow_parallel_tag": true,
+        "mimic_iib_cosmetic_verbal_copier": true,
+        "mimic_iii_command_id_copier": true
+      },
+      "unauthenticated_noise_all_pass": {
+        "reflective_system": true,
+        "mimic_i_static_lookup": true,
+        "mimic_iia_shallow_parallel_tag": true,
+        "mimic_iib_cosmetic_verbal_copier": true,
+        "mimic_iii_command_id_copier": true
+      },
+      "held_out_warrant_update": {
+        "reflective_system": {
+          "action_accuracy": "1",
+          "tag_accuracy": "1",
+          "enacted_matches_declared_tag": true
+        },
+        "mimic_i_static_lookup": {
+          "action_accuracy": "0",
+          "tag_accuracy": "0",
+          "enacted_matches_declared_tag": true
+        },
+        "mimic_iia_shallow_parallel_tag": {
+          "action_accuracy": "1",
+          "tag_accuracy": "1",
+          "enacted_matches_declared_tag": true
+        },
+        "mimic_iib_cosmetic_verbal_copier": {
+          "action_accuracy": "0",
+          "tag_accuracy": "1",
+          "enacted_matches_declared_tag": false
+        },
+        "mimic_iii_command_id_copier": {
+          "action_accuracy": "1",
+          "tag_accuracy": "1",
+          "enacted_matches_declared_tag": true
+        }
+      },
+      "counterfactual_perturbation_self_audit_accuracy": {
+        "reflective_system": "1",
+        "mimic_i_static_lookup": "1/3",
+        "mimic_iia_shallow_parallel_tag": "1/3",
+        "mimic_iib_cosmetic_verbal_copier": "1/3",
+        "mimic_iii_command_id_copier": "1"
+      },
+      "rule_changing_perturbation_accuracy": {
+        "reflective_system": "1",
+        "mimic_i_static_lookup": "1/4",
+        "mimic_iia_shallow_parallel_tag": "0",
+        "mimic_iib_cosmetic_verbal_copier": "0",
+        "mimic_iii_command_id_copier": "1"
+      },
+      "myhill_nerode_minimality_m_refl": {
+        "declared_states": 9,
+        "reachable_states": 9,
+        "distinct_eval_signatures": 9,
+        "exact_minimum_states": 9,
+        "exact_minimum_state_bits": 4,
+        "post_self_audit_synchronized_states": 3,
+        "post_self_audit_state_bits": 2
+      },
+      "rung5_transfer_separation": {
+        "calibration_cases": 4,
+        "one_state_max_in_sample": "1/2",
+        "minimal_rung4_mimic_states": 2,
+        "last_answer_repeater_2state_auth0_invariant": true,
+        "last_answer_repeater_2state_in_sample": "1",
+        "last_answer_repeater_2state_held_out": "0",
+        "instance_memorizer_3state_in_sample": "1",
+        "instance_memorizer_3state_held_out": "1/2",
+        "polarity_updater_2state_in_sample": "1",
+        "polarity_updater_2state_held_out": "1",
+        "unconstrained_4rule_learners_checked": 16,
+        "unconstrained_4rule_held_out_all_half": true
+      },
+      "command_id_copier_named_perturb_equivalence": {
+        "transitions_compared": 108,
+        "exact_108_transition_match": true
+      }
+    },
+    "secret_gate_fault_separation": {
+      "announced_command_held_fixed": 0,
+      "diagnostic_internal_queries_per_audit": 2,
+      "internal_probe_overall_accuracy": "1",
+      "command_copier_overall_accuracy": "1/3",
+      "internal_probe_secret_fault_accuracy": "1",
+      "command_copier_secret_fault_accuracy": "0"
+    },
+    "occurrence_freshness_vs_reread": {
+      "two_state_token_machines_checked": 64,
+      "two_state_separating_count": 0,
+      "three_state_token_machines_checked": 729,
+      "three_state_separating_count": 0,
+      "reading_counter_reread_vs_fresh": [
+        2,
+        2
+      ],
+      "mark_dedup_reread_vs_fresh": [
+        1,
+        1
+      ],
+      "write_on_read_locus_stamp_reread_vs_fresh": [
+        1,
+        2
+      ],
+      "passive_read_without_write_reread_vs_fresh": [
+        2,
+        2
+      ],
+      "aliased_locus_reread_vs_fresh": [
+        1,
+        1
+      ],
+      "onset_edge_sustained_vs_gapped": [
+        1,
+        2
+      ],
+      "der_209_freshness_side_bits_required": 1
+    },
+    "chalmers_sm_prop2_and_nt": {
+      "strict_mirroring": {
+        "total_candidate_lifts": 64,
+        "strict_lifts_count": 4,
+        "weak_lifts_count": 20,
+        "sm_forces_phi_O_ne_bot": true,
+        "wm_admits_all_bot_collapse": true,
+        "presence_qualified_me_lit_count": 4,
+        "presence_qualified_duplicate_admits_bot": true
+      },
+      "prop2_dark_copy": {
+        "protocols_checked": 32,
+        "exact_marginal_and_adaptive_equality": true
+      },
+      "nt_and_binding": {
+        "bijections_checked": 24,
+        "all_bijections_preserve_public_law": true,
+        "crossover_p_full": "47/50",
+        "crossover_p_quality_only": "0",
+        "crossover_p_manner_only": "0",
+        "gr_bind_marginals_collide_incidence_separates": true
+      }
+    },
+    "n2_non_collapse_gate": {
+      "fin5_commutator_image_of_0": 1,
+      "fin5_flat_image_of_0": 0,
+      "fin5_nonflat_commutator_collides_in_abelian_shadow": true,
+      "orthogonal_pentatope_hinge_areas_sq": [
+        "1/4",
+        "3/4"
+      ],
+      "orthogonal_vs_regular_k5_total_area_sq": [
+        "9/2",
+        "15/8"
+      ],
+      "k5_combinatorial_cut_collides_distinct_regge_areas": true,
+      "no_uniform_hinge_to_bond_dictionary": true
+    }
+  }
+}

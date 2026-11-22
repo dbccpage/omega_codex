@@ -1,0 +1,67 @@
+# Cross-Family PFP Packet 1: Chalmers Pointwise Pullback Stalk Adversary
+# AuthorityEffect: None
+
+packet_id: CHALMERS_STALK_ADVERSARY
+authority_effect: None
+template: templates/operad_family.yaml
+
+lineage:
+  family_name: chalmers_phenomenal_boundary_family
+  generation_id: 1
+  parents:
+    - PROMPT_4_STRICT_MIRRORING_BOUNDARY
+  mutation_kind: adversarial_stalk_circularity_audit
+
+licensed_operators:
+  - "Op_pointwise_pullback: U x_X V := {(u, v) in U x V : r(u) = s(v)} for physical history u in U, experiential characterization v in V, null subset V_0 subset V, and shared stalk X"
+  - "Op_dark_copy_extension: U_dark := U x {0, 1} lifting every physical transition T(u, b) = (T(u), b) and reading every physical observable from u alone"
+  - "Op_strict_mirroring_conditional: for physical verdict rank v_phys(c) < v_phys(O) and phenomenal poset (Q_bot, <_Q) with least element bot, SM asserts v_phys(c) < v_phys(O) => phi(c) <_Q phi(O)"
+  - "Op_presence_bridge_gate: licensed rule P_s(c, O) => (v_phys(c) < v_phys(O) => phi(c) <_Q phi(O)) separating shared physical inequality from phenomenal license"
+  - "Op_comparator_countermodel: finite 2-state physical comparator C producing v_phys(c) = 0 < 1 = v_phys(O) on lexical token revision ('glowed' -> 'haloed')"
+
+antibody_injections:
+  - id: AB_CHALMERS_01_LEXICAL_NOT_BODILY_WITHDRAWAL
+    rule: >
+      In the episode "the pink edge made me withdraw 'glowed'", what is withdrawn is the lexical token
+      "glowed" (replaced on re-looking by "haloed"), NOT a physical bodily retreat or actuator retraction.
+      Any split into bodily withdrawal plus glow report triggers NullTree.
+  - id: AB_CHALMERS_02_NO_QUANTIFIER_SWAP
+    rule: >
+      Chalmers needs only one compatible null lift v_0 in V_0 over the single fixed physical history u
+      (exists v_0 in V_0 : s(v_0) = r(u)), NOT a uniform consciousness-subtraction operator across all W.
+  - id: AB_CHALMERS_03_PROP2_DARK_COPY_SURVIVAL
+    rule: >
+      Adding more physical measurements (5-spin ring K_j, 3-lab GHZ D=(Z-X)/sqrt(2), or Schwarzschild clock
+      phases) enlarges u but leaves the product model U x {0, 1} intact on all physical marginals.
+  - id: AB_CHALMERS_04_WEAK_MONOTONICITY_COLLAPSES
+    rule: >
+      Weak order preservation (v_phys(c) <= v_phys(O) => phi(c) <=_Q phi(O)) admits the constant dark map
+      phi(_) = bot. Only strict inequality with a least element bot forces phi(O) != bot.
+  - id: AB_CHALMERS_05_TERMS_AND_CLAIM_HYGIENE
+    rule: >
+      State every result on declared terms (Terms, supplies_terms, holds_on) and avoid all
+      forbidden hype vocabulary.
+
+operad_layers:
+  layer_0_environment:
+    physical_carrier_U: "Complete microphysical and sensorimotor intervention-response history u at occasion O, including re-probing the pink square rim and revising token 'glowed' to 'haloed', plus reference trial c with v_phys(c) < v_phys(O)"
+    experiential_carrier_V: "Experiential characterizations V with grounded null subset V_0 = {bot} (no appearance at O)"
+    candidate_stalks_X: "Candidate definitions of shared stalk X and maps r: U -> X, s: V -> X intended to force r(u) notin s(V_0)"
+  layer_1_tree_skeleton:
+    operators:
+      - "g1 := Test candidate stalk X_func defined purely by physical/functional re-probing invariance (multi-path convergence on rim residual before lexical stabilization) against Op_comparator_countermodel and Op_dark_copy_extension"
+      - "g2 := Test candidate stalk X_pres defined via 'this correction was present to me' (P_s(c, O)) applied to both original subject and physical duplicate D"
+      - "g3 := Evaluate exact logical trilemma across (a) unrestricted physical/functional r: U -> X, (b) presence-gated license P_D(c, O), and (c) constitutive identity axiom on X, checking whether any non-circular derivation of r(u) notin s(V_0) exists from U-data alone"
+      - "g4 := Extract finite witness model demonstrating exact separation between physical token-revision u, automatic comparator C, and licensed non-dark lift phi(O) != bot"
+  layer_2_congruence_ideals:
+    - "IDEAL_NO_EXTERNAL_HOMUNCULUS: r(u) may depend only on declared physical/operational structure of u without an external observer assigning phenomenal meaning to wires"
+    - "IDEAL_DUPLICATE_PHYSICAL_PARITY: Duplicate D shares 100% of u in U, including acoustic/textual token assertions of 'this correction was present to me'"
+    - "IDEAL_NON_CIRCULAR_BRIDGE_CHECK: Any step inferring P_D(c, O) from physical assertion tokens in u must fail congruence and trigger OBSTRUCTED unless declared as an explicit constitutive term"
+
+user_prompt:
+  seed_question: |
+    Audit Chalmers's pointwise pullback target U x_X V = {(u, v) : r(u) = s(v)} at occasion O ("the pink edge made me withdraw 'glowed'" in favor of "'haloed'", with reference trial v_phys(c) < v_phys(O)).
+    Can any definition of the shared relational stalk X and restriction maps r: U -> X, s: V -> X exclude a null lift v_0 in V_0 for physical duplicate D (achieving r(u) notin s(V_0)) WITHOUT either:
+    (1) granting non-dark appearance phi_C(O) != bot to every finite physical realizer satisfying the functional predicate r(u) = 1_X (or leaving U x {0, 1} consistent when s(V_0) is not constrained by a bridge term), OR
+    (2) begging the question by inferring first-person presence P_D(c, O) from D's duplicated physical assertion token?
+    Construct a minimal finite model (<= 6 elements) testing both horns, determine whether status is DERIVED or OBSTRUCTED under IDEAL_NON_CIRCULAR_BRIDGE_CHECK, and mine concrete failure-mode antibodies that authors fall into when writing §5–§7 of a no-zombie paper.

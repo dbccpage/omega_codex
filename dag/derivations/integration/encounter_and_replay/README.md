@@ -8,7 +8,7 @@ Each participant identifies their own carried clock, matches departure and reuni
 
 The home legs have signal pairs (5,5) and (5,5). The traveler has (2,8) and (8,2). The minimum makes the traveler younger by six ticks, the mean gives a tie, and the maximum makes the traveler older by six. All three agree on every balanced leg. The optional product rule sets the square of elapsed ticks to the product of that leg’s signals. It gives eight ticks for the traveler and ten at home.
 
-The rate fixture supplies the exterior Schwarzschild law for constant-radius legs, Δτ = Δt √(1 − rₛ/r) √(1 − v²/c²), where v is local speed and rₛ = 2GM/c². In two ten-second coordinate intervals at r = 4rₛ/3 the stationary twin records ten seconds. The moving twin, at speed 3c/5 on the outbound and return arcs, records eight. At rest, a ten-second interval at 25rₛ/9 yields eight seconds. Lean checks the squared equation with exact integers and excludes a radius on the horizon. [Paper protocol and physical terms](../../../../experiments/gerunds_reunion_astra/docs/tally_and_experience.md) · [Finite paper fixtures](../../../../experiments/gerunds_reunion_astra/code/python/test_encounter_targets.py)
+The rate fixture supplies the exterior Schwarzschild law for constant-radius legs, Δτ = Δt √(1 − rₛ/r) √(1 − v²/c²), where v is local speed and rₛ = 2GM/c². In two ten-second coordinate intervals at r = 4rₛ/3 the stationary twin records ten seconds. The moving twin, at speed 3c/5 on the outbound and return arcs, records eight. At rest, a ten-second interval at 25rₛ/9 yields eight seconds. Lean checks the squared equation with exact integers and excludes a radius on the horizon. [Paper protocol and physical terms](../../../../experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md) · [Finite paper fixtures](../../../../experiments/chalmers/sources/gerunds_reunion_astra/code/python/test_encounter_targets.py)
 
 ## Reading a record as testimony
 
@@ -16,7 +16,7 @@ Both parties record the speaker, event, timing, information available at the eve
 
 For a proxy, record the prediction before the answer is opened. For a tally, fix the counter, interval and threshold. For an ambiguity flag, specify the report family and the question. For a fresh predicate, specify the observable event that sets it and how it predicts the answer. Keep the prediction and the answer separately. A contrary definite answer refutes an exact proxy on that trial. With no interpretation of a fresh predicate, the empty and full expansions agree on all the prior terms, as DER-13004 shows.
 
-The four hypothetical rows cross the delivery pulse (absent or present) with a sealed yes or no. All begin with the same cue, latch and tally of two. Sharing the pulse resolves delivery, while rows with the same pulse can still have opposite answers. Appending the sealed answer distinguishes all four rows. The resulting evidence concerns what the participant reported. An attribution to a particular participant requires a performed trial. [Paper protocol and four rows](../../../../experiments/gerunds_reunion_astra/docs/tally_and_experience.md) · [Report refinement](../../../../lean4/WitnessedDifference/ResidueRefinement.lean)
+The four hypothetical rows cross the delivery pulse (absent or present) with a sealed yes or no. All begin with the same cue, latch and tally of two. Sharing the pulse resolves delivery, while rows with the same pulse can still have opposite answers. Appending the sealed answer distinguishes all four rows. The resulting evidence concerns what the participant reported. An attribution to a particular participant requires a performed trial. [Paper protocol and four rows](../../../../experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md) · [Report refinement](../../../../lean4/WitnessedDifference/ResidueRefinement.lean)
 
 ## Verified targets
 
@@ -44,7 +44,7 @@ lake build Reasoning.EncounterClocks Reasoning.EncounterTestimony Reasoning.Pres
 for mod in Reasoning.EncounterClocks Reasoning.EncounterTestimony Reasoning.PresentationObligations CognitiveWarfare.Paper000Relational CognitiveWarfare.Paper001Contextual; do
   cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module "$mod" --verify-receipt || exit 1
 done
-python -m unittest discover -s experiments/gerunds_reunion_astra/code/python -p test_encounter_targets.py
+python -m unittest discover -s experiments/chalmers/sources/gerunds_reunion_astra/code/python -p test_encounter_targets.py
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 --bin validate_derivation_dag
 ```
 
