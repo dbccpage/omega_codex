@@ -2,6 +2,57 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.GradeTwo.CycleSpectrumConstructive",
+      "namespace": "Reasoning.GradeTwo.CycleSpectrumConstructive",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.CycleSpectrumExact"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/CycleSpectrumConstructive.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.MatrixFixtures",
+      "namespace": "Reasoning.GradeTwo.MatrixFixtures",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.MatrixSteps"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/MatrixFixtures.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.EndpointCoverage",
+      "namespace": "Reasoning.GradeTwo.EndpointCoverage",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.IntervalBounds"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/interval/EndpointCoverage.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.V6Cyclotomic",
+      "namespace": "Reasoning.GradeTwo.V6Cyclotomic",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.V6Census"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/v6/V6Cyclotomic.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.GradeThree.ThirdPartyCensus",
       "namespace": "Reasoning.GradeThree.ThirdPartyCensus",
       "allowed_axioms": [],
