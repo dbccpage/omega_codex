@@ -1,0 +1,25 @@
+name = "omega_codex"
+version = "0.1.0"
+defaultTargets = ["RationalGatesAudit"]
+
+[[lean_lib]]
+name = "GateSources"
+srcDir = "lean4"
+roots = [
+  "Reasoning.GradeOne.RationalGates",
+  "Reasoning.GradeOne.OriginalRationalGates",
+  "Reasoning.GradeOne.Remaining.OriginalGateSignatures",
+  "tfqm.Imported.OperatorLifts.Lifts",
+  "WitnessedDifference.AdditiveTensorCompletion",
+  "WitnessedDifference.DaggerObserverPairing",
+  "WitnessedDifference.FiniteHermitianization",
+  "WitnessedDifference.ConstructiveRationalHost",
+]
+
+[[lean_lib]]
+name = "Regulate"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"
+
+[[lean_lib]]
+name = "RationalGatesAudit"
+srcDir = "dag/derivations/integration/constructive_rational_gates"
