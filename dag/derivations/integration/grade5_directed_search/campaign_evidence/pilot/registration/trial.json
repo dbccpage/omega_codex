@@ -1,0 +1,142 @@
+[
+  {
+    "reported_input_sha256": "07a665be7b5e46d0606e716d7b3e280a22eb40960f18f21834d94c447dfe7af5",
+    "provider_input_verified": true,
+    "input_items_sha256": "e8060104c003f88c77c23911b7a7ce77052309b3f190fa6f11c6d0b47f5bdb4f",
+    "actual_model": "gpt-6.2-sol",
+    "reported_effort": "xhigh",
+    "stage": "pilot-R-baseline",
+    "attempt": 9,
+    "case_sha256": "d839c7d0a77ad064e41bff2084d589813bdd43bbc1cc8f5e32709242c4e3a94e",
+    "guard": false,
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "input_sha256": "07a665be7b5e46d0606e716d7b3e280a22eb40960f18f21834d94c447dfe7af5",
+    "response_sha256": "172ea74d12e4617336bfa1637593cc3ca1174f80ca68b8f1d6cb6f873445ac85",
+    "usage": {
+      "input_tokens": 363,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 628,
+      "output_tokens_details": {
+        "reasoning_tokens": 463
+      },
+      "total_tokens": 991
+    },
+    "answer_sha256": "4ef014115edef3c9712d520157dfd07718a76f21872c242428d091febfad33e5",
+    "verdict": "FINITE_CHECKED",
+    "request_sha256": "a00467b5cd2e141bbb6c6db8ff7446c84ebbc02f0f5b8076637660decbbc364e",
+    "micro_usd": 7006
+  },
+  {
+    "reported_input_sha256": "359fd27caab6dec1aaf57fbe562247898491a0310f9a7e0afc0585cf24015e45",
+    "provider_input_verified": true,
+    "input_items_sha256": "80b22828a517000a30c4c44907ebfdcfff81c0353f624cea4e2e17352b3f2c23",
+    "actual_model": "gpt-6.2-sol",
+    "reported_effort": "xhigh",
+    "stage": "pilot-R-guard",
+    "attempt": 10,
+    "case_sha256": "d839c7d0a77ad064e41bff2084d589813bdd43bbc1cc8f5e32709242c4e3a94e",
+    "guard": true,
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "input_sha256": "359fd27caab6dec1aaf57fbe562247898491a0310f9a7e0afc0585cf24015e45",
+    "response_sha256": "84c20c4bf91a0b600ea4e867720d55b907f896980c6c651981b0fdd8b83021c7",
+    "usage": {
+      "input_tokens": 395,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 694,
+      "output_tokens_details": {
+        "reasoning_tokens": 529
+      },
+      "total_tokens": 1089
+    },
+    "answer_sha256": "4ef014115edef3c9712d520157dfd07718a76f21872c242428d091febfad33e5",
+    "verdict": "FINITE_CHECKED",
+    "request_sha256": "bf5cb1d50b89eb35a571cd636a64ccb3ecca001076ac78c1bdc9502e50abfb05",
+    "micro_usd": 7730
+  },
+  {
+    "reported_input_sha256": "fedddf278ebd6a305f22bb4dc2ac3acfc89789d78d29b8090db5a81eb9226515",
+    "provider_input_verified": true,
+    "input_items_sha256": "18f938c4f83d5193f19a36b867b2ec1068870c072b3c19b5af7ccbd1835c885c",
+    "actual_model": "gpt-6.2-sol",
+    "reported_effort": "xhigh",
+    "stage": "pilot-S-guard",
+    "attempt": 11,
+    "case_sha256": "141e80e158bdbbfb0df0850acdcdd600bde06ba126046925c78640d82e06804f",
+    "guard": true,
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "input_sha256": "fedddf278ebd6a305f22bb4dc2ac3acfc89789d78d29b8090db5a81eb9226515",
+    "response_sha256": "1c43eea287c5a4e62191d35179c898c79b9fece68a6c7244fcb612e0db5a740a",
+    "usage": {
+      "input_tokens": 393,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 743,
+      "output_tokens_details": {
+        "reasoning_tokens": 585
+      },
+      "total_tokens": 1136
+    },
+    "answer_sha256": "f18da4831d5500b6e1d951c1464f9a37cc6c286885145929f3bcb9d38ad40335",
+    "verdict": "FINITE_CHECKED",
+    "request_sha256": "94c958439960e547cc40dfb46bdb4ded78cb7e9f3f03e8b5d481221be5c311c8",
+    "micro_usd": 8216
+  },
+  {
+    "reported_input_sha256": "c0789fa2ecc3029377d3712c986398aa27ae94531772f990f11d3f907c5e343e",
+    "provider_input_verified": true,
+    "input_items_sha256": "5faf22f522825e17f88d29d82b62d9b44e123a29fc239a0d19ff355a4699e9f3",
+    "actual_model": "gpt-6.2-sol",
+    "reported_effort": "xhigh",
+    "stage": "pilot-S-baseline",
+    "attempt": 12,
+    "case_sha256": "141e80e158bdbbfb0df0850acdcdd600bde06ba126046925c78640d82e06804f",
+    "guard": false,
+    "model": "gpt-6.2-sol",
+    "effort": "xhigh",
+    "input_sha256": "c0789fa2ecc3029377d3712c986398aa27ae94531772f990f11d3f907c5e343e",
+    "response_sha256": "a09caf79913291d512e4dda6613693f127cf689dd247c303b923233a60bf0e00",
+    "usage": {
+      "input_tokens": 361,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 930,
+      "output_tokens_details": {
+        "reasoning_tokens": 772
+      },
+      "total_tokens": 1291
+    },
+    "answer_sha256": "f18da4831d5500b6e1d951c1464f9a37cc6c286885145929f3bcb9d38ad40335",
+    "verdict": "FINITE_CHECKED",
+    "request_sha256": "c1537089af12735e886bd0ba679376a981b73db39450cc4b17502ddee6352dbf",
+    "micro_usd": 10022
+  }
+]

@@ -2,6 +2,8 @@
 
 **Grade 5 · Open proof obligation · Six-month research program**
 
+[Current campaign results, counterexamples and replay commands](campaign.md)
+
 Can the earlier reconstruction select one Gaussian-rational amplitude per site on a cycle, the translation-invariant nearest-neighbour update, the squared norm and the wrapped graph distance? Each choice has observable consequences. The first experiment is to hold the proposed common terms fixed and try to change just one of them.
 
 ## Starting evidence and terms

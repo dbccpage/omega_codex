@@ -472,3 +472,85 @@ fn explicit_refusal_paths_overflow_domain_and_malformed_models() {
     assert!(omega_codex_kernels::spine::information::witnessed_identity_stage3::verify_is_orbit_report(&unlawful_p, &[0]).is_err());
     assert!(is_aut_invariant_readout(&unlawful_p, &[1]).is_err());
 }
+
+mod presentation_transport_boundary {
+    //! OWE-350. Three enumerated fixtures, a noncommuting transport control
+    //! and the retained-certificate boundary of the one-token fragment.
+
+    use omega_codex_kernels::spine::information::witnessed_identity_stage3::{
+        stage3_xor_obs, FiniteWPath, Stage3DiffObs,
+    };
+    use omega_codex_kernels::spine::own_language::{
+        check_word, decode_cert, decode_rules, decode_words, encode_input,
+    };
+
+    #[test]
+    fn both_maps_survive_even_outside_the_binary_readout_image() {
+        let singleton = Stage3DiffObs::new_checked(1, 1, vec![0], 1).unwrap();
+        let spare = Stage3DiffObs::new_checked(1, 3, vec![0], 1).unwrap();
+        let cases = [
+            (singleton, vec![(vec![0], vec![0])]),
+            (
+                stage3_xor_obs(),
+                vec![(vec![0, 1], vec![0, 1]), (vec![1, 0], vec![0, 1])],
+            ),
+            (spare, vec![(vec![0], vec![0, 1, 2]), (vec![0], vec![0, 2, 1])]),
+        ];
+        for (presentation, expected) in cases {
+            assert!(presentation.is_lawful().unwrap());
+            let mut actual = presentation.automorphisms_checked().unwrap();
+            actual.sort();
+            assert_eq!(actual, expected);
+        }
+    }
+
+    #[test]
+    fn noncommuting_readout_swaps_reject_reversed_composition() {
+        // z=0 is the only observable binary output and the only zero readout.
+        // The three unused readouts u=1,v=2,w=3 can be permuted freely.
+        let p = Stage3DiffObs::new_checked(1, 4, vec![0], 1).unwrap();
+        let uv = FiniteWPath::new_checked(p.clone(), p.clone(), vec![0], vec![0, 2, 1, 3]).unwrap();
+        let vw = FiniteWPath::new_checked(p.clone(), p, vec![0], vec![0, 1, 3, 2]).unwrap();
+
+        let first_uv_then_vw = uv.comp_path(&vw).unwrap();
+        let reversed_order_mutant = vw.comp_path(&uv).unwrap();
+        assert_eq!(first_uv_then_vw.car().fwd(), &[0]);
+        assert_eq!(first_uv_then_vw.res().fwd(), &[0, 3, 1, 2]);
+        assert_eq!(first_uv_then_vw.res().bwd(), &[0, 2, 3, 1]);
+        assert_eq!(reversed_order_mutant.res().fwd(), &[0, 2, 3, 1]);
+        assert_ne!(first_uv_then_vw.res().fwd()[1], reversed_order_mutant.res().fwd()[1]);
+    }
+
+    #[test]
+    fn accepting_a_word_retains_the_rule_and_moves_only_if_the_input_is_kept() {
+        let token = [0];
+        let rules = vec![(token.to_vec(), token.to_vec())];
+        let mut words = Vec::new();
+        for n in 0..=4 {
+            let moves = vec![(0, 0); n];
+            let word = encode_input(&rules, &token, &token, &moves).unwrap();
+            assert!(check_word(&word));
+            let fields = decode_words(&word).unwrap();
+            assert_eq!(fields.len(), 4);
+            assert_eq!(decode_rules(&fields[0]).as_ref(), Some(&rules));
+            assert_eq!(fields[1], token);
+            assert_eq!(fields[2], token);
+            assert_eq!(decode_cert(&fields[3]).as_ref(), Some(&moves));
+            words.push(word);
+        }
+        words.sort();
+        words.dedup();
+        assert_eq!(words.len(), 5);
+
+        for bad_move in [(1, 0), (0, 1)] {
+            let word = encode_input(&rules, &token, &token, &[bad_move]).unwrap();
+            assert!(!check_word(&word));
+        }
+        let target = [1, 1];
+        let fixed = encode_input(&rules, &token, &target, &[(0, 0)]).unwrap();
+        assert!(!check_word(&fixed));
+        let tailored_rules = vec![(token.to_vec(), target.to_vec())];
+        let tailored = encode_input(&tailored_rules, &token, &target, &[(0, 0)]).unwrap();
+        assert!(check_word(&tailored));
+    }
+}
