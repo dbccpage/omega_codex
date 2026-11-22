@@ -1,0 +1,43 @@
+Work in dbccpage/omega_codex. The audit baseline is bb729bda59a7a25071440f5d85a99ef2e1c3296a with leanprover/lean4:v4.33.0. Start from current main, read AGENTS.md, and check whether the arithmetic and string dependencies below have changed.
+
+Resolve these 15 Grade 1 obligations constructively on their original input domains. There are two source files and fifteen declarations. The line numbers below refer to the audit baseline.
+
+lean4/tfqm/Imported/OperatorLifts/Lifts.lean
+  OWE-4640   221  guardrail_rejects_before_primary
+  OWE-4643   233  primary_decrease_accepts
+  OWE-4644   240  primary_increase_rejects
+  OWE-4645   249  secondary_increase_rejects
+
+dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean
+  OWE-4649   137  collapsed_pair_passes
+  OWE-4650   174  deletion_shaped_passes
+  OWE-4653   186  lift_accepts
+  OWE-4654   181  lift_rejects
+  OWE-4655   197  lower_xi_in_score_tie
+  OWE-4657   207  name_orders_exact_tie
+  OWE-4658   190  outside_eps_loses
+  OWE-4659   129  ratio_infinite_rejects
+  OWE-4660   153  ratio_positive_admits
+  OWE-4661   143  ratio_positive_rejects
+  OWE-4662   167  tearing_after_descent
+
+The exact wrappers are in lean4/Reasoning/GradeOne/OriginalRationalGates.lean. The independent signature audit is lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean. It defines each proposition as type_of% of the original theorem. All fifteen proposition definitions reported [propext, Classical.choice, Quot.sound] even without attaching any proof.
+
+Investigate the following concrete dependencies in the pinned Lean library.
+
+* The four Lifts rows use admits, which uses Rat.sub. Rat.sub and Rat.add use Rat.normalize.reduced, then Int.natAbs_ediv_of_dvd and Int.natAbs_ediv. A generated proof for the latter uses Classical.propDecidable.
+* OWE-4649, 4650, 4659, 4660, 4661 and 4662 reach Rat.mul through ratioAdmits or passesGuards, or in a hypothesis. A proof in Rat.mul reaches Int.divExact_eq_tdiv, Int.ediv_eq_tdiv, Int.tdiv_eq_ediv and, through Nat.succ_div_of_mod_eq_zero and Nat.succ_div_of_dvd, Nat.right_eq_add. A generated proof for Nat.right_eq_add uses Classical.propDecidable. The declaration dependency exists even for zero-geometry inputs that skip multiplication at runtime.
+* OWE-4653 and 4654 use Rat.add, Rat.mul and half. The definition of half uses Rat.div, which also uses Rat.mul.
+* OWE-4655, 4657 and 4658 use select2. It uses Rat.add and can call better, whose String.decidableLT reaches String.toList, String.Internal.toArray and the UTF-8 decoding proof ByteArray.utf8DecodeChar?_eq_utf8DecodeChar?_extract. OWE-4657 also mentions String.instLT directly in its hypothesis. A generated decoding proof uses Classical.propDecidable. Audit this path independently of arithmetic.
+* Classical.propDecidable uses Classical.choice. Rat itself, Rat.blt and descentOk printed no axioms. These findings concern the current implementation. The finite gate rules have no demonstrated mathematical need for choice.
+
+Keep the historical receipt and source copies reproducible. To certify the exact original signatures, first demonstrate an authorized toolchain or implementation with clean dependencies under those same public names, then audit the theorem bodies too. For a separate repo-local constructive implementation, look first at lean4/WitnessedDifference/ConstructiveRationalHost.lean. Preserve all rational inputs, nonintegral tolerances, guard order, and Unicode name ordering. Prove agreement with the historical predicates for all inputs, then report the axiom sets of the native statements, proofs and compatibility theorems separately. Leave any original row open while its own signature still reports choice.
+
+Reproduce the baseline from the repo root with the pinned Lean toolchain on PATH.
+
+  export OMEGA_CODEX_ROOT="$PWD"
+  cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_grade_one_original_hosts
+  LEAN_PATH="$PWD/.lake/agent3_grade_one_fixtures/lib/lean" lean lean4/Reasoning/GradeOne/Remaining/OriginalGateSignatures.lean
+  LEAN_PATH="$PWD/.lake/agent3_grade_one_fixtures/lib/lean" lean lean4/Reasoning/GradeOne/Remaining/RationalGateChoiceAudit.lean
+
+For every claimed repair, report the exact file and declaration, run #print axioms on a definition of its proposition and on the theorem itself, and verify the relevant receipt. Compare the result with the repository's constructive allowlist of propext and Quot.sound. An equivalent branch-reduced theorem for OWE-4649 already admits that allowlist, but its compatibility theorem with the original ratioAdmits and its proof at the exact original type both report Classical.choice on this baseline.
