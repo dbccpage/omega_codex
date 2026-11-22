@@ -1,4 +1,5 @@
 import FiniteToContinuum.Owe10TowerSelection
+import FiniteToContinuum.RetainedSourceRepair
 
 /-!
 OWE-10. Separate a supplied operation for observable growth from a larger
@@ -110,6 +111,74 @@ theorem no_finite_refutation_at_inverse_three :
   obtain ⟨m, agree⟩ := approx n
   exact excludes m agree
 
+/-- A finite list either contains a state with the specified thread or can
+be ruled out at one common depth. Comparing all coordinates is classical. -/
+private theorem listed_survivor_or_cutoff {X : Type u} (read : X → Thread) (t : Thread)
+    (candidates : List X) :
+    (∃ x ∈ candidates, read x = t) ∨
+      ∃ d, ∀ x ∈ candidates, ¬ Prefix d (read x) t := by
+  classical
+  induction candidates with
+  | nil => exact Or.inr ⟨0, by simp⟩
+  | cons x xs ih =>
+    rcases ih with ⟨y, member, eq⟩ | ⟨d, excludes⟩
+    · exact Or.inl ⟨y, List.mem_cons_of_mem x member, eq⟩
+    · by_cases agrees : ∀ j, (read x).t j = t.t j
+      · exact Or.inl ⟨x, List.mem_cons_self, WitnessedDifference.DyadicThreadTopologyPrices.Thread.ext agrees⟩
+      · obtain ⟨j, different⟩ := Classical.not_forall.mp agrees
+        refine Or.inr ⟨max j d, ?_⟩
+        intro y member agreement
+        rcases List.mem_cons.mp member with rfl | tail
+        · exact different (agreement j (Nat.le_max_left j d))
+        · exact excludes y tail (fun k hk => agreement k (Nat.le_trans hk (Nat.le_max_right j d)))
+
+/-- For one thread t, a finite cover of its actual depth-N fibre suffices.
+The list may contain duplicates and extra states. Only t's finite prefixes
+need witnesses. The conclusion is an existence in Prop over the original X. -/
+theorem realized_of_listed_prefix_fiber {X : Type u} (read : X → Thread) (t : Thread)
+    (N : Nat) (candidates : List X)
+    (covers : ∀ x, Prefix N (read x) t → x ∈ candidates)
+    (possible : ∀ n, ∃ x, Prefix n (read x) t) :
+    ∃ x ∈ candidates, read x = t := by
+  rcases listed_survivor_or_cutoff read t candidates with survivor | ⟨d, excludes⟩
+  · exact survivor
+  · obtain ⟨x, agreement⟩ := possible (max N d)
+    have listed := covers x (fun j hj => agreement j (Nat.le_trans hj (Nat.le_max_left N d)))
+    exact (excludes x listed (fun j hj => agreement j (Nat.le_trans hj (Nat.le_max_right N d)))).elim
+
+/-- No finite list can cover even a single prefix fibre on the integers.
+For any proposed list take the requested residue plus a sufficiently large
+multiple of its modulus. This works for every thread, including one third. -/
+theorem integer_prefix_outside_list (t : Thread) (n : Nat) (candidates : List Int) :
+    ∃ m : Int, Prefix n (intThread m) t ∧ m ∉ candidates := by
+  have bound : ∃ b : Nat, ∀ z ∈ candidates, z.toNat < b := by
+    induction candidates with
+    | nil => exact ⟨0, by simp⟩
+    | cons z zs ih =>
+      obtain ⟨b, tail⟩ := ih
+      refine ⟨max (z.toNat + 1) b, ?_⟩
+      intro y member
+      rcases List.mem_cons.mp member with rfl | inside
+      · exact Nat.lt_of_lt_of_le (Nat.lt_succ_self _) (Nat.le_max_left _ _)
+      · exact Nat.lt_of_lt_of_le (tail y inside) (Nat.le_max_right _ _)
+  obtain ⟨b, exceeds⟩ := bound
+  let a := t.t n + b * 2^n
+  have last : (intThread (a : Int)).t n = t.t n := by
+    change ((a : Int) % (2 : Int)^n).toNat = t.t n
+    have cast : ((a % 2^n : Nat) : Int) = (a : Int) % (2 : Int)^n := by
+      simp only [Int.natCast_emod, Int.natCast_pow, Int.cast_ofNat_Int]
+    rw [← cast, Int.toNat_natCast]
+    exact (Nat.add_mul_mod_self_right _ _ _).trans (Nat.mod_eq_of_lt (t.lt n))
+  refine ⟨(a : Int), ?_, ?_⟩
+  · intro j hj
+    rw [← DyadicDualThreads.prefix_agrees_with_natural (intThread (a : Int)) n j hj, last]
+    exact DyadicDualThreads.prefix_agrees_with_natural t n j hj
+  · intro member
+    have small : a < b := by simpa using exceeds _ member
+    have lower := Nat.le_mul_of_pos_right b (Nat.two_pow_pos n)
+    dsimp [a] at small
+    omega
+
 /-- Two possible fine stages over a bit. Both projections have exactly two
 lifts over each bit, but the doubling operation distinguishes the groups. -/
 def squareAdd (a b : Bool × Bool) : Bool × Bool := (a.1 ^^ b.1, a.2 ^^ b.2)
@@ -200,6 +269,8 @@ theorem arc_fails_to_isolate_union (k : Nat) :
 #print axioms dense_refutation_iff_double_neg
 #print axioms finiteRefutation_iff_onto
 #print axioms no_finite_refutation_at_inverse_three
+#print axioms realized_of_listed_prefix_fiber
+#print axioms integer_prefix_outside_list
 #print axioms square_fibers
 #print axioms cyclic_fibers
 #print axioms no_square_to_cyclic_additive_surjection
