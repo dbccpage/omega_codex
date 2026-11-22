@@ -12,6 +12,8 @@ The [beginner wiki](education/0_start_here/README.md) teaches each idea through 
 
 ## Current research map
 
+The **[Finite to Continuum monograph](experiments/finite_to_continuum/paper.md)** starts with two marks on a sheet, derives what survives finite refinement, and tests when all the readings have one actual state. Its [claim ledger](experiments/finite_to_continuum/paper_claim_ledger.md) connects each proof and countermodel to its source.
+
 The [research map and adversarial review](dag/derivations/01_pregenesis/foundation_notes/research_map.md) collects the current repository inventory, the idea DAG rooted at `<>`, legacy source links, and proposed paths. It distinguishes checked results from additional admissions and open witnessing obligations. The map now includes the checked quotient bridge and its information-loss limits. The proposed two-position C2 torsor bridge remains deferred.
 
 ## Zero-equivalence and specified preservation

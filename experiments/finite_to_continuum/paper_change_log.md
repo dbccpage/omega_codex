@@ -1,4 +1,14 @@
-# Change log for the OWE-10 working paper
+# Change log for Finite to Continuum in Omega Codex
+
+## 2026-11-21 — First repository edition of the monograph
+
+The local baseline commit `886686c7e08f86effe1ecff2a78a5eb4beb68b2f` preserves the original paper, P01–P24, the dated discovery inventory, and the OWE-10 backlink. The mathematical source revision for this edition is `81a3eaa6abf2066f7a0497afb35b0c51f3c00207`. The discovery checkout was at `03c9a30c1000621b2a5cae345fd5bdacc988d81e` with additional working-tree content.
+
+- Organized the [monograph](paper.md) into six parts and gave every claim a permanent ledger anchor and a link to its argument. Added [P25–P38](paper_claim_ledger.md#edition-claims), including the primitive-root construction, the sharp square-readout budget, the remaining four finite slices, the Mathlib Haar calculation, and the harmonic norm counterexample. The homepage, research map, experiments directory, and two DAG entries lead to this edition.
+- Reconciled F1–F8 and G1–G4 with the present graph. OWE-49 has a constructed scalar domain. OWE-50 has a sharp result for the named axis observable. OWE-47 prices two discrete-route terms. OWE-48 and the actual-state question of OWE-10 remain open. [DAG records and edge kinds](paper_claim_ledger.md#graph-records) · [OWE-10 test](paper.md#owe-10)
+- Checked 935 original source paths against their discovery-checkout bytes, including all recorded short hashes. Checked the 23 edition additions against their Git sources. The portable [review index](source_review.tsv) records 154 reviewed sources and 804 explicitly pending incidental matches. No discovery count measures theorem coverage.
+- The [edition check and reproduction commands](README.md#check-or-revise-the-edition) passed with Python 3.12.14, also using the optional original checkout. The checker matched 25 DAG nodes, 28 typed edges, and 22 named declaration rows to 11 existing Lean receipts with their source and import digests. This edition reuses those receipts. The circle/Haar comparison also has a written argument on a specified analysis host.
+- All 12 [reader, worked-example and evidence-control tests](test_monograph.py) passed. The finite calculations covered 100 visible trace cases, the two ten-slot layouts with both anchor values, 10,571 fine-mark/probe cases, 2,080 prefix comparisons, 128 square grids, 33 threshold cells and the wrong-power extrapolation. Five controls exercised false edge promotion, an omitted OWE-10 edge, false Haar discharge, incorrect Lean dependencies, and a missing proof anchor. The reader check follows four paths from the homepage to a proof and an original source. The all-level statements and their terms are in the manuscript and ledger.
 
 ## 2026-11-21 — Completeness and recovery on the actual state metric
 
