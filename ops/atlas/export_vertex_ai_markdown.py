@@ -1,44 +1,26 @@
 #!/usr/bin/env python3
 """Repeatable local Research Memory & Markdown/Source Exporter for Omega Codex.
 
-Addresses all 7 PR #515 review findings (A through G + receipt scope honesty):
-- A. Discharged obligations (`DISCHARGED_PROOF_OBLIGATION`) explicitly resolve their
-     discharging `DER-*` result (`discharged_by`) and effective status (`DISCHARGED`).
-- B. Separates `document_owner_claims`, `asserted_claims` (claims defined/asserted in
-     this specific section), and `mentioned_claims` (claims merely referenced in prose).
-     Section `section_status` is derived strictly from `asserted_claims` (never bleeding
-     a file-level `DERIVED` label onto an `OWED` section), and `claims_by_id` keeps
-     `holds_on`, `bucket`, `status_detail`, and `discharged_by` attached to each
-     individual claim rather than flattening unrelated terms together.
-- C. Collision-free identity contract:
-     - `doc_id`: `doc:<source_path>`
-     - `section_id`: `sec:<source_path>#s<4-digit-ordinal>` (with `heading_slug` kept as
-       display metadata, preventing `# A`, `# A`, `# A-2` collisions).
-     - `chunk_id`: `chk:<source_path>#s<4-digit-ordinal>:c<3-digit-ordinal>`
-     Enforces strict uniqueness of `doc_id`, `section_id`, and `chunk_id` before writing.
-- D. CommonMark-compliant fence parser: tracks opening fence character (backtick vs tilde)
-     and exact opening fence length (`>= 3`), closing a fenced block only on a line with
-     the same character and length `>= open_len` and no trailing info string.
-- E. Bounded retrieval chunks beneath complete parent sections:
-     - `vertex_ai_sections.jsonl` stores complete parent sections (`parent_section_id = section_id`).
-     - `vertex_ai_chunks.jsonl` splits any section exceeding `--max-chunk-words` (default 320
-       words, fitting comfortably inside a 512-token embedding window such as FastEmbed)
-       into bounded child chunks that retain `parent_section_id` and carry the asserted
-       claim's exact statement and `holds_on` terms so any retrieved chunk expands cleanly.
-- F. Revision-independent content & embedding hashes:
-     - `source_blob_sha256`: exact SHA-256 of the original file bytes.
-     - `embedding_text_sha256`: SHA-256 of the revision-independent `embedding_text`
-       (excludes `snapshot_revision` so unrelated Git commits never invalidate embeddings).
-     - `content_sha256`: alias of `embedding_text_sha256` for backward compatibility.
-     - `record_sha256`: SHA-256 of content + versioned metadata (`snapshot_revision`).
-     - `snapshot_revision`: full 40-hex commit SHA of the selected corpus snapshot.
-- G. Explicit source categories, full evidence lists, receipt-scope metadata, and portable
-     `--output-dir` (required or defaults to `<repo_root>/build/omega_memory_export`):
-     - Source categories: `current_derivations`, `historical_and_superseded`,
-       `external_papers_and_sources`, `lean_rust_python_source`, `research_experiments`.
-     - Includes ALL `rust_checks` (no `[:4]` truncation) and records explicit
-       `receipt_binding_scope` (`TOP_LEVEL_TEST_AND_LEAN_INPUTS_ONLY`) on gated receipts.
-     - Emits `result_cards.jsonl` (one compact Layer-2 Result Card per DAG node).
+Implements the strict evidence-state and section-classification contracts:
+1. Unified Evidence-State Resolver (`resolve_evidence_state`):
+   - Separates registered paths from verified receipts and replays:
+     - `prose_referenced`: tracked doc_refs exist in the Git snapshot.
+     - `lean_source_present`: `lean_file` exists in the Git snapshot.
+     - `lean_receipt_verified`: `receipt_json` (or relocated target) exists in the Git snapshot
+       AND is verified (`lean_4.receipt_verified` in audit OR valid `"status": "PASS"` / `"verified": true` in receipt JSON).
+     - `rust_check_registered`: `rust_checks` path(s) exist in the Git snapshot.
+     - `rust_execution_recorded`: gated receipt exists in the Git snapshot (`status: MUTATION_EXECUTION_VERIFIED` or `EXECUTION_RECORDED` or Python historical receipt).
+     - `rust_current_receipt`: gated receipt bindings match current inputs (`gated_execution_summary` in `{"VERIFIED", "INDEPENDENTLY_REPLAYED"}`).
+     - `rust_independently_replayed`: gated receipt has verified independent replay (`gated_execution_summary == "INDEPENDENTLY_REPLAYED"` or `independent_replay.agrees == true`).
+     - `automated_tripartite_classification`: preserved in its own field (`PERFECTED`, `CONDITIONALLY_PERFECTED`, `NON_PERFECTED`), NEVER conflated with `human_reviewed`.
+     - `human_reviewed`: attached ONLY when an explicit `human_review_record` (with `reviewer`, `reviewed_version`, `scope`, and `review_record`) is present on the node.
+2. Modeling separation of derivation vs. discharge vs. motivation:
+   - `inference_steps` records structural/proposed grouping provenance (`grouping_origin: "declared_derivation"` vs `"structural_dag_inferred"`), and assigns `verification_type = "formally_checked"` to a discharge step ONLY when the discharging node itself has `lean_receipt_verified == True`.
+   - `motivates_bridge` edges are stored in `motivation_links` (never conflated with deductive `inference_steps`).
+3. Conservative `classify_section_claims`:
+   - Never promotes a negated or comparative heading (e.g., `"OWE-02 remains open; DER-01 does not discharge it"`) or a filename fallback (`der_01.md`) over an explicitly open subsection heading (`"Open question"`).
+4. Line- and indentation-preserving bounded chunk splitter (`split_section_into_bounded_chunks`):
+   - Splits oversized code blocks and prose sections on line boundaries (never flattening lines with `" ".join(words)`), re-wrapping split fenced code continuations with proper opening/closing fences and `continuation_of_chunk` metadata, and enforcing `--max-chunk-words` across the full chunk (including context header).
 """
 import argparse
 import csv
@@ -82,6 +64,159 @@ def resolve_discharging_nodes(nid: str, nodes_by_id: dict, in_edges: dict) -> li
     return ordered
 
 
+def resolve_evidence_state(
+    nid: str,
+    nodes_by_id: dict,
+    audit_by_id: dict,
+    in_edges: dict,
+    tracked_set: set,
+    reloc_map: dict,
+    git_json_loader,
+) -> dict:
+    """Single source of truth for evidence state and permitted verification labels across
+    exporter, result cards, inference steps, and packet warnings.
+    """
+    n = nodes_by_id.get(nid, {})
+    an = audit_by_id.get(nid, {})
+    arts = n.get("artifacts", {})
+    af = an.get("facets", {})
+    lean_af = af.get("lean_4", {})
+
+    doc_refs = [d for d in arts.get("doc_refs", []) if d in tracked_set]
+    prose_referenced = len(doc_refs) > 0
+
+    lean_file = arts.get("lean_file")
+    lean_source_present = bool(lean_file and lean_file in tracked_set)
+
+    raw_rec = arts.get("receipt_json")
+    actual_rec = reloc_map.get(raw_rec, raw_rec) if raw_rec else None
+    lean_receipt_present = bool(actual_rec and actual_rec in tracked_set)
+
+    # Check if Lean receipt is actually verified (either via tripartite audit or by inspecting the receipt JSON in Git)
+    lean_receipt_verified = False
+    if lean_source_present and lean_receipt_present:
+        if lean_af.get("receipt_verified") is True and lean_af.get("zero_sorry") is True:
+            lean_receipt_verified = True
+        elif not an:
+            rec_data = git_json_loader(actual_rec)
+            if isinstance(rec_data, dict) and (
+                rec_data.get("status") in {"PASS", "VERIFIED", "LEAN4_VERIFIED"}
+                or rec_data.get("verified") is True
+                or rec_data.get("zero_sorry") is True
+            ):
+                lean_receipt_verified = True
+
+    registered_rust_paths = arts.get("rust_checks", [])
+    existing_rust_checks = [r for r in registered_rust_paths if r in tracked_set]
+    rust_check_registered = len(existing_rust_checks) > 0
+
+    # Gated execution receipt inspection (from facets.mechanization or top-level audit fields, plus live current/v2/ receipts)
+    mech_af = af.get("mechanization", {})
+    gated_summary = mech_af.get("gated_execution_status") or an.get("gated_execution_summary", "NONE")
+    gated_checks = mech_af.get("gated_checks") or an.get("gated_checks", [])
+    gated_receipts = [g.get("receipt") for g in gated_checks if g.get("receipt") and g.get("receipt") in tracked_set]
+
+    # Always inspect current/v2/, current/, and root gated_execution_receipts for existing_rust_checks
+    # so newly recorded or independently replayed current/v2/ receipts are detected accurately
+    for rc in existing_rust_checks:
+        stem = Path(rc).stem
+        for cand_rec in (
+            f"dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/{stem}.json",
+            f"dag/derivations/integration/verification/evidence/gated_execution_receipts/current/{stem}.json",
+            f"dag/derivations/integration/verification/evidence/gated_execution_receipts/{stem}.json",
+        ):
+            if cand_rec in tracked_set:
+                if cand_rec not in gated_receipts:
+                    gated_receipts.append(cand_rec)
+                rec_obj = git_json_loader(cand_rec)
+                if isinstance(rec_obj, dict):
+                    st = rec_obj.get("status", "")
+                    res_val = rec_obj.get("result", "")
+                    rep = rec_obj.get("independent_replay", {})
+                    if (st == "MUTATION_EXECUTION_VERIFIED" or res_val == "PASS") and rep.get("agrees") is True:
+                        gated_summary = "INDEPENDENTLY_REPLAYED"
+                    elif (
+                        st in {"MUTATION_EXECUTION_VERIFIED", "EXECUTION_RECORDED"}
+                        or (res_val == "PASS" and rec_obj.get("exit_code") == 0 and "/current/" in cand_rec)
+                    ) and gated_summary != "INDEPENDENTLY_REPLAYED":
+                        gated_summary = "VERIFIED"
+                    elif (
+                        st == "RECORDED_UNDER_PYTHON"
+                        or (res_val == "PASS" and "/current/" not in cand_rec)
+                    ) and gated_summary not in {"VERIFIED", "INDEPENDENTLY_REPLAYED"}:
+                        gated_summary = "RECORDED_UNDER_PYTHON"
+                break
+
+    rust_execution_recorded = bool(
+        gated_receipts
+        and gated_summary in {"INDEPENDENTLY_REPLAYED", "VERIFIED", "RECORDED_UNDER_PYTHON", "STALE"}
+    )
+    rust_current_receipt = bool(
+        gated_receipts and gated_summary in {"INDEPENDENTLY_REPLAYED", "VERIFIED"}
+    )
+    rust_independently_replayed = bool(
+        gated_receipts and gated_summary == "INDEPENDENTLY_REPLAYED"
+    )
+
+    # Human review requires an explicit human_review_record object with reviewer, reviewed_version, scope, review_record
+    hr = n.get("human_review_record")
+    human_reviewed = bool(
+        isinstance(hr, dict)
+        and hr.get("reviewer")
+        and hr.get("reviewed_version")
+        and hr.get("scope")
+        and hr.get("review_record")
+    )
+
+    # Permitted verification_types list (never claiming numerically_tested without a recorded execution receipt,
+    # never claiming formally_checked without a verified Lean receipt, and never claiming human_reviewed from automated audit)
+    ver_types = []
+    if prose_referenced:
+        ver_types.append("reported_by_source")
+    if lean_receipt_verified:
+        ver_types.append("formally_checked")
+    if rust_source_or_check_registered := rust_check_registered:
+        ver_types.append("rust_check_registered")
+    if rust_execution_recorded:
+        ver_types.append("execution_recorded")
+    if rust_current_receipt:
+        ver_types.append("numerically_tested")
+    if rust_independently_replayed:
+        ver_types.append("independently_replayed")
+    if human_reviewed:
+        ver_types.append("human_reviewed")
+
+    receipt_scope = (
+        "TOP_LEVEL_TEST_AND_LEAN_INPUTS_ONLY"
+        if gated_receipts
+        else ("CHECK_REGISTERED_NO_EXECUTION_RECEIPT" if rust_check_registered else "LEAN_OR_PROSE_ONLY")
+    )
+
+    return {
+        "prose_referenced": prose_referenced,
+        "existing_doc_refs": doc_refs,
+        "lean_source_present": lean_source_present,
+        "lean_file": lean_file if lean_source_present else None,
+        "lean_receipt_present": lean_receipt_present,
+        "lean_receipt": actual_rec if lean_receipt_present else None,
+        "lean_receipt_verified": lean_receipt_verified,
+        "registered_rust_paths": registered_rust_paths,
+        "existing_rust_checks": existing_rust_checks,
+        "missing_registered_rust_paths": [r for r in registered_rust_paths if r not in tracked_set],
+        "rust_check_registered": rust_check_registered,
+        "gated_receipts": gated_receipts,
+        "gated_execution_summary": gated_summary,
+        "rust_execution_recorded": rust_execution_recorded,
+        "rust_current_receipt": rust_current_receipt,
+        "rust_independently_replayed": rust_independently_replayed,
+        "automated_tripartite_classification": an.get("classification", "UNCLASSIFIED"),
+        "human_reviewed": human_reviewed,
+        "human_review_record": hr if human_reviewed else None,
+        "verification_types": ver_types,
+        "receipt_binding_scope": receipt_scope,
+    }
+
+
 def classify_source_file(rel_path: str, owners: list[str], nodes_by_id: dict) -> tuple[str, str, str, str, str]:
     """Return (source_category, role, edition, file_status, disposition)."""
     p = Path(rel_path)
@@ -90,7 +225,6 @@ def classify_source_file(rel_path: str, owners: list[str], nodes_by_id: dict) ->
     top = parts[2] if (rel_path.startswith("dag/derivations/") and len(parts) > 3) else (parts[0] if parts else "<root>")
     name_low = p.name.lower()
 
-    # Edition & Source Category
     if rel_path.startswith(("lean4/", "code/rust/", "agda/")):
         if "/recovered_sources/" in rel_path:
             edition = "recovered_source"
@@ -123,10 +257,9 @@ def classify_source_file(rel_path: str, owners: list[str], nodes_by_id: dict) ->
         edition = "active_codex"
         source_category = "current_derivations"
 
-    # Role
     if name_low == "claim_ledger.md":
         role = "generated_index"
-    elif ext == ".lean" or ext == ".agda":
+    elif ext in {".lean", ".agda"}:
         role = "proof_source"
     elif ext in {".rs", ".py"}:
         role = "executable_check"
@@ -139,7 +272,6 @@ def classify_source_file(rel_path: str, owners: list[str], nodes_by_id: dict) ->
     else:
         role = "derivation_text"
 
-    # File-level status summary (mixed if owners span multiple statuses)
     if owners:
         statuses = set()
         for o in owners:
@@ -225,14 +357,12 @@ def split_markdown_sections(md_text: str) -> list[dict]:
     for idx, line in enumerate(lines, start=1):
         stripped = line.strip()
 
-        # Check CommonMark fence open / close
         m_fence = fence_open_re.match(line)
         if m_fence:
             run, tail = m_fence.group(1), m_fence.group(2)
             ch = run[0]
             rlen = len(run)
             if not in_fence:
-                # Opening fence (backtick fence info string cannot contain backticks)
                 if not (ch == "`" and "`" in tail):
                     in_fence = True
                     fence_char = ch
@@ -240,7 +370,6 @@ def split_markdown_sections(md_text: str) -> list[dict]:
                     cur_lines.append(line)
                     continue
             else:
-                # Closing fence must use same char, length >= opening length, and empty tail
                 if ch == fence_char and rlen >= fence_len and tail.strip() == "":
                     in_fence = False
                     fence_char = ""
@@ -291,70 +420,116 @@ def split_markdown_sections(md_text: str) -> list[dict]:
     return sections
 
 
-def split_section_into_bounded_chunks(body: str, max_words: int) -> list[str]:
-    """Split a section body into retrieval chunks of at most `max_words` words while
-    preserving paragraph / code-fence / display-math integrity when possible.
+def split_section_into_bounded_chunks(
+    body: str,
+    sec_line_start: int,
+    max_body_words: int,
+) -> list[dict]:
+    """Split a section body into retrieval chunks of at most `max_body_words` words
+    while preserving EVERY line break, indentation, and fenced code block intact.
+    Never flattens lines with `" ".join(words)`.
+    Returns a list of dicts:
+      {
+        "body": str,
+        "line_span": [start_line, end_line],
+        "is_continuation": bool,
+      }
     """
-    words = body.split()
-    if len(words) <= max_words:
-        return [body]
+    max_body_words = max(20, max_body_words)
+    lines = body.splitlines()
+    if not lines:
+        return [{"body": "", "line_span": [sec_line_start, sec_line_start], "is_continuation": False}]
 
-    # Split into atomic blocks (fenced code blocks, math blocks, or paragraphs)
-    blocks = []
-    cur_block = []
+    total_words = sum(len(ln.split()) for ln in lines)
+    if total_words <= max_body_words:
+        return [{
+            "body": body,
+            "line_span": [sec_line_start, sec_line_start + len(lines) - 1],
+            "is_continuation": False,
+        }]
+
+    fence_open_re = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
+
+    chunks = []
+    cur_lines = []
+    cur_words = 0
+    cur_start_idx = 0
+
     in_fence = False
     fence_char = ""
     fence_len = 0
-    fence_open_re = re.compile(r"^ {0,3}(`{3,}|~{3,})(.*)$")
+    fence_open_line = ""
 
-    for line in body.splitlines():
+    def flush_chunk(end_idx: int, reopen_fence: bool):
+        nonlocal cur_lines, cur_words, cur_start_idx
+        if not cur_lines:
+            return
+        out_lines = list(cur_lines)
+        if reopen_fence and in_fence:
+            # Close the active fence cleanly at the end of this chunk
+            out_lines.append(fence_char * fence_len)
+        chunks.append({
+            "body": "\n".join(out_lines),
+            "line_span": [sec_line_start + cur_start_idx, sec_line_start + end_idx],
+            "is_continuation": len(chunks) > 0,
+        })
+        cur_lines = []
+        cur_words = 0
+        cur_start_idx = end_idx + 1
+        if reopen_fence and in_fence:
+            # Re-open the same fence with its info string at the start of the continuation chunk
+            cur_lines.append(fence_open_line)
+            cur_words += len(fence_open_line.split())
+
+    for idx, line in enumerate(lines):
+        lw = len(line.split())
+        # Reserve 2 words if we are inside a fence and might need to append a closing fence line
+        fence_allowance = 2 if in_fence else 0
+
+        if cur_lines and (cur_words + lw + fence_allowance > max_body_words):
+            # Flush current lines before adding this line (preserving line & indentation structure!)
+            flush_chunk(idx - 1, reopen_fence=True)
+
+        # If a single long prose line still exceeds max_body_words, split that line on max_body_words while preserving its leading indent
+        if lw > max_body_words and not in_fence:
+            indent_match = re.match(r"^(\s*)", line)
+            indent = indent_match.group(1) if indent_match else ""
+            lwords = line.split()
+            for w_i in range(0, len(lwords), max_body_words):
+                seg = indent + " ".join(lwords[w_i : w_i + max_body_words])
+                chunks.append({
+                    "body": seg,
+                    "line_span": [sec_line_start + idx, sec_line_start + idx],
+                    "is_continuation": len(chunks) > 0,
+                })
+            cur_start_idx = idx + 1
+            continue
+
+        cur_lines.append(line)
+        cur_words += lw
+
+        # Update fence state AFTER appending the line
         m_fence = fence_open_re.match(line)
         if m_fence:
             run, tail = m_fence.group(1), m_fence.group(2)
             ch, rlen = run[0], len(run)
-            if not in_fence and not (ch == "`" and "`" in tail):
-                in_fence = True
-                fence_char = ch
-                fence_len = rlen
-            elif in_fence and ch == fence_char and rlen >= fence_len and tail.strip() == "":
-                in_fence = False
-                fence_char = ""
-                fence_len = 0
-        if not in_fence and line.strip() == "":
-            if cur_block:
-                blocks.append("\n".join(cur_block))
-                cur_block = []
-        else:
-            cur_block.append(line)
-    if cur_block:
-        blocks.append("\n".join(cur_block))
+            if not in_fence:
+                if not (ch == "`" and "`" in tail):
+                    in_fence = True
+                    fence_char = ch
+                    fence_len = rlen
+                    fence_open_line = line
+            else:
+                if ch == fence_char and rlen >= fence_len and tail.strip() == "":
+                    in_fence = False
+                    fence_char = ""
+                    fence_len = 0
+                    fence_open_line = ""
 
-    chunks = []
-    acc = []
-    acc_words = 0
+    if cur_lines:
+        flush_chunk(len(lines) - 1, reopen_fence=False)
 
-    for blk in blocks:
-        bw = blk.split()
-        if len(bw) > max_words:
-            if acc:
-                chunks.append("\n\n".join(acc))
-                acc = []
-                acc_words = 0
-            # Slice oversized single block on max_words boundaries
-            for i in range(0, len(bw), max_words):
-                chunks.append(" ".join(bw[i : i + max_words]))
-        elif acc_words + len(bw) > max_words and acc:
-            chunks.append("\n\n".join(acc))
-            acc = [blk]
-            acc_words = len(bw)
-        else:
-            acc.append(blk)
-            acc_words += len(bw)
-
-    if acc:
-        chunks.append("\n\n".join(acc))
-
-    return chunks if chunks else [body]
+    return chunks if chunks else [{"body": body, "line_span": [sec_line_start, sec_line_start + len(lines) - 1], "is_continuation": False}]
 
 
 def normalize_claim_token(prefix: str, num: str) -> str:
@@ -366,6 +541,20 @@ def normalize_claim_token(prefix: str, num: str) -> str:
     return f"{prefix}-{int(num):02d}" if (prefix in {"DER", "OWE", "IMG"} and len(num) <= 2) else f"{prefix}-{num}"
 
 
+OPEN_OR_UNRESOLVED_HEADING_RE = re.compile(
+    r"\b(open\s+question|open\s+problem|open\s+obligation|unresolved|future\s+work|what\s+remains\s+open|remaining\s+gap|unverified|conjecture|owed\s+bridge)\b",
+    re.IGNORECASE,
+)
+COMPARATIVE_OR_CITATION_HEADING_RE = re.compile(
+    r"\b(vs\.?|versus|compare|comparison|compared\s+with|citing|citation|relation\s+to|from\s+der-|from\s+owe-|does\s+not\s+discharge|not\s+discharged)\b",
+    re.IGNORECASE,
+)
+NEGATED_CLAIM_CONTEXT_RE = re.compile(
+    r"\b(does\s+not\s+discharge|not\s+discharge|cannot\s+discharge|fails\s+to\s+discharge|does\s+not\s+prove|does\s+not\s+establish|not\s+established\s+by|neither\s+derived\s+nor)\b",
+    re.IGNORECASE,
+)
+
+
 def classify_section_claims(
     heading_path: list[str],
     body: str,
@@ -373,86 +562,179 @@ def classify_section_claims(
     rel_path: str,
     nodes_by_id: dict,
 ) -> tuple[list[str], list[str], list[str], str]:
-    """Separate claims into:
+    """Conservative section-claim classifier (Review Finding #4):
+    Separates:
     - document_owner_claims: claims that own or describe the document in the DAG
-    - asserted_claims: claims defined or asserted as the subject of this section
-    - mentioned_claims: claims merely referenced or cited in the body of this section
-    - section_status: status derived strictly from asserted_claims (or single-owner doc if no other claim is asserted)
+    - asserted_claims: claims explicitly declared as the subject of this section
+    - mentioned_claims: claims referenced, compared, or negated in the section
+    - section_status: derived strictly from asserted_claims (or conservative UNSCOPED/OPEN/MIXED)
     """
     claim_re = re.compile(r"\b(DER|OWE|TFQ|IMG)[-_]([0-9]{1,5})\b", re.IGNORECASE)
 
-    # 1. Claims in the section's immediate heading (or parent heading if immediate heading has no claim ID)
     immediate_heading = heading_path[-1] if heading_path else ""
-    heading_claims = []
+    heading_is_open_topic = bool(OPEN_OR_UNRESOLVED_HEADING_RE.search(immediate_heading))
+    heading_is_comparative = bool(COMPARATIVE_OR_CITATION_HEADING_RE.search(immediate_heading))
+
+    # Extract claims in immediate heading
+    imm_heading_claims = []
     for m in claim_re.finditer(immediate_heading):
         cid = normalize_claim_token(m.group(1), m.group(2))
-        if cid not in heading_claims:
-            heading_claims.append(cid)
+        if cid not in imm_heading_claims:
+            imm_heading_claims.append(cid)
 
-    if not heading_claims and len(heading_path) > 1:
+    # Extract claims in ancestor headings (only usable if immediate heading is NOT an open/unresolved or comparative heading)
+    ancestor_heading_claims = []
+    if not imm_heading_claims and not heading_is_open_topic and not heading_is_comparative and len(heading_path) > 1:
         for h in reversed(heading_path[:-1]):
+            if OPEN_OR_UNRESOLVED_HEADING_RE.search(h) or COMPARATIVE_OR_CITATION_HEADING_RE.search(h):
+                break
             for m in claim_re.finditer(h):
                 cid = normalize_claim_token(m.group(1), m.group(2))
-                if cid not in heading_claims:
-                    heading_claims.append(cid)
-            if heading_claims:
+                if cid not in ancestor_heading_claims:
+                    ancestor_heading_claims.append(cid)
+            if ancestor_heading_claims:
                 break
 
-    # 2. Check filename claim ID if file is dedicated to a single claim
+    # Extract claims in body, checking each sentence/clause for negated context around a claim ID
+    body_claims = []
+    positively_asserted_in_body = []
+    negated_or_contrasted_in_body = set()
+
+    for sent in re.split(r"(?<=[.!?;])\s+|\n+", body):
+        sent_cids = []
+        for m in claim_re.finditer(sent):
+            cid = normalize_claim_token(m.group(1), m.group(2))
+            if cid not in body_claims:
+                body_claims.append(cid)
+            if cid not in sent_cids:
+                sent_cids.append(cid)
+        if not sent_cids:
+            continue
+        # If sentence has negation/limitation phrasing ("OWE-02 remains open; DER-01 does not discharge it"),
+        # any claim in the negated clause is marked negated/contrasted rather than asserted!
+        for clause in re.split(r"[;,]|\bwhile\b|\bwhereas\b|\bbut\b", sent, flags=re.IGNORECASE):
+            clause_cids = [
+                normalize_claim_token(m.group(1), m.group(2))
+                for m in claim_re.finditer(clause)
+            ]
+            if not clause_cids:
+                continue
+            if NEGATED_CLAIM_CONTEXT_RE.search(clause):
+                for c in clause_cids:
+                    negated_or_contrasted_in_body.add(c)
+            else:
+                for c in clause_cids:
+                    if c not in positively_asserted_in_body:
+                        positively_asserted_in_body.append(c)
+
+    # Filename claim candidate
     file_claim = None
     m_file = re.match(r"^(der|owe|tfq|img)[-_]([0-9]+)", Path(rel_path).name.lower())
     if m_file:
         file_claim = normalize_claim_token(m_file.group(1), m_file.group(2))
 
-    # 3. All claims appearing in the section body
-    body_claims = []
-    for m in claim_re.finditer(body):
-        cid = normalize_claim_token(m.group(1), m.group(2))
-        if cid not in body_claims:
-            body_claims.append(cid)
-
-    # Determine asserted_claims vs mentioned_claims
-    if heading_claims:
-        asserted = list(heading_claims)
-    elif file_claim and (not body_claims or file_claim in body_claims or len(doc_owners) <= 1):
-        asserted = [file_claim]
-    elif len(doc_owners) == 1 and (not body_claims or doc_owners[0] in body_claims):
-        asserted = list(doc_owners)
-    elif len(body_claims) == 1 and body_claims[0] in doc_owners:
-        asserted = list(body_claims)
-    else:
+    # Determine asserted_claims conservatively:
+    if heading_is_comparative:
+        # Comparative heading ("DER-01 vs DER-02" or "Citing DER-01"): treat all as mentioned, none as single asserted claim
         asserted = []
+    elif imm_heading_claims:
+        # Filter out any claim that is negated in the heading itself
+        if NEGATED_CLAIM_CONTEXT_RE.search(immediate_heading):
+            asserted = []
+        else:
+            asserted = list(imm_heading_claims)
+    elif heading_is_open_topic:
+        # Heading explicitly says "Open question" / "Unresolved extension":
+        # NEVER fall back to a DER-* filename or DER-* parent heading!
+        # Only assert an OWED claim if there is a single unambiguous OWED claim in the body.
+        owed_in_body = [
+            c for c in body_claims
+            if c not in negated_or_contrasted_in_body
+            and (c.startswith("OWE-") or nodes_by_id.get(c, {}).get("bucket") == "OWED")
+        ]
+        if len(owed_in_body) == 1:
+            asserted = list(owed_in_body)
+        else:
+            asserted = []
+    elif ancestor_heading_claims:
+        # Only inherit ancestor heading claim if body doesn't introduce conflicting/open claims
+        non_neg_body = [c for c in body_claims if c not in negated_or_contrasted_in_body]
+        if not non_neg_body or set(non_neg_body).issubset(set(ancestor_heading_claims)):
+            asserted = list(ancestor_heading_claims)
+        else:
+            asserted = []
+    else:
+        # No heading claims and not an explicit open/comparative heading:
+        # Allow filename or single-owner fallback ONLY when:
+        # 1. The document has <= 1 owner (or file_claim is the sole non-negated claim in body), AND
+        # 2. The body does NOT mix multiple claims or negate the file_claim.
+        non_neg_body = [c for c in body_claims if c not in negated_or_contrasted_in_body]
+        if file_claim and file_claim not in negated_or_contrasted_in_body:
+            other_claims = [c for c in body_claims if c != file_claim]
+            if not other_claims and len(doc_owners) <= 1:
+                asserted = [file_claim]
+            else:
+                asserted = []
+        elif len(doc_owners) == 1 and doc_owners[0] not in negated_or_contrasted_in_body and len(body_claims) <= 1:
+            if not body_claims or body_claims[0] == doc_owners[0]:
+                asserted = list(doc_owners)
+            else:
+                asserted = []
+        else:
+            asserted = []
 
     asserted_set = set(asserted)
-    mentioned = [c for c in body_claims if c not in asserted_set]
+    mentioned = []
+    for c in imm_heading_claims + ancestor_heading_claims + body_claims:
+        if c not in asserted_set and c not in mentioned:
+            mentioned.append(c)
 
-    # Derive section_status strictly from asserted_claims (never bleeding DERIVED from other file owners!)
-    target_for_status = asserted if asserted else (body_claims if len(body_claims) == 1 else (doc_owners if len(doc_owners) == 1 else []))
-    statuses = []
-    for cid in target_for_status:
-        n = nodes_by_id.get(cid)
-        if n:
-            sd = n.get("status_detail", "")
-            b = n.get("bucket", "")
-            if sd in {"DERIVED_CONDITIONALLY", "DISCHARGED_PROOF_OBLIGATION", "OPEN_PROOF_OBLIGATION", "PRICED_PROOF_OBLIGATION", "SUPPLIED_HOST_TERMS", "UNFREEZING_CHOICE", "ARCHIVED_UNREPLAYED_PAPER", "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW"}:
-                statuses.append(sd)
-            else:
-                statuses.append(b)
-        elif cid.startswith("TFQ-"):
-            statuses.append("TFQM_STAGE_RECORD")
-
-    unique_st = sorted(set(statuses))
-    if len(unique_st) == 1:
-        section_status = unique_st[0]
-    elif len(unique_st) > 1:
+    # Derive section_status strictly from asserted_claims
+    if asserted:
+        statuses = []
+        for cid in asserted:
+            n = nodes_by_id.get(cid)
+            if n:
+                sd = n.get("status_detail", "")
+                b = n.get("bucket", "")
+                if sd in {
+                    "DERIVED_CONDITIONALLY",
+                    "DISCHARGED_PROOF_OBLIGATION",
+                    "OPEN_PROOF_OBLIGATION",
+                    "PRICED_PROOF_OBLIGATION",
+                    "SUPPLIED_HOST_TERMS",
+                    "UNFREEZING_CHOICE",
+                    "ARCHIVED_UNREPLAYED_PAPER",
+                    "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW",
+                }:
+                    statuses.append(sd)
+                else:
+                    statuses.append(b)
+            elif cid.startswith("TFQ-"):
+                statuses.append("TFQM_STAGE_RECORD")
+        unique_st = sorted(set(statuses))
+        if len(unique_st) == 1:
+            section_status = unique_st[0]
+        elif len(unique_st) > 1:
+            section_status = "MIXED_SECTION_CLAIMS"
+        else:
+            section_status = "UNSCOPED_SECTION"
+    elif heading_is_open_topic:
+        section_status = "OPEN_PROOF_OBLIGATION"
+    elif len(mentioned) > 1:
         section_status = "MIXED_SECTION_CLAIMS"
     else:
         section_status = "UNSCOPED_SECTION"
 
     return sorted(doc_owners), asserted, mentioned, section_status
 
-
-def build_claim_contract(cid: str, nodes_by_id: dict, audit_by_id: dict, in_edges: dict) -> dict:
+def build_claim_contract(
+    cid: str,
+    nodes_by_id: dict,
+    audit_by_id: dict,
+    in_edges: dict,
+    evidence_state_by_id: dict | None = None,
+) -> dict:
     n = nodes_by_id.get(cid)
     if not n:
         return {
@@ -464,6 +746,9 @@ def build_claim_contract(cid: str, nodes_by_id: dict, audit_by_id: dict, in_edge
             "defines_terms": [],
             "discharged_by": [],
             "evidence_refs": [],
+            "evidence_state": {},
+            "verification_types": [],
+            "receipt_binding_scope": "NONE",
         }
     an = audit_by_id.get(cid, {})
     sd = n.get("status_detail", "")
@@ -491,7 +776,6 @@ def build_claim_contract(cid: str, nodes_by_id: dict, audit_by_id: dict, in_edge
     for k in ("lean_file", "receipt_json"):
         if arts.get(k):
             ev.append(arts[k])
-    # Include ALL rust_checks (no [:4] truncation!)
     for rc in arts.get("rust_checks", []):
         if rc not in ev:
             ev.append(rc)
@@ -499,6 +783,7 @@ def build_claim_contract(cid: str, nodes_by_id: dict, audit_by_id: dict, in_edge
         if g.get("receipt") and g["receipt"] not in ev:
             ev.append(g["receipt"])
 
+    ev_state = (evidence_state_by_id or {}).get(cid, {})
     return {
         "id": cid,
         "code": n.get("code", ""),
@@ -510,10 +795,13 @@ def build_claim_contract(cid: str, nodes_by_id: dict, audit_by_id: dict, in_edge
         "defines_terms": n.get("defines_terms", []),
         "discharged_by": dischargers,
         "evidence_refs": ev,
-        "receipt_binding_scope": (
+        "evidence_state": ev_state,
+        "verification_types": ev_state.get("verification_types", []),
+        "receipt_binding_scope": ev_state.get(
+            "receipt_binding_scope",
             "TOP_LEVEL_TEST_AND_LEAN_INPUTS_ONLY"
             if an.get("gated_checks")
-            else ("LEAN_AND_UNGATED_RUST" if arts.get("rust_checks") else "LEAN_OR_PROSE_ONLY")
+            else ("CHECK_REGISTERED_NO_EXECUTION_RECEIPT" if arts.get("rust_checks") else "LEAN_OR_PROSE_ONLY"),
         ),
     }
 
@@ -525,15 +813,17 @@ def build_result_cards(
     in_edges: dict,
     out_edges: dict,
     term_definitions: dict,
+    evidence_state_by_id: dict,
     commit_sha: str,
 ) -> list[dict]:
-    """Build compact Layer-2 Result Cards for every DAG node."""
+    """Build compact Layer-2 Result Cards for every DAG node using the unified evidence_state."""
     cards = []
     for n in dag["nodes"]:
         nid = n["id"]
-        contract = build_claim_contract(nid, nodes_by_id, audit_by_id, in_edges)
+        contract = build_claim_contract(nid, nodes_by_id, audit_by_id, in_edges, evidence_state_by_id)
         an = audit_by_id.get(nid, {})
         arts = n.get("artifacts", {})
+        ev_state = evidence_state_by_id[nid]
 
         # Resolve term definitions for holds_on
         holds_on_defs = {}
@@ -554,59 +844,131 @@ def build_result_cards(
         stmt = n.get("statement", "")
         counterexamples = []
         for sent in re.split(r"(?<=[.;])\s+", stmt):
-            if any(k in sent.lower() for k in ("countermodel", "counterexample", "refut", "fails", "cannot", "no ", "obstruct", "near variant", "ablation", "open", "conditional")):
+            if any(
+                k in sent.lower()
+                for k in (
+                    "countermodel",
+                    "counterexample",
+                    "refut",
+                    "fails",
+                    "cannot",
+                    "no ",
+                    "obstruct",
+                    "near variant",
+                    "ablation",
+                    "open",
+                    "conditional",
+                )
+            ):
                 counterexamples.append(sent.strip())
 
-        # Explicit verification types: reported_by_source, numerically_tested, formally_checked, human_reviewed
-        ver_types = []
-        if arts.get("doc_refs"):
-            ver_types.append("reported_by_source")
-        if arts.get("lean_file") and an.get("facets", {}).get("lean_4", {}).get("receipt_verified"):
-            ver_types.append("formally_checked")
-        elif contract["discharged_by"]:
-            if any(audit_by_id.get(d, {}).get("facets", {}).get("lean_4", {}).get("receipt_verified") for d in contract["discharged_by"]):
+        # Verification types come strictly from resolve_evidence_state
+        # (plus discharge propagation ONLY when the discharging node itself has verified Lean or current Rust receipt)
+        ver_types = list(ev_state["verification_types"])
+        if contract["discharged_by"]:
+            if "formally_checked" not in ver_types and any(
+                evidence_state_by_id.get(d, {}).get("lean_receipt_verified") for d in contract["discharged_by"]
+            ):
                 ver_types.append("formally_checked")
-        if arts.get("rust_checks") or an.get("gated_checks"):
-            ver_types.append("numerically_tested")
-        elif contract["discharged_by"]:
-            if any(nodes_by_id.get(d, {}).get("artifacts", {}).get("rust_checks") for d in contract["discharged_by"]):
+            if "numerically_tested" not in ver_types and any(
+                evidence_state_by_id.get(d, {}).get("rust_current_receipt") for d in contract["discharged_by"]
+            ):
                 ver_types.append("numerically_tested")
-        if an.get("classification") in {"PERFECTED", "CONDITIONALLY_PERFECTED"} or an.get("claim_alignment", {}).get("status") == "MATCHED":
-            ver_types.append("human_reviewed")
 
-        # Grouped Inference Steps (preserving jointly required premises T ∧ A ∧ B => C vs alternative routes)
+        # Grouped Inference Steps:
+        # 1. Deductive / term-supplying premises (derives, supplies_terms)
         inc_list = in_edges.get(nid, [])
         joint_derivation_premises = [
-            {"premise_id": e["from"], "premise_version": commit_sha, "edge_kind": e.get("kind"), "is_jointly_required": True, "note": e.get("reason") or e.get("note") or ""}
+            {
+                "premise_id": e["from"],
+                "premise_version": commit_sha,
+                "edge_kind": e.get("kind"),
+                "is_jointly_required": True,
+                "note": e.get("reason") or e.get("note") or "",
+            }
             for e in inc_list
             if e.get("kind") in {"derives", "supplies_terms"}
         ]
         inference_steps = []
         if joint_derivation_premises or contract["bucket"] == "DERIVED":
+            if ev_state["lean_receipt_verified"]:
+                primary_method = "lean4_constructive_derivation"
+                primary_vtype = "formally_checked"
+            elif ev_state["rust_current_receipt"]:
+                primary_method = "rust_executable_verification"
+                primary_vtype = "numerically_tested"
+            elif ev_state["rust_execution_recorded"]:
+                primary_method = "recorded_execution_check"
+                primary_vtype = "execution_recorded"
+            elif ev_state["rust_check_registered"]:
+                primary_method = "registered_rust_check_unverified"
+                primary_vtype = "rust_check_registered"
+            else:
+                primary_method = "stated_derivation"
+                primary_vtype = "reported_by_source"
+
+            grouping_origin = (
+                "declared_derivation"
+                if len(joint_derivation_premises) <= 1
+                else "structural_dag_inferred"
+            )
             inference_steps.append({
                 "step_id": f"step:{nid}:primary_derivation",
                 "conclusion_id": nid,
                 "conclusion_version": commit_sha,
-                "method": "lean4_constructive_derivation" if "formally_checked" in ver_types else ("rust_executable_verification" if "numerically_tested" in ver_types else "stated_derivation"),
+                "method": primary_method,
+                "grouping_origin": grouping_origin,
                 "applicable_terms": contract["holds_on"],
                 "jointly_required_premises": joint_derivation_premises,
-                "verification_type": "formally_checked" if "formally_checked" in ver_types else ("numerically_tested" if "numerically_tested" in ver_types else "reported_by_source"),
-                "evidence_receipt": arts.get("receipt_json"),
+                "verification_type": primary_vtype,
+                "evidence_receipt": ev_state["lean_receipt"] or (ev_state["gated_receipts"][0] if ev_state["gated_receipts"] else None),
             })
-        # Separate alternative / discharge / extension steps
-        for idx_e, e in enumerate([x for x in inc_list if x.get("kind") in {"extends_to", "motivates_bridge"}], start=1):
+
+        # 2. Discharge / extension steps (`extends_to` / `discharges`) — NEVER mark formally_checked unless discharging node has lean_receipt_verified!
+        for idx_e, e in enumerate([x for x in inc_list if x.get("kind") in {"extends_to", "discharges"}], start=1):
+            src_id = e["from"]
+            src_ev = evidence_state_by_id.get(src_id, {})
+            if src_ev.get("lean_receipt_verified"):
+                ext_vtype = "formally_checked"
+            elif src_ev.get("rust_current_receipt"):
+                ext_vtype = "numerically_tested"
+            elif src_ev.get("rust_execution_recorded"):
+                ext_vtype = "execution_recorded"
+            else:
+                ext_vtype = "reported_by_source"
             inference_steps.append({
-                "step_id": f"step:{nid}:{e.get('kind')}_{idx_e}_{e['from']}",
+                "step_id": f"step:{nid}:{e.get('kind')}_{idx_e}_{src_id}",
                 "conclusion_id": nid,
                 "conclusion_version": commit_sha,
                 "method": f"edge_{e.get('kind')}",
+                "grouping_origin": "declared_derivation",
                 "applicable_terms": contract["holds_on"],
                 "jointly_required_premises": [
-                    {"premise_id": e["from"], "premise_version": commit_sha, "edge_kind": e.get("kind"), "is_jointly_required": True, "note": e.get("reason") or e.get("note") or ""}
+                    {
+                        "premise_id": src_id,
+                        "premise_version": commit_sha,
+                        "edge_kind": e.get("kind"),
+                        "is_jointly_required": True,
+                        "note": e.get("reason") or e.get("note") or "",
+                    }
                 ],
-                "verification_type": "formally_checked" if e["from"] in contract["discharged_by"] else "reported_by_source",
-                "evidence_receipt": nodes_by_id.get(e["from"], {}).get("artifacts", {}).get("receipt_json"),
+                "verification_type": ext_vtype,
+                "evidence_receipt": src_ev.get("lean_receipt") or (src_ev.get("gated_receipts", [None])[0] if src_ev.get("gated_receipts") else None),
             })
+
+        # 3. Separate non-deductive motivation_links (`motivates_bridge`) from inference_steps
+        motivation_links = [
+            {
+                "from_id": e["from"],
+                "from_version": commit_sha,
+                "to_id": nid,
+                "to_version": commit_sha,
+                "kind": e.get("kind", "motivates_bridge"),
+                "note": e.get("reason") or e.get("note") or "",
+            }
+            for e in inc_list
+            if e.get("kind") not in {"derives", "supplies_terms", "extends_to", "discharges"}
+        ]
 
         content_for_hash = json.dumps(
             {
@@ -636,13 +998,17 @@ def build_result_cards(
             "status_detail": contract["status_detail"],
             "effective_status": contract["effective_status"],
             "verification_types": ver_types,
-            "tripartite_classification": an.get("classification", "NON_PERFECTED"),
+            "evidence_state": ev_state,
+            "tripartite_classification": ev_state["automated_tripartite_classification"],
+            "human_reviewed": ev_state["human_reviewed"],
+            "human_review_record": ev_state["human_review_record"],
             "statement": stmt,
             "holds_on": contract["holds_on"],
             "holds_on_definitions": holds_on_defs,
             "defines_terms": contract["defines_terms"],
             "discharged_by": contract["discharged_by"],
             "inference_steps": inference_steps,
+            "motivation_links": motivation_links,
             "incoming_dependencies": [
                 {"from": e["from"], "kind": e.get("kind"), "note": e.get("reason") or e.get("note") or ""}
                 for e in in_edges.get(nid, [])
@@ -658,8 +1024,8 @@ def build_result_cards(
             "rust_checks": arts.get("rust_checks", []),
             "rust_modules": arts.get("rust_modules", []),
             "doc_refs": arts.get("doc_refs", []),
-            "verification_mode": an.get("gated_execution_summary", "NONE"),
-            "receipt_binding_scope": contract["receipt_binding_scope"],
+            "verification_mode": ev_state["gated_execution_summary"],
+            "receipt_binding_scope": ev_state["receipt_binding_scope"],
             "counterexamples_and_excluded_scope": counterexamples[:6],
             "snapshot_revision": commit_sha,
         })
@@ -683,7 +1049,7 @@ def main():
         "--max-chunk-words",
         type=int,
         default=320,
-        help="Maximum words per child retrieval chunk (default: 320, fitting within 512-token embedding models)",
+        help="Maximum words per child retrieval chunk including context header (default: 320, fitting within 512-token embedding models)",
     )
     parser.add_argument(
         "--include-code-and-experiments",
@@ -713,7 +1079,7 @@ def main():
     ).strip()
 
     # Load DAG, tripartite audit, and relocations if present in repo (gracefully handle small test fixture repos!)
-    def git_show_json(rel_p: str, default_val):
+    def git_show_json(rel_p: str, default_val=None):
         try:
             raw = subprocess.check_output(
                 ["git", "show", f"{commit_sha}:{rel_p}"],
@@ -770,26 +1136,44 @@ def main():
             for orig in reloc_rev.get(r, []):
                 file_owners[orig].add(nid)
 
-    # Enumerate tracked files at commit_sha
+    # Enumerate all tracked files at commit_sha
     ls_out = subprocess.check_output(
         ["git", "ls-tree", "-r", "-z", commit_sha],
         cwd=repo_root,
     ).decode("utf-8")
 
+    tracked_set = set()
     target_entries = []
     for entry in ls_out.split("\0"):
         if not entry:
             continue
         meta, path = entry.split("\t", 1)
         _, _, blob_sha = meta.split(" ")
+        tracked_set.add(path)
         p_low = path.lower()
         if path.startswith("dag/derivations/") and p_low.endswith(".md"):
             target_entries.append((path, blob_sha))
         elif not args.markdown_only and args.include_code_and_experiments:
-            if (path.startswith(("experiments/", "atlas/")) and p_low.endswith(".md")) or (path in cited_code_paths and p_low.endswith((".lean", ".rs", ".py", ".agda"))):
+            if (path.startswith(("experiments/", "atlas/")) and p_low.endswith(".md")) or (
+                path in cited_code_paths and p_low.endswith((".lean", ".rs", ".py", ".agda"))
+            ):
                 target_entries.append((path, blob_sha))
 
     target_entries.sort(key=lambda x: x[0])
+
+    # Compute unified evidence_state for every DAG node against the exact Git snapshot
+    evidence_state_by_id = {
+        nid: resolve_evidence_state(
+            nid=nid,
+            nodes_by_id=nodes_by_id,
+            audit_by_id=audit_by_id,
+            in_edges=in_edges,
+            tracked_set=tracked_set,
+            reloc_map=reloc_map,
+            git_json_loader=lambda p: git_show_json(p, None),
+        )
+        for nid in nodes_by_id
+    }
 
     path_bytes = {}
     path_sha256 = {}
@@ -899,7 +1283,6 @@ def main():
 
             for sec_idx, sec in enumerate(raw_sections, start=1):
                 heading_slug = slugify("-".join(sec["heading_path"]))
-                # Collision-free ordinal section_id (#s0001, #s0002, ...)
                 section_id = f"sec:{path}#s{sec_idx:04d}"
                 if section_id in seen_section_ids:
                     raise ValueError(f"Duplicate section_id detected: {section_id}")
@@ -918,11 +1301,11 @@ def main():
                         relevant_cids.append(c)
 
                 claims_by_id = {
-                    cid: build_claim_contract(cid, nodes_by_id, audit_by_id, in_edges)
+                    cid: build_claim_contract(cid, nodes_by_id, audit_by_id, in_edges, evidence_state_by_id)
                     for cid in relevant_cids
                 }
 
-                # Attach holds_on at the section top level ONLY for asserted_claims (never merging unrelated file owners' terms!)
+                # Attach holds_on at the section top level ONLY for asserted_claims
                 asserted_holds_on = []
                 for cid in asserted_claims:
                     for t in claims_by_id[cid]["holds_on"]:
@@ -935,7 +1318,6 @@ def main():
                         if ev not in asserted_evidence:
                             asserted_evidence.append(ev)
 
-                # Format per-claim banner showing each asserted claim with its own status, terms, and discharge target
                 asserted_banner_parts = []
                 for cid in asserted_claims[:8]:
                     cc = claims_by_id[cid]
@@ -956,12 +1338,28 @@ def main():
                 )
                 embedding_text = embedding_header + sec["body"]
                 embedding_text_sha256 = hashlib.sha256(embedding_text.encode("utf-8")).hexdigest()
-
                 record_payload = f"{commit_sha}:{h}:{section_id}:{section_status}:{embedding_text_sha256}"
                 record_sha256 = hashlib.sha256(record_payload.encode("utf-8")).hexdigest()
 
-                child_bodies = split_section_into_bounded_chunks(sec["body"], args.max_chunk_words)
-                child_chunk_ids = [f"chk:{path}#s{sec_idx:04d}:c{c_idx:03d}" for c_idx in range(1, len(child_bodies) + 1)]
+                # Reserve the chunk context header word count so full chunk text (header + body) is strictly <= args.max_chunk_words
+                sample_chk_header = (
+                    f"[Chunk 999/999 of {section_id} | "
+                    f"Source: {path} (lines {sec['line_span'][0]}-{sec['line_span'][1]}) | "
+                    f"Edition: {edition} | Section Status: {section_status} | "
+                    f"Asserted Claims: {asserted_banner}]"
+                )
+                header_words = len(sample_chk_header.split())
+                max_body_words = max(20, args.max_chunk_words - header_words)
+
+                child_chunks = split_section_into_bounded_chunks(
+                    body=sec["body"],
+                    sec_line_start=sec["line_span"][0],
+                    max_body_words=max_body_words,
+                )
+                child_chunk_ids = [
+                    f"chk:{path}#s{sec_idx:04d}:c{c_idx:03d}"
+                    for c_idx in range(1, len(child_chunks) + 1)
+                ]
 
                 sec_record = {
                     "doc_id": doc_id,
@@ -993,6 +1391,7 @@ def main():
                     "embedding_text_sha256": embedding_text_sha256,
                     "content_sha256": embedding_text_sha256,
                     "record_sha256": record_sha256,
+                    "raw_body": sec["body"],
                     "text": embedding_text,
                 }
                 sec_f.write(json.dumps(sec_record, ensure_ascii=False, sort_keys=True) + "\n")
@@ -1000,14 +1399,16 @@ def main():
                 total_sections += 1
 
                 # Write bounded child chunks
-                for c_idx, (cid_str, c_body) in enumerate(zip(child_chunk_ids, child_bodies), start=1):
+                for c_idx, (cid_str, c_info) in enumerate(zip(child_chunk_ids, child_chunks), start=1):
                     if cid_str in seen_chunk_ids:
                         raise ValueError(f"Duplicate chunk_id detected: {cid_str}")
                     seen_chunk_ids.add(cid_str)
 
+                    c_body = c_info["body"]
+                    c_span = c_info["line_span"]
                     chunk_embedding_text = (
-                        f"[Chunk {c_idx}/{len(child_bodies)} of {section_id} | "
-                        f"Source: {path} (lines {sec['line_span'][0]}-{sec['line_span'][1]}) | "
+                        f"[Chunk {c_idx}/{len(child_chunks)} of {section_id} | "
+                        f"Source: {path} (lines {c_span[0]}-{c_span[1]}) | "
                         f"Edition: {edition} | Section Status: {section_status} | "
                         f"Asserted Claims: {asserted_banner}]\n\n{c_body}"
                     )
@@ -1019,13 +1420,16 @@ def main():
                         "parent_section_id": section_id,
                         "doc_id": doc_id,
                         "chunk_ordinal": c_idx,
-                        "total_chunks_in_section": len(child_bodies),
+                        "total_chunks_in_section": len(child_chunks),
+                        "is_continuation": c_info["is_continuation"],
+                        "continuation_of_chunk": child_chunk_ids[c_idx - 2] if c_idx > 1 else None,
                         "snapshot_revision": commit_sha,
                         "source_path": path,
                         "source_blob_sha256": h,
                         "source_category": source_category,
                         "heading_path": sec["heading_path"],
-                        "line_span": sec["line_span"],
+                        "line_span": c_span,
+                        "section_line_span": sec["line_span"],
                         "role": role,
                         "edition": edition,
                         "section_status": section_status,
@@ -1033,9 +1437,11 @@ def main():
                         "mentioned_claims": mentioned_claims,
                         "claims_by_id": {k: claims_by_id[k] for k in asserted_claims if k in claims_by_id},
                         "holds_on": asserted_holds_on,
-                        "word_count": len(c_body.split()),
+                        "body_word_count": len(c_body.split()),
+                        "word_count": len(chunk_embedding_text.split()),
                         "embedding_text_sha256": chk_emb_sha,
                         "record_sha256": chk_rec_sha,
+                        "raw_body": c_body,
                         "text": chunk_embedding_text,
                     }
                     chk_f.write(json.dumps(chk_record, ensure_ascii=False, sort_keys=True) + "\n")
@@ -1060,7 +1466,16 @@ def main():
             })
 
     # Write compact Layer-2 Result Cards
-    cards = build_result_cards(dag, nodes_by_id, audit_by_id, in_edges, out_edges, term_definitions, commit_sha)
+    cards = build_result_cards(
+        dag=dag,
+        nodes_by_id=nodes_by_id,
+        audit_by_id=audit_by_id,
+        in_edges=in_edges,
+        out_edges=out_edges,
+        term_definitions=term_definitions,
+        evidence_state_by_id=evidence_state_by_id,
+        commit_sha=commit_sha,
+    )
     with cards_path.open("w", encoding="utf-8", newline="\n") as cf:
         for card in cards:
             cf.write(json.dumps(card, ensure_ascii=False, sort_keys=True) + "\n")
@@ -1074,7 +1489,7 @@ def main():
         writer.writerow([
             "path", "doc_id", "snapshot_revision", "source_blob_sha256", "source_category",
             "role", "owners", "edition", "file_status", "disposition",
-            "exported_section_count", "exported_chunk_count", "alias_target", "exclusion_reason"
+            "exported_section_count", "exported_chunk_count", "alias_target", "exclusion_reason",
         ])
         for r in manifest_rows:
             writer.writerow([
@@ -1128,3 +1543,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

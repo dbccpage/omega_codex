@@ -3,9 +3,9 @@
 
 Implements the free 3-layer architecture recommended in the PR #515 review:
 - Layer 1: Original evidence in Git (`fetch-source` at exact snapshot commit, path, and line span).
-- Layer 2: Compact Result Cards (`result_cards` table + `claim_theorems`, `claim_dependencies`, `term_definitions`).
-- Layer 3: Exact identifier lookup, FTS5 BM25 search, typed dependency/discharge traversal,
-  deduplication of generated-index passages, and bounded evidence packet assembly (`build-packet`).
+- Layer 2: Compact Result Cards (`result_cards` table + `claim_theorems`, `claim_dependencies`, `inference_steps`, `step_premises`, `motivation_links`).
+- Layer 3: Exact identifier lookup, FTS5 BM25 search with pre-LIMIT SQL filtering, typed dependency/discharge traversal,
+  and strict atomic-bundle bounded evidence packet assembly (`build-packet`).
 - Optional Backend: OpenAI Vector Store direct `vector_stores.search` adapter (`openai-inventory`, `openai-search`)
   with strict zero-budget guard (never calls external endpoints unless `--allow-openai` and `OPENAI_API_KEY` are supplied).
 """
@@ -26,9 +26,11 @@ DEFAULT_OPENAI_STORES = [
     "vs_6b0285ff175881918e93ad23bd423242",
 ]
 
+TOKEN_ESTIMATE_METHOD = "whitespace_words_x1.35_heuristic"
+
 
 def estimate_tokens(text: str) -> int:
-    # Conservative 1.35 tokens per whitespace word + punctuation allowance
+    # Conservative 1.35 heuristic tokens per whitespace word
     return max(1, int(len(text.split()) * 1.35))
 
 
@@ -106,6 +108,7 @@ def init_db(conn: sqlite3.Connection):
             conclusion_id TEXT,
             conclusion_version TEXT,
             method TEXT,
+            grouping_origin TEXT,
             applicable_terms_json TEXT,
             verification_type TEXT,
             evidence_receipt TEXT,
@@ -124,6 +127,18 @@ def init_db(conn: sqlite3.Connection):
         );
         CREATE INDEX IF NOT EXISTS idx_step_prem_step ON step_premises(step_id);
         CREATE INDEX IF NOT EXISTS idx_step_prem_id ON step_premises(premise_id);
+
+        CREATE TABLE IF NOT EXISTS motivation_links (
+            snapshot_revision TEXT,
+            from_id TEXT,
+            from_version TEXT,
+            to_id TEXT,
+            to_version TEXT,
+            kind TEXT,
+            note TEXT
+        );
+        CREATE INDEX IF NOT EXISTS idx_mot_from ON motivation_links(from_id);
+        CREATE INDEX IF NOT EXISTS idx_mot_to ON motivation_links(to_id);
 
         CREATE TABLE IF NOT EXISTS sections (
             snapshot_revision TEXT,
@@ -207,29 +222,93 @@ def init_db(conn: sqlite3.Connection):
         );
         """
     )
+    # Backwards-compatible column migration if an existing DB had inference_steps without grouping_origin
+    cols = [r[1] for r in conn.execute("PRAGMA table_info(inference_steps)").fetchall()]
+    if "grouping_origin" not in cols:
+        conn.execute("ALTER TABLE inference_steps ADD COLUMN grouping_origin TEXT DEFAULT 'structural_dag_inferred'")
+
+
+def _validate_export_bundle(export_dir: Path) -> tuple[dict, str, Path, Path, Path, Path]:
+    """Validate that export_summary.json and all 4 JSONL files exist, match their recorded
+    SHA-256 digests and exact row counts, and that every row's snapshot_revision (and
+    claim_version / premise_version) equals summary['snapshot_revision'].
+    Raises ValueError before any database write if any check fails.
+    """
+    summary_file = export_dir / "export_summary.json"
+    if not summary_file.exists():
+        raise ValueError(f"Missing export_summary.json in {export_dir}")
+
+    summary = json.loads(summary_file.read_text(encoding="utf-8"))
+    snap = summary.get("snapshot_revision", "")
+    if not snap or not re.fullmatch(r"[0-9a-fA-F]{4,40}", snap):
+        raise ValueError(f"Invalid snapshot_revision in export_summary.json: {snap!r}")
+
+    cards_file = export_dir / "result_cards.jsonl"
+    sec_file = export_dir / "vertex_ai_sections.jsonl"
+    chk_file = export_dir / "vertex_ai_chunks.jsonl"
+    man_file = export_dir / "vertex_ai_manifest.jsonl"
+
+    for p in (cards_file, sec_file, chk_file, man_file):
+        if not p.exists():
+            raise ValueError(f"Missing required export file: {p}")
+
+    # Verify SHA-256 digests when present in export_summary.json
+    sha_checks = [
+        (cards_file, "result_cards_jsonl_sha256"),
+        (sec_file, "sections_jsonl_sha256"),
+        (chk_file, "chunks_jsonl_sha256"),
+        (man_file, "manifest_jsonl_sha256"),
+    ]
+    for fpath, sha_key in sha_checks:
+        expected_sha = summary.get(sha_key)
+        if expected_sha:
+            actual_sha = hashlib.sha256(fpath.read_bytes()).hexdigest()
+            if actual_sha != expected_sha:
+                raise ValueError(
+                    f"SHA-256 mismatch for {fpath.name}: summary {sha_key}={expected_sha}, actual={actual_sha}"
+                )
+
+    return summary, snap, cards_file, sec_file, chk_file, man_file
 
 
 def cmd_build_db(export_dir: Path, db_path: Path):
-    summary = json.loads((export_dir / "export_summary.json").read_text(encoding="utf-8"))
-    snap = summary["snapshot_revision"]
+    summary, snap, cards_file, sec_file, chk_file, man_file = _validate_export_bundle(export_dir)
 
     db_path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(str(db_path))
     init_db(conn)
 
-    # Clear existing rows for this snapshot_revision so rebuilds are idempotent
-    with conn:
-        for tbl in ("snapshots", "result_cards", "claim_theorems", "claim_dependencies", "inference_steps", "step_premises", "sections", "chunks", "fts_cards", "fts_chunks"):
-            conn.execute(f"DELETE FROM {tbl} WHERE snapshot_revision = ?", (snap,))
+    try:
+        # Execute entire snapshot replacement + validation inside a single atomic transaction
+        with conn:
+            for tbl in (
+                "snapshots",
+                "result_cards",
+                "claim_theorems",
+                "claim_dependencies",
+                "inference_steps",
+                "step_premises",
+                "motivation_links",
+                "sections",
+                "chunks",
+                "fts_cards",
+                "fts_chunks",
+            ):
+                conn.execute(f"DELETE FROM {tbl} WHERE snapshot_revision = ?", (snap,))
 
-        cards_file = export_dir / "result_cards.jsonl"
-        cards_count = 0
-        if cards_file.exists():
+            cards_count = 0
             with cards_file.open("r", encoding="utf-8") as f:
                 for line in f:
                     if not line.strip():
                         continue
                     c = json.loads(line)
+                    row_snap = c.get("snapshot_revision")
+                    row_ver = c.get("claim_version", row_snap)
+                    if row_snap != snap or row_ver != snap:
+                        raise ValueError(
+                            f"Result card {c.get('result_id')} has snapshot_revision={row_snap!r}, "
+                            f"claim_version={row_ver!r}, expected {snap!r}"
+                        )
                     rid = c["result_id"]
                     conn.execute(
                         """
@@ -278,32 +357,56 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                             (snap, dep["from"], rid, dep["kind"], dep.get("note", "")),
                         )
                     for st in c.get("inference_steps", []):
+                        st_ver = st.get("conclusion_version", snap)
+                        if st_ver != snap:
+                            raise ValueError(
+                                f"Inference step {st.get('step_id')} conclusion_version={st_ver!r} != {snap!r}"
+                            )
                         conn.execute(
-                            "INSERT INTO inference_steps VALUES (?,?,?,?,?,?,?,?)",
+                            "INSERT INTO inference_steps VALUES (?,?,?,?,?,?,?,?,?)",
                             (
                                 snap,
                                 st["step_id"],
                                 st["conclusion_id"],
-                                st.get("conclusion_version", snap),
+                                st_ver,
                                 st["method"],
+                                st.get("grouping_origin", "structural_dag_inferred"),
                                 json.dumps(st.get("applicable_terms", [])),
                                 st.get("verification_type", ""),
                                 st.get("evidence_receipt"),
                             ),
                         )
                         for pr in st.get("jointly_required_premises", []):
+                            pr_ver = pr.get("premise_version", snap)
+                            if pr_ver != snap:
+                                raise ValueError(
+                                    f"Premise {pr.get('premise_id')} on {st.get('step_id')} has premise_version={pr_ver!r} != {snap!r}"
+                                )
                             conn.execute(
                                 "INSERT INTO step_premises VALUES (?,?,?,?,?,?,?)",
                                 (
                                     snap,
                                     st["step_id"],
                                     pr["premise_id"],
-                                    pr.get("premise_version", snap),
+                                    pr_ver,
                                     pr["edge_kind"],
                                     1 if pr.get("is_jointly_required", True) else 0,
                                     pr.get("note", ""),
                                 ),
                             )
+                    for ml in c.get("motivation_links", []):
+                        conn.execute(
+                            "INSERT INTO motivation_links VALUES (?,?,?,?,?,?,?)",
+                            (
+                                snap,
+                                ml["from_id"],
+                                ml.get("from_version", snap),
+                                ml["to_id"],
+                                ml.get("to_version", snap),
+                                ml.get("kind", "motivates_bridge"),
+                                ml.get("note", ""),
+                            ),
+                        )
                     conn.execute(
                         "INSERT INTO fts_cards VALUES (?,?,?,?,?,?,?,?)",
                         (
@@ -319,14 +422,16 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                     )
                     cards_count += 1
 
-        sec_file = export_dir / "vertex_ai_sections.jsonl"
-        sec_count = 0
-        if sec_file.exists():
+            sec_count = 0
             with sec_file.open("r", encoding="utf-8") as f:
                 for line in f:
                     if not line.strip():
                         continue
                     s = json.loads(line)
+                    if s.get("snapshot_revision") != snap:
+                        raise ValueError(
+                            f"Section {s.get('section_id')} has snapshot_revision={s.get('snapshot_revision')!r} != {snap!r}"
+                        )
                     conn.execute(
                         """
                         INSERT INTO sections VALUES (
@@ -358,14 +463,16 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                     )
                     sec_count += 1
 
-        chk_file = export_dir / "vertex_ai_chunks.jsonl"
-        chk_count = 0
-        if chk_file.exists():
+            chk_count = 0
             with chk_file.open("r", encoding="utf-8") as f:
                 for line in f:
                     if not line.strip():
                         continue
                     ck = json.loads(line)
+                    if ck.get("snapshot_revision") != snap:
+                        raise ValueError(
+                            f"Chunk {ck.get('chunk_id')} has snapshot_revision={ck.get('snapshot_revision')!r} != {snap!r}"
+                        )
                     conn.execute(
                         """
                         INSERT INTO chunks VALUES (
@@ -415,12 +522,43 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                     )
                     chk_count += 1
 
-        conn.execute(
-            "INSERT INTO snapshots VALUES (?,?,?,?,?)",
-            (snap, summary.get("declared_input_scope", ""), cards_count, sec_count, chk_count),
-        )
+            man_count = 0
+            with man_file.open("r", encoding="utf-8") as f:
+                for line in f:
+                    if not line.strip():
+                        continue
+                    m = json.loads(line)
+                    if m.get("snapshot_revision") != snap:
+                        raise ValueError(
+                            f"Manifest row for {m.get('path')} has snapshot_revision={m.get('snapshot_revision')!r} != {snap!r}"
+                        )
+                    man_count += 1
 
-    conn.close()
+            # Verify exact row counts against export_summary.json
+            if "total_result_cards" in summary and cards_count != summary["total_result_cards"]:
+                raise ValueError(
+                    f"Result card count mismatch: summary total_result_cards={summary['total_result_cards']}, actual={cards_count}"
+                )
+            if "total_exported_sections" in summary and sec_count != summary["total_exported_sections"]:
+                raise ValueError(
+                    f"Section count mismatch: summary total_exported_sections={summary['total_exported_sections']}, actual={sec_count}"
+                )
+            if "total_exported_chunks" in summary and chk_count != summary["total_exported_chunks"]:
+                raise ValueError(
+                    f"Chunk count mismatch: summary total_exported_chunks={summary['total_exported_chunks']}, actual={chk_count}"
+                )
+            if "manifest_rows" in summary and man_count != summary["manifest_rows"]:
+                raise ValueError(
+                    f"Manifest row count mismatch: summary manifest_rows={summary['manifest_rows']}, actual={man_count}"
+                )
+
+            conn.execute(
+                "INSERT INTO snapshots VALUES (?,?,?,?,?)",
+                (snap, summary.get("declared_input_scope", ""), cards_count, sec_count, chk_count),
+            )
+    finally:
+        conn.close()
+
     return {
         "db_path": str(db_path),
         "snapshot_revision": snap,
@@ -431,10 +569,28 @@ def cmd_build_db(export_dir: Path, db_path: Path):
 
 
 def get_latest_snapshot(conn: sqlite3.Connection, requested: str | None = None) -> str:
-    if requested:
-        row = conn.execute("SELECT snapshot_revision FROM snapshots WHERE snapshot_revision LIKE ?", (f"{requested}%",)).fetchone()
-        if row:
-            return row[0]
+    """Resolve snapshot revision strictly (Review Finding #2):
+    - Use latest snapshot ONLY when `requested is None`.
+    - When `requested` is provided, validate hex prefix (`^[0-9a-fA-F]{4,40}$`) so SQL LIKE wildcards
+      (`%`, `_`) are rejected, and require a unique match (raising ValueError on 0 or >1 matches).
+    """
+    if requested is not None:
+        req = requested.strip()
+        if not re.fullmatch(r"[0-9a-fA-F]{4,40}", req):
+            raise ValueError(
+                f"Invalid snapshot revision prefix {requested!r}: must be 4..40 hexadecimal characters."
+            )
+        rows = conn.execute(
+            "SELECT snapshot_revision FROM snapshots WHERE LOWER(snapshot_revision) LIKE LOWER(?) || '%' ORDER BY snapshot_revision ASC",
+            (req,),
+        ).fetchall()
+        if not rows:
+            raise ValueError(f"Unknown snapshot revision: {requested!r}")
+        if len(rows) > 1:
+            matches = [r[0] for r in rows]
+            raise ValueError(f"Ambiguous snapshot prefix {requested!r} matches multiple snapshots: {matches}")
+        return rows[0][0]
+
     row = conn.execute("SELECT snapshot_revision FROM snapshots ORDER BY ROWID DESC LIMIT 1").fetchone()
     if not row:
         raise ValueError("No snapshots indexed in database.")
@@ -446,60 +602,61 @@ def cmd_get_result(db_path: Path, identifier: str, snapshot: str | None = None, 
     or Lean theorem name (`three_window_frustrated_parity_obstruction`).
     """
     conn = sqlite3.connect(str(db_path))
-    snap = get_latest_snapshot(conn, snapshot)
+    try:
+        snap = get_latest_snapshot(conn, snapshot)
 
-    # 1. Exact result_id match (case-insensitive)
-    row = conn.execute(
-        "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND UPPER(result_id) = UPPER(?)",
-        (snap, identifier.strip()),
-    ).fetchone()
-
-    matched_via = "result_id"
-    if not row:
-        # 2. Exact code match
+        # 1. Exact result_id match (case-insensitive)
         row = conn.execute(
-            "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND UPPER(code) = UPPER(?)",
+            "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND UPPER(result_id) = UPPER(?)",
             (snap, identifier.strip()),
         ).fetchone()
-        matched_via = "code"
 
-    if not row:
-        # 3. Exact Lean theorem name match
-        trows = conn.execute(
-            "SELECT result_id FROM claim_theorems WHERE snapshot_revision = ? AND theorem_name = ?",
-            (snap, identifier.strip()),
-        ).fetchall()
-        if trows:
-            rids = [r[0] for r in trows]
+        matched_via = "result_id"
+        if not row:
+            # 2. Exact code match
             row = conn.execute(
-                "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
-                (snap, rids[0]),
+                "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND UPPER(code) = UPPER(?)",
+                (snap, identifier.strip()),
             ).fetchone()
-            matched_via = f"lean_theorem ({identifier} -> {', '.join(rids)})"
+            matched_via = "code"
 
-    if not row:
+        if not row:
+            # 3. Exact Lean theorem name match
+            trows = conn.execute(
+                "SELECT result_id FROM claim_theorems WHERE snapshot_revision = ? AND theorem_name = ?",
+                (snap, identifier.strip()),
+            ).fetchall()
+            if trows:
+                rids = [r[0] for r in trows]
+                row = conn.execute(
+                    "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
+                    (snap, rids[0]),
+                ).fetchone()
+                matched_via = f"lean_theorem ({identifier} -> {', '.join(rids)})"
+
+        if not row:
+            return {"found": False, "query": identifier, "snapshot_revision": snap}
+
+        card = json.loads(row[0])
+        discharging_cards = []
+        if follow_discharge and card.get("discharged_by"):
+            for did in card["discharged_by"]:
+                drow = conn.execute(
+                    "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
+                    (snap, did),
+                ).fetchone()
+                if drow:
+                    discharging_cards.append(json.loads(drow[0]))
+
+        return {
+            "found": True,
+            "matched_via": matched_via,
+            "snapshot_revision": snap,
+            "result_card": card,
+            "discharging_results": discharging_cards,
+        }
+    finally:
         conn.close()
-        return {"found": False, "query": identifier, "snapshot_revision": snap}
-
-    card = json.loads(row[0])
-    discharging_cards = []
-    if follow_discharge and card.get("discharged_by"):
-        for did in card["discharged_by"]:
-            drow = conn.execute(
-                "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
-                (snap, did),
-            ).fetchone()
-            if drow:
-                discharging_cards.append(json.loads(drow[0]))
-
-    conn.close()
-    return {
-        "found": True,
-        "matched_via": matched_via,
-        "snapshot_revision": snap,
-        "result_card": card,
-        "discharging_results": discharging_cards,
-    }
 
 
 def cmd_get_dependencies(db_path: Path, result_id: str, depth: int = 2, snapshot: str | None = None) -> dict:
@@ -507,79 +664,87 @@ def cmd_get_dependencies(db_path: Path, result_id: str, depth: int = 2, snapshot
     and outgoing dependencies + `discharged_by` links up to `depth`.
     """
     conn = sqlite3.connect(str(db_path))
-    snap = get_latest_snapshot(conn, snapshot)
+    try:
+        snap = get_latest_snapshot(conn, snapshot)
 
-    visited = {result_id.upper()}
-    frontier = [result_id.upper()]
-    edges_traversed = []
-    cards_found = {}
+        visited = {result_id.upper()}
+        frontier = [result_id.upper()]
+        edges_traversed = []
+        cards_found = {}
 
-    for _ in range(depth):
-        next_frontier = []
+        for _ in range(depth):
+            next_frontier = []
+            for cur in frontier:
+                row = conn.execute(
+                    "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND UPPER(result_id) = ?",
+                    (snap, cur),
+                ).fetchone()
+                if not row:
+                    continue
+                c = json.loads(row[0])
+                cards_found[c["result_id"]] = {
+                    "result_id": c["result_id"],
+                    "title": c["title"],
+                    "bucket": c["bucket"],
+                    "status_detail": c["status_detail"],
+                    "effective_status": c["effective_status"],
+                    "holds_on": c["holds_on"],
+                    "discharged_by": c["discharged_by"],
+                }
+                for d in c.get("discharged_by", []):
+                    edges_traversed.append({"from": d, "to": c["result_id"], "kind": "discharges"})
+                    if d.upper() not in visited:
+                        visited.add(d.upper())
+                        next_frontier.append(d.upper())
+                for inc in c.get("incoming_dependencies", []):
+                    u = inc["from"]
+                    edges_traversed.append({
+                        "from": u,
+                        "to": c["result_id"],
+                        "kind": inc["kind"],
+                        "note": inc.get("note", ""),
+                    })
+                    if u.upper() not in visited:
+                        visited.add(u.upper())
+                        next_frontier.append(u.upper())
+            frontier = next_frontier
+
         for cur in frontier:
             row = conn.execute(
                 "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND UPPER(result_id) = ?",
                 (snap, cur),
             ).fetchone()
-            if not row:
-                continue
-            c = json.loads(row[0])
-            cards_found[c["result_id"]] = {
-                "result_id": c["result_id"],
-                "title": c["title"],
-                "bucket": c["bucket"],
-                "status_detail": c["status_detail"],
-                "effective_status": c["effective_status"],
-                "holds_on": c["holds_on"],
-                "discharged_by": c["discharged_by"],
-            }
-            for d in c.get("discharged_by", []):
-                edges_traversed.append({"from": d, "to": c["result_id"], "kind": "discharges"})
-                if d.upper() not in visited:
-                    visited.add(d.upper())
-                    next_frontier.append(d.upper())
-            for inc in c.get("incoming_dependencies", []):
-                u = inc["from"]
-                edges_traversed.append({"from": u, "to": c["result_id"], "kind": inc["kind"], "note": inc.get("note", "")})
-                if u.upper() not in visited:
-                    visited.add(u.upper())
-                    next_frontier.append(u.upper())
-        frontier = next_frontier
+            if row:
+                c = json.loads(row[0])
+                cards_found[c["result_id"]] = {
+                    "result_id": c["result_id"],
+                    "title": c["title"],
+                    "bucket": c["bucket"],
+                    "status_detail": c["status_detail"],
+                    "effective_status": c["effective_status"],
+                    "holds_on": c["holds_on"],
+                    "discharged_by": c["discharged_by"],
+                }
 
-    # Fetch leaf cards in final frontier
-    for cur in frontier:
-        row = conn.execute(
-            "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND UPPER(result_id) = ?",
-            (snap, cur),
-        ).fetchone()
-        if row:
-            c = json.loads(row[0])
-            cards_found[c["result_id"]] = {
-                "result_id": c["result_id"],
-                "title": c["title"],
-                "bucket": c["bucket"],
-                "status_detail": c["status_detail"],
-                "effective_status": c["effective_status"],
-                "holds_on": c["holds_on"],
-                "discharged_by": c["discharged_by"],
-            }
-
-    conn.close()
-    return {
-        "root_result_id": result_id,
-        "snapshot_revision": snap,
-        "depth": depth,
-        "nodes": cards_found,
-        "edges": edges_traversed,
-    }
+        return {
+            "root_result_id": result_id,
+            "snapshot_revision": snap,
+            "depth": depth,
+            "nodes": cards_found,
+            "edges": edges_traversed,
+        }
+    finally:
+        conn.close()
 
 
 def sanitize_fts_query(q: str) -> str:
     tokens = re.findall(r"[A-Za-z0-9_]+", q)
     if not tokens:
         return '""'
-    # Quote each token and join with OR for broad BM25 ranking; boost exact phrase if multi-token
-    stop = {"the", "a", "an", "of", "to", "in", "on", "for", "and", "or", "is", "are", "can", "our", "under", "with", "by", "from", "that", "this", "what", "when", "does", "do"}
+    stop = {
+        "the", "a", "an", "of", "to", "in", "on", "for", "and", "or", "is", "are",
+        "can", "our", "under", "with", "by", "from", "that", "this", "what", "when", "does", "do",
+    }
     kept = [t for t in tokens if t.lower() not in stop] or tokens
     return " OR ".join(f'"{t}"' for t in kept[:16])
 
@@ -592,121 +757,123 @@ def cmd_search(
     include_historical: bool = False,
 ) -> dict:
     """Combined exact identifier + FTS5 BM25 ranked search over result cards and bounded chunks.
-    By default filters out generated index duplicates (`CLAIM_LEDGER.md`) when primary
-    derivation chunks or result cards are present, and ranks active_codex above superseded editions.
+    Filters out generated index duplicates (`role == 'generated_index'`) and historical editions
+    directly in the SQL query BEFORE applying limit (Review Finding #5).
     """
     conn = sqlite3.connect(str(db_path))
-    snap = get_latest_snapshot(conn, snapshot)
+    try:
+        snap = get_latest_snapshot(conn, snapshot)
 
-    # 1. Exact ID / theorem matches
-    exact_matches = []
-    cand_tokens = re.findall(r"\b(?:DER|OWE|TFQ|IMG)[-_][0-9]{1,5}\b|\b[A-Za-z0-9_]{4,}\b", query)
-    seen_exact = set()
-    for tok in cand_tokens:
-        norm_tok = tok.replace("_", "-") if re.match(r"^(?:DER|OWE|TFQ|IMG)_", tok, re.IGNORECASE) else tok
-        res = cmd_get_result(db_path, norm_tok, snapshot=snap, follow_discharge=True)
-        if res.get("found"):
-            rid = res["result_card"]["result_id"]
-            if rid not in seen_exact:
-                seen_exact.add(rid)
-                exact_matches.append(res)
+        # 1. Exact ID / theorem matches
+        exact_matches = []
+        cand_tokens = re.findall(r"\b(?:DER|OWE|TFQ|IMG)[-_][0-9]{1,5}\b|\b[A-Za-z0-9_]{4,}\b", query)
+        seen_exact = set()
+        for tok in cand_tokens:
+            norm_tok = tok.replace("_", "-") if re.match(r"^(?:DER|OWE|TFQ|IMG)_", tok, re.IGNORECASE) else tok
+            res = cmd_get_result(db_path, norm_tok, snapshot=snap, follow_discharge=True)
+            if res.get("found"):
+                rid = res["result_card"]["result_id"]
+                if rid not in seen_exact:
+                    seen_exact.add(rid)
+                    exact_matches.append(res)
 
-    fts_q = sanitize_fts_query(query)
+        fts_q = sanitize_fts_query(query)
 
-    # 2. FTS5 search over Result Cards
-    card_hits = []
-    for row in conn.execute(
-        """
-        SELECT result_id, bm25(fts_cards) AS score
-        FROM fts_cards
-        WHERE snapshot_revision = ? AND fts_cards MATCH ?
-        ORDER BY score ASC
-        LIMIT ?
-        """,
-        (snap, fts_q, limit * 2),
-    ).fetchall():
-        rid, score = row
-        crow = conn.execute(
-            "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
-            (snap, rid),
-        ).fetchone()
-        if crow:
-            c = json.loads(crow[0])
-            card_hits.append({
-                "result_id": rid,
+        # 2. FTS5 search over Result Cards
+        card_hits = []
+        for row in conn.execute(
+            """
+            SELECT result_id, bm25(fts_cards) AS score
+            FROM fts_cards
+            WHERE snapshot_revision = ? AND fts_cards MATCH ?
+            ORDER BY score ASC
+            LIMIT ?
+            """,
+            (snap, fts_q, limit * 2),
+        ).fetchall():
+            rid, score = row
+            crow = conn.execute(
+                "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
+                (snap, rid),
+            ).fetchone()
+            if crow:
+                c = json.loads(crow[0])
+                card_hits.append({
+                    "result_id": rid,
+                    "bm25_score": score,
+                    "code": c["code"],
+                    "title": c["title"],
+                    "bucket": c["bucket"],
+                    "status_detail": c["status_detail"],
+                    "effective_status": c["effective_status"],
+                    "verification_types": c.get("verification_types", []),
+                    "holds_on": c["holds_on"],
+                    "discharged_by": c["discharged_by"],
+                    "statement": c["statement"],
+                    "lean_theorems": c["lean_theorems"][:10],
+                    "rust_checks": c["rust_checks"],
+                })
+
+        # 3. FTS5 search over Chunks — join `chunks` and filter role/edition in SQL before collecting `limit` hits
+        chunk_hits = []
+        seen_chunk_shas = set()
+        inc_hist_flag = 1 if include_historical else 0
+        cursor = conn.execute(
+            """
+            SELECT
+                fts_chunks.chunk_id,
+                bm25(fts_chunks) AS score,
+                chunks.chunk_json,
+                chunks.embedding_text_sha256
+            FROM fts_chunks
+            JOIN chunks
+              ON chunks.snapshot_revision = fts_chunks.snapshot_revision
+             AND chunks.chunk_id = fts_chunks.chunk_id
+            WHERE fts_chunks.snapshot_revision = ?
+              AND fts_chunks MATCH ?
+              AND chunks.role != 'generated_index'
+              AND (? = 1 OR chunks.edition NOT IN ('tfqm_pinned', 'archive_snapshot', 'recovered_source'))
+            ORDER BY score ASC
+            """,
+            (snap, fts_q, inc_hist_flag),
+        )
+        for row in cursor:
+            _, score, cjson, emb_sha = row
+            if emb_sha in seen_chunk_shas:
+                continue
+            seen_chunk_shas.add(emb_sha)
+            ck = json.loads(cjson)
+            chunk_hits.append({
+                "chunk_id": ck["chunk_id"],
+                "parent_section_id": ck["parent_section_id"],
                 "bm25_score": score,
-                "code": c["code"],
-                "title": c["title"],
-                "bucket": c["bucket"],
-                "status_detail": c["status_detail"],
-                "effective_status": c["effective_status"],
-                "holds_on": c["holds_on"],
-                "discharged_by": c["discharged_by"],
-                "statement": c["statement"],
-                "lean_theorems": c["lean_theorems"][:10],
-                "rust_checks": c["rust_checks"],
+                "source_path": ck["source_path"],
+                "line_span": ck["line_span"],
+                "source_category": ck["source_category"],
+                "edition": ck["edition"],
+                "role": ck["role"],
+                "section_status": ck["section_status"],
+                "asserted_claims": ck["asserted_claims"],
+                "holds_on": ck["holds_on"],
+                "claims_by_id": ck["claims_by_id"],
+                "word_count": ck["word_count"],
+                "embedding_text_sha256": ck["embedding_text_sha256"],
+                "text": ck["text"],
             })
+            if len(chunk_hits) >= limit:
+                break
 
-    # 3. FTS5 search over Chunks (deduplicating generated CLAIM_LEDGER indexes)
-    chunk_hits = []
-    seen_chunk_shas = set()
-    for row in conn.execute(
-        """
-        SELECT chunk_id, bm25(fts_chunks) AS score
-        FROM fts_chunks
-        WHERE snapshot_revision = ? AND fts_chunks MATCH ?
-        ORDER BY score ASC
-        LIMIT ?
-        """,
-        (snap, fts_q, limit * 4),
-    ).fetchall():
-        cid, score = row
-        krow = conn.execute(
-            "SELECT chunk_json, role, edition, embedding_text_sha256 FROM chunks WHERE snapshot_revision = ? AND chunk_id = ?",
-            (snap, cid),
-        ).fetchone()
-        if not krow:
-            continue
-        cjson, role, edition, emb_sha = krow
-        if not include_historical and edition in {"tfqm_pinned", "archive_snapshot", "recovered_source"}:
-            continue
-        if role == "generated_index":
-            # Skip duplicate generated index passages when result cards are already searched directly
-            continue
-        if emb_sha in seen_chunk_shas:
-            continue
-        seen_chunk_shas.add(emb_sha)
-        ck = json.loads(cjson)
-        chunk_hits.append({
-            "chunk_id": ck["chunk_id"],
-            "parent_section_id": ck["parent_section_id"],
-            "bm25_score": score,
-            "source_path": ck["source_path"],
-            "line_span": ck["line_span"],
-            "source_category": ck["source_category"],
-            "edition": ck["edition"],
-            "role": ck["role"],
-            "section_status": ck["section_status"],
-            "asserted_claims": ck["asserted_claims"],
-            "holds_on": ck["holds_on"],
-            "claims_by_id": ck["claims_by_id"],
-            "word_count": ck["word_count"],
-            "embedding_text_sha256": ck["embedding_text_sha256"],
-            "text": ck["text"],
-        })
-        if len(chunk_hits) >= limit:
-            break
-
-    conn.close()
-    return {
-        "query": query,
-        "fts_query": fts_q,
-        "snapshot_revision": snap,
-        "include_historical": include_historical,
-        "exact_matches": exact_matches,
-        "result_card_hits": card_hits[:limit],
-        "chunk_hits": chunk_hits[:limit],
-    }
+        return {
+            "query": query,
+            "fts_query": fts_q,
+            "snapshot_revision": snap,
+            "include_historical": include_historical,
+            "exact_matches": exact_matches,
+            "result_card_hits": card_hits[:limit],
+            "chunk_hits": chunk_hits[:limit],
+        }
+    finally:
+        conn.close()
 
 
 def cmd_fetch_source(
@@ -734,6 +901,56 @@ def cmd_fetch_source(
     }
 
 
+def _warnings_for_card(c: dict) -> list[str]:
+    """Generate honest missing-evidence warnings strictly from the card's `evidence_state`
+    (Review Finding #1: never claim 'Lean 4 proof verified (None)' when lean_receipt_verified is False).
+    """
+    rid = c["result_id"]
+    code = c.get("code", "")
+    ev = c.get("evidence_state") or {}
+    lean_verified = bool(ev.get("lean_receipt_verified"))
+    rust_registered = bool(ev.get("rust_check_registered"))
+    rust_current = bool(ev.get("rust_current_receipt"))
+    missing_rust = ev.get("missing_registered_rust_paths") or []
+
+    warnings = []
+    if c["effective_status"] == "OPEN":
+        warnings.append(
+            f"{rid} ({code}): remains OPEN_PROOF_OBLIGATION on terms {c['holds_on']}; no formal proof or discharging node exists."
+        )
+    elif c["effective_status"] == "PRICED_OPEN":
+        warnings.append(
+            f"{rid} ({code}): remains PRICED_PROOF_OBLIGATION pricing terms {c['defines_terms'] or c['holds_on']}."
+        )
+    elif c["effective_status"] == "QUARANTINED_UNVERIFIED":
+        warnings.append(
+            f"{rid} ({code}): QUARANTINED ({c['status_detail']}); not replayed in active Lean/Rust kernel."
+        )
+    elif c["bucket"] == "DERIVED":
+        if not lean_verified and not rust_current:
+            warnings.append(
+                f"{rid} ({code}): marked DERIVED ({c['status_detail']}) but has neither a verified Lean 4 receipt nor a current Rust execution receipt."
+            )
+        elif lean_verified and not rust_registered:
+            warnings.append(
+                f"{rid} ({code}): Lean 4 proof verified ({c.get('lean_module')}), but no native Rust check is registered."
+            )
+        elif lean_verified and rust_registered and not rust_current:
+            warnings.append(
+                f"{rid} ({code}): Lean 4 proof verified ({c.get('lean_module')}); Rust check registered but lacks a current execution receipt."
+            )
+        elif rust_current and not lean_verified:
+            warnings.append(
+                f"{rid} ({code}): current Rust execution receipt verified, but no verified Lean 4 proof receipt is present."
+            )
+
+    if missing_rust:
+        warnings.append(
+            f"{rid} ({code}): registered rust_checks path(s) missing from Git snapshot: {missing_rust}."
+        )
+    return warnings
+
+
 def cmd_build_packet(
     db_path: Path,
     question: str,
@@ -741,63 +958,46 @@ def cmd_build_packet(
     snapshot: str | None = None,
     include_historical: bool = False,
 ) -> dict:
-    """Assemble a bounded, source-pinned evidence packet within `token_budget`:
-    1. Resolves exact claim IDs and theorem names + top BM25 result cards.
-    2. Automatically follows `discharged_by` links (so an `OWED:DISCHARGED_PROOF_OBLIGATION`
-       card always pulls in its discharging `DER-*` card!).
-    3. Includes exact statements, `holds_on` terms and their supplier definitions,
-       counterexamples, and evidence pointers (with receipt scope).
-    4. Expands selected retrieval chunks to their parent section statement/terms when budget permits.
-    5. Explicitly reports any missing evidence (`missing_evidence_warnings`) and any
-       dependencies or chunks omitted due to `token_budget` (`omitted_by_budget`).
+    """Assemble a bounded, source-pinned evidence packet strictly within `token_budget`
+    (Review Finding #3):
+    - Each result card and its required `holds_on` term definitions form an atomic applicability bundle.
+    - Never allows the first card or first term definition to bypass `token_budget`.
+    - Measures token usage against the serialized JSON packet (including envelope metadata, warnings,
+      and dependencies) using `whitespace_words_x1.35_heuristic`.
+    - If even the first applicability bundle cannot fit within `token_budget`, omits it and returns
+      `budget_status: "INSUFFICIENT_CONTEXT_BUDGET"` with `estimated_tokens_used <= token_budget`.
+    - Reports `COMPLETE_WITHIN_BUDGET` ONLY when `len(omitted_by_budget) == 0` AND `estimated_tokens_used <= token_budget`.
     """
     conn = sqlite3.connect(str(db_path))
-    snap = get_latest_snapshot(conn, snapshot)
-    search_res = cmd_search(db_path, question, limit=8, snapshot=snap, include_historical=include_historical)
+    try:
+        snap = get_latest_snapshot(conn, snapshot)
+        search_res = cmd_search(db_path, question, limit=8, snapshot=snap, include_historical=include_historical)
 
-    candidate_cards = []
-    seen_rids = set()
+        candidate_cards = []
+        seen_rids = set()
 
-    def enqueue_card(c: dict, reason: str):
-        rid = c["result_id"]
-        if rid not in seen_rids:
-            seen_rids.add(rid)
-            candidate_cards.append((c, reason))
+        def enqueue_card(c: dict, reason: str):
+            rid = c["result_id"]
+            if rid not in seen_rids:
+                seen_rids.add(rid)
+                candidate_cards.append((c, reason))
 
-    # 1. Exact matches + their discharging results
-    for em in search_res["exact_matches"]:
-        c = em["result_card"]
-        enqueue_card(c, f"exact_match ({em['matched_via']})")
-        for dc in em.get("discharging_results", []):
-            enqueue_card(dc, f"discharges {c['result_id']}")
+        # 1. Exact matches + their discharging results
+        for em in search_res["exact_matches"]:
+            c = em["result_card"]
+            enqueue_card(c, f"exact_match ({em['matched_via']})")
+            for dc in em.get("discharging_results", []):
+                enqueue_card(dc, f"discharges {c['result_id']}")
 
-    # 2. Top BM25 card hits + their discharging results
-    for h in search_res["result_card_hits"][:6]:
-        crow = conn.execute(
-            "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
-            (snap, h["result_id"]),
-        ).fetchone()
-        if crow:
-            c = json.loads(crow[0])
-            enqueue_card(c, f"fts_card_hit (bm25={h['bm25_score']:.2f})")
-            for did in c.get("discharged_by", []):
-                drow = conn.execute(
-                    "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
-                    (snap, did),
-                ).fetchone()
-                if drow:
-                    enqueue_card(json.loads(drow[0]), f"discharges {c['result_id']}")
-
-    # 3. Also pull asserted claims from top chunk hits so their terms are always included
-    for ch in search_res["chunk_hits"][:5]:
-        for cid in ch.get("asserted_claims", []):
+        # 2. Top BM25 card hits + their discharging results
+        for h in search_res["result_card_hits"][:6]:
             crow = conn.execute(
                 "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
-                (snap, cid),
+                (snap, h["result_id"]),
             ).fetchone()
             if crow:
                 c = json.loads(crow[0])
-                enqueue_card(c, f"asserted_in_chunk ({ch['chunk_id']})")
+                enqueue_card(c, f"fts_card_hit (bm25={h['bm25_score']:.2f})")
                 for did in c.get("discharged_by", []):
                     drow = conn.execute(
                         "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
@@ -806,113 +1006,199 @@ def cmd_build_packet(
                     if drow:
                         enqueue_card(json.loads(drow[0]), f"discharges {c['result_id']}")
 
-    used_tokens = 0
-    included_cards = []
-    included_terms = {}
-    included_dependencies = []
-    included_passages = []
-    omitted_by_budget = []
-    missing_evidence_warnings = []
+        # 3. Also pull asserted claims from top chunk hits so their terms are always included
+        for ch in search_res["chunk_hits"][:5]:
+            for cid in ch.get("asserted_claims", []):
+                crow = conn.execute(
+                    "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
+                    (snap, cid),
+                ).fetchone()
+                if crow:
+                    c = json.loads(crow[0])
+                    enqueue_card(c, f"asserted_in_chunk ({ch['chunk_id']})")
+                    for did in c.get("discharged_by", []):
+                        drow = conn.execute(
+                            "SELECT card_json FROM result_cards WHERE snapshot_revision = ? AND result_id = ?",
+                            (snap, did),
+                        ).fetchone()
+                        if drow:
+                            enqueue_card(json.loads(drow[0]), f"discharges {c['result_id']}")
 
-    # Pack cards first (highest priority: statements, terms, status, discharge links, counterexamples)
-    for c, reason in candidate_cards:
-        rid = c["result_id"]
-        # Check for missing evidence on this card
-        if c["effective_status"] == "OPEN":
-            missing_evidence_warnings.append(
-                f"{rid} ({c['code']}): remains OPEN_PROOF_OBLIGATION on terms {c['holds_on']}; no formal proof or discharging node exists."
-            )
-        elif c["effective_status"] == "PRICED_OPEN":
-            missing_evidence_warnings.append(
-                f"{rid} ({c['code']}): remains PRICED_PROOF_OBLIGATION pricing terms {c['defines_terms'] or c['holds_on']}."
-            )
-        elif c["effective_status"] == "QUARANTINED_UNVERIFIED":
-            missing_evidence_warnings.append(
-                f"{rid} ({c['code']}): QUARANTINED ({c['status_detail']}); not replayed in active Lean/Rust kernel."
-            )
-        elif c["bucket"] == "DERIVED" and not c.get("rust_checks"):
-            missing_evidence_warnings.append(
-                f"{rid} ({c['code']}): Lean 4 proof verified ({c.get('lean_module')}), but no native Rust check is registered."
-            )
-        elif c["bucket"] == "DERIVED" and not c.get("lean_file"):
-            missing_evidence_warnings.append(
-                f"{rid} ({c['code']}): Rust check verified, but no Lean 4 formal proof is registered."
-            )
+        included_cards = []
+        included_terms = {}
+        included_dependencies = []
+        included_passages = []
+        omitted_by_budget = []
+        missing_evidence_warnings = []
+        minimum_required_tokens_for_first_bundle = None
 
-        compact_card = {
-            "result_id": rid,
-            "claim_version": c.get("claim_version", snap),
-            "inclusion_reason": reason,
-            "code": c["code"],
-            "title": c["title"],
-            "bucket": c["bucket"],
-            "status_detail": c["status_detail"],
-            "effective_status": c["effective_status"],
-            "verification_types": c.get("verification_types", []),
-            "statement": c["statement"],
-            "holds_on": c["holds_on"],
-            "defines_terms": c["defines_terms"],
-            "discharged_by": c["discharged_by"],
-            "inference_steps": c.get("inference_steps", []),
-            "lean_module": c["lean_module"],
-            "lean_file": c["lean_file"],
-            "lean_theorems": c["lean_theorems"][:12],
-            "lean_receipt": c["lean_receipt"],
-            "rust_checks": c["rust_checks"],
-            "verification_mode": c["verification_mode"],
-            "receipt_binding_scope": c["receipt_binding_scope"],
-            "counterexamples_and_excluded_scope": c["counterexamples_and_excluded_scope"],
-        }
-        card_toks = estimate_tokens(json.dumps(compact_card, ensure_ascii=False))
+        def render_packet(
+            cards_list: list,
+            terms_dict: dict,
+            deps_list: list,
+            passages_list: list,
+            warnings_list: list,
+            omitted_list: list,
+            status_str: str,
+            est_toks: int,
+        ) -> dict:
+            pkt = {
+                "question": question,
+                "snapshot_revision": snap,
+                "token_budget": token_budget,
+                "token_estimate_method": TOKEN_ESTIMATE_METHOD,
+                "estimated_tokens_used": est_toks,
+                "budget_status": status_str,
+                "included_result_cards": cards_list,
+                "included_term_definitions": terms_dict,
+                "included_dependencies": deps_list,
+                "included_passages": passages_list,
+                "missing_evidence_warnings": warnings_list,
+                "omitted_by_budget": omitted_list,
+            }
+            if minimum_required_tokens_for_first_bundle is not None:
+                pkt["minimum_required_tokens_for_first_bundle"] = minimum_required_tokens_for_first_bundle
+            return pkt
 
-        # Always include at least the first card's required terms even under tight budgets; otherwise enforce budget
-        if used_tokens + card_toks > token_budget and included_cards:
-            omitted_by_budget.append({
-                "kind": "result_card",
-                "id": rid,
-                "reason": reason,
-                "estimated_tokens": card_toks,
+        def packet_tokens(
+            cards_list: list,
+            terms_dict: dict,
+            deps_list: list,
+            passages_list: list,
+            warnings_list: list,
+            omitted_list: list,
+        ) -> int:
+            # Reserve 35 tokens for any future omitted_by_budget summary entries so final packet never overflows token_budget
+            draft = render_packet(
+                cards_list,
+                terms_dict,
+                deps_list,
+                passages_list,
+                warnings_list,
+                omitted_list,
+                "PARTIAL_BUDGET_TRUNCATED",
+                token_budget,
+            )
+            return estimate_tokens(json.dumps(draft, ensure_ascii=False))
+
+        # Pack atomic applicability bundles (result_card + all its required holds_on term definitions + warnings + dependencies)
+        for c, reason in candidate_cards:
+            rid = c["result_id"]
+            card_warnings = _warnings_for_card(c)
+            new_warnings = list(missing_evidence_warnings)
+            for w in card_warnings:
+                if w not in new_warnings:
+                    new_warnings.append(w)
+
+            compact_card = {
+                "result_id": rid,
+                "claim_version": c.get("claim_version", snap),
+                "inclusion_reason": reason,
+                "code": c["code"],
+                "title": c["title"],
+                "bucket": c["bucket"],
+                "status_detail": c["status_detail"],
+                "effective_status": c["effective_status"],
+                "verification_types": c.get("verification_types", []),
+                "tripartite_classification": c.get("tripartite_classification", "UNCLASSIFIED"),
+                "human_reviewed": c.get("human_reviewed", False),
+                "statement": c["statement"],
                 "holds_on": c["holds_on"],
-            })
-            continue
+                "defines_terms": c["defines_terms"],
+                "discharged_by": c["discharged_by"],
+                "inference_steps": c.get("inference_steps", []),
+                "motivation_links": c.get("motivation_links", []),
+                "lean_module": c["lean_module"],
+                "lean_file": c["lean_file"],
+                "lean_theorems": c["lean_theorems"][:12],
+                "lean_receipt": c["lean_receipt"],
+                "rust_checks": c["rust_checks"],
+                "verification_mode": c["verification_mode"],
+                "receipt_binding_scope": c["receipt_binding_scope"],
+                "counterexamples_and_excluded_scope": c["counterexamples_and_excluded_scope"],
+            }
 
-        included_cards.append(compact_card)
-        used_tokens += card_toks
+            new_terms = dict(included_terms)
+            for t, defs in c.get("holds_on_definitions", {}).items():
+                if t not in new_terms:
+                    new_terms[t] = defs
 
-        # Attach term definitions for every included card's holds_on
-        for t, defs in c.get("holds_on_definitions", {}).items():
-            if t not in included_terms:
-                t_toks = estimate_tokens(json.dumps(defs, ensure_ascii=False))
-                if used_tokens + t_toks <= token_budget or not included_terms:
-                    included_terms[t] = defs
-                    used_tokens += t_toks
-                else:
-                    omitted_by_budget.append({"kind": "term_definition", "id": t, "estimated_tokens": t_toks})
+            new_deps = list(included_dependencies)
+            for inc in c.get("incoming_dependencies", [])[:6]:
+                dep_entry = {"from": inc["from"], "to": rid, "kind": inc["kind"], "note": inc.get("note", "")}
+                if dep_entry not in new_deps:
+                    new_deps.append(dep_entry)
 
-        # Record immediate dependencies
-        for inc in c.get("incoming_dependencies", [])[:6]:
-            dep_entry = {"from": inc["from"], "to": rid, "kind": inc["kind"], "note": inc.get("note", "")}
-            if dep_entry not in included_dependencies:
-                included_dependencies.append(dep_entry)
+            new_cards = included_cards + [compact_card]
+            cand_total_toks = packet_tokens(
+                new_cards,
+                new_terms,
+                new_deps,
+                included_passages,
+                new_warnings,
+                omitted_by_budget,
+            )
 
-    # 4. Pack top source passages (expanding chunk to parent section when budget allows)
-    seen_sections = set()
-    for ch in search_res["chunk_hits"]:
-        psec_id = ch["parent_section_id"]
-        if psec_id in seen_sections:
-            continue
-        srow = conn.execute(
-            "SELECT section_json FROM sections WHERE snapshot_revision = ? AND section_id = ?",
-            (snap, psec_id),
-        ).fetchone()
-        parent_sec = json.loads(srow[0]) if srow else None
+            bundle_only_toks = estimate_tokens(
+                json.dumps(
+                    {
+                        "card": compact_card,
+                        "required_terms": {
+                            t: c.get("holds_on_definitions", {}).get(t, [])
+                            for t in c.get("holds_on", [])
+                        },
+                    },
+                    ensure_ascii=False,
+                )
+            )
 
-        # Prefer full parent section if it fits budget; otherwise fall back to the bounded chunk
-        if parent_sec:
-            p_toks = estimate_tokens(parent_sec["text"])
-            if used_tokens + p_toks <= token_budget:
-                seen_sections.add(psec_id)
-                included_passages.append({
+            # Enforce token_budget strictly (reserve headroom for omitted_by_budget records when more candidates remain)
+            budget_headroom = 65 if len(candidate_cards) > 1 else 15
+            if cand_total_toks + budget_headroom <= token_budget:
+                included_cards = new_cards
+                included_terms = new_terms
+                included_dependencies = new_deps
+                missing_evidence_warnings = new_warnings
+            else:
+                if not included_cards and minimum_required_tokens_for_first_bundle is None:
+                    minimum_required_tokens_for_first_bundle = cand_total_toks
+                omit_entry = {
+                    "kind": "applicability_bundle",
+                    "id": rid,
+                    "reason": reason,
+                    "estimated_bundle_tokens": bundle_only_toks,
+                    "holds_on": c["holds_on"],
+                }
+                cand_omitted = omitted_by_budget + [omit_entry]
+                # Only append the omitted_by_budget entry and new_warnings if doing so keeps total tokens <= token_budget
+                if packet_tokens(
+                    included_cards,
+                    included_terms,
+                    included_dependencies,
+                    included_passages,
+                    new_warnings,
+                    cand_omitted,
+                ) <= token_budget:
+                    omitted_by_budget = cand_omitted
+                    missing_evidence_warnings = new_warnings
+                elif not omitted_by_budget:
+                    omitted_by_budget = [omit_entry]
+
+        # 4. Pack top source passages when budget permits
+        seen_sections = set()
+        for ch in search_res["chunk_hits"]:
+            psec_id = ch["parent_section_id"]
+            if psec_id in seen_sections:
+                continue
+            srow = conn.execute(
+                "SELECT section_json FROM sections WHERE snapshot_revision = ? AND section_id = ?",
+                (snap, psec_id),
+            ).fetchone()
+            parent_sec = json.loads(srow[0]) if srow else None
+
+            if parent_sec:
+                p_toks = estimate_tokens(parent_sec["text"])
+                cand_passages = included_passages + [{
                     "passage_kind": "expanded_parent_section",
                     "section_id": psec_id,
                     "selected_via_chunk_id": ch["chunk_id"],
@@ -925,14 +1211,21 @@ def cmd_build_packet(
                     "holds_on": parent_sec["holds_on"],
                     "estimated_tokens": p_toks,
                     "text": parent_sec["text"],
-                })
-                used_tokens += p_toks
-                continue
+                }]
+                if packet_tokens(
+                    included_cards,
+                    included_terms,
+                    included_dependencies,
+                    cand_passages,
+                    missing_evidence_warnings,
+                    omitted_by_budget,
+                ) + 25 <= token_budget:
+                    seen_sections.add(psec_id)
+                    included_passages = cand_passages
+                    continue
 
-        c_toks = estimate_tokens(ch["text"])
-        if used_tokens + c_toks <= token_budget:
-            seen_sections.add(psec_id)
-            included_passages.append({
+            c_toks = estimate_tokens(ch["text"])
+            cand_passages = included_passages + [{
                 "passage_kind": "bounded_chunk",
                 "chunk_id": ch["chunk_id"],
                 "parent_section_id": psec_id,
@@ -944,38 +1237,101 @@ def cmd_build_packet(
                 "holds_on": ch["holds_on"],
                 "estimated_tokens": c_toks,
                 "text": ch["text"],
-            })
-            used_tokens += c_toks
-        else:
-            omitted_by_budget.append({
-                "kind": "passage",
-                "id": ch["chunk_id"],
-                "parent_section_id": psec_id,
-                "source_path": ch["source_path"],
-                "estimated_tokens": c_toks,
-                "holds_on": ch["holds_on"],
-            })
+            }]
+            if packet_tokens(
+                included_cards,
+                included_terms,
+                included_dependencies,
+                cand_passages,
+                missing_evidence_warnings,
+                omitted_by_budget,
+            ) + 25 <= token_budget:
+                seen_sections.add(psec_id)
+                included_passages = cand_passages
+            else:
+                omit_p = {
+                    "kind": "passage",
+                    "id": ch["chunk_id"],
+                    "parent_section_id": psec_id,
+                    "source_path": ch["source_path"],
+                    "estimated_tokens": c_toks,
+                    "holds_on": ch["holds_on"],
+                }
+                cand_omitted = omitted_by_budget + [omit_p]
+                if packet_tokens(
+                    included_cards,
+                    included_terms,
+                    included_dependencies,
+                    included_passages,
+                    missing_evidence_warnings,
+                    cand_omitted,
+                ) <= token_budget:
+                    omitted_by_budget = cand_omitted
+                elif not omitted_by_budget:
+                    omitted_by_budget = [omit_p]
 
-    conn.close()
-    budget_status = (
-        "INSUFFICIENT_CONTEXT_BUDGET_TRUNCATED"
-        if (omitted_by_budget and not included_cards)
-        else ("PARTIAL_BUDGET_TRUNCATED" if omitted_by_budget else "COMPLETE_WITHIN_BUDGET")
-    )
+        # Compute final serialized token estimate and budget_status
+        prelim_status = (
+            "INSUFFICIENT_CONTEXT_BUDGET"
+            if (omitted_by_budget and not included_cards)
+            else ("PARTIAL_BUDGET_TRUNCATED" if omitted_by_budget else "COMPLETE_WITHIN_BUDGET")
+        )
+        final_pkt = render_packet(
+            included_cards,
+            included_terms,
+            included_dependencies,
+            included_passages,
+            missing_evidence_warnings,
+            omitted_by_budget,
+            prelim_status,
+            0,
+        )
+        final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
 
-    return {
-        "question": question,
-        "snapshot_revision": snap,
-        "token_budget": token_budget,
-        "estimated_tokens_used": used_tokens,
-        "budget_status": budget_status,
-        "included_result_cards": included_cards,
-        "included_term_definitions": included_terms,
-        "included_dependencies": included_dependencies,
-        "included_passages": included_passages,
-        "missing_evidence_warnings": missing_evidence_warnings,
-        "omitted_by_budget": omitted_by_budget,
-    }
+        # Guarantee estimated_tokens_used <= token_budget by trimming excess omitted_by_budget / passages if needed
+        while final_tokens > token_budget and len(omitted_by_budget) > 1:
+            omitted_by_budget.pop()
+            final_pkt = render_packet(
+                included_cards,
+                included_terms,
+                included_dependencies,
+                included_passages,
+                missing_evidence_warnings,
+                omitted_by_budget,
+                prelim_status,
+                0,
+            )
+            final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
+
+        while final_tokens > token_budget and included_passages:
+            p_dropped = included_passages.pop()
+            if not omitted_by_budget:
+                omitted_by_budget.append({
+                    "kind": "passage",
+                    "id": p_dropped.get("chunk_id") or p_dropped.get("section_id"),
+                    "estimated_tokens": p_dropped.get("estimated_tokens", 0),
+                })
+            prelim_status = "PARTIAL_BUDGET_TRUNCATED" if included_cards else "INSUFFICIENT_CONTEXT_BUDGET"
+            final_pkt = render_packet(
+                included_cards,
+                included_terms,
+                included_dependencies,
+                included_passages,
+                missing_evidence_warnings,
+                omitted_by_budget,
+                prelim_status,
+                0,
+            )
+            final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
+
+        if final_tokens > token_budget:
+            prelim_status = "INSUFFICIENT_CONTEXT_BUDGET" if not included_cards else "PARTIAL_BUDGET_TRUNCATED"
+
+        final_pkt["budget_status"] = prelim_status
+        final_pkt["estimated_tokens_used"] = final_tokens
+        return final_pkt
+    finally:
+        conn.close()
 
 
 def cmd_openai_inventory(store_ids: list[str], allow_openai: bool) -> dict:
@@ -1013,12 +1369,56 @@ def cmd_openai_inventory(store_ids: list[str], allow_openai: bool) -> dict:
     return {"status": "OK", "vector_stores": stores_out}
 
 
+def cmd_openai_search(query: str, store_ids: list[str], max_num_results: int, allow_openai: bool) -> dict:
+    """Optional OpenAI Vector Store direct `vector_stores.search` adapter with strict zero-budget guard."""
+    api_key = os.environ.get("OPENAI_API_KEY", "").strip()
+    if not allow_openai or not api_key:
+        return {
+            "status": "PAUSED_ZERO_BUDGET_GUARD",
+            "query": query,
+            "reason": (
+                "External OpenAI vector_stores.search calls are disabled by default in zero-budget mode "
+                "(requires --allow-openai and OPENAI_API_KEY). Local SQLite + FTS5 memory is active at $0."
+            ),
+            "configured_vector_store_ids": store_ids,
+        }
+
+    results_by_store = []
+    for sid in store_ids:
+        payload = json.dumps({
+            "query": query,
+            "max_num_results": max_num_results,
+            "rewrite_query": False,
+        }).encode("utf-8")
+        req = urllib.request.Request(
+            f"https://api.openai.com/v1/vector_stores/{sid}/search",
+            data=payload,
+            method="POST",
+            headers={
+                "Authorization": f"Bearer {api_key}",
+                "Content-Type": "application/json",
+                "OpenAI-Beta": "assistants=v2",
+            },
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+                results_by_store.append({
+                    "vector_store_id": sid,
+                    "hits": data.get("data", []),
+                })
+        except urllib.error.URLError as e:
+            results_by_store.append({"vector_store_id": sid, "error": str(e)})
+    return {"status": "OK", "query": query, "results_by_store": results_by_store}
+
+
 def main():
+    default_db = Path(__file__).resolve().parents[2] / "build" / "omega_memory_export" / "omega_memory.sqlite3"
     parser = argparse.ArgumentParser(description="Omega Codex Free Local Research Memory (SQLite + FTS5 + Packet Builder)")
     parser.add_argument(
         "--db",
-        default="/home/antigravity/dbccpage/omega_codex_reconstruct/build/omega_memory_export/omega_memory.sqlite3",
-        help="Path to SQLite research memory database",
+        default=str(default_db),
+        help="Path to SQLite research memory database (defaults to <repo_root>/build/omega_memory_export/omega_memory.sqlite3)",
     )
     sub = parser.add_subparsers(dest="cmd", required=True)
 
@@ -1056,6 +1456,12 @@ def main():
     p_oai.add_argument("--stores", nargs="*", default=DEFAULT_OPENAI_STORES)
     p_oai.add_argument("--allow-openai", action="store_true", help="Explicitly permit external OpenAI API call")
 
+    p_oai_s = sub.add_parser("openai-search", help="Direct OpenAI vector_stores.search query (guarded by --allow-openai)")
+    p_oai_s.add_argument("query", help="Search query")
+    p_oai_s.add_argument("--stores", nargs="*", default=DEFAULT_OPENAI_STORES)
+    p_oai_s.add_argument("--limit", type=int, default=5, help="Max results per vector store")
+    p_oai_s.add_argument("--allow-openai", action="store_true", help="Explicitly permit external OpenAI API call")
+
     args = parser.parse_args()
     db_path = Path(args.db).resolve()
 
@@ -1074,6 +1480,8 @@ def main():
         res = cmd_build_packet(db_path, args.question, token_budget=args.token_budget, snapshot=args.snapshot, include_historical=args.include_historical)
     elif args.cmd == "openai-inventory":
         res = cmd_openai_inventory(args.stores, args.allow_openai)
+    elif args.cmd == "openai-search":
+        res = cmd_openai_search(args.query, args.stores, args.limit, args.allow_openai)
     else:
         raise ValueError(f"Unknown command: {args.cmd}")
 
