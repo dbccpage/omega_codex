@@ -230,4 +230,71 @@ theorem coverage_unrecoverable (scope : Nat) :
 #print axioms swapped_sample
 #print axioms coverage_unrecoverable
 
+/-! Independent reconstruction of Fugu's proposed local observation. The
+propositional implication consumes no equality decision on the carrier. -/
+namespace LocalOccurrence
+
+/-- A framing signal recording arrival and byte count forgets even the
+distinction between <> and ><. The exact receiver supplies a stronger event. -/
+theorem length_cannot_recognize_mark :
+    ¬ ∃ judge : Nat → Bool, ∀ frame : List UInt8,
+      judge frame.length = (BoundaryReceipt.receive frame).isSome := by
+  rintro ⟨judge, test⟩
+  have yes : judge 2 = true := test [60, 62]
+  have no : judge 2 = false := test [62, 60]
+  cases yes.symm.trans no
+
+def Occ {X : Type} (R : X → X → Prop) : Prop := ∃ x y, x ≠ y ∧ R x y
+
+def swapEdge (u : Unnamed.U0) (x y : u.H) : Prop :=
+  y = u.ends.swap x ∨ x = u.ends.swap y
+
+theorem swapEdge_symmetric (u : Unnamed.U0) (x y : u.H) :
+    swapEdge u x y → swapEdge u y x := Or.symm
+
+theorem of_u0 (u : Unnamed.U0) : Occ (swapEdge u) := by
+  obtain ⟨a, _⟩ := u.ends.oneOrbit
+  exact ⟨a, u.ends.swap a, (u.ends.free a).symm, Or.inl rfl⟩
+
+/-- For the symmetric graph of any operation the exact cost of a local
+occurrence is one moved input. The other inputs may even be fixed. -/
+theorem graph_occ_iff_moved {X : Type} (step : X → X) :
+    Occ (fun x y => y = step x ∨ x = step y) ↔ ∃ x, step x ≠ x := by
+  constructor
+  · rintro ⟨x, y, distinct, h | h⟩
+    · exact ⟨x, fun fixed => distinct (h.trans fixed).symm⟩
+    · exact ⟨y, fun fixed => distinct (h.trans fixed)⟩
+  · rintro ⟨x, moved⟩
+    exact ⟨x, step x, moved.symm, Or.inl rfl⟩
+
+/-- The relation is undirected. Adding a third possible occupant leaves
+the edge visible and makes any U0 expansion on that carrier impossible. -/
+def oneEdge (x y : Fin 3) : Prop := (x = 0 ∧ y = 1) ∨ (x = 1 ∧ y = 0)
+
+theorem three_point_obstruction :
+    (∀ x y, oneEdge x y → oneEdge y x) ∧ Occ oneEdge ∧ ¬ Nonempty (Unnamed.Ends (Fin 3)) := by
+  refine ⟨?_, ⟨0, 1, by decide, Or.inl ⟨rfl,rfl⟩⟩, ?_⟩
+  · intro x y edge
+    rcases edge with ⟨a,b⟩ | ⟨a,b⟩
+    · exact Or.inr ⟨b,a⟩
+    · exact Or.inl ⟨b,a⟩
+  · rintro ⟨ends⟩
+    obtain ⟨a, covers⟩ := ends.oneOrbit
+    have three : ∀ a b : Fin 3, ¬ (∀ x, x = a ∨ x = b) := by decide
+    exact three a (ends.swap a) covers
+
+/-- A decidable certificate test has more inputs than the statement it
+establishes. Its two input names disappear in the propositional result. -/
+theorem checked_pair {X : Type} [DecidableEq X] (R : X → X → Prop)
+    [DecidableRel R] (x y : X) (accept : decide (x ≠ y ∧ R x y) = true) : Occ R :=
+  ⟨x, y, of_decide_eq_true accept⟩
+
+#print axioms length_cannot_recognize_mark
+#print axioms swapEdge_symmetric
+#print axioms of_u0
+#print axioms graph_occ_iff_moved
+#print axioms three_point_obstruction
+#print axioms checked_pair
+
+end LocalOccurrence
 end WitnessedDifference.OmegaOneHandoff

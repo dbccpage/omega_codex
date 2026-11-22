@@ -1,6 +1,14 @@
 # OmegaOne · What can two parties establish from a mark?
 
-A received `<>` supplies less than U0. On the repository's terms, the receiver can identify two different byte values in one frame. To call them two occupants of an intended carrier, the parties need an interpretation. To say those are **all** its occupants, they also need coverage. The two-party checker below makes those three judgments executable. [DER-9148 receiver](../../../lean4/WitnessedDifference/BoundaryReceipt.lean) · [Two licensed interpretations disagree at position zero](../../../dag/derivations/owe_05_occurrence_license/mark_byte_positions.md)
+A received `<>` supplies less than U0. On the repository's terms, the receiver can identify two different byte values in one frame. To call them two occupants of an intended carrier, the parties need an interpretation. To say those are **all** its occupants, they also need coverage. Even the weaker signal “a frame of length two arrived” fits both `<>` and `><`. Lean proves that a judge receiving just that length cannot reproduce the exact receiver. The two-party checker below makes mark, edge and roster judgments executable. [DER-9148 receiver](../../../lean4/WitnessedDifference/BoundaryReceipt.lean) · [Two licensed interpretations disagree at position zero](../../../dag/derivations/owe_05_occurrence_license/mark_byte_positions.md)
+
+## Fugu’s proposal and its independent check
+
+Fugu Ultra v2.0 proposed a local proposition: in a fixed scope, some distinct x and y stand in a symmetric relation E. The witnesses can be hidden in Lean’s `Prop` or by propositional truncation in Cubical Agda. Its comparison holds the intended carrier fixed, allows uniform interpretation of the observation, and tests strictness by finding a carrier on which the reverse expansion fails. The question was sent once. The terminal stream identifies response `resp-e3eca8b200ca`. Usage was 1,041 input and 11,966 output tokens, plus 17,625 orchestration input and 40,456 orchestration output tokens. At the campaign’s rates the estimate is **$1.665990**. [Exact question](fugu_prompt.md) · [Fugu’s returned answer](fugu_reply.json) · [Verified provider receipt](fugu_receipt.json)
+
+Lean establishes the precise implication. From any repository U0, take the symmetric graph of its partner. The orbit term gives an endpoint inside a propositional proof, and freeness gives a distinct neighbor. **Decidable equality is unnecessary here.** It enters Fugu’s executable test of two supplied names. The three-point carrier with the sole undirected edge 0—1 satisfies the local proposition and has no possible U0 structure on that same carrier. For the symmetric graph of any given operation, the local proposition is equivalent to the existence of just one input moved by the operation. This last equivalence isolates exactly how little of a global partner’s behavior that observation can see. Cubical Agda independently maps an unpointed U0 into the truncated existence of a distinct edge of its partner graph and rejects every U0 expansion of the three-point carrier. Its orbit center stays truncated throughout. [Lean checks](../../../lean4/WitnessedDifference/OmegaOneHandoff.lean) · [Cubical Agda proof](TruncatedEdge.agda)
+
+The local proposition says that an edge exists. Interpreting its relation as an actual handoff costs independently bound records of what occurred. Fugu suggested matching send/receive roles and report identities, with a separate binding adapter. That is a different wire format from the two-sheet prototype below. Its authenticated adapter and its proposed Alloy trial remain proposals. Both wordings leave open which parties or occupants the agreed record denotes.
 
 ## A smaller starting question
 
@@ -30,7 +38,7 @@ A third occupant **omitted by both parties** leaves this exact input intact. Ome
 
 ## What the other hosts check
 
-- **Lean 4.33.0.** The three typed judgments can be inspected independently of the Python parser. Swapping the sheets or reversing a recorded edge preserves the decision. The whole-carrier conclusion exposes the required interpretation. The typed replay agreed on all 30,000 cases formed from three claims and two independently varied sets of 100 sheets. The 12 Lean declarations report either no dependencies (three) or only `propext` and `Quot.sound` (nine). [Lean checker](../../../lean4/WitnessedDifference/OmegaOneHandoff.lean) · [Replay](replay.py)
+- **Lean 4.33.0.** The three typed judgments can be inspected independently of the Python parser. Swapping the sheets or reversing a recorded edge preserves the decision. The whole-carrier conclusion exposes the required interpretation. The typed replay agreed on all 30,000 cases formed from three claims and two independently varied sets of 100 sheets. Of the 18 Lean declaration audits, eight report no axioms, one reports only `propext`, and nine report `propext` and `Quot.sound`. [Lean checker](../../../lean4/WitnessedDifference/OmegaOneHandoff.lean) · [Replay](replay.py)
 - **Agda 2.8.0.1.** The constructive walk classification above checks in safe mode, without K, postulates, library imports or decidable carrier equality. The input supplying paths to every occupant appears explicitly in the whole-carrier result. [Agda module](OmegaOne.agda)
 - **SMT-LIB with Z3 4.13.3.** An independent model test returns `sat, unsat, sat`. A named third occupant is consistent with the two edge readings, inconsistent after adding full support for that single edge, and full support itself is consistent. This tests model existence in a stated relational language. The host supplies domain identity and quantification. [Solver input](support.smt2)
 
@@ -41,5 +49,6 @@ With the registered Lean module built, the following commands replay the three t
 ```sh
 python experiments/grade5_campaign/omegaone/replay.py
 (cd experiments/grade5_campaign/omegaone && agda --no-libraries --safe --without-K OmegaOne.agda)
+(cd experiments/grade5_campaign/omegaone && agda --no-libraries --safe --cubical TruncatedEdge.agda)
 z3 experiments/grade5_campaign/omegaone/support.smt2
 ```
