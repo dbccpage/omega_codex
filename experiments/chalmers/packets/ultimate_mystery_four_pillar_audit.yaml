@@ -16,7 +16,7 @@ lineage:
 licensed_operators:
   - "Op_report_descent_obstruction: target g: H -> Y fails to factor through projection q: H -> R iff exists h_1, h_2 in H with q(h_1) = q(h_2) and g(h_1) != g(h_2)"
   - "Op_n2_correspondence_gate: coarse binary obstruction flag Obs in {0, 1} transports across domains while quotienting away domain-specific algebraic invariants (abelian vs nonabelian V_4, combinatorial cuts vs Heron Regge W_6/K_5)"
-  - "Op_quantum_ghz_vs_local_polytope: 3-qubit GHZ with D=(Z-X)/sqrt(2) achieves P_Q = (5+sqrt(2))/8 > 3/4 = P_L under spacelike local readouts, whereas sequential travelling probe A->B->C permits P_seq = 1 classically"
+  - "Op_quantum_ghz_vs_local_polytope: 3-qubit GHZ with D=(Z-X)/sqrt(2) achieves ideal unit-efficiency (eta = 1) benchmark P_Q(eta = 1) = (5+sqrt(2))/8 > 3/4 = P_L under spacelike local readouts for either cue sign s in {0, 1}, drops under independent 90% (eta = 9/10) three-site detection with deterministic bit-0 fallback to 483/800 + (1539/16000)*sqrt(2) ≈ 0.739780 < 3/4 (violation starting above eta_* ≈ 91.82%), and under a sequential travelling probe A->B->C reaches P_seq = 1 classically on fixed or source-stamped s while remaining <= 3/4 (6/8) on s-blind runs"
   - "Op_gr_lapse_vs_flat_mimics: Schwarzschild static/orbital proper-time tally vs common-boost accelerated flat mimic separated only when local accelerometer bound or curvature invariant is supplied"
   - "Op_reflective_mimic_hierarchy: finite lookup tables and fixed self-tag copiers tested against warrant-sensitive revision and rule-perturbation continuations under explicit state/bit cost measures"
   - "Op_nt_bijection_pushforward: for any bijection e: E -> E on private appearance labels, pushing forward P' = e_* P and kernel K'(r | e(x)) = K(r | x) preserves every public intervention-report distribution"
@@ -32,8 +32,9 @@ antibody_injections:
       exhibit report-fiber collisions and non-semigroup projected dynamics without quantum amplitudes or gravity.
   - id: AB_PILLAR_03_SEQUENTIAL_PROBE_LOOPHOLE
     rule: >
-      A single physical probe visiting A -> B -> C sequentially opens a classical signaling channel from A to B, C
-      that defeats the Bell/GHZ 3/4 bound unless local readouts are spacelike separated (or causally isolated).
+      A single physical probe visiting A -> B -> C sequentially on fixed or source-stamped cue sign s opens a classical
+      signaling channel from A to B, C that exceeds the Bell/GHZ 3/4 bound (whereas s-blind sequential runs with fair s
+      routed strictly to O remain <= 3/4), so Bell certification requires pairwise spacelike-separated local readouts.
   - id: AB_PILLAR_04_SHALLOW_SELF_TAG_MIMIC
     rule: >
       Appending a literal self-report string ("I revised because warrant x changed") does not establish reflective
@@ -55,7 +56,7 @@ operad_layers:
       - "g1 := Construct the sharpest classical finite-automaton countermodel showing Perspectival Projection Obstruction holds while BOTH QM (Bell/GHZ > 3/4) and GR (curved geodesic deviation / accelerometer separation) are absent"
       - "g2 := Identify the exact irreducible domain terms that must be supplied on top of projection-obstruction grammar for (i) QM and (ii) GR"
       - "g3 := Construct the smallest finite transducer mimic (declaring state count and transition table) that passes 4-packet warrant-sensitive revision + L7 4-state retention + static self-tagging, and specify the exact held-out rule-perturbation test that breaks it"
-      - "g4 := Prove via Op_nt_bijection_pushforward and Op_dark_copy_extension which aspects of Qualia are structurally constrained (incidences/binding GR-BIND, strict-order non-collapse) vs permanently uncertified across public agreements under NT"
+      - "g4 := Show in this finite model via Op_nt_bijection_pushforward and Op_dark_copy_extension which aspects of Qualia are structurally constrained on declared terms (incidences/binding GR-BIND, strict-order non-collapse under SM) vs uncertified across public intervention-report agreements under NT"
   layer_2_congruence_ideals:
     - "IDEAL_N2_NON_COLLAPSE: Any claim that Perspectival Projection Obstruction alone derives complex amplitudes, Einstein curvature, or phenomenal presence without domain-specific terms fails congruence -> OBSTRUCTED"
     - "IDEAL_MIMIC_COST_EXPLICIT: Every mimic and lower bound states exact (task, comparison_class, cost_measure)"

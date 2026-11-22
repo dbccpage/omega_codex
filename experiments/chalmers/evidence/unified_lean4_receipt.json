@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-22T02:37:15Z",
+  "generated_at_utc": "2026-11-22T04:05:17Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,13 +10,13 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "b827015e671411bdcc92fbac1f823bd0c2788c8f6068d0a760fad6686be53565",
+  "readme_sha256": "5b2357206ef699e7377e0234026277343c3b30352300dcf818058648f2b37166",
   "totals": {
     "module_count": 3,
-    "theorem_count": 83,
-    "axiom_free_theorem_count": 62,
+    "theorem_count": 87,
+    "axiom_free_theorem_count": 63,
     "propext_only_theorem_count": 17,
-    "propext_and_quot_sound_theorem_count": 4,
+    "propext_and_quot_sound_theorem_count": 7,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -163,13 +163,13 @@
     {
       "module": "GhzBellSeparation",
       "source_path": "experiments/chalmers/lean4/GhzBellSeparation.lean",
-      "sha256": "812c2e3252c842868f6dd01ea4c3f73a2d5925a9d857a6e354995e4220a226a4",
+      "sha256": "1c1ba296afeb22bcc295ef5f1ec15f3de2a4cdb7b4fb4d0452d0dcf43c72f2ba",
       "command": "lean experiments/chalmers/lean4/GhzBellSeparation.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 36,
+      "theorem_count": 39,
       "theorems": [
         "Chalmers.GhzBellSeparation.strategy_conditions_match_target_parity",
         "Chalmers.GhzBellSeparation.all_local_strategies_count",
@@ -206,7 +206,10 @@
         "Chalmers.GhzBellSeparation.blocked_two_hop_probe_reduces_to_local_bound",
         "Chalmers.GhzBellSeparation.ghz_zzx_setting_erases_cue_sign",
         "Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters",
-        "Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation"
+        "Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation",
+        "Chalmers.GhzBellSeparation.ghz_deterministic_zero_fallback_loss_reversal_and_threshold",
+        "Chalmers.GhzBellSeparation.ghz_asymmetric_zero_fallback_closed_form_and_cue_invariance",
+        "Chalmers.GhzBellSeparation.state_dependent_loss_breaks_fair_fallback_attenuation"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -386,6 +389,24 @@
             "propext",
             "Quot.sound"
           ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.ghz_deterministic_zero_fallback_loss_reversal_and_threshold",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.ghz_asymmetric_zero_fallback_closed_form_and_cue_invariance",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.state_dependent_loss_breaks_fair_fallback_attenuation",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
         }
       ],
       "print_axioms_stdout": [
@@ -398,8 +419,8 @@
         "'Chalmers.GhzBellSeparation.no_local_strategy_wins_all_four' does not depend on any axioms",
         "'Chalmers.GhzBellSeparation.sequential_travelling_probe_wins_all_four' does not depend on any axioms",
         "'Chalmers.GhzBellSeparation.weighted_strategy_wins_le_three_mul' does not depend on any axioms",
-        "'Chalmers.GhzBellSeparation.weighted_convex_ghz_bound' depends on axioms: [propext]",
         "'Chalmers.GhzBellSeparation.weighted_strategy_wins_int_le_three_mul' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.weighted_convex_ghz_bound' depends on axioms: [propext]",
         "'Chalmers.GhzBellSeparation.weighted_convex_ghz_bound_int' depends on axioms: [propext]",
         "'Chalmers.GhzBellSeparation.QSqrt2.sqrt2_sq' does not depend on any axioms",
         "'Chalmers.GhzBellSeparation.QSqrt2.add_comm' depends on axioms: [propext]",
@@ -424,19 +445,22 @@
         "'Chalmers.GhzBellSeparation.blocked_two_hop_probe_reduces_to_local_bound' does not depend on any axioms",
         "'Chalmers.GhzBellSeparation.ghz_zzx_setting_erases_cue_sign' does not depend on any axioms",
         "'Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters' depends on axioms: [propext, Quot.sound]",
-        "'Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation' depends on axioms: [propext, Quot.sound]"
+        "'Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.GhzBellSeparation.ghz_deterministic_zero_fallback_loss_reversal_and_threshold' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.ghz_asymmetric_zero_fallback_closed_form_and_cue_invariance' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.GhzBellSeparation.state_dependent_loss_breaks_fair_fallback_attenuation' depends on axioms: [propext, Quot.sound]"
       ]
     },
     {
       "module": "ReflectiveRevisionBoundary",
       "source_path": "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
-      "sha256": "f0e45bc0abee0c94fbccd697e73da7077e665c5311796cbc8b0077751b6e0416",
+      "sha256": "554d2e2a5c45e6f48aeafbac03b8d47ab95a819d64561a6e75ccbfedbcbcfe97",
       "command": "lean experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 28,
+      "theorem_count": 29,
       "theorems": [
         "Chalmers.ReflectiveRevisionBoundary.eval_of_fn_policy4",
         "Chalmers.ReflectiveRevisionBoundary.of_fn_eval_policy4",
@@ -465,7 +489,8 @@
         "Chalmers.ReflectiveRevisionBoundary.command_id_copier_matches_all_108_named_perturb_transitions",
         "Chalmers.ReflectiveRevisionBoundary.secret_gate_fault_separates_internal_probe_from_command_copier",
         "Chalmers.ReflectiveRevisionBoundary.four_case_matched_movie_separates_joint_from_motor_and_frames",
-        "Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal"
+        "Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal",
+        "Chalmers.ReflectiveRevisionBoundary.raw_ballot_same_51_100_hides_phase"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
@@ -589,6 +614,13 @@
         {
           "theorem": "Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal",
           "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.raw_ballot_same_51_100_hides_phase",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
         }
       ],
       "print_axioms_stdout": [
@@ -619,7 +651,8 @@
         "'Chalmers.ReflectiveRevisionBoundary.command_id_copier_matches_all_108_named_perturb_transitions' does not depend on any axioms",
         "'Chalmers.ReflectiveRevisionBoundary.secret_gate_fault_separates_internal_probe_from_command_copier' does not depend on any axioms",
         "'Chalmers.ReflectiveRevisionBoundary.four_case_matched_movie_separates_joint_from_motor_and_frames' depends on axioms: [propext]",
-        "'Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal' does not depend on any axioms"
+        "'Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.raw_ballot_same_51_100_hides_phase' depends on axioms: [propext, Quot.sound]"
       ]
     }
   ]

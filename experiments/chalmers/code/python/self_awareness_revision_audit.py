@@ -11,10 +11,14 @@ Emit receipt:
 
 from __future__ import annotations
 
+import argparse
 import ast
+import contextlib
 import hashlib
+import io
 import json
 import platform
+import re
 import sys
 import tempfile
 import unittest
@@ -468,9 +472,6 @@ def build_reflective_and_mimic_systems() -> dict[str, FiniteMealySystem]:
 def audit_reflective_and_learning_ladder() -> dict[str, object]:
     systems = build_reflective_and_mimic_systems()
     m_refl = systems["reflective_system"]
-    m_static = systems["mimic_i_static_lookup"]
-    m_shallow = systems["mimic_iia_shallow_parallel_tag"]
-    m_cosmetic = systems["mimic_iib_cosmetic_verbal_copier"]
 
     # Check A: Baseline static 4-packet test — ALL 4 systems agree 100%!
     baseline_trace = tuple(("EVAL", x, z) for x, z in PACKETS_4)
@@ -576,7 +577,8 @@ def audit_reflective_and_learning_ladder() -> dict[str, object]:
     for st in m_refl.states:
         _, out00 = m_refl.transitions[(st, ("EVAL", 0, 0))]
         _, out01 = m_refl.transitions[(st, ("EVAL", 0, 1))]
-        assert out00 is not None and out01 is not None
+        if out00 is None or out01 is None:
+            raise RuntimeError("Missing immediate EVAL output signature")
         immediate_signatures[st] = (out00, out01)
 
     # Check F: Rung 4->5 Learning Transfer vs Minimal 2-State Last-Answer Repeater (Round 2 P2 #4)
@@ -638,8 +640,6 @@ def audit_reflective_and_learning_ladder() -> dict[str, object]:
 
     # Unconstrained 4-function class {const0, const1, id, not}: 1 calibration point leaves 2 rules
     all_unary_rules = tuple(product((0, 1), repeat=2))
-    unconstrained_held_out_hits = 0
-    unconstrained_total = 0
     # Test every deterministic 1-point learner mapping (x_cal, v_cal) -> predicted_r(1 - x_cal)
     learner_scores: list[Fraction] = []
     for learner_bits in product((0, 1), repeat=4):
@@ -1106,9 +1106,6 @@ def audit_n2_non_collapse_gate() -> dict[str, object]:
     }
 
 
-_WRITING_RECEIPT = False
-
-
 def build_full_audit_summary() -> dict[str, object]:
     return {
         "four_packet_census": audit_four_packet_census(),
@@ -1144,6 +1141,25 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
                     "float",
                     f"Forbidden float identifier at line {getattr(node, 'lineno', '?')}",
                 )
+        for top in tree.body:
+            if isinstance(top, ast.ClassDef) and top.name == "SelfAwarenessRevisionAuditTests":
+                for item in top.body:
+                    if isinstance(item, ast.FunctionDef) and item.name.startswith("test_"):
+                        for sub in ast.walk(item):
+                            if isinstance(sub, ast.Return):
+                                self.fail(
+                                    f"Forbidden early return in {item.name} at line {sub.lineno}"
+                                )
+                            if isinstance(sub, ast.Attribute) and sub.attr == "skipTest":
+                                self.fail(
+                                    f"Forbidden skipTest in {item.name} at line {sub.lineno}"
+                                )
+            elif isinstance(top, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+                for sub in ast.walk(top):
+                    if isinstance(sub, ast.Assert):
+                        self.fail(
+                            f"Forbidden assert statement in {top.name} at line {sub.lineno}"
+                        )
 
     def test_four_packet_policy_census_and_static_lookup_mimic(self) -> None:
         res = audit_four_packet_census()
@@ -1317,16 +1333,14 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
         self.assertEqual(fresh["der_209_freshness_side_bits_required"], 1)
 
     def test_receipt_binding_when_present(self) -> None:
-        if _WRITING_RECEIPT:
-            return
-        if not _DEFAULT_RECEIPT_PATH.exists():
-            return
+        self.assertTrue(
+            _DEFAULT_RECEIPT_PATH.is_file(),
+            f"Missing canonical receipt {_DEFAULT_RECEIPT_PATH}",
+        )
         verify_receipt_file(_DEFAULT_RECEIPT_PATH)
 
     def test_write_receipt_custom_path_with_stale_default(self) -> None:
         global _DEFAULT_RECEIPT_PATH
-        if _WRITING_RECEIPT:
-            return
         orig_default = _DEFAULT_RECEIPT_PATH
         with tempfile.TemporaryDirectory() as tmp_dir_str:
             tmp_dir = Path(tmp_dir_str)
@@ -1340,9 +1354,77 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
             try:
                 written = write_receipt(custom_out)
                 self.assertEqual(written["status"], "PASS")
+                self.assertNotIn("tests_run", written)
+                self.assertNotIn("tests_passed", written)
+                self.assertEqual(written["generation_tests_run"], 8)
+                self.assertEqual(written["generation_tests_passed"], 8)
+                gen_names = written["generation_test_names"]
+                assert isinstance(gen_names, list)
+                self.assertEqual(len(gen_names), 8)
+                self.assertNotIn("test_receipt_binding_when_present", gen_names)
+                self.assertNotIn(
+                    "test_write_receipt_custom_path_with_stale_default", gen_names
+                )
+                post_chk = written["post_write_binding_check"]
+                assert isinstance(post_chk, dict)
+                self.assertTrue(post_chk["verified_target_after_write"])
+                replay_info = written["full_suite_replay"]
+                assert isinstance(replay_info, dict)
+                self.assertIs(replay_info["executed_during_generation"], False)
+                self.assertEqual(replay_info["total_test_count"], 10)
+                self.assertEqual(replay_info["replay_only_test_count"], 2)
                 verify_receipt_file(custom_out)
                 with self.assertRaises(ValueError):
                     verify_receipt_file(stale_default)
+                tampered_path = tmp_dir / "tampered_count.json"
+                tampered = dict(written)
+                tampered["generation_tests_run"] = 10
+                tampered_path.write_text(json.dumps(tampered), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    verify_receipt_file(tampered_path)
+                tampered_src_path = tmp_dir / "tampered_src.json"
+                tampered_src = dict(written)
+                tampered_src["source_path"] = "experiments/chalmers/code/python/wrong.py"
+                tampered_src_path.write_text(json.dumps(tampered_src), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    verify_receipt_file(tampered_src_path)
+                tampered_host_path = tmp_dir / "tampered_host_cmd.json"
+                tampered_host = dict(written)
+                tampered_host["generation_command"] = (
+                    "py -3.12 self_awareness_revision_audit.py --write-receipt C:/temp/raw.json"
+                )
+                tampered_host_path.write_text(json.dumps(tampered_host), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    verify_receipt_file(tampered_host_path)
+
+                custom_cli_1 = tmp_dir / "custom_cli_v_after.json"
+                custom_cli_2 = tmp_dir / "custom_cli_v_before.json"
+                custom_cli_3 = tmp_dir / "custom_cli_eq.json"
+                out_buf = io.StringIO()
+                err_buf = io.StringIO()
+                with contextlib.redirect_stdout(out_buf), contextlib.redirect_stderr(err_buf):
+                    rc1 = main(["--write-receipt", str(custom_cli_1), "-v"])
+                    rc2 = main(["-v", "--write-receipt", str(custom_cli_2)])
+                    rc3 = main(["--verbose", f"--write-receipt={custom_cli_3}"])
+                self.assertEqual((rc1, rc2, rc3), (0, 0, 0))
+                for cli_path in (custom_cli_1, custom_cli_2, custom_cli_3):
+                    self.assertTrue(cli_path.is_file())
+                    verify_receipt_file(cli_path)
+                    cli_payload = json.loads(cli_path.read_text(encoding="utf-8"))
+                    self.assertIn("<custom_path>", str(cli_payload["generation_command"]))
+                    self.assertNotIn(str(tmp_dir), str(cli_payload["generation_command"]))
+
+                err_sink = io.StringIO()
+                for bad_argv in (
+                    ["--write-receipt"],
+                    ["--write-receipt", "-v"],
+                    ["-v", "--write-receipt"],
+                    ["--write-receipt="],
+                    ["--write-receipt", str(custom_out), "--unknown-flag"],
+                ):
+                    with contextlib.redirect_stderr(err_sink):
+                        with self.assertRaises(SystemExit):
+                            main(bad_argv)
             finally:
                 _DEFAULT_RECEIPT_PATH = orig_default
 
@@ -1353,81 +1435,218 @@ _DEFAULT_RECEIPT_PATH = (
     / "self_awareness_revision_audit_receipt.json"
 )
 
+_RECEIPT_REPLAY_ONLY_TESTS = frozenset(
+    {
+        "test_receipt_binding_when_present",
+        "test_write_receipt_custom_path_with_stale_default",
+    }
+)
+
+
+def _has_raw_host_path(cmd: str, repo_root: Path) -> bool:
+    if str(repo_root) in cmd or repo_root.as_posix() in cmd:
+        return True
+    if re.search(r"[A-Za-z]:[\\/]", cmd):
+        return True
+    return any(tok in cmd for tok in ("/tmp/", "/var/", "/Users/", "/home/"))
+
+
+def _discover_test_partition() -> tuple[list[str], list[str], list[str]]:
+    all_test_names = sorted(
+        m for m in dir(SelfAwarenessRevisionAuditTests) if m.startswith("test_")
+    )
+    if not _RECEIPT_REPLAY_ONLY_TESTS.issubset(all_test_names):
+        raise RuntimeError("Declared replay-only receipt tests missing from test case")
+    generation_test_names = [
+        m for m in all_test_names if m not in _RECEIPT_REPLAY_ONLY_TESTS
+    ]
+    replay_only_test_names = [
+        m for m in all_test_names if m in _RECEIPT_REPLAY_ONLY_TESTS
+    ]
+    return all_test_names, generation_test_names, replay_only_test_names
+
 
 def verify_receipt_file(receipt_path: Path) -> None:
     payload = json.loads(receipt_path.read_text(encoding="utf-8"))
     if payload.get("status") != "PASS":
         raise ValueError(f"Receipt {receipt_path} status != PASS")
-    self_sha = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    for legacy_key in ("tests_run", "tests_passed", "test_names"):
+        if legacy_key in payload:
+            raise ValueError(
+                f"Receipt {receipt_path} contains ambiguous legacy key {legacy_key!r}"
+            )
+    src_path = Path(__file__).resolve()
+    repo_root = src_path.parents[4]
+    rel_src = src_path.relative_to(repo_root).as_posix()
+    for cmd_key in ("generation_command", "command"):
+        cmd_val = payload.get(cmd_key)
+        if not isinstance(cmd_val, str) or not cmd_val.strip():
+            raise ValueError(f"Receipt {receipt_path} missing non-empty {cmd_key!r}")
+        if _has_raw_host_path(cmd_val, repo_root):
+            raise ValueError(
+                f"Receipt {receipt_path} {cmd_key!r} leaks raw host path: {cmd_val!r}"
+            )
+    if payload.get("source_path") != rel_src:
+        raise ValueError(
+            f"Receipt {receipt_path} source_path mismatch: {payload.get('source_path')!r} != {rel_src!r}"
+        )
+    self_sha = hashlib.sha256(src_path.read_bytes()).hexdigest()
     if payload.get("source_sha256") != self_sha:
         raise ValueError(
             f"Receipt {receipt_path} source_sha256 mismatch: {payload.get('source_sha256')} != {self_sha}"
         )
+    all_names, gen_names, replay_only_names = _discover_test_partition()
+    if payload.get("generation_tests_run") != len(gen_names):
+        raise ValueError(
+            f"Receipt {receipt_path} generation_tests_run != {len(gen_names)}"
+        )
+    if payload.get("generation_tests_passed") != len(gen_names):
+        raise ValueError(
+            f"Receipt {receipt_path} generation_tests_passed != {len(gen_names)}"
+        )
+    if payload.get("generation_test_names") != gen_names:
+        raise ValueError(f"Receipt {receipt_path} generation_test_names mismatch")
+    post_check = payload.get("post_write_binding_check")
+    if (
+        not isinstance(post_check, dict)
+        or post_check.get("function") != "verify_receipt_file"
+        or post_check.get("verified_target_after_write") is not True
+    ):
+        raise ValueError(f"Receipt {receipt_path} post_write_binding_check invalid")
+    replay_info = payload.get("full_suite_replay")
+    if (
+        not isinstance(replay_info, dict)
+        or replay_info.get("executed_during_generation") is not False
+        or replay_info.get("total_test_count") != len(all_names)
+        or replay_info.get("replay_only_test_count") != len(replay_only_names)
+        or replay_info.get("replay_only_test_names") != replay_only_names
+        or replay_info.get("all_test_names") != all_names
+    ):
+        raise ValueError(f"Receipt {receipt_path} full_suite_replay mismatch")
     expected_summary = json.loads(json.dumps(build_full_audit_summary()))
     if payload.get("audit_summary") != expected_summary:
         raise ValueError(f"Receipt {receipt_path} audit_summary mismatch")
 
 
-def write_receipt(out_path: Path) -> dict[str, object]:
-    global _WRITING_RECEIPT
+def write_receipt(out_path: Path, *, verbosity: int = 0) -> dict[str, object]:
     src_path = Path(__file__).resolve()
     repo_root = src_path.parents[4]
     rel_src = src_path.relative_to(repo_root).as_posix()
+    all_names, gen_names, replay_only_names = _discover_test_partition()
 
-    _WRITING_RECEIPT = True
-    try:
-        suite = unittest.defaultTestLoader.loadTestsFromTestCase(SelfAwarenessRevisionAuditTests)
-        result = unittest.TextTestRunner(verbosity=0).run(suite)
-    finally:
-        _WRITING_RECEIPT = False
-    if not result.wasSuccessful():
-        raise RuntimeError("Unit test suite failed; refusing to emit receipt.")
-
-    test_names = sorted(
-        m for m in dir(SelfAwarenessRevisionAuditTests) if m.startswith("test_")
+    suite = unittest.TestSuite(
+        SelfAwarenessRevisionAuditTests(name) for name in gen_names
     )
-    receipt = {
+    runner_buf = io.StringIO()
+    result = unittest.TextTestRunner(stream=runner_buf, verbosity=verbosity).run(suite)
+    if verbosity >= 2:
+        sys.stderr.write(runner_buf.getvalue())
+    if not result.wasSuccessful() or result.testsRun != len(gen_names):
+        raise RuntimeError("Generation unit test suite failed; refusing to emit receipt.")
+    if len(result.skipped) != 0:
+        raise RuntimeError("Unexpected skipped tests during receipt generation.")
+
+    gen_passed = result.testsRun - len(result.failures) - len(result.errors)
+    try:
+        rel_out = out_path.resolve().relative_to(repo_root).as_posix()
+    except ValueError:
+        rel_out = "<custom_path>"
+
+    receipt: dict[str, object] = {
         "AuthorityEffect": "None",
         "schema": "omega_codex.chalmers.self_awareness_revision_audit.v1",
         "status": "PASS",
         "checked_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "generation_command": f"py -3.12 {rel_src} --write-receipt {rel_out}",
         "command": f"py -3.12 {rel_src} -v",
         "python_version": platform.python_version(),
         "arithmetic_domain": "exact_int_bool_fraction_only",
         "zero_float_ast_verified": True,
         "source_path": rel_src,
         "source_sha256": hashlib.sha256(src_path.read_bytes()).hexdigest(),
-        "tests_run": result.testsRun,
-        "tests_passed": result.testsRun - len(result.failures) - len(result.errors),
-        "test_names": test_names,
+        "generation_tests_run": result.testsRun,
+        "generation_tests_passed": gen_passed,
+        "generation_test_names": gen_names,
+        "post_write_binding_check": {
+            "function": "verify_receipt_file",
+            "verified_target_after_write": True,
+        },
+        "full_suite_replay": {
+            "command": f"py -3.12 {rel_src} -v",
+            "executed_during_generation": False,
+            "total_test_count": len(all_names),
+            "replay_only_test_count": len(replay_only_names),
+            "replay_only_test_names": replay_only_names,
+            "all_test_names": all_names,
+        },
         "audit_summary": build_full_audit_summary(),
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
-
-    # Verify newly written receipt at out_path directly (Round 2 P2 #5)
-    verify_receipt_file(out_path)
+    with tempfile.NamedTemporaryFile(
+        mode="w",
+        encoding="utf-8",
+        dir=out_path.parent,
+        prefix=f".{out_path.name}.",
+        suffix=".tmp",
+        delete=False,
+    ) as tmp_f:
+        tmp_f.write(json.dumps(receipt, indent=2) + "\n")
+        tmp_path = Path(tmp_f.name)
+    try:
+        verify_receipt_file(tmp_path)
+        tmp_path.replace(out_path)
+        verify_receipt_file(out_path)
+    finally:
+        tmp_path.unlink(missing_ok=True)
     return receipt
 
 
 def main(argv: list[str] | None = None) -> int:
     args = list(sys.argv[1:] if argv is None else argv)
-    if "--write-receipt" in args:
-        idx = args.index("--write-receipt")
-        if idx + 1 >= len(args):
-            raise SystemExit("--write-receipt requires a destination path")
-        receipt_dest = Path(args[idx + 1])
-        del args[idx : idx + 2]
-        receipt = write_receipt(receipt_dest)
-        print(
-            f"Wrote receipt {receipt_dest} (status={receipt['status']}, "
-            f"sha256={receipt['source_sha256'][:16]}..., tests={receipt['tests_passed']}/{receipt['tests_run']})"
+    if any(arg == "--write-receipt" or arg.startswith("--write-receipt=") for arg in args):
+        write_parser = argparse.ArgumentParser(
+            prog="self_awareness_revision_audit.py",
+            description="Generate and bind-verify self-awareness revision audit receipt.",
         )
-        if not args:
-            return 0
+        write_parser.add_argument(
+            "--write-receipt",
+            dest="write_receipt",
+            required=True,
+            help="Destination path for the generated JSON receipt.",
+        )
+        write_parser.add_argument(
+            "-v",
+            "--verbose",
+            action="store_true",
+            help="Enable verbose test runner output during receipt generation.",
+        )
+        write_parser.add_argument(
+            "-q",
+            "--quiet",
+            action="store_true",
+            help="Suppress receipt generation status line.",
+        )
+        parsed = write_parser.parse_args(args)
+        dest_raw = str(parsed.write_receipt).strip()
+        if not dest_raw or dest_raw.startswith("-"):
+            write_parser.error("--write-receipt requires a destination path")
+        receipt_dest = Path(dest_raw)
+        receipt = write_receipt(receipt_dest, verbosity=2 if parsed.verbose else 0)
+        replay_meta = receipt["full_suite_replay"]
+        if not isinstance(replay_meta, dict):
+            raise RuntimeError("Invalid full_suite_replay in receipt")
+        if not parsed.quiet:
+            print(
+                f"Wrote receipt {receipt_dest} (status={receipt['status']}, "
+                f"sha256={str(receipt['source_sha256'])[:16]}..., "
+                f"generation_tests={receipt['generation_tests_passed']}/{receipt['generation_tests_run']}, "
+                f"post_write_binding=PASS, "
+                f"full_replay_tests={replay_meta['total_test_count']})"
+            )
+        return 0
 
-    unittest.main(module=__name__, argv=[sys.argv[0], *args])
-    return 0
+    prog = unittest.main(module=__name__, argv=[sys.argv[0], *args], exit=False)
+    return 0 if prog.result.wasSuccessful() else 1
 
 
 if __name__ == "__main__":

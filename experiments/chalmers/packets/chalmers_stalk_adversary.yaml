@@ -51,7 +51,7 @@ operad_layers:
     operators:
       - "g1 := Test candidate stalk X_func defined purely by physical/functional re-probing invariance (multi-path convergence on rim residual before lexical stabilization) against Op_comparator_countermodel and Op_dark_copy_extension"
       - "g2 := Test candidate stalk X_pres defined via 'this correction was present to me' (P_s(c, O)) applied to both original subject and physical duplicate D"
-      - "g3 := Evaluate exact logical trilemma across (a) unrestricted physical/functional r: U -> X, (b) presence-gated license P_D(c, O), and (c) constitutive identity axiom on X, checking whether any non-circular derivation of r(u) notin s(V_0) exists from U-data alone"
+      - "g3 := Evaluate exact logical trilemma across (a) unrestricted physical/functional r: U -> X, (b) presence-gated license P_D(c, O), and (c) constitutive identity term on X, checking whether any non-circular derivation of r(u) notin s(V_0) exists from U-data alone"
       - "g4 := Extract finite witness model demonstrating exact separation between physical token-revision u, automatic comparator C, and licensed non-dark lift phi(O) != bot"
   layer_2_congruence_ideals:
     - "IDEAL_NO_EXTERNAL_HOMUNCULUS: r(u) may depend only on declared physical/operational structure of u without an external observer assigning phenomenal meaning to wires"
