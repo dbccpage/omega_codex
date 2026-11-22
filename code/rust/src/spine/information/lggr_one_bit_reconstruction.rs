@@ -231,7 +231,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; checks both guarded reconstructions and actual full-packet quotient factors"]
     fn e14_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let text = comparison_text();
         assert_eq!(text.lines().count(), 8264);
         assert_eq!(

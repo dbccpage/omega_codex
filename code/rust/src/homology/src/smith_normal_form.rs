@@ -37,6 +37,12 @@ pub enum TorsionError {
     /// Intermediate SNF arithmetic exceeded `i128`. The coefficient explosion is
     /// real; the ceiling refuses to report a wrapped invariant factor.
     OverflowCeiling { operation: &'static str },
+    /// Input matrix rows did not all share the same column count.
+    RaggedMatrix {
+        row: usize,
+        expected_cols: usize,
+        actual_cols: usize,
+    },
     /// Torsion is only defined for degrees this complex carries (0, 1, 2).
     InvalidDegree(usize),
 }
@@ -55,6 +61,16 @@ impl std::fmt::Display for TorsionError {
             }
             Self::OverflowCeiling { operation } => {
                 write!(f, "Smith Normal Form {operation} exceeded the i128 ceiling")
+            }
+            Self::RaggedMatrix {
+                row,
+                expected_cols,
+                actual_cols,
+            } => {
+                write!(
+                    f,
+                    "ragged matrix at row {row}: expected {expected_cols} columns, found {actual_cols}"
+                )
             }
             Self::InvalidDegree(d) => write!(f, "torsion is undefined at degree {d}"),
         }
@@ -100,6 +116,11 @@ fn checked_sub(a: i128, b: i128, op: &'static str) -> Result<i128, TorsionError>
         .ok_or(TorsionError::OverflowCeiling { operation: op })
 }
 
+fn checked_div(a: i128, b: i128, op: &'static str) -> Result<i128, TorsionError> {
+    a.checked_div(b)
+        .ok_or(TorsionError::OverflowCeiling { operation: op })
+}
+
 /// The nonzero invariant factors `d_1 | d_2 | … | d_r` of an integer matrix, in
 /// divisibility order, each made positive. `r` is the matrix rank; unit factors
 /// (`d_i = 1`) are kept so callers can distinguish rank from torsion.
@@ -115,6 +136,15 @@ fn checked_sub(a: i128, b: i128, op: &'static str) -> Result<i128, TorsionError>
 pub fn invariant_factors(mut a: Vec<Vec<i128>>) -> Result<Vec<i128>, TorsionError> {
     let rows = a.len();
     let cols = if rows == 0 { 0 } else { a[0].len() };
+    for (row_idx, row) in a.iter().enumerate() {
+        if row.len() != cols {
+            return Err(TorsionError::RaggedMatrix {
+                row: row_idx,
+                expected_cols: cols,
+                actual_cols: row.len(),
+            });
+        }
+    }
     let mut factors = Vec::new();
 
     for t in 0..rows.min(cols) {
@@ -140,7 +170,12 @@ pub fn invariant_factors(mut a: Vec<Vec<i128>>) -> Result<Vec<i128>, TorsionErro
                 continue;
             }
 
-            factors.push(a[t][t].abs());
+            let factor = a[t][t]
+                .checked_abs()
+                .ok_or(TorsionError::OverflowCeiling {
+                    operation: "invariant factor magnitude",
+                })?;
+            factors.push(factor);
             break;
         }
     }
@@ -181,7 +216,7 @@ fn eliminate_col_t(
         if i == t || a[i][t] == 0 {
             continue;
         }
-        let factor = a[i][t] / p;
+        let factor = checked_div(a[i][t], p, "column elimination")?;
         for j in t..cols {
             let delta = checked_mul(factor, a[t][j], "column elimination")?;
             a[i][j] = checked_sub(a[i][j], delta, "column elimination")?;
@@ -203,7 +238,7 @@ fn eliminate_row_t(
         if j == t || a[t][j] == 0 {
             continue;
         }
-        let factor = a[t][j] / p;
+        let factor = checked_div(a[t][j], p, "row elimination")?;
         for i in t..rows {
             let delta = checked_mul(factor, a[i][t], "row elimination")?;
             a[i][j] = checked_sub(a[i][j], delta, "row elimination")?;
@@ -226,7 +261,11 @@ fn fold_offending_row_if_any(
     cols: usize,
 ) -> Result<bool, TorsionError> {
     let p = a[t][t];
-    let offender = (t + 1..rows).find(|&i| (t + 1..cols).any(|j| a[i][j] % p != 0));
+    let offender = (t + 1..rows).find(|&i| {
+        (t + 1..cols).any(|j| {
+            p.unsigned_abs() != 1 && a[i][j].checked_rem(p).is_none_or(|rem| rem != 0)
+        })
+    });
     if let Some(i) = offender {
         for j in t..cols {
             a[t][j] = checked_sub(
@@ -373,6 +412,48 @@ mod tests {
         assert_eq!(
             torsion_coefficients(&complex, 3),
             Err(TorsionError::InvalidDegree(3))
+        );
+    }
+
+    #[test]
+    fn snf_i128_min_returns_overflow_ceiling_error() {
+        assert_eq!(
+            invariant_factors(vec![vec![i128::MIN]]),
+            Err(TorsionError::OverflowCeiling {
+                operation: "invariant factor magnitude",
+            })
+        );
+        assert_eq!(
+            invariant_factors(vec![vec![-1], vec![i128::MIN]]),
+            Err(TorsionError::OverflowCeiling {
+                operation: "column elimination",
+            })
+        );
+        assert_eq!(
+            invariant_factors(vec![vec![-1, i128::MIN]]),
+            Err(TorsionError::OverflowCeiling {
+                operation: "row elimination",
+            })
+        );
+    }
+
+    #[test]
+    fn snf_jagged_matrix_returns_ragged_error() {
+        assert_eq!(
+            invariant_factors(vec![vec![1, 2], vec![3]]),
+            Err(TorsionError::RaggedMatrix {
+                row: 1,
+                expected_cols: 2,
+                actual_cols: 1,
+            })
+        );
+        assert_eq!(
+            invariant_factors(vec![vec![], vec![1]]),
+            Err(TorsionError::RaggedMatrix {
+                row: 1,
+                expected_cols: 0,
+                actual_cols: 1,
+            })
         );
     }
 }

@@ -15,8 +15,6 @@ pub mod projector;
 pub mod rank;
 pub mod sparse_operator;
 pub mod support_operations;
-pub mod vec_category;
-pub mod vec_monoidal;
 pub mod vec_types;
 pub mod vector_space;
 

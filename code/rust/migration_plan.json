@@ -1,0 +1,2953 @@
+{
+  "schema": "omega-codex-cargo-migration-plan/v1",
+  "generated_from": {
+    "inventory": {
+      "path": "code/rust/inventory.jsonl",
+      "file_count": 4284
+    },
+    "missing_candidates": {
+      "path": "code/rust/missing_candidates.json",
+      "quarantine_groups": 29,
+      "near_duplicate_groups": 23,
+      "missing_mod_candidates": 209,
+      "missing_crate_import_candidates": 374
+    },
+    "cluster_verdicts": {
+      "path": "code/rust/cluster_verdicts.json",
+      "verdict_count": 23
+    },
+    "existing_cargo_manifests_discovered": 95
+  },
+  "constraints": {
+    "tfqm_import_allowed": false,
+    "require_acyclic_normal_and_dev_deps": true,
+    "raw_rs_sources_read": 0,
+    "approved_options": {
+      "host_runtime_crates": "Option A: promote 6 runtime crates to src/runtime/* so src/mub stays self-contained",
+      "package_naming": "Option A: preserve existing crate package names on relocation; use clean names for newly split/unified crates",
+      "execution_scope": "Option A: emit migration_plan.json and stub_specs.json only (no crate moves yet)"
+    }
+  },
+  "workspace_layers": [
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "constants",
+      "target_path": "src/core/constants",
+      "source_paths": [
+        "src/tfqm_import/engine/constants"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Shared numeric and domain constants."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "engine_kernel",
+      "target_path": "src/core/kernel",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_kernel"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Bounded rationals, digests, elementary core primitives, and canonical parity::Parity (resolves STUB-01)."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "engine_wire_primitives",
+      "target_path": "src/core/wire_primitives",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_wire_primitives"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Canonical wire tokens, marks, certificates, fold engine, and alpha projection obstruction primitives."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "omega_codex_kernels",
+      "target_path": "src/core/omega_codex_kernels",
+      "source_paths": [
+        "."
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Hermetic zero-float exact rational and integer kernels (WDP, PO, spine, presentation, gauge selection); root Cargo.toml becomes a pure virtual workspace."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "engine_combinatorics",
+      "target_path": "src/combinatorics",
+      "source_paths": [
+        "src/combinatorics"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Finite combinatorics, permutations, and discrete structures."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "engine_operad_theory",
+      "target_path": "src/operad_theory",
+      "source_paths": [
+        "src/operad_theory"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Planar and symmetric operads."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "engine_prompt_evolution",
+      "target_path": "src/runtime/prompt_evolution",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_prompt_evolution"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Prompt evolution lineage primitives (Option A: retained under src/runtime/*)."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "omega_atpu_c5_protocol",
+      "target_path": "src/atpu/atpu_c5_protocol",
+      "source_paths": [
+        "src/atpu/atpu_c5_protocol"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "ATPU C5 wire protocol leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "omega_autop_s1",
+      "target_path": "src/autop/autop_s1",
+      "source_paths": [
+        "src/autop/autop_s1"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "AUTOP S1 leaf kernel."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_auth_incompleteness",
+      "target_path": "src/auth_incompleteness",
+      "source_paths": [
+        "src/auth_incompleteness"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Authorization incompleteness leaf (duplicate src/tfqm_import/auth_incompleteness deleted)."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_chsh_norm_admission",
+      "target_path": "src/chsh_norm_admission",
+      "source_paths": [
+        "src/chsh_norm_admission"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "CHSH norm check leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_classical_action_wave",
+      "target_path": "src/classical_action_wave",
+      "source_paths": [
+        "src/classical_action_wave"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Classical action wave leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "code_manipulation",
+      "target_path": "src/code_manipulation",
+      "source_paths": [
+        "src/code_manipulation"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Code manipulation & dispatch workload leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "inquiry-boundary",
+      "target_path": "src/cognitive_warfare",
+      "source_paths": [
+        "src/cognitive_warfare"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Inquiry boundary / ranking campaign crate (clean stale nested target/ dir)."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "perception-divergence",
+      "target_path": "src/divergence",
+      "source_paths": [
+        "src/divergence"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Perception divergence leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_fsp",
+      "target_path": "src/fsp",
+      "source_paths": [
+        "src/fsp"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "FSP leaf (duplicate src/tfqm_import/fsp deleted)."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_genesis_tm",
+      "target_path": "src/genesis_tm",
+      "source_paths": [
+        "src/genesis_tm"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Genesis TM leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_gleason_checks",
+      "target_path": "src/gleason_checks",
+      "source_paths": [
+        "src/gleason_checks"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Gleason checks leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "governance",
+      "target_path": "src/governance",
+      "source_paths": [
+        "src/governance"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Governance leaf (duplicate src/tfqm_import/governance deleted)."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_ravera_dfm",
+      "target_path": "src/ravera_dfm",
+      "source_paths": [
+        "src/ravera_dfm",
+        "src/tfqm_import/ravera_dfm"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Ravera DFM leaf (absorbs unique tests/dossier.rs from deleted src/tfqm_import/ravera_dfm)."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "three_role_gate",
+      "target_path": "src/three_role_gate",
+      "source_paths": [
+        "src/tfqm_import/three_role_gate"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Three-role gate verifier promoted out of tfqm_import."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_tensor_composition",
+      "target_path": "src/tfqm_tensor_composition",
+      "source_paths": [
+        "src/tfqm_tensor_composition"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Tensor composition leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_variety_fisher",
+      "target_path": "src/variety_fisher",
+      "source_paths": [
+        "src/variety_fisher"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Variety Fisher leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "tfqm_variety_graph",
+      "target_path": "src/variety_graph",
+      "source_paths": [
+        "src/variety_graph"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Variety graph leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "codex_check_common",
+      "target_path": "src/checks/common",
+      "source_paths": [
+        "src/checks/common"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Shared check harness utilities."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "normal_forms",
+      "target_path": "src/checks/normal_forms",
+      "source_paths": [
+        "src/checks/normal_forms"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Canonical normal forms crate (duplicate src/tfqm_import/qm/normal_forms deleted)."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "energy_slope_harness",
+      "target_path": "src/tools/energy_slope_harness",
+      "source_paths": [
+        "src/tools/energy_slope_harness"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Energy slope tool leaf."
+    },
+    {
+      "tier": "L0_core_utils",
+      "kahn_depth": 0,
+      "package": "first_things_review",
+      "target_path": "src/tools/first_things_review",
+      "source_paths": [
+        "src/tools/first_things_review"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "First things review tool leaf."
+    },
+    {
+      "tier": "L1_linalg_and_arithmetic",
+      "kahn_depth": 1,
+      "package": "linear_algebra",
+      "target_path": "src/linear_algebra",
+      "source_paths": [
+        "src/linear_algebra"
+      ],
+      "dependencies": [
+        "engine_combinatorics",
+        "engine_kernel"
+      ],
+      "dev_dependencies": [],
+      "role": "Foundational exact linear algebra (vec_category & vec_monoidal lifted to engine_category_theory; 16 overlap files from tfqm_import/linear_algebra retired)."
+    },
+    {
+      "tier": "L1_linalg_and_arithmetic",
+      "kahn_depth": 2,
+      "package": "engine_number_theory",
+      "target_path": "src/number_theory",
+      "source_paths": [
+        "src/number_theory"
+      ],
+      "dependencies": [
+        "engine_combinatorics",
+        "engine_kernel",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Exact rationals, sqrt_exact, primes, and number-theoretic primitives."
+    },
+    {
+      "tier": "L1_linalg_and_arithmetic",
+      "kahn_depth": 3,
+      "package": "algebraic_fields",
+      "target_path": "src/algebraic_fields",
+      "source_paths": [
+        "src/tfqm_import/linear_algebra"
+      ],
+      "dependencies": [
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "19 unique exact polynomial, cyclotomic, splitting-field, Bareiss, char-poly, Smith form, and entropy dichotomy modules extracted from retired tfqm_import/linear_algebra."
+    },
+    {
+      "tier": "L1_linalg_and_arithmetic",
+      "kahn_depth": 3,
+      "package": "engine_functional",
+      "target_path": "src/functional",
+      "source_paths": [
+        "src/functional"
+      ],
+      "dependencies": [
+        "engine_kernel",
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Exact functional analysis primitives."
+    },
+    {
+      "tier": "L1_linalg_and_arithmetic",
+      "kahn_depth": 3,
+      "package": "engine_finite_probability",
+      "target_path": "src/finite_probability",
+      "source_paths": [
+        "src/finite_probability",
+        "src/finite_probability/foundations"
+      ],
+      "dependencies": [
+        "engine_combinatorics",
+        "engine_kernel",
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Unified finite probability crate (absorbs 2-file foundations wrapper)."
+    },
+    {
+      "tier": "L1_linalg_and_arithmetic",
+      "kahn_depth": 3,
+      "package": "engine_fusion_categories",
+      "target_path": "src/fusion_categories",
+      "source_paths": [
+        "src/fusion_categories"
+      ],
+      "dependencies": [
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Fusion category algebra."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 2,
+      "package": "engine_category_theory",
+      "target_path": "src/category_theory",
+      "source_paths": [
+        "src/category_theory"
+      ],
+      "dependencies": [
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Category theory (absorbs vec_category.rs & vec_monoidal.rs from linear_algebra, removing L1->L2 inversion)."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 4,
+      "package": "engine_lie_theory",
+      "target_path": "src/lie_theory",
+      "source_paths": [
+        "src/lie_theory"
+      ],
+      "dependencies": [
+        "algebraic_fields",
+        "engine_category_theory",
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Lie algebras, root systems, and Clifford algebra (clifford.rs)."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 4,
+      "package": "engine_policy",
+      "target_path": "src/core/policy",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_policy"
+      ],
+      "dependencies": [
+        "engine_functional",
+        "engine_kernel"
+      ],
+      "dev_dependencies": [],
+      "role": "Core policy layer (upward dev-dep on engine_contracts moved to tests/engine_integration)."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 5,
+      "package": "engine_types",
+      "target_path": "src/core/types",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_types"
+      ],
+      "dependencies": [
+        "engine_functional",
+        "engine_kernel",
+        "engine_policy"
+      ],
+      "dev_dependencies": [],
+      "role": "Core engine types."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 6,
+      "package": "engine_measurement",
+      "target_path": "src/core/measurement",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_measurement"
+      ],
+      "dependencies": [
+        "engine_kernel",
+        "engine_types"
+      ],
+      "dev_dependencies": [],
+      "role": "Core measurement primitives."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 6,
+      "package": "engine_replay",
+      "target_path": "src/core/replay",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_replay"
+      ],
+      "dependencies": [
+        "engine_functional",
+        "engine_types",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Deterministic replay engine."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 6,
+      "package": "engine_contracts",
+      "target_path": "src/core/contracts",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_contracts"
+      ],
+      "dependencies": [
+        "engine_types"
+      ],
+      "dev_dependencies": [
+        "engine_functional",
+        "engine_kernel",
+        "engine_policy",
+        "linear_algebra"
+      ],
+      "role": "Core contracts (absorbs contract_shapes_build.rs & jcs_subset.rs into build_support/; upward dev-dep on engine_solvers moved to tests/engine_integration)."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 7,
+      "package": "engine_certifiers",
+      "target_path": "src/core/certifiers",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_certifiers"
+      ],
+      "dependencies": [
+        "engine_contracts",
+        "engine_functional",
+        "engine_kernel",
+        "engine_policy",
+        "engine_types"
+      ],
+      "dev_dependencies": [],
+      "role": "Core exact certifiers."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "omega_autop_s2",
+      "target_path": "src/autop/autop_s2",
+      "source_paths": [
+        "src/autop/autop_s2"
+      ],
+      "dependencies": [
+        "omega_autop_s1"
+      ],
+      "dev_dependencies": [],
+      "role": "AUTOP S2 evaluator."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "omega_atpu_c5_firmware",
+      "target_path": "src/atpu/atpu_c5_firmware",
+      "source_paths": [
+        "src/atpu/atpu_c5_firmware"
+      ],
+      "dependencies": [
+        "omega_atpu_c5_protocol"
+      ],
+      "dev_dependencies": [],
+      "role": "ATPU C5 firmware."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 2,
+      "package": "omega_atpu_c5",
+      "target_path": "src/atpu/atpu_c5",
+      "source_paths": [
+        "src/atpu/atpu_c5"
+      ],
+      "dependencies": [
+        "omega_atpu_c5_protocol",
+        "omega_autop_s1",
+        "omega_autop_s2"
+      ],
+      "dev_dependencies": [],
+      "role": "ATPU C5 host runtime."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "least_action_replay",
+      "target_path": "src/least_action_replay",
+      "source_paths": [
+        "src/tfqm_import/least_action_replay"
+      ],
+      "dependencies": [
+        "governance"
+      ],
+      "dev_dependencies": [],
+      "role": "Least-action replay verifier promoted out of tfqm_import."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "checks_g01",
+      "target_path": "src/checks/checks_g01",
+      "source_paths": [
+        "src/checks/checks_g01"
+      ],
+      "dependencies": [
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G01."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "checks_g03",
+      "target_path": "src/checks/checks_g03",
+      "source_paths": [
+        "src/checks/checks_g03"
+      ],
+      "dependencies": [
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G03."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "checks_g06",
+      "target_path": "src/checks/checks_g06",
+      "source_paths": [
+        "src/checks/checks_g06"
+      ],
+      "dependencies": [
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G06."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "checks_g08",
+      "target_path": "src/checks/checks_g08",
+      "source_paths": [
+        "src/checks/checks_g08"
+      ],
+      "dependencies": [
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G08."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "checks_g09",
+      "target_path": "src/checks/checks_g09",
+      "source_paths": [
+        "src/checks/checks_g09"
+      ],
+      "dependencies": [
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G09 retains the historical and DER-9132 registered single-crossing test targets."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 1,
+      "package": "checks_g10",
+      "target_path": "src/checks/checks_g10",
+      "source_paths": [
+        "src/checks/checks_g10"
+      ],
+      "dependencies": [
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G10."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 2,
+      "package": "checks_g07",
+      "target_path": "src/checks/checks_g07",
+      "source_paths": [
+        "src/checks/checks_g07"
+      ],
+      "dependencies": [
+        "checks_g09",
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G07."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 3,
+      "package": "checks_g04",
+      "target_path": "src/checks/checks_g04",
+      "source_paths": [
+        "src/checks/checks_g04"
+      ],
+      "dependencies": [
+        "checks_g03",
+        "checks_g07",
+        "checks_g08",
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G04."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 2,
+      "package": "checks_g05",
+      "target_path": "src/checks/checks_g05",
+      "source_paths": [
+        "src/checks/checks_g05"
+      ],
+      "dependencies": [
+        "checks_g03",
+        "checks_g06",
+        "checks_g08",
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G05."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 3,
+      "package": "checks_g02",
+      "target_path": "src/checks/checks_g02",
+      "source_paths": [
+        "src/checks/checks_g02"
+      ],
+      "dependencies": [
+        "checks_g03",
+        "checks_g05",
+        "checks_g07",
+        "codex_check_common"
+      ],
+      "dev_dependencies": [],
+      "role": "Checks G02."
+    },
+    {
+      "tier": "L2_algebra_categories_and_core",
+      "kahn_depth": 2,
+      "package": "der117_bellman_bridge",
+      "target_path": "src/tools/der117_bridge",
+      "source_paths": [
+        "src/tools/der117_bridge"
+      ],
+      "dependencies": [
+        "checks_g06"
+      ],
+      "dev_dependencies": [],
+      "role": "DER-117 Bellman bridge tool."
+    },
+    {
+      "tier": "L3_hott_homology_higher_cat",
+      "kahn_depth": 1,
+      "package": "engine_homotopy_type_theory",
+      "target_path": "src/homotopy_type_theory",
+      "source_paths": [
+        "src/homotopy_type_theory"
+      ],
+      "dependencies": [
+        "engine_kernel"
+      ],
+      "dev_dependencies": [],
+      "role": "Pure Martin-Loef HoTT (L3a); a_infinity.rs & quasi_category.rs moved up to higher_category_theory to eliminate ascent/simplicial cycle risk."
+    },
+    {
+      "tier": "L3_hott_homology_higher_cat",
+      "kahn_depth": 4,
+      "package": "engine_homology",
+      "target_path": "src/homology",
+      "source_paths": [
+        "src/homology"
+      ],
+      "dependencies": [
+        "algebraic_fields",
+        "engine_functional",
+        "engine_homotopy_type_theory",
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Chain complexes, cochains, and homology (L3b; upward dev-deps on engine_contracts & engine_majorana moved to tests/engine_integration)."
+    },
+    {
+      "tier": "L3_hott_homology_higher_cat",
+      "kahn_depth": 5,
+      "package": "engine_higher_category_theory",
+      "target_path": "src/higher_category_theory",
+      "source_paths": [
+        "src/higher_category_theory"
+      ],
+      "dependencies": [
+        "constants",
+        "engine_category_theory",
+        "engine_homology",
+        "engine_homotopy_type_theory",
+        "engine_kernel"
+      ],
+      "dev_dependencies": [
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "role": "Higher category theory (L3c); absorbs quasi_category.rs (wired to crate::simplicial_set) & a_infinity.rs (wired to engine_kernel::parity::Parity); dev-deps strictly downward."
+    },
+    {
+      "tier": "L4_geometry_fermions_gr_solvers",
+      "kahn_depth": 5,
+      "package": "engine_holonomy",
+      "target_path": "src/holonomy",
+      "source_paths": [
+        "src/discrete_holonomy",
+        "src/holonomy"
+      ],
+      "dependencies": [
+        "engine_functional",
+        "engine_homology",
+        "engine_kernel",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Unified discrete holonomy crate (merges discrete_holonomy canonical sources with holonomy matrix2 + contract tests; retires src/discrete_holonomy)."
+    },
+    {
+      "tier": "L4_geometry_fermions_gr_solvers",
+      "kahn_depth": 5,
+      "package": "engine_majorana",
+      "target_path": "src/majorana",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_majorana"
+      ],
+      "dependencies": [
+        "engine_functional",
+        "engine_lie_theory",
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [
+        "engine_fusion_categories",
+        "engine_homology"
+      ],
+      "role": "Majorana and fermionic Fock algebra promoted out of tfqm_import."
+    },
+    {
+      "tier": "L4_geometry_fermions_gr_solvers",
+      "kahn_depth": 6,
+      "package": "omega_general_relativity",
+      "target_path": "src/omega_general_relativity",
+      "source_paths": [
+        "src/omega_general_relativity",
+        "src/tfqm_import/engine/engine_general_relativity"
+      ],
+      "dependencies": [
+        "algebraic_fields",
+        "engine_holonomy",
+        "engine_homology",
+        "engine_lie_theory",
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Unified discrete General Relativity + Regge hinge crate (exposes full src/lib.rs + pub mod hinge; deletes duplicate tfqm_import/engine/engine_general_relativity)."
+    },
+    {
+      "tier": "L4_geometry_fermions_gr_solvers",
+      "kahn_depth": 7,
+      "package": "lggr_evaluation",
+      "target_path": "src/lggr/evaluation",
+      "source_paths": [
+        "src/lggr/evaluation",
+        "src/tfqm_import/engine/engine_local_green_global_red_lggr"
+      ],
+      "dependencies": [
+        "engine_functional",
+        "engine_holonomy",
+        "engine_homology",
+        "engine_kernel",
+        "engine_policy",
+        "engine_replay",
+        "engine_types",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [
+        "engine_kernel"
+      ],
+      "role": "Unified LGGR evaluation crate (backports docstrings + lggr_iv + lggr_vi from deleted engine_local_green_global_red_lggr; aliases epk_engine -> lggr_engine)."
+    },
+    {
+      "tier": "L4_geometry_fermions_gr_solvers",
+      "kahn_depth": 8,
+      "package": "lggr_derivations",
+      "target_path": "src/lggr",
+      "source_paths": [
+        "src/lggr"
+      ],
+      "dependencies": [
+        "engine_functional",
+        "engine_number_theory",
+        "lggr_evaluation",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "LGGR derivations crate."
+    },
+    {
+      "tier": "L4_geometry_fermions_gr_solvers",
+      "kahn_depth": 8,
+      "package": "engine_solvers",
+      "target_path": "src/solvers",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_solvers"
+      ],
+      "dependencies": [
+        "engine_category_theory",
+        "engine_combinatorics",
+        "engine_functional",
+        "engine_holonomy",
+        "engine_homology",
+        "engine_homotopy_type_theory",
+        "engine_kernel",
+        "engine_number_theory",
+        "engine_policy",
+        "engine_types",
+        "lggr_evaluation",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [
+        "engine_replay"
+      ],
+      "role": "Exact and iterative mathematical solvers promoted out of tfqm_import."
+    },
+    {
+      "tier": "L4_geometry_fermions_gr_solvers",
+      "kahn_depth": 9,
+      "package": "engine_sheaf_theory",
+      "target_path": "src/sheaf_theory",
+      "source_paths": [
+        "src/sheaf_theory"
+      ],
+      "dependencies": [
+        "engine_category_theory",
+        "engine_functional",
+        "engine_homology",
+        "engine_solvers",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Sheaf cohomology and gluing obstructions."
+    },
+    {
+      "tier": "L5_quantum_and_qed",
+      "kahn_depth": 9,
+      "package": "engine_quantum_physics",
+      "target_path": "src/quantum_physics",
+      "source_paths": [
+        "src/quantum_physics",
+        "src/tfqm_import/qm"
+      ],
+      "dependencies": [
+        "constants",
+        "engine_category_theory",
+        "engine_certifiers",
+        "engine_combinatorics",
+        "engine_finite_probability",
+        "engine_functional",
+        "engine_fusion_categories",
+        "engine_holonomy",
+        "engine_homology",
+        "engine_kernel",
+        "engine_lie_theory",
+        "engine_majorana",
+        "engine_number_theory",
+        "engine_policy",
+        "engine_solvers",
+        "linear_algebra",
+        "omega_general_relativity"
+      ],
+      "dev_dependencies": [],
+      "role": "Finite quantum mechanics (L5a; absorbs unique non-QED/non-NF modules from tfqm_import/qm + bin/{entropy_cli,finite_cli}; rewires meron_time_refinement & discrete_time_stone)."
+    },
+    {
+      "tier": "L5_quantum_and_qed",
+      "kahn_depth": 10,
+      "package": "omega_qed",
+      "target_path": "src/qed",
+      "source_paths": [
+        "src/quantum_physics",
+        "src/tfqm_import/qm",
+        "src/tfqm_import/fqcd"
+      ],
+      "dependencies": [
+        "constants",
+        "engine_holonomy",
+        "engine_homology",
+        "engine_kernel",
+        "engine_lie_theory",
+        "engine_majorana",
+        "engine_number_theory",
+        "engine_quantum_physics",
+        "linear_algebra",
+        "omega_general_relativity"
+      ],
+      "dev_dependencies": [],
+      "role": "Dedicated QED, Dirac, Ward-Takahashi, Lamb shift, vacuum polarization, Feynman, hadronic, and finite QCD area-law crate (L5b)."
+    },
+    {
+      "tier": "L6_wdp_runtime_and_mub",
+      "kahn_depth": 10,
+      "package": "engine_wdp",
+      "target_path": "src/wdp_engine",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_wdp",
+        "src/tfqm_import/wdp",
+        "src/tfqm_import/engine/tests/engine_wdp",
+        "src/tfqm_import/dag_witnesses.rs"
+      ],
+      "dependencies": [
+        "engine_category_theory",
+        "engine_certifiers",
+        "engine_combinatorics",
+        "engine_finite_probability",
+        "engine_functional",
+        "engine_holonomy",
+        "engine_homology",
+        "engine_homotopy_type_theory",
+        "engine_kernel",
+        "engine_measurement",
+        "engine_number_theory",
+        "engine_policy",
+        "engine_quantum_physics",
+        "engine_replay",
+        "engine_solvers",
+        "engine_types",
+        "engine_wire_primitives",
+        "lggr_evaluation",
+        "linear_algebra",
+        "omega_general_relativity"
+      ],
+      "dev_dependencies": [
+        "engine_homology",
+        "engine_majorana"
+      ],
+      "role": "Unified WDP engine (canonical engine_wdp + 10 unique files from retired tfqm_import/wdp + 156 tests from engine/tests/engine_wdp + dag_witnesses.rs)."
+    },
+    {
+      "tier": "L6_wdp_runtime_and_mub",
+      "kahn_depth": 11,
+      "package": "engine_lifts",
+      "target_path": "src/runtime/lifts",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_lifts"
+      ],
+      "dependencies": [
+        "engine_category_theory",
+        "engine_functional",
+        "engine_policy",
+        "engine_solvers",
+        "engine_types",
+        "engine_wdp"
+      ],
+      "dev_dependencies": [],
+      "role": "Lifts runtime (Option A: promoted to src/runtime/lifts)."
+    },
+    {
+      "tier": "L6_wdp_runtime_and_mub",
+      "kahn_depth": 11,
+      "package": "engine_pipelines",
+      "target_path": "src/runtime/pipelines",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_pipelines"
+      ],
+      "dependencies": [
+        "engine_certifiers",
+        "engine_functional",
+        "engine_homotopy_type_theory",
+        "engine_policy",
+        "engine_types",
+        "engine_wdp",
+        "lggr_evaluation"
+      ],
+      "dev_dependencies": [],
+      "role": "Pipelines runtime (Option A: promoted to src/runtime/pipelines)."
+    },
+    {
+      "tier": "L6_wdp_runtime_and_mub",
+      "kahn_depth": 11,
+      "package": "engine_runtime",
+      "target_path": "src/runtime/runtime",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_runtime"
+      ],
+      "dependencies": [
+        "constants",
+        "engine_functional",
+        "engine_homology",
+        "engine_policy",
+        "engine_types",
+        "engine_wdp",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Execution runtime (Option A: promoted to src/runtime/runtime)."
+    },
+    {
+      "tier": "L6_wdp_runtime_and_mub",
+      "kahn_depth": 12,
+      "package": "engine_state",
+      "target_path": "src/runtime/state",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_state"
+      ],
+      "dependencies": [
+        "engine_contracts",
+        "engine_homology",
+        "engine_lifts",
+        "engine_types",
+        "engine_wdp",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "State & series agreement runtime (Option A: promoted to src/runtime/state)."
+    },
+    {
+      "tier": "L6_wdp_runtime_and_mub",
+      "kahn_depth": 12,
+      "package": "engine_symbol_host_runtime",
+      "target_path": "src/runtime/symbol_host_runtime",
+      "source_paths": [
+        "src/tfqm_import/engine/engine_symbol_host_runtime"
+      ],
+      "dependencies": [
+        "engine_functional",
+        "engine_holonomy",
+        "engine_homology",
+        "engine_kernel",
+        "engine_operad_theory",
+        "engine_prompt_evolution",
+        "engine_quantum_physics",
+        "engine_runtime",
+        "engine_wdp",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Symbol host runtime (Option A: promoted to src/runtime/symbol_host_runtime)."
+    },
+    {
+      "tier": "L6_wdp_runtime_and_mub",
+      "kahn_depth": 13,
+      "package": "omega_mub",
+      "target_path": "src/mub",
+      "source_paths": [
+        "src/tfqm_import/mub"
+      ],
+      "dependencies": [
+        "engine_certifiers",
+        "engine_contracts",
+        "engine_functional",
+        "engine_homotopy_type_theory",
+        "engine_kernel",
+        "engine_number_theory",
+        "engine_pipelines",
+        "engine_policy",
+        "engine_quantum_physics",
+        "engine_solvers",
+        "engine_state",
+        "engine_symbol_host_runtime",
+        "engine_types",
+        "engine_wdp",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "MUB6 and mutually unbiased bases campaign crate promoted out of tfqm_import."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 11,
+      "package": "engine_integration_tests",
+      "target_path": "tests/tfqm_engine",
+      "source_paths": [
+        "tests/tfqm_engine"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [
+        "engine_contracts",
+        "engine_homology",
+        "engine_majorana",
+        "engine_policy",
+        "engine_solvers",
+        "linear_algebra",
+        "omega_qed"
+      ],
+      "role": "Cross-crate integration suite absorbing the 4 broken upward dev-dependencies from engine_policy, engine_homology, and engine_contracts."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 6,
+      "package": "tfqm_majorana_tests",
+      "target_path": "tests/tfqm_majorana",
+      "source_paths": [
+        "tests/tfqm_majorana"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [
+        "engine_fusion_categories",
+        "engine_homology",
+        "engine_lie_theory",
+        "engine_majorana",
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "role": "Majorana integration tests."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 5,
+      "package": "tfqm_tensor_quantum_modules",
+      "target_path": "tests/tfqm_tensor_entanglement/quantum_modules",
+      "source_paths": [
+        "tests/tfqm_tensor_entanglement/quantum_modules"
+      ],
+      "dependencies": [
+        "engine_finite_probability",
+        "engine_functional",
+        "engine_kernel",
+        "engine_lie_theory",
+        "engine_number_theory",
+        "linear_algebra"
+      ],
+      "dev_dependencies": [],
+      "role": "Tensor entanglement test helper crate."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 6,
+      "package": "tfqm_tensor_entanglement_tests",
+      "target_path": "tests/tfqm_tensor_entanglement",
+      "source_paths": [
+        "tests/tfqm_tensor_entanglement"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [
+        "linear_algebra",
+        "tfqm_tensor_quantum_modules"
+      ],
+      "role": "Tensor entanglement tests."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 1,
+      "package": "tfqm_everett_replay",
+      "target_path": "tests/tfqm_everett",
+      "source_paths": [
+        "tests/tfqm_everett"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [
+        "tfqm_chsh_norm_admission"
+      ],
+      "role": "Everett replay tests."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 0,
+      "package": "tfqm_fixture_register_review",
+      "target_path": "tests",
+      "source_paths": [
+        "tests"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Fixture register review harness."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 0,
+      "package": "tfqm_dynamics_review",
+      "target_path": "tests/tfqm_dynamics_review",
+      "source_paths": [
+        "tests/tfqm_dynamics_review"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Dynamics review harness."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 0,
+      "package": "tfqm_finite_hilbert_replay",
+      "target_path": "tests/tfqm_finite_hilbert",
+      "source_paths": [
+        "tests/tfqm_finite_hilbert"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Finite Hilbert replay harness."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 0,
+      "package": "tfqm_genesis_tm_replay",
+      "target_path": "tests/tfqm_genesis_tm",
+      "source_paths": [
+        "tests/tfqm_genesis_tm"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "Genesis TM replay harness."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 0,
+      "package": "tfqm_l1_emergence_replay",
+      "target_path": "tests/tfqm_l1_emergence",
+      "source_paths": [
+        "tests/tfqm_l1_emergence"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "L1 emergence replay harness."
+    },
+    {
+      "tier": "L7_integration_and_replay_tests",
+      "kahn_depth": 0,
+      "package": "tfqm_qc_viability_tests",
+      "target_path": "tests/tfqm_qc_viability",
+      "source_paths": [
+        "tests/tfqm_qc_viability"
+      ],
+      "dependencies": [],
+      "dev_dependencies": [],
+      "role": "QC viability test harness."
+    }
+  ],
+  "tfqm_import_elimination": [
+    {
+      "source_path": "src/tfqm_import/auth_incompleteness",
+      "file_count": 8,
+      "action": "DELETE",
+      "target_owner": "src/auth_incompleteness",
+      "reason": "Byte-identical duplicate of src/auth_incompleteness."
+    },
+    {
+      "source_path": "src/tfqm_import/bin",
+      "file_count": 2,
+      "action": "MOVE",
+      "target_owner": "src/quantum_physics/src/bin",
+      "reason": "Move entropy_cli.rs & finite_cli.rs into quantum_physics binaries."
+    },
+    {
+      "source_path": "src/tfqm_import/dag_witnesses.rs",
+      "file_count": 1,
+      "action": "MOVE",
+      "target_owner": "src/wdp_engine/src/dag_witnesses.rs",
+      "reason": "Relocate derivation DAG witness receipt module into unified WDP engine."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/constants",
+      "file_count": 2,
+      "action": "MOVE",
+      "target_owner": "src/core/constants",
+      "reason": "Promote L0 constants crate out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/contract_shapes_build.rs",
+      "file_count": 1,
+      "action": "MOVE",
+      "target_owner": "src/core/contracts/build_support/contract_shapes_build.rs",
+      "reason": "Relocate build helper out of tfqm_import/engine."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_certifiers",
+      "file_count": 12,
+      "action": "MOVE",
+      "target_owner": "src/core/certifiers",
+      "reason": "Promote L2b certifiers crate out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_contracts",
+      "file_count": 88,
+      "action": "MOVE",
+      "target_owner": "src/core/contracts",
+      "reason": "Promote L2b contracts crate out of tfqm_import; break upward dev-dep on engine_solvers."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_general_relativity",
+      "file_count": 48,
+      "action": "UNIFY_AND_DELETE",
+      "target_owner": "src/omega_general_relativity",
+      "reason": "Code-identical to src/omega_general_relativity (7 cluster_verdicts.json pairs); unify full src/lib.rs + pub mod hinge in src/omega_general_relativity then delete."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_kernel",
+      "file_count": 12,
+      "action": "MOVE",
+      "target_owner": "src/core/kernel",
+      "reason": "Promote L0 kernel crate out of tfqm_import and add parity::Parity (STUB-01)."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_lifts",
+      "file_count": 15,
+      "action": "MOVE",
+      "target_owner": "src/runtime/lifts",
+      "reason": "Option A: promote host runtime crate out of tfqm_import to L6b."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_local_green_global_red_lggr",
+      "file_count": 20,
+      "action": "MERGE_AND_DELETE",
+      "target_owner": "src/lggr/evaluation",
+      "merge_files": [
+        "Backport docstrings from ledger.rs & verified_continuation_context_v2_refusal_store.rs + lggr_iv.rs + lggr_vi.rs"
+      ],
+      "reason": "Code-identical to src/lggr/evaluation (cluster_verdicts.json); unify and delete duplicate."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_majorana",
+      "file_count": 19,
+      "action": "MOVE",
+      "target_owner": "src/majorana",
+      "reason": "Promote L4a Majorana crate out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_measurement",
+      "file_count": 8,
+      "action": "MOVE",
+      "target_owner": "src/core/measurement",
+      "reason": "Promote L2b measurement crate out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_pipelines",
+      "file_count": 10,
+      "action": "MOVE",
+      "target_owner": "src/runtime/pipelines",
+      "reason": "Option A: promote host runtime crate out of tfqm_import to L6b."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_policy",
+      "file_count": 15,
+      "action": "MOVE",
+      "target_owner": "src/core/policy",
+      "reason": "Promote L2b policy crate out of tfqm_import; break upward dev-dep on engine_contracts."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_prompt_evolution",
+      "file_count": 32,
+      "action": "MOVE",
+      "target_owner": "src/runtime/prompt_evolution",
+      "reason": "Option A: promote host runtime crate out of tfqm_import to L0."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_replay",
+      "file_count": 15,
+      "action": "MOVE",
+      "target_owner": "src/core/replay",
+      "reason": "Promote L2b replay crate out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_runtime",
+      "file_count": 39,
+      "action": "MOVE",
+      "target_owner": "src/runtime/runtime",
+      "reason": "Option A: promote host runtime crate out of tfqm_import to L6b."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_solvers",
+      "file_count": 46,
+      "action": "MOVE",
+      "target_owner": "src/solvers",
+      "reason": "Promote L4c solvers crate out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_state",
+      "file_count": 23,
+      "action": "MOVE",
+      "target_owner": "src/runtime/state",
+      "reason": "Option A: promote host runtime crate out of tfqm_import to L6c."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_symbol_host_runtime",
+      "file_count": 72,
+      "action": "MOVE",
+      "target_owner": "src/runtime/symbol_host_runtime",
+      "reason": "Option A: promote host runtime crate out of tfqm_import to L6c."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_types",
+      "file_count": 94,
+      "action": "MOVE",
+      "target_owner": "src/core/types",
+      "reason": "Promote L2b core types crate out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_wdp",
+      "file_count": 168,
+      "action": "MOVE",
+      "target_owner": "src/wdp_engine",
+      "reason": "Canonical WDP engine (cluster_verdicts.json); promote out of tfqm_import and absorb unique files from tfqm_import/wdp."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/engine_wire_primitives",
+      "file_count": 69,
+      "action": "MOVE",
+      "target_owner": "src/core/wire_primitives",
+      "reason": "Promote L0 wire primitives crate out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/jcs_subset.rs",
+      "file_count": 1,
+      "action": "MOVE",
+      "target_owner": "src/core/contracts/build_support/jcs_subset.rs",
+      "reason": "Relocate JCS subset helper out of tfqm_import/engine."
+    },
+    {
+      "source_path": "src/tfqm_import/engine/tests",
+      "file_count": 158,
+      "action": "MOVE",
+      "target_owner": "src/wdp_engine/tests",
+      "reason": "Relocate 156 engine_wdp integration tests alongside promoted src/wdp_engine."
+    },
+    {
+      "source_path": "src/tfqm_import/fqcd",
+      "file_count": 2,
+      "action": "MOVE",
+      "target_owner": "src/qed/src/fqcd",
+      "reason": "Finite QCD strong-coupling area law belongs in dedicated L5b gauge/QED crate."
+    },
+    {
+      "source_path": "src/tfqm_import/fsp",
+      "file_count": 10,
+      "action": "DELETE",
+      "target_owner": "src/fsp",
+      "reason": "Byte-identical duplicate of src/fsp."
+    },
+    {
+      "source_path": "src/tfqm_import/governance",
+      "file_count": 9,
+      "action": "DELETE",
+      "target_owner": "src/governance",
+      "reason": "Byte-identical duplicate of src/governance."
+    },
+    {
+      "source_path": "src/tfqm_import/least_action_replay",
+      "file_count": 3,
+      "action": "MOVE",
+      "target_owner": "src/least_action_replay",
+      "reason": "Promote L2 replay verifier out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/lib.rs",
+      "file_count": 1,
+      "action": "DELETE",
+      "target_owner": "retired_umbrella:theory_of_finite_qm",
+      "reason": "Retire src/tfqm_import/Cargo.toml + lib.rs umbrella crate once all subtrees are promoted or absorbed."
+    },
+    {
+      "source_path": "src/tfqm_import/linear_algebra",
+      "file_count": 35,
+      "action": "SPLIT_AND_DELETE",
+      "target_owner": "src/algebraic_fields",
+      "retire_overlap_owner": "src/linear_algebra",
+      "unique_files_to_move": [
+        "bareiss_det.rs",
+        "char_poly.rs",
+        "compositum_deg.rs",
+        "cyclo_density.rs",
+        "entropy_dichotomy.rs",
+        "field_factors.rs",
+        "field_squares.rs",
+        "interpolation.rs",
+        "json_admission.rs",
+        "poly_roots.rs",
+        "provider.rs",
+        "provider_scalars.rs",
+        "quintic_split.rs",
+        "rational_factors.rs",
+        "second_jet.rs",
+        "smith_form.rs",
+        "spectral_factors.rs",
+        "splitting_deg.rs",
+        "tensor_proj.rs"
+      ],
+      "reason": "Retire 16 files overlapping src/linear_algebra; move 19 unique algebraic-field/polynomial modules to src/algebraic_fields (L1c)."
+    },
+    {
+      "source_path": "src/tfqm_import/mub",
+      "file_count": 146,
+      "action": "MOVE",
+      "target_owner": "src/mub",
+      "reason": "Promote MUB6 crate out of tfqm_import to L6d."
+    },
+    {
+      "source_path": "src/tfqm_import/qm",
+      "file_count": 156,
+      "action": "SPLIT_AND_DELETE",
+      "target_owner": "src/quantum_physics",
+      "secondary_owners": {
+        "src/checks/normal_forms": "Delete 13 duplicate normal_forms files (canonical in checks/normal_forms per cluster_verdicts.json).",
+        "src/qed": "Move 5 QED campaign files (atomic_dirac, dressed_qed, qed_hadronic, vacuum_polarization, ward_takahashi) to src/qed/src/campaigns/."
+      },
+      "reason": "Deduplicate normal_forms & quantum_physics stem overlaps; move QED campaigns to src/qed and remaining unique finite-QM modules to src/quantum_physics."
+    },
+    {
+      "source_path": "src/tfqm_import/ravera_dfm",
+      "file_count": 4,
+      "action": "MERGE_AND_DELETE",
+      "target_owner": "src/ravera_dfm",
+      "merge_files": [
+        "src/tfqm_import/ravera_dfm/tests/dossier.rs -> src/ravera_dfm/tests/dossier.rs"
+      ],
+      "reason": "lib.rs & main.rs byte-identical to src/ravera_dfm; preserve unique dossier test."
+    },
+    {
+      "source_path": "src/tfqm_import/three_role_gate",
+      "file_count": 3,
+      "action": "MOVE",
+      "target_owner": "src/three_role_gate",
+      "reason": "Promote standalone L0 verifier out of tfqm_import."
+    },
+    {
+      "source_path": "src/tfqm_import/wdp",
+      "file_count": 330,
+      "action": "MERGE_AND_DELETE",
+      "target_owner": "src/wdp_engine",
+      "merge_files": [
+        "coda/q/nine_condition_uplift.rs",
+        "derivation_controls/test_finite_routing.rs",
+        "derivation_controls/wf_research_bind_oewas.rs",
+        "examples/replay_gauge_appendix.rs",
+        "examples/validate_claim_dag.rs",
+        "fixtures/test_question_preserving_encoding.rs",
+        "po000_24g2.rs",
+        "po000_exact.rs"
+      ],
+      "reason": "Comment-stripped duplicate of engine_wdp + engine/tests/engine_wdp (cluster_verdicts.json); copy 8 unique source/example/test files then delete."
+    }
+  ],
+  "non_tfqm_consolidations": [
+    {
+      "id": "CONS-01",
+      "title": "Break linear_algebra -> engine_category_theory foundational inversion",
+      "move_files": [
+        "src/linear_algebra/src/linear_algebra/vec_category.rs -> src/category_theory/src/vec_category.rs",
+        "src/linear_algebra/src/linear_algebra/vec_monoidal.rs -> src/category_theory/src/vec_monoidal.rs"
+      ],
+      "internal_caller_impact": "0 other files in linear_algebra import vec_category or vec_monoidal.",
+      "dependency_change": "Remove engine_category_theory from linear_algebra; add linear_algebra to engine_category_theory."
+    },
+    {
+      "id": "CONS-02",
+      "title": "Isolate pure Martin-Loef HoTT (L3a) below Homology (L3b) and Higher Category Theory (L3c)",
+      "move_files": [
+        "src/homotopy_type_theory/src/a_infinity.rs -> src/higher_category_theory/src/a_infinity.rs",
+        "src/homotopy_type_theory/src/quasi_category.rs -> src/higher_category_theory/src/quasi_category.rs"
+      ],
+      "internal_caller_impact": "0 other files in homotopy_type_theory import a_infinity or quasi_category.",
+      "dependency_change": "Wire quasi_category directly to higher_category_theory::simplicial_set and a_infinity to engine_kernel::parity::Parity (STUB-01/STUB-02)."
+    },
+    {
+      "id": "CONS-03",
+      "title": "Extract dedicated QED & finite gauge crate src/qed (omega_qed, L5b) above quantum_physics (L5a)",
+      "move_files": [
+        "src/quantum_physics/src/dirac_gamma_admission.rs -> src/qed/src/dirac_gamma_admission.rs",
+        "src/quantum_physics/src/lattice_dirac_doubling.rs -> src/qed/src/lattice_dirac_doubling.rs",
+        "src/quantum_physics/src/atomic_dirac_lamb_hartree_fock.rs -> src/qed/src/atomic_dirac_lamb_hartree_fock.rs",
+        "src/quantum_physics/src/feynman_diagram.rs -> src/qed/src/feynman_diagram.rs",
+        "src/quantum_physics/src/qed_weak_hadronic_finite_maps.rs -> src/qed/src/qed_weak_hadronic_finite_maps.rs",
+        "src/quantum_physics/src/quantum_import_finite_maps/vacuum_polarization_lamb_shift.rs -> src/qed/src/vacuum_polarization_lamb_shift.rs",
+        "src/tfqm_import/qm/campaigns/atomic_dirac.rs -> src/qed/src/campaigns/atomic_dirac.rs",
+        "src/tfqm_import/qm/campaigns/dressed_qed.rs -> src/qed/src/campaigns/dressed_qed.rs",
+        "src/tfqm_import/qm/campaigns/qed_hadronic.rs -> src/qed/src/campaigns/qed_hadronic.rs",
+        "src/tfqm_import/qm/campaigns/vacuum_polarization.rs -> src/qed/src/campaigns/vacuum_polarization.rs",
+        "src/tfqm_import/qm/campaigns/ward_takahashi.rs -> src/qed/src/campaigns/ward_takahashi.rs",
+        "src/tfqm_import/fqcd/mod.rs -> src/qed/src/fqcd/mod.rs",
+        "src/tfqm_import/fqcd/strong_coupling_area_law.rs -> src/qed/src/fqcd/strong_coupling_area_law.rs"
+      ],
+      "internal_caller_impact": "Only 1 internal import across all 204 quantum_physics files (lattice_dirac_doubling -> dirac_gamma_admission), and both move together into src/qed.",
+      "dependency_change": "Add src/qed (omega_qed) at L5b depending downward on quantum_physics, majorana, omega_general_relativity, holonomy, lie_theory, homology, number_theory, linear_algebra, kernel, constants."
+    },
+    {
+      "id": "CONS-04",
+      "title": "Unify src/discrete_holonomy and src/holonomy into single src/holonomy (engine_holonomy)",
+      "move_files": [
+        "Merge src/discrete_holonomy/src/* (richer canonical implementation) with src/holonomy/{matrix2.rs, tests/curvature_contracts.rs, tests/matrix_contracts.rs} at src/holonomy.",
+        "Retire src/discrete_holonomy directory."
+      ],
+      "dependency_change": "Replace tfqm_holonomy references with engine_holonomy."
+    },
+    {
+      "id": "CONS-05",
+      "title": "Absorb 2-file wrapper src/finite_probability/foundations into src/finite_probability",
+      "move_files": [
+        "Inline src/finite_probability/foundations into src/finite_probability."
+      ],
+      "dependency_change": "Unify tfqm_finite_probability and engine_finite_probability under engine_finite_probability."
+    }
+  ],
+  "dev_dependency_cycle_breaks": [
+    {
+      "id": "DEV-01",
+      "old_edge": "engine_higher_category_theory --dev--> linear_algebra",
+      "resolution": "Automatically strictly downward once higher_category_theory is L3c (d=5) above linear_algebra L1a (d=1).",
+      "new_status": "retained_downward"
+    },
+    {
+      "id": "DEV-02",
+      "old_edge": "engine_higher_category_theory --dev--> engine_number_theory",
+      "resolution": "Automatically strictly downward once higher_category_theory is L3c (d=5) above engine_number_theory L1b (d=2).",
+      "new_status": "retained_downward"
+    },
+    {
+      "id": "DEV-03",
+      "old_edge": "engine_homology --dev--> engine_contracts",
+      "resolution": "Move contract-binding integration tests from src/homology/tests to tests/tfqm_engine (L7).",
+      "new_status": "moved_to_L7_integration_suite"
+    },
+    {
+      "id": "DEV-04",
+      "old_edge": "engine_homology --dev--> engine_majorana",
+      "resolution": "Move Majorana homology integration tests from src/homology/tests to tests/tfqm_engine (L7).",
+      "new_status": "moved_to_L7_integration_suite"
+    },
+    {
+      "id": "DEV-05",
+      "old_edge": "engine_contracts --dev--> engine_solvers",
+      "resolution": "Move contract-vs-solver verification tests from src/core/contracts/tests to tests/tfqm_engine (L7).",
+      "new_status": "moved_to_L7_integration_suite"
+    },
+    {
+      "id": "DEV-06",
+      "old_edge": "engine_policy --dev--> engine_contracts",
+      "resolution": "Move policy-contract integration tests from src/core/policy/tests to tests/tfqm_engine (L7).",
+      "new_status": "moved_to_L7_integration_suite"
+    }
+  ],
+  "import_rewires": [
+    {
+      "id": "REW-01",
+      "source_file": "src/quantum_physics/src/meron_time_refinement.rs",
+      "line": 30,
+      "from": "use crate::majorana_fock_algebra::{FockCarrier, MajoranaError};",
+      "to": "use engine_majorana::majorana_fock_algebra::{FockCarrier, MajoranaError};"
+    },
+    {
+      "id": "REW-02",
+      "source_file": "src/tfqm_import/qm/discrete_time_stone.rs",
+      "target_file": "src/quantum_physics/src/discrete_time_stone.rs",
+      "line": 48,
+      "from": "use crate::number_theory::rational::sqrt_exact;",
+      "to": "use engine_number_theory::rational::sqrt_exact;"
+    },
+    {
+      "id": "REW-03",
+      "source_file": "src/lggr/evaluation/{adequacy,bound_measurement,ledger,lggr_overlay,lggr_v,prime_seam,verdict}.rs",
+      "from": "use crate::epk_engine::{...};",
+      "to": "Add `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+    },
+    {
+      "id": "REW-04",
+      "source_file": "src/homotopy_type_theory/src/a_infinity.rs",
+      "target_file": "src/higher_category_theory/src/a_infinity.rs",
+      "line": 3,
+      "from": "use crate::ascent::lambdas::l097::linear::Parity;",
+      "to": "use engine_kernel::parity::Parity;"
+    },
+    {
+      "id": "REW-05",
+      "source_file": "src/homotopy_type_theory/src/quasi_category.rs",
+      "target_file": "src/higher_category_theory/src/quasi_category.rs",
+      "line": 43,
+      "from": "use crate::ascent::lambdas::l176::simplicial_set::{Simplex, SimplicialSet};",
+      "to": "use crate::simplicial_set::{Simplex, SimplicialSet};"
+    }
+  ],
+  "quarantine_deletions": [
+    {
+      "group_id": "Q-01",
+      "sha256": "0d3e61604da22ef5af2602107d09f37cc6063ff32686175610604e55c70295d9",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "governance/src/bin/governance-check.rs",
+      "delete": [
+        "tfqm_import/governance/src/bin/governance-check.rs"
+      ],
+      "all_paths": [
+        "governance/src/bin/governance-check.rs",
+        "tfqm_import/governance/src/bin/governance-check.rs"
+      ]
+    },
+    {
+      "group_id": "Q-02",
+      "sha256": "1160e42268dabd82f8d19b82eb914af7d491ef7b4d37e7491deb4e9f29f412a8",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "governance/src/policy.rs",
+      "delete": [
+        "tfqm_import/governance/src/policy.rs"
+      ],
+      "all_paths": [
+        "governance/src/policy.rs",
+        "tfqm_import/governance/src/policy.rs"
+      ]
+    },
+    {
+      "group_id": "Q-03",
+      "sha256": "174c803a61efc4e6454a45a5f0495ff8e79d7f909de12eb8564bab88aad6711e",
+      "kind": "in_tree_exact_duplicate",
+      "action": "PRESERVE_REGISTERED_TEST_AND_HISTORY",
+      "keep": "checks/checks_g09/tests/test_single_crossing_registered.rs",
+      "delete": [],
+      "all_paths": [
+        "checks/checks_g09/tests/test_single_crossing.rs",
+        "checks/checks_g09/tests/test_single_crossing_registered.rs"
+      ]
+    },
+    {
+      "group_id": "Q-04",
+      "sha256": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13",
+      "kind": "duplicated_build_rs_hook",
+      "action": "DELETE_TFQM_COPIES_AND_CONSOLIDATE_REMAINING",
+      "keep": "shared workspace helper or [package] build = false",
+      "delete": [
+        "tfqm_import/auth_incompleteness/build.rs",
+        "tfqm_import/fsp/build.rs",
+        "tfqm_import/governance/hook/build.rs",
+        "tfqm_import/least_action_replay/build.rs",
+        "tfqm_import/mub/build.rs",
+        "tfqm_import/ravera_dfm/build.rs",
+        "tfqm_import/three_role_gate/build.rs",
+        "tfqm_import/wdp/build.rs"
+      ],
+      "all_paths": [
+        "auth_incompleteness/build.rs",
+        "chsh_norm_admission/build.rs",
+        "classical_action_wave/build.rs",
+        "finite_probability/build.rs",
+        "fsp/build.rs",
+        "genesis_tm/build.rs",
+        "gleason_checks/build.rs",
+        "governance/hook/build.rs",
+        "holonomy/build.rs",
+        "lggr/evaluation/build.rs",
+        "tfqm_import/auth_incompleteness/build.rs",
+        "tfqm_import/fsp/build.rs",
+        "tfqm_import/governance/hook/build.rs",
+        "tfqm_import/least_action_replay/build.rs",
+        "tfqm_import/mub/build.rs",
+        "tfqm_import/ravera_dfm/build.rs",
+        "tfqm_import/three_role_gate/build.rs",
+        "tfqm_import/wdp/build.rs",
+        "tfqm_tensor_composition/build.rs",
+        "variety_fisher/build.rs",
+        "variety_graph/build.rs"
+      ]
+    },
+    {
+      "group_id": "Q-05",
+      "sha256": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "governance/src/descriptor.rs",
+      "delete": [
+        "tfqm_import/governance/src/descriptor.rs"
+      ],
+      "all_paths": [
+        "governance/src/descriptor.rs",
+        "tfqm_import/governance/src/descriptor.rs"
+      ]
+    },
+    {
+      "group_id": "Q-06",
+      "sha256": "2ec658201bca9e2041ac56a9050c4e898d4f0697fcdb1969722c5db5c141c89d",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/fock.rs",
+      "delete": [
+        "tfqm_import/fsp/fock.rs"
+      ],
+      "all_paths": [
+        "fsp/fock.rs",
+        "tfqm_import/fsp/fock.rs"
+      ]
+    },
+    {
+      "group_id": "Q-07",
+      "sha256": "3ce8a1ece336a7c65756f87cae9dc2517d442a72787ae89a5b7c890035deb89f",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/lib.rs",
+      "delete": [
+        "tfqm_import/fsp/lib.rs"
+      ],
+      "all_paths": [
+        "fsp/lib.rs",
+        "tfqm_import/fsp/lib.rs"
+      ]
+    },
+    {
+      "group_id": "Q-08",
+      "sha256": "47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/tests/jordan_wigner_hop_sign.rs",
+      "delete": [
+        "tfqm_import/fsp/tests/jordan_wigner_hop_sign.rs"
+      ],
+      "all_paths": [
+        "fsp/tests/jordan_wigner_hop_sign.rs",
+        "tfqm_import/fsp/tests/jordan_wigner_hop_sign.rs"
+      ]
+    },
+    {
+      "group_id": "Q-09",
+      "sha256": "4fff4436970283809f0d3682df565f838ac5317974a93d6a488abd04042af4f3",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "auth_incompleteness/tests/carrier_candidates.rs",
+      "delete": [
+        "tfqm_import/auth_incompleteness/tests/carrier_candidates.rs"
+      ],
+      "all_paths": [
+        "auth_incompleteness/tests/carrier_candidates.rs",
+        "tfqm_import/auth_incompleteness/tests/carrier_candidates.rs"
+      ]
+    },
+    {
+      "group_id": "Q-10",
+      "sha256": "5b8f5f87c2457c6d89219d61ef5d4ea6530288dff25fae5f5898e746cff69ea6",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/foliated_fracton_lineon.rs",
+      "delete": [
+        "tfqm_import/fsp/foliated_fracton_lineon.rs"
+      ],
+      "all_paths": [
+        "fsp/foliated_fracton_lineon.rs",
+        "tfqm_import/fsp/foliated_fracton_lineon.rs"
+      ]
+    },
+    {
+      "group_id": "Q-11",
+      "sha256": "67f5e1820a75f84620ee5a6cb4ffa140cabbb2360f4bec0c6763a692ea5c4410",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "auth_incompleteness/lib.rs",
+      "delete": [
+        "tfqm_import/auth_incompleteness/lib.rs"
+      ],
+      "all_paths": [
+        "auth_incompleteness/lib.rs",
+        "tfqm_import/auth_incompleteness/lib.rs"
+      ]
+    },
+    {
+      "group_id": "Q-12",
+      "sha256": "711c4706ce6b52a0c88b5592c42b9e1ac5431e0d995d8b1398329fc50f9b4081",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "governance/src/lib.rs",
+      "delete": [
+        "tfqm_import/governance/src/lib.rs"
+      ],
+      "all_paths": [
+        "governance/src/lib.rs",
+        "tfqm_import/governance/src/lib.rs"
+      ]
+    },
+    {
+      "group_id": "Q-13",
+      "sha256": "80fcca962790e7574dac79e20f3cbc4e7454f1fa79bc53da1a22d73ba058fc13",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "auth_incompleteness/strict_json.rs",
+      "delete": [
+        "tfqm_import/auth_incompleteness/strict_json.rs"
+      ],
+      "all_paths": [
+        "auth_incompleteness/strict_json.rs",
+        "tfqm_import/auth_incompleteness/strict_json.rs"
+      ]
+    },
+    {
+      "group_id": "Q-14",
+      "sha256": "83a6aad845fe89a2f9089dcc0687bf5b7e2e4cf1aea74bcb949dd6c44dbfcea9",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/bqnf.rs",
+      "delete": [
+        "tfqm_import/fsp/bqnf.rs"
+      ],
+      "all_paths": [
+        "fsp/bqnf.rs",
+        "tfqm_import/fsp/bqnf.rs"
+      ]
+    },
+    {
+      "group_id": "Q-15",
+      "sha256": "840c01413306730286cf7c219fe548bd388760a0e1deadb86479275190c75382",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "governance/src/score.rs",
+      "delete": [
+        "tfqm_import/governance/src/score.rs"
+      ],
+      "all_paths": [
+        "governance/src/score.rs",
+        "tfqm_import/governance/src/score.rs"
+      ]
+    },
+    {
+      "group_id": "Q-16",
+      "sha256": "899563ce84b59b13cd7036e25f7897c1e730906f62a43aff14472d11c4229f34",
+      "kind": "build_artifact_junk",
+      "action": "DELETE_ALL_BUILD_ARTIFACTS",
+      "keep": null,
+      "delete": [
+        "cognitive_warfare/target/debug/build/serde_core-102a72aa17c671b9/out/private.rs",
+        "cognitive_warfare/target/debug/build/serde_core-9803d6489ed14bee/out/private.rs"
+      ],
+      "all_paths": [
+        "cognitive_warfare/target/debug/build/serde_core-102a72aa17c671b9/out/private.rs",
+        "cognitive_warfare/target/debug/build/serde_core-9803d6489ed14bee/out/private.rs"
+      ]
+    },
+    {
+      "group_id": "Q-17",
+      "sha256": "92fce24d0af96843ad97793652159480538351b8a7cb52067b0739e243697038",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/gin.rs",
+      "delete": [
+        "tfqm_import/fsp/gin.rs"
+      ],
+      "all_paths": [
+        "fsp/gin.rs",
+        "tfqm_import/fsp/gin.rs"
+      ]
+    },
+    {
+      "group_id": "Q-18",
+      "sha256": "a0592961757f22a04df2ebef19435d379a99f3f5dd1d567ccea4c2bd437d4cdb",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/normal_forms.rs",
+      "delete": [
+        "tfqm_import/fsp/normal_forms.rs"
+      ],
+      "all_paths": [
+        "fsp/normal_forms.rs",
+        "tfqm_import/fsp/normal_forms.rs"
+      ]
+    },
+    {
+      "group_id": "Q-19",
+      "sha256": "a99fe98135e6594e49d5d636da52df40e94c04b382b2802fa5778e283d270abb",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "governance/src/verify.rs",
+      "delete": [
+        "tfqm_import/governance/src/verify.rs"
+      ],
+      "all_paths": [
+        "governance/src/verify.rs",
+        "tfqm_import/governance/src/verify.rs"
+      ]
+    },
+    {
+      "group_id": "Q-20",
+      "sha256": "afd27ebc035fe8ec8992d03d3232612c1c9b781e018d602b4e2e2a9fb75de44f",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "auth_incompleteness/main.rs",
+      "delete": [
+        "tfqm_import/auth_incompleteness/main.rs"
+      ],
+      "all_paths": [
+        "auth_incompleteness/main.rs",
+        "tfqm_import/auth_incompleteness/main.rs"
+      ]
+    },
+    {
+      "group_id": "Q-21",
+      "sha256": "b74a57fc3542e7b357a2b037d1390766b67a296be966cd9ada5120dc4c1001f5",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "auth_incompleteness/tests/replay_packet.rs",
+      "delete": [
+        "tfqm_import/auth_incompleteness/tests/replay_packet.rs"
+      ],
+      "all_paths": [
+        "auth_incompleteness/tests/replay_packet.rs",
+        "tfqm_import/auth_incompleteness/tests/replay_packet.rs"
+      ]
+    },
+    {
+      "group_id": "Q-22",
+      "sha256": "bcbf47ce8316da1f2022a690a93fd0dceeaf988ad0a406926a03ca9e32d6f6d4",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/hubbard.rs",
+      "delete": [
+        "tfqm_import/fsp/hubbard.rs"
+      ],
+      "all_paths": [
+        "fsp/hubbard.rs",
+        "tfqm_import/fsp/hubbard.rs"
+      ]
+    },
+    {
+      "group_id": "Q-23",
+      "sha256": "c7e8978a764f7b167002edde0ab1d9acc03179f392876cc1100e2a94752fe5eb",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "auth_incompleteness/carrier_candidates.rs",
+      "delete": [
+        "tfqm_import/auth_incompleteness/carrier_candidates.rs"
+      ],
+      "all_paths": [
+        "auth_incompleteness/carrier_candidates.rs",
+        "tfqm_import/auth_incompleteness/carrier_candidates.rs"
+      ]
+    },
+    {
+      "group_id": "Q-24",
+      "sha256": "d6206effaa1d6fd872a172a8f72355deee1fe75a91448e565109d4995ea00875",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "governance/src/repo.rs",
+      "delete": [
+        "tfqm_import/governance/src/repo.rs"
+      ],
+      "all_paths": [
+        "governance/src/repo.rs",
+        "tfqm_import/governance/src/repo.rs"
+      ]
+    },
+    {
+      "group_id": "Q-25",
+      "sha256": "de18561144fe02e4f26f78ce4331623b969f54ab2af93f124606653fe645019b",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "ravera_dfm/main.rs",
+      "delete": [
+        "tfqm_import/ravera_dfm/main.rs"
+      ],
+      "all_paths": [
+        "ravera_dfm/main.rs",
+        "tfqm_import/ravera_dfm/main.rs"
+      ]
+    },
+    {
+      "group_id": "Q-26",
+      "sha256": "ebe80773a5e9b3a857753e907e4e5907db31fc14e6d56eb64dcfb7a5f7de8860",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "auth_incompleteness/replay_packet.rs",
+      "delete": [
+        "tfqm_import/auth_incompleteness/replay_packet.rs"
+      ],
+      "all_paths": [
+        "auth_incompleteness/replay_packet.rs",
+        "tfqm_import/auth_incompleteness/replay_packet.rs"
+      ]
+    },
+    {
+      "group_id": "Q-27",
+      "sha256": "edaefc31eb178d1c82d9ab94c18a374316f8ff13ad55147cc631698dc9498162",
+      "kind": "build_artifact_junk",
+      "action": "DELETE_ALL_BUILD_ARTIFACTS",
+      "keep": null,
+      "delete": [
+        "cognitive_warfare/target/debug/build/serde-3f86b32c12642343/out/private.rs",
+        "cognitive_warfare/target/debug/build/serde-567b0d1273958db6/out/private.rs"
+      ],
+      "all_paths": [
+        "cognitive_warfare/target/debug/build/serde-3f86b32c12642343/out/private.rs",
+        "cognitive_warfare/target/debug/build/serde-567b0d1273958db6/out/private.rs"
+      ]
+    },
+    {
+      "group_id": "Q-28",
+      "sha256": "f57e74de520594cfc18dfaf6fe013de0dab1b01d92497729645a82ef36d8502a",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "fsp/witness.rs",
+      "delete": [
+        "tfqm_import/fsp/witness.rs"
+      ],
+      "all_paths": [
+        "fsp/witness.rs",
+        "tfqm_import/fsp/witness.rs"
+      ]
+    },
+    {
+      "group_id": "Q-29",
+      "sha256": "f74b791e64fb93a1810ae81005d8e9dd26b34ba99bee2eb1c4a925b0b0c1bb14",
+      "kind": "tfqm_import_exact_duplicate",
+      "action": "DELETE_TFQM_IMPORT_COPY",
+      "keep": "ravera_dfm/lib.rs",
+      "delete": [
+        "tfqm_import/ravera_dfm/lib.rs"
+      ],
+      "all_paths": [
+        "ravera_dfm/lib.rs",
+        "tfqm_import/ravera_dfm/lib.rs"
+      ]
+    }
+  ],
+  "near_duplicate_resolutions": [
+    {
+      "cluster_id": "ND-01",
+      "domain": "general_relativity",
+      "current_canonical_file": "src/omega_general_relativity/src/regge_action.rs",
+      "target_canonical_file": "src/omega_general_relativity/src/regge_action.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/engine/engine_general_relativity/src/regge_action.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both 274-line files are identical in all types (ReggeActionResult, BoundaryRecordb03871fb, BoundaryErrorb03871fb, ExactRatio, ExactReggeAction), functions (compute_regge_action, try_exact_regge, and private i128 exact-ratio/sum helpers), docstrings, and tests, with zero todo!() or unimplemented!() macros. The only difference is the line 44 Origin comment. code/rust/src/omega_general_relativity/src/regge_action.rs is canonical because src/omega_general_relativity is an active member of code/rust/Cargo.toml, whereas src/tfqm_import/engine/engine_general_relativity is a legacy TFQM import listed in the workspace exclude array."
+    },
+    {
+      "cluster_id": "ND-02",
+      "domain": "general_relativity",
+      "current_canonical_file": "src/tfqm_import/engine/engine_general_relativity/src/cayley_menger.rs",
+      "target_canonical_file": "src/omega_general_relativity/src/cayley_menger.rs",
+      "duplicate_files_to_retire": [
+        "src/omega_general_relativity/src/cayley_menger.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files are 534 lines with identical types (MetricPolytopeCheck, BoundaryRecord785a9628, BoundaryError785a9628), functions, docstrings, and unit tests, and neither contains todo!() or unimplemented!(). The only difference is the line 323 Origin comment. code/rust/src/tfqm_import/engine/engine_general_relativity/src/cayley_menger.rs is canonical because it is tracked in git, compiled via engine_general_relativity/src/lib.rs, actively called by six sibling modules (field_equation, hamiltonian_constraint, initial_value_formulation, quantum_regge, regge_4d, regge_calculus), and wired as workspace dependency engine_general_relativity used by theory_of_finite_qm and engine_quantum_physics. By contrast, code/rust/src/omega_general_relativity/src/cayley_menger.rs is untracked and uncompiled: omega_general_relativity/Cargo.toml defines anomalon_regge_hinge with [lib] path = \"hinge.rs\", which only compiles certified_dihedral.rs and metric_hinge_transport.rs."
+    },
+    {
+      "cluster_id": "ND-03",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/domain/error.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/domain/error.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/domain/error.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files belong to the normal_forms domain and define the identical ErrorKind enum, DomainError struct (value, type_error, key, index, class_name), Display/Error impls, and DomainResult<T> alias, with zero todo!() or unimplemented!() macros and no inline unit tests in either file. The tfqm_import copy explicitly documents in its header (lines 7-9) that it was copied from omega_codex code/rust/checks/normal_forms/src/domain/error.rs (only quantum_forms.rs and its closure were copied into tfqm_import/qm/normal_forms/domain/), making checks/normal_forms/src/domain/error.rs the canonical source for the full normal_forms crate. Lines 11-76 of the duplicate are identical to lines 7-72 of the canonical file, so there are no unique functions to merge."
+    },
+    {
+      "cluster_id": "ND-04",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/domain/pyfmt.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/domain/pyfmt.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/domain/pyfmt.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files are byte-identical across all types (PyNumber), functions (14 pub fns, 3 private fns, 4 PyNumber methods), and docstrings, with zero todo!()/unimplemented!() macros and no inline unit tests in either file. The only diff is a 4-line provenance header in tfqm_import/qm/normal_forms/domain/pyfmt.rs (lines 8-11) stating it was copied from checks/normal_forms/src/domain/pyfmt.rs (alongside tfqm_import/qm/normal_forms/domain/mod.rs noting only quantum_forms.rs and its closure were copied). Therefore the full normal_forms crate copy in checks/normal_forms is canonical and no functions need merging before archiving the duplicate."
+    },
+    {
+      "cluster_id": "ND-05",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/domain/quantum_forms.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/domain/quantum_forms.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/domain/quantum_forms.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files have identical executable Rust code, types (BssnfResult, MicnfResult, MicnfSector, QuantileRepairResult, QuantileSketchCochain), and functions, with zero todo!()/unimplemented!() macros. The checks/normal_forms crate is the canonical source (and tfqm_import/qm/normal_forms/domain/quantum_forms.rs explicitly declares 'Copied from omega_codex code/rust/checks/normal_forms/src/domain/quantum_forms.rs' with AuthorityEffect: None), alongside the full normal_forms module tree and tests (domain_forms_reference.rs). Note that the tfqm_import copy includes slightly more accurate doc-comment wording on BSS-NF frustrated cycle length and MIC-NF survivor sign vs weight checks, which could optionally be backported to docstrings, though no code/functions differ."
+    },
+    {
+      "cluster_id": "ND-06",
+      "domain": "wdp",
+      "current_canonical_file": "src/tfqm_import/engine/engine_wdp/src/fenchel_duality.rs",
+      "target_canonical_file": "src/wdp_engine/src/fenchel_duality.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/wdp/fenchel_duality.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files contain identical Rust types (EdgeSaturationStatus, FenchelDualityReceipt, WeightedComplex), identical method implementations (new, l1_quotient_presentation, solve_fenchel_duality), identical unit test logic (test_fenchel_rockafellar_zero_duality_gap_triangle), and neither uses todo!() or unimplemented!(). engine/engine_wdp/src/fenchel_duality.rs is canonical because it resides in the proper crate layout (engine_wdp) and retains full module/item docstrings, inline comments, and Origin/Claim/Mutation Accounting metadata, whereas wdp/fenchel_duality.rs is an uncommented copy (even still passing \"engine_wdp::WeightedComplex\" to named_graph_carrier). Domain is wdp (Witnessed Difference Programme; uses WdpError, engine_wdp, and omega-wdp claim URN)."
+    },
+    {
+      "cluster_id": "ND-07",
+      "domain": "wdp",
+      "current_canonical_file": "src/tfqm_import/engine/engine_wdp/src/calibration_adapter.rs",
+      "target_canonical_file": "src/wdp_engine/src/calibration_adapter.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/wdp/calibration_adapter.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files contain identical types (CalibrationPacketError, NamedCalibrationStage, CalibrationPacket, CalibrationReceipt, CalibrationUpdateReceipt), identical functions (new, validate, calibrations, evaluate_calibration_packet, verify_calibration_receipt, evaluate_calibration_update, verify_calibration_update), identical 4 unit tests, and zero todo!()/unimplemented!() macros. The engine_wdp copy is canonical because it includes the module docstring, struct and function docstrings (on CalibrationReceipt, verify_calibration_receipt, and CalibrationUpdateReceipt), provenance/claim metadata comments, and the inline derivation comment in tests, whereas the wdp copy omits all documentation and comments. The code implements WDP calibration packets and exact replay receipts with AuthorityEffect, placing it in the wdp domain."
+    },
+    {
+      "cluster_id": "ND-08",
+      "domain": "general_relativity",
+      "current_canonical_file": "src/omega_general_relativity/src/exact_regge/mod.rs",
+      "target_canonical_file": "src/omega_general_relativity/src/exact_regge/mod.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/engine/engine_general_relativity/src/exact_regge/mod.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files implement exact rational 4D Regge simplicial calculus over Q (general_relativity domain) and are identical across all 140 lines\u2014same module declarations, re-exports, RationalDefectPredicate/DefectPredicateError types, helper functions (validate_defect_inputs, checked_ratio_diff), docstrings, zero todo!()/unimplemented!() macros, and two unit tests\u2014differing only in the line 59 '// Origin:' provenance comment. In code/rust/Cargo.toml, src/omega_general_relativity is an active workspace member whereas src/tfqm_import/engine/engine_general_relativity is in workspace.exclude as an imported legacy TFQM crate with tests/doctests disabled in its Cargo.toml, making omega_general_relativity/src/exact_regge/mod.rs the canonical file."
+    },
+    {
+      "cluster_id": "ND-09",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/cochain/bqnf_repair.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/cochain/bqnf_repair.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/cochain/bqnf_repair.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files implement identical Bounded-Quantile Normal Form (BQNF) incremental CDC repair logic (`RepairReport`, `RepairOptions`, `process_bqnf_incremental_repair`, and all helper functions) with zero `todo!()` or `unimplemented!()` macros and no inline unit tests in either file. `git diff --no-index` confirms the only difference is a 4-line header comment in `tfqm_import/qm/normal_forms/cochain/bqnf_repair.rs` explicitly stating it was copied from `omega_codex code/rust/checks/normal_forms/src/cochain/bqnf_repair.rs` with `AuthorityEffect: None.` `code/rust/src/checks/normal_forms` is the dedicated `normal_forms` crate housing the full cochain/composition/contracts/domain/ir modules and associated test suites, making `code/rust/src/checks/normal_forms/src/cochain/bqnf_repair.rs` canonical. Note: `tfqm_import` still has its own `theory_of_finite_qm` test targets and `bqnf_repair.contract.score.yaml` sibling, so archiving the duplicate requires updating or wiring `tfqm_import` to depend on `normal_forms`."
+    },
+    {
+      "cluster_id": "ND-10",
+      "domain": "wdp",
+      "current_canonical_file": "src/tfqm_import/engine/engine_wdp/src/carrier_binding.rs",
+      "target_canonical_file": "src/wdp_engine/src/carrier_binding.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/wdp/carrier_binding.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files contain identical code, types (CarrierBindingError, IsingCycleGradientRepair), functions (q, d0_matrix, d1_matrix, weights, to_homology_carrier, carrier_manifest, IsingCycleGradientRepair::compute_repair_differential, IsingCycleGradientRepair::condition_number), and 10 unit tests, with zero todo!() or unimplemented!() macros in either. However, engine/engine_wdp/src/carrier_binding.rs is strictly canonical because it preserves the full module-level documentation, docstrings on all public/private items and variants, explanatory test docstrings/comments, and mutation accounting metadata, whereas wdp/carrier_binding.rs is a stripped copy lacking all docstrings and comments."
+    },
+    {
+      "cluster_id": "ND-11",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/cochain/bqnf_extrema.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/cochain/bqnf_extrema.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/cochain/bqnf_extrema.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files implement the exact same BQNF extremum repair types (RepairTally, RegionState, RegionCache, RegionDelta) and functions (ensure_extrema_repair_log_table, log, show_region, show_amount, accumulate_delta, apply_removal, apply_addition) with 0 todo!()/unimplemented!() macros and 0 inline tests. Diffing the two files shows they are line-for-line identical except for 4 extra module doc-comment lines in the tfqm_import copy explicitly stating it was copied from code/rust/checks/normal_forms/src/cochain/bqnf_extrema.rs (port of simplex-normal-forms 17a9adf). Furthermore, code/rust/src/checks/normal_forms is the dedicated normal_forms crate with the complete cochain module (including rop, bqnf_validator, evaluator, sn_forms, sn_dispatch, etc.), whereas tfqm_import/qm/normal_forms is a partial downstream copy. Therefore checks/normal_forms/src/cochain/bqnf_extrema.rs is canonical and there are no unique functions to merge from the duplicate."
+    },
+    {
+      "cluster_id": "ND-12",
+      "domain": "lggr",
+      "current_canonical_file": "src/tfqm_import/engine/engine_local_green_global_red_lggr/src/ledger.rs",
+      "target_canonical_file": "src/lggr/evaluation/ledger.rs",
+      "duplicate_files_to_retire": [
+        "src/lggr/evaluation/ledger.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files define identical types (EpkResidualFamilyReceipt, EpkResidualFamilyError, EpkResidualLedger), identical methods (from_metrics, with_obstruction_status, register_stabilized_family, authority_effect, as_outcome), identical unit tests (4 tests), and zero todo!()/unimplemented!() macros. The tfqm_import copy is more complete solely because it preserves full //! module docs, /// docstrings on all public structs/fields/methods, test rationale comments, and claim/mutation provenance metadata, whereas src/lggr/evaluation/ledger.rs has all docstrings and comments stripped. Note: src/lggr/evaluation/ledger.rs belongs to the active workspace crate (tfqm_local_green_global_red_lggr, tests enabled) while tfqm_import/engine/engine_local_green_global_red_lggr has [lib] test = false, so if src/lggr/evaluation/ is kept as the active module location, copy the docstrings from the tfqm_import file before archiving the duplicate."
+    },
+    {
+      "cluster_id": "ND-13",
+      "domain": "wdp",
+      "current_canonical_file": "src/tfqm_import/engine/engine_wdp/src/coda/coda_gtla.rs",
+      "target_canonical_file": "src/wdp_engine/src/coda/coda_gtla.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/wdp/coda/coda_gtla.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files implement identical Rust types, functions, error enums, and 9 unit tests with zero todo!()/unimplemented!() macros. The engine_wdp version is canonical because it resides in the proper crate src/ tree and preserves full module-level (//!) and item-level (///) docstrings, provenance/mutation metadata comments, and test comments, whereas wdp/coda/coda_gtla.rs is a comment-stripped copy with no unique functions or logic."
+    },
+    {
+      "cluster_id": "ND-14",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/cochain/pyval.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/cochain/pyval.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/cochain/pyval.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files have identical code, types, functions, and zero todo!()/unimplemented!() macros. The only diff is a 4-line provenance comment in code/rust/src/tfqm_import/qm/normal_forms/cochain/pyval.rs explicitly stating it was copied from omega_codex code/rust/checks/normal_forms/src/cochain/pyval.rs. The checks/normal_forms crate is the full upstream Rust port of simplex-normal-forms with callers across cochain/ and composition/ plus its matching cochain_pyval.rs test suite, while tfqm_import/qm/normal_forms is a partial imported copy."
+    },
+    {
+      "cluster_id": "ND-15",
+      "domain": "general_relativity",
+      "current_canonical_file": "src/omega_general_relativity/src/dihedral_angles.rs",
+      "target_canonical_file": "src/omega_general_relativity/src/dihedral_angles.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/engine/engine_general_relativity/src/dihedral_angles.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files are 341 lines and identical in all code, types (BoundaryRecordd8431438, BoundaryErrord8431438), functions (triangle_angle_at, tetrahedron_dihedral_angle_at_edge, pentachoron_dihedral_angle_at_triangle, plus helpers), docstrings, and tests, with zero todo!() or unimplemented!() macros in either. The sole difference is line 207's Origin comment. In code/rust/Cargo.toml, src/omega_general_relativity is an active workspace member whereas src/tfqm_import/engine/engine_general_relativity is listed under workspace exclude, making omega_general_relativity/src/dihedral_angles.rs the canonical file."
+    },
+    {
+      "cluster_id": "ND-16",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/cochain/store.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/cochain/store.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/cochain/store.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files are identical in all executable code, types, and methods (zero todo!()/unimplemented!() macros and no inline tests in either). The tfqm_import copy explicitly states in its header (lines 14-16) that it was copied from code/rust/checks/normal_forms/src/cochain/store.rs (with an AuthorityEffect: None provenance note), making checks/normal_forms/src/cochain/store.rs the canonical source."
+    },
+    {
+      "cluster_id": "ND-17",
+      "domain": "general_relativity",
+      "current_canonical_file": "src/omega_general_relativity/src/schlafli.rs",
+      "target_canonical_file": "src/omega_general_relativity/src/schlafli.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/engine/engine_general_relativity/src/schlafli.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files are 154 lines long, contain zero todo!()/unimplemented!() macros, and are byte-identical in all types (SchlafliCheckResult, TriangleEulerWitness, TriangleEulerError), functions (verify_schlafli_identity_2d, compute_regge_action_gradient_at_edge, checked_triangle_edge_count, TriangleEulerWitness::admit/euler), docstrings, and tests (test_schlafli_identity_triangle, a_triangle_is_three_distinct_vertices). They differ only on line 71's Origin comment. In code/rust/Cargo.toml, src/omega_general_relativity is an active workspace member (line 96), whereas src/tfqm_import/engine/engine_general_relativity is excluded from the workspace (line 122) as an imported legacy TFQM crate, making omega_general_relativity/src/schlafli.rs canonical."
+    },
+    {
+      "cluster_id": "ND-18",
+      "domain": "lggr",
+      "current_canonical_file": "src/tfqm_import/engine/engine_local_green_global_red_lggr/src/verified_continuation_context_v2_refusal_store.rs",
+      "target_canonical_file": "src/lggr/evaluation/verified_continuation_context_v2_refusal_store.rs",
+      "duplicate_files_to_retire": [
+        "src/lggr/evaluation/verified_continuation_context_v2_refusal_store.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files contain identical Rust types (RefusalRecordV1, RefusalStoreError, RefusalStorePin, AppendLogRefusalStore), zero todo!()/unimplemented!() macros, identical function/method implementations, and the exact same 11 unit tests. However, the tfqm_import file (468 lines) preserves full //! module docs (explaining the v1 omission defect, durability, truncation gap, and AuthorityEffect: None), /// item docstrings, mutation accounting comment, and test comments, whereas the lggr/evaluation copy (383 lines) has all docstrings and comments stripped. Note for workspace consolidation: code/rust/src/lggr/evaluation (tfqm_local_green_global_red_lggr) is the active Cargo workspace member while tfqm_import/engine/engine_local_green_global_red_lggr (engine_epk, [lib] test=false) is the legacy import crate, so if lggr/evaluation is retained as the active path, the docstrings/comments from the tfqm_import copy should be copied back before archiving tfqm_import."
+    },
+    {
+      "cluster_id": "ND-19",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/cochain/sales_cochain.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/cochain/sales_cochain.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/cochain/sales_cochain.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files are functionally identical (zero todo!()/unimplemented!() macros and identical structs, methods, functions, and item docstrings). The only diff is a 4-line module doc-comment in the tfqm_import file (lines 10-13) explicitly stating it was copied from omega_codex code/rust/checks/normal_forms/src/cochain/sales_cochain.rs (port of simplex-normal-forms 17a9adf normal_forms/sales_cochain.py). The checks/normal_forms crate is the upstream origin and full normal_forms package (containing evaluator, composition, contracts, domain, and ir alongside cochain, plus its original test suite), whereas tfqm_import/qm/normal_forms is a partial downstream snapshot."
+    },
+    {
+      "cluster_id": "ND-20",
+      "domain": "general_relativity",
+      "current_canonical_file": "src/tfqm_import/engine/engine_general_relativity/src/ricci_curvature.rs",
+      "target_canonical_file": "src/omega_general_relativity/src/ricci_curvature.rs",
+      "duplicate_files_to_retire": [
+        "src/omega_general_relativity/src/ricci_curvature.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both 320-line files are identical in types (VertexCurvature4D, DiscreteCurvatureField4D, BoundaryRecord614f3925, BoundaryError614f3925), functions (accumulate_pentachora_dual_volumes, accumulate_hinge_curvatures, compute_discrete_curvature_field_4d, BoundaryRecord614f3925/BoundaryError614f3925 methods), docstrings, and unit tests, with zero todo!() or unimplemented!() macros; only the line-167 '// Origin:' comment differs. tfqm_import/engine/engine_general_relativity/src/ricci_curvature.rs is selected as canonical because it is git-tracked, compiled as `pub mod ricci_curvature` in engine_general_relativity/src/lib.rs, wired into code/rust/Cargo.toml [workspace.dependencies] as `engine_general_relativity`, and re-exported by theory_of_finite_qm; whereas omega_general_relativity is untracked and its Cargo.toml (`anomalon_regge_hinge`) sets `[lib] path = \"hinge.rs\"`, which only compiles certified_dihedral and metric_hinge_transport and does not compile src/ricci_curvature.rs."
+    },
+    {
+      "cluster_id": "ND-21",
+      "domain": "wdp",
+      "current_canonical_file": "src/tfqm_import/engine/engine_wdp/src/clock_adequacy_adapter.rs",
+      "target_canonical_file": "src/wdp_engine/src/clock_adequacy_adapter.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/wdp/clock_adequacy_adapter.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files implement the exact same types (ClockPacketError, NamedChainClockPacket, ClockAdequacyReceipt, ClockIntervalComparison, ClockCoarseningReceipt, ClockRefinementReceipt), functions (new, validate, evaluate_clock_adequacy, verify_clock_adequacy, comparisons, evaluate_clock_coarsening, verify_clock_coarsening, evaluate_clock_refinement, verify_clock_refinement), and 4 unit tests, with zero todo!() or unimplemented!() macros in either. The engine_wdp copy is canonical because it lives in the structured crate (engine/engine_wdp/Cargo.toml, referenced as engine_wdp::clock_adequacy_adapter even by wdp/examples/finite_derivations.rs) and adds module-level documentation, docstrings on NamedChainClockPacket, verify_clock_coarsening, and evaluate_clock_refinement, as well as the Origin/Claim/AuthorityEffect/Scope/Mutation Accounting metadata block. The wdp copy has no unique functions, types, or tests."
+    },
+    {
+      "cluster_id": "ND-22",
+      "domain": "normal_forms",
+      "current_canonical_file": "src/checks/normal_forms/src/domain/scalar.rs",
+      "target_canonical_file": "src/checks/normal_forms/src/domain/scalar.rs",
+      "duplicate_files_to_retire": [
+        "src/tfqm_import/qm/normal_forms/domain/scalar.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both files define the exact same `Scalar` enum (`Int(BigInt)`, `Rational(BigRational)`, `Float(f64)`), `Scalar::is_float`, `Scalar::to_rational`, and `From` impls (`i64`, `i32`, `BigInt`, `BigRational`, `f64`), with zero `todo!()`/`unimplemented!()` macros and no inline unit tests. `checks/normal_forms/src/domain/scalar.rs` is canonical because it lives in the primary `normal_forms` crate (full `simplex-normal-forms` port), and `tfqm_import/qm/normal_forms/domain/scalar.rs` explicitly states in its module doc comment that it was copied from `checks/normal_forms/src/domain/scalar.rs` with identical code and only a provenance note added."
+    },
+    {
+      "cluster_id": "ND-23",
+      "domain": "general_relativity",
+      "current_canonical_file": "src/tfqm_import/engine/engine_general_relativity/src/field_equation.rs",
+      "target_canonical_file": "src/omega_general_relativity/src/field_equation.rs",
+      "duplicate_files_to_retire": [
+        "src/omega_general_relativity/src/field_equation.rs"
+      ],
+      "unique_functions_to_merge": [],
+      "rationale": "Both 410-line files are identical in all types (ReggeFieldEquationResult, ReggeRelaxationResult, BoundaryRecord89c252ef, BoundaryError89c252ef), functions, docstrings, zero todo!()/unimplemented!() macros, and 3 unit tests, differing only in the line 246 Origin comment. tfqm_import/engine/engine_general_relativity/src/field_equation.rs is selected as canonical because it is actively compiled via pub mod field_equation in engine_general_relativity/src/lib.rs and depended on via [workspace.dependencies].engine_general_relativity by theory_of_finite_qm and engine_quantum_physics (note its crate is in [workspace].exclude with lib test=false/doctest=false), whereas omega_general_relativity/Cargo.toml (anomalon_regge_hinge) points [lib] to hinge.rs, which only includes certified_dihedral and metric_hinge_transport and does not compile src/field_equation.rs."
+    }
+  ],
+  "missing_candidate_triage": {
+    "missing_mod_candidates": {
+      "total": 209,
+      "counts_by_category": {
+        "conditional_verify_path_attr_or_stub": 2,
+        "false_positive_cross_crate_path_attr": 15,
+        "false_positive_flattened_filename_path_attr": 60,
+        "false_positive_integration_test_sibling_dir": 17,
+        "false_positive_renamed_path_attr": 6,
+        "false_positive_same_crate_path_attr": 105,
+        "genuinely_missing_confirmed": 4
+      },
+      "actionable_items": [
+        {
+          "category": "genuinely_missing_confirmed",
+          "source": "tfqm_import/engine/engine_state/src/published_series_agreement.rs",
+          "line": 244,
+          "mod": "historical_test_custody",
+          "stub_id": "STUB-05"
+        },
+        {
+          "category": "genuinely_missing_confirmed",
+          "source": "tfqm_import/engine/engine_wdp/src/lib.rs",
+          "line": 419,
+          "mod": "paper_derivation_controls",
+          "stub_id": "STUB-03"
+        },
+        {
+          "category": "genuinely_missing_confirmed",
+          "source": "tfqm_import/engine/tests/engine_wdp/derivation_controls/mod.rs",
+          "line": 22,
+          "mod": "prod_kernel_routing",
+          "stub_id": "STUB-04"
+        },
+        {
+          "category": "conditional_verify_path_attr_or_stub",
+          "source": "tfqm_import/linear_algebra/compositum_deg.rs",
+          "line": 6,
+          "mod": "irreducible",
+          "stub_id": "STUB-06"
+        },
+        {
+          "category": "conditional_verify_path_attr_or_stub",
+          "source": "tfqm_import/linear_algebra/cyclo_density.rs",
+          "line": 13,
+          "mod": "spectral_factor_binding",
+          "stub_id": "STUB-07"
+        },
+        {
+          "category": "genuinely_missing_confirmed",
+          "source": "tfqm_import/wdp/derivation_controls/mod.rs",
+          "line": 19,
+          "mod": "prod_kernel_routing",
+          "stub_id": "STUB-04"
+        }
+      ]
+    },
+    "missing_crate_import_candidates": {
+      "total": 374,
+      "counts_by_category": {
+        "build_artifact_noise": 4,
+        "cross_crate_import_rewire": 2,
+        "false_positive_crate_root_fn_macro_or_path_module": 190,
+        "false_positive_crate_root_type_or_const_reexport": 162,
+        "genuinely_missing_legacy_ascent_path": 2,
+        "module_alias_rewire_epk_engine": 14
+      },
+      "actionable_items": [
+        {
+          "category": "genuinely_missing_legacy_ascent_path",
+          "source": "homotopy_type_theory/src/a_infinity.rs",
+          "line": 3,
+          "head": "ascent",
+          "import": "use crate::ascent::lambdas::l097::linear::Parity;",
+          "stub_id": "STUB-01"
+        },
+        {
+          "category": "genuinely_missing_legacy_ascent_path",
+          "source": "homotopy_type_theory/src/quasi_category.rs",
+          "line": 43,
+          "head": "ascent",
+          "import": "use crate::ascent::lambdas::l176::simplicial_set::{Simplex, SimplicialSet};",
+          "stub_id": "STUB-02"
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "lggr/evaluation/adequacy.rs",
+          "line": 1,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::{BoundarySlice, CompositionRecord, TraceLedger, TraceRecord};",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "lggr/evaluation/bound_measurement.rs",
+          "line": 5,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::{ calculate_metrics, evaluator_gluing_defect, BoundarySlice, CompositionRecord, EpkError, EpkMetrics, GluingDefect, TraceLedger, };",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "lggr/evaluation/ledger.rs",
+          "line": 12,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::EpkMetrics;",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "lggr/evaluation/ledger.rs",
+          "line": 102,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::{calculate_metrics, CompositionRecord};",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "lggr/evaluation/prime_seam.rs",
+          "line": 7,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::GluingDefect;",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "lggr/evaluation/verdict.rs",
+          "line": 4,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::GluingDefect;",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "lggr/evaluation/verified_continuation_context_v2.rs",
+          "line": 6,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::{ calculate_metrics, evaluator_gluing_defect, BoundarySlice, CompositionRecord, EpkError, EpkMetrics, GluingDefect, TraceLedger, };",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "cross_crate_import_rewire",
+          "source": "quantum_physics/src/meron_time_refinement.rs",
+          "line": 30,
+          "head": "majorana_fock_algebra",
+          "import": "use crate::majorana_fock_algebra::{FockCarrier, MajoranaError};",
+          "rewire_to": "use engine_majorana::majorana_fock_algebra::{FockCarrier, MajoranaError};"
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "tfqm_import/engine/engine_local_green_global_red_lggr/src/adequacy.rs",
+          "line": 8,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::{BoundarySlice, CompositionRecord, TraceLedger, TraceRecord};",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "tfqm_import/engine/engine_local_green_global_red_lggr/src/bound_measurement.rs",
+          "line": 67,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::{ calculate_metrics, evaluator_gluing_defect, BoundarySlice, CompositionRecord, EpkError, EpkMetrics, GluingDefect, TraceLedger, };",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "tfqm_import/engine/engine_local_green_global_red_lggr/src/ledger.rs",
+          "line": 42,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::EpkMetrics;",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "tfqm_import/engine/engine_local_green_global_red_lggr/src/ledger.rs",
+          "line": 174,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::{calculate_metrics, CompositionRecord};",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "tfqm_import/engine/engine_local_green_global_red_lggr/src/prime_seam.rs",
+          "line": 47,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::GluingDefect;",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "tfqm_import/engine/engine_local_green_global_red_lggr/src/verdict.rs",
+          "line": 34,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::GluingDefect;",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "module_alias_rewire_epk_engine",
+          "source": "tfqm_import/engine/engine_local_green_global_red_lggr/src/verified_continuation_context_v2.rs",
+          "line": 51,
+          "head": "epk_engine",
+          "import": "use crate::epk_engine::{ calculate_metrics, evaluator_gluing_defect, BoundarySlice, CompositionRecord, EpkError, EpkMetrics, GluingDefect, TraceLedger, };",
+          "rewire_to": "Re-export `pub use crate::lggr_engine as epk_engine;` in src/lggr/evaluation/lib.rs or rename to `crate::lggr_engine`."
+        },
+        {
+          "category": "cross_crate_import_rewire",
+          "source": "tfqm_import/qm/discrete_time_stone.rs",
+          "line": 48,
+          "head": "number_theory",
+          "import": "use crate::number_theory::rational::sqrt_exact;",
+          "rewire_to": "use engine_number_theory::rational::sqrt_exact;"
+        }
+      ]
+    }
+  },
+  "stub_specs": [
+    {
+      "stub_id": "STUB-01",
+      "status": "confirmed_missing",
+      "owning_crate": "engine_kernel",
+      "owning_layer": "L0_core_utils",
+      "target_path": "src/core/kernel/src/parity.rs",
+      "referenced_by": [
+        {
+          "current_file": "src/homotopy_type_theory/src/a_infinity.rs",
+          "target_file": "src/higher_category_theory/src/a_infinity.rs",
+          "line": 3,
+          "original_import": "use crate::ascent::lambdas::l097::linear::Parity;",
+          "rewired_import": "use engine_kernel::parity::Parity;"
+        }
+      ],
+      "inferred_public_surface": {
+        "types": [
+          "#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)] pub enum Parity { Even, Odd }"
+        ],
+        "methods_and_functions": [
+          "pub const fn from_degree(deg: isize) -> Self",
+          "pub const fn sign(self) -> i64",
+          "pub const fn is_even(self) -> bool",
+          "pub const fn is_odd(self) -> bool",
+          "pub const fn flip(self) -> Self",
+          "pub const fn koszul_sign(a: isize, b: isize) -> i64"
+        ],
+        "trait_impls": [
+          "core::ops::Add for Parity",
+          "core::ops::BitXor for Parity",
+          "core::fmt::Display for Parity"
+        ]
+      },
+      "implementation_posture": "Implement total, zero-todo!() exact Z/2Z grading parity primitive in L0 engine_kernel and expose `pub mod parity;` in src/core/kernel/src/lib.rs.",
+      "verification_check": "Unit test checking Even+Even=Even, Even+Odd=Odd, Odd+Odd=Even, sign(Even)=1, sign(Odd)=-1, and koszul_sign(1,1)=-1; verify a_infinity.rs compiles against engine_kernel::parity::Parity."
+    },
+    {
+      "stub_id": "STUB-02",
+      "status": "confirmed_missing_legacy_path",
+      "owning_crate": "engine_higher_category_theory",
+      "owning_layer": "L3_hott_homology_higher_cat",
+      "target_path": "src/higher_category_theory/src/simplicial_compat.rs",
+      "referenced_by": [
+        {
+          "current_file": "src/homotopy_type_theory/src/quasi_category.rs",
+          "target_file": "src/higher_category_theory/src/quasi_category.rs",
+          "line": 43,
+          "original_import": "use crate::ascent::lambdas::l176::simplicial_set::{Simplex, SimplicialSet};",
+          "rewired_import": "use crate::simplicial_set::{Simplex, SimplicialSet};"
+        }
+      ],
+      "inferred_public_surface": {
+        "reused_canonical_types": [
+          "crate::simplicial_set::Simplex",
+          "crate::simplicial_set::SimplicialSet"
+        ],
+        "adapter_if_methods_diverge": [
+          "pub trait QuasiCategorySimplicialAdapter { fn face(&self, simplex: &Simplex, index: usize) -> Result<Simplex, crate::error::HigherCategoryError>; fn degeneracy(&self, simplex: &Simplex, index: usize) -> Result<Simplex, crate::error::HigherCategoryError>; }"
+        ]
+      },
+      "implementation_posture": "Relocate quasi_category.rs from homotopy_type_theory into higher_category_theory (L3c) to avoid any hott <-> higher_cat cycle; wire directly to existing crate::simplicial_set::{Simplex, SimplicialSet}, adding a fail-closed adapter in simplicial_compat.rs only if method signatures diverge at compile time.",
+      "verification_check": "Compile engine_higher_category_theory with quasi_category enabled and verify nerve_quasi_category + QuasiCategoryValidator pass without importing homotopy_type_theory cycles."
+    },
+    {
+      "stub_id": "STUB-03",
+      "status": "confirmed_missing",
+      "owning_crate": "engine_wdp",
+      "owning_layer": "L6_wdp_runtime_and_mub",
+      "target_path": "src/wdp_engine/src/paper_derivation_controls.rs",
+      "referenced_by": [
+        {
+          "current_file": "src/tfqm_import/engine/engine_wdp/src/lib.rs",
+          "target_file": "src/wdp_engine/src/lib.rs",
+          "line": 419,
+          "original_declaration": "mod paper_derivation_controls;"
+        }
+      ],
+      "inferred_public_surface": {
+        "types": [
+          "#[derive(Debug, Clone, PartialEq, Eq)] pub enum PaperDerivationControlError { UnimplementedControl { control_id: &'static str } }",
+          "#[derive(Debug, Clone, PartialEq, Eq)] pub struct PaperDerivationControlReceipt { pub control_id: String, pub status: String }"
+        ],
+        "methods_and_functions": [
+          "pub fn verify_paper_derivation_controls() -> Result<PaperDerivationControlReceipt, PaperDerivationControlError>"
+        ],
+        "trait_impls": [
+          "std::fmt::Display for PaperDerivationControlError",
+          "std::error::Error for PaperDerivationControlError"
+        ]
+      },
+      "implementation_posture": "Fail-closed stub returning Err(PaperDerivationControlError::UnimplementedControl { control_id: \"STUB-03:paper_derivation_controls\" }) until concrete derivation controls are reconstructed; never return silent Ok(()).",
+      "verification_check": "Negative-control test asserting verify_paper_derivation_controls() returns Err(UnimplementedControl) rather than silently passing."
+    },
+    {
+      "stub_id": "STUB-04",
+      "status": "confirmed_missing",
+      "owning_crate": "engine_wdp",
+      "owning_layer": "L6_wdp_runtime_and_mub",
+      "target_path": "src/wdp_engine/tests/derivation_controls/prod_kernel_routing.rs",
+      "referenced_by": [
+        {
+          "current_file": "src/tfqm_import/engine/tests/engine_wdp/derivation_controls/mod.rs",
+          "target_file": "src/wdp_engine/tests/derivation_controls/mod.rs",
+          "line": 22,
+          "original_declaration": "mod prod_kernel_routing;"
+        },
+        {
+          "current_file": "src/tfqm_import/wdp/derivation_controls/mod.rs",
+          "target_file": "RETIRED (merged into src/wdp_engine/tests/derivation_controls/mod.rs)",
+          "line": 19,
+          "original_declaration": "mod prod_kernel_routing;"
+        }
+      ],
+      "inferred_public_surface": {
+        "types": [
+          "Uses parent module's ControlDagError (from derivation_controls/mod.rs)"
+        ],
+        "methods_and_functions": [
+          "pub fn verify_prod_kernel_routing() -> Result<(), &'static str>",
+          "#[test] #[ignore = \"STUB-04: pending reconstruction of prod_kernel_routing witness\"] fn prod_kernel_routing_control_placeholder()"
+        ]
+      },
+      "implementation_posture": "Explicitly #[ignore]d fail-closed test stub whose body panics/fails via Err(\"STUB-04: prod_kernel_routing witness not yet reconstructed\") if run un-ignored, preventing vacuous green tests.",
+      "verification_check": "Check cargo test --no-run compiles derivation_controls/mod.rs cleanly and that running the ignored test explicitly fails until implemented."
+    },
+    {
+      "stub_id": "STUB-05",
+      "status": "confirmed_missing_option_a_runtime",
+      "owning_crate": "engine_state",
+      "owning_layer": "L6_wdp_runtime_and_mub",
+      "target_path": "src/runtime/state/src/published_series_agreement/historical_test_custody.rs",
+      "referenced_by": [
+        {
+          "current_file": "src/tfqm_import/engine/engine_state/src/published_series_agreement.rs",
+          "target_file": "src/runtime/state/src/published_series_agreement.rs",
+          "line": 244,
+          "original_declaration": "mod historical_test_custody;"
+        }
+      ],
+      "inferred_public_surface": {
+        "types": [
+          "Uses super::PublishedSeriesAgreementPacketV1 and crate::research_program_common::ResearchProgramCommonError"
+        ],
+        "methods_and_functions": [
+          "pub fn verify_historical_test_custody(packet: &super::PublishedSeriesAgreementPacketV1) -> Result<(), &'static str>"
+        ]
+      },
+      "implementation_posture": "Fail-closed stub returning Err(\"STUB-05: historical_test_custody fixtures not yet reconstructed\") under Option A (retained in src/runtime/state). Omit if engine_state is later retired to Anomalon.",
+      "verification_check": "Negative-control test confirming verify_historical_test_custody fails closed rather than certifying unverified custody."
+    },
+    {
+      "stub_id": "STUB-06",
+      "status": "conditional_verify_path_attr_before_stub",
+      "owning_crate": "algebraic_fields",
+      "owning_layer": "L1_linalg_and_arithmetic",
+      "target_path": "src/algebraic_fields/src/irreducible.rs",
+      "referenced_by": [
+        {
+          "current_file": "src/tfqm_import/linear_algebra/compositum_deg.rs",
+          "target_file": "src/algebraic_fields/src/compositum_deg.rs",
+          "line": 6,
+          "original_declaration": "mod irreducible;"
+        }
+      ],
+      "pre_stub_check": "Inspect line 5 of compositum_deg.rs during execution: if #[path = \"splitting_deg.rs\"] (or another existing sibling file) is present, wire via normal module import instead of creating a stub. Note splitting_deg.rs already defines `fn irreducible(certificate: &Value, monic: &[E], d: u64) -> Result<()>`.",
+      "inferred_public_surface": {
+        "methods_and_functions": [
+          "pub fn verify_irreducible(certificate: &serde_json::Value, monic: &[super::E], degree: u64) -> Result<(), String>"
+        ]
+      },
+      "implementation_posture": "Only materialize if no #[path] attribute resolves mod irreducible; if materialized, fail closed with Err(\"STUB-06: irreducible verifier unimplemented\".to_string()).",
+      "verification_check": "Confirm compositum_deg.rs compiles in src/algebraic_fields with zero unresolved mod errors."
+    },
+    {
+      "stub_id": "STUB-07",
+      "status": "conditional_verify_path_attr_before_stub",
+      "owning_crate": "algebraic_fields",
+      "owning_layer": "L1_linalg_and_arithmetic",
+      "target_path": "src/algebraic_fields/src/spectral_factor_binding.rs",
+      "referenced_by": [
+        {
+          "current_file": "src/tfqm_import/linear_algebra/cyclo_density.rs",
+          "target_file": "src/algebraic_fields/src/cyclo_density.rs",
+          "line": 13,
+          "original_declaration": "mod spectral_factor_binding;"
+        }
+      ],
+      "pre_stub_check": "Inspect line 12 of cyclo_density.rs during execution: sibling file spectral_factors.rs (14,656 B) is the likely #[path] target (matching polynomial_roots -> poly_roots.rs on line 11).",
+      "inferred_public_surface": {
+        "methods_and_functions": [
+          "pub fn verify_spectral_factor_binding(input: &serde_json::Value) -> Result<(), String>"
+        ]
+      },
+      "implementation_posture": "Only materialize if no #[path] attribute resolves mod spectral_factor_binding; if materialized, fail closed with Err(\"STUB-07: spectral_factor_binding unimplemented\".to_string()).",
+      "verification_check": "Confirm cyclo_density.rs compiles in src/algebraic_fields with zero unresolved mod errors."
+    }
+  ],
+  "dag_verification": {
+    "target_crate_count": 87,
+    "discovered_existing_crates": 95,
+    "uncovered_existing_crates": 0,
+    "kahn_visited": 87,
+    "cycle_count": 0,
+    "upward_normal_or_dev_edges": 0,
+    "tfqm_import_target_paths": 0,
+    "quarantine_groups_mapped": 29,
+    "near_duplicate_clusters_mapped": 23,
+    "missing_mod_triage_total": 209,
+    "missing_crate_import_triage_total": 374,
+    "stub_specs_count": 7
+  }
+}

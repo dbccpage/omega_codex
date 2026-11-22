@@ -24,6 +24,7 @@ pub mod derivation_dag_witnesses;
 pub mod hermitian_spectral;
 pub mod instruments;
 pub mod quantum_regge_bridge;
+pub mod regge_walk;
 pub mod separating_predictions;
 
 // --- Quantum-foundations source papers, implemented exactly (see

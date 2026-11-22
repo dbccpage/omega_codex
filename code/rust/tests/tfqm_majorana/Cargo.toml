@@ -13,7 +13,7 @@ name = "majorana_parity_algebra"
 path = "majorana_parity_algebra.rs"
 
 [dev-dependencies]
-engine_majorana = { path = "../../src/tfqm_import/engine/engine_majorana" }
+engine_majorana = { path = "../../src/majorana" }
 engine_fusion_categories = { path = "../../src/fusion_categories" }
 engine_homology = { path = "../../src/homology" }
 engine_lie_theory = { path = "../../src/lie_theory" }

@@ -170,9 +170,26 @@ mod so2_tests {
     }
 }
 
-#[cfg(feature = "tfqm-errors")]
-impl From<tfqm_linear_algebra::linear_algebra::ExactFieldError> for lorentz::LorentzError {
-    fn from(error: tfqm_linear_algebra::linear_algebra::ExactFieldError) -> Self {
-        Self::Matrix(tfqm_linear_algebra::provider::provider_error(error))
+impl From<algebraic_fields::linear_algebra::ExactFieldError> for lorentz::LorentzError {
+    fn from(error: algebraic_fields::linear_algebra::ExactFieldError) -> Self {
+        Self::Matrix(algebraic_fields::provider::provider_error(error))
+    }
+}
+
+#[cfg(test)]
+mod algebraic_fields_error_tests {
+    use super::lorentz::LorentzError;
+
+    #[test]
+    fn exact_field_error_translates_to_lorentz_matrix_error() {
+        let local = algebraic_fields::linear_algebra::ExactFieldError::Singular { rank: 1, size: 2 };
+        let converted = LorentzError::from(local);
+        assert!(matches!(
+            converted,
+            LorentzError::Matrix(linear_algebra::exact_field::ExactFieldError::Singular {
+                rank: 1,
+                size: 2
+            })
+        ));
     }
 }

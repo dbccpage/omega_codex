@@ -29,6 +29,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "algebraic_fields"
+version = "0.1.0"
+dependencies = [
+ "blake3",
+ "engine_number_theory",
+ "linear_algebra",
+ "nalgebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "serde_json",
+ "thiserror",
+]
+
+[[package]]
 name = "anyhow"
 version = "1.0.104"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -540,6 +557,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "e2e_campaign"
+version = "0.1.0"
+dependencies = [
+ "algebraic_fields",
+ "engine_category_theory",
+ "engine_finite_probability",
+ "engine_higher_category_theory",
+ "engine_holonomy",
+ "engine_kernel",
+ "engine_quantum_physics",
+ "lggr_evaluation",
+ "linear_algebra",
+ "num-bigint",
+ "num-rational",
+ "omega_general_relativity",
+]
+
+[[package]]
 name = "either"
 version = "1.19.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -611,13 +646,24 @@ dependencies = [
 ]
 
 [[package]]
+name = "energy_slope_harness"
+version = "0.1.0"
+dependencies = [
+ "num-traits",
+ "omega_codex_kernels",
+ "serde_json",
+]
+
+[[package]]
 name = "engine_category_theory"
 version = "0.1.0"
 dependencies = [
  "anyhow",
+ "linear_algebra",
  "num-rational",
  "num-traits",
  "serde",
+ "thiserror",
 ]
 
 [[package]]
@@ -637,6 +683,7 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
+ "syn 2.0.119",
  "thiserror",
 ]
 
@@ -657,7 +704,6 @@ dependencies = [
  "engine_functional",
  "engine_kernel",
  "engine_policy",
- "engine_solvers",
  "engine_types",
  "erased-serde",
  "linear_algebra",
@@ -672,32 +718,21 @@ dependencies = [
 ]
 
 [[package]]
-name = "engine_epk"
+name = "engine_finite_probability"
 version = "0.1.0"
 dependencies = [
- "blake3",
- "engine_functional",
- "engine_holonomy",
- "engine_homology",
+ "engine_combinatorics",
  "engine_kernel",
- "engine_policy",
- "engine_replay",
- "engine_types",
+ "engine_number_theory",
+ "governance",
  "linear_algebra",
  "num-bigint",
+ "num-integer",
  "num-rational",
  "num-traits",
  "serde",
  "serde_json",
- "sha2",
  "thiserror",
-]
-
-[[package]]
-name = "engine_finite_probability"
-version = "0.1.0"
-dependencies = [
- "tfqm_finite_probability",
 ]
 
 [[package]]
@@ -738,24 +773,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "engine_general_relativity"
-version = "0.1.0"
-dependencies = [
- "engine_holonomy",
- "engine_homology",
- "engine_lie_theory",
- "engine_number_theory",
- "linear_algebra",
- "num-bigint",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "tfqm_linear_algebra",
- "thiserror",
-]
-
-[[package]]
 name = "engine_higher_category_theory"
 version = "0.1.0"
 dependencies = [
@@ -775,13 +792,16 @@ dependencies = [
 name = "engine_holonomy"
 version = "0.1.0"
 dependencies = [
+ "engine_functional",
  "engine_homology",
  "engine_kernel",
+ "governance",
  "linear_algebra",
  "num-bigint",
  "num-rational",
  "num-traits",
  "serde",
+ "serde_json",
  "sha2",
  "tempfile",
  "thiserror",
@@ -791,11 +811,10 @@ dependencies = [
 name = "engine_homology"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "blake3",
- "engine_contracts",
  "engine_functional",
  "engine_homotopy_type_theory",
- "engine_majorana",
  "engine_number_theory",
  "hex",
  "linear_algebra",
@@ -807,7 +826,6 @@ dependencies = [
  "serde",
  "serde_json",
  "sha2",
- "tfqm_linear_algebra",
  "thiserror",
 ]
 
@@ -840,6 +858,7 @@ dependencies = [
 name = "engine_lie_theory"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "engine_category_theory",
  "engine_number_theory",
  "linear_algebra",
@@ -847,7 +866,6 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
- "tfqm_linear_algebra",
  "thiserror",
 ]
 
@@ -897,6 +915,7 @@ dependencies = [
  "num-rational",
  "num-traits",
  "serde",
+ "serde_json",
 ]
 
 [[package]]
@@ -937,12 +956,12 @@ version = "0.1.0"
 dependencies = [
  "blake3",
  "engine_certifiers",
- "engine_epk",
  "engine_functional",
  "engine_homotopy_type_theory",
  "engine_policy",
  "engine_types",
  "engine_wdp",
+ "lggr_evaluation",
  "num-bigint",
  "num-rational",
  "num-traits",
@@ -955,7 +974,6 @@ dependencies = [
 name = "engine_policy"
 version = "0.1.0"
 dependencies = [
- "engine_contracts",
  "engine_functional",
  "engine_kernel",
  "hex",
@@ -964,9 +982,7 @@ dependencies = [
  "num-traits",
  "serde",
  "serde_json",
- "serde_yaml",
  "sha2",
- "tempfile",
  "thiserror",
  "unicode-normalization",
 ]
@@ -997,7 +1013,6 @@ dependencies = [
  "engine_finite_probability",
  "engine_functional",
  "engine_fusion_categories",
- "engine_general_relativity",
  "engine_holonomy",
  "engine_homology",
  "engine_kernel",
@@ -1013,6 +1028,7 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
+ "omega_general_relativity",
  "proptest",
  "serde",
  "serde_json",
@@ -1085,7 +1101,6 @@ dependencies = [
  "blake3",
  "engine_category_theory",
  "engine_combinatorics",
- "engine_epk",
  "engine_functional",
  "engine_holonomy",
  "engine_homology",
@@ -1096,6 +1111,7 @@ dependencies = [
  "engine_replay",
  "engine_types",
  "hex",
+ "lggr_evaluation",
  "linear_algebra",
  "nalgebra",
  "num-bigint",
@@ -1185,10 +1201,8 @@ dependencies = [
  "engine_category_theory",
  "engine_certifiers",
  "engine_combinatorics",
- "engine_epk",
  "engine_finite_probability",
  "engine_functional",
- "engine_general_relativity",
  "engine_holonomy",
  "engine_homology",
  "engine_homotopy_type_theory",
@@ -1202,11 +1216,13 @@ dependencies = [
  "engine_types",
  "engine_wire_primitives",
  "hex",
+ "lggr_evaluation",
  "linear_algebra",
  "nalgebra",
  "num-bigint",
  "num-rational",
  "num-traits",
+ "omega_general_relativity",
  "serde",
  "serde_json",
  "sha2",
@@ -1255,6 +1271,14 @@ name = "find-msvc-tools"
 version = "0.1.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1c66915cc5391097de7a2b0b972e8505aa33c0df401fd3a6811dbdb32881ba48"
+
+[[package]]
+name = "first_things_review"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
+ "sha2",
+]
 
 [[package]]
 name = "fixedbitset"
@@ -1578,11 +1602,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "least_action_replay"
+version = "0.1.0"
+dependencies = [
+ "governance",
+ "serde_json",
+]
+
+[[package]]
 name = "lggr_derivations"
 version = "0.1.0"
 dependencies = [
  "engine_functional",
  "engine_number_theory",
+ "lggr_evaluation",
  "linear_algebra",
  "num-bigint",
  "num-rational",
@@ -1590,7 +1623,29 @@ dependencies = [
  "omega_codex_kernels",
  "serde_json",
  "sha2",
- "tfqm_local_green_global_red_lggr",
+]
+
+[[package]]
+name = "lggr_evaluation"
+version = "0.1.0"
+dependencies = [
+ "blake3",
+ "engine_functional",
+ "engine_holonomy",
+ "engine_homology",
+ "engine_kernel",
+ "engine_policy",
+ "engine_replay",
+ "engine_types",
+ "governance",
+ "linear_algebra",
+ "num-bigint",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "serde_json",
+ "sha2",
+ "thiserror",
 ]
 
 [[package]]
@@ -1609,7 +1664,6 @@ checksum = "b6d2cec3eae94f9f509c767b45932f1ada8350c4bdb85af2fcab4a3c14807981"
 name = "linear_algebra"
 version = "0.1.0"
 dependencies = [
- "engine_category_theory",
  "engine_combinatorics",
  "nalgebra",
  "num-bigint",
@@ -1926,6 +1980,24 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
+]
+
+[[package]]
+name = "omega_general_relativity"
+version = "0.1.0"
+dependencies = [
+ "algebraic_fields",
+ "engine_holonomy",
+ "engine_homology",
+ "engine_lie_theory",
+ "engine_number_theory",
+ "linear_algebra",
+ "num-bigint",
+ "num-rational",
+ "num-traits",
+ "serde",
+ "serde_json",
+ "thiserror",
 ]
 
 [[package]]
@@ -2785,6 +2857,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "tfqm_auth_incompleteness"
+version = "0.1.0"
+dependencies = [
+ "governance",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tempfile",
+]
+
+[[package]]
 name = "tfqm_chsh_norm_admission"
 version = "0.1.0"
 dependencies = [
@@ -2803,24 +2886,6 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
-]
-
-[[package]]
-name = "tfqm_finite_probability"
-version = "0.1.0"
-dependencies = [
- "engine_combinatorics",
- "engine_kernel",
- "engine_number_theory",
- "governance",
- "linear_algebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "thiserror",
 ]
 
 [[package]]
@@ -2860,65 +2925,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tfqm_holonomy"
-version = "0.1.0"
-dependencies = [
- "engine_functional",
- "engine_homology",
- "engine_kernel",
- "governance",
- "linear_algebra",
- "num-bigint",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "sha2",
- "tempfile",
- "thiserror",
-]
-
-[[package]]
-name = "tfqm_linear_algebra"
-version = "0.1.0"
-dependencies = [
- "blake3",
- "engine_number_theory",
- "linear_algebra",
- "nalgebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "thiserror",
-]
-
-[[package]]
-name = "tfqm_local_green_global_red_lggr"
-version = "0.1.0"
-dependencies = [
- "blake3",
- "engine_functional",
- "engine_homology",
- "engine_kernel",
- "engine_policy",
- "engine_replay",
- "engine_types",
- "governance",
- "linear_algebra",
- "num-bigint",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "sha2",
- "tfqm_holonomy",
- "thiserror",
-]
-
-[[package]]
 name = "tfqm_mub"
 version = "0.1.0"
 dependencies = [
@@ -2951,6 +2957,16 @@ dependencies = [
 ]
 
 [[package]]
+name = "tfqm_ravera_dfm"
+version = "0.1.0"
+dependencies = [
+ "num-bigint",
+ "num-rational",
+ "num-traits",
+ "serde_json",
+]
+
+[[package]]
 name = "tfqm_tensor_composition"
 version = "0.1.0"
 dependencies = [
@@ -2958,6 +2974,13 @@ dependencies = [
  "num-bigint",
  "num-rational",
  "num-traits",
+]
+
+[[package]]
+name = "tfqm_three_role_gate"
+version = "0.1.0"
+dependencies = [
+ "serde_json",
 ]
 
 [[package]]
@@ -2990,9 +3013,9 @@ dependencies = [
  "engine_category_theory",
  "engine_certifiers",
  "engine_combinatorics",
- "engine_epk",
+ "engine_finite_probability",
  "engine_functional",
- "engine_general_relativity",
+ "engine_holonomy",
  "engine_homology",
  "engine_homotopy_type_theory",
  "engine_kernel",
@@ -3007,17 +3030,16 @@ dependencies = [
  "engine_wire_primitives",
  "governance",
  "hex",
+ "lggr_evaluation",
  "linear_algebra",
  "nalgebra",
  "num-bigint",
  "num-rational",
  "num-traits",
+ "omega_general_relativity",
  "serde",
  "serde_json",
  "sha2",
- "tfqm_finite_probability",
- "tfqm_holonomy",
- "tfqm_local_green_global_red_lggr",
  "thiserror",
 ]
 
@@ -3025,12 +3047,13 @@ dependencies = [
 name = "theory_of_finite_qm"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "blake3",
  "engine_category_theory",
  "engine_combinatorics",
+ "engine_finite_probability",
  "engine_functional",
  "engine_fusion_categories",
- "engine_general_relativity",
  "engine_higher_category_theory",
  "engine_holonomy",
  "engine_homology",
@@ -3048,21 +3071,19 @@ dependencies = [
  "engine_types",
  "governance",
  "hex",
+ "lggr_evaluation",
  "linear_algebra",
  "nalgebra",
  "num-bigint",
  "num-integer",
  "num-rational",
  "num-traits",
+ "omega_general_relativity",
  "proptest",
  "serde",
  "serde_json",
  "sha2",
- "tfqm_finite_probability",
  "tfqm_fsp",
- "tfqm_holonomy",
- "tfqm_linear_algebra",
- "tfqm_local_green_global_red_lggr",
  "tfqm_mub",
  "tfqm_wdp",
  "thiserror",

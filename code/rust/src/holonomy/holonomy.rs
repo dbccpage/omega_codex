@@ -1,3 +1,8 @@
+//! Path holonomy, loop products, Wilson loop traces, and topological cycle pairings.
+//!
+//! AuthorityEffect: None.
+//! Governing Rule: RULE[user_global] (Ordered product evaluation, Zero-Float Law).
+
 use crate::connection::DiscreteConnection;
 use crate::error::HolonomyError;
 use crate::graph::CellComplex;

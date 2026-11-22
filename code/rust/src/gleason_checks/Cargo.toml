@@ -25,4 +25,4 @@ hex = "0.4"
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../tfqm_import/governance" }
+governance = { path = "../governance" }

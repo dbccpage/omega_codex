@@ -1,0 +1,1 @@
+Check each step that changes the carrier of a conclusion. Give the concrete witnesses for each failed term. Keep a conditional theorem available on the terms that justify it.

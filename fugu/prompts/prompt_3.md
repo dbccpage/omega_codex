@@ -1,0 +1,2 @@
+Make the quantum and classical accounts disagree on one receipt.
+Start at the three-register GHZ cut in PR #444. Extend the available measurements as little as possible so that the quantum prediction exceeds a proved bound for local classical devices with arbitrary shared randomness. State when the settings are chosen, when communication stops, and what each site records. Give the exact winning probabilities. Under your stated measurement menu, prove minimality or exhibit a smaller test. Account explicitly for the travelling probe in the original protocol.

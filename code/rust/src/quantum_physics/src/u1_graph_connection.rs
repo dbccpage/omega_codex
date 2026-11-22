@@ -280,15 +280,15 @@ impl Eq for U1Connection {}
 
 fn scalar_from_native(z: &GaussianRational<Rational>) -> GaussianRat {
     GaussianRat {
-        re: z.re.clone(),
-        im: z.im.clone(),
+        re: z.real().clone(),
+        im: z.imag().clone(),
     }
 }
 fn matrix_from_native(m: FieldMatrix<GaussianRational<Rational>>) -> BasicMatrix<GaussianRat> {
     BasicMatrix::from_row_major(
-        m.rows,
-        m.cols,
-        m.data.iter().map(scalar_from_native).collect(),
+        m.rows(),
+        m.cols(),
+        m.as_slice().iter().map(scalar_from_native).collect(),
     )
     .checked_invariant_aff0d000("sovereign holonomy validates its matrix shape")
 }
@@ -302,7 +302,8 @@ impl U1Connection {
         let scalars = values
             .iter()
             .map(|z| GaussianRational::new(z.re.clone(), z.im.clone()))
-            .collect();
+            .collect::<Result<Vec<_>, _>>()
+            .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
         let native = EdgeConnection::from_scalars(packet.complex(), scalars)
             .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
         Ok(Self {
@@ -381,11 +382,8 @@ impl U1Connection {
             .values
             .iter()
             .map(|g| {
-                FieldMatrix::try_new(
-                    1,
-                    1,
-                    vec![GaussianRational::new(g.re.clone(), g.im.clone())],
-                )
+                let scalar = GaussianRational::new(g.re.clone(), g.im.clone())?;
+                FieldMatrix::try_new(1, 1, vec![scalar])
             })
             .collect::<Result<Vec<_>, _>>()
             .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
@@ -394,7 +392,7 @@ impl U1Connection {
             .gauge_transform(packet.complex(), &matrices)
             .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
         let values = (0..fixed.edge_count())
-            .map(|e| fixed.value(e).map(|m| scalar_from_native(m.get(0, 0))))
+            .map(|e| fixed.value(e).and_then(|m| m.get(0, 0).map(scalar_from_native)))
             .collect::<Result<Vec<_>, _>>()
             .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
         Self::new(packet, values)
@@ -409,7 +407,10 @@ impl U1Connection {
         if end != walk.end() {
             return Err(U1GaugeError::ForeignWalk);
         }
-        Ok(scalar_from_native(m.get(0, 0)))
+        let z = m
+            .get(0, 0)
+            .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
+        Ok(scalar_from_native(z))
     }
 
     /// `Hol_A(gamma)` for a closed walk of `packet`; an open walk, a walk of
@@ -432,7 +433,10 @@ impl U1Connection {
             .native
             .loop_holonomy(packet.complex(), walk.start(), walk.steps())
             .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
-        Ok(scalar_from_native(m.get(0, 0)))
+        let z = m
+            .get(0, 0)
+            .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
+        Ok(scalar_from_native(z))
     }
 
     /// `Delta_A = D_A^* W D_A` with the packet's positive edge weights.
@@ -449,7 +453,8 @@ impl U1Connection {
             .weights()
             .iter()
             .map(|w| GaussianRational::new(w.clone(), Rational::zero()))
-            .collect::<Vec<_>>();
+            .collect::<Result<Vec<_>, _>>()
+            .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
         self.native
             .connection_laplacian(packet.complex(), &weights)
             .map(matrix_from_native)
@@ -488,12 +493,10 @@ impl U1Connection {
         let mut connection = DiscreteConnection::new(1, OperationLimits::holonomy());
         for (e, a) in self.values.iter().enumerate() {
             let edge = &complex.edges[e];
-            let matrix = FieldMatrix::try_new(
-                1,
-                1,
-                vec![GaussianRational::new(a.re.clone(), a.im.clone())],
-            )
-            .map_err(|err| U1GaugeError::Holonomy(err.to_string()))?;
+            let scalar = GaussianRational::new(a.re.clone(), a.im.clone())
+                .map_err(|err| U1GaugeError::Holonomy(err.to_string()))?;
+            let matrix = FieldMatrix::try_new(1, 1, vec![scalar])
+                .map_err(|err| U1GaugeError::Holonomy(err.to_string()))?;
             connection
                 .set_connection(&edge.source, &edge.target, matrix)
                 .map_err(|err| U1GaugeError::Holonomy(err.to_string()))?;
@@ -523,8 +526,10 @@ impl U1Connection {
         let cycle: Vec<String> = cycle.iter().map(|s| s.to_string()).collect();
         let m = compute_loop_holonomy(&connection, &cycle)
             .map_err(|err| U1GaugeError::Holonomy(err.to_string()))?;
-        let z = m.get(0, 0).clone();
-        Ok(GaussianRat { re: z.re, im: z.im })
+        let z = m
+            .get(0, 0)
+            .map_err(|err| U1GaugeError::Holonomy(err.to_string()))?;
+        Ok(scalar_from_native(z))
     }
 }
 

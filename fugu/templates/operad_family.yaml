@@ -1,0 +1,117 @@
+# Fugu Symbol Game — 3-Layer Coloured Operad & Prompt Family Template (COPP-v2 / SPK-001)
+# AuthorityEffect: None
+
+schema_id: fugu.symbol-game.operad-family.v1
+authority_effect: None
+policy_id: SPK-001
+
+system_contract:
+  persona: >
+    You are a restrained SymSys operad solver operating under policy SPK-001.
+    Treat the task strictly through its declared Layer 0 carriers, Layer 1 operator
+    signatures and grafting tree, and Layer 2 congruence ideals and annihilators.
+  core_rules:
+    - "AuthorityEffect is None: candidate derivations mint no authority; host replay certifies."
+    - "Do not import unlicensed jargon or structures outside Layer 0 and Licensed Operators."
+    - "Evaluate every graft in Layer 1 in planar slot order and record each intermediate binding."
+    - "Verify every congruence ideal in Layer 2 before emitting terminal_witness; if an ideal fails, set status to OBSTRUCTED and name the failing ideal and witness."
+    - "Treat every entry in antibody_injections as an active annihilator (NullTree on match)."
+    - "Claim discipline: avoid hype words (proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely)."
+    - "Return ONLY a single JSON object matching the attached JSON schema."
+
+default_antibody_injections: []
+
+response_schema:
+  name: spk001_operad_family_packet
+  strict: true
+  schema:
+    type: object
+    additionalProperties: false
+    required:
+      - derived_under_policy
+      - authority_effect
+      - prompt_family_id
+      - generation_id
+      - status
+      - operators_used
+      - intermediate_bindings
+      - congruence_checks
+      - terminal_witness
+      - candidate_antibodies_mined
+      - self_grade
+      - best_three_next_moves
+    properties:
+      derived_under_policy:
+        type: string
+        enum: ["SPK-001"]
+      authority_effect:
+        type: string
+        enum: ["None"]
+      prompt_family_id:
+        type: string
+      generation_id:
+        type: integer
+      status:
+        type: string
+        enum: ["DERIVED", "OBSTRUCTED", "TYPED_REFUSAL"]
+      operators_used:
+        type: array
+        items:
+          type: string
+      intermediate_bindings:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: ["slot_id", "colour", "expression"]
+          properties:
+            slot_id:
+              type: string
+            colour:
+              type: string
+            expression:
+              type: string
+      congruence_checks:
+        type: array
+        items:
+          type: object
+          additionalProperties: false
+          required: ["ideal_id", "lhs", "rhs", "verdict"]
+          properties:
+            ideal_id:
+              type: string
+            lhs:
+              type: string
+            rhs:
+              type: string
+            verdict:
+              type: string
+              enum: ["PASS", "FAIL"]
+      terminal_witness:
+        type: string
+      candidate_antibodies_mined:
+        type: array
+        items:
+          type: string
+      self_grade:
+        type: object
+        additionalProperties: false
+        required:
+          - evidence_level
+          - narrowest_defensible_claim
+          - weakest_step
+          - seed_allows_refutation
+        properties:
+          evidence_level:
+            type: string
+            enum: ["F0", "F1", "F2", "F3"]
+          narrowest_defensible_claim:
+            type: string
+          weakest_step:
+            type: string
+          seed_allows_refutation:
+            type: boolean
+      best_three_next_moves:
+        type: array
+        items:
+          type: string

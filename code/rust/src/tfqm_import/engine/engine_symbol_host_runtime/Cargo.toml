@@ -16,14 +16,14 @@ doctest = false
 
 [dependencies]
 linear_algebra = { path = "../../../linear_algebra" }
-engine_kernel = { path = "../engine_kernel" }
+engine_kernel = { path = "../../../core/kernel" }
 engine_operad_theory = { path = "../../../operad_theory" }
-engine_prompt_evolution = { path = "../engine_prompt_evolution" }
+engine_prompt_evolution = { path = "../../../runtime/prompt_evolution" }
 engine_wdp = { path = "../engine_wdp" }
 engine_functional = { path = "../../../functional" }
 engine_quantum_physics = { path = "../../../quantum_physics" }
 engine_homology = { path = "../../../homology" }
-engine_holonomy = { path = "../../../discrete_holonomy" }
+engine_holonomy = { path = "../../../holonomy" }
 engine_runtime = { path = "../engine_runtime" }
 num-bigint = "0.4"
 num-rational = { version = "0.4", features = ["num-bigint"] }

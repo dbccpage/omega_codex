@@ -2,6 +2,8 @@
 
 **Grade 5 · Open proof obligation · Six-month research program**
 
+[Current campaign results, counterexamples and replay commands](campaign.md)
+
 Two ways of identifying the XOR presentation with itself have different effects. One fixes `false` and the other sends it to `true`. Can an identity judgment built from R7’s own rules represent both, and exactly the structure-preserving isomorphisms between presentations?
 
 ## Starting evidence and terms

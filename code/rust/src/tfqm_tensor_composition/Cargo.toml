@@ -15,4 +15,4 @@ num-traits = "0.2"
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../tfqm_import/governance" }
+governance = { path = "../governance" }

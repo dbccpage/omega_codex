@@ -1,3 +1,68 @@
+//! Gauge fixing on a spanning forest, pure-gauge decisions, holonomy verdicts
+//! and the count of flat gauge classes with values in a finite cyclic group.
+//!
+//! # Conventions
+//!
+//! A connection assigns to every oriented edge `e = (s, t)` an invertible
+//! matrix `U_e`, the transport along `e` from `s` to `t`; traversing `e`
+//! backwards transports by `U_e^{-1}`. The transport along a walk is the
+//! path-ordered product `M_k ... M_1` of its step matrices, as in
+//! [`crate::holonomy::compute_path_holonomy`]. A vertex gauge
+//! `g : V -> GL(d)` acts by `U'_e = g(t) U_e g(s)^{-1}`, as in
+//! [`DiscreteConnection::apply_gauge_transformation`]. Every entry point is
+//! generic over an [`ExactScalar`] field, so one algorithm serves `Q`,
+//! `Q(i)` with `1 x 1` matrices (`U(1)`), and non-abelian fibres such as
+//! quaternion or permutation matrices.
+//!
+//! # Edge-indexed connections
+//!
+//! [`DiscreteConnection`] is keyed by `(source, target)` and treats the
+//! opposite pair as the inverse, so two edges joining the same vertices in
+//! opposite directions (legal in a [`CellComplex`], and unavoidable on a
+//! periodic lattice with two sites in one direction) cannot carry independent
+//! values in it. [`EdgeConnection`] is keyed by edge index and can. The
+//! `DiscreteConnection` entry points refuse such complexes with
+//! [`HolonomyError::AntiparallelEdges`] rather than guess.
+//!
+//! # Tree gauge
+//!
+//! [`tree_gauge_indexed`] (and [`tree_gauge`] for a `DiscreteConnection`)
+//! fixes the gauge on a breadth-first spanning forest: roots in vertex order
+//! with `g(root) = 1`, vertices discovered along edges in increasing edge
+//! order, and `g(v) = T(v)^{-1}` where `T(v)` is the transport from the root
+//! of the component of `v` to `v` along the tree. The gauge transform then
+//! equals `1` on every tree edge, and on any other edge `e = (s, t)` it is
+//!
+//! ```text
+//! R_e = g(t) U_e g(s)^{-1} = T(t)^{-1} U_e T(s),
+//! ```
+//!
+//! the holonomy of the fundamental cycle of `e` based at the root: up the tree
+//! to `s`, along `e`, back down the tree from `t`. This is the edge value
+//! conjugated by the transports along the tree paths, so it is correct for
+//! non-abelian fibres; based at another vertex the same loop has the holonomy
+//! `T(s) R_e T(s)^{-1}`. The connection is pure gauge exactly when every `R_e`
+//! is the identity, and then `h(v) = T(v)` satisfies `U_e = h(t) h(s)^{-1}`.
+//!
+//! Two connections with equal residuals are gauge equivalent with the gauge
+//! `T_b(v) g_a(v)`. For a fibre of dimension `> 1` a difference of residuals
+//! does not settle the question, because a gauge that is constant on a
+//! component also conjugates the residuals; [`gauge_equivalence`] reports a
+//! proved inequivalence only when a conjugation invariant (trace or
+//! determinant of a residual) differs, and otherwise says it is undetermined.
+//!
+//! # Flat classes with cyclic values
+//!
+//! With values in the cyclic group `Z_n` (written additively), gauge classes of
+//! flat connections are `H^1(X; Z_n) = Hom(H_1(X; Z), Z_n)`. Fixing the tree
+//! gauge identifies a class with its values `phi` on the `z` edges off the
+//! tree, where `z` is the cycle rank, and flatness is `M phi = 0 (mod n)` for
+//! the integer matrix `M` of face boundaries in those coordinates. With
+//! invariant factors `d_1, .., d_r` of `M` (Smith normal form) the count is
+//! `n^(z - r) prod gcd(d_i, n)`; without faces it is `n^z`.
+//!
+//! AuthorityEffect: None.
+
 use crate::connection::DiscreteConnection;
 use crate::error::HolonomyError;
 use crate::graph::{CellComplex, Face, OrientedStep};

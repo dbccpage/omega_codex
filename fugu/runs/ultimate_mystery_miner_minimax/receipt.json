@@ -1,0 +1,19 @@
+{
+  "provider": "nvidia",
+  "response_id": "chatcmpl-521353c2-4cdb-4bd2-a1f5-e3e151f57e48",
+  "model": "minimaxai/minimax-m3.1-flash",
+  "requested_model": "minimaxai/minimax-m3.1-flash",
+  "elapsed_seconds": 82.606,
+  "elapsed_ms": 82606.4,
+  "usage": {
+    "completion_tokens": 3207,
+    "prompt_tokens": 2526,
+    "total_tokens": 5733,
+    "completion_tokens_details": null,
+    "prompt_tokens_details": {
+      "audio_tokens": null,
+      "cached_tokens": 128
+    }
+  },
+  "schema_json_parsed": true
+}

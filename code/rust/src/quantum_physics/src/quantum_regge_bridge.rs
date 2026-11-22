@@ -23,7 +23,7 @@ use crate::quantum_channel::{ChannelError, QuantumChannel};
 use crate::spin_area_spectrum::area_label_squared;
 use linear_algebra::hermitian_eigen::{hermitian_eigen_checked, HermitianSpectrum, SpectrumPolicy};
 use linear_algebra::linear_algebra::complex_matrix::{CMatrix, NComplex};
-use engine_general_relativity::dirac_operator_discrete::{SimplicialDiracOperator, Spinor2};
+use omega_general_relativity::dirac_operator_discrete::{SimplicialDiracOperator, Spinor2};
 use engine_number_theory::rational::Rational;
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
@@ -889,7 +889,7 @@ impl BoundaryRecord279e9ca5 {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use engine_general_relativity::dirac_operator_discrete::SpinConnectionSU2;
+    use omega_general_relativity::dirac_operator_discrete::SpinConnectionSU2;
 
     #[test]
     fn test_spin_network_area_spectrum_exactness() {

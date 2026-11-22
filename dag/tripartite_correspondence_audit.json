@@ -292569,7 +292569,7 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs"
+              "code/rust/src/majorana/src/braid_action.rs"
             ]
           }
         },
@@ -292642,7 +292642,7 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_majorana/src/harmonic.rs"
+              "code/rust/src/majorana/src/harmonic.rs"
             ]
           }
         },
@@ -292715,7 +292715,7 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_majorana/src/harmonic.rs"
+              "code/rust/src/majorana/src/harmonic.rs"
             ]
           }
         },
@@ -292788,7 +292788,7 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs"
+              "code/rust/src/majorana/src/sparse_kitaev.rs"
             ]
           }
         },
@@ -293001,7 +293001,7 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_general_relativity/src/spin_foam.rs",
+              "code/rust/src/omega_general_relativity/src/spin_foam.rs",
               "code/rust/src/fusion_categories/src/catalog.rs",
               "code/rust/src/fusion_categories/src/fusion_category.rs"
             ]
@@ -294304,7 +294304,7 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_measurement/src/affine_calibration.rs"
+              "code/rust/src/core/measurement/src/affine_calibration.rs"
             ]
           }
         },
@@ -319726,7 +319726,7 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/tfqm_import/engine/engine_measurement/src/finite_chain_clock.rs"
+              "code/rust/src/core/measurement/src/finite_chain_clock.rs"
             ]
           }
         },
@@ -340228,7 +340228,7 @@
           "doc_files": [
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md",
-            "code/rust/src/tfqm_import/linear_algebra/second_jet.rs"
+            "code/rust/src/algebraic_fields/src/second_jet.rs"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -341079,7 +341079,7 @@
           "doc_files": [
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md",
-            "code/rust/src/tfqm_import/engine/engine_solvers/src/solver_graph_phi1_distance.rs"
+            "code/rust/src/solvers/src/solver_graph_phi1_distance.rs"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -341149,7 +341149,7 @@
           "doc_files": [
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md",
-            "code/rust/src/tfqm_import/engine/engine_solvers/src/solver_sat_dpll.rs"
+            "code/rust/src/solvers/src/solver_sat_dpll.rs"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -343427,7 +343427,7 @@
           "doc_files": [
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md",
-            "code/rust/src/tfqm_import/linear_algebra/commutant.rs"
+            "code/rust/src/algebraic_fields/src/commutant.rs"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -343567,7 +343567,7 @@
           "doc_files": [
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_10.md",
-            "code/rust/src/tfqm_import/linear_algebra/commutant.rs"
+            "code/rust/src/algebraic_fields/src/commutant.rs"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -343710,7 +343710,7 @@
           "doc_files": [
             "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
             "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md",
-            "code/rust/src/tfqm_import/linear_algebra/smith_form.rs"
+            "code/rust/src/algebraic_fields/src/smith_form.rs"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"

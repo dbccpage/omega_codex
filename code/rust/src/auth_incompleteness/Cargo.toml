@@ -23,8 +23,3 @@ tempfile = "3"
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
 governance = { path = "../governance" }
-
-# The replay and its build dependency use one lock, independent of the firmware workspace.
-# Resolver 1 also enables running the build dependency's own tests by package name.
-[workspace]
-resolver = "1"

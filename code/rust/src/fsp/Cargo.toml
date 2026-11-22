@@ -29,6 +29,3 @@ path = "../../tests/tfqm_fsp/fsp_euler_paths.rs"
 [[test]]
 name = "foliated_fracton_lineon_test"
 path = "../../tests/tfqm_fsp/foliated_fracton_lineon_test.rs"
-
-[workspace]
-resolver = "2"

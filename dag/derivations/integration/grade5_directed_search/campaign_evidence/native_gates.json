@@ -1,0 +1,237 @@
+{
+  "catalog": {
+    "path": "operations/cicd/gates.toml",
+    "base_commit": "d4a43079ffad8bc6a4579685679501c941aa900d",
+    "raw_sha256": "1974da47e0be4e78aa6284f4d450cb482932331148ce2a2ce8a09666c1b6c006",
+    "selection": "REQUIRED gate paths intersecting the changed files against the base commit."
+  },
+  "inputs": {
+    "rust_workspace": {
+      "reference_commit": "abc7beb2d50090eaef04d4462a24a9d2b4981eca",
+      "code_rust_tree": "85eaf1794db549e597722629139352b454f77dbf",
+      "governance_tree": "56d7258d71e6c858966fdb233db9f63081cabc27",
+      "match": "Both trees are identical on the final mathematical source revision."
+    },
+    "final_lean_and_product_inputs": {
+      "reference_commit": "9460c0088bdcc129eaf6f4c9e55eeae1744b7ea7",
+      "lean4_tree": "8025085466869c182571fe93c23563c8cbb807fa",
+      "lakefile_lf_sha256": "304fd6368bf30df9ad5c952a8ba6d3b00d30eb07c932f7895509f0c7bc2cbe63",
+      "reviewed_product_receipts": {
+        "s3_lean_receipt.json": {
+          "checked_sha256": "d78a59f33bbd72b462c0f2330e81c4b327efc56019ddc16c31bfcde192f5fc1e",
+          "archived_sha256": "287b2fcf19f43a499811515c6b6120096d028e40f0222369ee80c272779575f2"
+        },
+        "s4_circuit_lean_receipt.json": {
+          "checked_sha256": "b951abd03a70b56fb70fc76d7ac335c8a8acb7164b1ea2a6553aae4689a8bca2",
+          "archived_sha256": "795c4bcdf401fd2765a03576dd368b57e641522b712ed9a7128b76f934f9e1c3"
+        }
+      }
+    }
+  },
+  "toolchains": {
+    "lean": "4.33.0",
+    "rust": "1.99.0"
+  },
+  "cargo_environment": {
+    "RUSTUP_TOOLCHAIN": "1.99.0",
+    "CARGO_BUILD_JOBS": "4",
+    "CARGO_INCREMENTAL": "0",
+    "CARGO_PROFILE_DEV_DEBUG": "0"
+  },
+  "gates": [
+    {
+      "id": "rust_build",
+      "argv": [
+        "cargo",
+        "build",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "--workspace"
+      ],
+      "started_utc": "2026-11-22T03:36:47.504015+00:00",
+      "finished_utc": "2026-11-22T03:39:47.215077+00:00",
+      "exit_code": 0,
+      "log_sha256": "04a504eb689d17b1c42b4587198649960b7e13768a6fc7a9276136ab3f1fcf8d",
+      "inputs": "rust_workspace",
+      "env": {
+        "TFQM_GOVERNANCE": "warn"
+      },
+      "outcome": "Workspace build passed with the tracked governance policy present. The existing engine_contracts warning cites its absent optional omega_engine workspace manifest."
+    },
+    {
+      "id": "rust_fisher_check_tests_build",
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "checks_g07",
+        "-p",
+        "checks_g09",
+        "--test",
+        "test_check_discrete_fisher",
+        "--test",
+        "test_discrete_fisher_mutations",
+        "--no-run"
+      ],
+      "started_utc": "2026-11-22T03:32:54.534285+00:00",
+      "finished_utc": "2026-11-22T03:32:54.998208+00:00",
+      "exit_code": 0,
+      "log_sha256": "571f37c3679885593063e2a91fd7b7748200ea0ff1ad876b19734e68cbb82564",
+      "inputs": "rust_workspace",
+      "outcome": "Both Fisher integration test executables compiled with --no-run."
+    },
+    {
+      "id": "lean_build",
+      "argv": [
+        "lake",
+        "build"
+      ],
+      "started_utc": "2026-11-22T03:40:35.441179+00:00",
+      "finished_utc": "2026-11-22T03:40:35.810342+00:00",
+      "exit_code": 0,
+      "log_sha256": "896d690abd0017a3383c387cad4b50c94d7af2297d5fb03c102113daeaa9a93a",
+      "inputs": "final_lean_and_product_inputs",
+      "outcome": "The default build passed (1,039 jobs)."
+    },
+    {
+      "id": "autop_s1",
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s1",
+        "--",
+        "--include-ignored"
+      ],
+      "started_utc": "2026-11-22T03:40:35.810921+00:00",
+      "finished_utc": "2026-11-22T03:40:42.202182+00:00",
+      "exit_code": 0,
+      "log_sha256": "c5343eeee1d992a07d1c5d4f15ca98fa2c74dae57dda99bdb2293333ed9a5935",
+      "inputs": "final_lean_and_product_inputs",
+      "passed_tests": 15,
+      "outcome": "Passed, including ignored tests."
+    },
+    {
+      "id": "autop_s3",
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_autop_s2",
+        "--test",
+        "s3_conformance",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-22T03:41:05.899067+00:00",
+      "finished_utc": "2026-11-22T03:41:27.060775+00:00",
+      "exit_code": 0,
+      "log_sha256": "c39746f15c866204cb39158f7d819261af4e269582c8e62e28f2a54cfab84552",
+      "inputs": "final_lean_and_product_inputs",
+      "passed_tests": 3,
+      "outcome": "Passed, including ignored tests.",
+      "unset_env": [
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS"
+      ]
+    },
+    {
+      "id": "atpu_s4",
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "--manifest-path",
+        "code/rust/Cargo.toml",
+        "-p",
+        "omega_atpu_c5",
+        "--",
+        "--include-ignored",
+        "--test-threads=1"
+      ],
+      "started_utc": "2026-11-22T03:41:27.061169+00:00",
+      "finished_utc": "2026-11-22T03:41:29.514258+00:00",
+      "exit_code": 0,
+      "log_sha256": "adece442a213cee7ced85223eeab54b8c7b3d13788bbac55462500c204dbf1d2",
+      "inputs": "final_lean_and_product_inputs",
+      "passed_tests": 16,
+      "outcome": "Passed, including ignored tests.",
+      "unset_env": [
+        "OMEGA_S4_REVIEW_RECORD_RECEIPTS"
+      ]
+    }
+  ],
+  "receipt_refresh": {
+    "record_mode": "Ran autop_s3 and atpu_s4 with OMEGA_S4_REVIEW_RECORD_RECEIPTS=1 before the no-record verification above.",
+    "changed_field": "source_hashes_lf_sha256.lakefile.toml",
+    "archive": "operations/cicd/receipts/lggr_probability_workspace/before_grade5_proof_campaign"
+  },
+  "focused_lean": {
+    "source_modules": 9,
+    "unique_printed_declarations": 109,
+    "printed_dependency_counts": [
+      {
+        "dependencies": [],
+        "count": 13
+      },
+      {
+        "dependencies": [
+          "propext"
+        ],
+        "count": 22
+      },
+      {
+        "dependencies": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "count": 1
+      },
+      {
+        "dependencies": [
+          "propext",
+          "Quot.sound"
+        ],
+        "count": 73
+      }
+    ],
+    "uses_classical_choice": "FiniteToContinuum.SourceRealizationBoundary.realized_of_listed_prefix_fiber"
+  },
+  "focused_rust_inventory": {
+    "source_comparison": "New #[test] declarations in the five focused targets versus the catalog base. The per-obligation campaign reports give focused commands and outcomes.",
+    "targets": {
+      "test_scalar_walk_identification": {
+        "added": 4,
+        "total_in_target": 4
+      },
+      "test_source_realization_boundary": {
+        "added": 3,
+        "total_in_target": 3
+      },
+      "test_spin_subset_area": {
+        "added": 6,
+        "total_in_target": 6
+      },
+      "test_occurrence_coverage": {
+        "added": 1,
+        "total_in_target": 1
+      },
+      "test_witnessed_identity_stage3": {
+        "added": 3,
+        "total_in_target": 8
+      }
+    }
+  }
+}

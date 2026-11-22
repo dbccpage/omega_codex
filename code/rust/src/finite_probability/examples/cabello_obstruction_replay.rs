@@ -1,6 +1,6 @@
 use num_rational::BigRational as Q;
 use std::io::{self, BufRead};
-use tfqm_finite_probability::cabello_obstruction::certify;
+use engine_finite_probability::cabello_obstruction::certify;
 fn main() {
     for line in io::stdin().lock().lines() {
         let line = line.unwrap();

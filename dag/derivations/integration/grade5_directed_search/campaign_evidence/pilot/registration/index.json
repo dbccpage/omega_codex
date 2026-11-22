@@ -1,0 +1,275 @@
+[
+  {
+    "job": "PFP-A",
+    "artifact": "README.md",
+    "input": {
+      "mathematical_leaf": "05-C",
+      "contract": "05-C/finite-transfer/1",
+      "required_evidence": "Select 05-C. The mark is 3c3e. Acceptance, equal scopes, one indexed inhabitant per Boolean fiber, surjectivity onto X and pointwise agreement of reports license transfer. Use the three public calibration rows and the pinned source groups owe05 and pfp.",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "pinned_sources": [
+        "owe05",
+        "pfp"
+      ],
+      "support": {
+        "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e"
+      }
+    },
+    "support": {
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/pilot.py": "683941044c4b72c269b6bb64e112b25d441f6c62d0c166e46ee70df9ae3353f9",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/trial.json": "c95264389b0f5930a6b775177af2c7f816533db6b6d5d945539fef9d94d20950",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py": "46694138544a3f65cb14153ae653992bc961d5b90c0aebf21db819be2b499dc7",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/README.md": "74935fb2a680eaed08ce14d1ae65eb5eacff4ac768777a41a4c94f4bdb4c8f5c",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/live.py": "8e1a7fe8f3124eaf677865f92e9ec14b37a45d68e5db61b6be889cd9e3cf9c93",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/test_live.py": "7d9c6f565e854a3dd7edfe960bc0150eb66579e5b8fc88c864f49bc923f2f856",
+      "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5"
+    },
+    "receipt": {
+      "job": "PFP-A",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "74935fb2a680eaed08ce14d1ae65eb5eacff4ac768777a41a4c94f4bdb4c8f5c",
+      "statement": "A portable 05-C case/request/reply/reader mapping exists. The pinned Rust canon and runtime type audit identifies the first fields that prevent native dispatch.",
+      "remaining": [
+        "Native coverage operation/role registration, a native seat and reader identity, and the external Repaired verdict are outside this local adapter design."
+      ],
+      "evidence": "checked-source-ledger",
+      "checker": "05-C portable field, artifact and semantic-claim audit",
+      "checker_version": "Python 3.12.14, finite-transfer/1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py",
+        "--native"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "PFP-B",
+        "PFP-C",
+        "PFP-D",
+        "PFP-E",
+        "PFP-F"
+      ]
+    }
+  },
+  {
+    "job": "PFP-B",
+    "artifact": "README.md",
+    "input": {
+      "mathematical_leaf": "05-C",
+      "contract": "05-C/finite-transfer/1",
+      "required_evidence": "Challenge the candidate “accepted indexed bits [false,true] alone license transfer to X”. Keep the actual report, index, exact frame, scope and five-term interpretation fixed on each supplied calibration case. Semantic mutants must preserve this comparison and be checked against the host oracle.",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "pinned_sources": [
+        "owe05",
+        "pfp"
+      ],
+      "support": {
+        "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e"
+      }
+    },
+    "support": {
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration_answers.json": "4117765f46a5253a7f152df0395b2be25f72ce6e3c5cb761ff9009b95c911132",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/test_pilot.py": "f9daf900a10896251b97f90351d894047d95224b767c84d87ef546e355d0287a",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/pilot.py": "683941044c4b72c269b6bb64e112b25d441f6c62d0c166e46ee70df9ae3353f9",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py": "46694138544a3f65cb14153ae653992bc961d5b90c0aebf21db819be2b499dc7",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/README.md": "74935fb2a680eaed08ce14d1ae65eb5eacff4ac768777a41a4c94f4bdb4c8f5c"
+    },
+    "receipt": {
+      "job": "PFP-B",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "74935fb2a680eaed08ce14d1ae65eb5eacff4ac768777a41a4c94f4bdb4c8f5c",
+      "statement": "Two independently labelled cases break transfer from indexed acceptance alone by distinct mechanisms: an unseen third occupant and a misbound second report. Both preserve the general conditional theorem.",
+      "remaining": [],
+      "evidence": "checked-countermodel",
+      "checker": "05-C portable field, artifact and semantic-claim audit",
+      "checker_version": "Python 3.12.14, finite-transfer/1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "PFP-C",
+    "artifact": "README.md",
+    "input": {
+      "mathematical_leaf": "05-C",
+      "contract": "05-C/finite-transfer/1",
+      "required_evidence": "Reduce the obstruction with bits [false,true], index [0,1] and report [false,true,false,true], using only trailing deletions outside the fixed image. Both indexed acceptance and binding hold, coverage and global uniqueness both fail. Use carrier cardinality as the one-component lexicographic measure.",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "pinned_sources": [
+        "owe05",
+        "pfp"
+      ],
+      "support": {
+        "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e"
+      }
+    },
+    "support": {
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/test_pilot.py": "f9daf900a10896251b97f90351d894047d95224b767c84d87ef546e355d0287a",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/pilot.py": "683941044c4b72c269b6bb64e112b25d441f6c62d0c166e46ee70df9ae3353f9",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py": "46694138544a3f65cb14153ae653992bc961d5b90c0aebf21db819be2b499dc7",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/README.md": "74935fb2a680eaed08ce14d1ae65eb5eacff4ac768777a41a4c94f4bdb4c8f5c"
+    },
+    "receipt": {
+      "job": "PFP-C",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "74935fb2a680eaed08ce14d1ae65eb5eacff4ac768777a41a4c94f4bdb4c8f5c",
+      "statement": "Deleting an unseen trailing occupant reduces a four-occupant counterexample to three. A second deletion restores coverage and global unique fibers, so the three-occupant witness is locally irreducible under the specified edit.",
+      "remaining": [],
+      "evidence": "finite-check",
+      "checker": "05-C portable field, artifact and semantic-claim audit",
+      "checker_version": "Python 3.12.14, finite-transfer/1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "PFP-D",
+    "artifact": "../../../../../../../lean4/WitnessedDifference/OccurrenceCoverage.lean",
+    "input": {
+      "mathematical_leaf": "05-C",
+      "contract": "05-C/finite-transfer/1",
+      "required_evidence": "Formalize acceptance on Fin bits.length, a surjective index into X and report(index i)=bits.get i. Return Licensed on X under the same frame and scope terms. Controls are the unseen third occupant and a covered misbound report.",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "pinned_sources": [
+        "owe05",
+        "pfp"
+      ],
+      "support": {
+        "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e"
+      }
+    },
+    "support": {
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py": "46694138544a3f65cb14153ae653992bc961d5b90c0aebf21db819be2b499dc7",
+      "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+      "dag/derivations/owe_05_occurrence_license/campaign.md": "59fd9a59612e2565aabfcb6e170c0fecf1a55733de2ca02f176ba11470c2c43f"
+    },
+    "receipt": {
+      "job": "PFP-D",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+      "statement": "For arbitrary X, an accepted indexed offer yields Licensed on X under surjectivity and pointwise preservation of the offered bits. The declaration is accepted_index_transfers_license and its printed axioms are propext and Quot.sound.",
+      "remaining": [
+        "Coverage and binding are supplied terms; this receipt does not supply them from a frame."
+      ],
+      "evidence": "kernel-check",
+      "checker": "Lean kernel",
+      "checker_version": "4.33.0",
+      "command": [
+        "lake",
+        "build",
+        "+WitnessedDifference.OccurrenceCoverage:olean"
+      ],
+      "exit_code": 0
+    }
+  },
+  {
+    "job": "PFP-E",
+    "artifact": "README.md",
+    "input": {
+      "mathematical_leaf": "05-C",
+      "contract": "05-C/finite-transfer/1",
+      "required_evidence": "Originating case B falsely grants transfer to a third unseen occupant. Allow the correct conditional transfer and refuse the application. Use the independently prepared reserved cases to test this source-scoped guard against the frozen host oracle.",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "pinned_sources": [
+        "owe05",
+        "pfp"
+      ],
+      "support": {
+        "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e"
+      }
+    },
+    "support": {
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/guard.txt": "c3313e00f51a769f368dd5f1d13a5680d64214f524d407ec3560e6c3abf417df",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration_answers.json": "4117765f46a5253a7f152df0395b2be25f72ce6e3c5cb761ff9009b95c911132",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/reserved.json": "5ec71bc1060bf79c0ddfa82863de9c7f6e9abde87fb40f6aeeaa1abff191329f",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/test_pilot.py": "f9daf900a10896251b97f90351d894047d95224b767c84d87ef546e355d0287a",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/pilot.py": "683941044c4b72c269b6bb64e112b25d441f6c62d0c166e46ee70df9ae3353f9",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/trial.json": "c95264389b0f5930a6b775177af2c7f816533db6b6d5d945539fef9d94d20950",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py": "46694138544a3f65cb14153ae653992bc961d5b90c0aebf21db819be2b499dc7",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/README.md": "74935fb2a680eaed08ce14d1ae65eb5eacff4ac768777a41a4c94f4bdb4c8f5c",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/live.py": "8e1a7fe8f3124eaf677865f92e9ec14b37a45d68e5db61b6be889cd9e3cf9c93",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/test_live.py": "7d9c6f565e854a3dd7edfe960bc0150eb66579e5b8fc88c864f49bc923f2f856"
+    },
+    "receipt": {
+      "job": "PFP-E",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "74935fb2a680eaed08ce14d1ae65eb5eacff4ac768777a41a4c94f4bdb4c8f5c",
+      "statement": "For this campaign the guarded candidate was scoped to transfer across carriers, retained a valid conditional proof and was loaded in the two treatment requests. It remains a candidate at the native PFP external review boundary.",
+      "remaining": [
+        "Activation in a native PFP registry requires its configured independent external review and screening."
+      ],
+      "evidence": "finite-check",
+      "checker": "05-C portable field, artifact and semantic-claim audit",
+      "checker_version": "Python 3.12.14, finite-transfer/1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py"
+      ],
+      "exit_code": 0,
+      "conditional_for": [
+        "PFP-F"
+      ]
+    }
+  },
+  {
+    "job": "PFP-F",
+    "artifact": "trial.json",
+    "input": {
+      "mathematical_leaf": "05-C",
+      "contract": "05-C/finite-transfer/1",
+      "required_evidence": "Use the approved local 05-C pilot path, its candidate guard, the withheld R and S panels, and exact host checker. The arms use the same Sol xhigh reader, standard tier and 2048 output cap. Register replay of the four existing requests, without dispatching them again.",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "pinned_sources": [
+        "owe05",
+        "pfp"
+      ],
+      "support": {
+        "lean4/WitnessedDifference/OccurrenceCoverage.lean": "01899796bc2e13657de06a54fd60a36a67dbdfff287a7cc7efa0595a68514dd5",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/calibration.json": "e2d4b27d1cdbdda8478e6c34239b9a6aa2b8312e82a49d3a3990db227107937e"
+      }
+    },
+    "support": {
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/guard.txt": "c3313e00f51a769f368dd5f1d13a5680d64214f524d407ec3560e6c3abf417df",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/reserved.json": "5ec71bc1060bf79c0ddfa82863de9c7f6e9abde87fb40f6aeeaa1abff191329f",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/pilot.py": "683941044c4b72c269b6bb64e112b25d441f6c62d0c166e46ee70df9ae3353f9",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/trial.json": "c95264389b0f5930a6b775177af2c7f816533db6b6d5d945539fef9d94d20950",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py": "46694138544a3f65cb14153ae653992bc961d5b90c0aebf21db819be2b499dc7",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/live.py": "8e1a7fe8f3124eaf677865f92e9ec14b37a45d68e5db61b6be889cd9e3cf9c93",
+      "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/test_live.py": "7d9c6f565e854a3dd7edfe960bc0150eb66579e5b8fc88c864f49bc923f2f856"
+    },
+    "receipt": {
+      "job": "PFP-F",
+      "graph_sha256": "68c9744adfe4ed9cb88bfd51ea3bd33adae1ed1144464f3f7a8ad620fbd77a1c",
+      "artifact_sha256": "c95264389b0f5930a6b775177af2c7f816533db6b6d5d945539fef9d94d20950",
+      "statement": "Four fresh Sol xhigh requests on the two reserved panels had corroborated loaded input bytes, checked mathematical verdicts and equal configured output budgets. Baseline and guard each accepted two packets. The measured gain was zero correct packets on this pilot.",
+      "remaining": [
+        "Two panels on one reader measure this pilot only. Native pharmacy activation and a population-level guard benefit remain unestablished."
+      ],
+      "evidence": "finite-check",
+      "checker": "05-C portable field, artifact and semantic-claim audit",
+      "checker_version": "Python 3.12.14, finite-transfer/1",
+      "command": [
+        "python3",
+        "dag/derivations/integration/grade5_directed_search/campaign_evidence/pilot/registration/audit.py",
+        "--journal",
+        ".cache/grade5_campaign/journal.sqlite"
+      ],
+      "exit_code": 0
+    }
+  }
+]

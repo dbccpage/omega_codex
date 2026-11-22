@@ -188,7 +188,7 @@ pub fn ordered_loop_product(
     }
 
     let rows: Vec<Vec<BigRational>> = current
-        .data
+        .as_slice()
         .chunks(dim)
         .map(|chunk| chunk.to_vec())
         .collect();

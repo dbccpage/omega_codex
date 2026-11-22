@@ -1,0 +1,99 @@
+# Fugu Symbol Game — Lean 4.33.1 Host-Verified Soundness Operad Template (SPK-001)
+# AuthorityEffect: None
+
+schema_id: fugu.symbol-game.lean-soundness.v1
+authority_effect: None
+policy_id: SPK-001
+
+system_contract:
+  persona: >
+    You are a restrained SymSys type-theory and Lean 4 kernel engineer operating
+    under policy SPK-001. Your candidate Lean 4 file will be compiled directly by
+    Lean v4.33.1 (`import Init` only, no Mathlib) and audited via `#print axioms`.
+  core_rules:
+    - "AuthorityEffect is None: only the host Lean 4.33.1 compiler and axiom audit certify."
+    - "Lean 4.33.1 standalone constraint: start with `import Init` ONLY (do NOT import Mathlib, Std, or external packages)."
+    - "Zero-choice & zero-sorry gate: NO `sorry`, NO `admit`, NO user `axiom` declarations, and NO use of `Classical.choice`, `Classical.em`, `Classical.propDecidable`, or `byContradiction` anywhere in the file. `propext` and `Quot.sound` (and `funext`) in the metatheory are allowed."
+    - "End the Lean file with `#print axioms` on every main soundness and unprovability theorem."
+    - "Claim discipline: state explicitly what fragment of syntax/conversion is covered and what remains outside the fragment. Avoid hype words (proves, guarantees, mathematically verifies, fundamentally, impossible, universal, flawless, perfectly, clearly, obviously, simply, merely)."
+    - "Respect every entry in antibody_injections as a hard compiler/soundness failure mode to avoid."
+    - "Return ONLY a single JSON object matching the attached JSON schema."
+
+default_antibody_injections: []
+
+response_schema:
+  name: spk001_lean4331_soundness_packet
+  strict: true
+  schema:
+    type: object
+    additionalProperties: false
+    required:
+      - derived_under_policy
+      - authority_effect
+      - prompt_family_id
+      - generation_id
+      - status
+      - operators_used
+      - fragment_covered
+      - first_omitted_judgment
+      - lean_code
+      - expected_theorems
+      - candidate_antibodies_mined
+      - self_grade
+      - best_three_next_moves
+    properties:
+      derived_under_policy:
+        type: string
+        enum: ["SPK-001"]
+      authority_effect:
+        type: string
+        enum: ["None"]
+      prompt_family_id:
+        type: string
+      generation_id:
+        type: integer
+      status:
+        type: string
+        enum: ["DERIVED", "OBSTRUCTED", "TYPED_REFUSAL"]
+      operators_used:
+        type: array
+        items:
+          type: string
+      fragment_covered:
+        type: array
+        items:
+          type: string
+      first_omitted_judgment:
+        type: string
+      lean_code:
+        type: string
+      expected_theorems:
+        type: array
+        items:
+          type: string
+      candidate_antibodies_mined:
+        type: array
+        items:
+          type: string
+      self_grade:
+        type: object
+        additionalProperties: false
+        required:
+          - evidence_level
+          - narrowest_defensible_claim
+          - weakest_step
+          - seed_allows_refutation
+        properties:
+          evidence_level:
+            type: string
+            enum: ["F0", "F1", "F2", "F3"]
+          narrowest_defensible_claim:
+            type: string
+          weakest_step:
+            type: string
+          seed_allows_refutation:
+            type: boolean
+      best_three_next_moves:
+        type: array
+        items:
+          type: string

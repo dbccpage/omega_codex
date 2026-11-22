@@ -1,0 +1,65 @@
+{
+  "derived_under_policy": "SPK-001",
+  "authority_effect": "None",
+  "prompt_family_id": "SEED_03_OPERAD_ALL_SEVEN_SECTORS",
+  "generation_id": 3,
+  "status": "DERIVED",
+  "operators_used": [
+    "Op_edge_bell_lift",
+    "Op_helstrom_eigenspace_orthogonality",
+    "Op_completeness_sum",
+    "Op_operator_commutator_or_holonomy_invariant"
+  ],
+  "intermediate_bindings": [
+    {
+      "slot_id": "g1",
+      "colour": "Copy-labeled local number bases",
+      "expression": "Use incoming modes before outgoing modes at every lab. On a split incoming edge, e_j (j=0,1) labels unoccupied copy j+1; on a split outgoing edge, e_j labels occupied copy j+1. Thus a split edge contracts matching indices with coefficient 1/\u221a2. Write local occupation pairs as (incoming,outgoing). The N=1 effect vector (a,b) has a on (1,0) and b on (0,1). The N=2 vector (\u2113,M,r) has \u2113 on (2,0), M on (1,1) with incoming row and outgoing column, and r on (0,2). The N=3 vector (c,d) has c on (2,1) and d on (1,2). Each (1,1) block retains all four copy-labeled entries. The effect for a vector f is |f\u27e9\u27e8f|."
+    },
+    {
+      "slot_id": "g2",
+      "colour": "Seven exact outcome equations",
+      "expression": "For each cyclic (v,w,z)=(A,B,C),(B,C,A),(C,A,B), the edge occupations on v\u2192w,w\u2192z,z\u2192v are (k,k+1,k) in local sector (N_v,N_w,N_z)=(2,3,1), and (k,k\u22121,k) in sector (2,1,3). The two allowed shifts in each sector have opposite phase parity. Their normalized contractions give, respectively, (b_z^T M_v d_w)^2=2(\u2113_v c_w^T a_z)^2 and (c_z^T M_v a_w)^2=2(r_v b_w^T d_z)^2. These are six equations, one per sector, required for every product outcome. In (2,2,2), the even branch is the normalized sum of the all-0 and all-2 edge terms, and the odd branch is the all-split term. Their contractions are (\u2113_A\u2113_B\u2113_C+r_Ar_Br_C)/\u221a2 and tr(M_A M_B M_C)/\u221a8, giving tr(M_A M_B M_C)^2=4(\u2113_A\u2113_B\u2113_C+r_Ar_Br_C)^2, where the left side means the square of the trace. All seven equalities use complex squares, not absolute squares: the two branch contractions must agree up to a sign."
+    },
+    {
+      "slot_id": "g3",
+      "colour": "Forced norm, frame, and isometry identities",
+      "expression": "Taking absolute squares in the sign equations and summing over both peripheral labs with completeness gives ||M||_F\u00b2=4|\u2113|\u00b2=4|r|\u00b2. Summing instead over the N=2 lab and one peripheral lab gives ||a||=||b|| and ||c||=||d|| for every local outcome. For nonzero N=2 effects put T=M/(\u221a2\u2113), \u03c1=r/\u2113, and \u03bc=|\u2113|\u00b2. Then |\u03c1|=1, ||T||_F\u00b2=2, and at each lab \u03a3\u03bc=1, \u03a3\u03bc\u03c1=0, \u03a3\u03bc vec(T)=\u03a3\u03bc conj(\u03c1) vec(T)=0, and \u03a3\u03bc vec(T)vec(T)\u2020=I_4/2. The six equations become b_z^T T_v d_w=\u00b1c_w^T a_z and c_z^T T_v a_w=\u00b1\u03c1_v b_w^T d_z. Summing over one peripheral lab gives ||T_v d_w||=||d_w||, ||T_v a_w||=||a_w||, ||T_v^T b_z||=||b_z||, and ||T_v^T c_z||=||c_z|| on the corresponding outcome vectors. Averaging the squared magnitudes over the N=2 lab gives |c_w^T a_z|\u00b2=||c_w||\u00b2||a_z||\u00b2/2 and |b_w^T d_z|\u00b2=||b_w||\u00b2||d_z||\u00b2/2. In particular, two independent b_z vectors and two independent d_w vectors give four complex-linear coordinates for T_v: divide each contraction b_z^T T_v d_w by its nonzero c_w^T a_z. In these coordinates all outcomes are real signs. Using c_z and a_w in the other orientation gives the corresponding real-coordinate restriction on T_v/\u03c1_v. No assumption that an arbitrary T_v is unitary is needed."
+    },
+    {
+      "slot_id": "g4",
+      "colour": "Explicit fixed POVMs",
+      "expression": "Set W=[[1,1],[1,\u22121]]/\u221a2, h_j=W e_j, Z=diag(1,\u22121), D_A=diag(1,i), and D_B=D_C=I_2. Write u_{v,j}=(D_v)_{jj}. Set \u03bb_A=(1+i)/\u221a2 and \u03bb_B=\u03bb_C=1. At each v the four N=1 outcomes are (a,b)=(u_{v,j} e_j, \u03c3 h_j)/\u221a2, and the four N=3 outcomes are (c,d)=(\u03c3 h_j, \u03bb_v u_{v,j} e_j)/\u221a2, with j=0,1 and \u03c3=\u00b11 chosen independently on each sector. At each v, with successor w and predecessor z, take eight N=2 outcomes indexed by p,q\u2208{0,1}, \u03b5\u2208{\u22121,+1}. Define Q_v=W D_z Z^p W Z^q D_w\u2020, T_v=\u03b5 conj(\u03bb_w) Q_v, and \u03c1_v=conj(\u03bb_z \u03bb_w)(\u22121)^(p+q). The effect vector is (\u2113_v,M_v,r_v)=(1/\u221a8,T_v/2,\u03c1_v/\u221a8). Use the identity effect on each one-dimensional N=0 and N=4 space. All choices are fixed by the lab and its own number sector."
+    }
+  ],
+  "congruence_checks": [
+    {
+      "ideal_id": "IDEAL_COMPLETENESS_ALL_LABS",
+      "lhs": "At N=1 and N=3, summing over \u03c3 cancels the mixed blocks; summing over j gives the identity on each two-dimensional block. At N=2, the \u2113 and r sums each equal 8/8=1. The \u2113\u2013r mixed sum vanishes by parity of p+q, and both mixed sums involving M vanish by the paired \u03b5 signs. Put X=WZW. For each lab Q_v=(W D_z W)X^p Z^q D_w\u2020; the four X^p Z^q have squared Frobenius norm 2 and are pairwise trace-orthogonal. The fixed unitary factors preserve these pairings, so \u03a3_{p,q} vec(Q_v)vec(Q_v)\u2020=2I_4. The M block sum is (2/4) times that sum, hence I_4.",
+      "rhs": "At each of A, B, and C, the effect sums are I_4 on N=1, I_6 on N=2, and I_4 on N=3.",
+      "verdict": "PASS"
+    },
+    {
+      "ideal_id": "IDEAL_ALL_SEVEN_SECTORS_EXACT",
+      "lhs": "Peripheral check: for indices j at z and k at w, h_j^T Q_v e_k=u_{z,j} conj(u_{w,k})(\u22121)^(pj+qk) W_{jk}. In b_z^T T_v d_w, the factor \u03bb_w cancels conj(\u03bb_w); the remaining complex factor is u_{z,j} W_{jk}/2, up to a real sign. The same factor occurs in c_w^T a_z because W_{kj}=W_{jk}. In c_z^T T_v a_w, the factor is conj(\u03bb_w)u_{z,j} W_{jk}/2, up to sign. In \u03c1_v b_w^T d_z the factor \u03c1_v \u03bb_z equals conj(\u03bb_w) up to sign, giving the same contraction up to sign. This checks both orientations at each of A, B, and C. Central check: put P=D_A, R=W P W, and L_v=X^{p_v} Z^{q_v}. Then Q_A Q_B Q_C=L_A R L_B L_C P\u2020. Here R=((1+i)I+(1\u2212i)X)/2 and P\u2020=((1\u2212i)I+(1+i)Z)/2. In the four-term expansion of the trace, exactly one term has both total exponents even and contributes trace \u00b12 times its coefficient; the other three terms are traceless. Each coefficient has magnitude 1/2, so the trace has magnitude 1. The product is unitary with determinant \u03b4=(\u22121)^(\u03a3_v(p_v+q_v)). For a 2\u00d72 unitary S, tr(S)=det(S) conj(tr(S)), so tr(Q_A Q_B Q_C)^2=\u03b4. With \u039b=\u03bb_A\u03bb_B\u03bb_C, it follows that tr(T_A T_B T_C)^2=conj(\u039b)^2 \u03b4=\u03c1_A\u03c1_B\u03c1_C. This phase is \u00b1i, so it also equals (1+\u03c1_A\u03c1_B\u03c1_C)^2/2. Substituting M_v=\u221a2\u2113_v T_v gives the central equation in g2.",
+      "rhs": "For every product outcome in each of the seven informative sectors, the two normalized branch contractions agree up to sign, so \u27e8H_{s,+}|F\u27e9\u27e8H_{s,\u2212}|F\u27e9=0.",
+      "verdict": "PASS"
+    }
+  ],
+  "terminal_witness": "Yes. The fixed copy-labeled POVMs in g4 attain all seven sector Helstrom optima at once. After pooling, assign each informative outcome to the Helstrom eigenvector with nonzero overlap; if both overlaps vanish, the assignment is immaterial. The other sectors contribute their equal-prior success probability 1/2. The total is (10/64)(9/10)+(36/64)(1/2+\u221a2/3)+(18/64)(1/2)=(9+3\u221a2)/16.",
+  "candidate_antibodies_mined": [
+    "AB_CANDIDATE_07_CENTRAL_TRACE_PHASE: A unit-modulus trace is insufficient. Check its square against the product of the same \u03c1 phases used in the peripheral equations.",
+    "AB_CANDIDATE_08_MIXED_BLOCK_COMPLETENESS: Identity sums on the diagonal blocks are insufficient. In this family \u03b5 pairing cancels the M mixed blocks, while p+q parity cancels the \u2113\u2013r block."
+  ],
+  "self_grade": {
+    "evidence_level": "F3",
+    "narrowest_defensible_claim": "The explicit four-, eight-, and four-outcome POVMs on local N=1, N=2, and N=3 attain the stated joint benchmark for this oriented two-copy triangle. The construction does not classify all optimal POVMs.",
+    "weakest_step": "Replay should check the copy-index transpose and the \u03bb conjugations in the two peripheral orientations before checking the central phase.",
+    "seed_allows_refutation": true
+  },
+  "best_three_next_moves": [
+    "Replay the two peripheral identities in the declared copy basis for all three cyclic placements.",
+    "Replay the four-term central trace expansion and compare its square with the product of the \u03c1 phases.",
+    "Replay all mixed-block completeness sums and the pooled success probability."
+  ]
+}

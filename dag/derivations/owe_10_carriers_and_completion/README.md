@@ -2,6 +2,8 @@
 
 **Grade 5 · Open proof obligation · Six-month research program**
 
+[Current campaign results, counterexamples and replay commands](campaign.md)
+
 A rule can describe every finite refinement and still fail to produce either a fresh vertex or a state realizing an entire compatible history. Find the operations in the earlier reconstruction that deliver both, or characterize precisely which carrier-growth and realization terms must be supplied.
 
 ## Starting evidence and terms

@@ -133,6 +133,8 @@ pub mod rewriting;
 pub mod simplicial_hott_bridge;
 pub mod topos_hott_model;
 pub mod validation;
+pub mod vec_category;
+pub mod vec_monoidal;
 pub mod zeta_functor;
 
 // Compatibility aliases for older import paths

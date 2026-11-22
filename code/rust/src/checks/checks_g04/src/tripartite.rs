@@ -26,8 +26,17 @@ use crate::pyjson::{self, obj, py_repr, s, J};
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 
-pub const REQUIRED_RUST_FILES: [&str; 6] = [
+pub const REQUIRED_RUST_TEST_SUITES: [&str; 4] = [
+    "code/rust/tests/unit/test_kernels_unit.rs",
+    "code/rust/tests/integration/test_wdp_po_integration.rs",
+    "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+    "code/rust/tests/mutation/test_adversarial_mutations.rs",
+];
+
+pub const REQUIRED_RUST_FILES: [&str; 8] = [
     "code/rust/Cargo.toml",
+    "code/rust/Cargo.lock",
+    "code/rust/src/core/omega_codex_kernels/Cargo.toml",
     "code/rust/src/lib.rs",
     "code/rust/tests/unit/test_kernels_unit.rs",
     "code/rust/tests/integration/test_wdp_po_integration.rs",
@@ -202,7 +211,7 @@ pub fn verify_rust_mechanization(root: &Path, opts: &Options) -> Result<RustInfo
     if errors.is_empty() && opts.run_cargo {
         let manifest = rust_root.join("Cargo.toml");
         for extra in [&[][..], &["--release"][..]] {
-            let out = std::process::Command::new("cargo").arg("test").args(extra).arg("--manifest-path").arg(&manifest).current_dir(root).output();
+            let out = std::process::Command::new("cargo").arg("test").args(["-p", "omega_codex_kernels"]).args(extra).arg("--manifest-path").arg(&manifest).current_dir(root).output();
             match out {
                 Ok(o) if o.status.success() => {}
                 Ok(o) => errors.push(format!("cargo test {} failed: {}", extra.join(" "), String::from_utf8_lossy(&o.stderr).chars().take(200).collect::<String>())),
@@ -389,7 +398,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                 items.push(("cargo_toml", s("code/rust/Cargo.toml")));
                 items.push(("lib_rs", s("code/rust/src/lib.rs")));
                 items.push(("receipt_file", s(RUST_RECEIPT_REL)));
-                items.push(("test_suites", strs(&REQUIRED_RUST_FILES[2..])));
+                items.push(("test_suites", strs(&REQUIRED_RUST_TEST_SUITES)));
             }
             if !rust_modules_present.is_empty() {
                 // the node's own `rust_modules` that exist on disk (presence only)

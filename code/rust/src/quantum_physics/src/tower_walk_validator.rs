@@ -144,8 +144,13 @@ pub fn holonomy_commutator(
     let ba = b
         .matmul(&a)
         .map_err(|e| TowerWalkError::Holonomy(e.to_string()))?;
-    let data = ab.data.iter().zip(&ba.data).map(|(x, y)| x - y).collect();
-    FieldMatrix::try_new(ab.rows, ab.cols, data)
+    let data = ab
+        .as_slice()
+        .iter()
+        .zip(ba.as_slice())
+        .map(|(x, y)| x - y)
+        .collect();
+    FieldMatrix::try_new(ab.rows(), ab.cols(), data)
         .map_err(|e| TowerWalkError::Holonomy(e.to_string()))
 }
 

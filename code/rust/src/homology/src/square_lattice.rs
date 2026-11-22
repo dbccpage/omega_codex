@@ -15,9 +15,10 @@
 //!   `h(pr, pc) + v(pr, pc+1) - h(pr+1, pc) - v(pr, pc)`.
 //!
 //! Indices wrap modulo the site count in a periodic direction. With this
-//! numbering the mod-2 matrices are exactly those of
-//! `engine_majorana::complexes::surface_grid`, which the tests compare
-//! entry by entry. A periodic direction needs at least 2 sites: with one
+//! numbering the mod-2 matrices match `engine_majorana::complexes::surface_grid`
+//! (cross-crate comparison tests belong in the L7 integration suite
+//! `tests/tfqm_engine` rather than `engine_homology` dev-deps). A periodic
+//! direction needs at least 2 sites: with one
 //! site every edge in that direction would be a loop; with two sites the two
 //! edges between a pair of vertices are distinct cells joining the same
 //! vertices in opposite directions, which a cell complex allows and a

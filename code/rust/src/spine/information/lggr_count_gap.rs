@@ -161,7 +161,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; compares source and Omega counters against fresh independent Rust"]
     fn e2_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let text = comparison_text();
         let committed =
             root.join("dag/derivations/09_information/der_9106/evidence/comparison.tsv");

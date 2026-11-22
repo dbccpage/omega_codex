@@ -1,0 +1,22 @@
+# Seed 01: Single-Shot Base Template Wrap (1B Local N_A=2 Marginals)
+# AuthorityEffect: None
+
+packet_id: SEED_01_LOCAL_N2_MARGINALS
+authority_effect: None
+template: templates/standard_base.yaml
+
+lineage:
+  family_name: triangle_copy_family
+  generation_id: 0
+  parents: []
+  mutation_kind: root_seed
+
+antibody_injections: []
+
+user_prompt:
+  seed_question: |
+    Orient the triangle \(AB,BC,CA\). On each edge \(i\to j\), prepare two labeled copies of \((|0_i1_j\rangle+e^{i\phi_e}|1_i0_j\rangle)/\sqrt2\), with equally likely phase triples \((0,0,0)\) and \((0,0,\pi)\).
+    At lab \(A\), the local \(N_A=2\) subspace decomposes as \(1\oplus 4\oplus 1\) (two excitations on incoming \(CA\), one on \(CA\) and one on \(AB\) across the \(2\times 2\) copy-label space, or two on outgoing \(AB\)).
+    Write a rank-one local \(N_A=2\) POVM effect at \(A\) as \(|f\rangle\langle f|\) with \(f=(\ell, M, r)\) in this \(1\oplus 4\oplus 1\) decomposition.
+    Suppose the same local POVM at \(A\) participates in Helstrom-optimal local-number-conserving protocols for both global sectors \((2,1,3)\) and \((2,3,1)\).
+    What equalities must each outcome satisfy among \(|\ell|^2, \|M\|_F^2, |r|^2\)? Derive them from \(A\)’s reduced states. Stop there.
