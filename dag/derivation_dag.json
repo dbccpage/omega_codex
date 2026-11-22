@@ -9835,6 +9835,50 @@
       "allowed_axioms": [
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.CutCensusBoundary",
+      "source": "lean4/Reasoning/CutCensusBoundary.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/CutCensusBoundary.json",
+      "theorems_checked": 16,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.CycleSumSlots",
+      "source": "lean4/Reasoning/CycleSumSlots.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/CycleSumSlots.json",
+      "theorems_checked": 8,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.LocalSectionAgreement",
+      "source": "lean4/Reasoning/LocalSectionAgreement.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/LocalSectionAgreement.json",
+      "theorems_checked": 4,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.StandingBudgets",
+      "source": "lean4/Reasoning/StandingBudgets.lean",
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/StandingBudgets.json",
+      "theorems_checked": 5,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "standalone": true
     }
   ],
   "nodes": [
@@ -69547,10 +69591,10 @@
       "id": "OWE-3658",
       "code": "INTAKE-3658",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "cutCensus n a a = 0; = 0 if n <= a; = 2^(n-1) if a < n <= b; unguarded C2 fails at n=0 since census 0 …",
-      "statement": "Recovered claim (medium value): cutCensus n a a = 0; = 0 if n <= a; = 2^(n-1) if a < n <= b; unguarded C2 fails at n=0 since census 0 while 2^(0-2) = 1 by truncated subtraction. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/attempts/general_targets_v2/CutTheorems.lean:equal_pair, first_outside, second_outside, poison_no_lower_bound. Listed in the legacy claim map legacy_2026-11-10/PFP-20.map.json as PFP-20/g02-cut-census-edges-poison; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33658. cutCensus has the pinned equal-label, out-of-range and empty-carrier boundaries. Recovered claim (medium value): cutCensus n a a = 0; = 0 if n <= a; = 2^(n-1) if a < n <= b; unguarded C2 fails at n=0 since census 0 while 2^(0-2) = 1 by truncated subtraction. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/attempts/general_targets_v2/CutTheorems.lean:equal_pair, first_outside, second_outside, poison_no_lower_bound. Listed in the legacy claim map legacy_2026-11-10/PFP-20.map.json as PFP-20/g02-cut-census-edges-poison; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69564,7 +69608,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
         ]
       }
     },
@@ -69623,10 +69668,10 @@
       "id": "OWE-3661",
       "code": "INTAKE-3661",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection …",
-      "statement": "Recovered claim (medium value): Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection with Z\\{0}; the induced cochain has cycle sum -ds, so Layer 3 refuses it. Legacy source: papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 6; 027/code/replay.py:verify_partial_vs_complete_guard_kernel. Listed in the legacy claim map legacy_2026-11-10/PFP-24.map.json as PFP-24/partial-guard-false-green-kernel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33661. The partial guard accepts exactly one false green for every nonzero integer reported-sum error. Its induced cycle sum is the negative error, so the weighted absolute repair cost is positive when the chosen edge weight is positive. Recovered claim (medium value): Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection with Z\\{0}; the induced cochain has cycle sum -ds, so Layer 3 refuses it. Legacy source: papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 6; 027/code/replay.py:verify_partial_vs_complete_guard_kernel. Listed in the legacy claim map legacy_2026-11-10/PFP-24.map.json as PFP-24/partial-guard-false-green-kernel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69640,7 +69685,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
         ]
       }
     },
@@ -69674,10 +69720,10 @@
       "id": "OWE-3663",
       "code": "INTAKE-3663",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 …",
-      "statement": "Recovered claim (medium value): Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 with d >= 0, sum d = 1; Phi_glue must range over families of local sections. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/contextuality-lp-vs-cochain-lp; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33663. Unrestricted cochain potentials and normalized nonnegative assignment weights have distinct feasible domains. Overlap disagreement compares local sections. Recovered claim (medium value): Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 with d >= 0, sum d = 1; Phi_glue must range over families of local sections. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/contextuality-lp-vs-cochain-lp; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69691,7 +69737,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
         ]
       }
     },
@@ -69699,10 +69746,10 @@
       "id": "OWE-3664",
       "code": "INTAKE-3664",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Two disjoint PR-box scenarios: contextual fraction CF=1 but exact unweighted L1 distance to local models …",
-      "statement": "Recovered claim (medium value): Two disjoint PR-box scenarios: contextual fraction CF=1 but exact unweighted L1 distance to local models is 4, so CF = Phi_w/2 fails; L1 defects add over disjoint covers, CF does not. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09; reproduce_findings.py; review_probes.json:contextual_fraction_normalization_counterexample. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/cf-not-half-l1-defect; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-16808. The two disjoint PR boxes have CF one and exact minimum unweighted L1 distance four across eight contexts. Recovered claim (medium value): Two disjoint PR-box scenarios: contextual fraction CF=1 but exact unweighted L1 distance to local models is 4, so CF = Phi_w/2 fails; L1 defects add over disjoint covers, CF does not. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09; reproduce_findings.py; review_probes.json:contextual_fraction_normalization_counterexample. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/cf-not-half-l1-defect; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -69716,7 +69763,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
         ]
       }
     },
@@ -70490,10 +70538,10 @@
       "id": "OWE-3695",
       "code": "INTAKE-3695",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Post-freeze 'bounded' commitment (generation rises then stops) has peak 3 but least clearing budget 1 at …",
-      "statement": "Recovered claim (medium value): Post-freeze 'bounded' commitment (generation rises then stops) has peak 3 but least clearing budget 1 at every tested run length: peak!=threshold in general. Legacy source: research/standing_commitment/standing.py:holds_bounded; test_standing.py:test_the_bounded_commitment_refutes_that_regularity. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-bounded-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33695. Among constant service budgets on the seven declared horizons the bounded commitment has peak generation three and least clearing budget one. Recovered claim (medium value): Post-freeze 'bounded' commitment (generation rises then stops) has peak 3 but least clearing budget 1 at every tested run length: peak!=threshold in general. Legacy source: research/standing_commitment/standing.py:holds_bounded; test_standing.py:test_the_bounded_commitment_refutes_that_regularity. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-bounded-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70507,7 +70555,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
         ]
       }
     },
@@ -70515,10 +70564,10 @@
       "id": "OWE-3696",
       "code": "INTAKE-3696",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "On 4 frozen commitments x 7 run lengths (8..48), least clearing discharge budget = peak per-round …",
-      "statement": "Recovered claim (medium value): On 4 frozen commitments x 7 run lengths (8..48), least clearing discharge budget = peak per-round generation in all 28 cases (total 23, shared_parity 11, adjacent 1, empty 0 at 24 rounds). Legacy source: research/standing_commitment/standing.py; receipts/standing_commitment.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-peak-budget-regularity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33695. On each of four frozen commitments and seven horizons, peak generation equals the least constant budget clearing the final queue. Recovered claim (medium value): On 4 frozen commitments x 7 run lengths (8..48), least clearing discharge budget = peak per-round generation in all 28 cases (total 23, shared_parity 11, adjacent 1, empty 0 at 24 rounds). Legacy source: research/standing_commitment/standing.py; receipts/standing_commitment.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-peak-budget-regularity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70532,7 +70581,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
         ]
       }
     },
@@ -70540,10 +70590,10 @@
       "id": "OWE-3697",
       "code": "INTAKE-3697",
       "bucket": "OWED",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "Budget 1: total backlog 253 at 24 rounds, 1081 at 48; bounded backlog 0 at 24, 48, 96.",
-      "statement": "Recovered claim (medium value): Budget 1: total backlog 253 at 24 rounds, 1081 at 48; bounded backlog 0 at 24, 48, 96. Legacy source: research/standing_commitment/test_standing.py:test_total_fixed_budget_backlog_grows_at_declared_checkpoints. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-backlog-checkpoints; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Resolved by DER-33695. With budget one, the total queue ends at 253 and 1081 on its two checkpoints and the bounded queue clears on all three. Recovered claim (medium value): Budget 1: total backlog 253 at 24 rounds, 1081 at 48; bounded backlog 0 at 24, 48, 96. Legacy source: research/standing_commitment/test_standing.py:test_total_fixed_budget_backlog_grows_at_declared_checkpoints. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-backlog-checkpoints; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],
@@ -70557,7 +70607,8 @@
         "lean_theorems": [],
         "rust_checks": [],
         "doc_refs": [
-          "dag/derivations/FILE_RECEIPTS.tsv"
+          "dag/derivations/FILE_RECEIPTS.tsv",
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
         ]
       }
     },
@@ -172646,6 +172697,150 @@
           "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-33658",
+      "code": "CUT-CENSUS-BOUNDARY",
+      "title": "Four boundary cases for the labelled cut count",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_POST_SEAL_SEPARATION_AND_RETENTION",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A subset of the first n labels containing a and excluding b cannot exist when a equals b or a is outside the range. When a is inside and b outside, the number of such subsets is 2^(n-1). At n zero truncated subtraction makes the unguarded interior formula give one.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CutCensusBoundary.lean",
+        "lean_module": "Reasoning.CutCensusBoundary",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_first20/CutCensusBoundary.json",
+        "lean_theorems": [
+          "filter_false_all",
+          "positive_length",
+          "nodup_succ_map",
+          "range_nodup",
+          "subsets_length",
+          "subset_member",
+          "include_absent",
+          "include_cons_head",
+          "include_cons_other",
+          "include_present",
+          "pair_absent",
+          "pair_excluded_absent",
+          "equal_pair",
+          "first_outside",
+          "second_outside",
+          "poison_no_lower_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33661",
+      "code": "CYCLE-SUM-SLOTS",
+      "title": "Integer parameters for locally consistent cycle updates",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Fix the chosen minimum-weight edge and its integer cycle. The partial guard accepts exactly one false green for every nonzero integer reported-sum error. Its induced cycle sum is the negative error, so the weighted absolute repair cost is positive when the chosen edge weight is positive.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/CycleSumSlots.lean",
+        "lean_module": "Reasoning.CycleSumSlots",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_first20/CycleSumSlots.json",
+        "lean_theorems": [
+          "param_accepted",
+          "recover_slots",
+          "recover_error",
+          "zero_iff_canonical",
+          "residual",
+          "closed_iff_canonical",
+          "false_green_iff_nonzero_error",
+          "false_green_positive_repair_cost"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33663",
+      "code": "LOCAL-SECTION-AGREEMENT",
+      "title": "Separate feasible inputs for cochain repair and marginal fitting",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "A unit-denominator signed potential can sum to one and contain a negative entry. The zero potential fails probability normalization. Two restrictions of a global assignment agree at every shared site, whereas a family of local choices can disagree there. The cochain and marginal programs therefore have distinct declared input constraints.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/LocalSectionAgreement.lean",
+        "lean_module": "Reasoning.LocalSectionAgreement",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_first20/LocalSectionAgreement.json",
+        "lean_theorems": [
+          "signed_normalized_potential",
+          "zero_potential_is_unnormalized",
+          "global_restrictions_agree",
+          "supported_family_can_disagree"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-33695",
+      "code": "STANDING-COMMITMENT-BUDGETS",
+      "title": "Clearing budgets for five finite standing commitments",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "Each round adds a label and the commitment generates a demand for each qualifying earlier label. Compare constant nonnegative integer service budgets by their size, requiring an empty final queue. On horizons 8,12,16,24,32,40,48 the four frozen thresholds equal the peak. The bounded rule peaks at three and clears at budget one on every listed horizon. Budget-one checkpoint totals are recorded in the checker.",
+      "holds_on": [
+        "S0_lean_core_host",
+        "S5_additive_cost_target"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/StandingBudgets.lean",
+        "lean_module": "Reasoning.StandingBudgets",
+        "receipt_json": "dag/derivations/integration/agent2_grade_two_first20/StandingBudgets.json",
+        "lean_theorems": [
+          "bounded_cost",
+          "frozen_peak_cost",
+          "frozen_at_24",
+          "total_backlogs",
+          "bounded_backlogs"
+        ],
+        "rust_checks": [
+          "code/rust/src/checks/checks_g05/src/bin/check_standing_commitment.rs"
+        ],
+        "doc_refs": [
+          "dag/derivations/integration/agent2_grade_two_first20/README.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -238900,6 +239095,90 @@
       "to": "DER-36987",
       "kind": "derives",
       "note": "Reuses the preceding constructive result on these terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33658",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned constructive host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33661",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned constructive host."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33663",
+      "kind": "supplies_terms",
+      "note": "Supplies the pinned constructive host."
+    },
+    {
+      "from": "OWE-03",
+      "to": "DER-33695",
+      "kind": "supplies_terms",
+      "note": "Supplies the declared accounting of generated and discharged demands."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-33695",
+      "kind": "supplies_terms",
+      "note": "Supplies the common host terms for the discrete labels and finite queue counts."
+    },
+    {
+      "from": "DER-16808",
+      "to": "DER-33663",
+      "kind": "extends_to",
+      "note": "Supplies the joint-assignment marginal calculation compared with cochain potentials."
+    },
+    {
+      "from": "DER-31730",
+      "to": "DER-33695",
+      "kind": "extends_to",
+      "note": "Extends the existing eight-round total and bounded examples to the stated horizons."
+    },
+    {
+      "from": "DER-33658",
+      "to": "OWE-3658",
+      "kind": "extends_to",
+      "note": "cutCensus has the pinned equal-label, out-of-range and empty-carrier boundaries."
+    },
+    {
+      "from": "DER-33661",
+      "to": "OWE-3661",
+      "kind": "extends_to",
+      "note": "The partial guard accepts exactly one false green for every nonzero integer reported-sum error. Its induced cycle sum is the negative error, so the weighted absolute repair cost is positive when the chosen edge weight is positive."
+    },
+    {
+      "from": "DER-33663",
+      "to": "OWE-3663",
+      "kind": "extends_to",
+      "note": "Unrestricted cochain potentials and normalized nonnegative assignment weights have distinct feasible domains. Overlap disagreement compares local sections."
+    },
+    {
+      "from": "DER-16808",
+      "to": "OWE-3664",
+      "kind": "extends_to",
+      "note": "The two disjoint PR boxes have CF one and exact minimum unweighted L1 distance four across eight contexts."
+    },
+    {
+      "from": "DER-33695",
+      "to": "OWE-3695",
+      "kind": "extends_to",
+      "note": "Among constant service budgets on the seven declared horizons the bounded commitment has peak generation three and least clearing budget one."
+    },
+    {
+      "from": "DER-33695",
+      "to": "OWE-3696",
+      "kind": "extends_to",
+      "note": "On each of four frozen commitments and seven horizons, peak generation equals the least constant budget clearing the final queue."
+    },
+    {
+      "from": "DER-33695",
+      "to": "OWE-3697",
+      "kind": "extends_to",
+      "note": "With budget one, the total queue ends at 253 and 1081 on its two checkpoints and the bounded queue clears on all three."
     }
   ],
   "terms_catalog": {
@@ -239022,7 +239301,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2051,
+      "count": 2055,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
@@ -239035,9 +239314,9 @@
     }
   },
   "claim_hygiene_scope": {
-    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2046 derived results (checked by 22152 constructive Lean 4.33.0 theorems across 925 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
-    "does_not_support": "Any claim that the 1373 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "Every node in the 4747-node derivation DAG is explicitly typed as DERIVED (2046), OWED (2691), or IMAGINED (10), all 22152 theorems across 925 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
+    "supports": "A machine-readable, acyclicity-checked dependency graph separating 2055 derived results (checked by 22245 constructive Lean 4.33.0 theorems across 933 modules with 100% theorem coverage and Rust check programs), 2691 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions; 2401 of the obligations are recovered claims from the intake of 2026-11-16.",
+    "does_not_support": "Any claim that the 1365 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
+    "narrowest_defensible_claim": "Every node in the 4756-node derivation DAG is explicitly typed as DERIVED (2055), OWED (2691), or IMAGINED (10), all 22245 theorems across 933 Lean modules are bound to SHA-256 receipts with zero sorry and zero Classical.choice, and all required terms edges are accounted for.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source."
   },
   "source_graphs": {

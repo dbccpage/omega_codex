@@ -19601,10 +19601,11 @@ Recovered claim (medium value): cutCensus n a b = #{A subset of range n : a in A
 
 ## OWE-3658 · cutCensus n a a = 0; = 0 if n <= a; = 2^(n-1) if a < n <= b; unguarded C2 fails at n=0 since census 0 …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): cutCensus n a a = 0; = 0 if n &lt;= a; = 2^(n-1) if a &lt; n &lt;= b; unguarded C2 fails at n=0 since census 0 while 2^(0-2) = 1 by truncated subtraction. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g02/attempts/general_targets_v2/CutTheorems.lean:equal_pair, first_outside, second_outside, poison_no_lower_bound. Listed in the legacy claim map legacy_2026-11-10/PFP-20.map.json as PFP-20/g02-cut-census-edges-poison; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33658](../dag/derivations/integration/agent2_grade_two_first20/README.md). cutCensus has the pinned equal-label, out-of-range and empty-carrier boundaries.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-171](#der-171)
 
@@ -19634,10 +19635,11 @@ Recovered claim (medium value): exists_populated_zero_budget_trigger_without_lic
 
 ## OWE-3661 · Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection with Z\{0}; the induced cochain has cycle sum -ds, so Layer 3 refuses it. Legacy source: papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 6; 027/code/replay.py:verify_partial_vs_complete_guard_kernel. Listed in the legacy claim map legacy_2026-11-10/PFP-24.map.json as PFP-24/partial-guard-false-green-kernel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33661](../dag/derivations/integration/agent2_grade_two_first20/README.md). The integer reported-sum error parameterizes the accepted slots and negates the resulting cycle sum.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-114](#der-114)
 
@@ -19656,10 +19658,11 @@ Recovered claim (medium value): Proposer-selected panel need not give I(verdict;
 
 ## OWE-3663 · Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): Cochain repair min ||delta - D eta||_1 (unrestricted eta) is not the contextuality LP min ||e - M d||_1 with d &gt;= 0, sum d = 1; Phi_glue must range over families of local sections. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/contextuality-lp-vs-cochain-lp; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33663](../dag/derivations/integration/agent2_grade_two_first20/README.md). Unrestricted cochain potentials and normalized nonnegative assignment weights have distinct feasible domains. Overlap disagreement compares local sections.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-201](#der-201)
 
@@ -19667,10 +19670,11 @@ Recovered claim (medium value): Cochain repair min ||delta - D eta||_1 (unrestri
 
 ## OWE-3664 · Two disjoint PR-box scenarios: contextual fraction CF=1 but exact unweighted L1 distance to local models …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): Two disjoint PR-box scenarios: contextual fraction CF=1 but exact unweighted L1 distance to local models is 4, so CF = Phi_w/2 fails; L1 defects add over disjoint covers, CF does not. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R09; reproduce_findings.py; review_probes.json:contextual_fraction_normalization_counterexample. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/cf-not-half-l1-defect; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-16808](../dag/derivations/integration/agent2_grade_two_first20/README.md). The two disjoint PR boxes have CF one and exact minimum unweighted L1 distance four across eight contexts.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-214](#der-214)
 
@@ -20008,10 +20012,11 @@ Recovered claim (medium value): If d notin w.data, e in w.data, C.holds d e, sat
 
 ## OWE-3695 · Post-freeze 'bounded' commitment (generation rises then stops) has peak 3 but least clearing budget 1 at …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): Post-freeze 'bounded' commitment (generation rises then stops) has peak 3 but least clearing budget 1 at every tested run length: peak!=threshold in general. Legacy source: research/standing_commitment/standing.py:holds_bounded; test_standing.py:test_the_bounded_commitment_refutes_that_regularity. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-bounded-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33695](../dag/derivations/integration/agent2_grade_two_first20/README.md). Among constant service budgets on the seven declared horizons the bounded commitment has peak generation three and least clearing budget one.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-72](#der-72)
 
@@ -20019,10 +20024,11 @@ Recovered claim (medium value): Post-freeze 'bounded' commitment (generation ris
 
 ## OWE-3696 · On 4 frozen commitments x 7 run lengths (8..48), least clearing discharge budget = peak per-round …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): On 4 frozen commitments x 7 run lengths (8..48), least clearing discharge budget = peak per-round generation in all 28 cases (total 23, shared_parity 11, adjacent 1, empty 0 at 24 rounds). Legacy source: research/standing_commitment/standing.py; receipts/standing_commitment.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-peak-budget-regularity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33695](../dag/derivations/integration/agent2_grade_two_first20/README.md). On each of four frozen commitments and seven horizons, peak generation equals the least constant budget clearing the final queue.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-72](#der-72)
 
@@ -20030,10 +20036,11 @@ Recovered claim (medium value): On 4 frozen commitments x 7 run lengths (8..48),
 
 ## OWE-3697 · Budget 1: total backlog 253 at 24 rounds, 1081 at 48; bounded backlog 0 at 24, 48, 96.
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claim with checked discharge
 
 Recovered claim (medium value): Budget 1: total backlog 253 at 24 rounds, 1081 at 48; bounded backlog 0 at 24, 48, 96. Legacy source: research/standing_commitment/test_standing.py:test_total_fixed_budget_backlog_grows_at_declared_checkpoints. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-backlog-checkpoints; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
+- Discharge: [DER-33695](../dag/derivations/integration/agent2_grade_two_first20/README.md). With budget one, the total queue ends at 253 and 1081 on its two checkpoints and the bounded queue clears on all three.
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-72](#der-72)
 
