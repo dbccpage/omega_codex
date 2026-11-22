@@ -34,7 +34,7 @@ tfqm_wdp = { path = "../wdp" }
 engine_types = { path = "../../core/types" }
 engine_contracts = { path = "../../core/contracts" }
 engine_homotopy_type_theory = { path = "../../homotopy_type_theory" }
-engine_pipelines = { path = "../engine/engine_pipelines" }
+engine_pipelines = { path = "../../runtime/pipelines" }
 engine_state = { path = "../engine/engine_state" }
 engine_quantum_physics = { path = "../../quantum_physics" }
 engine_solvers = { path = "../../solvers" }

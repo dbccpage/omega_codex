@@ -51,6 +51,9 @@ members = [
     "src/core/certifiers",
     "src/wdp_engine",
     "src/runtime/prompt_evolution",
+    "src/runtime/lifts",
+    "src/runtime/pipelines",
+    "src/runtime/runtime",
     "src/auth_incompleteness",
     "src/fsp",
     "src/ravera_dfm",
@@ -63,9 +66,6 @@ members = [
 # These imported crates were path dependencies of the standalone TFQM package.
 # Keep their independent test and binary targets outside workspace-wide commands.
 exclude = [
-    "src/tfqm_import/engine/engine_lifts",
-    "src/tfqm_import/engine/engine_pipelines",
-    "src/tfqm_import/engine/engine_runtime",
     "src/tfqm_import/engine/engine_state",
     "src/tfqm_import/engine/engine_symbol_host_runtime",
     "src/tfqm_import/mub",
@@ -111,7 +111,7 @@ engine_combinatorics = { path = "src/combinatorics" }
 engine_lie_theory = { path = "src/lie_theory" }
 omega_general_relativity = { path = "src/omega_general_relativity" }
 engine_general_relativity = { package = "omega_general_relativity", path = "src/omega_general_relativity" }
-engine_runtime = { path = "src/tfqm_import/engine/engine_runtime" }
+engine_runtime = { path = "src/runtime/runtime" }
 engine_quantum_physics = { path = "src/quantum_physics" }
 omega_qed = { path = "src/qed" }
 engine_number_theory = { path = "src/number_theory" }

@@ -20,7 +20,7 @@ engine_homology = { path = "../../../homology" }
 engine_types = { path = "../../../core/types" }
 engine_contracts = { path = "../../../core/contracts" }
 engine_wdp = { path = "../../../wdp_engine" }
-engine_lifts = { path = "../engine_lifts" }
+engine_lifts = { path = "../../../runtime/lifts" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
 sha2 = "0.10"

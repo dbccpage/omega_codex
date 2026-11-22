@@ -24,7 +24,7 @@ engine_functional = { path = "../../../functional" }
 engine_quantum_physics = { path = "../../../quantum_physics" }
 engine_homology = { path = "../../../homology" }
 engine_holonomy = { path = "../../../holonomy" }
-engine_runtime = { path = "../engine_runtime" }
+engine_runtime = { path = "../../../runtime/runtime" }
 num-bigint = "0.4"
 num-rational = { version = "0.4", features = ["num-bigint"] }
 num-traits = "0.2"
