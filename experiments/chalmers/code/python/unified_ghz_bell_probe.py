@@ -483,10 +483,16 @@ def charlie_probe_born(
 def travelling_probe_sequential_tables(
     cue_sign: int = 0,
 ) -> tuple[Fraction, dict[tuple[int, int], dict[tuple[int, int, int], QSqrt2]], Fraction]:
-    """Evaluate classical sequential A->B->C probe (deterministic and Born-mimic) vs spacelike lockout.
+    """Evaluate classical sequential A->B->C probe on fixed/source-carried cue_sign vs spacelike lockout.
 
     Every station function accepts strictly the inputs/messages available at its locus:
     Charlie receives only the 1-bit B->C message m_bc (zero direct access to x or y).
+    Note on cue_sign routing (Round 2 P2 #3): `bob_probe_det` and `charlie_probe_born`
+    receive `cue_sign`, which applies to fixed-sign runs or randomized runs where the
+    tau=0 preparation stamps `cue_sign` onto the classical carrier/shared register.
+    When `cue_sign` is fair and sent strictly to the future interlock (unseen by the
+    stations/probe), `verify_s_blind_sequential_probe_ceiling()` checks that even
+    sequential A->B->C signaling is capped at 3/4.
     """
     det_wins = 0
     for x, y in product(BITS, repeat=2):
@@ -522,6 +528,47 @@ def travelling_probe_sequential_tables(
     if blocked_avg.b != ZERO:
         raise ValueError(f"Expected rational blocked score, got {blocked_avg}")
     return det_rate, seq_table, blocked_avg.a
+
+
+def verify_s_blind_sequential_probe_ceiling() -> dict[str, object]:
+    """Exhaustively check all 16,384 s-blind sequential A->B->C probe strategies against fair s."""
+    total_strategies = 0
+    max_wins8 = 0
+    attaining_max = 0
+    for a_tbl in product(BITS, repeat=2):
+        for mab_tbl in product(BITS, repeat=2):
+            for b_tbl in product(BITS, repeat=4):
+                for mbc_tbl in product(BITS, repeat=4):
+                    for c_tbl in product(BITS, repeat=2):
+                        total_strategies += 1
+                        wins8 = 0
+                        for x, y in product(BITS, repeat=2):
+                            a = a_tbl[x]
+                            m_ab = mab_tbl[x]
+                            b = b_tbl[(y << 1) | m_ab]
+                            m_bc = mbc_tbl[(y << 1) | m_ab]
+                            c = c_tbl[m_bc]
+                            cell_s_wins = (
+                                int(ghz_winning_condition(x, y, a, b, c, 0))
+                                + int(ghz_winning_condition(x, y, a, b, c, 1))
+                            )
+                            if y == 1 and cell_s_wins != 1:
+                                raise ValueError("s-blind strategy deviated from 1/2 on y=1")
+                            wins8 += cell_s_wins
+                        if wins8 > max_wins8:
+                            max_wins8 = wins8
+                            attaining_max = 1
+                        elif wins8 == max_wins8:
+                            attaining_max += 1
+    if total_strategies != 16384 or max_wins8 != 6:
+        raise ValueError(
+            f"Unexpected s-blind sequential census: total={total_strategies}, max_wins8={max_wins8}"
+        )
+    return {
+        "s_blind_sequential_strategies_checked": total_strategies,
+        "s_blind_sequential_ceiling": str(Fraction(max_wins8, 8)),
+        "s_blind_strategies_at_ceiling": attaining_max,
+    }
 
 
 def verify_tau4_zzx_postmeasurement_erasure() -> dict[str, object]:
@@ -908,30 +955,113 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
     if max_abs_cov_shared != ONE or max_abs_cov_indep != ZERO:
         raise ValueError("Held-out conditional covariance check mismatch")
 
-    # 3. Matched-movie pre-push prediction: passive 5-frame observer capped at 1/2 vs active (u, c) = 1
-    probes_pos = (0, 1, 0, -1, 0)
-    probes_neg = (0, -1, 0, 1, 0)
-    frames_pos = tuple(3 * 1 + 1 * u for u in probes_pos)
-    frames_neg = tuple(3 * 1 + (-1) * u for u in probes_neg)
-    if frames_pos != (3, 4, 3, 2, 3) or frames_neg != frames_pos:
-        raise ValueError("Matched movies failed to coincide")
-    next_push_targets = {1: 3 * 1 + 1 * 1, -1: 3 * 1 + (-1) * 1}  # {+1: 4, -1: 2}
-    passive_scores = [
-        HALF * (1 if guess == next_push_targets[1] else 0)
-        + HALF * (1 if guess == next_push_targets[-1] else 0)
-        for guess in (2, 4)
-    ]
-    if max(passive_scores) != HALF:
-        raise ValueError("Passive visual-only predictor exceeded 1/2")
-    active_wins = 0
-    for slope, u_seq in ((1, probes_pos), (-1, probes_neg)):
-        c_seq = tuple(3 * 1 + slope * u for u in u_seq)
-        inferred_slope = (c_seq[1] - c_seq[0]) // u_seq[1]
-        pred_next = c_seq[0] + inferred_slope * 1
-        if pred_next == next_push_targets[slope]:
-            active_wins += 1
-    if Fraction(active_wins, 2) != ONE:
-        raise ValueError("Active sensorimotor pre-push predictor failed to hit 1")
+    # 3. Four-case matched-movie pre-push prediction across both resting tints h in {-1, +1}
+    # (Round 2 P1 #1): In the 2-case subset {(b=+1, d=+1), (b=-1, d=-1)}, b == d so a blind
+    # motor-memory rule pred(d) = d scores 2/2 = 1 without looking at any frame!
+    # Independently randomizing (h, b, d) in {-1, +1}^3 with u^(d) = (0, d, 0, -d, 0) preserves
+    # both matched movies per resting tint while capping BOTH movement-only predictors and
+    # frames-only predictors at 1/2, whereas the joint (movement, frame) predictor scores 1.
+    blind_two_case_hits = sum(1 for b_s, d_s in ((1, 1), (-1, -1)) if d_s == b_s)
+    if Fraction(blind_two_case_hits, 2) != ONE:
+        raise ValueError("Expected 2-case b==d subset to allow blind motor shortcut")
+
+    def movie5(h_s: int, b_s: int, d_s: int) -> tuple[int, ...]:
+        u_seq = (0, d_s, 0, -d_s, 0)
+        return tuple(3 * h_s + b_s * u for u in u_seq)
+
+    for h_s in SIGNS:
+        if movie5(h_s, 1, 1) != movie5(h_s, -1, -1):
+            raise ValueError("Matched movie pair (+1,+1) vs (-1,-1) failed")
+        if movie5(h_s, 1, -1) != movie5(h_s, -1, 1):
+            raise ValueError("Matched movie pair (+1,-1) vs (-1,+1) failed")
+    if movie5(1, 1, 1) != (3, 4, 3, 2, 3) or movie5(-1, 1, 1) != (-3, -2, -3, -4, -3):
+        raise ValueError("Unexpected matched movie frame values")
+
+    cases_8 = list(product(SIGNS, repeat=3))  # (h, b, d)
+    # Movement-only predictors: 4 maps {-1, +1} -> {-1, +1}
+    motor_only_rates = []
+    for m_neg, m_pos in product(SIGNS, repeat=2):
+        m_map = {-1: m_neg, 1: m_pos}
+        hits = sum(1 for _h, b_s, d_s in cases_8 if m_map[d_s] == b_s)
+        motor_only_rates.append(Fraction(hits, len(cases_8)))
+    if set(motor_only_rates) != {HALF}:
+        raise ValueError(f"Movement-only predictors deviated from 1/2: {motor_only_rates}")
+
+    # Frames-only predictors: 4 distinct 5-frame movies across (h, b, d) -> 16 deterministic maps
+    distinct_movies = sorted({movie5(h_s, b_s, d_s) for h_s, b_s, d_s in cases_8})
+    if len(distinct_movies) != 4:
+        raise ValueError(f"Expected 4 distinct 5-frame movies, got {len(distinct_movies)}")
+    frames_only_rates = []
+    for f_bits in product(SIGNS, repeat=4):
+        f_map = dict(zip(distinct_movies, f_bits))
+        hits = sum(1 for h_s, b_s, d_s in cases_8 if f_map[movie5(h_s, b_s, d_s)] == b_s)
+        frames_only_rates.append(Fraction(hits, len(cases_8)))
+    if set(frames_only_rates) != {HALF}:
+        raise ValueError(f"Frames-only predictors deviated from 1/2: {frames_only_rates}")
+
+    # Joint movement-and-appearance predictor: predicted change direction on fresh u=+1 is b = d * sgn(c_2 - c_1)
+    joint_hits = 0
+    for h_s, b_s, d_s in cases_8:
+        frames = movie5(h_s, b_s, d_s)
+        delta_sign = 1 if (frames[1] - frames[0]) > 0 else -1
+        pred_b = d_s * delta_sign
+        actual_next_change_sign = 1 if ((3 * h_s + b_s * 1) - (3 * h_s)) > 0 else -1
+        if pred_b == actual_next_change_sign and pred_b == b_s:
+            joint_hits += 1
+    if Fraction(joint_hits, len(cases_8)) != ONE:
+        raise ValueError("Joint action-appearance predictor failed to hit 8/8 = 1")
+
+    # 4. Missed-click fallback comparison at efficiency eta = 9/10 (Round 2 P1 #2):
+    # Deterministic +1 fallback gives E_rec = eta^2 * E_ideal + (1 - eta)^2, shifting flat-clock C_D
+    # from 0 to 2*(1 - eta)^2 * W = (1/50)*W = 6627/390625 != 0.
+    # Archived independent local fair fallback gives E_rec = eta_A * eta_B * E_ideal, keeping flat C_D = 0
+    # and scaling curved C_D by eta_A * eta_B across all issued trials.
+    eta = Fraction(9, 10)
+    flat_c = R_INV_SQRT2 * v_val
+    flat_ideal = (flat_c, -flat_c, -flat_c, -flat_c)
+    det_plus1_flat_cells = tuple(
+        e_id * (eta * eta) + (ONE - eta) * (ONE - eta) for e_id in flat_ideal
+    )
+    det_plus1_flat_chsh = (
+        det_plus1_flat_cells[0]
+        + det_plus1_flat_cells[1]
+        + det_plus1_flat_cells[2]
+        - det_plus1_flat_cells[3]
+    )
+    det_plus1_flat_cd = det_plus1_flat_chsh * w_val
+    expected_offset_cd = QSqrt2(Fraction(1, 50) * w_val, ZERO)  # 0.02 * W = 6627/390625
+    if det_plus1_flat_cd != expected_offset_cd or expected_offset_cd.a != Fraction(6627, 390625):
+        raise ValueError(f"Unexpected +1 fallback flat offset: {det_plus1_flat_cd}")
+
+    fair_fb_flat_cells = []
+    for e_id in flat_ideal:
+        # Sum over click/miss events (both click eta^2, A-only, B-only, neither (1-eta)^2 with fair xi_A, xi_B)
+        p_same = (R_ONE + e_id) * HALF
+        p_diff = (R_ONE - e_id) * HALF
+        rec_e = R_ZERO
+        for ka, kb in product(SIGNS, repeat=2):
+            p_id = (p_same if ka == kb else p_diff) * HALF
+            rec_e = rec_e + p_id * (eta * eta) * (ka * kb)
+            for xi in SIGNS:
+                rec_e = rec_e + p_id * (eta * (ONE - eta) * HALF) * (ka * xi)
+                rec_e = rec_e + p_id * ((ONE - eta) * eta * HALF) * (xi * kb)
+            for xi_a, xi_b in product(SIGNS, repeat=2):
+                rec_e = rec_e + p_id * ((ONE - eta) * (ONE - eta) * QUARTER) * (xi_a * xi_b)
+        if rec_e != e_id * (eta * eta):
+            raise ValueError("Independent fair fallback deviated from eta^2 * E_ideal")
+        fair_fb_flat_cells.append(rec_e)
+    fair_fb_flat_cd = (
+        fair_fb_flat_cells[0]
+        + fair_fb_flat_cells[1]
+        + fair_fb_flat_cells[2]
+        - fair_fb_flat_cells[3]
+    ) * w_val
+    if fair_fb_flat_cd != R_ZERO:
+        raise ValueError("Independent fair fallback failed to preserve flat-clock zero")
+
+    curved_cd_eta90 = QSqrt2(ZERO, Fraction(649446, 390625) * (eta * eta))
+    if not (curved_cd_eta90 > max_abs_cd):
+        raise ValueError("Expected eta=9/10 curved C_D to still exceed unattenuated 2|W|")
 
     return {
         "bell_local_ceiling_2w": str(max_abs_cd),
@@ -939,7 +1069,11 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
         "shared_sign_countermodel_p_i": "0",
         "shared_sign_countermodel_paired_m00": paired_m00.format_exact(),
         "heldout_cov_shared_sign_vs_indep": [str(max_abs_cov_shared), str(max_abs_cov_indep)],
-        "matched_movie_prepush_passive_vs_active": ["1/2", "1"],
+        "two_case_blind_motor_shortcut_rate": "1",
+        "four_case_matched_movie_motor_frames_joint": ["1/2", "1/2", "1"],
+        "missed_click_plus1_flat_cd_at_eta_9_10": str(det_plus1_flat_cd.a),
+        "missed_click_fair_flat_cd_at_eta_9_10": "0",
+        "missed_click_fair_curved_cd_at_eta_9_10": curved_cd_eta90.format_exact(),
     }
 
 
@@ -953,6 +1087,7 @@ def build_verification_summary() -> dict[str, object]:
     _, win_by_in_0, p_q_0 = ghz_quantum_born_table(0)
     _, _, p_q_1 = ghz_quantum_born_table(1)
     det_seq, seq_table_0, blocked_avg_0 = travelling_probe_sequential_tables(0)
+    s_blind_seq = verify_s_blind_sequential_probe_ceiling()
     born_table_0, _, _ = ghz_quantum_born_table(0)
     if seq_table_0 != born_table_0:
         raise ValueError("Sequential travelling probe failed exact 32-cell Born mimicry")
@@ -989,6 +1124,7 @@ def build_verification_summary() -> dict[str, object]:
             "ghz_quantum_advantage_over_local": (p_q_0 - max_local_0).format_exact(),
             "travelling_probe_sequential_deterministic_win": str(det_seq),
             "travelling_probe_sequential_born_cells_matched": 32,
+            "travelling_probe_s_blind_sequential_census": s_blind_seq,
             "travelling_probe_spacelike_blocked_score": str(blocked_avg_0),
             "tau4_zzx_postmeasurement_erasure": zzx_erasure,
             "two_copy_triangle_sectors_checked": len(triangle_sectors),
@@ -1176,6 +1312,9 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         zzx = verify_tau4_zzx_postmeasurement_erasure()
         self.assertTrue(zzx["zzx_outcome_and_poststate_cue_blind"])
         self.assertEqual(zzx["zzx_nonzero_outcomes"], ["000", "001", "110", "111"])
+        s_blind = verify_s_blind_sequential_probe_ceiling()
+        self.assertEqual(s_blind["s_blind_sequential_strategies_checked"], 16384)
+        self.assertEqual(s_blind["s_blind_sequential_ceiling"], "3/4")
 
         for cue_sign in BITS:
             q_table, _, _ = ghz_quantum_born_table(cue_sign)
@@ -1282,7 +1421,14 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         self.assertEqual(pad_diag["noisy_rotor_benchmark_2wv"], "649446/390625")
         self.assertEqual(pad_diag["shared_sign_countermodel_p_i"], "0")
         self.assertEqual(pad_diag["heldout_cov_shared_sign_vs_indep"], ["1", "0"])
-        self.assertEqual(pad_diag["matched_movie_prepush_passive_vs_active"], ["1/2", "1"])
+        self.assertEqual(pad_diag["two_case_blind_motor_shortcut_rate"], "1")
+        self.assertEqual(
+            pad_diag["four_case_matched_movie_motor_frames_joint"], ["1/2", "1/2", "1"]
+        )
+        self.assertEqual(
+            pad_diag["missed_click_plus1_flat_cd_at_eta_9_10"], "6627/390625"
+        )
+        self.assertEqual(pad_diag["missed_click_fair_flat_cd_at_eta_9_10"], "0")
         self.assertEqual(
             pad["qm_flat_clock"][0], (c_star, -c_star, -c_star, -c_star)
         )

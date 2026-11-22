@@ -719,6 +719,130 @@ theorem ghz_zzx_setting_erases_cue_sign :
     ghzExpectation16Branch false twoZOp twoZOp twoXOp = ghzExpectation16Branch true twoZOp twoZOp twoXOp := by
   decide
 
+structure SBlindTwoHopProbeStrategy where
+  a : Bool → Bool
+  mAB : Bool → Bool
+  b : Bool → Bool → Bool
+  mBC : Bool → Bool → Bool
+  c : Bool → Bool
+
+def sBlindTwoHopWinsOnInput
+    (sp : SBlindTwoHopProbeStrategy) (cueS x y : Bool) : Bool :=
+  let outA := sp.a x
+  let msgAB := sp.mAB x
+  let outB := sp.b y msgAB
+  let msgBC := sp.mBC y msgAB
+  let outC := sp.c msgBC
+  let lhs := if y then Bool.xor (Bool.xor outA outB) outC else Bool.xor outA outB
+  lhs == ghzTargetParityBranch cueS x y
+
+def sBlindTwoHopWins8 (sp : SBlindTwoHopProbeStrategy) : Nat :=
+  let sumBranch (cueS : Bool) : Nat :=
+    b2n (sBlindTwoHopWinsOnInput sp cueS false false) +
+    b2n (sBlindTwoHopWinsOnInput sp cueS false true) +
+    b2n (sBlindTwoHopWinsOnInput sp cueS true false) +
+    b2n (sBlindTwoHopWinsOnInput sp cueS true true)
+  sumBranch false + sumBranch true
+
+def canonicalSBlindTwoHopProbe : SBlindTwoHopProbeStrategy where
+  a _ := false
+  mAB _ := false
+  b _ _ := false
+  mBC _ _ := false
+  c _ := false
+
+theorem s_blind_two_hop_probe_bounded_by_three_quarters :
+    (∀ sp : SBlindTwoHopProbeStrategy, ∀ x : Bool,
+      b2n (sBlindTwoHopWinsOnInput sp false x true) +
+      b2n (sBlindTwoHopWinsOnInput sp true x true) = 1) ∧
+    (∀ sp : SBlindTwoHopProbeStrategy,
+      sBlindTwoHopWins8 sp ≤ 6 ∧ 4 * sBlindTwoHopWins8 sp ≤ 3 * 8) ∧
+    sBlindTwoHopWins8 canonicalSBlindTwoHopProbe = 6 := by
+  have hPair : ∀ u v : Bool, b2n (u == Bool.xor v false) + b2n (u == Bool.xor v true) = 1 := by
+    intro u v
+    cases u <;> cases v <;> decide
+  have hLe1 : ∀ u : Bool, b2n u ≤ 1 := by
+    intro u
+    cases u <;> decide
+  refine ⟨?_, ?_, by decide⟩
+  · intro sp x
+    dsimp [sBlindTwoHopWinsOnInput, ghzTargetParityBranch]
+    exact hPair
+      (Bool.xor (Bool.xor (sp.a x) (sp.b true (sp.mAB x))) (sp.c (sp.mBC true (sp.mAB x))))
+      (x && true)
+  · intro sp
+    let w00f := b2n (sBlindTwoHopWinsOnInput sp false false false)
+    let w01f := b2n (sBlindTwoHopWinsOnInput sp false false true)
+    let w10f := b2n (sBlindTwoHopWinsOnInput sp false true false)
+    let w11f := b2n (sBlindTwoHopWinsOnInput sp false true true)
+    let w00t := b2n (sBlindTwoHopWinsOnInput sp true false false)
+    let w01t := b2n (sBlindTwoHopWinsOnInput sp true false true)
+    let w10t := b2n (sBlindTwoHopWinsOnInput sp true true false)
+    let w11t := b2n (sBlindTwoHopWinsOnInput sp true true true)
+    have hy0 : w01f + w01t = 1 := by
+      dsimp [w01f, w01t, sBlindTwoHopWinsOnInput, ghzTargetParityBranch]
+      exact hPair
+        (Bool.xor (Bool.xor (sp.a false) (sp.b true (sp.mAB false))) (sp.c (sp.mBC true (sp.mAB false))))
+        (false && true)
+    have hy1 : w11f + w11t = 1 := by
+      dsimp [w11f, w11t, sBlindTwoHopWinsOnInput, ghzTargetParityBranch]
+      exact hPair
+        (Bool.xor (Bool.xor (sp.a true) (sp.b true (sp.mAB true))) (sp.c (sp.mBC true (sp.mAB true))))
+        (true && true)
+    have h00f : w00f ≤ 1 := hLe1 _
+    have h00t : w00t ≤ 1 := hLe1 _
+    have h10f : w10f ≤ 1 := hLe1 _
+    have h10t : w10t ≤ 1 := hLe1 _
+    have hRearr :
+        (w00f + w01f + w10f + w11f) + (w00t + w01t + w10t + w11t) =
+          (w00f + w00t + w10f + w10t) + (w01f + w01t) + (w11f + w11t) := by
+      ac_rfl
+    have hFour : w00f + w00t + w10f + w10t ≤ 4 := by
+      have h12 : w00f + w00t ≤ 2 := Nat.add_le_add h00f h00t
+      have h123 : w00f + w00t + w10f ≤ 3 := Nat.add_le_add h12 h10f
+      exact Nat.add_le_add h123 h10t
+    have hSix : sBlindTwoHopWins8 sp ≤ 6 := by
+      change (w00f + w01f + w10f + w11f) + (w00t + w01t + w10t + w11t) ≤ 6
+      rw [hRearr, hy0, hy1]
+      exact Nat.add_le_add (Nat.add_le_add hFour (Nat.le_refl 1)) (Nat.le_refl 1)
+    exact ⟨hSix, Nat.mul_le_mul_left 4 hSix⟩
+
+def detPlusOneCorr100 (eta10 eIdeal : Int) : Int :=
+  eta10 * eta10 * eIdeal + (10 - eta10) * (10 - eta10)
+
+def detPlusOneChsh100 (eta10 e00 e01 e10 e11 : Int) : Int :=
+  detPlusOneCorr100 eta10 e00 + detPlusOneCorr100 eta10 e01 +
+  detPlusOneCorr100 eta10 e10 - detPlusOneCorr100 eta10 e11
+
+def fairFallbackCorr400 (eta10 eIdeal : Int) : Int :=
+  4 * eta10 * eta10 * eIdeal + (10 - eta10) * (10 - eta10) *
+    (1 * 1 + 1 * (-1) + (-1) * 1 + (-1) * (-1))
+
+def fairFallbackChsh400 (eta10 e00 e01 e10 e11 : Int) : Int :=
+  fairFallbackCorr400 eta10 e00 + fairFallbackCorr400 eta10 e01 +
+  fairFallbackCorr400 eta10 e10 - fairFallbackCorr400 eta10 e11
+
+theorem missed_click_fallback_offset_vs_fair_attenuation :
+    (∀ e00 e01 e10 e11 : Int,
+      detPlusOneChsh100 9 e00 e01 e10 e11 = 81 * (e00 + e01 + e10 - e11) + 2) ∧
+    (∀ c : Int, detPlusOneChsh100 9 c (-c) (-c) (-c) = 2) ∧
+    (∀ e00 e01 e10 e11 : Int,
+      fairFallbackChsh400 9 e00 e01 e10 e11 = 4 * 81 * (e00 + e01 + e10 - e11)) ∧
+    (∀ c : Int, fairFallbackChsh400 9 c (-c) (-c) (-c) = 0) := by
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro e00 e01 e10 e11
+    dsimp [detPlusOneChsh100, detPlusOneCorr100]
+    omega
+  · intro c
+    dsimp [detPlusOneChsh100, detPlusOneCorr100]
+    omega
+  · intro e00 e01 e10 e11
+    dsimp [fairFallbackChsh400, fairFallbackCorr400]
+    omega
+  · intro c
+    dsimp [fairFallbackChsh400, fairFallbackCorr400]
+    omega
+
 end Chalmers.GhzBellSeparation
 
 #print axioms Chalmers.GhzBellSeparation.strategy_conditions_match_target_parity
@@ -755,3 +879,5 @@ end Chalmers.GhzBellSeparation
 #print axioms Chalmers.GhzBellSeparation.strict_two_hop_probe_wins_all_four
 #print axioms Chalmers.GhzBellSeparation.blocked_two_hop_probe_reduces_to_local_bound
 #print axioms Chalmers.GhzBellSeparation.ghz_zzx_setting_erases_cue_sign
+#print axioms Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters
+#print axioms Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation

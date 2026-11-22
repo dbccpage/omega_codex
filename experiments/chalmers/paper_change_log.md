@@ -2,6 +2,25 @@
 
 **AuthorityEffect:** None.
 
+## 2026-11-21 (Wave 5) — PR #492 Round 2 Review Remediation
+
+Addressed all five technical findings (`P1` #1–#2, `P2` #3–#5) and the three-record clock-model response synthesis from Round 2 review on `52c1038`:
+
+1. **Four-Case Matched-Movie Pad Prediction Closing the Blind Motor Shortcut (`P1` #1; `AB-PHYS-14`, `QP-02`, `QP-03`):**
+   - Replaced the two-case $b = d$ matched-movie subset (where eyes-closed motor memory $\hat{b} = d$ scored `2/2 = 1`) with independent randomization of $(h_i, b_i, d_i) \in \{\pm 1\}^3$ (`8` equiprobable cases, excursion $u^{(d)} = (0, d, 0, -d, 0)$), scoring the predicted direction of colour change $\operatorname{sgn}(c_i(+1) - c_i(0)) = b_i \in \{\pm 1\}$ before executing a fresh positive push (`4` vs `2` at $h = +1$; `-2` vs `-4` at $h = -1$). Both matched-movie pairs survive for each resting tint, while movement-only predictors score **`1/2`** (`4/8`), passive five-frame predictors score **`1/2`** (`4/8`), and the joint movement-and-appearance predictor $d_i \operatorname{sgn}(c_{i,2} - c_{i,1})$ scores **`1`** (`8/8`; mechanized in `four_case_matched_movie_separates_joint_from_motor_and_frames`).
+2. **Restored Archived Independent Fair Missed-Click Fallback & Efficiency Scaling (`P1` #2; `AB-PHYS-14`, `QP-02`):**
+   - Restored the archived `L9` independent local fair missed-click fallback $\xi_i \in \{\pm 1\}$ ([`laboratory_and_space_tests.md`](sources/gerunds_reunion_astra/docs/laboratory_and_space_tests.md) line 160), yielding unbiased all-issued-trial scaling $E_{\mathrm{rec}}^{\mathrm{fair}} = \eta_A \eta_B E_{\mathrm{ideal}}$ and $C_D(\eta_A, \eta_B) = \eta_A \eta_B \cdot 2\sqrt{2}\,W V \cos(\delta - \delta_*)$ (`0` on flat clock $F$ at every $(\eta_A, \eta_B)$, and $\approx 1.904509 > 2|W| = 1.696512$ at $\eta = 9/10$), marked the exact table as the $\eta = 1$ benchmark, and mechanized `missed_click_fallback_offset_vs_fair_attenuation` showing deterministic `+1` fallback adds $+2(1 - \eta)^2 W = 0.02\,W = 6627/390625$ at $\eta = 9/10$.
+3. **Explicit Cue-Sign Routing in Sequential Travelling Probes (`P2` #3; `AB-WAVE2-08`, `CH-04`):**
+   - Scoped `P_seq = 1` and $32$-cell classical Born mimicry to fixed-$s$ or source-stamped-$s$ runs, and mechanized `s_blind_two_hop_probe_bounded_by_three_quarters` (plus exhaustive `16,384`-strategy census in `verify_s_blind_sequential_probe_ceiling`) establishing that when fair $s$ goes strictly to the future interlock $O$, every $s$-blind sequential strategy wins `1/2` on each $y = 1$ cell and is bounded by **`6/8 = 3/4`**.
+4. **Minimal `2`-State Rung-4 Last-Answer Repeater (`P2` #4; `AB-PHEN-11`, `UM-04`):**
+   - Updated Rung 4's smallest defeating mimic to the `2`-state (`1`-bit) last-authenticated-answer repeater (`4/4 = 1` in-sample, `auth = 0` invariant, `0/4 = 0` held-out on $\{id, not\}$; `1`-state ceiling `2/4 = 1/2`), mechanized in `rung4_two_state_last_answer_mimic_minimal` (`83` total public Lean `4.33.0` theorems across the three modules).
+5. **Custom `--write-receipt <out_path>` Post-Write Verification Fix (`P2` #5; `AB-PHEN-11`):**
+   - Fixed `write_receipt(out_path)` in [`code/python/self_awareness_revision_audit.py`](code/python/self_awareness_revision_audit.py) to verify `out_path` directly via `verify_receipt_file(out_path)` rather than rereading `_DEFAULT_RECEIPT_PATH`, backed by `test_write_receipt_custom_path_with_stale_default`.
+6. **Three-Record Clock-Model Response Synthesis ([`paper.md`](paper.md) Abstract, §§1.2, 4.2; [`docs/unified_experiment_protocol.md`](docs/unified_experiment_protocol.md) §1.1):**
+   - Stated explicitly which of the three `M-ORB-PAD` records changes across clock models: single-person four-case pad predictions (`1` vs `1/2`) and local encounter marginals remain invariant across $\delta$ because each local spin sign $k_i$ is fair, the switch-weighted dyadic ballot $C_D$ varies with the clock model (`2.351246 * η_A η_B` on curved $G$ vs `0` on flat $F$), and pre-review sealed testimony (`DER-16571`) records felt character separately.
+
+---
+
 ## 2026-11-21 (Wave 4) — PR #492 Review 1 & Review 2 Remediation
 
 Addressed all findings from Review 1 (occurrence freshness vs. rereading on `[a, a]`) and Review 2 (end-to-end framing, copy/arm lineage, dyadic channel terms, Bell-local ceiling, Charlie function locality, secret gate-fault self-audit, and cross-platform Lean receipt reproducibility):

@@ -1,14 +1,14 @@
 {
   "AuthorityEffect": "None",
   "status": "PASS",
-  "timestamp_utc": "2026-11-22T01:02:18Z",
+  "timestamp_utc": "2026-11-22T02:36:59Z",
   "command_line": "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py --receipt-out experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
-  "git_commit": "36f366f13d3bae0ac882ba41156acfb4e6f5f67d",
+  "git_commit": "52c10386e807cf48172c7a460e79f91823f49d05",
   "python_version": "3.12.10",
   "exit_code": 0,
   "sha256": {
-    "experiments/chalmers/docs/unified_experiment_protocol.md": "0b6cd10af8269404b0153ced699728a2e7ac369531eb547849919433fd5a6f02",
-    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "045e51947013bdbffa80668bc733cf27cdc41bf6fa073a790e4b37e867a12e07",
+    "experiments/chalmers/docs/unified_experiment_protocol.md": "542ca925c80e3d55e4c0544bfdec11182c69f491bf7dc15bfb01723814e4d0d2",
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "405b49ae67bc68e4adc22276131d1698ebb63cb9a89773f636259fbe77587d95",
     "experiments/chalmers/code/python/correction_carriers.py": "ddaab1884cc11fe0dbbb7b134f6f746925b46d06036b59dcf1bd75f186f840cc",
     "experiments/chalmers/code/python/classical_control.py": "8dfd3a60cfa445930da8f1bab4459360bacb27467ae5d0b99fb8a7a61a4df385"
   },
@@ -63,6 +63,11 @@
       "ghz_quantum_advantage_over_local": "-1/8 + (1/8)*sqrt(2)",
       "travelling_probe_sequential_deterministic_win": "1",
       "travelling_probe_sequential_born_cells_matched": 32,
+      "travelling_probe_s_blind_sequential_census": {
+        "s_blind_sequential_strategies_checked": 16384,
+        "s_blind_sequential_ceiling": "3/4",
+        "s_blind_strategies_at_ceiling": 4096
+      },
       "travelling_probe_spacelike_blocked_score": "3/4",
       "tau4_zzx_postmeasurement_erasure": {
         "zzx_nonzero_outcomes": [
@@ -95,10 +100,15 @@
           "1",
           "0"
         ],
-        "matched_movie_prepush_passive_vs_active": [
+        "two_case_blind_motor_shortcut_rate": "1",
+        "four_case_matched_movie_motor_frames_joint": [
+          "1/2",
           "1/2",
           "1"
-        ]
+        ],
+        "missed_click_plus1_flat_cd_at_eta_9_10": "6627/390625",
+        "missed_click_fair_flat_cd_at_eta_9_10": "0",
+        "missed_click_fair_curved_cd_at_eta_9_10": "(26302563/19531250)*sqrt(2)"
       },
       "p1_l4_decision_accuracy": "43/50",
       "missing_bit_policies_checked": 48,

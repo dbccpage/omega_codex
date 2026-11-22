@@ -628,6 +628,139 @@ theorem secret_gate_fault_separates_internal_probe_from_command_copier :
   intro actualGate
   cases actualGate <;> decide
 
+def signInt (s : Bool) : Int :=
+  if s then 1 else -1
+
+def padFrameSeq5 (h b d : Bool) : List Int :=
+  let hVal := 3 * signInt h
+  let bVal := signInt b
+  let dVal := signInt d
+  [hVal, hVal + bVal * dVal, hVal, hVal - bVal * dVal, hVal]
+
+def jointActionFramePredictor (d : Bool) (frames : List Int) : Bool :=
+  match frames with
+  | c0 :: c1 :: _ =>
+      let deltaPos := decide (c0 < c1)
+      !(Bool.xor d deltaPos)
+  | _ => false
+
+def motorOnlyWinsFromValues (mFalse mTrue : Bool) : Nat :=
+  let evalD (d : Bool) : Bool := if d then mTrue else mFalse
+  let check (_h b d : Bool) : Nat := if evalD d == b then 1 else 0
+  check false false false + check false false true +
+  check false true false + check false true true +
+  check true false false + check true false true +
+  check true true false + check true true true
+
+def motorOnlyWins8 (fMotor : Bool → Bool) : Nat :=
+  motorOnlyWinsFromValues (fMotor false) (fMotor true)
+
+def framesOnlyWinsFromFour (gFT gFF gTT gTF : Bool) : Nat :=
+  let b2n (x : Bool) : Nat := if x then 1 else 0
+  b2n (gFT == false) + b2n (gFF == false) + b2n (gFF == true) + b2n (gFT == true) +
+  b2n (gTT == false) + b2n (gTF == false) + b2n (gTF == true) + b2n (gTT == true)
+
+def framesOnlyWins8 (fFrames : List Int → Bool) : Nat :=
+  let check (h b d : Bool) : Nat := if fFrames (padFrameSeq5 h b d) == b then 1 else 0
+  check false false false + check false false true +
+  check false true false + check false true true +
+  check true false false + check true false true +
+  check true true false + check true true true
+
+def jointPredictorWins8 : Nat :=
+  let check (h b d : Bool) : Nat :=
+    if jointActionFramePredictor d (padFrameSeq5 h b d) == b then 1 else 0
+  check false false false + check false false true +
+  check false true false + check false true true +
+  check true false false + check true false true +
+  check true true false + check true true true
+
+theorem four_case_matched_movie_separates_joint_from_motor_and_frames :
+    (∀ h : Bool,
+      padFrameSeq5 h true true = padFrameSeq5 h false false ∧
+      padFrameSeq5 h true false = padFrameSeq5 h false true) ∧
+    padFrameSeq5 true true true = [3, 4, 3, 2, 3] ∧
+    padFrameSeq5 false true true = [-3, -2, -3, -4, -3] ∧
+    (∀ fMotor : Bool → Bool, motorOnlyWins8 fMotor = 4) ∧
+    (∀ fFrames : List Int → Bool, framesOnlyWins8 fFrames = 4) ∧
+    jointPredictorWins8 = 8 := by
+  have hMot : ∀ u0 u1 : Bool, motorOnlyWinsFromValues u0 u1 = 4 := by
+    intro u0 u1
+    cases u0 <;> cases u1 <;> decide
+  have hFrm : ∀ g0 g1 g2 g3 : Bool, framesOnlyWinsFromFour g0 g1 g2 g3 = 4 := by
+    intro g0 g1 g2 g3
+    cases g0 <;> cases g1 <;> cases g2 <;> cases g3 <;> decide
+  refine ⟨?_, by decide, by decide, ?_, ?_, by decide⟩
+  · intro h
+    cases h <;> decide
+  · intro fMotor
+    exact hMot (fMotor false) (fMotor true)
+  · intro fFrames
+    have hm1 : padFrameSeq5 false false false = padFrameSeq5 false true true := by decide
+    have hm2 : padFrameSeq5 false false true = padFrameSeq5 false true false := by decide
+    have hm3 : padFrameSeq5 true false false = padFrameSeq5 true true true := by decide
+    have hm4 : padFrameSeq5 true false true = padFrameSeq5 true true false := by decide
+    have hEq : framesOnlyWins8 fFrames =
+        framesOnlyWinsFromFour
+          (fFrames (padFrameSeq5 false true true))
+          (fFrames (padFrameSeq5 false true false))
+          (fFrames (padFrameSeq5 true true true))
+          (fFrames (padFrameSeq5 true true false)) := by
+      dsimp [framesOnlyWins8, framesOnlyWinsFromFour]
+      rw [hm1, hm2, hm3, hm4]
+    rw [hEq]
+    exact hFrm _ _ _ _
+
+def rung4OneStateFromValues (qFalse qTrue : Bool) : Nat :=
+  let evalQ (x : Bool) : Bool := if x then qTrue else qFalse
+  let check (rho xCal : Bool) : Nat :=
+    if evalQ xCal == Bool.xor xCal rho then 1 else 0
+  check false false + check false true + check true false + check true true
+
+def rung4OneStateInSampleWins4 (evalQuery : Bool → Bool) : Nat :=
+  rung4OneStateFromValues (evalQuery false) (evalQuery true)
+
+def stepLastAnswerLatch2 (q xCal vCal auth : Bool) : Bool :=
+  let _ := xCal
+  if auth then vCal else q
+
+def queryLastAnswerLatch2 (q _xQuery : Bool) : Bool :=
+  q
+
+def stepPolarityUpdater2 (theta xCal vCal auth : Bool) : Bool :=
+  if auth then Bool.xor xCal vCal else theta
+
+def queryPolarityUpdater2 (theta xQuery : Bool) : Bool :=
+  Bool.xor xQuery theta
+
+def rung4TwoStateScores (stepCal : Bool → Bool → Bool → Bool → Bool)
+    (evalQuery : Bool → Bool → Bool) : Nat × Nat :=
+  let inSample (rho xCal : Bool) : Nat :=
+    let vCal := Bool.xor xCal rho
+    let q1 := stepCal false xCal vCal true
+    if evalQuery q1 xCal == Bool.xor xCal rho then 1 else 0
+  let heldOut (rho xCal : Bool) : Nat :=
+    let vCal := Bool.xor xCal rho
+    let q1 := stepCal false xCal vCal true
+    let xHeld := !xCal
+    if evalQuery q1 xHeld == Bool.xor xHeld rho then 1 else 0
+  (inSample false false + inSample false true + inSample true false + inSample true true,
+   heldOut false false + heldOut false true + heldOut true false + heldOut true true)
+
+theorem rung4_two_state_last_answer_mimic_minimal :
+    (∀ evalQuery : Bool → Bool, rung4OneStateInSampleWins4 evalQuery = 2) ∧
+    (∀ q xNoise vNoise : Bool, stepLastAnswerLatch2 q xNoise vNoise false = q) ∧
+    rung4TwoStateScores stepLastAnswerLatch2 queryLastAnswerLatch2 = (4, 0) ∧
+    rung4TwoStateScores stepPolarityUpdater2 queryPolarityUpdater2 = (4, 4) := by
+  have hOne : ∀ q0 q1 : Bool, rung4OneStateFromValues q0 q1 = 2 := by
+    intro q0 q1
+    cases q0 <;> cases q1 <;> decide
+  refine ⟨?_, ?_, by decide, by decide⟩
+  · intro evalQuery
+    exact hOne (evalQuery false) (evalQuery true)
+  · intro q xNoise vNoise
+    rfl
+
 end Chalmers.ReflectiveRevisionBoundary
 
 #print axioms Chalmers.ReflectiveRevisionBoundary.eval_of_fn_policy4
@@ -656,3 +789,5 @@ end Chalmers.ReflectiveRevisionBoundary
 #print axioms Chalmers.ReflectiveRevisionBoundary.one_freshness_bit_necessary_and_sufficient_on_second_read
 #print axioms Chalmers.ReflectiveRevisionBoundary.command_id_copier_matches_all_108_named_perturb_transitions
 #print axioms Chalmers.ReflectiveRevisionBoundary.secret_gate_fault_separates_internal_probe_from_command_copier
+#print axioms Chalmers.ReflectiveRevisionBoundary.four_case_matched_movie_separates_joint_from_motor_and_frames
+#print axioms Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal

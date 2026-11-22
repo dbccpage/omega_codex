@@ -16,6 +16,7 @@ import hashlib
 import json
 import platform
 import sys
+import tempfile
 import unittest
 from datetime import datetime, timezone
 from fractions import Fraction
@@ -578,10 +579,29 @@ def audit_reflective_and_learning_ladder() -> dict[str, object]:
         assert out00 is not None and out01 is not None
         immediate_signatures[st] = (out00, out01)
 
-    # Check F: Rung 4->5 Learning Transfer vs Instance-Memorizer Mimic (3 states, 2 bits)
+    # Check F: Rung 4->5 Learning Transfer vs Minimal 2-State Last-Answer Repeater (Round 2 P2 #4)
     # Calibration gives checked (x_cal, v_cal) with auth=1 under active polarity rho in {0, 1}.
-    # Instance memorizer stores only the single calibrated pair and defaults to x_query otherwise;
-    # 2-state rule polarity updater stores rho = x_cal ^ v_cal and generalizes to x_query = 1 - x_cal.
+    # 1. Exhaustive 1-state check: no memoryless query map {0,1} -> {0,1} passes all 4 in-sample cases.
+    one_state_max_in_sample = ZERO
+    for q_false, q_true in product((0, 1), repeat=2):
+        q_map = (q_false, q_true)
+        hits = sum(
+            1
+            for rho in (0, 1)
+            for x_cal in (0, 1)
+            if q_map[x_cal] == (x_cal ^ rho)
+        )
+        sc = Fraction(hits, 4)
+        if sc > one_state_max_in_sample:
+            one_state_max_in_sample = sc
+
+    # 2. Minimal 2-state (1-bit) Rung-4 defeating mimic: store last authenticated answer v_cal,
+    #    ignore auth=0 updates, and repeat v_cal on every query -> 4/4 in-sample, 0/4 held-out!
+    #    (Compare also with 3-state pre-calibration-id instance memorizer -> 4/4 in-sample, 2/4 held-out,
+    #     and 2-state polarity updater theta = x_cal ^ v_cal -> 4/4 in-sample, 4/4 held-out.)
+    rep2_in_sample_hits = 0
+    rep2_held_out_hits = 0
+    rep2_auth0_invariant = True
     inst_in_sample_hits = 0
     inst_held_out_hits = 0
     rule_in_sample_hits = 0
@@ -591,10 +611,20 @@ def audit_reflective_and_learning_ladder() -> dict[str, object]:
         for x_cal in (0, 1):
             cal_cases += 1
             v_cal = x_cal ^ rho
-            # Instance memorizer state: {(x_cal): v_cal}, fallback -> x
-            mem_table = {x_cal: v_cal}
+            # 2-state last-answer repeater: state q = v_cal after auth=1, unchanged after auth=0
+            q_state = v_cal
+            for _x_noise, v_noise in PACKETS_4:
+                q_after_unauth = q_state  # auth=0 ignored
+                if q_after_unauth != v_cal:
+                    rep2_auth0_invariant = False
             x_same = x_cal
             x_held = 1 - x_cal
+            if q_state == (x_same ^ rho):
+                rep2_in_sample_hits += 1
+            if q_state == (x_held ^ rho):
+                rep2_held_out_hits += 1
+            # 3-state pre-calibration-id instance memorizer: {(x_cal): v_cal}, fallback -> x
+            mem_table = {x_cal: v_cal}
             if mem_table.get(x_same, x_same) == (x_same ^ rho):
                 inst_in_sample_hits += 1
             if mem_table.get(x_held, x_held) == (x_held ^ rho):
@@ -648,6 +678,11 @@ def audit_reflective_and_learning_ladder() -> dict[str, object]:
         },
         "rung5_transfer_separation": {
             "calibration_cases": cal_cases,
+            "one_state_max_in_sample": str(one_state_max_in_sample),
+            "minimal_rung4_mimic_states": 2,
+            "last_answer_repeater_2state_auth0_invariant": rep2_auth0_invariant,
+            "last_answer_repeater_2state_in_sample": str(Fraction(rep2_in_sample_hits, cal_cases)),
+            "last_answer_repeater_2state_held_out": str(Fraction(rep2_held_out_hits, cal_cases)),
             "instance_memorizer_3state_in_sample": str(Fraction(inst_in_sample_hits, cal_cases)),
             "instance_memorizer_3state_held_out": str(Fraction(inst_held_out_hits, cal_cases)),
             "polarity_updater_2state_in_sample": str(Fraction(rule_in_sample_hits, cal_cases)),
@@ -1203,9 +1238,15 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
         self.assertEqual(mn["reachable_states"], 9)
         self.assertEqual(mn["distinct_eval_signatures"], 9)
 
-        # Rung 5 transfer: 3-state instance memorizer passes in-sample (1) and fails held-out (1/2)
+        # Rung 4->5 transfer: 1-state max 1/2 in-sample; minimal 2-state last-answer repeater
+        # passes 4/4 in-sample and scores 0/4 held-out (3-state pre-cal-id variant scores 1/2 held-out)
         tr = res["rung5_transfer_separation"]
         assert isinstance(tr, dict)
+        self.assertEqual(tr["one_state_max_in_sample"], "1/2")
+        self.assertEqual(tr["minimal_rung4_mimic_states"], 2)
+        self.assertTrue(tr["last_answer_repeater_2state_auth0_invariant"])
+        self.assertEqual(tr["last_answer_repeater_2state_in_sample"], "1")
+        self.assertEqual(tr["last_answer_repeater_2state_held_out"], "0")
         self.assertEqual(tr["instance_memorizer_3state_in_sample"], "1")
         self.assertEqual(tr["instance_memorizer_3state_held_out"], "1/2")
         self.assertEqual(tr["polarity_updater_2state_in_sample"], "1")
@@ -1278,18 +1319,53 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
     def test_receipt_binding_when_present(self) -> None:
         if _WRITING_RECEIPT:
             return
-        default_receipt = (
-            Path(__file__).resolve().parents[2]
-            / "evidence"
-            / "self_awareness_revision_audit_receipt.json"
-        )
-        if not default_receipt.exists():
+        if not _DEFAULT_RECEIPT_PATH.exists():
             return
-        payload = json.loads(default_receipt.read_text(encoding="utf-8"))
-        self_sha = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
-        self.assertEqual(payload["source_sha256"], self_sha)
-        expected_summary = json.loads(json.dumps(build_full_audit_summary()))
-        self.assertEqual(payload["audit_summary"], expected_summary)
+        verify_receipt_file(_DEFAULT_RECEIPT_PATH)
+
+    def test_write_receipt_custom_path_with_stale_default(self) -> None:
+        global _DEFAULT_RECEIPT_PATH
+        if _WRITING_RECEIPT:
+            return
+        orig_default = _DEFAULT_RECEIPT_PATH
+        with tempfile.TemporaryDirectory() as tmp_dir_str:
+            tmp_dir = Path(tmp_dir_str)
+            stale_default = tmp_dir / "stale_canonical.json"
+            stale_default.write_text(
+                json.dumps({"status": "PASS", "source_sha256": "0" * 64, "audit_summary": {}}),
+                encoding="utf-8",
+            )
+            custom_out = tmp_dir / "custom_new_receipt.json"
+            _DEFAULT_RECEIPT_PATH = stale_default
+            try:
+                written = write_receipt(custom_out)
+                self.assertEqual(written["status"], "PASS")
+                verify_receipt_file(custom_out)
+                with self.assertRaises(ValueError):
+                    verify_receipt_file(stale_default)
+            finally:
+                _DEFAULT_RECEIPT_PATH = orig_default
+
+
+_DEFAULT_RECEIPT_PATH = (
+    Path(__file__).resolve().parents[2]
+    / "evidence"
+    / "self_awareness_revision_audit_receipt.json"
+)
+
+
+def verify_receipt_file(receipt_path: Path) -> None:
+    payload = json.loads(receipt_path.read_text(encoding="utf-8"))
+    if payload.get("status") != "PASS":
+        raise ValueError(f"Receipt {receipt_path} status != PASS")
+    self_sha = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    if payload.get("source_sha256") != self_sha:
+        raise ValueError(
+            f"Receipt {receipt_path} source_sha256 mismatch: {payload.get('source_sha256')} != {self_sha}"
+        )
+    expected_summary = json.loads(json.dumps(build_full_audit_summary()))
+    if payload.get("audit_summary") != expected_summary:
+        raise ValueError(f"Receipt {receipt_path} audit_summary mismatch")
 
 
 def write_receipt(out_path: Path) -> dict[str, object]:
@@ -1329,13 +1405,8 @@ def write_receipt(out_path: Path) -> dict[str, object]:
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
 
-    # Verify newly written receipt binds cleanly
-    verify_suite = unittest.defaultTestLoader.loadTestsFromName(
-        "test_receipt_binding_when_present", SelfAwarenessRevisionAuditTests
-    )
-    verify_res = unittest.TextTestRunner(verbosity=0).run(verify_suite)
-    if not verify_res.wasSuccessful():
-        raise RuntimeError("Newly written receipt failed post-write binding check.")
+    # Verify newly written receipt at out_path directly (Round 2 P2 #5)
+    verify_receipt_file(out_path)
     return receipt
 
 
