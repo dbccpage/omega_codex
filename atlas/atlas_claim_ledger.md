@@ -34566,9 +34566,9 @@ Discharged by DER-17104. Recovered claim (low value): Two Boolean-indexed Gaussi
 
 ## OWE-4914 · Apartness: oriented D2 and its reverse have the same symmetrization but differ as data; closure-of-family …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Apartness: oriented D2 and its reverse have the same symmetrization but differ as data; closure-of-family statements clos_oriented_iff, oriented_family_trivial. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Apartness row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean:orientations_same_apartness, clos_oriented_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44914. Opposite directed pairs have the same symmetrization and differ as directed data. Closure preserves orientation exactly when every generator does. Each member of such a Boolean endofunction family is the identity. Historical intake: Recovered claim (low value): Apartness: oriented D2 and its reverse have the same symmetrization but differ as data; closure-of-family statements clos_oriented_iff, oriented_family_trivial. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Apartness row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean:orientations_same_apartness, clos_oriented_iff) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-02](#der-02)
@@ -34578,9 +34578,9 @@ Recovered claim (low value): Apartness: oriented D2 and its reverse have the sam
 
 ## OWE-4915 · Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no witness; admission order visible to metatheory but erased at object level. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Bridge row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean:single_token_carrier_bound, order_erased_at_object_level) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44915. Successful single-token histories starting with at most that token retain at most one token. Without any form-admitting event an initially empty form store stays empty, so no form witness arises on those terms. The two specified admission orders have distinct detailed replays and equal object-level erasures. Historical intake: Recovered claim (low value): Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no witness; admission order visible to metatheory but erased at object level. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Bridge row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean:single_token_carrier_bound, order_erased_at_object_level) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-02](#der-02)
@@ -34590,9 +34590,9 @@ Recovered claim (low value): Bridge: single-token histories never yield two admi
 
 ## OWE-4916 · Composing: degenerate webs witness failure of existence, uniqueness and relational associativity of …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Composing: degenerate webs witness failure of existence, uniqueness and relational associativity of composites. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Composing row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Composing.lean:skew_not_relAssoc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44916. The empty composition web has a composable pair with no composite. A second web admits distinct composites of the same pair. The specified skew web fails relational associativity. Historical intake: Recovered claim (low value): Composing: degenerate webs witness failure of existence, uniqueness and relational associativity of composites. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Composing row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Composing.lean:skew_not_relAssoc) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
@@ -34602,9 +34602,9 @@ Recovered claim (low value): Composing: degenerate webs witness failure of exist
 
 ## OWE-4917 · Constitution/Horizon: driver output equals supplied tower history (driver_reproduces_tower); generated …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Constitution/Horizon: driver output equals supplied tower history (driver_reproduces_tower); generated world at every stage is specWorld k (worldAt_spec); budget trichotomy for 64 descriptors. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Constitution and Horizon rows. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean:worldAt_spec; Constitution.lean:driver_reproduces_tower) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44917. The supplied tower policy reproduces the given event history at every stage, and its world equals the specified world. The list of 64 descriptors is exhaustive. At each event the budget stays fixed, decreases by saturating subtraction of one, or takes the explicit set-budget value. Historical intake: Recovered claim (low value): Constitution/Horizon: driver output equals supplied tower history (driver_reproduces_tower); generated world at every stage is specWorld k (worldAt_spec); budget trichotomy for 64 descriptors. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Constitution and Horizon rows. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean:worldAt_spec; Constitution.lean:driver_reproduces_tower) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-16](#der-16)
@@ -34614,9 +34614,9 @@ Recovered claim (low value): Constitution/Horizon: driver output equals supplied
 
 ## OWE-4918 · ContactKernel: WitnessedDiff kernels require a chosen nonzero pair, pair choice non-unique, no terminal …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): ContactKernel: WitnessedDiff kernels require a chosen nonzero pair, pair choice non-unique, no terminal collector (kernel_no_terminal_collector). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), ContactKernel row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean:kernel_from_obs_iff_pair, kernel_no_terminal_collector) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44918. A kernel with the observer's difference and zero predicate exists exactly when there is a nonzero pair. The Boolean equality observer admits two distinct such kernels. No single target kernel receives a unique homomorphism of the specified apartness objects from every kernel. Historical intake: Recovered claim (low value): ContactKernel: WitnessedDiff kernels require a chosen nonzero pair, pair choice non-unique, no terminal collector (kernel_no_terminal_collector). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), ContactKernel row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean:kernel_from_obs_iff_pair, kernel_no_terminal_collector) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-02](#der-02)
@@ -34626,9 +34626,9 @@ Recovered claim (low value): ContactKernel: WitnessedDiff kernels require a chos
 
 ## OWE-4919 · EndogenousFidelityGenerator: fidelity relation is the least equivalence containing admitted steps; no …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): EndogenousFidelityGenerator: fidelity relation is the least equivalence containing admitted steps; no coherent path retains multiplicity. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), EndogenousFidelityGenerator row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/EndogenousFidelityGenerator.lean:fidelity_is_least_equivalence_containing_admitted_steps) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44919. The fidelity relation is an equivalence. Every admitted step gives a fidelity path. Every equivalence containing the admitted steps contains the fidelity relation. With no coherent path the two quotient classes are distinct even though their images in the indiscrete quotient agree. Historical intake: Recovered claim (low value): EndogenousFidelityGenerator: fidelity relation is the least equivalence containing admitted steps; no coherent path retains multiplicity. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), EndogenousFidelityGenerator row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/EndogenousFidelityGenerator.lean:fidelity_is_least_equivalence_containing_admitted_steps) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
@@ -34651,9 +34651,9 @@ Discharged by DER-17105. Recovered claim (low value): Erasure: token-aware repla
 
 ## OWE-4921 · InterpreterBoundary: family_missed and boundarySetting i5 boundary model satisfies A and F (declared).
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): InterpreterBoundary: family_missed and boundarySetting i5 boundary model satisfies A and F (declared). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), InterpreterBoundary row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/InterpreterBoundary.lean:family_missed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44921. Some world-event interpreter differs from every interpreter in the descriptor list. In the supplied two-endpoint boundary setting the declared relations satisfy predicates A and F, including the specified retention and protection. Historical intake: Recovered claim (low value): InterpreterBoundary: family_missed and boundarySetting i5 boundary model satisfies A and F (declared). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), InterpreterBoundary row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/InterpreterBoundary.lean:family_missed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-17](#der-17)
@@ -34663,9 +34663,9 @@ Recovered claim (low value): InterpreterBoundary: family_missed and boundarySett
 
 ## OWE-4922 · LadderGeneral: passing shell guard admits the cell and strictly changes the complex …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): LadderGeneral: passing shell guard admits the cell and strictly changes the complex (uniform_guarded_filler); failing guard leaves it unchanged; well-formedness invariant wf_nreplay. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), LadderGeneral row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/LadderGeneral.lean:uniform_guarded_filler, wf_nreplay) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44922. At any dimension a passing shell guard inserts its cell and changes the complex. A failing guard preserves the complex. Finite replay preserves well-formedness starting with a well-formed complex. Historical intake: Recovered claim (low value): LadderGeneral: passing shell guard admits the cell and strictly changes the complex (uniform_guarded_filler); failing guard leaves it unchanged; well-formedness invariant wf_nreplay. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), LadderGeneral row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/LadderGeneral.lean:uniform_guarded_filler, wf_nreplay) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-91](#der-91)
@@ -34675,9 +34675,9 @@ Recovered claim (low value): LadderGeneral: passing shell guard admits the cell 
 
 ## OWE-4923 · NoOutside: certificate negation iff panel equivalence (certNeg_iff_panelEquiv); a unanimous panel can …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): NoOutside: certificate negation iff panel equivalence (certNeg_iff_panelEquiv); a unanimous panel can certify a pair an outside column separates (certC_ceiling). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), NoOutside row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean:certNeg_iff_panelEquiv, certC_ceiling) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44923. A negative certificate holds exactly when the evaluator panel is nonempty and its evaluations agree on the pair. The displayed unanimous panel certifies endpoints zero and one while an outside column separates them. Historical intake: Recovered claim (low value): NoOutside: certificate negation iff panel equivalence (certNeg_iff_panelEquiv); a unanimous panel can certify a pair an outside column separates (certC_ceiling). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), NoOutside row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean:certNeg_iff_panelEquiv, certC_ceiling) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-17](#der-17)
@@ -34700,9 +34700,9 @@ Discharged by DER-17106. Recovered claim (low value): NoOutsideFidelity: support
 
 ## OWE-4925 · PresentationNaturality: four-element observer with fixed pair has a natural section …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): PresentationNaturality: four-element observer with fixed pair has a natural section (card4_natural_section); many-object no_natural_section_of_endo. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), PresentationNaturality row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean:card4_natural_section, no_natural_section_of_endo) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44925. The chosen section of the four-element observer is natural for the supplied automorphism family. An endomorphism fixing no nonzero pair at one object prevents a natural section of the entire heterogeneous family. Historical intake: Recovered claim (low value): PresentationNaturality: four-element observer with fixed pair has a natural section (card4_natural_section); many-object no_natural_section_of_endo. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), PresentationNaturality row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean:card4_natural_section, no_natural_section_of_endo) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-130](#der-130)
@@ -34712,9 +34712,9 @@ Recovered claim (low value): PresentationNaturality: four-element observer with 
 
 ## OWE-4926 · Refusal: non-reifying modes keep the carrier within one token; untagged reify equals occurrence admission; …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Refusal: non-reifying modes keep the carrier within one token; untagged reify equals occurrence admission; markers invisible. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Refusal row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean:nonreify_carrier_bound, reifyUntagged_eq_occurrence) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44926. If every token admission uses the same token, silent, meta-marker and fact modes preserve the single-token bound along any finite history. Untagged reification and occurrence admission have equal replays. Deleting markers preserves the replay in every mode. Historical intake: Recovered claim (low value): Refusal: non-reifying modes keep the carrier within one token; untagged reify equals occurrence admission; markers invisible. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Refusal row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean:nonreify_carrier_bound, reifyUntagged_eq_occurrence) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-09](#der-09)
@@ -34724,9 +34724,9 @@ Recovered claim (low value): Refusal: non-reifying modes keep the carrier within
 
 ## OWE-4927 · RefusalFrontier: silent repetition of present tokens is inert for any history length …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): RefusalFrontier: silent repetition of present tokens is inert for any history length (silent_repetition_inert); trace erasure; judgment carrier bound. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), RefusalFrontier row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean:silent_repetition_inert) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44927. In silent mode repeating admissions of tokens already present leaves the state unchanged. Dropping the trace from one traced step gives the silent state update. Judging only zero preserves the empty-or-singleton-zero carrier bound. Historical intake: Recovered claim (low value): RefusalFrontier: silent repetition of present tokens is inert for any history length (silent_repetition_inert); trace erasure; judgment carrier bound. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), RefusalFrontier row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean:silent_repetition_inert) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-21](#der-21)
@@ -34736,9 +34736,9 @@ Recovered claim (low value): RefusalFrontier: silent repetition of present token
 
 ## OWE-4928 · RenamingStructure: renamings of fixed size form a group acting on live states; act respects composition …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): RenamingStructure: renamings of fixed size form a group acting on live states; act respects composition for n &lt;= occ length; Up-block replay commutes with composed renaming (act_up_comm_comp). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), RenamingStructure row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean:act_comp, act_up_comm_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44928. Fixed-size renamings have associative composition, identity and two-sided inverses. Their action respects identity and composition on the specified size bounds. Replaying an attachment commutes with a composed renaming for a live well-formed state of the same size and an in-range attachment point. Historical intake: Recovered claim (low value): RenamingStructure: renamings of fixed size form a group acting on live states; act respects composition for n &lt;= occ length; Up-block replay commutes with composed renaming (act_up_comm_comp). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), RenamingStructure row. A check exists (dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean:act_comp, act_up_comm_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
@@ -34813,9 +34813,9 @@ Discharged by DER-17111. Recovered claim (low value): A checklist record with al
 
 ## OWE-4934 · uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes budget-stop claims. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md (sha256 dc75aae7ec4b), Finding 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44934. Inspect the first three of four candidates with costs 4, 3, 5 and 1. Every inspected candidate fails to repair. The fourth repairs at cost 1, strictly below every inspected cost and the prefix minimum of 3. Historical intake: Recovered claim (low value): uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes budget-stop claims. Read in dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md (sha256 dc75aae7ec4b), Finding 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-189](#der-189)
@@ -35230,9 +35230,9 @@ Recovered claim (low value): The whole unit (75 Derivation modules, root, Parked
 
 ## OWE-4970 · Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 trees are non-isomorphic though equal size and cost, so cost supplies no law. Legacy source: lean4/Derivation/Attachment.lean:up_iff_legal,act_up_comm,path4_star4_not_isomorphic,equal_cost_non_isomorphic_extensions; RenamingStructure.lean:equal_cost_supplies_no_law. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/attachment-ladder; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44970. The up family consists exactly of the specified legal one-edge extensions and attachment commutes with renaming on its stated terms. Extending the same three-vertex tree at two different positions yields nonisomorphic four-vertex path and star trees using equal-length event blocks. Historical intake: Recovered claim (low value): Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 trees are non-isomorphic though equal size and cost, so cost supplies no law. Legacy source: lean4/Derivation/Attachment.lean:up_iff_legal,act_up_comm,path4_star4_not_isomorphic,equal_cost_non_isomorphic_extensions; RenamingStructure.lean:equal_cost_supplies_no_law. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/attachment-ladder; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-132](#der-132)
@@ -35241,9 +35241,9 @@ Recovered claim (low value): Up family equals LegalOneEdgeExtension (up_iff_lega
 
 ## OWE-4971 · StrictSim (preserves genesis and liveness) excludes constants but is still not unique (invariant-twist …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): StrictSim (preserves genesis and liveness) excludes constants but is still not unique (invariant-twist countermodel); any two strict simulations agree on every genesis-reachable state. Legacy source: lean4/Derivation/ControllerCategory.lean:strict_not_unique/strict_agree_on_reachable/sim_pinned. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-strict-uniqueness-on-orbit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44971. Strict simulations exclude constants into halted states. Between the full and no-refusal controllers an admitted occurrence excludes every constant. Two distinct strict simulations exist between those controllers, and all strict simulations between them agree on every history from genesis. Historical intake: Recovered claim (low value): StrictSim (preserves genesis and liveness) excludes constants but is still not unique (invariant-twist countermodel); any two strict simulations agree on every genesis-reachable state. Legacy source: lean4/Derivation/ControllerCategory.lean:strict_not_unique/strict_agree_on_reachable/sim_pinned. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-strict-uniqueness-on-orbit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-16](#der-16)
@@ -35252,9 +35252,9 @@ Recovered claim (low value): StrictSim (preserves genesis and liveness) excludes
 
 ## OWE-4972 · ResponseLive (refine+addCol+setBudget) is exactly the two-rule support (128 live controllers); full and …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): ResponseLive (refine+addCol+setBudget) is exactly the two-rule support (128 live controllers); full and no-refuse controllers agree off refusal events but differ at a certified obstruction. Legacy source: lean4/Derivation/ControllerCategory.lean:tworule_executable_of_live/nonrefuse_agree/refuse_distinguishes/dead_without_addcol. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-live-family-nonunique; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44972. Exactly 128 of the 1024 descriptors enable refinement, column addition and budgeting. These three flags are necessary and sufficient for the two specified repairs together. Disabling each flag has its own obstruction witness. Full and no-refusal controllers agree away from refusal and differ on a refusal at the certified obstruction. Historical intake: Recovered claim (low value): ResponseLive (refine+addCol+setBudget) is exactly the two-rule support (128 live controllers); full and no-refuse controllers agree off refusal events but differ at a certified obstruction. Legacy source: lean4/Derivation/ControllerCategory.lean:tworule_executable_of_live/nonrefuse_agree/refuse_distinguishes/dead_without_addcol. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-live-family-nonunique; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-16](#der-16)
@@ -35275,9 +35275,9 @@ Discharged by DER-17119. Recovered claim (low value): Internal response family m
 
 ## OWE-4974 · worldAt n meets its spec, is quiescent and WF at every stage; budget saturation is a no-op and pins …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): worldAt n meets its spec, is quiescent and WF at every stage; budget saturation is a no-op and pins interp_budget_bound across all descriptors. Legacy source: lean4/Derivation/Horizon.lean:worldAt_spec,worldAt_quiescent,worldAt_wf,interp_budget_bound,budget_saturation_noop. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/horizon-lawfulness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44974. At every natural stage the generated world meets its specification, is quiescent and is well formed. The budget trichotomy holds for every descriptor and event. All 64 descriptors leave the zero-budget audit world unchanged on the specified mark. Historical intake: Recovered claim (low value): worldAt n meets its spec, is quiescent and WF at every stage; budget saturation is a no-op and pins interp_budget_bound across all descriptors. Legacy source: lean4/Derivation/Horizon.lean:worldAt_spec,worldAt_quiescent,worldAt_wf,interp_budget_bound,budget_saturation_noop. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/horizon-lawfulness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-16](#der-16)
@@ -35286,9 +35286,9 @@ Recovered claim (low value): worldAt n meets its spec, is quiescent and WF at ev
 
 ## OWE-4975 · On positive totals, SameProfile l w v iff exists a,b>0 with a*w p = b*v p for p in l (a projective ray); …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): On positive totals, SameProfile l w v iff exists a,b&gt;0 with a*w p = b*v p for p in l (a projective ray); profile preserves support and order, forgets total. Legacy source: lean4/Derivation/WeightProfile.lean:profile_iff_ray,profile_equivalence_positive,profile_support,profile_order,profile_forgets_total. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/weight-profile; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44975. On a finite list with both totals positive, equality of profiles is equivalent to proportionality by positive integer factors on the list. It is an equivalence on positive totals, preserves support and weak order there, and can hold for unequal totals. Historical intake: Recovered claim (low value): On positive totals, SameProfile l w v iff exists a,b&gt;0 with a*w p = b*v p for p in l (a projective ray); profile preserves support and order, forgets total. Legacy source: lean4/Derivation/WeightProfile.lean:profile_iff_ray,profile_equivalence_positive,profile_support,profile_order,profile_forgets_total. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/weight-profile; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-22](#der-22)
@@ -35297,9 +35297,9 @@ Recovered claim (low value): On positive totals, SameProfile l w v iff exists a,
 
 ## OWE-4976 · Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is …
 
-**OWED** · `OPEN_PROOF_OBLIGATION` · Recovered claims awaiting registration
+**OWED** · `DISCHARGED_PROOF_OBLIGATION` · Recovered claims awaiting registration
 
-Recovered claim (low value): Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is false; square readout descends iff a*b = 0. Legacy source: lean4/Derivation/WeightProfile.lean:signed_square_presentations_split,claimedReadOutUniqueness_false,descent_iff_subsingleton_support,unsigned_decoration_determined. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/signed-square-readout; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+Discharged by DER-44976. Equal unsigned squares can give different signed mix sums. The stated readout uniqueness proposition fails. Squaring the readout descends through modulus-blind equivalence exactly when the product of the two integer coefficients is zero. Historical intake: Recovered claim (low value): Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is false; square readout descends iff a*b = 0. Legacy source: lean4/Derivation/WeightProfile.lean:signed_square_presentations_split,claimedReadOutUniqueness_false,descent_iff_subsingleton_support,unsigned_decoration_determined. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/signed-square-readout; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 - Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))
 - Belongs next to: [DER-76](#der-76)
