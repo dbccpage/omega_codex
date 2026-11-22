@@ -32,13 +32,13 @@ fn named_quantum_and_probability_fixtures() {
     }
     for (package, filter, count) in [
         (
-            "theory_of_finite_qm",
-            "channel_census::tests::test_channel_census",
+            "engine_quantum_physics",
+            "campaigns::channel_census::tests::test_channel_census",
             1,
         ),
         (
-            "theory_of_finite_qm",
-            "busch_effects::tests::test_state_recovery_all_10_combinations",
+            "engine_quantum_physics",
+            "campaigns::busch_effects::tests::test_state_recovery_all_10_combinations",
             1,
         ),
         ("tfqm_finite_probability", "entropy_exact::tests::", 3),

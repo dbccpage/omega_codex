@@ -37,6 +37,7 @@ engine_general_relativity = { workspace = true, features = ["tfqm-errors"] }
 engine_runtime = { workspace = true, features = ["strict_invariants"] }
 engine_quantum_physics = { workspace = true }
 omega_qed = { workspace = true }
+normal_forms = { path = "../checks/normal_forms" }
 engine_number_theory = { workspace = true }
 engine_types = { workspace = true }
 engine_category_theory = { workspace = true }
@@ -52,18 +53,6 @@ tfqm_mub = { workspace = true }
 engine_operad_theory = { workspace = true }
 engine_sheaf_theory = { workspace = true }
 tfqm_wdp = { workspace = true }
-
-[[bin]]
-name = "finite_cli"
-path = "bin/finite_cli.rs"
-
-[[bin]]
-name = "entropy_cli"
-path = "bin/entropy_cli.rs"
-
-[[bin]]
-name = "regge_walk"
-path = "qm/entrypoints/regge_walk.rs"
 
 [dev-dependencies]
 proptest = { workspace = true }
@@ -109,10 +98,6 @@ path = "../../tests/causal_price_list_tests.rs"
 [[test]]
 name = "certified_authority_fence"
 path = "../../tests/certified_authority_fence.rs"
-
-[[test]]
-name = "cli_review"
-path = "../../tests/cli_review.rs"
 
 [[test]]
 name = "cochain_repair_capacity"

@@ -28,6 +28,7 @@ engine_combinatorics = { path = "../combinatorics" }
 engine_category_theory = { path = "../category_theory" }
 engine_lie_theory = { path = "../lie_theory" }
 engine_majorana = { path = "../majorana" }
+algebraic_fields = { path = "../algebraic_fields" }
 constants = { path = "../core/constants" }
 num-rational = { version = "0.4", features = ["serde"] }
 num-bigint = { version = "0.4", features = ["serde"] }
@@ -48,6 +49,18 @@ proptest = "1.5"
 name = "emit_pfp_workpads"
 path = "src/bin/emit_pfp_workpads.rs"
 
+[[bin]]
+name = "entropy_cli"
+path = "src/bin/entropy_cli.rs"
+
+[[bin]]
+name = "finite_cli"
+path = "src/bin/finite_cli.rs"
+
+[[bin]]
+name = "regge_walk"
+path = "src/entrypoints/regge_walk.rs"
+
 [[example]]
 name = "grade_two_readouts"
 path = "examples/grade_two_readouts.rs"
@@ -55,3 +68,7 @@ path = "examples/grade_two_readouts.rs"
 [[example]]
 name = "grade_two_pauli"
 path = "examples/grade_two_pauli.rs"
+
+[[test]]
+name = "cli_review"
+path = "tests/cli_review.rs"

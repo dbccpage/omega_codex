@@ -1006,6 +1006,7 @@ dependencies = [
 name = "engine_quantum_physics"
 version = "0.1.0"
 dependencies = [
+ "algebraic_fields",
  "constants",
  "engine_category_theory",
  "engine_certifiers",
@@ -3091,6 +3092,7 @@ dependencies = [
  "lggr_evaluation",
  "linear_algebra",
  "nalgebra",
+ "normal_forms",
  "num-bigint",
  "num-integer",
  "num-rational",

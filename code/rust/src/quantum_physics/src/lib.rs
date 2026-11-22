@@ -229,6 +229,81 @@ pub mod cptp_trajectory_verifier;
 pub mod finite_spinfoam;
 pub mod simplicial_entropy_schedule;
 
+// --- Consolidated finite-QM suite, campaigns, domain, and entrypoints ---
+pub mod api;
+pub mod born_effect_valuation;
+pub mod born_hermitian_valuation;
+mod bridge;
+pub mod campaigns;
+pub mod causal_prices;
+pub mod cli;
+pub mod discrete_time_stone;
+pub mod domain;
+pub mod entropy_bounds;
+pub mod entropy_solver;
+pub mod entrypoints;
+pub mod evidence_routes;
+pub mod finite_spinfoam_suite;
+pub mod finite_wigner;
+pub mod finite_witness;
+pub mod group_param;
+pub mod hilbert_lift_completion;
+pub mod inner_product_uniqueness;
+pub mod legacy_suites;
+pub mod observer_functor;
+pub mod obstruction_calc;
+pub mod packet_protocol;
+pub mod qm_suite;
+pub mod quantum_packet;
+pub mod report_fiber;
+pub mod simplicial_grav;
+pub mod suites;
+pub mod textbook_problems;
+pub mod tower_walk;
+pub mod u1_phase_completion;
+
+pub use group_param as group_parameter;
+pub use qm_suite::{
+    run_finite_qm_verification_suite, DensityOperator, FiniteQmSuiteReport, QmError,
+};
+
+pub mod qm {
+    pub use crate::api;
+    pub use crate::born_effect_valuation;
+    pub use crate::born_hermitian_valuation;
+    pub(crate) use crate::bridge;
+    pub use crate::campaigns;
+    pub use crate::causal_prices;
+    pub use crate::cli;
+    pub use crate::discrete_time_stone;
+    pub use crate::domain;
+    pub use crate::entropy_bounds;
+    pub use crate::entropy_solver;
+    pub use crate::entrypoints;
+    pub use crate::evidence_routes;
+    pub use crate::exact_token;
+    pub use crate::finite_spinfoam_suite as finite_spinfoam;
+    pub use crate::finite_wigner;
+    pub use crate::finite_witness;
+    pub use crate::group_param;
+    pub use crate::hilbert_lift_completion;
+    pub use crate::inner_product_uniqueness;
+    pub use crate::legacy_suites;
+    pub use crate::observer_functor;
+    pub use crate::obstruction_calc;
+    pub use crate::packet_protocol;
+    pub use crate::qm_suite::{
+        run_finite_qm_verification_suite, DensityOperator, FiniteQmSuiteReport, QmError,
+    };
+    pub use crate::quantum_packet;
+    pub use crate::report_fiber;
+    pub use crate::simplicial_grav;
+    pub use crate::suites;
+    pub use crate::textbook_problems;
+    pub use crate::tower_walk;
+    pub use crate::u1_phase_completion;
+}
+
 
 // Exact carrier witness.
 #[derive(Debug, Clone, PartialEq, Eq)]
