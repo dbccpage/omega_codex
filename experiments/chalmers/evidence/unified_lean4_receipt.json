@@ -1,0 +1,626 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "chalmers_unified_lean4_receipt_v1",
+  "status": "PASS",
+  "generated_at_utc": "2026-11-22T02:37:15Z",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "build_mode": "standalone_direct_lean_import_init_only",
+  "allowed_axioms": [
+    "propext",
+    "Quot.sound"
+  ],
+  "readme_path": "experiments/chalmers/lean4/README.md",
+  "readme_sha256": "b827015e671411bdcc92fbac1f823bd0c2788c8f6068d0a760fad6686be53565",
+  "totals": {
+    "module_count": 3,
+    "theorem_count": 83,
+    "axiom_free_theorem_count": 62,
+    "propext_only_theorem_count": 17,
+    "propext_and_quot_sound_theorem_count": 4,
+    "disallowed_axiom_theorem_count": 0,
+    "all_exit_zero": true
+  },
+  "modules": [
+    {
+      "module": "UnifiedPullbackObstruction",
+      "source_path": "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
+      "sha256": "8571ebb36511166f8eaf12bbdf7efcc9be0a9234047cdd7bd66dca59c21cd80f",
+      "command": "lean experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 19,
+      "theorems": [
+        "Chalmers.UnifiedPullbackObstruction.no_null_lift_over_iff_not_in_image",
+        "Chalmers.UnifiedPullbackObstruction.no_compatible_null_lift_iff_not_in_image",
+        "Chalmers.UnifiedPullbackObstruction.fixed_history_null_counterpart_iff",
+        "Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_fiber_constant",
+        "Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_predicate_extractor",
+        "Chalmers.UnifiedPullbackObstruction.fin_any_eq_true_iff",
+        "Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_bool_extractor",
+        "Chalmers.UnifiedPullbackObstruction.bind_map_dist",
+        "Chalmers.UnifiedPullbackObstruction.bind_dist_congr",
+        "Chalmers.UnifiedPullbackObstruction.dark_copy_dist_eq_base",
+        "Chalmers.UnifiedPullbackObstruction.dark_copy_preserves_all_protocol_distributions",
+        "Chalmers.UnifiedPullbackObstruction.dark_copy_deterministic_trace_invariant",
+        "Chalmers.UnifiedPullbackObstruction.qorder_not_lt_bot",
+        "Chalmers.UnifiedPullbackObstruction.strict_mirroring_excludes_bot",
+        "Chalmers.UnifiedPullbackObstruction.weak_monotonicity_allows_constant_bot",
+        "Chalmers.UnifiedPullbackObstruction.finite_weak_monotonicity_collapse_witness",
+        "Chalmers.UnifiedPullbackObstruction.conditional_sm_requires_bridge_license",
+        "Chalmers.UnifiedPullbackObstruction.presence_premise_boundary_separation",
+        "Chalmers.UnifiedPullbackObstruction.finite_inhabited_pullback_coexistence_and_exclusion"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.no_null_lift_over_iff_not_in_image",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.no_compatible_null_lift_iff_not_in_image",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.fixed_history_null_counterpart_iff",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_fiber_constant",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_predicate_extractor",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.fin_any_eq_true_iff",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_bool_extractor",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.bind_map_dist",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.bind_dist_congr",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.dark_copy_dist_eq_base",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.dark_copy_preserves_all_protocol_distributions",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.dark_copy_deterministic_trace_invariant",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.qorder_not_lt_bot",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.strict_mirroring_excludes_bot",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.weak_monotonicity_allows_constant_bot",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.finite_weak_monotonicity_collapse_witness",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.conditional_sm_requires_bridge_license",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.presence_premise_boundary_separation",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.UnifiedPullbackObstruction.finite_inhabited_pullback_coexistence_and_exclusion",
+          "axioms": [
+            "propext"
+          ]
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.UnifiedPullbackObstruction.no_null_lift_over_iff_not_in_image' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.no_compatible_null_lift_iff_not_in_image' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.fixed_history_null_counterpart_iff' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_fiber_constant' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_predicate_extractor' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.fin_any_eq_true_iff' depends on axioms: [propext]",
+        "'Chalmers.UnifiedPullbackObstruction.fiber_disjoint_iff_bool_extractor' depends on axioms: [propext]",
+        "'Chalmers.UnifiedPullbackObstruction.bind_map_dist' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.bind_dist_congr' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.dark_copy_dist_eq_base' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.dark_copy_preserves_all_protocol_distributions' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.dark_copy_deterministic_trace_invariant' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.qorder_not_lt_bot' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.strict_mirroring_excludes_bot' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.weak_monotonicity_allows_constant_bot' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.finite_weak_monotonicity_collapse_witness' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.conditional_sm_requires_bridge_license' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.presence_premise_boundary_separation' does not depend on any axioms",
+        "'Chalmers.UnifiedPullbackObstruction.finite_inhabited_pullback_coexistence_and_exclusion' depends on axioms: [propext]"
+      ]
+    },
+    {
+      "module": "GhzBellSeparation",
+      "source_path": "experiments/chalmers/lean4/GhzBellSeparation.lean",
+      "sha256": "812c2e3252c842868f6dd01ea4c3f73a2d5925a9d857a6e354995e4220a226a4",
+      "command": "lean experiments/chalmers/lean4/GhzBellSeparation.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 36,
+      "theorems": [
+        "Chalmers.GhzBellSeparation.strategy_conditions_match_target_parity",
+        "Chalmers.GhzBellSeparation.all_local_strategies_count",
+        "Chalmers.GhzBellSeparation.all_local_strategies_complete",
+        "Chalmers.GhzBellSeparation.all_local_strategies_bounded_bool",
+        "Chalmers.GhzBellSeparation.local_strategy_wins_le_three",
+        "Chalmers.GhzBellSeparation.local_strategy_three_attained",
+        "Chalmers.GhzBellSeparation.no_local_strategy_wins_all_four",
+        "Chalmers.GhzBellSeparation.sequential_travelling_probe_wins_all_four",
+        "Chalmers.GhzBellSeparation.weighted_strategy_wins_le_three_mul",
+        "Chalmers.GhzBellSeparation.weighted_convex_ghz_bound",
+        "Chalmers.GhzBellSeparation.weighted_strategy_wins_int_le_three_mul",
+        "Chalmers.GhzBellSeparation.weighted_convex_ghz_bound_int",
+        "Chalmers.GhzBellSeparation.QSqrt2.sqrt2_sq",
+        "Chalmers.GhzBellSeparation.QSqrt2.add_comm",
+        "Chalmers.GhzBellSeparation.QSqrt2.add_assoc",
+        "Chalmers.GhzBellSeparation.QSqrt2.add_left_neg",
+        "Chalmers.GhzBellSeparation.QSqrt2.mul_comm",
+        "Chalmers.GhzBellSeparation.QSqrt2.mul_one",
+        "Chalmers.GhzBellSeparation.QSqrt2.left_distrib",
+        "Chalmers.GhzBellSeparation.QSqrt2.is_non_neg_iff_cases",
+        "Chalmers.GhzBellSeparation.two_d_axis_involution",
+        "Chalmers.GhzBellSeparation.two_breidbart_axis_involution",
+        "Chalmers.GhzBellSeparation.ghz_quantum_correlators_and_numerator",
+        "Chalmers.GhzBellSeparation.sqrt2_gt_one",
+        "Chalmers.GhzBellSeparation.ghz_quantum_exceeds_local_bound",
+        "Chalmers.GhzBellSeparation.ghz_cue_branch_parity_and_dephasing_control",
+        "Chalmers.GhzBellSeparation.fixed_ports_three_quarters",
+        "Chalmers.GhzBellSeparation.fixed_port_mixture_three_quarters",
+        "Chalmers.GhzBellSeparation.revealed_cut_hits_unity",
+        "Chalmers.GhzBellSeparation.clock_carries_zero_cue_bias",
+        "Chalmers.GhzBellSeparation.hidden_cut_clock_hierarchy",
+        "Chalmers.GhzBellSeparation.strict_two_hop_probe_wins_all_four",
+        "Chalmers.GhzBellSeparation.blocked_two_hop_probe_reduces_to_local_bound",
+        "Chalmers.GhzBellSeparation.ghz_zzx_setting_erases_cue_sign",
+        "Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters",
+        "Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.GhzBellSeparation.strategy_conditions_match_target_parity",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.all_local_strategies_count",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.all_local_strategies_complete",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.all_local_strategies_bounded_bool",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.local_strategy_wins_le_three",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.local_strategy_three_attained",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.no_local_strategy_wins_all_four",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.sequential_travelling_probe_wins_all_four",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.weighted_strategy_wins_le_three_mul",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.weighted_convex_ghz_bound",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.weighted_strategy_wins_int_le_three_mul",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.weighted_convex_ghz_bound_int",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.QSqrt2.sqrt2_sq",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.QSqrt2.add_comm",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.QSqrt2.add_assoc",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.QSqrt2.add_left_neg",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.QSqrt2.mul_comm",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.QSqrt2.mul_one",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.QSqrt2.left_distrib",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.QSqrt2.is_non_neg_iff_cases",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.two_d_axis_involution",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.two_breidbart_axis_involution",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.ghz_quantum_correlators_and_numerator",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.sqrt2_gt_one",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.ghz_quantum_exceeds_local_bound",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.ghz_cue_branch_parity_and_dephasing_control",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.fixed_ports_three_quarters",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.fixed_port_mixture_three_quarters",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.revealed_cut_hits_unity",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.clock_carries_zero_cue_bias",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.hidden_cut_clock_hierarchy",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.strict_two_hop_probe_wins_all_four",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.blocked_two_hop_probe_reduces_to_local_bound",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.ghz_zzx_setting_erases_cue_sign",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.GhzBellSeparation.strategy_conditions_match_target_parity' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.all_local_strategies_count' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.all_local_strategies_complete' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.all_local_strategies_bounded_bool' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.local_strategy_wins_le_three' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.local_strategy_three_attained' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.no_local_strategy_wins_all_four' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.sequential_travelling_probe_wins_all_four' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.weighted_strategy_wins_le_three_mul' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.weighted_convex_ghz_bound' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.weighted_strategy_wins_int_le_three_mul' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.weighted_convex_ghz_bound_int' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.QSqrt2.sqrt2_sq' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.QSqrt2.add_comm' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.QSqrt2.add_assoc' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.QSqrt2.add_left_neg' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.QSqrt2.mul_comm' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.QSqrt2.mul_one' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.QSqrt2.left_distrib' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.GhzBellSeparation.QSqrt2.is_non_neg_iff_cases' depends on axioms: [propext]",
+        "'Chalmers.GhzBellSeparation.two_d_axis_involution' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.two_breidbart_axis_involution' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.ghz_quantum_correlators_and_numerator' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.sqrt2_gt_one' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.ghz_quantum_exceeds_local_bound' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.ghz_cue_branch_parity_and_dephasing_control' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.fixed_ports_three_quarters' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.fixed_port_mixture_three_quarters' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.GhzBellSeparation.revealed_cut_hits_unity' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.clock_carries_zero_cue_bias' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.hidden_cut_clock_hierarchy' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.strict_two_hop_probe_wins_all_four' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.blocked_two_hop_probe_reduces_to_local_bound' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.ghz_zzx_setting_erases_cue_sign' does not depend on any axioms",
+        "'Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation' depends on axioms: [propext, Quot.sound]"
+      ]
+    },
+    {
+      "module": "ReflectiveRevisionBoundary",
+      "source_path": "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
+      "sha256": "f0e45bc0abee0c94fbccd697e73da7077e665c5311796cbc8b0077751b6e0416",
+      "command": "lean experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 28,
+      "theorems": [
+        "Chalmers.ReflectiveRevisionBoundary.eval_of_fn_policy4",
+        "Chalmers.ReflectiveRevisionBoundary.of_fn_eval_policy4",
+        "Chalmers.ReflectiveRevisionBoundary.all_policies_16_count",
+        "Chalmers.ReflectiveRevisionBoundary.all_policies_16_complete",
+        "Chalmers.ReflectiveRevisionBoundary.policy_census_16_4_2_1",
+        "Chalmers.ReflectiveRevisionBoundary.unique_warrant_sensitive_function",
+        "Chalmers.ReflectiveRevisionBoundary.lookup_entries_four",
+        "Chalmers.ReflectiveRevisionBoundary.lookup_matches_public_behavior",
+        "Chalmers.ReflectiveRevisionBoundary.static_four_packet_allows_lookup_mimic",
+        "Chalmers.ReflectiveRevisionBoundary.two_packets_collide_before_reset_and_separate_after",
+        "Chalmers.ReflectiveRevisionBoundary.current_rec_insufficient_after_reset",
+        "Chalmers.ReflectiveRevisionBoundary.no_bool_summary_suffices_for_reset",
+        "Chalmers.ReflectiveRevisionBoundary.two_bit_summary_retains_reset_prep",
+        "Chalmers.ReflectiveRevisionBoundary.retention_signature_counts_2_4_8",
+        "Chalmers.ReflectiveRevisionBoundary.trajectory_likelihood_pushforward",
+        "Chalmers.ReflectiveRevisionBoundary.sum_prior_likelihood_map",
+        "Chalmers.ReflectiveRevisionBoundary.nt_bijection_preserves_public_joint_marginals",
+        "Chalmers.ReflectiveRevisionBoundary.inverted_private_labels_preserve_all_public_marginals",
+        "Chalmers.ReflectiveRevisionBoundary.reflective_updater_separated_from_self_tag_mimics",
+        "Chalmers.ReflectiveRevisionBoundary.token_only_witness_indistinguishable_on_reread_vs_fresh",
+        "Chalmers.ReflectiveRevisionBoundary.no_token_only_counter_counts_distinct_occurrences",
+        "Chalmers.ReflectiveRevisionBoundary.write_on_read_locus_stamp_separates_fresh_from_reread",
+        "Chalmers.ReflectiveRevisionBoundary.intervening_boundary_gap_separates_fresh_from_reread",
+        "Chalmers.ReflectiveRevisionBoundary.one_freshness_bit_necessary_and_sufficient_on_second_read",
+        "Chalmers.ReflectiveRevisionBoundary.command_id_copier_matches_all_108_named_perturb_transitions",
+        "Chalmers.ReflectiveRevisionBoundary.secret_gate_fault_separates_internal_probe_from_command_copier",
+        "Chalmers.ReflectiveRevisionBoundary.four_case_matched_movie_separates_joint_from_motor_and_frames",
+        "Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.eval_of_fn_policy4",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.of_fn_eval_policy4",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.all_policies_16_count",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.all_policies_16_complete",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.policy_census_16_4_2_1",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.unique_warrant_sensitive_function",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.lookup_entries_four",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.lookup_matches_public_behavior",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.static_four_packet_allows_lookup_mimic",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.two_packets_collide_before_reset_and_separate_after",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.current_rec_insufficient_after_reset",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.no_bool_summary_suffices_for_reset",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.two_bit_summary_retains_reset_prep",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.retention_signature_counts_2_4_8",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.trajectory_likelihood_pushforward",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.sum_prior_likelihood_map",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.nt_bijection_preserves_public_joint_marginals",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.inverted_private_labels_preserve_all_public_marginals",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.reflective_updater_separated_from_self_tag_mimics",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.token_only_witness_indistinguishable_on_reread_vs_fresh",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.no_token_only_counter_counts_distinct_occurrences",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.write_on_read_locus_stamp_separates_fresh_from_reread",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.intervening_boundary_gap_separates_fresh_from_reread",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.one_freshness_bit_necessary_and_sufficient_on_second_read",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.command_id_copier_matches_all_108_named_perturb_transitions",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.secret_gate_fault_separates_internal_probe_from_command_copier",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.four_case_matched_movie_separates_joint_from_motor_and_frames",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal",
+          "axioms": []
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.ReflectiveRevisionBoundary.eval_of_fn_policy4' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.of_fn_eval_policy4' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.all_policies_16_count' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.all_policies_16_complete' depends on axioms: [propext]",
+        "'Chalmers.ReflectiveRevisionBoundary.policy_census_16_4_2_1' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.unique_warrant_sensitive_function' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.lookup_entries_four' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.lookup_matches_public_behavior' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.static_four_packet_allows_lookup_mimic' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.two_packets_collide_before_reset_and_separate_after' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.current_rec_insufficient_after_reset' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.no_bool_summary_suffices_for_reset' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.two_bit_summary_retains_reset_prep' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.retention_signature_counts_2_4_8' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.trajectory_likelihood_pushforward' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.sum_prior_likelihood_map' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.nt_bijection_preserves_public_joint_marginals' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.inverted_private_labels_preserve_all_public_marginals' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.reflective_updater_separated_from_self_tag_mimics' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.token_only_witness_indistinguishable_on_reread_vs_fresh' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.no_token_only_counter_counts_distinct_occurrences' depends on axioms: [propext]",
+        "'Chalmers.ReflectiveRevisionBoundary.write_on_read_locus_stamp_separates_fresh_from_reread' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.intervening_boundary_gap_separates_fresh_from_reread' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.one_freshness_bit_necessary_and_sufficient_on_second_read' depends on axioms: [propext]",
+        "'Chalmers.ReflectiveRevisionBoundary.command_id_copier_matches_all_108_named_perturb_transitions' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.secret_gate_fault_separates_internal_probe_from_command_copier' does not depend on any axioms",
+        "'Chalmers.ReflectiveRevisionBoundary.four_case_matched_movie_separates_joint_from_motor_and_frames' depends on axioms: [propext]",
+        "'Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal' does not depend on any axioms"
+      ]
+    }
+  ]
+}
