@@ -98,7 +98,9 @@ From order $N$ to $LN$, a fixed coarse probe $a$ has fine lifts $a+tN$, $0\le t<
 
 <a id="finite-sums"></a>
 
-**What survives averaging?** Let $S=\sum_{x\in\mathbb Z/N}\chi(x)$. Translation permutes the summands, giving $\chi(y)S=S$. In a commutative scalar ring without zero divisors, any $\chi(y)\ne1$ forces $S=0$. The trivial character sums to $N$ copies of 1. The cancellation term has content. In $\mathbb Z[C_2]$, $g^2=1$ and the nontrivial character has sum $1+g\ne0$ although $(1-g)(1+g)=0$. With a primitive root of each order $N=2^n$ and an inverse for the scalar $N$, the normalized frequency-$k$ sum is 1 when $N\mid k$ and 0 otherwise. For a fixed integer $k$ and $N>|k|$ this is exactly the indicator of $k=0$. No limiting integral enters the proof. [P26](paper_claim_ledger.md#p26) · [P27](paper_claim_ledger.md#p27)
+**What survives averaging?** Let $S=\sum_{x\in\mathbb Z/N}\chi(x)$. Translation permutes the summands, giving $\chi(y)S=S$. In a commutative scalar ring without zero divisors, any $\chi(y)\ne1$ forces $S=0$. The trivial character sums to $N$ copies of 1. The cancellation term has content. In $\mathbb Z[C_2]$, $g^2=1$ and the nontrivial character has sum $1+g\ne0$ although $(1-g)(1+g)=0$. In that same no-zero-divisor setting, with a primitive root of each order $N=2^n$ and an inverse for the scalar $N$, the normalized frequency-$k$ sum is 1 when $N\mid k$ and 0 otherwise. For a fixed integer $k$ and $N>|k|$ this is exactly the indicator of $k=0$. No limiting integral enters the proof. [P26](paper_claim_ledger.md#p26) · [P27](paper_claim_ledger.md#p27)
+
+To test cancellation after normalization, take componentwise scalars $\mathbb C\times\mathbb C$ and roots $(1,\exp(2\pi i/N))$ for $N=2^n$. These roots have exact order $N$ and square compatibly at adjacent levels. For frequency 1 and every $N>1$, averaging the powers gives $(1,0)$. The first coordinates are all 1 and the second sum to zero by the finite geometric sum. The stage size is invertible. The missing term is precisely the cancellation used by DER-176. [Normalized stabilization theorem](../../lean4/FiniteToContinuum/DyadicCharacterStabilization.lean#L174)
 
 <a id="root-tower"></a>
 
@@ -250,6 +252,8 @@ $$
 d_P(p(x),p(x'))<\delta\ \Longrightarrow\ d_Y(q(x),q(x'))<\varepsilon .
 $$
 Equal presentations have equal answers by this inequality for every $\varepsilon$. Hence $g(p(x))=q(x)$ is well-defined and uniformly continuous on the image. For a Cauchy name in that image, its $g$-values are Cauchy. Completeness of $Y$ gives an answer, equivalent names give the same answer, and density gives uniqueness of the continuous extension. Conversely a uniformly continuous extension recovering $q$ supplies the displayed rule by restriction. This proves exactly where the answer space and its metric enter. [Original PC-1](../../atlas/archive/070_witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md#L17) · [P13](paper_claim_ledger.md#p13)
+
+On the whole rational line, $q(x)=x^2$ has a unique continuous extension to the real line by the same formula and density. Yet the rational inputs $n$ and $n+1/n$ have distance $1/n$ and their answers differ by $2+1/n^2$. PC-1 characterizes the stronger, uniformly continuous extension. Restricting to the unit interval supplies the uniform bound used above.
 
 <a id="square-budget"></a>
 

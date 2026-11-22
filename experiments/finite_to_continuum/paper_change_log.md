@@ -1,5 +1,9 @@
 # Change log for Finite to Continuum in Omega Codex
 
+## PR #503 — Round one, theorem scope
+
+Corrected P13 to state the uniformly continuous extension equivalence and P27 to require scalar cancellation. The rational-square and product-ring examples in Parts II and V exhibit the failed stronger statements. Checked 100 rational input pairs and four finite-field product stages by exact arithmetic.
+
 ## 2026-11-21 — First repository edition of the monograph
 
 The local baseline commit `886686c7e08f86effe1ecff2a78a5eb4beb68b2f` preserves the original paper, P01–P24, the dated discovery inventory, and the OWE-10 backlink. The mathematical source revision for this edition is `81a3eaa6abf2066f7a0497afb35b0c51f3c00207`. The discovery checkout was at `03c9a30c1000621b2a5cae345fd5bdacc988d81e` with additional working-tree content.
