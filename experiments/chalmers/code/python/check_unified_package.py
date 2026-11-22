@@ -25,6 +25,13 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+try:
+    from unified_ghz_bell_probe import verify_receipt_file as verify_ghz_receipt_file
+except ImportError:
+    from experiments.chalmers.code.python.unified_ghz_bell_probe import (
+        verify_receipt_file as verify_ghz_receipt_file,
+    )
+
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
 REPO_ROOT = SCRIPT_PATH.parents[4]
@@ -248,7 +255,7 @@ def check_zero_float_ast() -> dict[str, object]:
     }
 
 
-def verify_wave2_python_receipts() -> dict[str, object]:
+def verify_wave2_python_receipts(sa_replay_tests_ran: int) -> dict[str, object]:
     ghz_receipt_path = CHALMERS_ROOT / "evidence" / "unified_ghz_bell_probe_receipt.json"
     sa_receipt_path = (
         CHALMERS_ROOT / "evidence" / "self_awareness_revision_audit_receipt.json"
@@ -258,15 +265,10 @@ def verify_wave2_python_receipts() -> dict[str, object]:
     if not sa_receipt_path.exists():
         raise PackageGateError(f"Missing Wave 2B receipt: {sa_receipt_path}")
 
-    ghz_payload = json.loads(ghz_receipt_path.read_text(encoding="utf-8"))
-    if ghz_payload.get("status") != "PASS":
-        raise PackageGateError("unified_ghz_bell_probe_receipt.json status != PASS")
-    for rel, expected_sha in ghz_payload.get("sha256", {}).items():
-        target = REPO_ROOT / rel
-        if not target.exists() or sha256_file(target) != expected_sha:
-            raise PackageGateError(
-                f"SHA-256 mismatch in unified_ghz_bell_probe_receipt.json for {rel}"
-            )
+    try:
+        verify_ghz_receipt_file(ghz_receipt_path)
+    except ValueError as exc:
+        raise PackageGateError(str(exc)) from exc
 
     sa_payload = json.loads(sa_receipt_path.read_text(encoding="utf-8"))
     if sa_payload.get("status") != "PASS":
@@ -296,6 +298,7 @@ def verify_wave2_python_receipts() -> dict[str, object]:
         or replay_meta.get("executed_during_generation") is not False
         or replay_meta.get("total_test_count") != 10
         or replay_meta.get("replay_only_test_count") != 2
+        or sa_replay_tests_ran != replay_meta.get("total_test_count")
     ):
         raise PackageGateError(
             "Invalid generation vs full-replay test accounting in self_awareness_revision_audit_receipt.json"
@@ -306,9 +309,7 @@ def verify_wave2_python_receipts() -> dict[str, object]:
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
         "self_awareness_generation_tests_passed": int(gen_passed),
         "self_awareness_post_write_binding_verified": True,
-        "self_awareness_full_replay_tests_passed": int(
-            replay_meta["total_test_count"]
-        ),
+        "self_awareness_full_replay_tests_passed": int(sa_replay_tests_ran),
     }
 
 
@@ -475,7 +476,11 @@ def check_standalone_lean_modules(
             line_s = out_line.strip()
             if not line_s:
                 continue
-            stdout_lines.append(line_s)
+            if out_line.startswith("'") or not stdout_lines:
+                stdout_lines.append(line_s)
+            else:
+                stdout_lines[-1] = f"{stdout_lines[-1]} {line_s}"
+        for line_s in stdout_lines:
             m_none = re.fullmatch(
                 r"'([^']+)' does not depend on any axioms", line_s
             )
@@ -923,6 +928,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
 
     executed: list[dict[str, object]] = []
     reunion_claim_rows_verified = 0
+    self_awareness_replay_tests_ran = 0
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
         if label == "reunion_check_paper.py":
@@ -936,6 +942,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                 raise PackageGateError(
                     f"Expected 10 non-skipped tests in self_awareness_revision_audit.py replay, got:\n{combined_out[-300:]}"
                 )
+            self_awareness_replay_tests_ran = int(m_ran.group(1))
         executed.append(
             {
                 "label": label,
@@ -950,6 +957,7 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "suites_executed": len(executed),
         "verify_history_enabled": verify_history,
         "reunion_archive_claim_rows_verified": reunion_claim_rows_verified,
+        "self_awareness_replay_tests_ran": self_awareness_replay_tests_ran,
         "suites": executed,
     }
 
@@ -1027,7 +1035,9 @@ def main(argv: list[str] | None = None) -> int:
         )
         hygiene_summary = scan_claim_hygiene_and_terms()
         python_suites = run_all_python_suites(verify_history=args.verify_history)
-        wave2_receipts = verify_wave2_python_receipts()
+        wave2_receipts = verify_wave2_python_receipts(
+            sa_replay_tests_ran=int(python_suites["self_awareness_replay_tests_ran"])
+        )
         lean_gate = check_standalone_lean_modules(
             write_lean_receipt=bool(args.write_lean_receipt)
         )

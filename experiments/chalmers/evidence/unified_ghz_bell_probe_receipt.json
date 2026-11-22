@@ -1,14 +1,14 @@
 {
   "AuthorityEffect": "None",
   "status": "PASS",
-  "timestamp_utc": "2026-11-22T03:25:04Z",
-  "command_line": "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py --receipt-out experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
-  "git_commit": "1ec5acfacd0a67b880f4ed90804824a13fc00eae",
+  "timestamp_utc": "2026-11-22T04:00:55Z",
+  "command_line": "py -3.12 experiments/chalmers/code/python/unified_ghz_bell_probe.py -v --receipt-out experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
+  "git_commit": "29b103b0b9f2df6dd90f6d0df0b9375b5ccda8aa",
   "python_version": "3.12.10",
   "exit_code": 0,
   "sha256": {
-    "experiments/chalmers/docs/unified_experiment_protocol.md": "c10e408df3f3be080c546cfac0ecabf7ce8a783ac5a23f90eced95016775a231",
-    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "a03afbd3c13d43d9e55fe76f9c7d8801669872b2fdf9b13e9d9aab85da4555dc",
+    "experiments/chalmers/docs/unified_experiment_protocol.md": "8ca2f2257b4b846b229f17f740dac311fdc6d266f8954ee40364509e6a8b819e",
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "5dc8b13d8eb527613dc00532e4cdf19491e0b40b52e88fade55e908d588c9d58",
     "experiments/chalmers/code/python/correction_carriers.py": "ddaab1884cc11fe0dbbb7b134f6f746925b46d06036b59dcf1bd75f186f840cc",
     "experiments/chalmers/code/python/classical_control.py": "8dfd3a60cfa445930da8f1bab4459360bacb27467ae5d0b99fb8a7a61a4df385"
   },
@@ -82,6 +82,7 @@
           "739780/1000000"
         ],
         "eta_9_10_below_local_three_quarters": true,
+        "asymmetric_19_20_9_10_4_5_cue_invariant_win": "973/1600 + (1539/16000)*sqrt(2)",
         "violation_threshold_formula": "(sqrt(19 + 22*sqrt(2)) - (1 + 3*sqrt(2))) / 2",
         "violation_threshold_enclosure": [
           "183639/200000",
@@ -122,6 +123,7 @@
         "bell_local_ceiling_2w": "26508/15625",
         "noisy_rotor_benchmark_2wv": "649446/390625",
         "raw_ballot_p_same_every_phase": "51/100",
+        "general_nuisance_bias_demodulated_exact": true,
         "shared_sign_countermodel_p_i": "0",
         "shared_sign_countermodel_paired_m00": "(49/100)*sqrt(2)",
         "heldout_cov_shared_sign_vs_indep": [

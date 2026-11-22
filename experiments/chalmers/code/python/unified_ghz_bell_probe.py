@@ -14,6 +14,7 @@ import inspect
 import json
 import subprocess
 import sys
+import tempfile
 import unittest
 from collections import Counter
 from dataclasses import dataclass
@@ -506,18 +507,48 @@ def verify_ghz_detector_loss_threshold() -> dict[str, object]:
         raise ValueError("Expected eta=9/10 GHZ win rate below classical ceiling 3/4")
 
     _, avg_ideal = ghz_lossy_born_replay(ONE, ONE, ONE, 0)
+    _, avg_ideal_s1 = ghz_lossy_born_replay(ONE, ONE, ONE, 1)
     _, avg_zero = ghz_lossy_born_replay(ZERO, ZERO, ZERO, 0)
-    if avg_ideal != QSqrt2(Fraction(5, 8), EIGHTH) or avg_zero != QSqrt2(Fraction(3, 4), ZERO):
+    _, avg_zero_s1 = ghz_lossy_born_replay(ZERO, ZERO, ZERO, 1)
+    if (
+        avg_ideal != QSqrt2(Fraction(5, 8), EIGHTH)
+        or avg_ideal_s1 != avg_ideal
+        or avg_zero != QSqrt2(Fraction(3, 4), ZERO)
+        or avg_zero_s1 != avg_zero
+    ):
         raise ValueError("Boundary efficiencies eta=1 or eta=0 failed")
+
+    # Asymmetric site efficiencies (eta_A != eta_B != eta_C): cue_sign cancels in 4-setting average
+    # even when (0, 1) and (1, 1) individual input win probabilities shift oppositely with cue_sign.
+    asym_in_s0, asym_avg_s0 = ghz_lossy_born_replay(
+        Fraction(19, 20), Fraction(9, 10), Fraction(4, 5), 0
+    )
+    asym_in_s1, asym_avg_s1 = ghz_lossy_born_replay(
+        Fraction(19, 20), Fraction(9, 10), Fraction(4, 5), 1
+    )
+    if asym_avg_s0 != asym_avg_s1:
+        raise ValueError("Asymmetric GHZ bit-0 fallback average depended on cue_sign")
+    if asym_in_s0[(0, 1)] == asym_in_s1[(0, 1)] or asym_in_s0[(1, 1)] == asym_in_s1[(1, 1)]:
+        raise ValueError("Expected nonzero all-miss cue_sign split on individual y=1 inputs")
+    _, asym_c0_s0 = ghz_lossy_born_replay(ONE, Fraction(9, 10), ZERO, 0)
+    _, asym_c0_s1 = ghz_lossy_born_replay(ONE, Fraction(9, 10), ZERO, 1)
+    if asym_c0_s0 != asym_c0_s1 or asym_c0_s0 != QSqrt2(
+        Fraction(49, 80), Fraction(9, 160)
+    ):
+        raise ValueError("Charlie zero-efficiency asymmetric GHZ check failed")
 
     eta_lo = Fraction(918_195, 1_000_000)
     eta_hi = Fraction(918_196, 1_000_000)
     eta_9182 = Fraction(9_182, 10_000)
     _, avg_lo = ghz_lossy_born_replay(eta_lo, eta_lo, eta_lo, 0)
+    _, avg_lo_s1 = ghz_lossy_born_replay(eta_lo, eta_lo, eta_lo, 1)
     _, avg_hi = ghz_lossy_born_replay(eta_hi, eta_hi, eta_hi, 0)
+    _, avg_hi_s1 = ghz_lossy_born_replay(eta_hi, eta_hi, eta_hi, 1)
     _, avg_9182 = ghz_lossy_born_replay(eta_9182, eta_9182, eta_9182, 0)
     poly_lo = eta_lo * eta_lo * (ONE + eta_lo) * (ONE + eta_lo) - 2 * (4 - 3 * eta_lo) ** 2
     poly_hi = eta_hi * eta_hi * (ONE + eta_hi) * (ONE + eta_hi) - 2 * (4 - 3 * eta_hi) ** 2
+    if avg_lo != avg_lo_s1 or avg_hi != avg_hi_s1:
+        raise ValueError("Threshold bracket depended on cue_sign")
     if not (avg_lo < Fraction(3, 4) < avg_hi < avg_9182):
         raise ValueError("Threshold bracket around 91.81958% failed on GHZ Born replay")
     if not (poly_lo < ZERO < poly_hi):
@@ -535,6 +566,7 @@ def verify_ghz_detector_loss_threshold() -> dict[str, object]:
         },
         "eta_9_10_decimal_enclosure": ["739779/1000000", "739780/1000000"],
         "eta_9_10_below_local_three_quarters": True,
+        "asymmetric_19_20_9_10_4_5_cue_invariant_win": asym_avg_s0.format_exact(),
         "violation_threshold_formula": "(sqrt(19 + 22*sqrt(2)) - (1 + 3*sqrt(2))) / 2",
         "violation_threshold_enclosure": [str(eta_lo), str(eta_hi)],
     }
@@ -1206,9 +1238,35 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
     ):
         raise ValueError("State-dependent click-on-plus countermodel check failed")
 
+    # Pairwise-independent XOR loss counterexample: I_A fair independent of (K_A, K_B),
+    # I_B = I_A iff K_A == K_B else 1 - I_A -> I_A perp I_B (joint 1/4), I_A perp (K_A, K_B),
+    # and I_B perp (K_A, K_B), yet (I_A, I_B) is not jointly independent of (K_A, K_B) and E_rec = 1/4!
+    pw_eta_a = ZERO
+    pw_eta_b = ZERO
+    pw_both = ZERO
+    pw_rec_corr = ZERO
+    for ka, kb, ia, xi_a, xi_b in product(SIGNS, SIGNS, BITS, SIGNS, SIGNS):
+        w_pw = Fraction(1, 32)
+        ib = ia if ka == kb else (1 - ia)
+        pw_eta_a += w_pw * ia
+        pw_eta_b += w_pw * ib
+        pw_both += w_pw * (ia * ib)
+        ra_rec = ka if ia == 1 else xi_a
+        rb_rec = kb if ib == 1 else xi_b
+        pw_rec_corr += w_pw * (ra_rec * rb_rec)
+    if (pw_eta_a, pw_eta_b, pw_both, pw_rec_corr) != (HALF, HALF, QUARTER, QUARTER):
+        raise ValueError("Pairwise-independent XOR detector-loss countermodel check failed")
+
     for ka, kb in product(SIGNS, repeat=2):
         same_cond = ZERO
         switched_cond = ZERO
+        gen_same_cond = ZERO
+        gen_switched_cond = ZERO
+        e0_a, e0_b = Fraction(1, 20), Fraction(-1, 25)
+        d0, d_a, d_b = Fraction(1, 50), Fraction(1, 40), Fraction(-1, 50)
+        expected_gen_same = (
+            ONE + d0 + d_a * e0_a + d_b * e0_b + Fraction(24, 25) * e0_a * e0_b
+        ) * HALF
         for sw_a, sw_b, ha, hb, ra, rb in product(SIGNS, repeat=6):
             ba = ha * sw_a * ka
             bb = hb * sw_b * kb
@@ -1221,15 +1279,27 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
             w_cfg = Fraction(1, 16) * p_ra * p_rb
             same_cond += w_cfg * p_same_d
             switched_cond += w_cfg * (sw_a * sw_b * d_mean)
+
+            ea_gen = e0_a + Fraction(47, 50) * ha * ba + Fraction(3, 100) * ha + Fraction(2, 100) * ba
+            eb_gen = e0_b + Fraction(47, 50) * hb * bb - Fraction(1, 50) * hb + Fraction(3, 100) * bb
+            p_ra_gen = (ONE + ra * ea_gen) * HALF
+            p_rb_gen = (ONE + rb * eb_gen) * HALF
+            d_mean_gen = d0 + d_a * ra + d_b * rb + Fraction(24, 25) * ra * rb
+            w_cfg_gen = Fraction(1, 16) * p_ra_gen * p_rb_gen
+            gen_same_cond += w_cfg_gen * ((ONE + d_mean_gen) * HALF)
+            gen_switched_cond += w_cfg_gen * (sw_a * sw_b * d_mean_gen)
         if same_cond != Fraction(51, 100):
             raise ValueError(f"Expected P(D=SAME | k_A={ka}, k_B={kb}) == 51/100, got {same_cond}")
         if switched_cond != w_val * ka * kb:
             raise ValueError(f"Expected E[ell_A*ell_B*D | k_A, k_B] == W*k_A*k_B, got {switched_cond}")
+        if gen_same_cond != expected_gen_same or gen_switched_cond != w_val * ka * kb:
+            raise ValueError("General nuisance-bias phase invariance / demodulation check failed")
 
     return {
         "bell_local_ceiling_2w": str(max_abs_cd),
         "noisy_rotor_benchmark_2wv": str(2 * w_val * v_val),
         "raw_ballot_p_same_every_phase": "51/100",
+        "general_nuisance_bias_demodulated_exact": True,
         "shared_sign_countermodel_p_i": "0",
         "shared_sign_countermodel_paired_m00": paired_m00.format_exact(),
         "heldout_cov_shared_sign_vs_indep": [str(max_abs_cov_shared), str(max_abs_cov_indep)],
@@ -1755,6 +1825,32 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
             self.assertEqual(dist_by_label[0], dist_by_label[1])
             self.assertEqual(sum(dist_by_label[0].values(), ZERO), ONE)
 
+        with tempfile.TemporaryDirectory() as tmp_dir_str:
+            tmp_dir = Path(tmp_dir_str)
+            out_rec = tmp_dir / "probe_receipt.json"
+            write_receipt(out_rec, "py -3.12 unified_ghz_bell_probe.py --receipt-out custom")
+            verify_receipt_file(out_rec)
+            bad_sha = json.loads(out_rec.read_text(encoding="utf-8"))
+            bad_sha["sha256"] = {}
+            bad_sha_path = tmp_dir / "bad_sha.json"
+            bad_sha_path.write_text(json.dumps(bad_sha), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                verify_receipt_file(bad_sha_path)
+            bad_sum = json.loads(out_rec.read_text(encoding="utf-8"))
+            bad_sum["verification_summary"] = {}
+            bad_sum_path = tmp_dir / "bad_sum.json"
+            bad_sum_path.write_text(json.dumps(bad_sum), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                verify_receipt_file(bad_sum_path)
+
+
+TRACKED_RECEIPT_REL_PATHS = (
+    "experiments/chalmers/docs/unified_experiment_protocol.md",
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
+    "experiments/chalmers/code/python/correction_carriers.py",
+    "experiments/chalmers/code/python/classical_control.py",
+)
+
 
 def _sha256_file(path: Path) -> str:
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -1771,19 +1867,31 @@ def _git_head(repo_root: Path) -> str:
     return proc.stdout.strip()
 
 
+def verify_receipt_file(receipt_path: Path) -> None:
+    repo_root = Path(__file__).resolve().parents[4]
+    payload = json.loads(receipt_path.read_text(encoding="utf-8"))
+    if payload.get("status") != "PASS" or payload.get("exit_code") != 0:
+        raise ValueError(f"Receipt {receipt_path} status/exit_code invalid")
+    sha_map = payload.get("sha256")
+    if not isinstance(sha_map, dict) or set(sha_map) != set(TRACKED_RECEIPT_REL_PATHS):
+        raise ValueError(f"Receipt {receipt_path} sha256 keyset mismatch")
+    for rel in TRACKED_RECEIPT_REL_PATHS:
+        full = repo_root / rel
+        if not full.is_file() or _sha256_file(full) != sha_map[rel]:
+            raise ValueError(f"Receipt {receipt_path} SHA-256 mismatch for {rel}")
+    expected_summary = json.loads(json.dumps(build_verification_summary()))
+    if payload.get("verification_summary") != expected_summary:
+        raise ValueError(f"Receipt {receipt_path} verification_summary mismatch")
+
+
 def write_receipt(receipt_path: Path, command_line: str) -> None:
     repo_root = Path(__file__).resolve().parents[4]
-    tracked_rel_paths = (
-        "experiments/chalmers/docs/unified_experiment_protocol.md",
-        "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
-        "experiments/chalmers/code/python/correction_carriers.py",
-        "experiments/chalmers/code/python/classical_control.py",
-    )
     sha256_map = {}
-    for rel in tracked_rel_paths:
+    for rel in TRACKED_RECEIPT_REL_PATHS:
         full = repo_root / rel
-        if full.exists():
-            sha256_map[rel] = _sha256_file(full)
+        if not full.is_file():
+            raise FileNotFoundError(f"Missing tracked receipt file: {rel}")
+        sha256_map[rel] = _sha256_file(full)
 
     payload = {
         "AuthorityEffect": "None",
@@ -1797,7 +1905,22 @@ def write_receipt(receipt_path: Path, command_line: str) -> None:
         "verification_summary": build_verification_summary(),
     }
     receipt_path.parent.mkdir(parents=True, exist_ok=True)
-    receipt_path.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
+    with tempfile.NamedTemporaryFile(
+        mode="w",
+        encoding="utf-8",
+        dir=receipt_path.parent,
+        prefix=f".{receipt_path.name}.",
+        suffix=".tmp",
+        delete=False,
+    ) as tmp_f:
+        tmp_f.write(json.dumps(payload, indent=2) + "\n")
+        tmp_path = Path(tmp_f.name)
+    try:
+        verify_receipt_file(tmp_path)
+        tmp_path.replace(receipt_path)
+        verify_receipt_file(receipt_path)
+    finally:
+        tmp_path.unlink(missing_ok=True)
 
 
 def main(argv: list[str] | None = None) -> int:

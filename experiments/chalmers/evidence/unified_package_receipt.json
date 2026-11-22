@@ -2,37 +2,37 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.unified_package_receipt.v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-22T03:25:34Z",
+  "generated_at_utc": "2026-11-22T04:05:17Z",
   "command_line": "py -3.12 experiments/chalmers/code/python/check_unified_package.py --write-receipt --verify-history",
-  "git_commit": "1ec5acfacd0a67b880f4ed90804824a13fc00eae",
+  "git_commit": "29b103b0b9f2df6dd90f6d0df0b9375b5ccda8aa",
   "python_version": "3.12.10",
   "verify_history_checked": true,
   "tracked_file_count": 28,
   "tracked_sha256": {
-    "experiments/chalmers/paper.md": "93d38cf5dcac07ece01897360aed84275a6863be97819f3317462f13f078438d",
-    "experiments/chalmers/paper_claim_ledger.md": "5d29e423d56aa4cfeabeb2a9b0487c78efda07556d7fb851d8637dd56936a634",
-    "experiments/chalmers/paper_change_log.md": "0c47d42dd533d26ec865c9fb034bfdbda80a5987bda48afd1762fe89ec1322b4",
-    "experiments/chalmers/README.md": "de79384af60b05a54a54741ae806efcb84da72d73b8121bbfefbc5c5f8c3fbfd",
-    "experiments/chalmers/reviews/README.md": "59ffaa68fecddcc9578eb418508a73ca02a78035689c6595f5a9051f76c891e5",
+    "experiments/chalmers/paper.md": "7688b7eed44fdc0dd1c7316ee1f22a8c2729b10b5ca440a6e6dedeeadf8c589f",
+    "experiments/chalmers/paper_claim_ledger.md": "80b53d37c8a1a2cde62424f91853471a09c958f9a0a146d34f0e153163d465fa",
+    "experiments/chalmers/paper_change_log.md": "a5b46d0ad205779c43aa8c3e83f4402da94949db607b9bcea26e4207f3de41f5",
+    "experiments/chalmers/README.md": "4bf1c2ee6abaf0f6336a55793bdcf17783c6a889749997dd5cab479fd7c31cfa",
+    "experiments/chalmers/reviews/README.md": "84f842a8b3984b9c8adc904af24b816c593265c3ff1e93020589fc62aeb3497e",
     "experiments/chalmers/code/rust/README.md": "4fc4734fe4cf54a9e55aeb2d804524877fe983eee74a3fa3826c8a996a87ca10",
-    "experiments/chalmers/lean4/README.md": "c777f25d245b1ed32e41d1972835c7f8c8c31b570bf5a64e20f297e005d0b825",
+    "experiments/chalmers/lean4/README.md": "5b2357206ef699e7377e0234026277343c3b30352300dcf818058648f2b37166",
     "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean": "8571ebb36511166f8eaf12bbdf7efcc9be0a9234047cdd7bd66dca59c21cd80f",
-    "experiments/chalmers/lean4/GhzBellSeparation.lean": "e304e919592793b774815473cebd63440cfb120cd8e806fbc4fdc27841641621",
+    "experiments/chalmers/lean4/GhzBellSeparation.lean": "1c1ba296afeb22bcc295ef5f1ec15f3de2a4cdb7b4fb4d0452d0dcf43c72f2ba",
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean": "554d2e2a5c45e6f48aeafbac03b8d47ab95a819d64561a6e75ccbfedbcbcfe97",
-    "experiments/chalmers/docs/unified_experiment_protocol.md": "c10e408df3f3be080c546cfac0ecabf7ce8a783ac5a23f90eced95016775a231",
+    "experiments/chalmers/docs/unified_experiment_protocol.md": "8ca2f2257b4b846b229f17f740dac311fdc6d266f8954ee40364509e6a8b819e",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md": "696dce6fed80f4f781a90d1a41af20296399ce546ef8170155fe126d90df4672",
-    "experiments/chalmers/docs/antibody_catalog.md": "8788bee8fcfc60ebf071122e4e7197b45988cdc0f25c0d3e37dfb42b9cf22c12",
+    "experiments/chalmers/docs/antibody_catalog.md": "a362252f2be6bb9ca25e719e2b7cbd6edd4492778b63174464c599f4eef83bf6",
     "experiments/chalmers/docs/correction_carriers.md": "361d9e949b808613774c35235f53b6cc251f2fb6d8497f0c3aeaf5d78d93c8fc",
     "experiments/chalmers/docs/Chalmers_condensed.md": "129ee2266366c0de9f5c685078c822676530a9ff6a7ec07c5fb14c58c4fe5481",
     "experiments/chalmers/code/python/verify_paper.py": "5815d346a70d905f93a3aebbb0db61c721b92b81883c1ef75da6175792186262",
     "experiments/chalmers/code/python/correction_carriers.py": "ddaab1884cc11fe0dbbb7b134f6f746925b46d06036b59dcf1bd75f186f840cc",
     "experiments/chalmers/code/python/classical_control.py": "8dfd3a60cfa445930da8f1bab4459360bacb27467ae5d0b99fb8a7a61a4df385",
-    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "a03afbd3c13d43d9e55fe76f9c7d8801669872b2fdf9b13e9d9aab85da4555dc",
-    "experiments/chalmers/code/python/self_awareness_revision_audit.py": "fc3d8a99ef0a8abaa00ebc9ca1af6f660a390ad0c51d899560b7a6144e5e6f9b",
-    "experiments/chalmers/code/python/check_unified_package.py": "c341f9627d129219c2d660e6f184473f8ade78bdf7216442fb79481b374081ea",
-    "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json": "aad723c8b122702facec541e22b8ae883afbc636b15db79be9b833376849516c",
-    "experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json": "e8e3d976a1fe675a17d1c6a10723ad4e96353742743f080072c412c2039b381c",
-    "experiments/chalmers/evidence/unified_lean4_receipt.json": "5f9aec55057e4d2ea533504bba33ecc65f31eb590a26978612bb9c9cc4be0b25",
+    "experiments/chalmers/code/python/unified_ghz_bell_probe.py": "5dc8b13d8eb527613dc00532e4cdf19491e0b40b52e88fade55e908d588c9d58",
+    "experiments/chalmers/code/python/self_awareness_revision_audit.py": "b69e258f7db23451a379dc261e2b8ea5c343b57f75d8eb3875b72adcab13e454",
+    "experiments/chalmers/code/python/check_unified_package.py": "f002aa1ad0cf3c4d5c3f9449b3df02bdd504e3c8ac88409d980290b2fe22bc96",
+    "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json": "deb179c9396655c92c6a22c85bf568ff18a9282185addbbc9be48a815fe288a8",
+    "experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json": "35bdf680e766ea5379b44229474a72ed8bb2c32c5cab6197ac24cfb079ac7e84",
+    "experiments/chalmers/evidence/unified_lean4_receipt.json": "1c054b0e57d2773e78c3493c192aa83396756625fc990e8d19846d087acd0768",
     "experiments/chalmers/sources/chalmers_v1/paper_v1.md": "25ffb71862526ddde383ae577621d11902e6de38719232a1f77f0991487183d2",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper.md": "01d09235378b8ab230681e952f78d7a7942a8b072bb07a5eb23ca1f42f69e6ff",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper_claim_ledger.md": "c821872720154e60af2d501b458e4745cc6c7aec7de039008d6c4928898e0566",
@@ -50,8 +50,8 @@
       "zero_non_exact_ast_nodes": true
     },
     "wave2_receipt_bindings": {
-      "ghz_receipt_sha256": "aad723c8b122702facec541e22b8ae883afbc636b15db79be9b833376849516c",
-      "self_awareness_receipt_sha256": "e8e3d976a1fe675a17d1c6a10723ad4e96353742743f080072c412c2039b381c",
+      "ghz_receipt_sha256": "deb179c9396655c92c6a22c85bf568ff18a9282185addbbc9be48a815fe288a8",
+      "self_awareness_receipt_sha256": "35bdf680e766ea5379b44229474a72ed8bb2c32c5cab6197ac24cfb079ac7e84",
       "self_awareness_generation_tests_passed": 8,
       "self_awareness_post_write_binding_verified": true,
       "self_awareness_full_replay_tests_passed": 10
@@ -62,10 +62,10 @@
         "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17"
       },
       "module_count": 3,
-      "theorem_count": 86,
+      "theorem_count": 87,
       "axiom_free_theorem_count": 63,
-      "propext_only_theorem_count": 18,
-      "propext_and_quot_sound_theorem_count": 5,
+      "propext_only_theorem_count": 17,
+      "propext_and_quot_sound_theorem_count": 7,
       "disallowed_axiom_count": 0,
       "modules": [
         {
@@ -77,8 +77,8 @@
         {
           "path": "experiments/chalmers/lean4/GhzBellSeparation.lean",
           "namespace": "Chalmers.GhzBellSeparation",
-          "sha256": "e304e919592793b774815473cebd63440cfb120cd8e806fbc4fdc27841641621",
-          "theorem_count": 38
+          "sha256": "1c1ba296afeb22bcc295ef5f1ec15f3de2a4cdb7b4fb4d0452d0dcf43c72f2ba",
+          "theorem_count": 39
         },
         {
           "path": "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
@@ -115,7 +115,7 @@
         "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
         "experiments/chalmers/docs/unified_experiment_protocol.md"
       ],
-      "relative_links_verified": 480
+      "relative_links_verified": 481
     },
     "claim_hygiene_and_terms_gate": {
       "files_scanned": [

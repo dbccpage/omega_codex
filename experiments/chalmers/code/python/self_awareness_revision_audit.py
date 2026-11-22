@@ -577,7 +577,8 @@ def audit_reflective_and_learning_ladder() -> dict[str, object]:
     for st in m_refl.states:
         _, out00 = m_refl.transitions[(st, ("EVAL", 0, 0))]
         _, out01 = m_refl.transitions[(st, ("EVAL", 0, 1))]
-        assert out00 is not None and out01 is not None
+        if out00 is None or out01 is None:
+            raise RuntimeError("Missing immediate EVAL output signature")
         immediate_signatures[st] = (out00, out01)
 
     # Check F: Rung 4->5 Learning Transfer vs Minimal 2-State Last-Answer Repeater (Round 2 P2 #4)
@@ -1142,6 +1143,25 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
                     "float",
                     f"Forbidden float identifier at line {getattr(node, 'lineno', '?')}",
                 )
+        for top in tree.body:
+            if isinstance(top, ast.ClassDef) and top.name == "SelfAwarenessRevisionAuditTests":
+                for item in top.body:
+                    if isinstance(item, ast.FunctionDef) and item.name.startswith("test_"):
+                        for sub in ast.walk(item):
+                            if isinstance(sub, ast.Return):
+                                self.fail(
+                                    f"Forbidden early return in {item.name} at line {sub.lineno}"
+                                )
+                            if isinstance(sub, ast.Attribute) and sub.attr == "skipTest":
+                                self.fail(
+                                    f"Forbidden skipTest in {item.name} at line {sub.lineno}"
+                                )
+            elif isinstance(top, (ast.FunctionDef, ast.AsyncFunctionDef, ast.ClassDef)):
+                for sub in ast.walk(top):
+                    if isinstance(sub, ast.Assert):
+                        self.fail(
+                            f"Forbidden assert statement in {top.name} at line {sub.lineno}"
+                        )
 
     def test_four_packet_policy_census_and_static_lookup_mimic(self) -> None:
         res = audit_four_packet_census()
@@ -1364,6 +1384,12 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
                 tampered_path.write_text(json.dumps(tampered), encoding="utf-8")
                 with self.assertRaises(ValueError):
                     verify_receipt_file(tampered_path)
+                tampered_src_path = tmp_dir / "tampered_src.json"
+                tampered_src = dict(written)
+                tampered_src["source_path"] = "experiments/chalmers/code/python/wrong.py"
+                tampered_src_path.write_text(json.dumps(tampered_src), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    verify_receipt_file(tampered_src_path)
                 with self.assertRaises(SystemExit):
                     main(["--write-receipt"])
                 with self.assertRaises(SystemExit):
@@ -1410,7 +1436,13 @@ def verify_receipt_file(receipt_path: Path) -> None:
             raise ValueError(
                 f"Receipt {receipt_path} contains ambiguous legacy key {legacy_key!r}"
             )
-    self_sha = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
+    src_path = Path(__file__).resolve()
+    rel_src = src_path.relative_to(src_path.parents[4]).as_posix()
+    if payload.get("source_path") != rel_src:
+        raise ValueError(
+            f"Receipt {receipt_path} source_path mismatch: {payload.get('source_path')!r} != {rel_src!r}"
+        )
+    self_sha = hashlib.sha256(src_path.read_bytes()).hexdigest()
     if payload.get("source_sha256") != self_sha:
         raise ValueError(
             f"Receipt {receipt_path} source_sha256 mismatch: {payload.get('source_sha256')} != {self_sha}"
@@ -1499,13 +1531,22 @@ def write_receipt(out_path: Path) -> dict[str, object]:
         "audit_summary": build_full_audit_summary(),
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    out_path.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
-
+    with tempfile.NamedTemporaryFile(
+        mode="w",
+        encoding="utf-8",
+        dir=out_path.parent,
+        prefix=f".{out_path.name}.",
+        suffix=".tmp",
+        delete=False,
+    ) as tmp_f:
+        tmp_f.write(json.dumps(receipt, indent=2) + "\n")
+        tmp_path = Path(tmp_f.name)
     try:
+        verify_receipt_file(tmp_path)
+        tmp_path.replace(out_path)
         verify_receipt_file(out_path)
-    except Exception:
-        out_path.unlink(missing_ok=True)
-        raise
+    finally:
+        tmp_path.unlink(missing_ok=True)
     return receipt
 
 
@@ -1519,7 +1560,8 @@ def main(argv: list[str] | None = None) -> int:
         del args[idx : idx + 2]
         receipt = write_receipt(receipt_dest)
         replay_meta = receipt["full_suite_replay"]
-        assert isinstance(replay_meta, dict)
+        if not isinstance(replay_meta, dict):
+            raise RuntimeError("Invalid full_suite_replay in receipt")
         print(
             f"Wrote receipt {receipt_dest} (status={receipt['status']}, "
             f"sha256={str(receipt['source_sha256'])[:16]}..., "

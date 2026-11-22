@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-22T03:20:21Z",
+  "generated_at_utc": "2026-11-22T04:05:17Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,13 +10,13 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "c777f25d245b1ed32e41d1972835c7f8c8c31b570bf5a64e20f297e005d0b825",
+  "readme_sha256": "5b2357206ef699e7377e0234026277343c3b30352300dcf818058648f2b37166",
   "totals": {
     "module_count": 3,
-    "theorem_count": 86,
+    "theorem_count": 87,
     "axiom_free_theorem_count": 63,
-    "propext_only_theorem_count": 18,
-    "propext_and_quot_sound_theorem_count": 5,
+    "propext_only_theorem_count": 17,
+    "propext_and_quot_sound_theorem_count": 7,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -163,13 +163,13 @@
     {
       "module": "GhzBellSeparation",
       "source_path": "experiments/chalmers/lean4/GhzBellSeparation.lean",
-      "sha256": "e304e919592793b774815473cebd63440cfb120cd8e806fbc4fdc27841641621",
+      "sha256": "1c1ba296afeb22bcc295ef5f1ec15f3de2a4cdb7b4fb4d0452d0dcf43c72f2ba",
       "command": "lean experiments/chalmers/lean4/GhzBellSeparation.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 38,
+      "theorem_count": 39,
       "theorems": [
         "Chalmers.GhzBellSeparation.strategy_conditions_match_target_parity",
         "Chalmers.GhzBellSeparation.all_local_strategies_count",
@@ -208,6 +208,7 @@
         "Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters",
         "Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation",
         "Chalmers.GhzBellSeparation.ghz_deterministic_zero_fallback_loss_reversal_and_threshold",
+        "Chalmers.GhzBellSeparation.ghz_asymmetric_zero_fallback_closed_form_and_cue_invariance",
         "Chalmers.GhzBellSeparation.state_dependent_loss_breaks_fair_fallback_attenuation"
       ],
       "missing_axiom_prints": [],
@@ -394,9 +395,17 @@
           "axioms": []
         },
         {
+          "theorem": "Chalmers.GhzBellSeparation.ghz_asymmetric_zero_fallback_closed_form_and_cue_invariance",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
           "theorem": "Chalmers.GhzBellSeparation.state_dependent_loss_breaks_fair_fallback_attenuation",
           "axioms": [
-            "propext"
+            "propext",
+            "Quot.sound"
           ]
         }
       ],
@@ -438,7 +447,8 @@
         "'Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.GhzBellSeparation.ghz_deterministic_zero_fallback_loss_reversal_and_threshold' does not depend on any axioms",
-        "'Chalmers.GhzBellSeparation.state_dependent_loss_breaks_fair_fallback_attenuation' depends on axioms: [propext]"
+        "'Chalmers.GhzBellSeparation.ghz_asymmetric_zero_fallback_closed_form_and_cue_invariance' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.GhzBellSeparation.state_dependent_loss_breaks_fair_fallback_attenuation' depends on axioms: [propext, Quot.sound]"
       ]
     },
     {
