@@ -112,6 +112,75 @@ theorem linear_lacks_additive_flux : ¬ AdditiveFlux linearSquared := by
   change 64 = 24 at collision
   contradiction
 
+/-- A list of singly pierced, oriented records. Each signal is the actual
+doubled-spin Casimir, so the comparison needs no readings on other levels. -/
+abbrev HitPanel := List (Bool × Nat)
+
+def panelSignal (p : HitPanel) : Nat := (p.map (fun s => area2 s.2)).sum
+def panelSquared (read : Reading) (p : HitPanel) : Nat :=
+  (p.map (fun s => read (.hit s.1) s.2)).sum
+
+/-- Additional proposed measurement term: equal total Casimir signal gives
+equal sums of individual squared readings across any two finite hit panels. -/
+def PanelLaw (read : Reading) : Prop :=
+  ∀ p q : HitPanel, panelSignal p = panelSignal q → panelSquared read p = panelSquared read q
+
+private theorem root_panel_sum (p : HitPanel) :
+    panelSquared rootSquared p = 3 * panelSignal p := by
+  induction p with
+  | nil => rfl
+  | cons a p ih =>
+    change 3 * area2 a.2 + panelSquared rootSquared p = 3 * (area2 a.2 + panelSignal p)
+    rw [ih, Nat.mul_add]
+
+/-- The comparison panels contain three copies of the requested hit and k
+copies of a spin-half hit. Their respective total signals are 3k and k·3. -/
+theorem realized_panel_selects (read : Reading) (terms : ReadingTerms read)
+    (law : PanelLaw read) : ∀ p n, read p n = rootSquared p n := by
+  intro p n
+  cases p with
+  | miss => exact terms.miss n
+  | hit b =>
+    let k := area2 n
+    let first : HitPanel := List.replicate 3 (b,n)
+    let second : HitPanel := List.replicate k (b,1)
+    have signal : panelSignal first = panelSignal second := by
+      simp only [panelSignal, first, second, List.map_replicate, List.sum_replicate_nat]
+      change 3 * k = k * 3
+      exact Nat.mul_comm ..
+    have same := law first second signal
+    simp only [panelSquared, first, second, List.map_replicate, List.sum_replicate_nat,
+      terms.halfSpin] at same
+    change read (.hit b) n = 3 * k
+    omega
+
+/-- On the declared exact grid and with the fixed calibration, the panel law
+is both necessary and sufficient for the selected squared reading. -/
+theorem panel_law_iff_root (read : Reading) (terms : ReadingTerms read) :
+    PanelLaw read ↔ ∀ p n, read p n = rootSquared p n := by
+  refine ⟨realized_panel_selects read terms, ?_⟩
+  intro h p q sig
+  have models : read = rootSquared := funext (fun p => funext (h p))
+  rw [models, root_panel_sum, root_panel_sum, sig]
+
+/-- Three spin-one hits and eight half-spin hits yield total signal 24 on
+both panels. The linear-in-C area rival gives distinct squared sums. -/
+theorem linear_panel_collision :
+    let p : HitPanel := List.replicate 3 (true,2)
+    let q : HitPanel := List.replicate 8 (false,1)
+    panelSignal p = 24 ∧ panelSignal q = 24 ∧
+    panelSquared linearSquared p = 192 ∧ panelSquared linearSquared q = 72 ∧
+    ¬ PanelLaw linearSquared := by
+  refine ⟨rfl, rfl, rfl, rfl, ?_⟩
+  intro law
+  have h := law (List.replicate 3 (true,2)) (List.replicate 8 (false,1)) rfl
+  change 192 = 72 at h
+  contradiction
+
+#print axioms realized_panel_selects
+#print axioms panel_law_iff_root
+#print axioms linear_panel_collision
+
 /-- Response in ninths of a squared reading. Natural subtraction is the
 positive part, so changing the signal begins strictly above the cutoff. -/
 def delayedSquared (N : Nat) : Reading :=
@@ -151,6 +220,14 @@ theorem finite_calibration_boundary (N : Nat) (hN : 1 ≤ N) :
     change 3 * area2 (N+1) < 3 * area2 (N+1) + _
     omega
 
+/-- Matching the root on an arbitrarily long calibration prefix can still
+fail the proposed law on panels made from realizable hits alone. -/
+theorem delayed_fails_panel (N : Nat) (pos : 1 ≤ N) : ¬ PanelLaw (delayedSquared N) := by
+  obtain ⟨terms, _, higher⟩ := finite_calibration_boundary N pos
+  intro law
+  have eq := realized_panel_selects _ terms law (.hit false) (N+1)
+  exact (Nat.ne_of_lt (higher false)) eq.symm
+
 /-- A concrete positive cutoff even for an empty, unsorted, or repeated panel. -/
 private def panelBound : List Nat → Nat
   | [] => 1
@@ -180,6 +257,7 @@ theorem finite_panel_cannot_select (panel : List Nat) :
   exact ⟨_, _, terms, fun n h => ⟨Nat.lt_succ_of_le (bound n h), fun p => agrees p n (bound n h)⟩,
     exceeds⟩
 
+#print axioms delayed_fails_panel
 #print axioms finite_calibration_boundary
 #print axioms finite_panel_cannot_select
 

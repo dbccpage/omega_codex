@@ -176,3 +176,17 @@ fn finite_calibration_panels_leave_another_reading() {
         assert!((0..=cutoff + 2).all(|n| delayed(n) < delayed(n + 1)));
     }
 }
+
+#[test]
+fn realized_panels_test_sums_of_squared_readings() {
+    let first = [2; 3]; // three spin-one hits
+    let second = [1; 8]; // eight spin-half hits
+    let totals = |panel: &[i64]| {
+        panel.iter().copied().map(area2).fold(
+            (0, 0, 0),
+            |(signal, root, rival), k| (signal + k, root + 3 * k, rival + k * k),
+        )
+    };
+    assert_eq!(totals(&first), (24, 72, 192));
+    assert_eq!(totals(&second), (24, 72, 72));
+}

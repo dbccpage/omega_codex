@@ -900,6 +900,8 @@ roots = [
   # Spine rung 7 (DER-702, DER-703): reach certificates and their checker; core only.
   "Computation.ReachCertificate",
   "Computation.PresentationTransportBoundary",
+  "Computation.FiniteRelabelingWords",
+  "Computation.FiniteRelabelingCongruence",
   # LGGR/PFP/CW integration wave C (LGGR@0b026fa, PFP@8050c66, CW@15df75f); core only, no Mathlib.
   "Computation.SeparatedWordsStateBound",
   "Computation.SortingNetworkObstructions",
