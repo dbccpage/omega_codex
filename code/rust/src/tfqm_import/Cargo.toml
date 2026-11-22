@@ -36,6 +36,7 @@ engine_lie_theory = { workspace = true }
 engine_general_relativity = { workspace = true, features = ["tfqm-errors"] }
 engine_runtime = { workspace = true, features = ["strict_invariants"] }
 engine_quantum_physics = { workspace = true }
+omega_qed = { workspace = true }
 engine_number_theory = { workspace = true }
 engine_types = { workspace = true }
 engine_category_theory = { workspace = true }

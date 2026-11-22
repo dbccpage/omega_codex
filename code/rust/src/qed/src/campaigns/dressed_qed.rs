@@ -19,7 +19,7 @@ const TRIPLES: [[u8; 3]; 10] = [
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
 pub enum DressedError {
     #[error(transparent)]
-    Token(#[from] crate::qm::exact_token::TokenError),
+    Token(#[from] engine_quantum_physics::exact_token::TokenError),
     #[error("edge slot {slot} is outside the diamond")]
     Slot { slot: u8 },
     #[error("triangle weights {a}, {b}, {c} are not positive")]
@@ -35,7 +35,7 @@ pub enum DressedError {
 }
 
 pub fn admit_integer_token(token: &str) -> Result<i64, DressedError> {
-    Ok(crate::qm::exact_token::admit_integer_token(token)?)
+    Ok(engine_quantum_physics::exact_token::admit_integer_token(token)?)
 }
 
 pub fn touch(slot: u8) -> Result<(), DressedError> {
@@ -268,7 +268,7 @@ mod tests {
     #[test]
     fn negative_float_token() -> Result<(), String> {
         match admit_integer_token("2e3") {
-            Err(DressedError::Token(crate::qm::exact_token::TokenError::FloatRefused { token }))
+            Err(DressedError::Token(engine_quantum_physics::exact_token::TokenError::FloatRefused { token }))
                 if token == "2e3" =>
             {
                 Ok(())

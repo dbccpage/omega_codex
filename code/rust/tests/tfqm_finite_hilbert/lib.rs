@@ -1,4 +1,4 @@
-#[path = "../../src/tfqm_import/qm/exact_token.rs"]
+#[path = "../../src/quantum_physics/src/exact_token.rs"]
 pub mod exact_token;
 
 pub mod qm {

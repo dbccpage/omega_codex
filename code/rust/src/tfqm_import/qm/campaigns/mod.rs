@@ -1,6 +1,5 @@
 
 pub mod advanced_targets;
-pub mod atomic_dirac;
 pub mod audit_map;
 pub mod axiom_selection;
 pub mod boost_composition;
@@ -29,7 +28,6 @@ pub mod density_matrix;
 pub mod derivation_closure;
 pub mod discrete_dynamics;
 pub mod discrete_walk;
-pub mod dressed_qed;
 pub mod dynamics;
 pub mod dynamics_dichotomy;
 pub mod electroweak_dfm;
@@ -68,7 +66,6 @@ pub mod pauli_spin_stat;
 pub mod phase_fiber;
 pub mod qc_self_obstruction;
 pub mod qcd_confinement;
-pub mod qed_hadronic;
 pub mod quadratic_readout;
 pub mod quantum_correlation;
 pub mod quantum_protocols;
@@ -90,9 +87,10 @@ pub mod terminal_price_list;
 pub mod toric;
 pub mod tower;
 pub mod tower_completion;
-pub mod vacuum_polarization;
-pub mod ward_takahashi;
 pub mod weyl_ccr_residual;
+pub use omega_qed::campaigns::{
+    atomic_dirac, dressed_qed, qed_hadronic, vacuum_polarization, ward_takahashi,
+};
 
 pub fn campaign_inventory_holds() -> Result<(), &'static str> {
     const NAMES: &[&str] = &[

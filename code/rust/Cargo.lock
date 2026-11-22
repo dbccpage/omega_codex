@@ -2001,6 +2001,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "omega_qed"
+version = "0.1.0"
+dependencies = [
+ "engine_combinatorics",
+ "engine_kernel",
+ "engine_lie_theory",
+ "engine_number_theory",
+ "engine_quantum_physics",
+ "linear_algebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "thiserror",
+]
+
+[[package]]
 name = "once_cell"
 version = "1.21.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3079,6 +3096,7 @@ dependencies = [
  "num-rational",
  "num-traits",
  "omega_general_relativity",
+ "omega_qed",
  "proptest",
  "serde",
  "serde_json",

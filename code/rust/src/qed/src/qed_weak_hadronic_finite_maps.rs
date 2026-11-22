@@ -54,10 +54,13 @@ use num_integer::Integer;
 use num_rational::{BigRational, Ratio};
 use num_traits::{One, Signed, Zero};
 
-use crate::quantum_import_finite_maps::qcd_beta0_wilson_confinement_control::{Mat3Qi, Qi as BigQi};
-use crate::quantum_import_finite_maps::{
-    dirac_gamma_matrices, mat4_qi_add, mat4_qi_identity, mat4_qi_mul, mat4_qi_mul_vec, mat4_qi_scale, mat4_qi_sub,
-    mat4_qi_trace, mat4_qi_zero, pi_big_interval, BigInterval, Mat4Qi, Qi, Vec4Qi, Q,
+use crate::vacuum_polarization_lamb_shift::mat4_qi_trace;
+use engine_quantum_physics::quantum_import_finite_maps::qcd_beta0_wilson_confinement_control::{
+    Mat3Qi, Qi as BigQi,
+};
+use engine_quantum_physics::quantum_import_finite_maps::{
+    dirac_gamma_matrices, mat4_qi_add, mat4_qi_identity, mat4_qi_mul, mat4_qi_mul_vec,
+    mat4_qi_scale, mat4_qi_sub, mat4_qi_zero, pi_big_interval, BigInterval, Mat4Qi, Qi, Vec4Qi, Q,
 };
 
 fn q(n: i64, d: i64) -> Q {

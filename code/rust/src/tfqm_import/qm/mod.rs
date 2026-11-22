@@ -99,7 +99,7 @@ pub mod entropy_bounds;
 pub mod entropy_solver;
 pub mod entrypoints;
 pub mod evidence_routes;
-pub mod exact_token;
+pub use engine_quantum_physics::exact_token;
 pub mod finite_spinfoam;
 pub mod finite_wigner;
 pub mod finite_witness;

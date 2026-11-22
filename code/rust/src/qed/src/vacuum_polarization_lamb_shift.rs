@@ -6,8 +6,16 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
 
-use super::q;
-use super::*;
+use engine_quantum_physics::quantum_import_finite_maps::{
+    dirac_gamma_matrices, feynman_slash, mat4_qi_add, mat4_qi_identity, mat4_qi_mul,
+    mat4_qi_scale, minkowski_dot_4, minkowski_metric_13, pi_big_interval,
+    polylog_half_big_interval, symanzik_f_polynomial, symanzik_u_polynomial, BigInterval,
+    CarrierGraph, Mat4Qi, Qi, Q,
+};
+
+fn q(n: i64, d: i64) -> Q {
+    Q::new(n, d)
+}
 
 // ============================================================================
 // QM-216: 1-Loop QED Vacuum Polarization, Running Coupling, and Uehling /
@@ -424,7 +432,6 @@ impl BoundaryRecordaa3b0f73 {
 
 #[cfg(test)]
 mod tests {
-    use super::super::q;
     use super::*;
 
     #[test]

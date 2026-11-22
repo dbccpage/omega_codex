@@ -3,7 +3,7 @@ pub use tfqm_linear_algebra::linear_algebra;
 pub use engine_homology::tfqm as homology;
 pub mod qm;
 pub mod dag_witnesses;
-pub mod fqcd;
+pub use omega_qed::fqcd;
 
 pub use engine_category_theory as category_theory;
 pub use engine_combinatorics as combinatorics;

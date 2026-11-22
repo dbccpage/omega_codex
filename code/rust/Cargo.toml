@@ -16,6 +16,7 @@ members = [
     "src/operad_theory",
     "src/homology",
     "src/quantum_physics",
+    "src/qed",
     "src/omega_general_relativity",
     "src/algebraic_fields",
     "src/sheaf_theory",
@@ -112,6 +113,7 @@ omega_general_relativity = { path = "src/omega_general_relativity" }
 engine_general_relativity = { package = "omega_general_relativity", path = "src/omega_general_relativity" }
 engine_runtime = { path = "src/tfqm_import/engine/engine_runtime" }
 engine_quantum_physics = { path = "src/quantum_physics" }
+omega_qed = { path = "src/qed" }
 engine_number_theory = { path = "src/number_theory" }
 engine_holonomy = { path = "src/holonomy" }
 engine_types = { path = "src/core/types" }
@@ -150,6 +152,9 @@ opt-level = 2
 
 # Keep the exact quantum calculations at their previous dependency optimization level.
 [profile.dev.package.engine_quantum_physics]
+opt-level = 2
+
+[profile.dev.package.omega_qed]
 opt-level = 2
 
 [profile.release]
