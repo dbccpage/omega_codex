@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 4751 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 866 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3866 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 4752 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 866 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3867 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
     "narrowest_defensible_claim": "All 866 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
     "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1372 remaining open bridge obligations."
@@ -21,31 +21,31 @@
     ]
   },
   "summary": {
-    "total_nodes": 4751,
+    "total_nodes": 4752,
     "perfected_count": 866,
     "conditionally_perfected_count": 19,
-    "non_perfected_count": 3866,
+    "non_perfected_count": 3867,
     "bucket_counts": {
-      "DERIVED": 2050,
+      "DERIVED": 2051,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 1932,
+      "lean_verified": 1933,
       "lean_partial": 7,
       "lean_missing": 2812,
       "checks_present": 1132,
-      "checks_missing": 3619,
+      "checks_missing": 3620,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
       "rust_mechanized": 461,
-      "prose_documented": 4751,
+      "prose_documented": 4752,
       "prose_missing": 0,
       "nodes_with_ungated_checks": 1117
     },
-    "lean_formalized_total_theorems": 22211,
-    "lean_formalized_total_modules": 928,
+    "lean_formalized_total_theorems": 22212,
+    "lean_formalized_total_modules": 929,
     "unique_rust_checks": 676,
     "nodes_with_rust_checks_count": 1132,
     "rust_verified": true,
@@ -4807,7 +4807,8 @@
     "DER-36313",
     "DER-36348",
     "DER-36358",
-    "DER-36310"
+    "DER-36310",
+    "DER-36987"
   ],
   "nodes": [
     {
@@ -362332,6 +362333,73 @@
           ],
           "allowed_axioms": [
             "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-36987",
+      "code": "GRADE-TWO-NINE-ROW-4887",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Cyclotomic quotient certificate for the first ten V6 rows",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GradeTwo.V6Cyclotomic",
+          "source_file": "lean4/Reasoning/GradeTwo/V6Cyclotomic.lean",
+          "receipt_file": "dag/derivations/integration/grade_two_nine_row_follow_up/v6/V6Cyclotomic.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "first_ten_cyclotomic_rows"
+          ],
+          "allowed_axioms": [
             "propext"
           ],
           "zero_sorry": true,

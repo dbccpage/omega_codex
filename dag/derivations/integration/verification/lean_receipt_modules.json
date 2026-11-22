@@ -41,6 +41,18 @@
       "scoped_project": true
     },
     {
+      "module": "Reasoning.GradeTwo.V6Cyclotomic",
+      "namespace": "Reasoning.GradeTwo.V6Cyclotomic",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.V6Census"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/v6/V6Cyclotomic.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.GradeThree.ThirdPartyCensus",
       "namespace": "Reasoning.GradeThree.ThirdPartyCensus",
       "allowed_axioms": [],

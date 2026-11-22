@@ -9825,6 +9825,16 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Reasoning.GradeTwo.V6Cyclotomic",
+      "scoped_project": true,
+      "source": "lean4/Reasoning/GradeTwo/V6Cyclotomic.lean",
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/v6/V6Cyclotomic.json",
+      "theorems_checked": 1,
+      "allowed_axioms": [
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -172608,6 +172618,34 @@
           "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
         ]
       }
+    },
+    {
+      "id": "DER-36987",
+      "code": "GRADE-TWO-NINE-ROW-4887",
+      "title": "Cyclotomic quotient certificate for the first ten V6 rows",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "research_map_refs": [
+        "INTAKE-2026-11-16"
+      ],
+      "statement": "For orders 1 through 10 the monic factors multiply back to the binomials and all 55 coprime-power sums have exactly the divisor-formula constants in the corresponding cyclotomic quotient.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Reasoning/GradeTwo/V6Cyclotomic.lean",
+        "lean_module": "Reasoning.GradeTwo.V6Cyclotomic",
+        "receipt_json": "dag/derivations/integration/grade_two_nine_row_follow_up/v6/V6Cyclotomic.json",
+        "lean_theorems": [
+          "first_ten_cyclotomic_rows"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/integration/grade_two_nine_row_follow_up/README.md"
+        ]
+      }
     }
   ],
   "edges": [
@@ -238844,6 +238882,24 @@
       "to": "DER-36310",
       "kind": "derives",
       "note": "Reuses the preceding constructive result on these terms."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-36987",
+      "kind": "supplies_terms",
+      "note": "Checked under the pinned constructive Lean core host."
+    },
+    {
+      "from": "DER-36987",
+      "to": "OWE-4887",
+      "kind": "extends_to",
+      "note": "Checked reduction on the named inputs."
+    },
+    {
+      "from": "DER-36287",
+      "to": "DER-36987",
+      "kind": "derives",
+      "note": "Reuses the preceding constructive result on these terms."
     }
   ],
   "terms_catalog": {
@@ -238966,7 +239022,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2050,
+      "count": 2051,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {

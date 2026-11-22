@@ -38,7 +38,7 @@ The native left-null refutation is already covered by `MatrixSteps`. The existin
 
 ## OWE-4887
 
-**Open on the native terms.** The Rust Möbius census was replayed, giving 54 diverse rows and 29 refusals. The existing Lean census proves those counts for the divisor formula. The [legacy replay](../grade_two_agent_6/README.md#owe-4887) bounds the claim to orders 1 through 60 and checks the 1,830 coefficients against the cyclotomic implementation. The remaining native term is verification of the monic factor and remainder identities on the same finite domain, or a proof that the exact-order sums give the divisor formula.
+**Open with a new native reduction.** Lean builds the monic factor for each order and checks that it multiplies back with the proper factors to `X^n - 1`. For each residue it compares the exact coprime-power coefficients with the representative at `gcd(n,a)` and checks a polynomial identity of the form `powerSum = q Φ_n + c` against the divisor-formula constant `c`. Kernel checking passed for orders 1 through 10. Executing the same comparison for all orders 1 through 60 checked 1,830 coefficients and returned `(true, 54, 29)` with the census. The existing Rust and archived replays agree. The kernel check for orders 11 through 60 did not finish in this pass. The remaining native term is that larger bounded proof or a general exact-order sum identity supplying it. [Lean comparison](../../../../lean4/Reasoning/GradeTwo/V6Cyclotomic.lean) · [Prefix receipt](v6/V6Cyclotomic.json) · [Legacy replay](../grade_two_agent_6/README.md#owe-4887)
 
 ## OWE-6359
 
@@ -54,4 +54,4 @@ The ten exact checks in the existing `grade_two_agent_six` Rust example and the 
 
 The correspondence audit reused four successful computational executions after comparing their source and import bindings. It reused 676 gate classifications from the current base after checking that their registered owners and inputs were preserved.
 
-Use `check_primitive_difference --module <module> --verify-receipt` for `Reasoning.GradeTwo.CycleSpectrumConstructive`, `Reasoning.GradeTwo.MatrixFixtures`, and `Reasoning.GradeTwo.EndpointCoverage`. The two scoped Lake configurations build these modules with the pinned toolchain and the existing dependency cache.
+Use `check_primitive_difference --module <module> --verify-receipt` for `Reasoning.GradeTwo.CycleSpectrumConstructive`, `Reasoning.GradeTwo.MatrixFixtures`, `Reasoning.GradeTwo.EndpointCoverage`, and `Reasoning.GradeTwo.V6Cyclotomic`. The scoped Lake configurations build these modules with the pinned toolchain and the existing dependency cache. With `V6Cyclotomic` imported, `#eval (Reasoning.GradeTwo.V6Cyclotomic.checkBlock 1 60, Reasoning.GradeTwo.V6Census.census 1 60)` reproduces the executable V6 comparison.
