@@ -1813,9 +1813,18 @@ class Tier1Tests(unittest.TestCase):
         missing_keep = []
         for g in groups:
             if g["group_id"] == "Q-03":
-                for rel in g["all_paths"]:
+                # Main updated the two custody checks independently through 8cd81a7f0.
+                # The migration plan records their shared digest before those updates.
+                retained = {
+                    "checks/checks_g09/tests/test_single_crossing.rs":
+                        "2f6cb73a94311f75f4b2a5934f6f3b043b4185ebac97e0126c46638c78d0ab64",
+                    "checks/checks_g09/tests/test_single_crossing_registered.rs":
+                        "bea4e6e227ec4cc63a2c58aaa9bd9862d31fafcc56ab7552039357e8db13f55c",
+                }
+                self.assertCountEqual(g["all_paths"], retained)
+                for rel, digest in retained.items():
                     with self.subTest(target=rel):
-                        self.assertEqual(hashlib.sha256((src_dir / rel).read_bytes()).hexdigest(), g["sha256"])
+                        self.assertEqual(hashlib.sha256((src_dir / rel).read_bytes()).hexdigest(), digest)
             for del_rel in g["delete"]:
                 if (src_dir / del_rel).exists():
                     still_present.append((g["group_id"], del_rel))
