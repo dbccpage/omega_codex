@@ -2,7 +2,7 @@
 
 Run with --root pointing to a Git clone containing --revision. The source
 tree stays read-only. The claim map and its source line numbers keep their
-original revision. Changes to the spine, terms, or linked IDs require review.
+original revision. Newly placed records use ledger and Atlas anchors in the new edition.
 """
 import argparse
 import base64
@@ -30,6 +30,10 @@ def read_edition(html):
     if edition["claim_revision"] != data["revision"]:
         raise ValueError("Edition was built for a different claim map")
     data["nodes"].update(edition["nodes"])
+    for key, claim in edition.get("spine_claims", {}).items():
+        data["spine"]["assignments"][key] = claim["rung"]
+        data["claims"][key] = claim
+        data["reverse"][key] = {"primary": [key]}
     for index, edge in edition.get("discharged_edges", []):
         data["edges"][index] = edge
     data["edges"].extend(edition["edges"])
@@ -75,6 +79,41 @@ def has_receipt(node, inventory, read):
             and all(name in receipt.get("dependencies", {}) for name in names))
 
 
+def added_spine_claims(base, spine, nodes, read):
+    """Keep the historical crosswalk pinned. Bind newly placed entries to their own edition."""
+    old = base["spine"]["assignments"]
+    current = spine["assignments"]
+    if ({**spine, "assignments": old} != base["spine"]
+            or any(current.get(key) != rung for key, rung in old.items())):
+        raise ValueError("Review changes to the historical spine before refreshing")
+    added = current.keys() - old.keys()
+    if not added:
+        return {}
+    ledger = read("atlas/atlas_claim_ledger.md").decode().splitlines()
+    atlas = read("atlas/atlas.md").decode().splitlines()
+    claims = {}
+    rungs = {r["key"] for r in spine["rungs"]}
+    for key in sorted(added):
+        if key in base["nodes"] or key in base["claims"] or key not in nodes or current[key] not in rungs:
+            raise ValueError(f"Review the new spine assignment at {key}")
+        node = nodes[key]
+        anchor = f'<a id="{key.lower()}"></a>'
+        if ledger.count(anchor) != 1 or atlas.count(anchor) != 1:
+            raise ValueError(f"Missing or duplicate edition anchors for {key}")
+        start = ledger.index(anchor)
+        end = next((i for i in range(start + 1, len(ledger)) if ledger[i].startswith('<a id=')), len(ledger))
+        entry = ledger[start:end]
+        status = f"**{node['bucket']}** · `{node['status_detail']}` · "
+        if (f"## {key} · {node['title']}" not in entry or node["statement"] not in entry
+                or not any(line.startswith(status) for line in entry)):
+            raise ValueError(f"Ledger entry differs from the DAG at {key}")
+        claims[key] = dict(rung=current[key], claim_id=key, claim_name=node["title"], claim_text=node["statement"],
+                           ledger_status=node["status_detail"], ledger_lines=start + 1,
+                           edition_atlas_line=atlas.index(anchor) + 1,
+                           dag=[dict(dag_id=key, title=node["title"], code=node["code"], relation="same_id")])
+    return claims
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path.cwd())
@@ -90,7 +129,7 @@ def main():
     nodes = {n["id"]: n for n in dag["nodes"]}
     if len(nodes) != len(dag["nodes"]) or not base["nodes"].keys() <= nodes.keys():
         raise ValueError("Review removed or duplicate native nodes")
-    if spine != base["spine"] or dag["terms_catalog"] != base["terms"]:
+    if dag["terms_catalog"] != base["terms"]:
         raise ValueError("Review the spine and term suppliers before refreshing")
     for key, old in base["nodes"].items():
         if any(old[k] != nodes[key][k] for k in ("title", "code")):
@@ -108,6 +147,9 @@ def main():
     changed = {k: n for k,n in nodes.items() if n != base["nodes"].get(k)}
     edition = dict(revision=rev, claim_revision=base["revision"], dag_sha256=hashlib.sha256(raw).hexdigest(),
                    nodes=changed, edges=dag["edges"][len(edges):], tfqm=source)
+    additions = added_spine_claims(base, spine, nodes, lambda path: git_read(args.root, "show", rev+":"+path))
+    if additions:
+        edition["spine_claims"] = additions
     if discharged_edges:
         edition["discharged_edges"] = discharged_edges
     payload = json.dumps(edition, ensure_ascii=False, separators=(",", ":")).encode()
