@@ -7,7 +7,7 @@
 //! The modules are independent re-derivations of the finite mechanisms that the
 //! ledger cites. They do not call, wrap or import the Python `lggr` app.
 
-pub use tfqm_local_green_global_red_lggr as evaluation;
+pub use lggr_evaluation as evaluation;
 pub use omega_codex_kernels::lggr_recovery as recovery;
 pub mod repo;
 pub mod bell;

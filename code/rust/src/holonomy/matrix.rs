@@ -1,3 +1,8 @@
+//! Exact rational matrix arithmetic and field abstractions over Q and Q(i).
+//!
+//! AuthorityEffect: None.
+//! Governing Rule: RULE[user_global] (Strict Zero-Float Law).
+
 use crate::error::HolonomyError;
 use num_bigint::BigInt;
 use num_rational::BigRational;
@@ -106,7 +111,7 @@ impl RationalComponent for BigRational {
 /// field and immutable lifetime prevent forged or subsequently mutated values.
 /// ```compile_fail
 /// use num_rational::BigRational;
-/// use tfqm_holonomy::matrix::ScalarRef;
+/// use engine_holonomy::matrix::ScalarRef;
 /// let raw = BigRational::new_raw(1.into(), 0.into());
 /// let _ = ScalarRef { value: &raw };
 /// ```
@@ -355,27 +360,27 @@ impl<'de, T: RationalComponent + Deserialize<'de>> Deserialize<'de> for Gaussian
 /// External implementations cannot enlarge the trusted scalar domain:
 /// ```compile_fail
 /// struct Unchecked;
-/// impl tfqm_holonomy::matrix::sealed::Scalar for Unchecked {}
+/// impl engine_holonomy::matrix::sealed::Scalar for Unchecked {}
 /// ```
 /// External callers cannot forge the shape/storage invariant:
 /// ```compile_fail
 /// use num_rational::BigRational;
-/// use tfqm_holonomy::ExactMatrix;
+/// use engine_holonomy::ExactMatrix;
 /// let _ = ExactMatrix::<BigRational> { rows: 1, cols: 1, data: vec![] };
 /// ```
 /// Machine-bounded rationals are excluded before arithmetic:
 /// ```compile_fail
 /// use num_rational::Rational64;
-/// use tfqm_holonomy::ExactMatrix;
+/// use engine_holonomy::ExactMatrix;
 /// let _ = ExactMatrix::try_new(1, 1, vec![Rational64::from_integer(i64::MAX)]);
 /// ```
 /// The corresponding admitted construction compiles and has checked access:
 /// ```
 /// use num_rational::BigRational;
-/// use tfqm_holonomy::ExactMatrix;
+/// use engine_holonomy::ExactMatrix;
 /// let matrix = ExactMatrix::try_new(1, 1, vec![BigRational::from_integer(1.into())])?;
 /// assert_eq!(matrix.get(0, 0)?, &BigRational::from_integer(1.into()));
-/// # Ok::<(), tfqm_holonomy::HolonomyError>(())
+/// # Ok::<(), engine_holonomy::HolonomyError>(())
 /// ```
 #[derive(Clone, Debug, PartialEq, Eq, Serialize)]
 pub struct ExactMatrix<T: ExactScalar> {

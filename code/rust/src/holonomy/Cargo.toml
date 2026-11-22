@@ -1,11 +1,12 @@
 [package]
-name = "tfqm_holonomy"
+name = "engine_holonomy"
 version = "0.1.0"
 edition = "2021"
+description = "Exact discrete holonomy loops, connection Laplacians, and curvature commutators for the engine"
 license = "Apache-2.0"
 
 [lib]
-name = "tfqm_holonomy"
+name = "engine_holonomy"
 path = "lib.rs"
 
 [features]
@@ -13,7 +14,7 @@ default = []
 
 [dependencies]
 engine_functional = { path = "../functional" }
-engine_kernel = { path = "../tfqm_import/engine/engine_kernel" }
+engine_kernel = { path = "../core/kernel" }
 engine_homology = { path = "../homology" }
 linear_algebra = { path = "../linear_algebra" }
 num-rational = { version = "0.4.2", features = ["serde"] }
@@ -29,4 +30,4 @@ serde_json = "1.0"
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../tfqm_import/governance" }
+governance = { path = "../governance" }

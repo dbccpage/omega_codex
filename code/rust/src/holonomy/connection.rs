@@ -1,3 +1,8 @@
+//! Discrete connection (lattice gauge field) mapping oriented edges to exact rational matrices GL(d, Q).
+//!
+//! AuthorityEffect: None.
+//! Governing Rule: RULE[user_global] (Edge inversion law U(v, u) = U(u, v)^-1, Zero-Float Law).
+
 use crate::error::HolonomyError;
 use crate::graph::CellComplex;
 use crate::matrix::{ExactMatrix, ExactScalar};

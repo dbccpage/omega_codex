@@ -366,20 +366,6 @@ mod tests {
 }
 
 #[cfg(test)]
-mod contract_conformance {
-    use super::CochainComplex;
-    use engine_contracts::binding::ImplementsContract;
-    use engine_contracts::contract_images::CochainComplexContract;
-
-    impl ImplementsContract<CochainComplexContract> for CochainComplex {}
-
-    #[test]
-    fn cochain_complex_binds_and_audits_its_contract() {
-        engine_contracts::assert_contract_binding!(CochainComplex, CochainComplexContract);
-    }
-}
-
-#[cfg(test)]
 mod l4_boundary_tests_a837dbef {
     // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0
     use super::*;

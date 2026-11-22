@@ -7,6 +7,7 @@
 //!
 //! AuthorityEffect: None.
 
+pub mod a_infinity;
 pub mod bicategory;
 pub mod bounded_derived;
 pub mod coherence;
@@ -20,12 +21,20 @@ pub mod error;
 pub mod exchange;
 pub mod model_category;
 pub mod operadic_nerve;
+pub mod quasi_category;
+pub mod simplicial_compat;
 pub mod simplicial_set;
 pub mod stable_infinity;
 pub mod triangulated;
 pub mod two_category;
 pub mod unbounded_derived;
 
+pub use a_infinity::{
+    AInfinityAlgebra, AInfinityMorphism, AInfinityRelationChecker, ComposedAInfinityMorphism,
+    ExteriorAlgebra, ExteriorElement, FormalityChecker, FormalityResult, GradedElement,
+    MasseyError, MasseyProduct, MasseyProductComputation, Ring, StrictAInfinity,
+    TruncatedPolynomial, TruncatedPolynomialAlgebra,
+};
 pub use bicategory::{Bicategory, FiniteBicategory, Invertible2Cell};
 pub use bounded_derived::{BoundedComplex, BoundedDerivedCategory, CohomologyBoundValidator};
 pub use coherence::{
@@ -57,6 +66,9 @@ pub use model_category::{
 pub use operadic_nerve::{
     fill_inner_horn_2_1, ColouredOperad, InnerHorn2_1, MultiAryOp, OperadNerve0, OperadNerve1,
     OperadNerve2, OperadicNerve,
+};
+pub use quasi_category::{
+    nerve_quasi_category, nerve_quasi_category_up_to, CompositionType, MappingSpace, QuasiCategory,
 };
 pub use simplicial_set::{
     Horn, KanComplexValidator, QuasiCategoryValidator, Simplex, SimplicialSet,

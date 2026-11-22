@@ -1,7 +1,7 @@
 use num_bigint::BigInt;
 use num_rational::BigRational as Q;
 use std::io::{self, BufRead};
-use tfqm_finite_probability::entropy_exact::certify;
+use engine_finite_probability::entropy_exact::certify;
 fn q(s: &str) -> Q {
     let (n, d) = s.split_once('/').unwrap_or((s, "1"));
     Q::new(n.parse::<BigInt>().unwrap(), d.parse::<BigInt>().unwrap())

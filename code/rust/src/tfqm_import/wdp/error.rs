@@ -3,7 +3,7 @@ use linear_algebra::linear_algebra::image_kernel::ExactLinearAlgebraError;
 use tfqm_finite_probability::error::ClassicalShadowError;
 use engine_functional::gamma2::ExactGamma2Error;
 use engine_functional::l1_seminorm::L1SeminormError;
-use tfqm_holonomy::HolonomyError;
+use engine_holonomy::HolonomyError;
 use engine_homology::errors::HomologicalError;
 use engine_homology::finite_directed_graph::NamedEdgeResolutionError;
 use engine_policy::trichotomy::TrichotomyRefusal;

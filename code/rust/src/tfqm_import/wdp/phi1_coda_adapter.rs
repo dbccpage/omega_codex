@@ -10,7 +10,7 @@ use engine_functional::gamma2::{ExactCochainComplexQ, ExactGamma2Error};
 use engine_functional::phi1::ExactPhi1Certificate;
 use engine_homotopy_type_theory::primitive_difference::PrimitiveDifference;
 use engine_policy::trichotomy::ObstructionDiagnosticClass;
-use engine_epk::residual_families::{
+use tfqm_local_green_global_red_lggr::residual_families::{
     reconcile_verified, shape_signature_from_exact_complex, FamilyCollision, FamilyRegistry,
     FamilyResolution, ShapeSignatureError,
 };

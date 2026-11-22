@@ -266,7 +266,11 @@ mod tests {
                 assert_eq!(composition(&shuffled), Ok(r));
             }
         }
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         assert_eq!(
             std::fs::read_to_string(
                 root.join("dag/derivations/09_information/der_9101/evidence/comparison.tsv")
@@ -383,7 +387,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; compares independent lists and exact arithmetic"]
     fn c1_actual_lean_rust_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let built = std::process::Command::new("lake")
             .args(["build", "WitnessedDifference.LggrIKernelComposition"])
             .current_dir(&root)

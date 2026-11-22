@@ -111,6 +111,7 @@ fn check_walk(
 pub struct TreeGaugeFixing {
     gauge: VertexGauge,
     residual: U1Connection,
+    cycle_holonomies: Vec<(usize, GaussianRat)>,
     native: TreeGauge<GaussianRational<Rational>>,
 }
 
@@ -122,22 +123,37 @@ impl TreeGaugeFixing {
         check_connection(packet, connection)?;
         let native = tree_gauge_indexed(packet.complex(), connection.indexed_connection())
             .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
-        let scalar = |m: &engine_holonomy::ExactMatrix<GaussianRational<Rational>>| {
-            let z = m.get(0, 0);
-            GaussianRat {
-                re: z.re.clone(),
-                im: z.im.clone(),
-            }
+        let scalar = |m: &engine_holonomy::ExactMatrix<GaussianRational<Rational>>| -> Result<GaussianRat, HolonomyInterferenceError> {
+            let z = m.get(0, 0).map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
+            Ok(GaussianRat {
+                re: z.real().clone(),
+                im: z.imag().clone(),
+            })
         };
-        let gauge = VertexGauge::new(packet, native.gauge().iter().map(scalar).collect())?;
+        let gauge_values = native
+            .gauge()
+            .iter()
+            .map(scalar)
+            .collect::<Result<Vec<_>, _>>()?;
+        let gauge = VertexGauge::new(packet, gauge_values)?;
         let values = (0..packet.edge_count())
-            .map(|e| native.residual_value(e).map(scalar))
-            .collect::<Result<Vec<_>, _>>()
-            .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
+            .map(|e| {
+                native
+                    .residual_value(e)
+                    .map_err(|e| HolonomyInterferenceError::from(U1GaugeError::Holonomy(e.to_string())))
+                    .and_then(scalar)
+            })
+            .collect::<Result<Vec<_>, _>>()?;
         let residual = U1Connection::new(packet, values)?;
+        let cycle_holonomies = native
+            .cycle_holonomies()
+            .into_iter()
+            .map(|(e, m)| Ok((e, scalar(&m)?)))
+            .collect::<Result<Vec<_>, HolonomyInterferenceError>>()?;
         Ok(Self {
             gauge,
             residual,
+            cycle_holonomies,
             native,
         })
     }
@@ -151,20 +167,7 @@ impl TreeGaugeFixing {
         self.native.is_tree_edge(edge).ok()
     }
     pub fn cycle_holonomies(&self) -> Vec<(usize, GaussianRat)> {
-        self.native
-            .cycle_holonomies()
-            .into_iter()
-            .map(|(e, m)| {
-                let z = m.get(0, 0);
-                (
-                    e,
-                    GaussianRat {
-                        re: z.re.clone(),
-                        im: z.im.clone(),
-                    },
-                )
-            })
-            .collect()
+        self.cycle_holonomies.clone()
     }
     pub fn is_gauge_trivial(&self) -> bool {
         self.native.is_gauge_trivial()
@@ -220,10 +223,12 @@ pub fn face_holonomies(
                 .indexed_connection()
                 .face_holonomy(packet.complex(), face)
                 .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
-            let z = m.get(0, 0);
+            let z = m
+                .get(0, 0)
+                .map_err(|e| U1GaugeError::Holonomy(e.to_string()))?;
             Ok(GaussianRat {
-                re: z.re.clone(),
-                im: z.im.clone(),
+                re: z.real().clone(),
+                im: z.imag().clone(),
             })
         })
         .collect()

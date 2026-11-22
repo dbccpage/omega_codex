@@ -1,3 +1,8 @@
+//! Plaquette curvature defect F_Box = U(partial Box) - I and Lie bracket commutators.
+//!
+//! AuthorityEffect: None.
+//! Governing Rule: RULE[user_global] (Exact rational curvature defect, Bianchi identity).
+
 use crate::connection::DiscreteConnection;
 use crate::error::HolonomyError;
 use crate::holonomy::compute_loop_holonomy;

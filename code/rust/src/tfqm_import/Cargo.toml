@@ -14,7 +14,7 @@ path = "lib.rs"
 default = []
 
 [dependencies]
-tfqm_linear_algebra = { path = "linear_algebra" }
+tfqm_linear_algebra = { package = "algebraic_fields", path = "../algebraic_fields" }
 num-rational = { workspace = true, features = ["serde"] }
 num-bigint = { workspace = true, features = ["serde"] }
 num-traits = { workspace = true }
@@ -32,12 +32,11 @@ engine_functional = { workspace = true }
 engine_solvers = { workspace = true }
 engine_kernel = { workspace = true }
 engine_combinatorics = { workspace = true }
-engine_lie_theory = { workspace = true, features = ["tfqm-errors"] }
+engine_lie_theory = { workspace = true }
 engine_general_relativity = { workspace = true, features = ["tfqm-errors"] }
 engine_runtime = { workspace = true, features = ["strict_invariants"] }
 engine_quantum_physics = { workspace = true }
 engine_number_theory = { workspace = true }
-engine_holonomy = { workspace = true }
 engine_types = { workspace = true }
 engine_category_theory = { workspace = true }
 tfqm_finite_probability = { workspace = true }
@@ -60,6 +59,10 @@ path = "bin/finite_cli.rs"
 [[bin]]
 name = "entropy_cli"
 path = "bin/entropy_cli.rs"
+
+[[bin]]
+name = "regge_walk"
+path = "qm/entrypoints/regge_walk.rs"
 
 [dev-dependencies]
 proptest = { workspace = true }

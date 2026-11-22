@@ -1,0 +1,143 @@
+//! Deferred Tier 3 M5/M6 Cross-Layer Integration Tests (`L4 -> L6` & `omega_qed`).
+//!
+//! Retained for M5/M6 activation alongside `Cargo.full_migration.toml.template`.
+//! Not compiled under the M1-M4 workspace profile because `omega_qed`, `engine_wdp`,
+//! `engine_state`, and `omega_mub` remain at their pre-migration paths under `src/tfqm_import/`.
+//!
+//! AuthorityEffect: None.
+
+use num_bigint::BigInt;
+use num_rational::BigRational;
+
+use engine_quantum_physics::regge_walk::regular_hinges;
+use engine_state::published_series_agreement::{
+    validate_published_series_matrix_v1, PublishedSeriesAgreementError,
+};
+use engine_wdp::fenchel_duality::WeightedComplex;
+use lggr_evaluation::{check_soundness, verify_unsoundness_witness, LggrSoundnessError};
+use linear_algebra::backend::basic_matrix::BasicMatrix;
+use omega_mub::verify_mub_crate_invariants;
+use omega_qed::dirac_gamma_admission::{CliffordFamily, DiracError};
+
+#[test]
+fn cons03_omega_qed_and_quantum_physics_cross_layer() {
+    let dirac = CliffordFamily::dirac();
+    let weyl = CliffordFamily::weyl();
+    assert_eq!(dirac.gammas().len(), 4);
+    assert_eq!(weyl.gammas().len(), 4);
+
+    // Negative control: empty Clifford family refused.
+    assert_eq!(CliffordFamily::admit(vec![], vec![]), Err(DiracError::Empty));
+
+    // Quantum physics regge_walk: flat regular hexagon (valence 6) has ~0 deficit.
+    let flat = regular_hinges(6, 1.0).expect("valence 6 regular hinge must compute");
+    assert!(flat.deficits[0].abs() < 1e-12);
+    assert!(flat.triangle_area > 0.0);
+
+    // Negative control: valence < 3 refused.
+    let bad_valence = regular_hinges(2, 1.0);
+    assert!(bad_valence.is_err());
+}
+
+#[test]
+fn f5_l4_to_l6_lggr_wdp_state_mub_cross_layer() {
+    let one = BigRational::from_integer(BigInt::from(1));
+    let zero = BigRational::from_integer(BigInt::from(0));
+
+    let d = BasicMatrix::from_row_major(
+        2,
+        2,
+        vec![one.clone(), zero.clone(), zero.clone(), one.clone()],
+    )
+    .expect("2x2 identity D");
+    let q_sound = BasicMatrix::from_row_major(
+        2,
+        2,
+        vec![one.clone(), zero.clone(), zero.clone(), one.clone()],
+    )
+    .expect("2x2 identity Q");
+    let q_blind = BasicMatrix::from_row_major(1, 2, vec![one.clone(), zero.clone()])
+        .expect("1x2 projection Q dropping second coordinate");
+    let q_mismatch = BasicMatrix::from_row_major(1, 3, vec![one.clone(), zero.clone(), zero.clone()])
+        .expect("1x3 mismatched Q");
+
+    let sound_report = check_soundness(&d, &q_sound).expect("soundness check must execute");
+    assert!(sound_report.is_sound());
+    assert_eq!(sound_report.d_rank, 2);
+    assert_eq!(sound_report.qd_rank, 2);
+    assert!(sound_report.witness().is_none());
+
+    let unsound_report =
+        check_soundness(&d, &q_blind).expect("unsound projection must emit witness report");
+    assert!(!unsound_report.is_sound());
+    assert_eq!(unsound_report.d_rank, 2);
+    assert_eq!(unsound_report.qd_rank, 1);
+    let witness = unsound_report
+        .witness()
+        .expect("unsound projection must emit witness");
+    assert_eq!(verify_unsoundness_witness(&d, &q_blind, witness), Ok(true));
+
+    // Negative control: mismatched matrix dimensions must fail closed.
+    assert!(matches!(
+        check_soundness(&d, &q_mismatch),
+        Err(LggrSoundnessError::DimensionMismatch {
+            q_cols: 3,
+            d_rows: 2
+        })
+    ));
+
+    // L6 WDP: weighted L1 quotient presentation on a 2-vertex edge.
+    let complex = WeightedComplex::new(
+        vec!["v0".to_owned(), "v1".to_owned()],
+        vec![("v0".to_owned(), "v1".to_owned())],
+        vec![one],
+    );
+    let seminorm = complex
+        .l1_quotient_presentation()
+        .expect("valid 2-vertex weighted complex builds L1 quotient");
+    assert_eq!(seminorm.boundary().len(), 1);
+    assert_eq!(seminorm.weights().len(), 1);
+
+    // L6 engine_state: empty published-series matrix must be refused.
+    assert_eq!(
+        validate_published_series_matrix_v1(&[]),
+        Err(PublishedSeriesAgreementError::MatrixChanged)
+    );
+
+    // L6 omega_mub: Dita seed, Fourier landing invariants, and negative controls.
+    assert_eq!(verify_mub_crate_invariants(), Ok(()));
+    assert!(
+        omega_mub::native::campaign::mub6_dita_seed_cover::dita_seed_triple_is_pairwise_mu(0, 8),
+        "canonical Dita seed (0, 8) must satisfy pairwise mutual unbiasedness"
+    );
+    let cols = omega_mub::native::campaign::mub6_dita_seed_cover::dita_seed_triple_columns(0, 8);
+    assert_eq!(cols.len(), 18);
+    let b1 = [
+        cols[0].clone(),
+        cols[1].clone(),
+        cols[2].clone(),
+        cols[3].clone(),
+        cols[4].clone(),
+        cols[5].clone(),
+    ];
+    let b2 = [
+        cols[6].clone(),
+        cols[7].clone(),
+        cols[8].clone(),
+        cols[9].clone(),
+        cols[10].clone(),
+        cols[11].clone(),
+    ];
+    assert!(
+        omega_mub::native::campaign::mub6_f6_external_b3::bases_are_mutually_unbiased(&b1, &b2),
+        "distinct bases b1, b2 in Dita seed (0, 8) must be mutually unbiased"
+    );
+    assert!(
+        !omega_mub::native::campaign::mub6_f6_external_b3::bases_are_mutually_unbiased(&b1, &b1),
+        "basis b1 must not be mutually unbiased with itself"
+    );
+    assert!(
+        omega_mub::native::campaign::mub6_dita_seed_cover::resolve_genuine_dita_qa(99, 99).is_err(),
+        "non-locked Dita seed (99, 99) must be refused"
+    );
+}

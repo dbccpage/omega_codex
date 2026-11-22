@@ -208,7 +208,11 @@ mod tests {
                 }
             }
         }
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         assert_eq!(
             std::fs::read_to_string(
                 root.join("dag/derivations/09_information/der_9102/evidence/comparison.tsv")
@@ -365,7 +369,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; exhaustive independent local/global evaluator comparison"]
     fn d2_actual_lean_rust_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let b = std::process::Command::new("lake")
             .args(["build", "WitnessedDifference.LggrIEvaluatorResidual"])
             .current_dir(&root)

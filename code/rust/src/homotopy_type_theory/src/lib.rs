@@ -39,8 +39,6 @@ pub use presentation_difference::{
 pub use higher_inductive_type::{HigherInductiveType, PathConstructor, PointConstructor};
 pub use hott_contract_alignment::HottContractBinding;
 pub use tower::{HottLayerView, HottTower, OmegaLayer};
-pub mod a_infinity;
-pub mod quasi_category;
 pub mod substitution;
 
 

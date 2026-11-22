@@ -3,11 +3,11 @@ use serde_json::Value;
 use std::{fs, path::Path};
 
 const LEGACY: &str = "code/rust/src/engine/engine_contracts/corpus";
-const IMPORTED: &str = "code/rust/src/tfqm_import/engine/engine_contracts/corpus";
+const CORE_CORPUS: &str = "code/rust/src/core/contracts/corpus";
 
 fn copy_fixture(root: &Path, layout: &str) -> (String, String) {
     let source = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../src/tfqm_import/engine/engine_contracts/corpus");
+        .join("../../src/core/contracts/corpus");
     let manifest_name = Path::new(MANIFEST).strip_prefix(LEGACY).unwrap();
     let mut manifest: Value =
         serde_json::from_slice(&fs::read(source.join(manifest_name)).unwrap()).unwrap();
@@ -38,7 +38,7 @@ fn copy_fixture(root: &Path, layout: &str) -> (String, String) {
 
 #[test]
 fn both_layouts_verify_the_same_inputs_and_watch_their_actual_files() {
-    for layout in [LEGACY, IMPORTED] {
+    for layout in [LEGACY, CORE_CORPUS] {
         let fixture = tempfile::tempdir().unwrap();
         let (_, pending) = copy_fixture(fixture.path(), layout);
         let report = verify_projected_corpus(fixture.path()).unwrap();
@@ -61,14 +61,14 @@ fn both_layouts_verify_the_same_inputs_and_watch_their_actual_files() {
 }
 
 #[test]
-fn a_valid_legacy_copy_cannot_mask_changed_or_missing_imported_inputs() {
+fn a_valid_legacy_copy_cannot_mask_changed_or_missing_core_inputs() {
     let fixture = tempfile::tempdir().unwrap();
     copy_fixture(fixture.path(), LEGACY);
-    let (reviewed, pending) = copy_fixture(fixture.path(), IMPORTED);
+    let (reviewed, pending) = copy_fixture(fixture.path(), CORE_CORPUS);
     let physical = |name: &str| {
         fixture
             .path()
-            .join(IMPORTED)
+            .join(CORE_CORPUS)
             .join(Path::new(name).strip_prefix(LEGACY).unwrap())
     };
     let pending_path = physical(&pending);

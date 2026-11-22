@@ -299,7 +299,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; executes both quotient maps and full packet factors"]
     fn e12_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let text = comparison_text();
         assert_eq!(text.lines().count(), 328);
         assert_eq!(

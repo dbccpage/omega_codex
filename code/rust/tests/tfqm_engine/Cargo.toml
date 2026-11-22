@@ -9,15 +9,26 @@ autotests = false
 [workspace]
 
 [dev-dependencies]
-engine_contracts = { path = "../../src/tfqm_import/engine/engine_contracts" }
+engine_contracts = { path = "../../src/core/contracts" }
+engine_homology = { path = "../../src/homology" }
+engine_policy = { path = "../../src/core/policy" }
 linear_algebra = { path = "../../src/linear_algebra" }
 num-traits = "0.2"
-omega_finite_probability = { package = "engine_finite_probability", path = "../../src/finite_probability/foundations" }
+omega_finite_probability = { package = "engine_finite_probability", path = "../../src/finite_probability" }
 omega_number_theory = { package = "engine_number_theory", path = "../../src/number_theory" }
 omega_quantum_physics = { package = "engine_quantum_physics", path = "../../src/quantum_physics" }
-omega_solvers = { package = "engine_solvers", path = "../../src/tfqm_import/engine/engine_solvers" }
+omega_solvers = { package = "engine_solvers", path = "../../src/solvers" }
 serde_json = "1"
+sha2 = "0.10"
 tempfile = "3"
+
+[[test]]
+name = "custody_manifest_falsification"
+path = "tests/custody_manifest_falsification.rs"
+
+[[test]]
+name = "homology_contract_conformance"
+path = "tests/homology_contract_conformance.rs"
 
 [[test]]
 name = "projection_layout"

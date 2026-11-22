@@ -6,7 +6,7 @@ fn main() {
         let fs: Vec<String> = line.split('\t').map(str::to_string).collect();
         assert!(fs.len() >= 2);
         let mut out = vec![fs[0].clone()];
-        out.extend(tfqm_finite_probability::phase_scope::evaluate(
+        out.extend(engine_finite_probability::phase_scope::evaluate(
             &fs[0],
             &fs[1..],
             Path::new("."),

@@ -78,7 +78,7 @@ pub fn mul(a: &Amplitude, b: &Amplitude) -> Amplitude {
 
 /// The fixed unit phase `u = (3 + 4i) / 5`.
 pub fn unit_phase() -> Amplitude {
-    GaussianRational::new(ratio(3, 5), ratio(4, 5))
+    GaussianRational::new(ratio(3, 5), ratio(4, 5)).expect("3/5 and 4/5 are reduced rationals")
 }
 
 /// `u^n` exactly, negative `n` by conjugation; `|n|` is capped at [`MAX_EXPONENT`].
@@ -423,7 +423,7 @@ pub fn readout_quartic(z1: &Amplitude, z2: &Amplitude) -> BigRational {
 /// The interference term `2 Re(z_1 conj(z_2))`: `N(z_1 + z_2) = N(z_1) + N(z_2) + this`.
 pub fn cross_term(z1: &Amplitude, z2: &Amplitude) -> BigRational {
     let product = mul(z1, &conj(z2));
-    &product.re + &product.re
+    product.real() + product.real()
 }
 
 /// The rational square root of a nonnegative rational, when there is one.
@@ -446,15 +446,15 @@ pub fn unit_square_root(z: &Amplitude) -> Result<Option<Amplitude>, WdpError> {
     if !norm(z).is_one() {
         return Err(invalid(format!("{z} is not of norm one")));
     }
-    let x_squared = (BigRational::one() + &z.re) / BigRational::from_integer(2.into());
+    let x_squared = (BigRational::one() + z.real()) / BigRational::from_integer(2.into());
     let Some(x) = rational_sqrt(&x_squared) else {
         return Ok(None);
     };
     let root = if x.is_zero() {
         Amplitude::i()
     } else {
-        let y = &z.im / (&x + &x);
-        GaussianRational::new(x, y)
+        let y = z.imag() / (&x + &x);
+        GaussianRational::new(x, y)?
     };
     Ok((mul(&root, &root) == *z).then_some(root))
 }
@@ -474,7 +474,7 @@ pub struct HalfExponentObstruction {
 /// `phi(1/2)^2 = u`; this records that `u` has no square root in Q(i).
 pub fn half_exponent_obstruction() -> Result<HalfExponentObstruction, WdpError> {
     let u = unit_phase();
-    let x_squared = (BigRational::one() + &u.re) / BigRational::from_integer(2.into());
+    let x_squared = (BigRational::one() + u.real()) / BigRational::from_integer(2.into());
     Ok(HalfExponentObstruction {
         x_squared_is_rational_square: rational_sqrt(&x_squared).is_some(),
         u_has_square_root_in_q_i: unit_square_root(&u)?.is_some(),

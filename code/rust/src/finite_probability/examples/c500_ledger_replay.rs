@@ -1,5 +1,5 @@
 use std::io::{self, BufRead};
-use tfqm_finite_probability::c500_ledger::summarize;
+use engine_finite_probability::c500_ledger::summarize;
 fn main() {
     for line in io::stdin().lock().lines() {
         let line = line.unwrap();

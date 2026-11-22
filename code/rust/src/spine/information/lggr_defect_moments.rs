@@ -273,7 +273,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; source and Omega moment recovery on shared E6 table"]
     fn e10_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let text = comparison_text();
         assert_eq!(
             std::fs::read_to_string(

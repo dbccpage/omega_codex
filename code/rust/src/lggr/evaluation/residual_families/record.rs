@@ -1,34 +1,74 @@
+//! `ResidualClassRecord` + opaque local id newtypes.
+//!
+//! `Q1ClassId` and `Gamma2ClassId` are LOCAL ids only. They carry NO
+//! authority. Product-local terminal stamping and checked-packet certification
+//! are evidence-only; authority requires the separate authenticated host
+//! promotion contract. This module has no dependency on those paths.
 
+/// Local opaque id for a `Q^1` residual class.
+///
+/// Computed by [`crate::residual_families::wire::derive_q1_class_id`] as a deterministic
+/// `blake3`-derived digest over the shape-relevant accessors of
+/// `engine_functional::phi1::VerifiedExactPhi1` (specifically `.value()` and
+/// `.d0()`; see S7b). NO authority — local registry id only.
+///
+/// # Collision bound
+///
+/// This id is the low 64 bits of a 256-bit `blake3` digest (see
+/// [`crate::residual_families::wire::derive_q1_class_id`]). The birthday bound is therefore
+/// `~2^32` distinct classes before a 50% chance of an accidental id collision.
+/// At the registry's current scale this is comfortable; if the registry is
+/// ever expected to hold `> 2^24` classes, widen this newtype to `u128` /
+/// `[u8; 16]`.
 #[derive(Copy, Clone, Debug, Eq, Hash, PartialEq)]
 pub struct Q1ClassId(u64);
 
 impl Q1ClassId {
+    /// Construct from a raw `u64`. Test-and-fixture-only.
     #[must_use]
     pub fn from_u64(bits: u64) -> Self {
         Self(bits)
     }
 
+    /// Borrow the underlying `u64`. For equality testing only; opaque elsewhere.
     #[must_use]
     pub fn as_u64(self) -> u64 {
         self.0
     }
 }
 
+/// Local opaque id for a `Gamma_2` closure-defect class.
+///
+/// Computed by [`crate::residual_families::wire::derive_gamma2_class_id`] as a deterministic
+/// `blake3`-derived digest over the shape-relevant accessors of
+/// `engine_functional::gamma2::ExactGamma2Result` (specifically `.value()` and
+/// `.d0()`; see S7b). NO authority — local registry id only.
+///
+/// # Collision bound
+///
+/// Same 64-bit-truncation collision bound as [`Q1ClassId`]: the id is the low
+/// 64 bits of a 256-bit `blake3` digest, so the birthday bound is `~2^32`
+/// classes. Widen to `u128` / `[u8; 16]` if the registry is ever expected to
+/// hold `> 2^24` classes.
 #[derive(Copy, Clone, Debug, Eq, Hash, PartialEq)]
 pub struct Gamma2ClassId(u64);
 
 impl Gamma2ClassId {
+    /// Construct from a raw `u64`. Test-and-fixture-only.
     #[must_use]
     pub fn from_u64(bits: u64) -> Self {
         Self(bits)
     }
 
+    /// Borrow the underlying `u64`. For equality testing only; opaque elsewhere.
     #[must_use]
     pub fn as_u64(self) -> u64 {
         self.0
     }
 }
 
+/// One residual-class record: a hashed shape key plus the prior
+/// `(q1_class_id, gamma2_class_id)` hit and a hit counter.
 #[derive(Copy, Clone, Debug, Eq, PartialEq)]
 pub struct ResidualClassRecord {
     pub signature: crate::residual_families::signature::ShapeSignature,
@@ -70,5 +110,88 @@ mod tests {
         assert_eq!(rec.hits, 1);
         assert_eq!(rec.q1_class_id.as_u64(), 0x1234_5678_9abc_def0);
         assert_eq!(rec.gamma2_class_id.as_u64(), 0x0fed_cba9_8765_4321);
+    }
+}
+
+/// Checked hit ledger. The stored total equals the sum of the per-class counters.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct ClassHitLedger {
+    classes: usize,
+    total: u64,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum HitError {
+    Empty,
+    Bound,
+    Zero,
+    Overflow,
+    Total,
+}
+
+impl std::fmt::Display for HitError {
+    fn fmt(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        match self {
+            HitError::Empty => write!(formatter, "a hit ledger needs at least one class"),
+            HitError::Bound => write!(formatter, "at most 64 hit rows are admitted"),
+            HitError::Zero => write!(formatter, "a hit increment must be positive"),
+            HitError::Overflow => write!(formatter, "the hit counter overflowed u64"),
+            HitError::Total => write!(formatter, "the class sum does not equal the running total"),
+        }
+    }
+}
+
+impl std::error::Error for HitError {}
+
+impl ClassHitLedger {
+    pub fn record(pairs: &[(u64, u64)]) -> Result<Self, HitError> {
+        if pairs.is_empty() {
+            return Err(HitError::Empty);
+        }
+        if pairs.len() > 64 {
+            return Err(HitError::Bound);
+        }
+        let mut map = std::collections::BTreeMap::<u64, u64>::new();
+        let mut total: u64 = 0;
+        for &(class_id, hits) in pairs {
+            if hits == 0 {
+                return Err(HitError::Zero);
+            }
+            let slot = map.entry(class_id).or_insert(0);
+            *slot = slot.checked_add(hits).ok_or(HitError::Overflow)?;
+            total = total.checked_add(hits).ok_or(HitError::Overflow)?;
+        }
+        let mut summed: u64 = 0;
+        for value in map.values() {
+            summed = summed.checked_add(*value).ok_or(HitError::Overflow)?;
+        }
+        if summed != total {
+            return Err(HitError::Total);
+        }
+        Ok(Self {
+            classes: map.len(),
+            total,
+        })
+    }
+
+    pub fn classes(&self) -> usize {
+        self.classes
+    }
+
+    pub fn total(&self) -> u64 {
+        self.total
+    }
+}
+
+#[cfg(test)]
+mod hit_tests {
+    use super::*;
+
+    #[test]
+    fn duplicate_class_ids_add_and_the_total_matches() {
+        let ledger = ClassHitLedger::record(&[(1, 2), (1, 3), (4, 1)]).unwrap();
+        assert_eq!(ledger.classes(), 2);
+        assert_eq!(ledger.total(), 6);
+        assert!(ClassHitLedger::record(&[]).is_err());
     }
 }

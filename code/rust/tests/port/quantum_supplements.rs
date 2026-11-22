@@ -396,7 +396,11 @@ fn pythagorean_rotation_maps_5_0_to_3_4_and_lean_correspondence() {
     assert!(cert.reachable);
     assert_eq!((cert.norm_sq_1, cert.norm_sq_2, cert.ratio_sq), (q(25, 1), q(25, 1), q(1, 1)));
 
-    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .ancestors()
+        .find(|p| p.join("lakefile.toml").is_file())
+        .expect("repository root containing lakefile.toml")
+        .to_path_buf();
     let lean = std::fs::read_to_string(root.join("lean4/WitnessedDifference/RationalUnitaryReachability.lean")).unwrap();
     let receipt = std::fs::read_to_string(root.join("dag/derivations/06_wdp/evidence/lean_receipts/wdp_rational_unitary_reachability_verification.json")).unwrap();
     assert!(receipt.contains("\"verified\": true"));
@@ -908,7 +912,11 @@ fn trotter_invalid_parameters_refused() {
 
 #[test]
 fn trotter_lean_receipt_lists_checked_theorems() {
-    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("../..");
+    let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+        .ancestors()
+        .find(|p| p.join("lakefile.toml").is_file())
+        .expect("repository root containing lakefile.toml")
+        .to_path_buf();
     let receipt = std::fs::read_to_string(root.join("dag/derivations/06_wdp/evidence/lean_receipts/wdp_trotter_char_poly_verification.json")).unwrap();
     assert!(receipt.contains("\"verified\": true"));
     for thm in ["m1_dim_eq_8m", "m1_zero_mode_law", "m2_zero_mode_law", "m3_zero_mode_law", "m1_closed_form_exact", "m2_decays_to_m3"] {

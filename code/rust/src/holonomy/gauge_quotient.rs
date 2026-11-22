@@ -1,3 +1,10 @@
+//! Exact finite `C¹ / im(d₀)` and the descended map `dbar₁` to `C²`.
+//!
+//! The kernel is `H¹ = ker(d₁) / im(d₀)`, rather than the whole quotient.
+//! Shape, canonical rational coefficients and `d₁ d₀ = 0` are replayed.
+//! Elimination and quotient bases belong to the sovereign linear-algebra and
+//! homology owners. No norm minimization or geometric interpretation is inferred.
+//! AuthorityEffect: None.
 
 #![forbid(unsafe_code)]
 

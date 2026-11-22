@@ -6,7 +6,7 @@ fn main() {
         if line.is_empty() {
             continue;
         }
-        let out = tfqm_finite_probability::pfp_inert_diamond::replay(&line).expect("unknown public-input line");
+        let out = engine_finite_probability::pfp_inert_diamond::replay(&line).expect("unknown public-input line");
         println!("{}", out);
     }
 }

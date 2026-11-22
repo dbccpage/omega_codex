@@ -1,5 +1,23 @@
+//! # lggr_evaluation — LGGR Evaluation & EPK Host Overlay
+//!
+//! **Path-kernel math (LGGR I)** lives in [`lggr_engine`].
+//! That is the engine face: finite exact path mass, Δ_E, metrics, RKE.
+//!
+//! **This crate** keeps host overlays only:
+//! - [`ledger`] — Auth=0 residual ledger + optional FOC family bridge
+//! - [`adequacy`] — detector-adequacy protocol (green ≠ certificate)
+//!
+//! Re-exports engine surface so existing `use lggr_evaluation::…` (and internal
+//! `crate::epk_engine::…`) paths keep working.
+//! New theory / morphism work should use [`lggr_engine`] directly.
+//!
+//! OE layering: pipelines orchestrate engines; engines orchestrate 1-/2-morphisms
+//! that do not increase Φ. EPK is an evaluator (Auth=0), not a terminalizer.
+//!
+//! **AuthorityEffect: None.**
 
-extern crate self as tfqm_local_green_global_red_lggr;
+extern crate self as lggr_evaluation;
+/// Exact rational matrix specialization, with native graph/holonomy owners.
 pub mod matrix_path_kernel;
 pub mod lggr_engine;
 pub use lggr_engine as epk_engine;
@@ -14,6 +32,7 @@ pub use crate::lggr_engine::{
     TraceLedger, TraceRecord,
 };
 
+// Module paths preserved for `lggr_evaluation::core::…` / `::metrics::…` call sites.
 pub mod composition {
     pub use crate::lggr_engine::{
         analyze_composition, boundary_in_slice, evaluator_residual, g2_action_additive,
@@ -50,8 +69,10 @@ pub mod residuals {
 pub mod adequacy;
 pub mod bound_measurement;
 pub mod ledger;
+pub mod lggr_iv;
 pub mod lggr_overlay;
 pub mod lggr_v;
+pub mod lggr_vi;
 pub mod prime_seam;
 pub mod residual_families;
 pub mod verified_continuation_context_v2;
@@ -69,9 +90,16 @@ pub use crate::adequacy::{
     DETECTOR_OBSERVED_CORPUS_DIGEST_SCOPE, DETECTOR_THREAT_8_DISCLOSURE,
 };
 pub use crate::ledger::{EpkResidualFamilyError, EpkResidualFamilyReceipt, EpkResidualLedger};
+pub use crate::lggr_iv::{
+    check_completion_reflection, CompletionReflectionReport, FiniteInverseTower, LggrIvError,
+    LGGR_IV_COMPLETION_SCHEMA,
+};
 pub use crate::lggr_v::{
     check_soundness, verify_unsoundness_witness, LggrSoundnessError, LggrSoundnessReport,
     LGGR_SOUNDNESS_SCHEMA, MAX_LGGR_CELLS,
+};
+pub use crate::lggr_vi::{
+    check_postprocessing_and_probing, LggrViError, LggrViProbingReport, LGGR_VI_PROBING_SCHEMA,
 };
 
 #[cfg(test)]

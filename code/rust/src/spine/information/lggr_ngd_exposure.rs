@@ -271,7 +271,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; checks exact E11 source/Omega counts on shared E2/E6 tables"]
     fn e11_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let (a, b) = comparison_texts();
         for (text, p) in [
             (

@@ -92,7 +92,11 @@ mod tests {
     use std::path::PathBuf;
     const EVIDENCE: &str = "dag/derivations/09_information/der_364/evidence";
     fn root() -> PathBuf {
-        PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..")
+        std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf()
     }
 
     #[test]

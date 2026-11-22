@@ -230,7 +230,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; reuses exact E6/E2 fixtures with fresh generation"]
     fn e8_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let a = super::super::lggr_zero_gate::comparison_text();
         let b = super::super::lggr_count_gap::comparison_text();
         for (p, t) in [

@@ -404,7 +404,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; compares fresh Rust rows with constructive Lean metrics"]
     fn e1_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let table = comparison_text();
         let committed =
             root.join("dag/derivations/09_information/der_9105/evidence/comparison.tsv");

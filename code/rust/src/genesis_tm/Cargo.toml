@@ -13,4 +13,4 @@ path = "genesis_tm.rs"
 
 # Contract governance hook (build.rs); see governance/README.md.
 [build-dependencies]
-governance = { path = "../tfqm_import/governance" }
+governance = { path = "../governance" }

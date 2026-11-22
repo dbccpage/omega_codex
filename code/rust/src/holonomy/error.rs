@@ -1,3 +1,8 @@
+//! Strongly typed errors, operational limits, and Soviet allocation helpers for engine_holonomy.
+//!
+//! AuthorityEffect: None.
+//! Governing Rule: RULE[user_global] (claim hygiene, zero floats).
+
 use serde::{Deserialize, Serialize};
 use thiserror::Error;
 
@@ -224,5 +229,238 @@ impl From<engine_kernel::resource_limits::ResourceError> for HolonomyError {
                 actual: 0,
             },
         }
+    }
+}
+
+/// Exact carrier witness.
+/// Precedence is the total order of `precedence_rank`: rank 0 is highest, and each later error is exactly one rank lower.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum PrecedenceChainError {
+    Empty,
+    NotInitial,
+    Outranked {
+        index: usize,
+        earlier: usize,
+        later: usize,
+    },
+    Incomplete,
+    Overflow,
+}
+
+impl HolonomyError {
+    pub fn certify_precedence_chain(chain: &[HolonomyError]) -> Result<usize, PrecedenceChainError> {
+        let first = chain.first().ok_or(PrecedenceChainError::Empty)?;
+        if !matches!(first, HolonomyError::ResourceCountOverflow) || first.precedence_rank() != 0 {
+            return Err(PrecedenceChainError::NotInitial);
+        }
+        let previous = Self::verify_chain_monotonicity(chain)?;
+        let last = chain.last().ok_or(PrecedenceChainError::Empty)?;
+        if !matches!(last, HolonomyError::MatrixCellLimitExceeded { .. }) {
+            return Err(PrecedenceChainError::Incomplete);
+        }
+        let covered = last
+            .precedence_rank()
+            .checked_add(1)
+            .ok_or(PrecedenceChainError::Overflow)?;
+        if covered != chain.len() || previous != last.precedence_rank() {
+            return Err(PrecedenceChainError::Incomplete);
+        }
+        Ok(chain.len())
+    }
+
+    fn verify_chain_monotonicity(chain: &[HolonomyError]) -> Result<usize, PrecedenceChainError> {
+        let mut previous = 0usize;
+        let mut index = 1usize;
+        while index < chain.len() {
+            let later = chain
+                .get(index)
+                .ok_or(PrecedenceChainError::Empty)?
+                .precedence_rank();
+            let expected = previous
+                .checked_add(1)
+                .ok_or(PrecedenceChainError::Overflow)?;
+            if later != expected || later <= previous {
+                return Err(PrecedenceChainError::Outranked {
+                    index,
+                    earlier: previous,
+                    later,
+                });
+            }
+            previous = later;
+            index = index
+                .checked_add(1)
+                .ok_or(PrecedenceChainError::Overflow)?;
+        }
+        Ok(previous)
+    }
+}
+
+#[cfg(test)]
+fn ordered_holonomy_errors() -> Vec<HolonomyError> {
+    vec![
+        HolonomyError::ResourceCountOverflow,
+        HolonomyError::AllocationFailure {
+            requested: 1,
+            detail: "allocation".into(),
+        },
+        HolonomyError::SingularConnection {
+            src: "s".into(),
+            tgt: "t".into(),
+            detail: "singular".into(),
+        },
+        HolonomyError::OpenLoop {
+            start: "a".into(),
+            end: "b".into(),
+        },
+        HolonomyError::VertexNotFound { id: "v".into() },
+        HolonomyError::EdgeNotFound {
+            src: "s".into(),
+            tgt: "t".into(),
+        },
+        HolonomyError::DimensionMismatch {
+            expected: 2,
+            actual: 1,
+        },
+        HolonomyError::PathLengthExceeded {
+            length: 3,
+            limit: 2,
+        },
+        HolonomyError::LoopCountExceeded { count: 2, limit: 1 },
+        HolonomyError::OperationLimitExceeded {
+            limit: 1,
+            requested: 2,
+        },
+        HolonomyError::MalformedPath { length: 1 },
+        HolonomyError::EmptyPath,
+        HolonomyError::DuplicateVertex { id: "v".into() },
+        HolonomyError::DuplicateEdge {
+            src: "s".into(),
+            tgt: "t".into(),
+        },
+        HolonomyError::DuplicateFace { id: "f".into() },
+        HolonomyError::FaceNotFound { id: "f".into() },
+        HolonomyError::BoundaryCycleMismatch {
+            face: "f".into(),
+            detail: "open".into(),
+        },
+        HolonomyError::ZeroDivision,
+        HolonomyError::NonHermitianLaplacian {
+            u: "u".into(),
+            v: "v".into(),
+            detail: "skew".into(),
+        },
+        HolonomyError::CurvatureCommutatorViolation {
+            detail: "commutator".into(),
+        },
+        HolonomyError::NegativeBound {
+            quantity: "bound".into(),
+            value: "-1".into(),
+        },
+        HolonomyError::SingularMatrix {
+            detail: "singular".into(),
+        },
+        HolonomyError::EdgeIndexOutOfRange {
+            index: 2,
+            edge_count: 1,
+        },
+        HolonomyError::VertexIndexOutOfRange {
+            index: 2,
+            vertex_count: 1,
+        },
+        HolonomyError::EdgeValueCount {
+            expected: 2,
+            actual: 1,
+        },
+        HolonomyError::VertexValueCount {
+            expected: 2,
+            actual: 1,
+        },
+        HolonomyError::AntiparallelEdges {
+            first: 0,
+            second: 1,
+        },
+        HolonomyError::BrokenWalk {
+            step: 1,
+            detail: "gap".into(),
+        },
+        HolonomyError::InvalidStepDirection {
+            step: 1,
+            direction: 0,
+        },
+        HolonomyError::InvalidGroupOrder { order: 0 },
+        HolonomyError::IntegerEliminationFailed {
+            detail: "pivot".into(),
+        },
+        HolonomyError::MatrixIndexOutOfBounds {
+            row: 1,
+            col: 0,
+            rows: 1,
+            cols: 1,
+        },
+        HolonomyError::InvalidScalar {
+            detail: "unreduced".into(),
+        },
+        HolonomyError::VertexRegistryMismatch {
+            id: "v".into(),
+            expected: 0,
+            declared: 1,
+            mapped: 0,
+        },
+        HolonomyError::MatrixCellLimitExceeded {
+            requested: 2,
+            limit: 1,
+        },
+    ]
+}
+
+#[cfg(test)]
+mod tests {
+    use super::{ordered_holonomy_errors, HolonomyError, PrecedenceChainError};
+
+    #[test]
+    fn documented_order_is_a_complete_unit_step_chain() {
+        let chain = ordered_holonomy_errors();
+        let width = chain.len();
+        assert_eq!(HolonomyError::certify_precedence_chain(&chain), Ok(width));
+        assert_eq!(chain.first().map(HolonomyError::precedence_rank), Some(0));
+    }
+
+    #[test]
+    fn a_later_higher_precedence_does_not_pass() {
+        let inverted = vec![
+            HolonomyError::ResourceCountOverflow,
+            HolonomyError::AllocationFailure {
+                requested: 1,
+                detail: "allocation".into(),
+            },
+            HolonomyError::ResourceCountOverflow,
+        ];
+        assert!(matches!(
+            HolonomyError::certify_precedence_chain(&inverted),
+            Err(PrecedenceChainError::Outranked {
+                earlier: 1,
+                later: 0,
+                ..
+            })
+        ));
+        assert!(matches!(
+            HolonomyError::certify_precedence_chain(&[]),
+            Err(PrecedenceChainError::Empty)
+        ));
+        let skipped = vec![
+            HolonomyError::ResourceCountOverflow,
+            HolonomyError::OpenLoop {
+                start: "a".into(),
+                end: "b".into(),
+            },
+        ];
+        assert!(matches!(
+            HolonomyError::certify_precedence_chain(&skipped),
+            Err(PrecedenceChainError::Outranked {
+                earlier: 0,
+                later: 3,
+                ..
+            })
+        ));
     }
 }

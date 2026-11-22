@@ -1,3 +1,61 @@
+//! # `residual_families` — Hashed-shape registry of recognized residual classes.
+//!
+//! Diagnostic-only lookup surface. Mints **no** authority. Product-local
+//! terminal stamping and checked-packet evidence certification both remain
+//! non-authoritative; only the authenticated host promotion contract may create
+//! an authorized local result. This module is not on that path.
+//!
+//! ODP packet:
+//! `omega_engine/crates/engine_contracts/src/contract_canonical_definitions/core/09_packets/omega_residual_families_packet.md`
+//!
+//! ## Carrier (verbatim from packet §1)
+//!
+//! > The diagnostic carrier formed by the cochain shape signature of
+//! > `engine_homology::cochain_primitive_difference::CochainPrimitiveDifference`
+//! > instances emitted by `engine_homology::cochain_complex::CochainComplex::d0`
+//! > and `::d1`. The 2-window inspects the local pair
+//! > $(\sigma(Q^1), \sigma(\Gamma_2))$ where $\sigma$ is a `blake3`-derived
+//! > shape-only signature over the primitive-difference structure (face indices,
+//! > arity, coefficient-domain tag, quotient-class id from
+//! > `engine_homology::quotient::QuotientSpace`), and where the right-hand window
+//! > slot is the diagnostic mass pair
+//! > $(\Phi_1, \Gamma_2)$ produced by
+//! > `engine_functional::phi1::VerifiedExactPhi1` and
+//! > `engine_functional::gamma2::ExactGamma2Result` under a fixed
+//! > `engine_types::observer::Observer`. The carrier deliberately discards
+//! > raw cochain payload bytes: the signature key is the only persisted shape
+//! > fingerprint.
+//!
+//! ## $C^0$ (verbatim from packet §2)
+//!
+//! > No crate yet exists. The local assignments are
+//! > (a) the existing in-tree types
+//! > `CochainPrimitiveDifference`, `QuotientSpace`,
+//! > `engine_functional::phi1::VerifiedExactPhi1`,
+//! > `engine_functional::gamma2::ExactGamma2Result`,
+//! > `engine_types::observer::Observer`,
+//! > and (b) the empty crate skeleton `omega_engine/crates/omega_residual_families/`
+//! > to be added as a workspace member with a `ShapeSignature` newtype, a
+//! > `ResidualClassRecord { signature, q1_class_id, gamma2_class_id, hits: u64 }`
+//! > struct, and a `FamilyRegistry` lookup table keyed by `ShapeSignature`.
+//!
+//! ## ZeroRel (verbatim from packet §5)
+//!
+//! > Two `CochainPrimitiveDifference` instances are identified iff their
+//! > canonicalized shape signature
+//! > $\sigma : \text{CochainPrimitiveDifference} \to \text{blake3 digest}$
+//! > agrees. Equivalently: differences that vary only by
+//! > `engine_homology::cochain::Cochain` coefficient values, internal field
+//! > ordering, or `engine_types::observer::Observer`-local naming, but that
+//! > share the same face-index pattern, arity, coefficient-domain tag, and
+//! > `QuotientSpace`-id, are gauge-equivalent for registry purposes. ZeroRel is
+//! > exactly the kernel of $\sigma$.
+//!
+//! ## Firewall
+//!
+//! The host crate (`lggr_evaluation`) does NOT depend on `omega_sweep_kernel` or `engine_certifiers`.
+//! No public function returns a `Certificate`; registry operations remain
+//! evidence-only and have no authority effect.
 
 pub mod record;
 pub mod recurrence;
@@ -15,3 +73,79 @@ pub use wire::{
     derive_gamma2_class_id, derive_q1_class_id, reconcile_verified, record_from_verified,
     FamilyCollision, FamilyResolution,
 };
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct FamilyMerge {
+    classes: u64,
+    hits: u64,
+}
+
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum FamilyMergeError {
+    Empty,
+    TooWide,
+    Split { index: usize },
+    Overflow,
+}
+
+impl std::fmt::Display for FamilyMergeError {
+    fn fmt(&self, formatter: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(formatter, "{:?}", self)
+    }
+}
+
+impl std::error::Error for FamilyMergeError {}
+
+impl FamilyMerge {
+    pub fn classes(&self) -> u64 {
+        self.classes
+    }
+    pub fn hits(&self) -> u64 {
+        self.hits
+    }
+
+    pub fn try_merge(records: &[ResidualClassRecord]) -> Result<Self, FamilyMergeError> {
+        let first = records.first().ok_or(FamilyMergeError::Empty)?;
+        if records.len() > 64 {
+            return Err(FamilyMergeError::TooWide);
+        }
+        let mut hits = 0u64;
+        for (index, record) in records.iter().enumerate() {
+            if record.signature != first.signature {
+                return Err(FamilyMergeError::Split { index });
+            }
+            hits = hits.checked_add(record.hits).ok_or(FamilyMergeError::Overflow)?;
+        }
+        let classes = u64::try_from(records.len()).map_err(|_| FamilyMergeError::TooWide)?;
+        Ok(Self { classes, hits })
+    }
+}
+
+#[cfg(test)]
+mod family_merge_tests {
+    use super::*;
+
+    fn record(byte: u8, hits: u64) -> ResidualClassRecord {
+        let mut row = ResidualClassRecord::new(
+            signature::ShapeSignature::from_bytes([byte; 32]),
+            record::Q1ClassId::from_u64(1),
+            record::Gamma2ClassId::from_u64(2),
+        );
+        row.hits = hits;
+        row
+    }
+
+    #[test]
+    fn one_signature_sums_its_hits() {
+        let merged = FamilyMerge::try_merge(&[record(7, 1), record(7, 4)]);
+        assert!(matches!(merged, Ok(ref row) if row.classes() == 2 && row.hits() == 5));
+    }
+
+    #[test]
+    fn a_second_signature_splits_the_family() {
+        assert!(matches!(
+            FamilyMerge::try_merge(&[record(7, 1), record(8, 1)]),
+            Err(FamilyMergeError::Split { index: 1 })
+        ));
+    }
+}

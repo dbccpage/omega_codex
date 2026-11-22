@@ -166,7 +166,11 @@ mod tests {
         );
         assert_eq!(comparison_mask(clean, cancel), 255);
         assert_eq!(comparison_mask(cancel, clean), 255);
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         assert_eq!(
             std::fs::read_to_string(
                 root.join("dag/derivations/09_information/der_9113/evidence/fixture.tsv")
@@ -246,7 +250,11 @@ mod tests {
     #[test]
     #[ignore = "requires pinned Lean; compares actual counts and all eight conclusions"]
     fn e9_actual_lean_comparison() {
-        let root = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../..");
+        let root = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .ancestors()
+            .find(|p| p.join("lakefile.toml").is_file())
+            .expect("repository root containing lakefile.toml")
+            .to_path_buf();
         let text = comparison_text();
         let saved = root.join("dag/derivations/09_information/der_9113/evidence/comparison.tsv");
         if std::env::var("OMEGA_RECORD_E9").as_deref() == Ok("1") {

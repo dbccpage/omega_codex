@@ -33,7 +33,7 @@ thiserror = "2.0"
 anyhow = "1.0"
 
 # Tier 0 substrate: validated observer identity
-engine_kernel = { path = "../tfqm_import/engine/engine_kernel" }
+engine_kernel = { path = "../core/kernel" }
 
 [dev-dependencies]
 approx = "0.5"

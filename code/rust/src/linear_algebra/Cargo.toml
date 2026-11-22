@@ -12,7 +12,6 @@ doctest = false
 
 [dependencies]
 
-engine_category_theory = { path = "../category_theory" }
 engine_combinatorics = { path = "../combinatorics" }
 
 nalgebra = { version = "0.33", features = ["serde-serialize"] }
