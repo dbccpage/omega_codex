@@ -340,11 +340,26 @@ def strip_lean_comments(text: str) -> str:
 
 def check_standalone_lean_modules() -> dict[str, object]:
     ver_run = run_checked_command("lean --version", ["lean", "--version"], REPO_ROOT)
-    lean_version_line = ver_run["stdout"].splitlines()[0].strip()
-    if "4.33.0" not in lean_version_line:
+    lean_version_line = str(ver_run["stdout"]).strip()
+    # Compare compiler identity across host triples. The historical receipt keeps
+    # the platform on which its theorem census ran.
+    lean_receipt_path = CHALMERS_ROOT / "evidence" / "unified_lean4_receipt.json"
+    if not lean_receipt_path.is_file():
+        raise PackageGateError(f"Missing Wave 2C Lean receipt: {lean_receipt_path}")
+    lean_receipt = json.loads(lean_receipt_path.read_text(encoding="utf-8"))
+    recorded_banner = lean_receipt.get("lean_version", "")
+    banner = re.compile(r"Lean \(version 4\.33\.0, [^,\s]+, commit ([0-9a-f]{40}), Release\)")
+    actual = banner.fullmatch(lean_version_line)
+    recorded = banner.fullmatch(recorded_banner) if isinstance(recorded_banner, str) else None
+    if actual is None or recorded is None or actual.group(1) != recorded.group(1):
         raise PackageGateError(
-            f"Expected Lean 4.33.0 toolchain, got: {lean_version_line}"
+            f"Lean compiler mismatch: got {lean_version_line!r}, recorded {recorded_banner!r}"
         )
+
+    entries = lean_receipt.get("modules", [])
+    modules_by_path = {entry["source_path"]: entry for entry in entries}
+    if len(entries) != len(LEAN_MODULES) or set(modules_by_path) != set(LEAN_MODULES):
+        raise PackageGateError("Lean receipt must cover exactly the standalone module paths")
 
     module_summaries: list[dict[str, object]] = []
     total_theorems = 0
@@ -430,11 +445,13 @@ def check_standalone_lean_modules() -> dict[str, object]:
                 f"Unexpected stdout line from lean {rel}: {line_s}"
             )
 
-        missing_prints = [t for t in declared_theorems if t not in printed_axioms]
-        if missing_prints:
-            raise PackageGateError(
-                f"Theorems in {rel} missing #print axioms audit: {missing_prints}"
-            )
+        if set(printed_axioms) != set(declared_theorems):
+            raise PackageGateError(f"Printed axiom names differ from declared theorems in {rel}")
+        census = modules_by_path[rel]["axiom_census"]
+        expected_axioms = {row["theorem"]: sorted(row["axioms"]) for row in census}
+        actual_axioms = {name: sorted(axioms) for name, axioms in printed_axioms.items()}
+        if len(census) != len(expected_axioms) or expected_axioms != actual_axioms:
+            raise PackageGateError(f"Per-theorem axioms differ from the Lean receipt for {rel}")
 
         for thm_name, axs in printed_axioms.items():
             disallowed = [a for a in axs if a not in ALLOWED_LEAN_AXIOMS]
@@ -463,10 +480,6 @@ def check_standalone_lean_modules() -> dict[str, object]:
             }
         )
 
-    lean_receipt_path = CHALMERS_ROOT / "evidence" / "unified_lean4_receipt.json"
-    if not lean_receipt_path.exists():
-        raise PackageGateError(f"Missing Wave 2C Lean receipt: {lean_receipt_path}")
-    lean_receipt = json.loads(lean_receipt_path.read_text(encoding="utf-8"))
     if lean_receipt.get("status") != "PASS":
         raise PackageGateError("unified_lean4_receipt.json status != PASS")
     if int(lean_receipt.get("totals", {}).get("theorem_count", -1)) != total_theorems:
@@ -479,7 +492,7 @@ def check_standalone_lean_modules() -> dict[str, object]:
             )
 
     return {
-        "lean_version": lean_version_line,
+        "lean_version": {"version": "4.33.0", "commit": actual.group(1)},
         "module_count": len(module_summaries),
         "theorem_count": total_theorems,
         "axiom_free_theorem_count": axiom_free_count,
