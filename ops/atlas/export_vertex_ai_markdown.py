@@ -557,20 +557,92 @@ def build_result_cards(
             if any(k in sent.lower() for k in ("countermodel", "counterexample", "refut", "fails", "cannot", "no ", "obstruct", "near variant", "ablation", "open", "conditional")):
                 counterexamples.append(sent.strip())
 
+        # Explicit verification types: reported_by_source, numerically_tested, formally_checked, human_reviewed
+        ver_types = []
+        if arts.get("doc_refs"):
+            ver_types.append("reported_by_source")
+        if arts.get("lean_file") and an.get("facets", {}).get("lean_4", {}).get("receipt_verified"):
+            ver_types.append("formally_checked")
+        elif contract["discharged_by"]:
+            if any(audit_by_id.get(d, {}).get("facets", {}).get("lean_4", {}).get("receipt_verified") for d in contract["discharged_by"]):
+                ver_types.append("formally_checked")
+        if arts.get("rust_checks") or an.get("gated_checks"):
+            ver_types.append("numerically_tested")
+        elif contract["discharged_by"]:
+            if any(nodes_by_id.get(d, {}).get("artifacts", {}).get("rust_checks") for d in contract["discharged_by"]):
+                ver_types.append("numerically_tested")
+        if an.get("classification") in {"PERFECTED", "CONDITIONALLY_PERFECTED"} or an.get("claim_alignment", {}).get("status") == "MATCHED":
+            ver_types.append("human_reviewed")
+
+        # Grouped Inference Steps (preserving jointly required premises T ∧ A ∧ B => C vs alternative routes)
+        inc_list = in_edges.get(nid, [])
+        joint_derivation_premises = [
+            {"premise_id": e["from"], "premise_version": commit_sha, "edge_kind": e.get("kind"), "is_jointly_required": True, "note": e.get("reason") or e.get("note") or ""}
+            for e in inc_list
+            if e.get("kind") in {"derives", "supplies_terms"}
+        ]
+        inference_steps = []
+        if joint_derivation_premises or contract["bucket"] == "DERIVED":
+            inference_steps.append({
+                "step_id": f"step:{nid}:primary_derivation",
+                "conclusion_id": nid,
+                "conclusion_version": commit_sha,
+                "method": "lean4_constructive_derivation" if "formally_checked" in ver_types else ("rust_executable_verification" if "numerically_tested" in ver_types else "stated_derivation"),
+                "applicable_terms": contract["holds_on"],
+                "jointly_required_premises": joint_derivation_premises,
+                "verification_type": "formally_checked" if "formally_checked" in ver_types else ("numerically_tested" if "numerically_tested" in ver_types else "reported_by_source"),
+                "evidence_receipt": arts.get("receipt_json"),
+            })
+        # Separate alternative / discharge / extension steps
+        for idx_e, e in enumerate([x for x in inc_list if x.get("kind") in {"extends_to", "motivates_bridge"}], start=1):
+            inference_steps.append({
+                "step_id": f"step:{nid}:{e.get('kind')}_{idx_e}_{e['from']}",
+                "conclusion_id": nid,
+                "conclusion_version": commit_sha,
+                "method": f"edge_{e.get('kind')}",
+                "applicable_terms": contract["holds_on"],
+                "jointly_required_premises": [
+                    {"premise_id": e["from"], "premise_version": commit_sha, "edge_kind": e.get("kind"), "is_jointly_required": True, "note": e.get("reason") or e.get("note") or ""}
+                ],
+                "verification_type": "formally_checked" if e["from"] in contract["discharged_by"] else "reported_by_source",
+                "evidence_receipt": nodes_by_id.get(e["from"], {}).get("artifacts", {}).get("receipt_json"),
+            })
+
+        content_for_hash = json.dumps(
+            {
+                "id": nid,
+                "code": n.get("code", ""),
+                "title": n.get("title", ""),
+                "bucket": contract["bucket"],
+                "status_detail": contract["status_detail"],
+                "statement": stmt,
+                "holds_on": contract["holds_on"],
+                "discharged_by": contract["discharged_by"],
+                "lean_theorems": arts.get("lean_theorems", []),
+            },
+            sort_keys=True,
+            ensure_ascii=False,
+        )
+        card_content_sha256 = hashlib.sha256(content_for_hash.encode("utf-8")).hexdigest()
+
         cards.append({
             "result_id": nid,
+            "claim_version": commit_sha,
+            "content_sha256": card_content_sha256,
             "code": n.get("code", ""),
             "title": n.get("title", ""),
             "layer": n.get("layer", ""),
             "bucket": contract["bucket"],
             "status_detail": contract["status_detail"],
             "effective_status": contract["effective_status"],
+            "verification_types": ver_types,
             "tripartite_classification": an.get("classification", "NON_PERFECTED"),
             "statement": stmt,
             "holds_on": contract["holds_on"],
             "holds_on_definitions": holds_on_defs,
             "defines_terms": contract["defines_terms"],
             "discharged_by": contract["discharged_by"],
+            "inference_steps": inference_steps,
             "incoming_dependencies": [
                 {"from": e["from"], "kind": e.get("kind"), "note": e.get("reason") or e.get("note") or ""}
                 for e in in_edges.get(nid, [])

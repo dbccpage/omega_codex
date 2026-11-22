@@ -100,6 +100,31 @@ def init_db(conn: sqlite3.Connection):
         CREATE INDEX IF NOT EXISTS idx_dep_from ON claim_dependencies(from_id);
         CREATE INDEX IF NOT EXISTS idx_dep_to ON claim_dependencies(to_id);
 
+        CREATE TABLE IF NOT EXISTS inference_steps (
+            snapshot_revision TEXT,
+            step_id TEXT,
+            conclusion_id TEXT,
+            conclusion_version TEXT,
+            method TEXT,
+            applicable_terms_json TEXT,
+            verification_type TEXT,
+            evidence_receipt TEXT,
+            PRIMARY KEY (snapshot_revision, step_id)
+        );
+        CREATE INDEX IF NOT EXISTS idx_step_conc ON inference_steps(conclusion_id);
+
+        CREATE TABLE IF NOT EXISTS step_premises (
+            snapshot_revision TEXT,
+            step_id TEXT,
+            premise_id TEXT,
+            premise_version TEXT,
+            edge_kind TEXT,
+            is_jointly_required INTEGER,
+            note TEXT
+        );
+        CREATE INDEX IF NOT EXISTS idx_step_prem_step ON step_premises(step_id);
+        CREATE INDEX IF NOT EXISTS idx_step_prem_id ON step_premises(premise_id);
+
         CREATE TABLE IF NOT EXISTS sections (
             snapshot_revision TEXT,
             section_id TEXT,
@@ -194,7 +219,7 @@ def cmd_build_db(export_dir: Path, db_path: Path):
 
     # Clear existing rows for this snapshot_revision so rebuilds are idempotent
     with conn:
-        for tbl in ("snapshots", "result_cards", "claim_theorems", "claim_dependencies", "sections", "chunks", "fts_cards", "fts_chunks"):
+        for tbl in ("snapshots", "result_cards", "claim_theorems", "claim_dependencies", "inference_steps", "step_premises", "sections", "chunks", "fts_cards", "fts_chunks"):
             conn.execute(f"DELETE FROM {tbl} WHERE snapshot_revision = ?", (snap,))
 
         cards_file = export_dir / "result_cards.jsonl"
@@ -252,6 +277,33 @@ def cmd_build_db(export_dir: Path, db_path: Path):
                             "INSERT INTO claim_dependencies VALUES (?,?,?,?,?)",
                             (snap, dep["from"], rid, dep["kind"], dep.get("note", "")),
                         )
+                    for st in c.get("inference_steps", []):
+                        conn.execute(
+                            "INSERT INTO inference_steps VALUES (?,?,?,?,?,?,?,?)",
+                            (
+                                snap,
+                                st["step_id"],
+                                st["conclusion_id"],
+                                st.get("conclusion_version", snap),
+                                st["method"],
+                                json.dumps(st.get("applicable_terms", [])),
+                                st.get("verification_type", ""),
+                                st.get("evidence_receipt"),
+                            ),
+                        )
+                        for pr in st.get("jointly_required_premises", []):
+                            conn.execute(
+                                "INSERT INTO step_premises VALUES (?,?,?,?,?,?,?)",
+                                (
+                                    snap,
+                                    st["step_id"],
+                                    pr["premise_id"],
+                                    pr.get("premise_version", snap),
+                                    pr["edge_kind"],
+                                    1 if pr.get("is_jointly_required", True) else 0,
+                                    pr.get("note", ""),
+                                ),
+                            )
                     conn.execute(
                         "INSERT INTO fts_cards VALUES (?,?,?,?,?,?,?,?)",
                         (
@@ -789,16 +841,19 @@ def cmd_build_packet(
 
         compact_card = {
             "result_id": rid,
+            "claim_version": c.get("claim_version", snap),
             "inclusion_reason": reason,
             "code": c["code"],
             "title": c["title"],
             "bucket": c["bucket"],
             "status_detail": c["status_detail"],
             "effective_status": c["effective_status"],
+            "verification_types": c.get("verification_types", []),
             "statement": c["statement"],
             "holds_on": c["holds_on"],
             "defines_terms": c["defines_terms"],
             "discharged_by": c["discharged_by"],
+            "inference_steps": c.get("inference_steps", []),
             "lean_module": c["lean_module"],
             "lean_file": c["lean_file"],
             "lean_theorems": c["lean_theorems"][:12],

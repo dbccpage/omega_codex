@@ -259,11 +259,17 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             )
             return json.loads(out)
 
-        # 1. Exact claim ID or Lean theorem name -> Correct record and exact source
+        # 1. Exact claim ID or Lean theorem name -> Correct record, verification_types, and grouped inference_steps
         r_thm = run_cli("get-result", "three_window_frustrated_parity_obstruction")
         self.assertTrue(r_thm["found"])
         self.assertEqual(r_thm["result_card"]["result_id"], "DER-52")
         self.assertIn("three_window_frustrated_parity_obstruction", r_thm["result_card"]["lean_theorems"])
+        self.assertIn("formally_checked", r_thm["result_card"]["verification_types"])
+        self.assertIn("numerically_tested", r_thm["result_card"]["verification_types"])
+        self.assertGreater(len(r_thm["result_card"]["inference_steps"]), 0)
+        self.assertTrue(
+            all(p["is_jointly_required"] for p in r_thm["result_card"]["inference_steps"][0]["jointly_required_premises"])
+        )
 
         # 2. OWE-20 -> Resolve discharge through DER-16114
         r_owe20 = run_cli("get-result", "OWE-20")
