@@ -826,8 +826,8 @@ theorem missed_click_fallback_offset_vs_fair_attenuation :
     (∀ e00 e01 e10 e11 : Int,
       detPlusOneChsh100 9 e00 e01 e10 e11 = 81 * (e00 + e01 + e10 - e11) + 2) ∧
     (∀ c : Int, detPlusOneChsh100 9 c (-c) (-c) (-c) = 2) ∧
-    (∀ e00 e01 e10 e11 : Int,
-      fairFallbackChsh400 9 e00 e01 e10 e11 = 4 * 81 * (e00 + e01 + e10 - e11)) ∧
+    (∀ e00 e01 e10 e10' : Int,
+      fairFallbackChsh400 9 e00 e01 e10 e10' = 4 * 81 * (e00 + e01 + e10 - e10')) ∧
     (∀ c : Int, fairFallbackChsh400 9 c (-c) (-c) (-c) = 0) := by
   refine ⟨?_, ?_, ?_, ?_⟩
   · intro e00 e01 e10 e11
@@ -836,12 +836,139 @@ theorem missed_click_fallback_offset_vs_fair_attenuation :
   · intro c
     dsimp [detPlusOneChsh100, detPlusOneCorr100]
     omega
-  · intro e00 e01 e10 e11
+  · intro e00 e01 e10 e10'
     dsimp [fairFallbackChsh400, fairFallbackCorr400]
     omega
   · intro c
     dsimp [fairFallbackChsh400, fairFallbackCorr400]
     omega
+
+def fourProjOp (twoM : QubitOp2) (bit : Bool) : QubitOp2 :=
+  if bit then subOp twoIOp twoM else addOp twoIOp twoM
+
+def ghzBornProb128 (cueS x y a b c : Bool) : QSqrt2 :=
+  ghzExpectation16Branch cueS
+    (fourProjOp (aliceTwoOp x) a)
+    (fourProjOp (bobTwoOp y) b)
+    (fourProjOp twoXOp c)
+
+def siteClickWeight10 (eta10 : Int) (clicked : Bool) : Int :=
+  if clicked then eta10 else 10 - eta10
+
+def cellWinClickWeight1000 (cueS x y a b c : Bool) (eta10 : Int) : Int :=
+  let term (iA iB iC : Bool) : Int :=
+    let recA := a && iA
+    let recB := b && iB
+    let recC := c && iC
+    let lhs := if y then Bool.xor (Bool.xor recA recB) recC else Bool.xor recA recB
+    if lhs == ghzTargetParityBranch cueS x y then
+      siteClickWeight10 eta10 iA * siteClickWeight10 eta10 iB * siteClickWeight10 eta10 iC
+    else
+      0
+  bools.foldr (fun iA accA =>
+    bools.foldr (fun iB accB =>
+      bools.foldr (fun iC accC =>
+        term iA iB iC + accC) accB) accA) 0
+
+def ghzLossyInputWin128k (cueS x y : Bool) (eta10 : Int) : QSqrt2 :=
+  bools.foldr (fun a accA =>
+    bools.foldr (fun b accB =>
+      bools.foldr (fun c accC =>
+        QSqrt2.add
+          (QSqrt2.mul
+            (QSqrt2.ofInt (cellWinClickWeight1000 cueS x y a b c eta10))
+            (ghzBornProb128 cueS x y a b c))
+          accC) accB) accA) QSqrt2.zero
+
+def ghzLossyTotalWin512k (cueS : Bool) (eta10 : Int) : QSqrt2 :=
+  QSqrt2.add
+    (QSqrt2.add (ghzLossyInputWin128k cueS false false eta10)
+                (ghzLossyInputWin128k cueS false true eta10))
+    (QSqrt2.add (ghzLossyInputWin128k cueS true false eta10)
+                (ghzLossyInputWin128k cueS true true eta10))
+
+def ghzDet0GapScaled16Cube (p q : Int) : QSqrt2 :=
+  ⟨-2 * p * q * (4 * q - 3 * p), p * p * (q + p)⟩
+
+theorem ghz_deterministic_zero_fallback_loss_reversal_and_threshold :
+    (∀ cueS : Bool,
+      ghzLossyTotalWin512k cueS 10 = QSqrt2.mul (QSqrt2.ofInt 64000) ghzQuantumWinNum8 ∧
+      ghzLossyTotalWin512k cueS 0 = QSqrt2.ofInt 384000 ∧
+      ghzLossyTotalWin512k cueS 9 = QSqrt2.mul (QSqrt2.ofInt 32) ⟨9660, 1539⟩ ∧
+      QSqrt2.Lt (ghzLossyTotalWin512k cueS 9) (QSqrt2.ofInt 384000)) ∧
+    QSqrt2.sub (QSqrt2.mul (QSqrt2.ofInt 32) ⟨9660, 1539⟩) (QSqrt2.ofInt 384000) =
+      QSqrt2.mul (QSqrt2.ofInt 32) (ghzDet0GapScaled16Cube 9 10) ∧
+    QSqrt2.Lt (ghzDet0GapScaled16Cube 918195 1000000) QSqrt2.zero ∧
+    QSqrt2.Lt QSqrt2.zero (ghzDet0GapScaled16Cube 918196 1000000) ∧
+    QSqrt2.Lt QSqrt2.zero (ghzDet0GapScaled16Cube 9182 10000) := by
+  refine ⟨?_, by decide, by decide, by decide, by decide⟩
+  intro cueS
+  cases cueS <;> decide
+
+def signFromBool (b : Bool) : Int :=
+  if b then 1 else -1
+
+def fairFallbackPairSum4 (kA kB iA iB : Bool) : Int :=
+  let recSign (k c xi : Bool) : Int := if c then signFromBool k else signFromBool xi
+  recSign kA iA false * recSign kB iB false +
+  recSign kA iA false * recSign kB iB true +
+  recSign kA iA true * recSign kB iB false +
+  recSign kA iA true * recSign kB iB true
+
+def indepLossFairFallbackCorr4 (pBoth pAOnly pBOnly pMiss eIdeal : Int) : Int :=
+  pBoth * (4 * eIdeal) + pAOnly * 0 + pBOnly * 0 + pMiss * 0
+
+def clickOnlyOnPlusStats16 : Int × Int × Int × Int × Int :=
+  let clickA : Int :=
+    bools.foldr (fun kA a0 =>
+      bools.foldr (fun _kB a1 =>
+        bools.foldr (fun _xiA a2 =>
+          bools.foldr (fun _xiB a3 =>
+            (if kA then 1 else 0) + a3) a2) a1) a0) 0
+  let clickB : Int :=
+    bools.foldr (fun _kA a0 =>
+      bools.foldr (fun kB a1 =>
+        bools.foldr (fun _xiA a2 =>
+          bools.foldr (fun _xiB a3 =>
+            (if kB then 1 else 0) + a3) a2) a1) a0) 0
+  let clickBoth : Int :=
+    bools.foldr (fun kA a0 =>
+      bools.foldr (fun kB a1 =>
+        bools.foldr (fun _xiA a2 =>
+          bools.foldr (fun _xiB a3 =>
+            (if kA && kB then 1 else 0) + a3) a2) a1) a0) 0
+  let idealCorrSum16 : Int :=
+    bools.foldr (fun kA a0 =>
+      bools.foldr (fun kB a1 =>
+        bools.foldr (fun _xiA a2 =>
+          bools.foldr (fun _xiB a3 =>
+            signFromBool kA * signFromBool kB + a3) a2) a1) a0) 0
+  let recCorrSum16 : Int :=
+    bools.foldr (fun kA a0 =>
+      bools.foldr (fun kB a1 =>
+        bools.foldr (fun xiA a2 =>
+          bools.foldr (fun xiB a3 =>
+            let rA := if kA then signFromBool kA else signFromBool xiA
+            let rB := if kB then signFromBool kB else signFromBool xiB
+            rA * rB + a3) a2) a1) a0) 0
+  (clickA, clickB, clickBoth, idealCorrSum16, recCorrSum16)
+
+theorem state_dependent_loss_breaks_fair_fallback_attenuation :
+    (∀ kA kB : Bool,
+      fairFallbackPairSum4 kA kB true true = 4 * signFromBool kA * signFromBool kB ∧
+      fairFallbackPairSum4 kA kB true false = 0 ∧
+      fairFallbackPairSum4 kA kB false true = 0 ∧
+      fairFallbackPairSum4 kA kB false false = 0) ∧
+    (∀ etaA missA etaB missB eIdeal : Int,
+      indepLossFairFallbackCorr4 (etaA * etaB) (etaA * missB) (missA * etaB) (missA * missB) eIdeal =
+        4 * (etaA * etaB) * eIdeal) ∧
+    clickOnlyOnPlusStats16 = (8, 8, 4, 0, 4) := by
+  refine ⟨?_, ?_, by decide⟩
+  · intro kA kB
+    cases kA <;> cases kB <;> decide
+  · intro etaA missA etaB missB eIdeal
+    simp only [indepLossFairFallbackCorr4, Int.mul_zero, Int.add_zero]
+    rw [← Int.mul_assoc, Int.mul_comm (etaA * etaB) 4, Int.mul_assoc]
 
 end Chalmers.GhzBellSeparation
 
@@ -854,8 +981,8 @@ end Chalmers.GhzBellSeparation
 #print axioms Chalmers.GhzBellSeparation.no_local_strategy_wins_all_four
 #print axioms Chalmers.GhzBellSeparation.sequential_travelling_probe_wins_all_four
 #print axioms Chalmers.GhzBellSeparation.weighted_strategy_wins_le_three_mul
-#print axioms Chalmers.GhzBellSeparation.weighted_convex_ghz_bound
 #print axioms Chalmers.GhzBellSeparation.weighted_strategy_wins_int_le_three_mul
+#print axioms Chalmers.GhzBellSeparation.weighted_convex_ghz_bound
 #print axioms Chalmers.GhzBellSeparation.weighted_convex_ghz_bound_int
 #print axioms Chalmers.GhzBellSeparation.QSqrt2.sqrt2_sq
 #print axioms Chalmers.GhzBellSeparation.QSqrt2.add_comm
@@ -881,3 +1008,5 @@ end Chalmers.GhzBellSeparation
 #print axioms Chalmers.GhzBellSeparation.ghz_zzx_setting_erases_cue_sign
 #print axioms Chalmers.GhzBellSeparation.s_blind_two_hop_probe_bounded_by_three_quarters
 #print axioms Chalmers.GhzBellSeparation.missed_click_fallback_offset_vs_fair_attenuation
+#print axioms Chalmers.GhzBellSeparation.ghz_deterministic_zero_fallback_loss_reversal_and_threshold
+#print axioms Chalmers.GhzBellSeparation.state_dependent_loss_breaks_fair_fallback_attenuation

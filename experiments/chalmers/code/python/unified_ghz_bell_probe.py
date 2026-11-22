@@ -448,6 +448,98 @@ def ghz_quantum_born_table(
     return table, win_by_input, avg_win
 
 
+def ghz_lossy_born_replay(
+    eta_a: Fraction,
+    eta_b: Fraction,
+    eta_c: Fraction,
+    cue_sign: int = 0,
+) -> tuple[dict[tuple[int, int], QSqrt2], QSqrt2]:
+    """Replay 32-cell GHZ Born table under independent outcome-independent detector efficiencies with bit-0 fallback."""
+    eta_a = _to_fraction(eta_a)
+    eta_b = _to_fraction(eta_b)
+    eta_c = _to_fraction(eta_c)
+    for val in (eta_a, eta_b, eta_c):
+        if not (ZERO <= val <= ONE):
+            raise ValueError(f"Detector efficiency out of [0, 1]: {val}")
+    table, _, _ = ghz_quantum_born_table(cue_sign)
+    win_by_input: dict[tuple[int, int], QSqrt2] = {}
+    for x, y in product(BITS, repeat=2):
+        cell_win = R_ZERO
+        for (a, b, c), born_prob in table[(x, y)].items():
+            for ia, ib, ic in product(BITS, repeat=3):
+                p_click = (
+                    (eta_a if ia == 1 else (ONE - eta_a))
+                    * (eta_b if ib == 1 else (ONE - eta_b))
+                    * (eta_c if ic == 1 else (ONE - eta_c))
+                )
+                rec_a = a if ia == 1 else 0
+                rec_b = b if ib == 1 else 0
+                rec_c = c if ic == 1 else 0
+                if ghz_winning_condition(x, y, rec_a, rec_b, rec_c, cue_sign):
+                    cell_win = cell_win + born_prob * p_click
+        win_by_input[(x, y)] = cell_win
+    avg_win = sum(win_by_input.values(), R_ZERO) / 4
+    closed_form = QSqrt2(
+        (4 + eta_a * eta_b + 2 * (ONE - eta_a) * (ONE - eta_b)) / 8,
+        (eta_a * eta_b * (ONE + eta_c)) / 16,
+    )
+    if avg_win != closed_form:
+        raise ValueError(
+            f"GHZ lossy replay deviated from closed form: {avg_win} != {closed_form}"
+        )
+    return win_by_input, avg_win
+
+
+def verify_ghz_detector_loss_threshold() -> dict[str, object]:
+    """Verify GHZ bit-0 fallback win rate at eta=1, eta=9/10 (< 3/4), and threshold bracket ~91.82%."""
+    eta_90 = Fraction(9, 10)
+    expected_90 = QSqrt2(Fraction(483, 800), Fraction(1539, 16_000))
+    win_in_s0_90, avg_s0_90 = ghz_lossy_born_replay(eta_90, eta_90, eta_90, 0)
+    win_in_s1_90, avg_s1_90 = ghz_lossy_born_replay(eta_90, eta_90, eta_90, 1)
+    if avg_s0_90 != expected_90 or avg_s1_90 != expected_90:
+        raise ValueError(
+            f"Unexpected eta=9/10 GHZ all-issued win rate: s0={avg_s0_90}, s1={avg_s1_90}"
+        )
+    if not (Fraction(739_779, 1_000_000) < avg_s0_90 < Fraction(739_780, 1_000_000)):
+        raise ValueError(f"Expected eta=9/10 GHZ win rate in (0.739779, 0.739780), got {avg_s0_90}")
+    if not (avg_s0_90 < Fraction(3, 4)):
+        raise ValueError("Expected eta=9/10 GHZ win rate below classical ceiling 3/4")
+
+    _, avg_ideal = ghz_lossy_born_replay(ONE, ONE, ONE, 0)
+    _, avg_zero = ghz_lossy_born_replay(ZERO, ZERO, ZERO, 0)
+    if avg_ideal != QSqrt2(Fraction(5, 8), EIGHTH) or avg_zero != QSqrt2(Fraction(3, 4), ZERO):
+        raise ValueError("Boundary efficiencies eta=1 or eta=0 failed")
+
+    eta_lo = Fraction(918_195, 1_000_000)
+    eta_hi = Fraction(918_196, 1_000_000)
+    eta_9182 = Fraction(9_182, 10_000)
+    _, avg_lo = ghz_lossy_born_replay(eta_lo, eta_lo, eta_lo, 0)
+    _, avg_hi = ghz_lossy_born_replay(eta_hi, eta_hi, eta_hi, 0)
+    _, avg_9182 = ghz_lossy_born_replay(eta_9182, eta_9182, eta_9182, 0)
+    poly_lo = eta_lo * eta_lo * (ONE + eta_lo) * (ONE + eta_lo) - 2 * (4 - 3 * eta_lo) ** 2
+    poly_hi = eta_hi * eta_hi * (ONE + eta_hi) * (ONE + eta_hi) - 2 * (4 - 3 * eta_hi) ** 2
+    if not (avg_lo < Fraction(3, 4) < avg_hi < avg_9182):
+        raise ValueError("Threshold bracket around 91.81958% failed on GHZ Born replay")
+    if not (poly_lo < ZERO < poly_hi):
+        raise ValueError("Exact polynomial threshold sign flip failed")
+
+    return {
+        "ideal_unit_efficiency_win": avg_ideal.format_exact(),
+        "eta_9_10_all_issued_win_s0": avg_s0_90.format_exact(),
+        "eta_9_10_all_issued_win_s1": avg_s1_90.format_exact(),
+        "eta_9_10_per_input_s0": {
+            f"{x}{y}": win_in_s0_90[(x, y)].format_exact() for x, y in product(BITS, repeat=2)
+        },
+        "eta_9_10_per_input_s1": {
+            f"{x}{y}": win_in_s1_90[(x, y)].format_exact() for x, y in product(BITS, repeat=2)
+        },
+        "eta_9_10_decimal_enclosure": ["739779/1000000", "739780/1000000"],
+        "eta_9_10_below_local_three_quarters": True,
+        "violation_threshold_formula": "(sqrt(19 + 22*sqrt(2)) - (1 + 3*sqrt(2))) / 2",
+        "violation_threshold_enclosure": [str(eta_lo), str(eta_hi)],
+    }
+
+
 def alice_probe_det(x: int) -> tuple[int, int]:
     return 0, x
 
@@ -859,12 +951,14 @@ def switched_pad_exact_models() -> dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2,
     )
 
     results: dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2, QSqrt2], QSqrt2, QSqrt2]] = {}
+    expected_raw_same = QSqrt2(Fraction(51, 100), ZERO)
     for name, raw_cells, report_fn in specs:
         m_cells: list[QSqrt2] = []
         for corr in raw_cells:
             inst_probs = {-1: bin_prob(-1, corr), 1: bin_prob(1, corr)}
             mass = R_ZERO
             switched = R_ZERO
+            raw_same = R_ZERO
             for ka, kb, sw_a, sw_b, ha, hb, ra, rb, dec in product(SIGNS, repeat=9):
                 downstream = (
                     Fraction(1, 32)
@@ -875,8 +969,14 @@ def switched_pad_exact_models() -> dict[str, tuple[tuple[QSqrt2, QSqrt2, QSqrt2,
                 w = inst_probs[ka * kb] * downstream
                 mass = mass + w
                 switched = switched + w * (sw_a * sw_b * dec)
+                if dec == 1:
+                    raw_same = raw_same + w
             if mass != R_ONE:
                 raise ValueError(f"Conditional trial mass != 1 in {name}: {mass}")
+            if raw_same != expected_raw_same:
+                raise ValueError(
+                    f"Expected raw P(D=SAME) == 51/100 in {name}, got {raw_same}"
+                )
             m_cells.append(switched)
         cells_t = (m_cells[0], m_cells[1], m_cells[2], m_cells[3])
         c_d = cells_t[0] + cells_t[1] + cells_t[2] - cells_t[3]
@@ -1063,9 +1163,73 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
     if not (curved_cd_eta90 > max_abs_cd):
         raise ValueError("Expected eta=9/10 curved C_D to still exceed unattenuated 2|W|")
 
+    eta_asym_a = Fraction(9, 10)
+    eta_asym_b = Fraction(17, 20)
+    asym_rec = R_ZERO
+    p_same_asym = (R_ONE + corr_e00) * HALF
+    p_diff_asym = (R_ONE - corr_e00) * HALF
+    for ka, kb in product(SIGNS, repeat=2):
+        p_id = (p_same_asym if ka == kb else p_diff_asym) * HALF
+        for ia, ib in product(BITS, repeat=2):
+            p_cl = (eta_asym_a if ia == 1 else (ONE - eta_asym_a)) * (
+                eta_asym_b if ib == 1 else (ONE - eta_asym_b)
+            )
+            for xi_a, xi_b in product(SIGNS, repeat=2):
+                ra_rec = ka if ia == 1 else xi_a
+                rb_rec = kb if ib == 1 else xi_b
+                asym_rec = asym_rec + p_id * p_cl * QUARTER * (ra_rec * rb_rec)
+    if asym_rec != corr_e00 * (eta_asym_a * eta_asym_b):
+        raise ValueError("Asymmetric outcome-independent loss deviated from eta_A*eta_B*E_ideal")
+
+    sd_eta_a = ZERO
+    sd_eta_b = ZERO
+    sd_both = ZERO
+    sd_ideal_corr = ZERO
+    sd_rec_corr = ZERO
+    for ka, kb, xi_a, xi_b in product(SIGNS, repeat=4):
+        w_branch = Fraction(1, 16)
+        ia = 1 if ka == 1 else 0
+        ib = 1 if kb == 1 else 0
+        sd_eta_a += w_branch * ia
+        sd_eta_b += w_branch * ib
+        sd_both += w_branch * (ia * ib)
+        sd_ideal_corr += w_branch * (ka * kb)
+        ra_rec = ka if ia == 1 else xi_a
+        rb_rec = kb if ib == 1 else xi_b
+        sd_rec_corr += w_branch * (ra_rec * rb_rec)
+    if (sd_eta_a, sd_eta_b, sd_both, sd_ideal_corr, sd_rec_corr) != (
+        HALF,
+        HALF,
+        QUARTER,
+        ZERO,
+        QUARTER,
+    ):
+        raise ValueError("State-dependent click-on-plus countermodel check failed")
+
+    for ka, kb in product(SIGNS, repeat=2):
+        same_cond = ZERO
+        switched_cond = ZERO
+        for sw_a, sw_b, ha, hb, ra, rb in product(SIGNS, repeat=6):
+            ba = ha * sw_a * ka
+            bb = hb * sw_b * kb
+            ea = Fraction(47, 50) * ha * ba + Fraction(3, 100) * ha + Fraction(2, 100) * ba
+            eb = Fraction(47, 50) * hb * bb + Fraction(3, 100) * hb + Fraction(2, 100) * bb
+            p_ra = (ONE + ra * ea) * HALF
+            p_rb = (ONE + rb * eb) * HALF
+            d_mean = Fraction(2, 100) + Fraction(96, 100) * ra * rb
+            p_same_d = (ONE + d_mean) * HALF
+            w_cfg = Fraction(1, 16) * p_ra * p_rb
+            same_cond += w_cfg * p_same_d
+            switched_cond += w_cfg * (sw_a * sw_b * d_mean)
+        if same_cond != Fraction(51, 100):
+            raise ValueError(f"Expected P(D=SAME | k_A={ka}, k_B={kb}) == 51/100, got {same_cond}")
+        if switched_cond != w_val * ka * kb:
+            raise ValueError(f"Expected E[ell_A*ell_B*D | k_A, k_B] == W*k_A*k_B, got {switched_cond}")
+
     return {
         "bell_local_ceiling_2w": str(max_abs_cd),
         "noisy_rotor_benchmark_2wv": str(2 * w_val * v_val),
+        "raw_ballot_p_same_every_phase": "51/100",
         "shared_sign_countermodel_p_i": "0",
         "shared_sign_countermodel_paired_m00": paired_m00.format_exact(),
         "heldout_cov_shared_sign_vs_indep": [str(max_abs_cov_shared), str(max_abs_cov_indep)],
@@ -1074,6 +1238,10 @@ def verify_pad_channel_and_matched_movie() -> dict[str, object]:
         "missed_click_plus1_flat_cd_at_eta_9_10": str(det_plus1_flat_cd.a),
         "missed_click_fair_flat_cd_at_eta_9_10": "0",
         "missed_click_fair_curved_cd_at_eta_9_10": curved_cd_eta90.format_exact(),
+        "state_dependent_click_on_plus_e_ideal_vs_e_rec": [
+            str(sd_ideal_corr),
+            str(sd_rec_corr),
+        ],
     }
 
 
@@ -1086,6 +1254,7 @@ def build_verification_summary() -> dict[str, object]:
     max_local_1, count_3_1, count_4_1 = ghz_local_strategy_census(1)
     _, win_by_in_0, p_q_0 = ghz_quantum_born_table(0)
     _, _, p_q_1 = ghz_quantum_born_table(1)
+    ghz_loss_diag = verify_ghz_detector_loss_threshold()
     det_seq, seq_table_0, blocked_avg_0 = travelling_probe_sequential_tables(0)
     s_blind_seq = verify_s_blind_sequential_probe_ceiling()
     born_table_0, _, _ = ghz_quantum_born_table(0)
@@ -1122,6 +1291,7 @@ def build_verification_summary() -> dict[str, object]:
             "ghz_quantum_win_average_s0": p_q_0.format_exact(),
             "ghz_quantum_win_average_s1": p_q_1.format_exact(),
             "ghz_quantum_advantage_over_local": (p_q_0 - max_local_0).format_exact(),
+            "ghz_detector_loss_bit0_fallback": ghz_loss_diag,
             "travelling_probe_sequential_deterministic_win": str(det_seq),
             "travelling_probe_sequential_born_cells_matched": 32,
             "travelling_probe_s_blind_sequential_census": s_blind_seq,
@@ -1303,6 +1473,25 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         self.assertEqual(uncond_win / 4, QSqrt2(Fraction(5, 8), Fraction(1, 16)))
         self.assertLess(uncond_win / 4, Fraction(3, 4))
 
+        loss_diag = verify_ghz_detector_loss_threshold()
+        self.assertTrue(loss_diag["eta_9_10_below_local_three_quarters"])
+        self.assertEqual(
+            loss_diag["eta_9_10_all_issued_win_s0"],
+            "483/800 + (1539/16000)*sqrt(2)",
+        )
+        self.assertEqual(
+            loss_diag["eta_9_10_all_issued_win_s1"],
+            "483/800 + (1539/16000)*sqrt(2)",
+        )
+        self.assertEqual(
+            loss_diag["violation_threshold_enclosure"],
+            [str(Fraction(918_195, 1_000_000)), str(Fraction(918_196, 1_000_000))],
+        )
+        with self.assertRaises(ValueError):
+            ghz_lossy_born_replay(Fraction(-1, 10), ONE, ONE, 0)
+        with self.assertRaises(ValueError):
+            ghz_lossy_born_replay(ONE, Fraction(11, 10), ONE, 0)
+
     def test_stage2_travelling_probe_signaling_vs_spacelike(self) -> None:
         self.assertEqual(tuple(inspect.signature(charlie_probe_det).parameters), ("m_bc",))
         self.assertEqual(
@@ -1419,6 +1608,7 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
         pad_diag = verify_pad_channel_and_matched_movie()
         self.assertEqual(pad_diag["bell_local_ceiling_2w"], "26508/15625")
         self.assertEqual(pad_diag["noisy_rotor_benchmark_2wv"], "649446/390625")
+        self.assertEqual(pad_diag["raw_ballot_p_same_every_phase"], "51/100")
         self.assertEqual(pad_diag["shared_sign_countermodel_p_i"], "0")
         self.assertEqual(pad_diag["heldout_cov_shared_sign_vs_indep"], ["1", "0"])
         self.assertEqual(pad_diag["two_case_blind_motor_shortcut_rate"], "1")
@@ -1429,6 +1619,9 @@ class UnifiedGhzBellProbeTests(unittest.TestCase):
             pad_diag["missed_click_plus1_flat_cd_at_eta_9_10"], "6627/390625"
         )
         self.assertEqual(pad_diag["missed_click_fair_flat_cd_at_eta_9_10"], "0")
+        self.assertEqual(
+            pad_diag["state_dependent_click_on_plus_e_ideal_vs_e_rec"], ["0", "1/4"]
+        )
         self.assertEqual(
             pad["qm_flat_clock"][0], (c_star, -c_star, -c_star, -c_star)
         )

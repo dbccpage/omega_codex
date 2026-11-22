@@ -273,16 +273,42 @@ def verify_wave2_python_receipts() -> dict[str, object]:
         raise PackageGateError(
             "self_awareness_revision_audit_receipt.json status != PASS"
         )
+    for legacy_key in ("tests_run", "tests_passed", "test_names"):
+        if legacy_key in sa_payload:
+            raise PackageGateError(
+                f"Ambiguous legacy key {legacy_key!r} in self_awareness_revision_audit_receipt.json"
+            )
     sa_src = REPO_ROOT / str(sa_payload.get("source_path", ""))
     if not sa_src.exists() or sha256_file(sa_src) != sa_payload.get("source_sha256"):
         raise PackageGateError(
             "SHA-256 mismatch in self_awareness_revision_audit_receipt.json"
         )
+    gen_run = sa_payload.get("generation_tests_run")
+    gen_passed = sa_payload.get("generation_tests_passed")
+    post_chk = sa_payload.get("post_write_binding_check")
+    replay_meta = sa_payload.get("full_suite_replay")
+    if (
+        gen_run != 8
+        or gen_passed != 8
+        or not isinstance(post_chk, dict)
+        or post_chk.get("verified_target_after_write") is not True
+        or not isinstance(replay_meta, dict)
+        or replay_meta.get("executed_during_generation") is not False
+        or replay_meta.get("total_test_count") != 10
+        or replay_meta.get("replay_only_test_count") != 2
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in self_awareness_revision_audit_receipt.json"
+        )
 
     return {
         "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
-        "self_awareness_tests_passed": int(sa_payload["tests_passed"]),
+        "self_awareness_generation_tests_passed": int(gen_passed),
+        "self_awareness_post_write_binding_verified": True,
+        "self_awareness_full_replay_tests_passed": int(
+            replay_meta["total_test_count"]
+        ),
     }
 
 
@@ -903,6 +929,13 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
             m = re.search(r"Verified\s+(\d+)\s+claim rows", str(res["stdout"]))
             if m:
                 reunion_claim_rows_verified = int(m.group(1))
+        if label == "self_awareness_revision_audit.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 10 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 10 non-skipped tests in self_awareness_revision_audit.py replay, got:\n{combined_out[-300:]}"
+                )
         executed.append(
             {
                 "label": label,

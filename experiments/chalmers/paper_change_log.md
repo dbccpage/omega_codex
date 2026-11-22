@@ -2,6 +2,21 @@
 
 **AuthorityEffect:** None.
 
+## 2026-11-21 (Wave 6) — PR #492 Round 3 Review Remediation
+
+Addressed all three findings (`P1` GHZ detector loss, `P2` #1 detector outcome-independence on `M-ORB-PAD`, `P2` #2 self-audit receipt generation vs replay counts) and the `51/100` raw-ballot synthesis from Round 3 review on `569b8a1`:
+
+1. **GHZ Companion Ideal Benchmark vs. Three-Site Detector-Loss Reversal (`P1`; `AB-WAVE2-09`, `CH-04`):**
+   - Labeled `C-CHAIN-GHZ`'s $(5 + \sqrt{2})/8 \approx 0.801777$ as the **ideal unit-efficiency ($\eta = 1$) benchmark** across [`docs/unified_experiment_protocol.md`](docs/unified_experiment_protocol.md), [`paper.md`](paper.md), [`docs/ultimate_mystery_synthesis.md`](docs/ultimate_mystery_synthesis.md), and [`paper_claim_ledger.md`](paper_claim_ledger.md), and added the exact all-issued loss law under the protocol's bit-`0` fallback ($P_Q^{\mathrm{det}\text{-}0}(\eta) = \frac{6 - 4\eta + 3\eta^2}{8} + \frac{\eta^2(1 + \eta)\sqrt{2}}{16}$): at independent $90\%$ site efficiency ($\eta = 9/10$), all-issued win rate for **either** cue sign $s \in \{0, 1\}$ is $\frac{483}{800} + \frac{1539\sqrt{2}}{16000} \approx \mathbf{0.739780} < \frac{3}{4} = 0.75$, with violation starting above $\eta_* = \frac{\sqrt{19 + 22\sqrt{2}} - (1 + 3\sqrt{2})}{2} \approx 0.918196$ ($\approx 91.82\%$; certified bracket $\frac{183639}{200000} < \eta_* < \frac{229549}{250000}$), mechanized in `ghz_deterministic_zero_fallback_loss_reversal_and_threshold` ([`lean4/GhzBellSeparation.lean`](lean4/GhzBellSeparation.lean)) and `verify_ghz_detector_loss_threshold` ([`code/python/unified_ghz_bell_probe.py`](code/python/unified_ghz_bell_probe.py)).
+2. **Explicit Outcome-Independent Detector Loss Terms on `M-ORB-PAD` (`P2` #1; `AB-PHYS-15`, `QP-02`):**
+   - Stated explicitly that obtaining $E_{\mathrm{rec}}^{\mathrm{fair}}(x, y) = \mathbb{E}[I_A I_B K_A K_B \mid x, y] = \eta_A \eta_B E_{\mathrm{ideal}}(x, y)$ requires click flags $(I_A, I_B)$ to be mutually independent, setting-independent, **and conditionally independent of the ideal outcomes $(K_A, K_B)$** (factoring the joint click rate and preserving ideal mean parity on detected pairs), and mechanized the click-only-on-$+$ counterexample ($K_A, K_B$ fair independent signs with $E_{\mathrm{ideal}} = 0$ and $I_i = \mathbf{1}[K_i = +1]$ giving independent $1/2$ click flags yet $E_{\mathrm{rec}}^{\mathrm{fair}} = 1/4 \ne 0$) in `state_dependent_loss_breaks_fair_fallback_attenuation`.
+3. **Honest Generation (`8/8`) vs. Post-Write Binding vs. Full Replay (`10/10`) Receipt Counts (`P2` #2; `AB-PHEN-12`):**
+   - Removed `_WRITING_RECEIPT` and both early returns from [`code/python/self_awareness_revision_audit.py`](code/python/self_awareness_revision_audit.py); `write_receipt(out_path)` now runs strictly the `8` domain/AST checks (`generation_tests_run: 8, generation_tests_passed: 8`), executes `verify_receipt_file(out_path)` (`post_write_binding_check`), and records the `2` replay-only checks and `10`-test suite under `full_suite_replay` (verified without skips in [`code/python/check_unified_package.py`](code/python/check_unified_package.py)).
+4. **Phase-Invariant Raw Ballot `P(D = SAME | x, y, delta) = 51/100` Single-Trial Synthesis ([`paper.md`](paper.md) Abstract, §4.2; [`docs/unified_experiment_protocol.md`](docs/unified_experiment_protocol.md) §§1.1, 4.1):**
+   - Verified in [`code/python/unified_ghz_bell_probe.py`](code/python/unified_ghz_bell_probe.py) and mechanized in `raw_ballot_same_51_100_hides_phase` ([`lean4/ReflectiveRevisionBoundary.lean`](lean4/ReflectiveRevisionBoundary.lean), bringing standalone Lean `4.33.0` coverage to **`86` public theorems**: `63` `[]`, `18` `[propext]`, `5` `[propext, Quot.sound]`, `0` `Classical.choice`, `0` `sorryAx`) that independent polarity switches $(\ell_A, \ell_B)$ hold $P(D = \mathrm{SAME} \mid x, y, \delta) = 51/100$ at every gravitational phase $\delta$ until the ledger joins $D$ to $\ell_A \ell_B$ in $C_D(\eta_A, \eta_B)$.
+
+---
+
 ## 2026-11-21 (Wave 5) — PR #492 Round 2 Review Remediation
 
 Addressed all five technical findings (`P1` #1–#2, `P2` #3–#5) and the three-record clock-model response synthesis from Round 2 review on `52c1038`:

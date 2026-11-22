@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import ast
 import hashlib
+import io
 import json
 import platform
 import sys
@@ -1106,9 +1107,6 @@ def audit_n2_non_collapse_gate() -> dict[str, object]:
     }
 
 
-_WRITING_RECEIPT = False
-
-
 def build_full_audit_summary() -> dict[str, object]:
     return {
         "four_packet_census": audit_four_packet_census(),
@@ -1317,16 +1315,14 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
         self.assertEqual(fresh["der_209_freshness_side_bits_required"], 1)
 
     def test_receipt_binding_when_present(self) -> None:
-        if _WRITING_RECEIPT:
-            return
-        if not _DEFAULT_RECEIPT_PATH.exists():
-            return
+        self.assertTrue(
+            _DEFAULT_RECEIPT_PATH.is_file(),
+            f"Missing canonical receipt {_DEFAULT_RECEIPT_PATH}",
+        )
         verify_receipt_file(_DEFAULT_RECEIPT_PATH)
 
     def test_write_receipt_custom_path_with_stale_default(self) -> None:
         global _DEFAULT_RECEIPT_PATH
-        if _WRITING_RECEIPT:
-            return
         orig_default = _DEFAULT_RECEIPT_PATH
         with tempfile.TemporaryDirectory() as tmp_dir_str:
             tmp_dir = Path(tmp_dir_str)
@@ -1340,9 +1336,38 @@ class SelfAwarenessRevisionAuditTests(unittest.TestCase):
             try:
                 written = write_receipt(custom_out)
                 self.assertEqual(written["status"], "PASS")
+                self.assertNotIn("tests_run", written)
+                self.assertNotIn("tests_passed", written)
+                self.assertEqual(written["generation_tests_run"], 8)
+                self.assertEqual(written["generation_tests_passed"], 8)
+                gen_names = written["generation_test_names"]
+                assert isinstance(gen_names, list)
+                self.assertEqual(len(gen_names), 8)
+                self.assertNotIn("test_receipt_binding_when_present", gen_names)
+                self.assertNotIn(
+                    "test_write_receipt_custom_path_with_stale_default", gen_names
+                )
+                post_chk = written["post_write_binding_check"]
+                assert isinstance(post_chk, dict)
+                self.assertTrue(post_chk["verified_target_after_write"])
+                replay_info = written["full_suite_replay"]
+                assert isinstance(replay_info, dict)
+                self.assertIs(replay_info["executed_during_generation"], False)
+                self.assertEqual(replay_info["total_test_count"], 10)
+                self.assertEqual(replay_info["replay_only_test_count"], 2)
                 verify_receipt_file(custom_out)
                 with self.assertRaises(ValueError):
                     verify_receipt_file(stale_default)
+                tampered_path = tmp_dir / "tampered_count.json"
+                tampered = dict(written)
+                tampered["generation_tests_run"] = 10
+                tampered_path.write_text(json.dumps(tampered), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    verify_receipt_file(tampered_path)
+                with self.assertRaises(SystemExit):
+                    main(["--write-receipt"])
+                with self.assertRaises(SystemExit):
+                    main(["--write-receipt", "-v"])
             finally:
                 _DEFAULT_RECEIPT_PATH = orig_default
 
@@ -1353,60 +1378,134 @@ _DEFAULT_RECEIPT_PATH = (
     / "self_awareness_revision_audit_receipt.json"
 )
 
+_RECEIPT_REPLAY_ONLY_TESTS = frozenset(
+    {
+        "test_receipt_binding_when_present",
+        "test_write_receipt_custom_path_with_stale_default",
+    }
+)
+
+
+def _discover_test_partition() -> tuple[list[str], list[str], list[str]]:
+    all_test_names = sorted(
+        m for m in dir(SelfAwarenessRevisionAuditTests) if m.startswith("test_")
+    )
+    if not _RECEIPT_REPLAY_ONLY_TESTS.issubset(all_test_names):
+        raise RuntimeError("Declared replay-only receipt tests missing from test case")
+    generation_test_names = [
+        m for m in all_test_names if m not in _RECEIPT_REPLAY_ONLY_TESTS
+    ]
+    replay_only_test_names = [
+        m for m in all_test_names if m in _RECEIPT_REPLAY_ONLY_TESTS
+    ]
+    return all_test_names, generation_test_names, replay_only_test_names
+
 
 def verify_receipt_file(receipt_path: Path) -> None:
     payload = json.loads(receipt_path.read_text(encoding="utf-8"))
     if payload.get("status") != "PASS":
         raise ValueError(f"Receipt {receipt_path} status != PASS")
+    for legacy_key in ("tests_run", "tests_passed", "test_names"):
+        if legacy_key in payload:
+            raise ValueError(
+                f"Receipt {receipt_path} contains ambiguous legacy key {legacy_key!r}"
+            )
     self_sha = hashlib.sha256(Path(__file__).read_bytes()).hexdigest()
     if payload.get("source_sha256") != self_sha:
         raise ValueError(
             f"Receipt {receipt_path} source_sha256 mismatch: {payload.get('source_sha256')} != {self_sha}"
         )
+    all_names, gen_names, replay_only_names = _discover_test_partition()
+    if payload.get("generation_tests_run") != len(gen_names):
+        raise ValueError(
+            f"Receipt {receipt_path} generation_tests_run != {len(gen_names)}"
+        )
+    if payload.get("generation_tests_passed") != len(gen_names):
+        raise ValueError(
+            f"Receipt {receipt_path} generation_tests_passed != {len(gen_names)}"
+        )
+    if payload.get("generation_test_names") != gen_names:
+        raise ValueError(f"Receipt {receipt_path} generation_test_names mismatch")
+    post_check = payload.get("post_write_binding_check")
+    if (
+        not isinstance(post_check, dict)
+        or post_check.get("function") != "verify_receipt_file"
+        or post_check.get("verified_target_after_write") is not True
+    ):
+        raise ValueError(f"Receipt {receipt_path} post_write_binding_check invalid")
+    replay_info = payload.get("full_suite_replay")
+    if (
+        not isinstance(replay_info, dict)
+        or replay_info.get("executed_during_generation") is not False
+        or replay_info.get("total_test_count") != len(all_names)
+        or replay_info.get("replay_only_test_count") != len(replay_only_names)
+        or replay_info.get("replay_only_test_names") != replay_only_names
+        or replay_info.get("all_test_names") != all_names
+    ):
+        raise ValueError(f"Receipt {receipt_path} full_suite_replay mismatch")
     expected_summary = json.loads(json.dumps(build_full_audit_summary()))
     if payload.get("audit_summary") != expected_summary:
         raise ValueError(f"Receipt {receipt_path} audit_summary mismatch")
 
 
 def write_receipt(out_path: Path) -> dict[str, object]:
-    global _WRITING_RECEIPT
     src_path = Path(__file__).resolve()
     repo_root = src_path.parents[4]
     rel_src = src_path.relative_to(repo_root).as_posix()
+    all_names, gen_names, replay_only_names = _discover_test_partition()
 
-    _WRITING_RECEIPT = True
-    try:
-        suite = unittest.defaultTestLoader.loadTestsFromTestCase(SelfAwarenessRevisionAuditTests)
-        result = unittest.TextTestRunner(verbosity=0).run(suite)
-    finally:
-        _WRITING_RECEIPT = False
-    if not result.wasSuccessful():
-        raise RuntimeError("Unit test suite failed; refusing to emit receipt.")
-
-    test_names = sorted(
-        m for m in dir(SelfAwarenessRevisionAuditTests) if m.startswith("test_")
+    suite = unittest.TestSuite(
+        SelfAwarenessRevisionAuditTests(name) for name in gen_names
     )
-    receipt = {
+    result = unittest.TextTestRunner(stream=io.StringIO(), verbosity=0).run(suite)
+    if not result.wasSuccessful() or result.testsRun != len(gen_names):
+        raise RuntimeError("Generation unit test suite failed; refusing to emit receipt.")
+    if len(result.skipped) != 0:
+        raise RuntimeError("Unexpected skipped tests during receipt generation.")
+
+    gen_passed = result.testsRun - len(result.failures) - len(result.errors)
+    try:
+        rel_out = out_path.resolve().relative_to(repo_root).as_posix()
+    except ValueError:
+        rel_out = "<custom_path>"
+
+    receipt: dict[str, object] = {
         "AuthorityEffect": "None",
         "schema": "omega_codex.chalmers.self_awareness_revision_audit.v1",
         "status": "PASS",
         "checked_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "generation_command": f"py -3.12 {rel_src} --write-receipt {rel_out}",
         "command": f"py -3.12 {rel_src} -v",
         "python_version": platform.python_version(),
         "arithmetic_domain": "exact_int_bool_fraction_only",
         "zero_float_ast_verified": True,
         "source_path": rel_src,
         "source_sha256": hashlib.sha256(src_path.read_bytes()).hexdigest(),
-        "tests_run": result.testsRun,
-        "tests_passed": result.testsRun - len(result.failures) - len(result.errors),
-        "test_names": test_names,
+        "generation_tests_run": result.testsRun,
+        "generation_tests_passed": gen_passed,
+        "generation_test_names": gen_names,
+        "post_write_binding_check": {
+            "function": "verify_receipt_file",
+            "verified_target_after_write": True,
+        },
+        "full_suite_replay": {
+            "command": f"py -3.12 {rel_src} -v",
+            "executed_during_generation": False,
+            "total_test_count": len(all_names),
+            "replay_only_test_count": len(replay_only_names),
+            "replay_only_test_names": replay_only_names,
+            "all_test_names": all_names,
+        },
         "audit_summary": build_full_audit_summary(),
     }
     out_path.parent.mkdir(parents=True, exist_ok=True)
     out_path.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
 
-    # Verify newly written receipt at out_path directly (Round 2 P2 #5)
-    verify_receipt_file(out_path)
+    try:
+        verify_receipt_file(out_path)
+    except Exception:
+        out_path.unlink(missing_ok=True)
+        raise
     return receipt
 
 
@@ -1414,14 +1513,19 @@ def main(argv: list[str] | None = None) -> int:
     args = list(sys.argv[1:] if argv is None else argv)
     if "--write-receipt" in args:
         idx = args.index("--write-receipt")
-        if idx + 1 >= len(args):
+        if idx + 1 >= len(args) or args[idx + 1].startswith("-"):
             raise SystemExit("--write-receipt requires a destination path")
         receipt_dest = Path(args[idx + 1])
         del args[idx : idx + 2]
         receipt = write_receipt(receipt_dest)
+        replay_meta = receipt["full_suite_replay"]
+        assert isinstance(replay_meta, dict)
         print(
             f"Wrote receipt {receipt_dest} (status={receipt['status']}, "
-            f"sha256={receipt['source_sha256'][:16]}..., tests={receipt['tests_passed']}/{receipt['tests_run']})"
+            f"sha256={str(receipt['source_sha256'])[:16]}..., "
+            f"generation_tests={receipt['generation_tests_passed']}/{receipt['generation_tests_run']}, "
+            f"post_write_binding=PASS, "
+            f"full_replay_tests={replay_meta['total_test_count']})"
         )
         if not args:
             return 0

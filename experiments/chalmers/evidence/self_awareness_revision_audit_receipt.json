@@ -2,27 +2,52 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.self_awareness_revision_audit.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-22T02:37:03+00:00",
+  "checked_at_utc": "2026-11-22T03:22:35+00:00",
+  "generation_command": "py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py --write-receipt experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/self_awareness_revision_audit.py",
-  "source_sha256": "3a812f338e906440d2855c49d162b4788867ba70322b93827da52fc227f41d52",
-  "tests_run": 10,
-  "tests_passed": 10,
-  "test_names": [
+  "source_sha256": "fc3d8a99ef0a8abaa00ebc9ca1af6f660a390ad0c51d899560b7a6144e5e6f9b",
+  "generation_tests_run": 8,
+  "generation_tests_passed": 8,
+  "generation_test_names": [
     "test_chalmers_sm_prop2_and_nt_invariance",
     "test_eight_packet_l7_retention_and_decision_law",
     "test_four_packet_policy_census_and_static_lookup_mimic",
     "test_n2_non_collapse_collisions",
     "test_occurrence_freshness_vs_reread_separation",
-    "test_receipt_binding_when_present",
     "test_reflective_self_identification_vs_defeating_mimics",
     "test_secret_gate_fault_vs_command_id_copier",
-    "test_write_receipt_custom_path_with_stale_default",
     "test_zero_float_ast_hygiene"
   ],
+  "post_write_binding_check": {
+    "function": "verify_receipt_file",
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "command": "py -3.12 experiments/chalmers/code/python/self_awareness_revision_audit.py -v",
+    "executed_during_generation": false,
+    "total_test_count": 10,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default"
+    ],
+    "all_test_names": [
+      "test_chalmers_sm_prop2_and_nt_invariance",
+      "test_eight_packet_l7_retention_and_decision_law",
+      "test_four_packet_policy_census_and_static_lookup_mimic",
+      "test_n2_non_collapse_collisions",
+      "test_occurrence_freshness_vs_reread_separation",
+      "test_receipt_binding_when_present",
+      "test_reflective_self_identification_vs_defeating_mimics",
+      "test_secret_gate_fault_vs_command_id_copier",
+      "test_write_receipt_custom_path_with_stale_default",
+      "test_zero_float_ast_hygiene"
+    ]
+  },
   "audit_summary": {
     "four_packet_census": {
       "counts": [
