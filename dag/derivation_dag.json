@@ -145824,7 +145824,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/encounter_and_replay/README.md",
-          "experiments/gerunds_reunion_astra/docs/tally_and_experience.md"
+          "experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md"
         ]
       }
     },
@@ -145857,7 +145857,7 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/encounter_and_replay/README.md",
-          "experiments/gerunds_reunion_astra/docs/tally_and_experience.md"
+          "experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md"
         ]
       }
     },
