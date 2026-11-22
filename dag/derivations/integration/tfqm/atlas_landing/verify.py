@@ -22,7 +22,7 @@ DOCS = ("README.md", "atlas.md", "atlas_claim_ledger.md", "atlas_change_log.md")
 INTEGRATED_SHA256 = {
     "README.md": "42193b5ba2b1a2a28911974299037302025c5cd65bdac870bb7c6cd652f1094e",
     "atlas.md": "b9d7f30276514fd0ca1d6411de5be5c303dd72de6a7859d74d6e5465655b17cd",
-    "atlas_claim_ledger.md": "ddef28a87d2cf7c9844d7d6a2f765bbe32ced871726f2e3dae92967f9cf93aed",
+    "atlas_claim_ledger.md": "9bca0cdfa8d608e8946fff5816cfab803973744c3a5e1786b92ac0be5837bba4",
     "atlas_change_log.md": "b8d2b4a9e5937a2cfb26c40f74a068fa6a699f63be8a42631fa5612490f326eb"
 }
 BORN_COMPANION = "archive/finite_carriers_to_born/references.md"

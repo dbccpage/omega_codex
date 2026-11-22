@@ -1,5 +1,7 @@
 //! Exact E4 source reuse, quotient correspondence and semantic mutants.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
+use lggr_custody::input_path as recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -109,10 +111,7 @@ fn e4_exact_proof_reuse_and_custody() {
         "bridge_source_matches",
     ] {
         for p in m[key].as_array().unwrap() {
-            assert_eq!(
-                sha256_hex(norm(p["path"].as_str().unwrap()).as_bytes()),
-                p["sha256_lf"].as_str().unwrap()
-            );
+            lggr_custody::check_text(&root, p);
         }
     }
     let old = &m["earlier_omega_root"];

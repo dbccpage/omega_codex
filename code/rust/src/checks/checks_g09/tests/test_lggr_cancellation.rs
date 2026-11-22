@@ -1,5 +1,7 @@
 //! D4 exact source correspondence, existing-proof reuse and negative controls.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
+use lggr_custody::input_path as recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -95,10 +97,7 @@ fn d4_source_correspondence_and_custody() {
     assert_eq!(statement(&source_root), statement(&target));
     assert!(target.contains("have h := EvaluatorGluingDefect.cancellation_countermodel"));
     for p in m["checked_inputs"].as_array().unwrap() {
-        assert_eq!(
-            sha256_hex(norm(p["path"].as_str().unwrap()).as_bytes()),
-            p["sha256_lf"].as_str().unwrap()
-        );
+        lggr_custody::check_text(&root, p);
     }
     let old = &m["earlier_omega_root"];
     assert_eq!(

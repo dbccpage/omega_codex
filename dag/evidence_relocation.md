@@ -6,6 +6,8 @@ The [Lean directory](../lean4/) contains the 663 Lean sources formerly under `da
 
 Run `python ops/atlas/verify_derivation_sources.py` at the repository root to compare the working sources with their original Git blobs and replay the 337 recovered-source SHA-256 entries. The external source map and paper inventory are read at their capture revision, `3445e56f`. The native DAG lists the active Lean receipts. Where the relocation table already binds an older registered receipt, its successor lives under `evidence/source_layout/`.
 
+The LGGR custody checks still compare 19 Rust implementations against their historical SHA-256 after restoring the original spelling of the quoted Lean paths. The [paired test digests](../operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv) bind both the tests in [their recorded edition](https://github.com/dbccpage/omega_codex/tree/2e314a187e30527e84399bb4e0fa50d261d88055/code/rust/checks/checks_g09/tests) and the updated readers.
+
 The [finite-QM core](derivations/10_finite_qm_core/) includes the intake dossiers and four source papers. [WDP](derivations/06_wdp/) includes its presentation evidence. The [architecture review](derivations/architecture_review/README.md) records which material supports a DAG checkpoint or clock obligation and links to the original integration reviews.
 
 ## Numbered folders and replay evidence
