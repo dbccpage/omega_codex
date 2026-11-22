@@ -1,0 +1,15 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/build"
+
+[[lean_lib]]
+name = "Agent2GradeTwoNativeFollowUp"
+srcDir = "lean4"
+roots = [
+  "Reasoning.GradeTwo.Agent2FiniteModels", "Reasoning.GradeTwo.HollowTriangle",
+  "Reasoning.SideFreeExamples", "Reasoning.GradeTwo.MatrixFixtures", "Reasoning.GradeTwo.MatrixSteps",
+  "Reasoning.GradeTwo.RationalRepair", "WitnessedDifference.DiscreteSchrodingerRefinement",
+  "WitnessedDifference.ConstructiveRationalHost", "WitnessedDifference.FiniteHermitianization",
+  "WitnessedDifference.DaggerObserverPairing", "WitnessedDifference.AdditiveTensorCompletion",
+  "WitnessedDifference.ConstructiveOrderedField",
+]

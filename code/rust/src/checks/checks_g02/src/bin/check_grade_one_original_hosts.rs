@@ -12,18 +12,18 @@ const MODULES: &[(&str, &[&str])] = &[
 
 /// Compare the worksheet's owner-to-declaration assignment with the source
 /// sections, independently of the hashes and theorem sets in the receipt.
-fn check_worksheet(root: &std::path::Path, config: &ModuleConfig) -> Result<(), String> {
+fn check_worksheet(root: &std::path::Path, config: &ModuleConfig, worksheet_receipt: &str) -> Result<(), String> {
     use checks_g02::lean_checker::{module_source_rel, theorem_full_names};
     use std::collections::BTreeMap;
 
-    let index = fs::read_to_string(root.join(DIR).join("WORKSHEET.tsv")).map_err(|e| e.to_string())?;
+    let index = fs::read_to_string(root.join("lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv")).map_err(|e| e.to_string())?;
     let mut expected = BTreeMap::new();
     for line in index.lines().skip(1) {
         let fields: Vec<_> = line.split('\t').collect();
         let [owe, _, host, receipt, names] = fields.as_slice() else {
             return Err(format!("Malformed grade-one worksheet row: {line}"));
         };
-        if *receipt != config.receipt {
+        if *receipt != worksheet_receipt {
             continue;
         }
         let labels: BTreeSet<_> = names.split(',').map(str::to_string).collect();
@@ -65,11 +65,11 @@ fn run(write: bool) -> Result<(), String> {
             module,
             allowed_axioms: BTreeSet::from(["Classical.choice".into(), "Quot.sound".into(), "propext".into()]),
             imports: imports.iter().map(|s| (*s).to_owned()).collect(),
-            receipt: format!("{DIR}/{name}.json"),
+            receipt: format!("{DIR}/evidence/source_layout/{name}.json"),
             scoped_lakefile: Some(format!("{DIR}/lakefile.toml")),
             standalone: false,
         };
-        check_worksheet(&root, &config)?;
+        check_worksheet(&root, &config, &format!("{DIR}/{name}.json"))?;
         let result = check(&root, &config)?;
         let path = root.join(&config.receipt);
         if write {

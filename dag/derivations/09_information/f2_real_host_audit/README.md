@@ -53,7 +53,7 @@ the [validation record](evidence/validation.json) records actual checks.
 Provenance clarification from [PR #171 review](pr171_review.md): the original
 validation record's phrase "all other inputs match the initial audit base"
 applies to reused source files only. `CompatibilityProbe.lean` and
-`RejectedHosts.lean` were newly authored in this audit; their hashes bind the PR
+`../../../../lean4/DerivationSources/09_information/f2_real_host_audit/RejectedHosts.lean` were newly authored in this audit; their hashes bind the PR
 versions, not files present at the initial base. The original record is preserved.
 
 ## Candidate assessment
@@ -127,7 +127,7 @@ example has no native real topology or real host.
 Actual axiom dependencies: `point_iff_increment` and `coordinateAdapter` use
 `propext`; `max_iff_increment` uses none; both conditional native results use
 `propext, Quot.sound`. No `Classical.choice`, `sorryAx`, or new axiom is admitted.
-[RejectedHosts.lean](RejectedHosts.lean) checks three expected elaboration errors.
+[RejectedHosts.lean](../../../../lean4/DerivationSources/09_information/f2_real_host_audit/RejectedHosts.lean) checks three expected elaboration errors.
 
 ## Reproduction and validation
 
@@ -136,7 +136,7 @@ From the repository root, using the existing offline cache:
 ```powershell
 lake build
 lake build WitnessedDifference.F2.CompatibilityProbe
-lake env lean dag/derivations/09_information/f2_real_host_audit/RejectedHosts.lean
+lake env lean lean4/DerivationSources/09_information/f2_real_host_audit/RejectedHosts.lean
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.LocalCalculus --verify-receipt
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module WitnessedDifference.ActivationScore --verify-receipt
 $env:OMEGA_TEST_LEAN_MUTATIONS='1'

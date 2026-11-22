@@ -1,0 +1,41 @@
+--- a/Regulate.lean
++++ b/Regulate.lean
+@@ -120,2 +120,2 @@ theorem separated_sat_accepts :
+-theorem not_nonpos_of_pos {x : Rat} (h : 0 < x) : ¬ x ≤ 0 := by
+-  grind
++theorem not_nonpos_of_pos {x : Rat} (h : 0 < x) : ¬ x ≤ 0 :=
++  Rat.not_le.mpr h
+@@ -124 +124,4 @@ theorem not_neg_of_pos {x : Rat} (h : 0 < x) : ¬ x < 0 := by
+-  grind
++  have hn : 0 < x.num := of_decide_eq_true h
++  change ¬ x.blt 0 = true
++  simp [Rat.blt, hn,
++    Int.not_lt.mpr (Int.le_of_lt hn), Int.ne_of_gt hn]
+@@ -126,2 +129,2 @@ theorem not_neg_of_pos {x : Rat} (h : 0 < x) : ¬ x < 0 := by
+-theorem not_neg_of_nonneg {x : Rat} (h : 0 ≤ x) : ¬ x < 0 := by
+-  grind
++theorem not_neg_of_nonneg {x : Rat} (h : 0 ≤ x) : ¬ x < 0 :=
++  Rat.not_lt.mpr h
+@@ -131 +134 @@ theorem ratio_infinite_rejects (curv rMax : Rat) (hc : 0 < curv) (hr : 0 < rMax)
+-  have hne : curv ≠ 0 := by grind
++  have hne : curv ≠ 0 := fun e => (by decide : ¬ (0 : Rat) < 0) (e ▸ hc)
+@@ -133 +136 @@ theorem ratio_infinite_rejects (curv rMax : Rat) (hc : 0 < curv) (hr : 0 < rMax)
+-  have hzero : ¬ (0 : Rat) < 0 := by grind
++  have hzero : ¬ (0 : Rat) < 0 := by decide
+@@ -139 +142 @@ theorem collapsed_pair_passes (rMax : Rat) (hr : 0 < rMax) :
+-  have hzero : ¬ (0 : Rat) < 0 := by grind
++  have hzero : ¬ (0 : Rat) < 0 := by decide
+@@ -146 +149 @@ theorem ratio_positive_rejects (geom curv rMax : Rat)
+-  have hne : geom ≠ 0 := by grind
++  have hne : geom ≠ 0 := fun e => (by decide : ¬ (0 : Rat) < 0) (e ▸ hg)
+@@ -150 +153 @@ theorem ratio_positive_rejects (geom curv rMax : Rat)
+-  have hnot : ¬ curv ≤ rMax * geom := by grind
++  have hnot : ¬ curv ≤ rMax * geom := Rat.not_le.mpr h
+@@ -156 +159 @@ theorem ratio_positive_admits (geom curv rMax : Rat)
+-  have hne : geom ≠ 0 := by grind
++  have hne : geom ≠ 0 := fun e => (by decide : ¬ (0 : Rat) < 0) (e ▸ hg)
+@@ -176,2 +179,2 @@ theorem deletion_shaped_passes (rMax : Rat) (hr : 0 < rMax) :
+-  have hdesc : (0 : Rat) ≤ 3 := by grind
+-  have hzero : ¬ (0 : Rat) < 0 := by grind
++  have hdesc : (0 : Rat) ≤ 3 := by decide
++  have hzero : ¬ (0 : Rat) < 0 := by decide

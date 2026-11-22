@@ -1,0 +1,100 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/OriginalRationalGates.lean",
+  "source_sha256": "c3d8d2e265dc06955f961094b32e82d48903278c57d00014241bb38c1b519507",
+  "direct_imports": {
+    "lean4/tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
+    "lean4/tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 15,
+  "allowed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "guardrail_rejects_before_primary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "primary_decrease_accepts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "primary_increase_rejects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "secondary_increase_rejects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "collapsed_pair_passes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "deletion_shaped_passes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lift_accepts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lift_rejects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "lower_xi_in_score_tie": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "name_orders_exact_tie": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "outside_eps_loses": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ratio_infinite_rejects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ratio_positive_admits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ratio_positive_rejects": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "tearing_after_descent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d34de38d8ba6da7f22110cef8e33da8f045f5065aef5b2c378da355d9e486bfe"
+}

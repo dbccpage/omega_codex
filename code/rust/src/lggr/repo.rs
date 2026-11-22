@@ -107,6 +107,11 @@ fn unmap_paper(p: &str) -> Option<String> {
 
 /// Original LGGR path -> Omega Codex path.
 pub fn map(p: &str) -> String {
+    if p.ends_with(".lean") {
+        if let Some(source) = p.strip_prefix("dag/derivations/") {
+            return format!("lean4/DerivationSources/lggr/{source}");
+        }
+    }
     if let Some(path) = map_paper(p) {
         return path;
     }
@@ -115,6 +120,9 @@ pub fn map(p: &str) -> String {
 
 /// Omega Codex path -> original LGGR path (longest Omega prefix first).
 pub fn unmap(p: &str) -> String {
+    if let Some(source) = p.strip_prefix("lean4/DerivationSources/lggr/") {
+        return format!("dag/derivations/{source}");
+    }
     if let Some(path) = unmap_paper(p) {
         return path;
     }
@@ -156,6 +164,10 @@ mod tests {
                   "README.md", "MANIFEST.sha256"] {
             assert_eq!(unmap(&map(p)), p, "{p}");
         }
+        let lean = "dag/derivations/11_archive_papers/volume_i/ReuseExamples.lean";
+        let relocated = "lean4/DerivationSources/lggr/11_archive_papers/volume_i/ReuseExamples.lean";
+        assert_eq!(map(lean), relocated);
+        assert_eq!(unmap(relocated), lean);
         assert_eq!(map("atlas/archive/papers"), "atlas/archive/100_lggr");
         assert_eq!(map("dag/derivations_other"), "dag/derivations_other");
 

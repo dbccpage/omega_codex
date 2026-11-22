@@ -250,7 +250,7 @@ mod with_dag_validator {
             .map(|node| (node["id"].as_str().unwrap(), node)).collect();
         let edges = dag["edges"].as_array().unwrap();
         let statements = std::fs::read_to_string(repo_path(
-            "dag/derivations/integration/parallel_50_4305_4354/Statements.lean"
+            "lean4/DerivationSources/integration/parallel_50_4305_4354/Statements.lean"
         )).unwrap();
         let groups: Vec<_> = statements.split("\n-- OWE-").skip(1).collect();
         assert_eq!(groups.len(), 50);

@@ -10,8 +10,8 @@
     "lean4/Reasoning/AgentFour/ReportCalculus.lean": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
     "lean4/Reasoning/AgentFour/EmptyContexts.lean": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
     "lean4/Reasoning/AgentFour/FactorsAndCosts.lean": "b7f62dbf5e70752e9484b767b9367988b22db46235e49366eaa8630939503b59",
     "lean4/Reasoning/AgentFour/FiniteReaders.lean": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
@@ -63,5 +63,5 @@
     "covariant_triangle": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "0c32cca6ffd5477ebec90598b0fa70fbdffa76b94e7dd04217d7aa73fd6aa5d8"
+  "scoped_lakefile_sha256": "1c3c29002e2f44fd312a55ca5b65387746b8032b19d7442953bbf018239bf638"
 }

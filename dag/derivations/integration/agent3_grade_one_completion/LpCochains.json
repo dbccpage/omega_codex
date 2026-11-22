@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/LpCochains.lean",
   "source_sha256": "86e5cc9555b575e3cdfeb7bdf56316ab108c9bc24f327573a21cd03ed66ef3d1",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_cochains.lean": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4"
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_cochains.lean": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_cochains.lean": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4"
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4/lp_cochains.lean": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -22,5 +22,5 @@
     ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

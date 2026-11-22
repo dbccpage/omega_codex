@@ -15,7 +15,7 @@ claims:
         pointer: "paper.md#what-one-branch-supplies"
         scope: "Mathematical argument under the stated terms."
       - kind: recorded_lean
-        pointer: "../../dag/derivations/10_quantum_intake/phase_kernels/classical_branch_residual/lean.json"
+        pointer: "../../dag/derivations/10_finite_qm_core/phase_kernels/classical_branch_residual/lean.json"
         scope: "Differential-algebra identity with supplied phase rule and inverses, in finitely many spatial derivations."
     limit: "The analytic interpretation supplies its functions, derivatives and domains."
   - claim_id: CAW-02

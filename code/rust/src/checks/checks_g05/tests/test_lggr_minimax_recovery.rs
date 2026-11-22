@@ -1,4 +1,5 @@
 //! DER-219 transport: actual proof replay, exact oracles and source-runtime parity.
+use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use num_rational::BigRational as Q;
 use num_traits::{Signed, ToPrimitive, Zero};
@@ -13,8 +14,8 @@ use std::{
 #[rustfmt::skip]
 #[path = "../../../../../../dag/derivations/09_information/lggr_minimax_recovery/source/rust/minimax.rs"]
 mod source;
-const DIR: &str = "dag/derivations/09_information/lggr_minimax_recovery";
-const INPUTS_SHA: &str = "09d3ff4cc065e17f4c2ba742eaa1bfc49bdd8dde7d7dc2e0932ed57b82718bcc";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_minimax_recovery";
+const INPUTS_SHA: &str = "07db915c67b6f8fb589a45b62c8ff5a23781f4b7906fdca80c812ae1b1a86a7b";
 fn q(n: i64, d: i64) -> Q {
     Q::new(n.into(), d.into())
 }
@@ -23,13 +24,13 @@ fn fraction(v: &Q) -> String {
 }
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/owe08_probe_registration/lggr_minimax_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_minimax_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");
     let pins: serde_json::Value = serde_json::from_str(&raw).unwrap();
     for p in pins["files"].as_array().unwrap() {
-        let b = fs::read(root.join(p["path"].as_str().unwrap())).unwrap();
+        let b = fs::read(recorded_path(&root, p["path"].as_str().unwrap())).unwrap();
         let b = if p["raw"] == true {
             b
         } else {
@@ -299,8 +300,8 @@ fn native_proofs_source_bridges_and_rational_oracle() {
     for (dir, module) in [
         (source_dir, "LggrVII"),
         (source_dir, "LggrVIII"),
-        (DIR, "MinimaxRecovery"),
-        (DIR, "SourceBridge"),
+        (LEAN_DIR, "MinimaxRecovery"),
+        (LEAN_DIR, "SourceBridge"),
     ] {
         let src = format!("{dir}/{module}.lean");
         let obj = scratch.join(format!("{module}.olean"));
@@ -357,7 +358,7 @@ fn native_proofs_source_bridges_and_rational_oracle() {
     let table = comparison_table();
     let path = scratch.join("comparison.tsv");
     fs::write(&path, &table).unwrap();
-    let oracle = format!("{DIR}/Oracle.lean");
+    let oracle = format!("{LEAN_DIR}/Oracle.lean");
     let output = success(
         lean(&root, &scratch, &["--run", &oracle, path.to_str().unwrap()]),
         "oracle",
@@ -365,7 +366,7 @@ fn native_proofs_source_bridges_and_rational_oracle() {
     assert!(output.contains("RATIONAL_MINIMAX_VERIFIED 2113"));
     fs::write(scratch.join("oracle.txt"), &output).unwrap();
     println!("{output}");
-    let src = fs::read_to_string(root.join(DIR).join("MinimaxRecovery.lean")).unwrap();
+    let src = fs::read_to_string(root.join(LEAN_DIR).join("MinimaxRecovery.lean")).unwrap();
     for (name, before, after) in [
         ("integer_floor_for_ceiling", "(b-a+1)/2", "(b-a)/2"),
         (

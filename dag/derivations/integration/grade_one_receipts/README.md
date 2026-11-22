@@ -22,7 +22,7 @@ The 11 target statements and Omega evidence were read at `e33b3c371d450b0a211cba
 
 OWE-3820 asks about a quotient with a section. The related TFQM result characterizes faithful embeddings of two presentations by identities in both directions. Here the section law is supplied and only the other round trip is tested. [TFQM source](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/dag/derivations/02_genesis/tfq_0458_faithful_descent_round_trip.md)
 
-The seed-audit models use the two endpoint values and a full reset of result-relevant state. The observer result uses the source definition of an error row. The post-composition statement retains the arbitrary maps and equality hypothesis from LGGR I6. All are formal statements on the supplied data. [Binary fixtures](../../01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py) · [Observer terms](../../06_wdp/observer_readout/README.md) · [LGGR I6](../../09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean)
+The seed-audit models use the two endpoint values and a full reset of result-relevant state. The observer result uses the source definition of an error row. The post-composition statement retains the arbitrary maps and equality hypothesis from LGGR I6. All are formal statements on the supplied data. [Binary fixtures](../../01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py) · [Observer terms](../../06_wdp/observer_readout/README.md) · [LGGR I6](../../../../lean4/DerivationSources/09_information/der_9104/evidence/source/lggr_i_evaluated_path_kernels.lean)
 
 ## Replay
 

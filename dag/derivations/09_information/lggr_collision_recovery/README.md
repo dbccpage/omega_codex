@@ -1,6 +1,6 @@
 # Collision claims as applications of the existing fiber obstruction
 
-C01, C03, C04 and C11 share one obstruction: a deterministic report cannot distinguish two states with the same report and different required answers. [CollisionRecovery.lean](CollisionRecovery.lean) recovers all seven source declarations cited by these four records using existing DER-153 results and equality congruence. No new DAG node or edge is introduced.
+C01, C03, C04 and C11 share one obstruction: a deterministic report cannot distinguish two states with the same report and different required answers. [CollisionRecovery.lean](../../../../lean4/DerivationSources/09_information/lggr_collision_recovery/CollisionRecovery.lean) recovers all seven source declarations cited by these four records using existing DER-153 results and equality congruence. No new DAG node or edge is introduced.
 
 | Source | Recovery |
 |---|---|
@@ -19,7 +19,7 @@ State labels are opaque. The original monitor accepts reused labels, so its retu
 
 ## Actual verification
 
-[The test](../../../../code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs) checks literal input hashes, freshly compiles the original source and all bridges, audits actual axiom output, and executes [the Lean oracle](Oracle.lean). Independent Rust compares 15,552 pair/evaluator observations. Runtime parity covers 9,331 tables, 44,790 prefix updates, 15,552 error counts, 3,645 postprocessing equalities and 100 typed JSON pairs, including large numeric values, Unicode and DEL. Four broken theorem controls must fail for substantive Lean diagnostics. [Replay](execution/replay.txt), [proof output](execution/proof.txt) and [controls](execution/controls.json) preserve evidence. The initial failed oracle run is retained; it lacked explicit finite decision instances and is not successful evidence.
+[The test](../../../../code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs) checks literal input hashes, freshly compiles the original source and all bridges, audits actual axiom output, and executes [the Lean oracle](../../../../lean4/DerivationSources/09_information/lggr_collision_recovery/Oracle.lean). Independent Rust compares 15,552 pair/evaluator observations. Runtime parity covers 9,331 tables, 44,790 prefix updates, 15,552 error counts, 3,645 postprocessing equalities and 100 typed JSON pairs, including large numeric values, Unicode and DEL. Four broken theorem controls must fail for substantive Lean diagnostics. [Replay](execution/replay.txt), [proof output](execution/proof.txt) and [controls](execution/controls.json) preserve evidence. The initial failed oracle run is retained; it lacked explicit finite decision instances and is not successful evidence.
 
 The finite checks support the generic proved statements and the exercised implementation domain; they are not proof of arbitrary operational environments. C02 constructive decoder extraction is a separate claim. Original parser and CLI interfaces are preserved as source references, not declared migrated APIs. [Recovery metadata](recovery.json) retains each full source DAG record. LGGR deletion remains disabled.
 

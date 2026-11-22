@@ -1,4 +1,5 @@
 //! C06-C10: real Lean replay, source/canonical runtime parity and original fixtures.
+use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use omega_codex_kernels::spine::succession::lggr_history as target;
 use serde_json::{json, Value};
@@ -25,16 +26,17 @@ mod streaming;
 #[path="../../../../../../dag/derivations/08_succession/lggr_history_recovery/source/rust/history.rs"]
 mod source;
 const DIR: &str = "dag/derivations/08_succession/lggr_history_recovery";
-const INPUTS_SHA: &str = "56661c042c16132650b21c41beb1989469e552638f2e8ae856c0af470cd82c9d";
+const LEAN_DIR: &str = "lean4/DerivationSources/08_succession/lggr_history_recovery";
+const INPUTS_SHA: &str = "871e6ab10d574dc40fff7d74ee67c0835d277bd4cd57ac06d93f87cf9aacec57";
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/owe08_probe_registration/lggr_history_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_history_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");
     let pins: serde_json::Value = serde_json::from_str(&raw).unwrap();
     for p in pins["files"].as_array().unwrap() {
-        let b = fs::read(root.join(p["path"].as_str().unwrap())).unwrap();
+        let b = fs::read(recorded_path(&root, p["path"].as_str().unwrap())).unwrap();
         let b = if p["raw"] == true {
             b
         } else {
@@ -305,7 +307,7 @@ fn native_history_proofs_oracle_and_mutants() {
     for (dir, module) in [
         (srcdir, "LggrVII"),
         (srcdir, "LggrVIII"),
-        (DIR, "HistoryRecovery"),
+        (LEAN_DIR, "HistoryRecovery"),
     ] {
         let src = format!("{dir}/{module}.lean");
         let obj = scratch.join(format!("{module}.olean"));
@@ -347,14 +349,14 @@ fn native_history_proofs_oracle_and_mutants() {
         println!("{out}");
     }
     let types = success(
-        lean(&root, &scratch, &[&format!("{DIR}/Statements.lean")]),
+        lean(&root, &scratch, &[&format!("{LEAN_DIR}/Statements.lean")]),
         "actual statements",
     );
     fs::write(scratch.join("statements.txt"), &types).unwrap();
     let table = comparison_table();
     let path = scratch.join("comparison.tsv");
     fs::write(&path, &table).unwrap();
-    let oracle = format!("{DIR}/Oracle.lean");
+    let oracle = format!("{LEAN_DIR}/Oracle.lean");
     let out = success(
         lean(&root, &scratch, &["--run", &oracle, path.to_str().unwrap()]),
         "native oracle",
@@ -362,7 +364,7 @@ fn native_history_proofs_oracle_and_mutants() {
     assert!(out.contains("HISTORY_VERIFIED 23436"));
     fs::write(scratch.join("oracle.txt"), &out).unwrap();
     println!("{out}");
-    let proof = fs::read_to_string(root.join(DIR).join("HistoryRecovery.lean")).unwrap();
+    let proof = fs::read_to_string(root.join(LEAN_DIR).join("HistoryRecovery.lean")).unwrap();
     for (name, before, after) in [
         (
             "wrong_telescope_sign",

@@ -1,0 +1,250 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/PresentationObligations.lean",
+  "source_sha256": "6b6c4713f09717f311678d30337c6a7fcad95bb6b024a55330cd012816f1ce14",
+  "direct_imports": {
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Breaking.lean": "f95c1a56271fa02f55b4d2cb472a8437eafe9d03967b10f245f89ff16364bb71",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Completion.lean": "56a1f32d09e2ea03d5c8a275c29107c250e6617537e92b052b0a98152124b0bc",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean": "a076e389830ec4442d9b9aae8965e7f33cba75cc0de66e08381cb53e27bd205a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FidelityClosure.lean": "f3ccbc2b833fe7ac6e1f5116561128c83dfa0d9d4f7d400362621755dcc068bd",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/GraphGenesis.lean": "e2fd0328bc499897f8615e92e5e3c0acce581b04c62fb7386deae680d28a8552",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationDescent.lean": "008dc9585ad2cfedea87b85718313e63ba486d5c94caa38242bc0705d0f1dc79",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationRelativity.lean": "3bcc1a7814f4f1bf781a6f0a52cbda860bbf86f4bdc874402a51c32e467c132a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Represented.lean": "3933ec8d68dca7d010a2e12f71c7cb79b00dddddd7b71aefbcc0124599a5a843",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean": "ed8dc6b74af7f70a57899e1e9cfb6de7462ba6bcfba3f35fb3fdabeaeb568342",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Rounds.lean": "e5880c13c3253a8ca710ddb52b2d8e6eb6f47b88bf496926947e484aba1158ee",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean": "7c0a1c1eb7298e42051fdf8def344269097d2f24c9de3fc9d35bf8df8e2615f1",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/StableContent.lean": "ae97d8cde6afaab02342ed330feda252a459fe611644452bfe6cf8c675cb1499",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionAlphabet.lean": "49ca95e33775611600f79cfccd2c91a52c99e03bbb6f4dec8f29d5e892238308",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean": "ab08fd0dc417d66ba8756672676b797f73d2281a0947435f2629c060821b0288",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Attachment.lean": "3a288f5ee8e69b836addbc8081d5daa2c8017c1c0b856f8d15d6d3c9984a37aa",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Breaking.lean": "f95c1a56271fa02f55b4d2cb472a8437eafe9d03967b10f245f89ff16364bb71",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean": "3519b757605bf025fcf513c0970de4fe9eb5b16c4977f574254ff0924c482055",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ClosureSymmetry.lean": "b88f8616144290330d23c2e65250b216310a35e44b6122119cca857a2e121027",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Completion.lean": "56a1f32d09e2ea03d5c8a275c29107c250e6617537e92b052b0a98152124b0bc",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Compression.lean": "4196c0013a5aa3c6cd87a5f5ce8fcd7e17a5d79aac102f2317aa4dedf9df13c0",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactBridge.lean": "87a881477e2f352ff832613170851ac3b8004c07d3c77d3575c43367bcae5524",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean": "6f2bbcb59b24397258e026959a31b4b02181ceb2a507a002ef4bda242c97c4e4",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean": "3bf9dd3a737242d49ab38eb45b71470f9c889000ddd44e116c2f1dffaea240f2",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/CountTransport.lean": "027382c59c28fd122f9182b18138bc5bedcee654990e497631475003c62e17ca",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Counting.lean": "66cb3367a331c062fc1b456a05abcb84a58975058764d7a7afbc7e937779b98a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/DiffInterface.lean": "1b76a3080e54db1f3888d0aa5cedfd1cff8aeb63763a05a2154023d1cf7c3a32",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Erasure.lean": "1e49d258a52b7b42f2649ef91a0b3ee0686b3a2bb4c727db06098400755e801e",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Ext.lean": "a076e389830ec4442d9b9aae8965e7f33cba75cc0de66e08381cb53e27bd205a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FidelityClosure.lean": "f3ccbc2b833fe7ac6e1f5116561128c83dfa0d9d4f7d400362621755dcc068bd",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Generator.lean": "8443cff7f21ade04379b7042e194348c6ba8951e5ad5e3b7d653d161ccf8aa02",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/GraphGenesis.lean": "e2fd0328bc499897f8615e92e5e3c0acce581b04c62fb7386deae680d28a8552",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/HigherStructure.lean": "66bbf9fd8bb76c53b60c3cfc8a7c9413fc887eb0c3bee311e165a968087bb70a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Inertia.lean": "cc8cc00c5d4ea3f73b980f0136ebd6c91b8d0412a0006630b8c4847d4946b81e",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Minimality.lean": "33bdfdeae38076f9f57d9b6f65bab7ed4657108fd4ffe3bd9d93409c926fdc3e",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean": "bf8129032ba563c82f951b085ec9af606335a7573b9527c3c08df0651ead7284",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ObsDescent.lean": "d7332774cbcd85cf5deb9923c6e1ae7ddfc1d29b53748be1462d6eb88ed7c6d4",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationDescent.lean": "008dc9585ad2cfedea87b85718313e63ba486d5c94caa38242bc0705d0f1dc79",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean": "f014274ca0af29e6dee6b0b2ad8d7ba749bc0ec04190f8353c58906eda50d8ea",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationRelativity.lean": "3bcc1a7814f4f1bf781a6f0a52cbda860bbf86f4bdc874402a51c32e467c132a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCats.lean": "2ff065f572792d69557ede20e7e6695f752cbc1927617a4d288f986c77028103",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveContact.lean": "c50838ded0f0c6ec75bf5f8a6a2a12e526b15a18931f839e49140aac8ee5a776",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitiveCore.lean": "63e2d3b6263930769263504385604f8861c34f2684f171026d3b7491769d88ff",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimitivePassage.lean": "8b32647482969132f9f7754ebf2517656cf5d8a88207106f68c46f876214af9c",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Progress.lean": "b34cd13eec8f8fc81dd04c9b585a8c1efdecae02c301304d7b21cb4c2812b5cc",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/QuotientRetention.lean": "0171cfd9384093f7142b5c66371ed9b5bea15ae2132ed3f3238834a43d52a33a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean": "fa2ce279dee5083385fbcb87781800c834061520db121803f69ae0da51bee532",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean": "a9be4e9273923134ae0bbba3689e57ff28c3fb3b6806bd90e4482ffb7fe77e65",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Represented.lean": "3933ec8d68dca7d010a2e12f71c7cb79b00dddddd7b71aefbcc0124599a5a843",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ResidualClosure.lean": "ed8dc6b74af7f70a57899e1e9cfb6de7462ba6bcfba3f35fb3fdabeaeb568342",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Rounds.lean": "e5880c13c3253a8ca710ddb52b2d8e6eb6f47b88bf496926947e484aba1158ee",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RuleBridge.lean": "7c0a1c1eb7298e42051fdf8def344269097d2f24c9de3fc9d35bf8df8e2615f1",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/StableContent.lean": "ae97d8cde6afaab02342ed330feda252a459fe611644452bfe6cf8c675cb1499",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionAlphabet.lean": "49ca95e33775611600f79cfccd2c91a52c99e03bbb6f4dec8f29d5e892238308",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 53,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "validResponse_ext": [
+      "propext"
+    ],
+    "common_refinement_closes_current_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_refinement_strictly_splits_left_face": [
+      "propext",
+      "Quot.sound"
+    ],
+    "validResponse_dropRules": [
+      "propext"
+    ],
+    "rule_item_never_minimal": [
+      "propext"
+    ],
+    "validResponse_rename": [
+      "propext",
+      "Quot.sound"
+    ],
+    "selector_iff_common_fixed_point": [],
+    "no_orbit_constant_equivariant_endomap": [],
+    "no_fixed_point_free_involution_on_Tri": [],
+    "rule1_repair_or_extension": [
+      "propext",
+      "Quot.sound"
+    ],
+    "witness_not_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separation_not_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "ofWorld_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_initial_ctrl": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allKinds_length": [],
+    "live_census": [],
+    "sims_never_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strict_not_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "holonomy_residual_refuses_faithful_network_descent": [],
+    "class_eq_iff_coherent_path": [
+      "propext",
+      "Quot.sound"
+    ],
+    "label_descends_iff_fidelity_invariant": [
+      "Quot.sound"
+    ],
+    "family_never_grows_carrier": [
+      "propext",
+      "Quot.sound"
+    ],
+    "internal_family_cannot_grow_carrier": [
+      "propext",
+      "Quot.sound"
+    ],
+    "graph_growth_is_supplied": [
+      "propext",
+      "Quot.sound"
+    ],
+    "faithful_descent_iff_round_trip_coherent": [],
+    "translation_gap_refuses_totalization": [
+      "propext"
+    ],
+    "forced_split_of_factorization_failure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "presentationIdentity_iff_fiberIdentity": [
+      "Quot.sound"
+    ],
+    "presentationIdentity_iff_residualEmpty": [
+      "Quot.sound"
+    ],
+    "no_terminal_pres2": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_terminal_pres": [
+      "propext"
+    ],
+    "represented_progress": [
+      "propext",
+      "Quot.sound"
+    ],
+    "progress_needs_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "progress_needs_license": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quiescent_stable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closedRun_round_bound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closedRun_reqs_nodup": [
+      "propext"
+    ],
+    "closedRun_reqs_wf": [
+      "propext"
+    ],
+    "closedRun_reqs_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "protSep_trace_stable": [
+      "propext",
+      "Quot.sound"
+    ],
+    "halted_stable_not_protected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unfunded_restricted_stable_not_protected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quiescent_iff_protected_separated": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_unique_class": [
+      "propext",
+      "Quot.sound"
+    ],
+    "accepted_eq_guardHolds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "classSig_inj": [],
+    "declared_codebook_size": [
+      "propext"
+    ],
+    "guard_erased_codebook_size": [
+      "propext"
+    ],
+    "identity_action_unit": [],
+    "schedWorld2_live": [
+      "propext",
+      "Quot.sound"
+    ],
+    "common_state_rule_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "funded_trace_breaks_unprotected": [
+      "propext",
+      "Quot.sound"
+    ],
+    "closedRun_data_eq": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

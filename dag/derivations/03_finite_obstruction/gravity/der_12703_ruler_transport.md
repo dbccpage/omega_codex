@@ -1,6 +1,6 @@
 # DER-12703 · A ruler that varies, or only a coordinate change
 
-Milestone 7, item 4 of [the ten milestone plan](../../08_spine/milestones/top_ten_milestones.md). Register of what is missing: [README](README.md). Source of the question: [schrodinger_from_terms.md §6](../../10_quantum_intake/schrodinger_from_terms.md).
+Milestone 7, item 4 of [the ten milestone plan](../../08_spine/milestones/top_ten_milestones.md). Register of what is missing: [README](README.md). Source of the question: [schrodinger_from_terms.md §6](../../10_finite_qm_core/schrodinger_from_terms.md).
 
 ## Statement
 

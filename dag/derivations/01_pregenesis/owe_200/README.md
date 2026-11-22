@@ -1,5 +1,7 @@
 # OWE-200 · Which logical principles follow without choice?
 
+[Registered proof modules](../../../../lean4/Owe200) and [review sources](../../../../lean4/Owe200/Review) contain the Lean inputs. Each review’s replay command reconstructs its recorded directory layout in a temporary directory.
+
 OWE-200 asks what Lean 4.33.1 can prove when declarations may depend on `propext` and `Quot.sound` and their dependencies must exclude `Classical.choice`. It covers excluded middle, weak excluded middle, Boolean comprehension, and two forms of unique choice (Boolean or arbitrary outputs). Boolean comprehension asks whether every predicate has a Boolean-valued test. Unique choice asks whether a proof that each input has exactly one output supplies a function selecting those outputs.
 
 The five unrestricted verdicts remain open. To use a countermodel to rule out a proof, every permitted derivation of a typed equality must preserve its meaning in that model. The latest review establishes the auxiliary forest recursion for one nested tree declaration. Constructing the main tree recursor in the set-coded fork and checking its two constructor equations is the next step for that declaration. [Nested recursor review](nested_recursors/README.md) · [Receipt](nested_recursors/receipt.json)

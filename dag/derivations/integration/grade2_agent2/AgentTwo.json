@@ -8,13 +8,13 @@
     "lean4/GradeTwo/NativeModelBridge.lean": "a9d710925e34e747bb77f2d404c48f24639e3e7dbfa98c7a4117dcf13f5d605e"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
-    "dag/derivations/integration/recovered_sources/tfqm/legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
+    "lean4/DerivationSources/integration/recovered_sources/tfqm/legacy/PrimitiveDifference.lean": "051258a23fd26f57d1ed90e0371c73d0a0b4a250b5bcf444db441f9b02b5fd83",
     "lean4/GradeTwo/NativeModelBridge.lean": "a9d710925e34e747bb77f2d404c48f24639e3e7dbfa98c7a4117dcf13f5d605e",
     "lean4/tfqm/Imported/LegacyTopLevel/FiniteConsequences.lean": "3808c189afc97af17c5a64be51debbb19de8c4e9dab3b1711ca8af5aaf11d65c",
     "lean4/tfqm/Imported/LegacyTopLevel/LGGR.lean": "e691c5185f3a198a76ce5323516613fd7e17683f0e87885f6369a8fc36cd15f8",
@@ -33,7 +33,7 @@
     "lean4/tfqm/PrimitiveTerminalPacket.lean": "145e29668229807d900f8bd17de98c2999cd5d34b76451e01a1feff474af50ba"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 46,
   "allowed_axioms": [
     "Quot.sound",
@@ -137,5 +137,5 @@
     ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d05c3197a22ef7c9c98a26c1a9a87369d639a8704cb194e0cf27cdf57f52970d"
+  "scoped_lakefile_sha256": "90d2fc4336abcc3bc1ba94f2cdd81a5f309259b7e56e76b550dbb293282b2d21"
 }

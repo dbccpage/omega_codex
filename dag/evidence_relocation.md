@@ -1,12 +1,26 @@
 # Evidence relocation map
 
+## Lean sources and the numbered topics
+
+The [Lean directory](../lean4/) contains the 663 Lean sources formerly under `dag/derivations/` at Omega revision `5644280510ac1d984746fdd5a947d2436e9efcb1`. Scoped projects retain distinct modules with the same name in [DerivationSources](../lean4/DerivationSources/). The [OWE-200 review](derivations/01_pregenesis/owe_200/) documents the byte-pinned review packets. Two identical copies reuse the registered `Owe200/ForkQuotient.lean` and `Owe3095/CalibratedChain.lean` files.
+
+Four later Lean sources from main revision `1ec5acfacd0a67b880f4ed90804824a13fc00eae` bring the total to 667. The rational-gate audit and its [333-row input worksheet](../lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv) retain their relative paths.
+
+Run `python ops/atlas/verify_derivation_sources.py` at the repository root to compare the working sources with their original Git blobs and replay the 337 recovered-source SHA-256 entries. The external source map and paper inventory are read at their capture revision, `3445e56f`. The native DAG lists the active Lean receipts. Where the relocation table already binds an older registered receipt, its successor lives under `evidence/source_layout/`.
+
+The LGGR custody checks recover the historical Rust implementations by restoring the original spelling of quoted Lean paths. The [paired test digests](../operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv) identify the historical and current test programs wherever a custody manifest binds the test source itself. Their manifests retain the original hashes. The [native replay receipts](derivations/integration/verification/evidence/gated_execution_receipts/current/) record the enabled suites against their current inputs.
+
+The [TFQM DAG](derivations/tfqm/) can also be replayed with its original relative paths. Run `git archive --output=tfqm-dag.zip 5644280510ac1d984746fdd5a947d2436e9efcb1:dag/derivations/tfqm` from the repository.
+
+The [finite-QM core](derivations/10_finite_qm_core/) includes the intake dossiers and four source papers. [WDP](derivations/06_wdp/) includes its presentation evidence. The [architecture review](derivations/architecture_review/README.md) records which material supports a DAG checkpoint or clock obligation and links to the original integration reviews.
+
 ## Numbered folders and replay evidence
 
 The active L1-to-L2, finite-QM structure, Majorana, and computation derivations live under
 `08_l1_to_l2`, `16_finite_qm_structure`, `28_majorana`, and `29_computation`.
 The [path table](derivation_layout.tsv) maps names from Omega revision
 `714354738eb95173dda0672fcc150c34e061dfdf` to the current files and records their original Git blob IDs.
-A search for an earlier path in the [file index](../atlas/derivation_files.html) locates its current edition.
+The [path table](derivation_layout.tsv) gives the destination for each retired path on this branch. The [file index](../atlas/derivation_files.html) is tied to its published revision. To generate the index and offline ZIP for the checked-out revision, run `python -B ops/atlas/refresh_wall_atlas.py --revision HEAD --zip omega-codex-wall-atlas.zip`.
 
 The 43 Majorana entries with identical content share a current path. In four other Majorana entries the
 two versions differ. One finite-QM pair differs in its line endings. For each of those five pairs, the table
@@ -15,8 +29,7 @@ numbered folder. Run transcripts, source editions, manifests, and program fixtur
 distinct physical names even when they have the same Git blob. Expand a file in the index to see those names.
 
 Derivation Markdown lives in its topic or named dossier. Native receipts and run outputs are grouped in
-the owning topic's or dossier's `evidence/` folder. Five interdependent F2 replay packages retain their
-bound paths. These are `f2_interval_domain`, `f2_fundamental_calculus`, `f2_dyadic_schedules`,
+the owning topic's or dossier's `evidence/` folder. Five interdependent F2 replay packages retain the paths in their original receipts. Their readers resolve relocated Lean inputs through the path table. These are `f2_interval_domain`, `f2_fundamental_calculus`, `f2_dyadic_schedules`,
 `f2_minimum_polynomial`, and `f2_score_bounds`. Six targets of links inside byte-pinned research documents also retain their original paths, so their links open in a checkout. Source archives and recorded package structures keep
 their original relative paths. The file index includes the contents of all of these folders.
 

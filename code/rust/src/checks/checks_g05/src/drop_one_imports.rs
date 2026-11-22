@@ -6,7 +6,7 @@
 //! Sources (read-only references, reconstructed from the stated claims; no legacy data
 //! file is loaded and nothing is copied):
 //! - TFQM 127b1519ded2786543d727ecb666dcdf079c1795,
-//!   dag/derivations/10_finite_qm_core/sources/foundational_derivation_closure_finite_map.md
+//!   dag/derivations/10_finite_qm_core/foundational_derivation_closure_finite_map.md
 //!   part (b): five countermodels M_-207 .. M_-211 for five diagnostic predicates and the
 //!   claim that their admission matrix is False on the 5 diagonal entries and True on the
 //!   20 off-diagonal ones.

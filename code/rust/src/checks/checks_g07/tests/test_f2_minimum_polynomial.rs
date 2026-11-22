@@ -1,10 +1,12 @@
 //! Checked minimum and Horner addendum with the original exact rational table.
+use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Compiled, TempDir, run_captured};
 use codex_check_common::{repo_root, sha256_hex};
 use omega_codex_kernels::spine::information::ordered_field_calculus::comparison_text;
 use std::{env, fs, path::Path, process::Command, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_minimum_polynomial";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/f2_minimum_polynomial";
 const SOURCE: &str = "lean4/WitnessedDifference/F2/MinimumPolynomial.lean";
 const MODULE: &str = "F2MinimumPolynomial";
 const THEOREMS: &[&str] = &[
@@ -41,7 +43,7 @@ fn source_custody() {
     for entry in manifest["inputs"].as_array().unwrap() {
         let path = entry["path"].as_str().unwrap();
         assert_eq!(
-            sha256_hex(&fs::read(root.join(path)).unwrap()),
+            sha256_hex(&fs::read(recorded_path(&root, path)).unwrap()),
             entry["sha256"].as_str().unwrap(),
             "{path}"
         );
@@ -110,7 +112,7 @@ fn proofs_and_ordered_rational_replay() {
             dir,
             &[
                 "--run",
-                &format!("{DIR}/Oracle.lean"),
+                &format!("{LEAN_DIR}/Oracle.lean"),
                 table.to_str().unwrap(),
             ],
         )

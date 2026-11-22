@@ -1,6 +1,6 @@
 # Sixteen grade-one derivations
 
-The second Agent 4 batch closes sixteen rows. Twelve theorems are registered in one scoped Lean module. Four more rows match earlier registered proofs and have independent statements that check the numerical values or hypotheses cited by the intake. The table gives the owner, theorem names and receipt path for each row. [Registration table](results.tsv) · [New proofs](../../../../lean4/Reasoning/FiniteRecoveryChecks.lean) · [Existing-proof matches](Matches.lean)
+The second Agent 4 batch closes sixteen rows. Twelve theorems are registered in one scoped Lean module. Four more rows match earlier registered proofs and have independent statements that check the numerical values or hypotheses cited by the intake. The table gives the owner, theorem names and receipt path for each row. [Registration table](results.tsv) · [New proofs](../../../../lean4/Reasoning/FiniteRecoveryChecks.lean) · [Existing-proof matches](../../../../lean4/DerivationSources/integration/grade_one_agent_4/Matches.lean)
 
 | Targets | Checked result and source |
 | --- | --- |
@@ -23,7 +23,7 @@ Run these commands from the repository root with the pinned Lean and Rust toolch
 ```sh
 cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module Reasoning.FiniteRecoveryChecks --verify-receipt dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json
 lake build Reasoning.FiniteReadoutLaws Reasoning.ThreeValuedSemantics Reasoning.PresentationObligations
-lake env lean dag/derivations/integration/grade_one_agent_4/Matches.lean
+lake env lean lean4/DerivationSources/integration/grade_one_agent_4/Matches.lean
 ```
 
 The twelve new theorem declarations use only the kernel dependencies listed per name in the receipt. Among the four matches, translation uses `propext`, the two direct numerical and truth-table matches use no axioms, and the graph result uses `propext` and `Quot.sound`. [Source-bound receipt and dependency census](FiniteRecoveryChecks.json)

@@ -4,10 +4,10 @@
   "source_sha256": "d1654067eef89d12b7873cfdd5aa5f2a3d6b3ec945fc1efd2f2fa31b28d99537",
   "direct_imports": {
     "lean4/tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82",
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec"
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
+    "lean4/DerivationSources/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean": "ae143c0e9942f083c10cb45fb511fdd0f434bbae40574d6b0f53647b71979aec",
     "lean4/tfqm/Imported/OperatorLifts/Lifts.lean": "3ea819f651d74f0f8ab63d4cedb40e89a4c1719ebfd304cc5f301f8ceccc3f82"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
@@ -60,5 +60,5 @@
     ]
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "cb562fda14dfc32e17df9a6db0e6a5d96c290f96275b965855620d2b1b4f2c9f"
+  "scoped_lakefile_sha256": "b3c44a16f34ec2f425d132a345b7154673876c1dd45f51bac54a3b736378d76e"
 }

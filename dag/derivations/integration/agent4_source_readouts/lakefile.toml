@@ -17,7 +17,7 @@ roots = [
 
 [[lean_lib]]
 name = "RegimeSources"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4"
 roots = [
   "Derivation.Apartness",
   "Derivation.Attachment",
