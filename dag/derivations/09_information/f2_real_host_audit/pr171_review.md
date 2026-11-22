@@ -28,7 +28,7 @@ All commands in the audit README were rerun at the reviewed head:
 | --- | --- |
 | Full pinned `lake build` | PASS, 434 jobs |
 | `CompatibilityProbe.lean` | PASS; five axiom reports exactly match the committed output |
-| `RejectedHosts.lean` | PASS; all three expected errors matched |
+| `../../../../lean4/DerivationSources/09_information/f2_real_host_audit/RejectedHosts.lean` | PASS; all three expected errors matched |
 | LocalCalculus and ActivationScore receipts | Both PASS with `--verify-receipt` |
 | Rust `test_f2_calculus`, `OMEGA_TEST_LEAN_MUTATIONS=1` | 5 passed, 0 failed, 0 ignored; 10 rejected Lean mutants, 48 agreed rows, 16 rejected corrupt tables |
 | DAG validator | PASS: 580 nodes, 372 registered modules, 10,048 registered theorems; validator itself executes no Rust suites |

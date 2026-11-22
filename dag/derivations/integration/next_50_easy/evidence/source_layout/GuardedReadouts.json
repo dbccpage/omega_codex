@@ -1,0 +1,120 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GuardedReadouts.lean",
+  "source_sha256": "1144a7dc886bdeb4dc8ef57ca66ca9ab62579940067bff764f9222545dc9cafa",
+  "direct_imports": {
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean": "f59ab72fb94725357472140fab51058e94b06b335f7c201fc501df9d8b8a59a1",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean": "b164133df00cf331130fe078556134c096979e567c90ead7e9364cc568bcd6aa",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+    "lean4/WitnessedDifference/LggrIGlobalFailure.lean": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed"
+  },
+  "import_closure": {
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean": "3519b757605bf025fcf513c0970de4fe9eb5b16c4977f574254ff0924c482055",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Completion.lean": "56a1f32d09e2ea03d5c8a275c29107c250e6617537e92b052b0a98152124b0bc",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean": "785fc9d39f17bfc2257bd0076e75b916fc66c17992cbcf9aec678bd13c1b0e2f",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/CountTransport.lean": "027382c59c28fd122f9182b18138bc5bedcee654990e497631475003c62e17ca",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Erasure.lean": "1e49d258a52b7b42f2649ef91a0b3ee0686b3a2bb4c727db06098400755e801e",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/FormRenaming.lean": "2d9942d474830fe6f6f7f92d42379e6dd50dc6b2e552d0a02aa442eddd407b68",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Inertia.lean": "cc8cc00c5d4ea3f73b980f0136ebd6c91b8d0412a0006630b8c4847d4946b81e",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Initiality.lean": "f59ab72fb94725357472140fab51058e94b06b335f7c201fc501df9d8b8a59a1",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCanon.lean": "b164133df00cf331130fe078556134c096979e567c90ead7e9364cc568bcd6aa",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/IsoCollapse.lean": "9804291ec3377c1ed3e1ad1470e8412c8f49645cc257e306583e88a043382a1a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Minimality.lean": "33bdfdeae38076f9f57d9b6f65bab7ed4657108fd4ffe3bd9d93409c926fdc3e",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean": "bf8129032ba563c82f951b085ec9af606335a7573b9527c3c08df0651ead7284",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PrimDiff.lean": "a2fd261439d70c2522ea4419029865870745df07ce2a1532cedde7c45a36890b",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean": "fa2ce279dee5083385fbcb87781800c834061520db121803f69ae0da51bee532",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean": "a9be4e9273923134ae0bbba3689e57ff28c3fb3b6806bd90e4482ffb7fe77e65",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Represented.lean": "3933ec8d68dca7d010a2e12f71c7cb79b00dddddd7b71aefbcc0124599a5a843",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/TransitionTransport.lean": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+    "lean4/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+    "lean4/WitnessedDifference/LggrIGlobalFailure.lean": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed",
+    "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 22,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "count_positive_of_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guarded_ngd_lt_failures": [
+      "propext",
+      "Quot.sound"
+    ],
+    "dedup_load_bearing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "require_guard_load_bearing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "accept_guard_load_bearing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "budget_gate_load_bearing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "license_gate_load_bearing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "refusal_certificate_load_bearing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso_of_relabel_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_r_orig_branch1": [
+      "propext"
+    ],
+    "step_r_orig_branch2": [
+      "propext"
+    ],
+    "cc_is_nf_orig": [
+      "propext"
+    ],
+    "aa_is_nf_orig": [
+      "propext"
+    ],
+    "r_orig_not_joinable": [
+      "propext"
+    ],
+    "detector_adequacy_rejects_constant_detectors": [],
+    "constant_pass_detector_is_total": [],
+    "constant_pass_detector_not_adequate": [],
+    "eight_clause_fidelity_does_not_certify_constant_detector": [],
+    "finite_bool_fidelity_adequacy_separation": [
+      "propext"
+    ],
+    "scalar_max_fails_quotient_descent": [],
+    "observer_relative_monotonicity": [
+      "propext"
+    ],
+    "observer_relativity_asymmetry": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

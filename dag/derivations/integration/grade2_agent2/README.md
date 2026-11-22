@@ -6,63 +6,63 @@ The three receipts cover 64 declarations. Each lists the transitive axioms for e
 
 ### OWE-4295
 
-The all-five-true lift coexists with the Boolean triple (true,true,false). The local product is 1, the global reading is 0 and the defect is −1. DER-24295. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L92) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
+The all-five-true lift coexists with the Boolean triple (true,true,false). The local product is 1, the global reading is 0 and the defect is −1. DER-24295. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L92) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
 
 ### OWE-4296
 
-Licensing is equivalent to source obstruction, new carrier, replay, residual reduction and closure preservation all being true. DER-24296. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L27) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
+Licensing is equivalent to source obstruction, new carrier, replay, residual reduction and closure preservation all being true. DER-24296. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L27) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
 
 ### OWE-4297
 
-Setting any one of the five lift fields false suffices for refusal. A carrier change alone fails the replay test. DER-24297. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L64) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
+Setting any one of the five lift fields false suffices for refusal. A carrier change alone fails the replay test. DER-24297. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L64) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_39_epk_lift_gate.lean)
 
 ### OWE-4298
 
-The terminal packet carries an equality to the classifier’s terminalize result at the same quotient point. DER-24298. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L169) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
+The terminal packet carries an equality to the classifier’s terminalize result at the same quotient point. DER-24298. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L169) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
 
 ### OWE-4299
 
-A spine with a certificate yields exact repair and an admissible witnessed exact repair at that point. DER-24299. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L181) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
+A spine with a certificate yields exact repair and an admissible witnessed exact repair at that point. DER-24299. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L181) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
 
 ### OWE-4300
 
-Readiness fails exactly for repaired boundary and absent certificate. A blocked boundary and a certified repaired boundary both pass. DER-24300. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L206) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
+Readiness fails exactly for repaired boundary and absent certificate. A blocked boundary and a certified repaired boundary both pass. DER-24300. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L206) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
 
 ### OWE-4301
 
-Spine readiness gives a blocked or repaired packet together with replay, reduced residual and preserved closure. DER-24301. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L222) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
+Spine readiness gives a blocked or repaired packet together with replay, reduced residual and preserved closure. DER-24301. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L222) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
 
 ### OWE-4302
 
-Missing source obstruction or missing new carrier refutes readiness through the very same lift predicate. DER-24302. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L245) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
+Missing source obstruction or missing new carrier refutes readiness through the very same lift predicate. DER-24302. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L245) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
 
 ### OWE-4303
 
-A raw Nat reading unequal on equivalent representatives cannot be the pullback of a quotient classifier’s Phi. DER-24303. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L145) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
+A raw Nat reading unequal on equivalent representatives cannot be the pullback of a quotient classifier’s Phi. DER-24303. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L145) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
 
 ### OWE-4304
 
-The repaired decision occurs exactly when policy, rule, budget and admissible witness are all present. DER-24304. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L159) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
+The repaired decision occurs exactly when policy, rule, budget and admissible witness are all present. DER-24304. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L159) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/archive/core/core_l025_41_primitive_spine_summary_gate.lean)
 
 ### OWE-4358
 
-The final three conjuncts of the recovered firewall give zero packet authority, exclude authority-valued operation trees, and refuse comparison for an undeclared sheaf map. DER-24358. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L293) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean)
+The final three conjuncts of the recovered firewall give zero packet authority, exclude authority-valued operation trees, and refuse comparison for an undeclared sheaf map. DER-24358. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L293) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/FiniteConsequences.lean)
 
 ### OWE-4560
 
-Four legal forms decode. Empty fuel, unknown profile, stale boundary, extra port field, ill-typed child and duplicate, out-of-range or Boolean indices all refuse. DER-24560. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L299) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
+Four legal forms decode. Empty fuel, unknown profile, stale boundary, extra port field, ill-typed child and duplicate, out-of-range or Boolean indices all refuse. DER-24560. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L299) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
 
 ### OWE-4561
 
-Gate 14 refuses a byte mismatch, dropped coordinate or coordinate-set change. Projection to bottom uses the stated trust-boundary hypotheses. DER-24561. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L323) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
+Gate 14 refuses a byte mismatch, dropped coordinate or coordinate-set change. Projection to bottom uses the stated trust-boundary hypotheses. DER-24561. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L323) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
 
 ### OWE-4562
 
-The finite lookup and index-of equations yield both permutation round trips. Neither theorem uses Classical.choice. DER-24562. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L331) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
+The finite lookup and index-of equations yield both permutation round trips. Neither theorem uses Classical.choice. DER-24562. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L331) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
 
 ### OWE-4563
 
-The decoded external colours match the profile and postorder labels enumerate the range beginning at zero. DER-24563. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L335) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
+The decoded external colours match the profile and postorder labels enumerate the range beginning at zero. DER-24563. [Lean](../../../../lean4/GradeTwo/AgentTwo.lean#L335) · [Checked declarations](AgentTwo.json) · [Intake source](../../../../lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/NativeModelBridge.lean)
 
 ### OWE-4876
 

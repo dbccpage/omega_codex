@@ -5874,11 +5874,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0553 to DER-158.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0553.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_kernel_join_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/wdp_kernel_join_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_kernel_join_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/evidence/lean_receipts/wdp_kernel_join_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_kernel_join_mutations.py.
@@ -17291,11 +17291,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test applying local_to_global_confluence to the DER-31 and DER-35 step relations.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-31 and DER-35.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for M3_step_history_dynamics.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration and DAG validation for dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against 19L57G1 InternalQuotienting.lean.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_local_to_global_confluence_mutations.py.
@@ -18193,12 +18193,12 @@ Missing tests and existing tests are counted apart. An adversary item that names
 - **Current Coverage**: 66 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/tests/presentation/observers.rs']`
 
 **Key Adversarial Vulnerabilities**:
-- Formal limitation: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp_presentation/...
+- Formal limitation: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp/evidence/lean...
 - Prose vs code gap: code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a d...
 - Admissions dependency: Relies on unpriced inputs ['S0_lean_core_host', 'M3_step_history_dynamics'].
 
 **Adversary 1 Findings (Formal Soundness & Prose)**:
-- *Soundness*: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp_presentation/evidence/lean_receipts/omega_codex_presentation_verification.json).
+- *Soundness*: 66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_presentation_verification.json).
 - *Prose vs Code*: code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a declared enumeration (37380 cases); behavioral.rs and rewriting.rs are adapters for DER-39 and DER-89 only. Rust operation counts are counts of that code, not Lean theorems.
 - *Boundaries & Assumptions*: Finite carriers Fin n and Fin m, a finite context list cs, decidable readout equality; Same needs cs to list every context. lookupBudget is a supplied accounting expression and price_total an inequality about it, not a measured count. The coarsest-compression theorem takes a section as data. No lower bound on the n*m price.
 
@@ -18214,7 +18214,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] a seam test instantiating Presentation for the DER-40 and DER-41 systems.
 - [Adversary 2 - Mechanization] Seam tests instantiating Presentation for DER-40 and DER-41.
-- [Adversary 2 - Mechanization] Receipt integration on dag/derivations/06_wdp_presentation/evidence/lean_receipts/omega_codex_presentation_verification.json through the gated recorder.
+- [Adversary 2 - Mechanization] Receipt integration on dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_presentation_verification.json through the gated recorder.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] a gated real-Lean mutation suite for OmegaCodex.Presentation with a schema/2 receipt.
@@ -26778,7 +26778,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The historical obligation links to DER-10002 and DER-10008 and the corresponding Lean receipt.
 - *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10002 and DER-10008 to OWE-3387.
-- *Boundaries & Assumptions*: Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- *Boundaries & Assumptions*: Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -26815,7 +26815,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The historical obligation links to DER-10010 and the corresponding Lean receipt.
 - *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10010 to OWE-3388.
-- *Boundaries & Assumptions*: Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- *Boundaries & Assumptions*: Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -26852,7 +26852,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The historical obligation links to DER-10009 and the corresponding Lean receipt.
 - *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10009 to OWE-3389.
-- *Boundaries & Assumptions*: Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- *Boundaries & Assumptions*: Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -39027,7 +39027,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The historical obligation links to DER-10007 and the corresponding Lean receipt.
 - *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10007 to OWE-4546.
-- *Boundaries & Assumptions*: Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- *Boundaries & Assumptions*: Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -39064,7 +39064,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The historical obligation links to DER-10011 and the corresponding Lean receipt.
 - *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10011 to OWE-4547.
-- *Boundaries & Assumptions*: Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- *Boundaries & Assumptions*: Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -39101,7 +39101,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Adversary 1 Findings (Formal Soundness & Prose)**:
 - *Soundness*: The historical obligation links to DER-10012 and the corresponding Lean receipt.
 - *Prose vs Code*: A checked result supplies the evidence on the extends_to link from DER-10012 to OWE-4548.
-- *Boundaries & Assumptions*: Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+- *Boundaries & Assumptions*: Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
 
 **Adversary 2 Findings (Mechanization & Integration)**:
 - *Mechanization*: The checked discharge carries the relevant mechanization.
@@ -63359,11 +63359,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting DER-43 to DER-118.
 - [Adversary 2 - Mechanization] Upstream integration tests from DER-43.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_universal_image_descent_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_universal_image_descent_mutations.py.
@@ -66046,11 +66046,11 @@ Missing tests and existing tests are counted apart. An adversary item that names
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Seam test connecting TFQ-0645 to DER-163.
 - [Adversary 2 - Mechanization] Upstream integration tests from TFQ-0645.
-- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json.
+- [Adversary 2 - Mechanization] Receipt integration tests on dag/derivations/06_wdp/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json.
 - [Adversary 2 - Mechanization] Admission integration tests for S0_lean_core_host.
 
 **Missing End-to-End Tests**:
-- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp_presentation/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json.
+- [Adversary 1 - Formal Soundness] Receipt regeneration plus DAG validation run covering dag/derivations/06_wdp/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json.
 - [Adversary 2 - Mechanization] End-to-end receipt regeneration and verification.
 - [Adversary 2 - Mechanization] Cross-facet correspondence tests against the legacy source statements named in the docstring.
 - [Adversary 2 - Mechanization] Full mutation suite execution via tests/test_completion_relative_obstruction_mutations.py.

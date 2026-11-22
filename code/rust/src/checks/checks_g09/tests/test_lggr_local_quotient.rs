@@ -1,4 +1,7 @@
 //! Exact E4 source reuse, quotient correspondence and semantic mutants.
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
+use lggr_custody::input_path as recorded_path;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 const H: Harness = Harness {
@@ -82,13 +85,13 @@ fn e4_exact_proof_reuse_and_custody() {
         "5a132051a6ca5f44eed0d3e72c964d524b04208f"
     );
     let norm = |p: &str| {
-        std::fs::read_to_string(root.join(p))
+        std::fs::read_to_string(recorded_path(&root, p))
             .unwrap()
             .replace("\r\n", "\n")
     };
     for p in m["preserved_files"].as_array().unwrap() {
         assert_eq!(
-            sha256_hex(&std::fs::read(root.join(p["destination"].as_str().unwrap())).unwrap()),
+            sha256_hex(&std::fs::read(recorded_path(&root, p["destination"].as_str().unwrap())).unwrap()),
             p["sha256"].as_str().unwrap()
         );
     }
@@ -108,15 +111,12 @@ fn e4_exact_proof_reuse_and_custody() {
         "bridge_source_matches",
     ] {
         for p in m[key].as_array().unwrap() {
-            assert_eq!(
-                sha256_hex(norm(p["path"].as_str().unwrap()).as_bytes()),
-                p["sha256_lf"].as_str().unwrap()
-            );
+            lggr_custody::check_text(&root, p);
         }
     }
     let old = &m["earlier_omega_root"];
     assert_eq!(
-        sha256_hex(&std::fs::read(root.join(old["path"].as_str().unwrap())).unwrap()),
+        sha256_hex(&std::fs::read(recorded_path(&root, old["path"].as_str().unwrap())).unwrap()),
         old["sha256"].as_str().unwrap()
     );
     assert!(target.contains("OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness _ _ omega_exact_witness.1 omega_exact_witness.2.1"));

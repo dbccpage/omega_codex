@@ -3,10 +3,10 @@
   "source": "lean4/Reasoning/GradeOne/Stabilization.lean",
   "source_sha256": "ae8671365058923f9018de75b749f5ada76c79889dfddcd946d9374a9fb328fe",
   "direct_imports": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization/BoundedStabilization.lean": "ed224bdad3024df6bb5fa13680475af21dcc48f34d1a9feb9002044758e96792"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization/BoundedStabilization.lean": "ed224bdad3024df6bb5fa13680475af21dcc48f34d1a9feb9002044758e96792"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization/BoundedStabilization.lean": "ed224bdad3024df6bb5fa13680475af21dcc48f34d1a9feb9002044758e96792"
+    "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization/BoundedStabilization.lean": "ed224bdad3024df6bb5fa13680475af21dcc48f34d1a9feb9002044758e96792"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
@@ -20,5 +20,5 @@
     "stabilization_after_budget": []
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
-  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+  "scoped_lakefile_sha256": "57c9a83aa30c7604b95a5a23951cd541cc25220640277a90ec4fba5f22185acd"
 }

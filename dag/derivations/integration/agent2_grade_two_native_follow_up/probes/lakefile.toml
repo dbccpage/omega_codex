@@ -9,7 +9,7 @@ roots = ["Reasoning.GradeTwo.Agent2ProbeOwners", "Reasoning.AgentFour.Legacy.Cha
 
 [[lean_lib]]
 name = "BasicSource"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/19L57G1/lean4"
 roots = [
   "Derivation.Apartness",
   "Derivation.Attachment",
@@ -78,12 +78,12 @@ roots = [
 
 [[lean_lib]]
 name = "ExactProbeCoefficients"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4"
 roots = ["ExactRat"]
 
 [[lean_lib]]
 name = "ClassOperationsSource"
-srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+srcDir = "lean4/DerivationSources/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
 roots = ["ClassOperations"]
 
 [[lean_lib]]

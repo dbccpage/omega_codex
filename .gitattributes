@@ -177,14 +177,14 @@ dag/derivations/09_information/der_9126/helper_port/*_execution.txt -text -white
 # F4 raw execution evidence retains exact bytes.
 dag/derivations/09_information/der_9128/evidence/*.txt -text -whitespace
 dag/derivations/09_information/der_9128/evidence/*.log -text -whitespace
-dag/derivations/09_information/der_9128/evidence/PoeOracle.lean -text
+lean4/DerivationSources/09_information/der_9128/evidence/PoeOracle.lean -text
 dag/derivations/09_information/der_9128/evidence/comparison.tsv -text
 dag/derivations/09_information/der_9128/evidence/lean.json -text
 
 # F5 raw execution evidence retains exact bytes.
 dag/derivations/09_information/der_9129/evidence/*.txt -text -whitespace
 dag/derivations/09_information/der_9129/evidence/*.log -text -whitespace
-dag/derivations/09_information/der_9129/evidence/ExpertOracle.lean -text
+lean4/DerivationSources/09_information/der_9129/evidence/ExpertOracle.lean -text
 dag/derivations/09_information/der_9129/evidence/comparison.tsv -text
 dag/derivations/09_information/der_9129/evidence/lean.json -text
 
@@ -204,7 +204,7 @@ dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.jso
 /lake-manifest.json -text
 /dag/derivations/09_information/lggr_i_p3_reference_engine/api_inventory.json -text
 /dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json -text
-/dag/derivations/09_information/lggr_i_p3_reference_engine/P3Oracle.lean -text
+/lean4/DerivationSources/09_information/lggr_i_p3_reference_engine/P3Oracle.lean -text
 
 # Preserve the F2 minimum and polynomial proof and comparison bytes.
 /dag/derivations/09_information/f2_minimum_polynomial/** -text whitespace=cr-at-eol
@@ -508,7 +508,7 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /dag/derivations/36_foc035_observer_presheaf/tfq_2517_ops_underdetermination.md -text
 /dag/derivations/integration/ready_intake_25/iso_replay.json -text
 /dag/derivations/integration/ready_intake_25/qi3_lean_replay.json -text
-/dag/derivations/integration/ready_intake_50/odd_characteristic/MubPrimePowerOddCharacteristic.lean -text
+/lean4/DerivationSources/integration/ready_intake_50/odd_characteristic/MubPrimePowerOddCharacteristic.lean -text
 /dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json -text
 
 # Pinned TFQM inputs for the finite probability and variety tests.
@@ -526,7 +526,7 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /lean4/ContinuumDerivationSpine.lean -text
 /dag/derivations/integration/tfqm/gleason_build_inputs/lean-toolchain -text
 /dag/derivations/integration/tfqm/gleason_build_inputs/lake-manifest.json -text
-/dag/derivations/integration/tfqm/gleason_build_inputs/lakefile.lean -text
+/lean4/DerivationSources/integration/tfqm/gleason_build_inputs/lakefile.lean -text
 /dag/derivations/evidence/lean_receipts/gleason_finite_model_receipt.json -text
 /dag/derivations/evidence/lean_receipts/gleason_continuum_shadow_receipt.json -text
 /dag/derivations/evidence/lean_receipts/gleason_continuum_development_receipt.json -text
@@ -549,7 +549,7 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 /dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md -text
 /dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md -text
 /dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md -text
-/dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md -text
+/dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md -text
 /dag/derivations/16_finite_qm_structure/sources/qm_060_superposition_as_the_quotient_fiber.md -text
 /dag/derivations/integration/legacy_2026-11-10/units/CW-05.map.json -text
 /dag/derivations/integration/legacy_2026-11-10/units/PFP-44.map.json -text
@@ -649,5 +649,10 @@ lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
 /dag/derivations/integration/grade_three_identification/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one_final/lakefile.toml text eol=lf
 /dag/derivations/integration/agent3_grade_one_final/*.tsv text eol=lf
+
+# Preserve the retained source editions and byte-pinned review drivers across checkouts.
+/lean4/DerivationSources/** -text -whitespace
+/lean4/Owe200/Review/** -text -whitespace
+/dag/derivations/10_finite_qm_core/finite_qm_guide_map.md whitespace=cr-at-eol
 /dag/derivations/integration/agent4_grade_two_genesis/lakefile.toml text eol=lf
 /dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv text eol=lf

@@ -1,12 +1,15 @@
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::expert_aggregation::{
     mixture_of_experts_pass as vote, product_of_experts_pass as hard, AggregationError as Error,
     VerdictInput as V,
 };
 use checks_g09::lean_mutation::{Harness, Mutation};
-use codex_check_common::{repo_root, sha256_hex};
+use codex_check_common::repo_root;
 use serde_json::Value;
 use std::{fs, process::Command};
 const DIR: &str = "dag/derivations/09_information/der_9129/evidence/";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/der_9129/evidence/";
 fn bits(xs: &[i128]) -> Vec<V> {
     xs.iter().copied().map(V::Integer).collect()
 }
@@ -168,7 +171,7 @@ fn exact_census_matches_actual_lean_and_rejects_corruption() {
         fs::write(&work, t).unwrap();
         let r = Command::new("lake")
             .args(["env", "lean", "--run"])
-            .arg(format!("{DIR}ExpertOracle.lean"))
+            .arg(format!("{LEAN_DIR}ExpertOracle.lean"))
             .arg(&work)
             .current_dir(&root)
             .output()
@@ -295,10 +298,7 @@ fn custody_retains_positioning_and_source_boundary() {
     )
     .unwrap();
     for x in c["inputs"].as_array().unwrap() {
-        assert_eq!(
-            sha256_hex(&fs::read(repo_root().join(x["path"].as_str().unwrap())).unwrap()),
-            x["sha256"].as_str().unwrap()
-        );
+        lggr_custody::check_bytes(&repo_root(), x);
     }
     assert_eq!(c["source_claim_status"], "Positioning");
     assert_eq!(c["empirical_dominance_claim"], false);

@@ -1,3 +1,4 @@
+use codex_check_common::recorded_path;
 use checks_g09::lggr_synthetic_figures::*;
 use serde_json::{json, Value};
 use std::{fs, path::PathBuf};
@@ -243,7 +244,7 @@ fn actual_lean_reuse_and_count_comparison() {
             "env",
             "lean",
             "--run",
-            "dag/derivations/09_information/lggr_i_p2_synthetic_figures/P2Oracle.lean",
+            "lean4/DerivationSources/09_information/lggr_i_p2_synthetic_figures/P2Oracle.lean",
         ])
         .current_dir(&root)
         .output()
@@ -335,7 +336,7 @@ fn preserved_sources_and_capture_bytes_match_custody() {
             .unwrap();
     assert_eq!(custody["lggr_deletion_eligible"], false);
     for item in custody["files"].as_array().unwrap() {
-        let b = fs::read(root.join(item["path"].as_str().unwrap())).unwrap();
+        let b = fs::read(recorded_path(&root, item["path"].as_str().unwrap())).unwrap();
         assert_eq!(b.len() as u64, item["bytes"].as_u64().unwrap());
         assert_eq!(
             format!("{:x}", Sha256::digest(&b)),
@@ -404,7 +405,7 @@ fn committed_export_and_cell_coverage_are_current() {
         );
     }
     for f in receipt["implementation_inputs"].as_array().unwrap() {
-        let b = fs::read(root.join(f["path"].as_str().unwrap())).unwrap();
+        let b = fs::read(recorded_path(&root, f["path"].as_str().unwrap())).unwrap();
         assert_eq!(
             format!("{:x}", Sha256::digest(&b)),
             f["sha256"].as_str().unwrap()

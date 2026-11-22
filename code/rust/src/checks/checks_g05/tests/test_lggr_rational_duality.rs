@@ -1,4 +1,5 @@
 //! C14: source/canonical runtime parity plus actual constructed-Q Lean execution.
+use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use num_traits::{Signed, Zero};
 use omega_codex_kernels::po::lggr_l1 as target;
@@ -50,11 +51,11 @@ pub fn q_from_json(v: &serde_json::Value) -> Result<Q, String> {
 pub fn q(i: i64) -> Q {
     Q::from_integer(num_bigint::BigInt::from(i))
 }
-const DIR: &str = "dag/derivations/09_information/lggr_rational_duality";
-const INPUTS_SHA: &str = "f5c411a78b701b0001956644cd29e29619998db17b4d1c1acb6d206520571fd6";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/lggr_rational_duality";
+const INPUTS_SHA: &str = "a8983ffe1f3a2c119132a89105f7e17b406efd962af8f762ae25848e79ab697b";
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/owe08_probe_registration/lggr_rational_duality_inputs.json"))
+    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_rational_duality_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(
@@ -65,7 +66,7 @@ fn verify_inputs() {
     let pins: serde_json::Value = serde_json::from_str(&raw).unwrap();
     for f in pins["files"].as_array().unwrap() {
         let p = f["path"].as_str().unwrap();
-        let b = fs::read(root.join(p)).unwrap();
+        let b = fs::read(recorded_path(&root, p)).unwrap();
         let b = if f["raw"] == true {
             b
         } else {
@@ -353,7 +354,7 @@ fn native_rational_proof_and_comparison() {
             .unwrap(),
         "canonical dependencies",
     );
-    let src = root.join(DIR).join("RationalDuality.lean");
+    let src = root.join(LEAN_DIR).join("RationalDuality.lean");
     let obj = scratch.join("RationalDuality.olean");
     let proof = success(
         lean(
@@ -361,7 +362,7 @@ fn native_rational_proof_and_comparison() {
             &scratch,
             &[
                 "-R",
-                DIR,
+                LEAN_DIR,
                 "-o",
                 obj.to_str().unwrap(),
                 src.to_str().unwrap(),
@@ -393,7 +394,7 @@ fn native_rational_proof_and_comparison() {
     let table = comparison_table();
     let table_path = scratch.join("comparison.tsv");
     fs::write(&table_path, &table).unwrap();
-    let oracle = format!("{DIR}/Oracle.lean");
+    let oracle = format!("{LEAN_DIR}/Oracle.lean");
     let run = success(
         lean(
             &root,

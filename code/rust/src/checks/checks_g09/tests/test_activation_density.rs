@@ -1,11 +1,13 @@
 //! Source-bound F3 numeric port: original NumPy capture, independent Lean software arithmetic.
+use codex_check_common::recorded_path;
 use checks_g09::activation_density::*;
 use codex_check_common::{repo_root, sha256_hex};
 use serde_json::Value;
 use std::{fs, process::Command};
 const DIR: &str = "dag/derivations/09_information/der_9127/numerical_port/";
+const LEAN_DIR: &str = "lean4/DerivationSources/09_information/der_9127/numerical_port/";
 fn read(p: &str) -> Vec<u8> {
-    fs::read(repo_root().join(format!("{DIR}{p}"))).unwrap()
+    fs::read(recorded_path(&repo_root(), format!("{DIR}{p}"))).unwrap()
 }
 fn spec() -> Value {
     serde_json::from_slice(&read("corpus.json")).unwrap()
@@ -248,7 +250,7 @@ fn lean_software_arithmetic_and_corruption_controls() {
         fs::write(&work, s).unwrap();
         let o = Command::new("lake")
             .args(["env", "lean", "--run"])
-            .arg(format!("{DIR}NumericOracle.lean"))
+            .arg(format!("{LEAN_DIR}NumericOracle.lean"))
             .arg(&work)
             .current_dir(&root)
             .output()
@@ -314,7 +316,7 @@ fn source_custody_and_honest_scope() {
     let c: Value = serde_json::from_slice(&read("source_custody.json")).unwrap();
     for item in c["inputs"].as_array().unwrap() {
         assert_eq!(
-            sha256_hex(&fs::read(repo_root().join(item["path"].as_str().unwrap())).unwrap()),
+            sha256_hex(&fs::read(recorded_path(&repo_root(), item["path"].as_str().unwrap())).unwrap()),
             item["sha256"].as_str().unwrap(),
             "{}",
             item["path"]

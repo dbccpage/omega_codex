@@ -1,4 +1,6 @@
 //! DER-364 source custody and real Lean statement-mutation checks.
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{Harness, Mutation};
 use codex_check_common::{repo_root, sha256_hex};
 
@@ -66,12 +68,12 @@ fn b2_source_custody_and_proof_dependencies() {
     )
     .unwrap();
     for entry in manifest["preserved_files"].as_array().unwrap() {
-        let bytes = std::fs::read(root.join(entry["destination"].as_str().unwrap())).unwrap();
+        let bytes = std::fs::read(lggr_custody::input_path(&root, entry["destination"].as_str().unwrap())).unwrap();
         assert_eq!(sha256_hex(&bytes), entry["sha256"].as_str().unwrap());
     }
     for entry in manifest["preserved_passages"].as_array().unwrap() {
         let text =
-            std::fs::read_to_string(root.join(entry["destination"].as_str().unwrap())).unwrap();
+            std::fs::read_to_string(lggr_custody::input_path(&root, entry["destination"].as_str().unwrap())).unwrap();
         let start = entry["destination_start_line"].as_u64().unwrap() as usize;
         let end = entry["destination_end_line"].as_u64().unwrap() as usize;
         let excerpt = text
@@ -86,12 +88,7 @@ fn b2_source_custody_and_proof_dependencies() {
         );
     }
     for entry in manifest["checked_inputs"].as_array().unwrap() {
-        let bytes = std::fs::read(root.join(entry["path"].as_str().unwrap())).unwrap();
-        let normalized = String::from_utf8(bytes).unwrap().replace("\r\n", "\n");
-        assert_eq!(
-            sha256_hex(normalized.as_bytes()),
-            entry["sha256_lf"].as_str().unwrap()
-        );
+        lggr_custody::check_text(&root, entry);
     }
     for name in ["source", "adapter"] {
         let receipt: serde_json::Value = serde_json::from_slice(

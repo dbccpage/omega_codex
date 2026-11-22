@@ -41,8 +41,8 @@ The 688-row comparison checks eight traces, 64 pairs, four quotient representati
 ## Evidence
 
 - [Lean](../../../lean4/WitnessedDifference/LggrIBoolKeyMinimality.lean), [receipt](der_9120/evidence/lean.json), [types and axioms](der_9120/evidence/theorem_types.txt).
-- [Source custody](der_9120/evidence/source_custody.json), [historical proof replay](der_9120/evidence/LegacyProofAudit.lean), [historical axiom log](der_9120/evidence/legacy_proof_audit.txt), [wording correction](der_9120/evidence/claim_correction.json).
-- [Rust](../../../code/rust/src/spine/information/lggr_bool_key.rs), [mutation/custody checks](../../../code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs), [comparison](der_9120/evidence/comparison.tsv), [Lean oracle](der_9120/evidence/E16Oracle.lean).
+- [Source custody](der_9120/evidence/source_custody.json), [historical proof replay](../../../lean4/DerivationSources/09_information/der_9120/evidence/LegacyProofAudit.lean), [historical axiom log](der_9120/evidence/legacy_proof_audit.txt), [wording correction](der_9120/evidence/claim_correction.json).
+- [Rust](../../../code/rust/src/spine/information/lggr_bool_key.rs), [mutation/custody checks](../../../code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs), [comparison](der_9120/evidence/comparison.tsv), [Lean oracle](../../../lean4/DerivationSources/09_information/der_9120/evidence/E16Oracle.lean).
 - [Numerical execution](der_9120/evidence/numerical_execution.json), [validation](der_9120/evidence/validation.json), [author review](der_9120/evidence/author_review.md), [gated execution](../integration/verification/evidence/gated_execution_receipts/test_lggr_bool_key.json).
 - [Atlas](../../../atlas/atlas.md), [ledger](../../../atlas/atlas_claim_ledger.md#der-9120), [DAG](../../derivation_dag.json), [spine](../../codex_spine.json).
 

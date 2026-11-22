@@ -123,7 +123,7 @@ def run (root tmp lean : FilePath) (client : Option FilePath) : IO Unit := do
   let coreSrc := sysroot / "src/lean"
   let archived := root / "lean4" / lifts
   let receipt := "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json"
-  checkOwners (root / "dag/derivations/integration/agent3_grade_one_fixtures/WORKSHEET.tsv") receipt
+  checkOwners (root / "lean4/DerivationSources/integration/agent3_grade_one_fixtures/WORKSHEET.tsv") receipt
   checkBlob (coreSrc / basic) "9722e2373e6d49b7ec3e635a6125af895c9940b0"
   checkBlob (coreSrc / lemmas) "deed71ffd85ff032cc36811c1f33775fa8f6c139"
   checkBlob archived "98898cc4d06e69a2275a6ee2235f801428c6ab53"
