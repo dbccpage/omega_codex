@@ -3,7 +3,10 @@
 //! module only: facets, classification, the Rust-mechanization rule and the refusals.
 
 use checks_g04::pyjson::{self, obj, s, J};
-use checks_g04::tripartite::{build_audit, check_hygiene, generate, AuditDeps, Options};
+use checks_g04::tripartite::{
+    build_audit, check_hygiene, generate, verify_rust_mechanization, AuditDeps, Options,
+    REQUIRED_RUST_FILES, REQUIRED_RUST_SYMBOLS, RUST_RECEIPT_REL,
+};
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 
@@ -102,7 +105,7 @@ fn classification_and_facets_on_a_small_dag() {
     assert_eq!(a.at("facets").at("mechanization").at("ungated_execution_evidence").as_str(), Some("NONE_RECORDED"));
     let b = node_of(&audit, "DER-B");
     assert_eq!(b.at("admissions_and_bridges").at("open_bridge_dependencies").str_list(), ["OWE-C"]);
-    assert!(b.at("non_perfection_reasons").arr()[0].as_str().unwrap().starts_with("Conditional on open bridge obligation(s): OWE-C."));
+    assert!(b.at("non_perfection_reasons").arr()[0].as_str().unwrap().starts_with("Conditional on terms supplied by OWE-C."));
     let c = node_of(&audit, "OWE-C");
     assert_eq!(c.at("non_perfection_reasons").str_list().len(), 3);
     assert!(md.contains("| `DER-A` | `CODE-DER-A` | `L0` | `A` | 1 | `code/rust/src/checks/k/src/bin/check_a.rs` | `docs/a.md` |"));
@@ -250,4 +253,118 @@ fn parity_with_recorded_python_run() {
         let at = md.lines().zip(want.lines()).position(|(a, b)| a != b).unwrap_or(0);
         panic!("Markdown differs at line {}:\n rust   {:?}\n python {:?}", at + 1, md.lines().nth(at), want.lines().nth(at));
     }
+}
+
+fn write_bound_kernel_fixture(name: &str) -> PathBuf {
+    let root = std::env::temp_dir().join(format!("checks_g04_rust_bound_{}_{name}", std::process::id()));
+    let _ = std::fs::remove_dir_all(&root);
+    let mut sha_entries: Vec<(&'static str, J)> = Vec::new();
+    for rel in REQUIRED_RUST_FILES {
+        let full = root.join(rel);
+        std::fs::create_dir_all(full.parent().unwrap()).unwrap();
+        let body = if rel == "code/rust/src/lib.rs" {
+            REQUIRED_RUST_SYMBOLS.join("\n") + "\n"
+        } else {
+            format!("# fixture content for {rel}\n")
+        };
+        std::fs::write(&full, body.as_bytes()).unwrap();
+        sha_entries.push((rel, s(&codex_check_common::sha256_hex(body.as_bytes()))));
+    }
+    let receipt = obj(vec![
+        ("verified", J::Bool(true)),
+        ("authority_effect", s("None")),
+        ("crate_name", s("omega_codex_kernels")),
+        ("debug_tests_passed", J::Bool(true)),
+        ("release_tests_passed", J::Bool(true)),
+        ("file_sha256", obj(sha_entries)),
+    ]);
+    let receipt_path = root.join(RUST_RECEIPT_REL);
+    std::fs::create_dir_all(receipt_path.parent().unwrap()).unwrap();
+    std::fs::write(&receipt_path, pyjson::dumps(&receipt, pyjson::indent(2))).unwrap();
+    root
+}
+
+#[test]
+fn rust_mechanization_positive_control_accepts_all_8_bound_files() {
+    let root = write_bound_kernel_fixture("pos");
+    let info = match verify_rust_mechanization(
+        &root,
+        &Options {
+            rust_dir: Some(root.join("code/rust")),
+            strict_rust: true,
+            ..Options::default()
+        },
+    ) {
+        Ok(info) => info,
+        Err(err) => panic!("complete 8-file bound receipt must validate: {err}"),
+    };
+    assert!(info.verified);
+    assert!(info.errors.is_empty(), "{:?}", info.errors);
+    std::fs::remove_dir_all(&root).unwrap();
+}
+
+#[test]
+fn rust_mechanization_negative_controls_detect_single_file_mutation() {
+    for (idx, target) in [
+        "code/rust/src/core/omega_codex_kernels/Cargo.toml",
+        "code/rust/Cargo.toml",
+        "code/rust/Cargo.lock",
+    ]
+    .iter()
+    .enumerate()
+    {
+        let root = write_bound_kernel_fixture(&format!("neg_{idx}"));
+        std::fs::write(root.join(target), b"# mutated single bound file\n").unwrap();
+        let err = match verify_rust_mechanization(
+            &root,
+            &Options {
+                rust_dir: Some(root.join("code/rust")),
+                strict_rust: true,
+                ..Options::default()
+            },
+        ) {
+            Ok(_) => panic!("mutating {target} must fail strict verification"),
+            Err(err) => err,
+        };
+        assert!(err.contains("SHA-256 digest mismatch"), "mutating {target} gave unexpected err: {err}");
+        std::fs::remove_dir_all(&root).unwrap();
+    }
+
+    let root = write_bound_kernel_fixture("neg_receipt_hash");
+    let rec_path = root.join(RUST_RECEIPT_REL);
+    let orig = std::fs::read_to_string(&rec_path).unwrap();
+    let expected_first_hash = codex_check_common::sha256_hex(b"# fixture content for code/rust/Cargo.toml\n");
+    let tampered = orig.replacen(&expected_first_hash, &"f".repeat(64), 1);
+    assert_ne!(tampered, orig);
+    std::fs::write(&rec_path, tampered).unwrap();
+    let err = match verify_rust_mechanization(
+        &root,
+        &Options {
+            rust_dir: Some(root.join("code/rust")),
+            strict_rust: true,
+            ..Options::default()
+        },
+    ) {
+        Ok(_) => panic!("tampered file_sha256 digest must fail strict verification"),
+        Err(err) => err,
+    };
+    assert!(err.contains("SHA-256 digest mismatch"), "{err}");
+    std::fs::remove_dir_all(&root).unwrap();
+}
+
+#[test]
+fn live_repository_kernel_receipt_validates_strictly() {
+    let root = codex_check_common::repo_root();
+    let info = match verify_rust_mechanization(
+        &root,
+        &Options {
+            strict_rust: true,
+            ..Options::default()
+        },
+    ) {
+        Ok(info) => info,
+        Err(err) => panic!("live rust_kernels_verification.json must strictly validate all 8 bound files: {err}"),
+    };
+    assert!(info.verified);
+    assert!(info.errors.is_empty(), "{:?}", info.errors);
 }

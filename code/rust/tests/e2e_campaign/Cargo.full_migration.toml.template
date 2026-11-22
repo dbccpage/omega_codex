@@ -14,6 +14,10 @@ doctest = false
 name = "tier3_cross_layer_stubs"
 path = "tests/tier3_cross_layer_stubs.rs"
 
+[[test]]
+name = "tier3_full_migration"
+path = "tests/tier3_full_migration.rs"
+
 [features]
 full_migration = []
 

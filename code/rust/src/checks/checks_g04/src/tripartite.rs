@@ -26,8 +26,17 @@ use crate::pyjson::{self, obj, py_repr, s, J};
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
 
-pub const REQUIRED_RUST_FILES: [&str; 6] = [
+pub const REQUIRED_RUST_TEST_SUITES: [&str; 4] = [
+    "code/rust/tests/unit/test_kernels_unit.rs",
+    "code/rust/tests/integration/test_wdp_po_integration.rs",
+    "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
+    "code/rust/tests/mutation/test_adversarial_mutations.rs",
+];
+
+pub const REQUIRED_RUST_FILES: [&str; 8] = [
     "code/rust/Cargo.toml",
+    "code/rust/Cargo.lock",
+    "code/rust/src/core/omega_codex_kernels/Cargo.toml",
     "code/rust/src/lib.rs",
     "code/rust/tests/unit/test_kernels_unit.rs",
     "code/rust/tests/integration/test_wdp_po_integration.rs",
@@ -389,7 +398,7 @@ pub fn build_audit(root: &Path, deps: &dyn AuditDeps, opts: &Options) -> Result<
                 items.push(("cargo_toml", s("code/rust/Cargo.toml")));
                 items.push(("lib_rs", s("code/rust/src/lib.rs")));
                 items.push(("receipt_file", s(RUST_RECEIPT_REL)));
-                items.push(("test_suites", strs(&REQUIRED_RUST_FILES[2..])));
+                items.push(("test_suites", strs(&REQUIRED_RUST_TEST_SUITES)));
             }
             if !rust_modules_present.is_empty() {
                 // the node's own `rust_modules` that exist on disk (presence only)

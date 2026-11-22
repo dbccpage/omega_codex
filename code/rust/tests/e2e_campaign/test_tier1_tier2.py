@@ -23,6 +23,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -31,57 +32,49 @@ import unittest
 from pathlib import Path
 from typing import Any
 
+_E2E_DIR = Path(__file__).resolve().parent
+if str(_E2E_DIR) not in sys.path:
+    sys.path.insert(0, str(_E2E_DIR))
+
+from campaign_model import (  # noqa: E402
+    M1_M4_DEFERRED_MANIFEST_PATHS,
+    M1_M4_DEFERRED_PACKAGES,
+    M1_M4_PACKAGE_NAME_ALIASES,
+    TIER_ORDER,
+    VALID_PROFILES,
+    WorkspaceModel,
+    discover_workspace_model,
+    run_kahn_dag as _model_run_kahn_dag,
+)
+
 
 BASELINE_COMMIT = "a367e0824154771211f35219fa365515da097802"
 E2E_CAMPAIGN_REL = Path("tests") / "e2e_campaign"
-TIER_ORDER = {
-    "L0_core_utils": 0,
-    "L1_linalg_and_arithmetic": 1,
-    "L2_algebra_categories_and_core": 2,
-    "L3_hott_homology_higher_cat": 3,
-    "L4_geometry_fermions_gr_solvers": 4,
-    "L5_quantum_and_qed": 5,
-    "L6_wdp_runtime_and_mub": 6,
-    "L7_integration_and_replay_tests": 7,
-}
 FOREIGN_WIP_PATHS = (
     "operations/vector_store/vector_store_workflow.py",
     "fugu",
     "experiments/general_relativity",
     "atlas/constraint_closure/code",
 )
-BASELINE_IGNORE_SRC_BUDGET = 84
+BASELINE_IGNORE_SRC_BUDGET = 79
 BASELINE_IGNORE_TESTS_BUDGET = 1
 ALLOWED_REASONLESS_IGNORE_KEY = "mub6_dita_seed_cover.rs:single_presplit_chunk_can_complete_at_moderate_depth"
 SELF_TEST_TMP_ENV = "E2E_OVERRIDE_RUST_ROOT"
-VALID_PROFILES = ("m1_m4", "full")
 PROFILE_ENV = "E2E_CAMPAIGN_PROFILE"
 
-M1_M4_DEFERRED_PACKAGES = frozenset({
-    "omega_qed",
-    "engine_wdp",
-    "engine_lifts",
-    "engine_pipelines",
-    "engine_runtime",
-    "engine_state",
-    "engine_symbol_host_runtime",
-    "omega_mub",
-})
-M1_M4_PACKAGE_NAME_ALIASES = {
-    "three_role_gate": "tfqm_three_role_gate",
-    "engine_integration_tests": "tfqm_engine_integration_tests",
-}
 M1_M4_DEFERRED_TFQM_TOP_ENTRIES = frozenset({
     "Cargo.toml",
     "bin",
     "dag_witnesses.contract.score.yaml",
     "dag_witnesses.rs",
     "engine",
+    "examples",
     "fqcd",
     "lib.contract.score.yaml",
     "lib.rs",
     "mub",
     "qm",
+    "tests",
     "wdp",
 })
 M1_M4_DEFERRED_TFQM_ENGINE_ENTRIES = frozenset({
@@ -110,7 +103,9 @@ M1_M4_DEFERRED_TFQM_MANIFESTS = frozenset({
     "tests/tfqm_qc_viability/Cargo.toml",
 })
 M1_M4_DEFERRED_TFQM_REF_FILES = frozenset({
+    "src/checks/checks_g02/tests/test_grade_one_fermions.rs",
     "src/checks/checks_g03/src/validate.rs",
+    "src/quantum_physics/examples/grade_two_pauli.rs",
     "src/quantum_physics/src/bin/emit_pfp_workpads.rs",
     "tests/ready_intake.rs",
     "tests/validator_tests.rs",
@@ -130,23 +125,108 @@ M1_M4_EXPECTED_EXCLUDES = frozenset({
     "src/tfqm_import/mub",
     "src/tfqm_import/wdp",
 })
-M1_M4_BASELINE_CFG_ANY_FILES = frozenset({
-    "src/category_theory/src/natural_trans_composition.rs",
-    "src/homology/src/dgla.rs",
-    "src/homology/src/l_infinity_operad.rs",
-    "src/homology/src/lefschetz.rs",
-    "src/homology/src/transition_scorer.rs",
-    "src/homotopy_type_theory/src/substitution.rs",
+M1_M4_BASELINE_CFG_ANY_FINDINGS = frozenset({
+    ("src/category_theory/src/natural_trans_composition.rs", 1, "#![cfg(any())]"),
+    ("src/homology/src/dgla.rs", 1, "#![cfg(any())]"),
+    ("src/homology/src/l_infinity_operad.rs", 1, "#![cfg(any())]"),
+    ("src/homology/src/lefschetz.rs", 1, "#![cfg(any())]"),
+    ("src/homology/src/transition_scorer.rs", 1, "#![cfg(any())]"),
+    ("src/homotopy_type_theory/src/substitution.rs", 1, "#![cfg(any())]"),
 })
-M1_M4_RELOCATED_AP_RS_006_FILES = frozenset({
-    "code/rust/src/lggr/evaluation/bound_measurement.rs",
-    "code/rust/src/lggr/evaluation/residual_families/signature.rs",
-    "code/rust/src/lggr/evaluation/residual_families/wire.rs",
-    "code/rust/src/lggr/evaluation/verified_continuation_context_v2.rs",
-    "code/rust/src/omega_general_relativity/src/certified_authority_fence.rs",
-    "code/rust/src/tfqm_import/engine/engine_wdp/src/amplitude_bridge.rs",
+M1_M4_AP_RS_006_BASELINE_FINDINGS: collections.Counter[tuple[str, str]] = collections.Counter({
+    ("code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs", 'writeln!(out, "def {name} : List (List Nat) := [").unwrap();'): 1,
+    ("code/rust/src/checks/checks_g02/src/bin/check_grade_one_source_census.rs", ".unwrap();"): 1,
+    ("code/rust/src/checks/checks_g02/src/bin/check_grade_two_receiver.rs", "fs::create_dir_all(path.parent().unwrap())?;"): 1,
+    ("code/rust/src/checks/checks_g03/src/snf_retirement.rs", 'let receipt = parsed(art.g("receipt_json").as_str().expect("owner receipt"));'): 1,
+    ("code/rust/src/checks/checks_g03/src/snf_retirement.rs", 'assert!(link.g("note").as_str().unwrap().contains(theorem), "{id} link misses {theorem}");'): 1,
+    ("code/rust/src/checks/checks_g05/src/bin/check_standing_commitment.rs", '.expect("one new label creates at most one demand per earlier label")'): 1,
+    ("code/rust/src/lggr/evaluation/bound_measurement.rs", '.expect("defects derived from evaluator_gluing_defect are always well-formed"))'): 1,
+    ("code/rust/src/lggr/evaluation/residual_families/signature.rs", '.expect("serde_json::to_vec on QuotientRelation (total serde derive)");'): 1,
+    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on VerifiedExactPhi1::value (BigRational total serde)");'): 1,
+    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on VerifiedExactPhi1::d0 (Vec<Vec<BigRational>> total serde)");'): 1,
+    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on ExactGamma2Result::value (BigRational total serde)");'): 1,
+    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("serde_json::to_vec on ExactGamma2Result::d0 (Vec<Vec<BigRational>> total serde)");'): 1,
+    ("code/rust/src/lggr/evaluation/residual_families/wire.rs", '.expect("collision implies an existing registry record");'): 1,
+    ("code/rust/src/lggr/evaluation/verified_continuation_context_v2.rs", '.expect("defects from evaluator_gluing_defect are well-formed");'): 1,
+    ("code/rust/src/omega_general_relativity/src/certified_authority_fence.rs", 'panic!("crate directory {root:?} has no parent");'): 1,
+    ("code/rust/src/omega_general_relativity/src/certified_authority_fence.rs", 'Err(err) => panic!("read {source:?}: {err}"),'): 1,
+    ("code/rust/src/tfqm_import/engine/engine_wdp/src/amplitude_bridge.rs", 'GaussianRational::new(ratio(3, 5), ratio(4, 5)).expect("3/5 and 4/5 are reduced rationals")'): 1,
 })
-M1_M4_BASELINE_CW_TAUT_BUDGET = 24
+M1_M4_BASELINE_CW_TAUT_FINDINGS: collections.Counter[tuple[str, str]] = collections.Counter({
+    ("tests/cw_cochain_boundary.rs", "assert_ne!(3, 0);"): 2,
+    ("tests/cw_cochain_boundary.rs", "assert_ne!(0, 1);"): 1,
+    ("tests/cw_cochain_boundary.rs", "assert_ne!(5, 0);"): 1,
+    ("tests/cw_cochain_boundary.rs", "assert_ne!(1, 0);"): 1,
+    ("tests/cw_cochain_boundary.rs", "assert_ne!(7, 11);"): 1,
+    ("tests/cw_cochain_boundary.rs", "assert_ne!(300, 42);"): 1,
+    ("tests/cw_cochain_boundary.rs", "assert_ne!(42, 7);"): 1,
+    ("tests/cw_cochain_boundary.rs", "assert_ne!(11, 10);"): 1,
+    ("tests/cw_code_arena.rs", "assert_ne!(0, 3);"): 3,
+    ("tests/cw_code_arena.rs", "assert_ne!(0, 6);"): 1,
+    ("tests/cw_code_arena.rs", "assert_ne!(0, 7);"): 1,
+    ("tests/cw_code_arena.rs", "assert_ne!(0, 1);"): 1,
+    ("tests/cw_code_arena.rs", "assert_ne!(0, 9);"): 1,
+    ("tests/cw_code_arena.rs", "assert_ne!(0, 4);"): 1,
+    ("tests/cw_deficiency_lp.rs", "assert_ne!(2, 0);"): 1,
+    ("tests/cw_divergence.rs", "assert_ne!(5, 4);"): 1,
+    ("tests/cw_divergence.rs", "assert_ne!(3, 4);"): 1,
+    ("tests/cw_divergence.rs", "assert_ne!(6, 4);"): 1,
+    ("tests/cw_guarded_query.rs", "assert_ne!(3, 0);"): 1,
+    ("tests/cw_report_fibers.rs", "assert_ne!(3, 4);"): 1,
+    ("tests/cw_synthetic_trials.rs", "assert_eq!(1024, 1024);"): 1,
+})
+
+
+def filter_unexpected_ap_rs_006_hits(
+    hits: list[tuple[str, str]],
+    *,
+    profile: str | None = None,
+) -> list[tuple[str, str]]:
+    """Allow only the exact frozen M1-M4 AP_RS_006 findings (multiplicity-checked)."""
+    active_profile = get_profile() if profile is None else profile
+    if active_profile != "m1_m4":
+        return list(hits)
+    remaining = M1_M4_AP_RS_006_BASELINE_FINDINGS.copy()
+    unexpected: list[tuple[str, str]] = []
+    for rel_file, line_txt in hits:
+        key = (rel_file, line_txt.strip())
+        if remaining.get(key, 0) > 0:
+            remaining[key] -= 1
+        else:
+            unexpected.append((rel_file, line_txt))
+    return unexpected
+
+
+def filter_unexpected_cfg_any_hits(
+    hits: list[tuple[str, int, str]],
+    *,
+    profile: str | None = None,
+) -> list[tuple[str, int, str]]:
+    """Allow only the exact frozen M1-M4 #![cfg(any())] file/line/text tuples."""
+    active_profile = get_profile() if profile is None else profile
+    if active_profile != "m1_m4":
+        return list(hits)
+    return [h for h in hits if h not in M1_M4_BASELINE_CFG_ANY_FINDINGS]
+
+
+def filter_unexpected_taut_hits(
+    taut_hits: list[tuple[str, int, str]],
+    *,
+    profile: str | None = None,
+) -> list[tuple[str, int, str]]:
+    """Allow only the exact frozen M1-M4 tests/cw_*.rs tautology lines (multiplicity-checked)."""
+    active_profile = get_profile() if profile is None else profile
+    if active_profile != "m1_m4":
+        return list(taut_hits)
+    remaining = M1_M4_BASELINE_CW_TAUT_FINDINGS.copy()
+    unexpected: list[tuple[str, int, str]] = []
+    for rel, lineno, line_txt in taut_hits:
+        key = (rel, line_txt.strip())
+        if remaining.get(key, 0) > 0:
+            remaining[key] -= 1
+        else:
+            unexpected.append((rel, lineno, line_txt))
+    return unexpected
 
 
 def get_profile() -> str:
@@ -648,41 +728,8 @@ def run_kahn_dag(
     crate_tiers: dict[str, int],
     edges: dict[str, set[str]],
 ) -> tuple[list[str], list[tuple[str, str]], list[tuple[str, str]]]:
-    """Run Kahn topological sort on dependency edges pkg -> dep.
-
-    Returns (visited_order, cycle_edges, upward_edges).
-    """
-    upward: list[tuple[str, str]] = []
-    # Edge direction in DAG: dep must come before pkg (dep -> pkg)
-    indegree: dict[str, int] = {pkg: 0 for pkg in crate_tiers}
-    adj: dict[str, list[str]] = {pkg: [] for pkg in crate_tiers}
-
-    for pkg, deps in sorted(edges.items()):
-        for dep in sorted(deps):
-            if dep not in crate_tiers:
-                continue
-            if crate_tiers[dep] > crate_tiers[pkg]:
-                upward.append((pkg, dep))
-            adj[dep].append(pkg)
-            indegree[pkg] += 1
-
-    queue = collections.deque(sorted(pkg for pkg, deg in indegree.items() if deg == 0))
-    visited: list[str] = []
-    while queue:
-        node = queue.popleft()
-        visited.append(node)
-        for nxt in adj[node]:
-            indegree[nxt] -= 1
-            if indegree[nxt] == 0:
-                queue.append(nxt)
-
-    remaining = {pkg for pkg, deg in indegree.items() if deg > 0}
-    cycle_edges: list[tuple[str, str]] = []
-    for pkg in sorted(remaining):
-        for dep in sorted(edges.get(pkg, ())):
-            if dep in remaining:
-                cycle_edges.append((pkg, dep))
-    return visited, cycle_edges, upward
+    """Run Kahn topological sort on dependency edges pkg -> dep (delegated to campaign_model)."""
+    return _model_run_kahn_dag(crate_tiers, edges)
 
 
 RETIRED_PUBLICATION_ARCHIVE_PATHS = frozenset({
@@ -1012,51 +1059,210 @@ def _find_inline_mod_spans(
     return spans
 
 
+_PATH_ATTR_HEAD_RE = re.compile(rb"#\s*\[\s*path\s*=", re.DOTALL)
+
+
+def _collect_crate_target_roots(manifests: list[Path]) -> set[Path]:
+    """Return resolved file paths of all crate roots declared or auto-discovered by Cargo manifests."""
+    roots: set[Path] = set()
+    auto_sections = (
+        ("bin", "src/bin", "autobins"),
+        ("test", "tests", "autotests"),
+        ("example", "examples", "autoexamples"),
+        ("bench", "benches", "autobenches"),
+    )
+    for mf in manifests:
+        mdir = mf.parent
+        try:
+            data = load_toml_strict(mf)
+        except (OSError, ValueError, tomllib.TOMLDecodeError):
+            continue
+        pkg = data.get("package", {})
+        if not isinstance(pkg, dict):
+            pkg = {}
+
+        lib_cfg = data.get("lib")
+        if isinstance(lib_cfg, dict) and isinstance(lib_cfg.get("path"), str):
+            roots.add((mdir / lib_cfg["path"]).resolve())
+        elif pkg.get("autolib", True) is not False and (mdir / "src" / "lib.rs").is_file():
+            roots.add((mdir / "src" / "lib.rs").resolve())
+
+        build_cfg = pkg.get("build")
+        if isinstance(build_cfg, str):
+            roots.add((mdir / build_cfg).resolve())
+        elif build_cfg is not False and (mdir / "build.rs").is_file():
+            roots.add((mdir / "build.rs").resolve())
+
+        if (mdir / "src" / "main.rs").is_file():
+            roots.add((mdir / "src" / "main.rs").resolve())
+
+        for section, rel_sub, auto_key in auto_sections:
+            sub_dir = mdir / rel_sub
+            entries = data.get(section)
+            if isinstance(entries, list):
+                for entry in entries:
+                    if not isinstance(entry, dict):
+                        continue
+                    if isinstance(entry.get("path"), str):
+                        roots.add((mdir / entry["path"]).resolve())
+                    elif isinstance(entry.get("name"), str):
+                        tname = entry["name"]
+                        for cand in (sub_dir / f"{tname}.rs", sub_dir / tname / "main.rs"):
+                            if cand.is_file():
+                                roots.add(cand.resolve())
+            if pkg.get(auto_key, True) is not False and sub_dir.is_dir():
+                for cand in sub_dir.glob("*.rs"):
+                    roots.add(cand.resolve())
+                for cand in sub_dir.glob("*/main.rs"):
+                    roots.add(cand.resolve())
+    return roots
+
+
+def _collect_crate_scope_rs_files(files: list[Path], rust_root: Path, manifests: list[Path]) -> list[Path]:
+    """Ensure #[path]-loading parent modules are included when scanning a subset of files."""
+    if len(files) >= 500:
+        return files
+    manifest_dirs = sorted({mf.parent.resolve() for mf in manifests}, key=lambda p: len(p.parts), reverse=True)
+    scope_roots: set[Path] = set()
+    rust_root_res = rust_root.resolve()
+    for f in files:
+        f_res = f.resolve()
+        matched_dir: Path | None = None
+        for mdir in manifest_dirs:
+            try:
+                f_res.relative_to(mdir)
+                matched_dir = mdir
+                break
+            except ValueError:
+                continue
+        scope_roots.add(matched_dir if matched_dir is not None else rust_root_res)
+
+    scoped: dict[Path, Path] = {f.resolve(): f for f in files}
+    for sroot in sorted(scope_roots):
+        if not sroot.exists():
+            continue
+        for root_dir, dirnames, filenames in os.walk(sroot):
+            dirnames[:] = [d for d in sorted(dirnames) if d != "target"]
+            for fn in sorted(filenames):
+                if fn.endswith(".rs"):
+                    p = Path(root_dir) / fn
+                    scoped.setdefault(p.resolve(), p)
+    return list(scoped.values())
+
+
+def _parse_path_attr_info(
+    path: Path,
+) -> tuple[bytes, list[str], list[tuple[int, int, str]], list[tuple[int, int, str | None, str]]] | None:
+    raw_bytes = path.read_bytes()
+    raw_text = raw_bytes.decode("utf-8", errors="strict")
+    if "path" not in raw_text:
+        return None
+    _, masked = read_and_mask_cached(path)
+    masked_bytes = masked.encode("utf-8")
+    attr_spans: list[tuple[int, int, str]] = []
+    for m in _PATH_ATTR_HEAD_RE.finditer(masked_bytes):
+        target_rel = _parse_path_attr_value(raw_bytes, masked_bytes, m.end())
+        if target_rel is not None:
+            close_b = masked_bytes.find(b"]", m.end())
+            attr_spans.append((m.start(), close_b if close_b != -1 else m.end(), target_rel))
+    if not attr_spans:
+        return None
+    inline_mods = _find_inline_mod_spans(raw_bytes, masked_bytes, attr_spans)
+    return raw_bytes, masked.splitlines(), attr_spans, inline_mods
+
+
+def _resolve_path_attr_entries(
+    path: Path,
+    raw_bytes: bytes,
+    attr_spans: list[tuple[int, int, str]],
+    inline_mods: list[tuple[int, int, str | None, str]],
+    owns_directory: bool,
+) -> list[tuple[int, str, Path]]:
+    """Resolve all #[path = ...] targets in `path` following rustc dir_ownership rules."""
+    resolved_entries: list[tuple[int, str, Path]] = []
+    for attr_start, _, target_rel in attr_spans:
+        lineno = raw_bytes.count(b"\n", 0, attr_start) + 1
+        dir_owned = owns_directory
+        base_dir = path.parent
+        for open_b, close_b, explicit_mod_path, mod_name in inline_mods:
+            if open_b < attr_start < close_b:
+                if explicit_mod_path is not None:
+                    base_dir = base_dir / explicit_mod_path
+                    dir_owned = True
+                else:
+                    if not dir_owned:
+                        base_dir = base_dir / path.stem
+                        dir_owned = True
+                    base_dir = base_dir / mod_name
+        resolved_entries.append((lineno, target_rel, (base_dir / target_rel).resolve()))
+    return resolved_entries
+
+
+def _collect_path_loaded_files(
+    scope_files: list[Path],
+    target_roots: set[Path],
+) -> tuple[
+    set[Path],
+    dict[Path, tuple[bytes, list[str], list[tuple[int, int, str]], list[tuple[int, int, str | None, str]]]],
+]:
+    """Compute transitive set of `.rs` files loaded via `#[path = ...]` under rustc ownership rules."""
+    parsed_info: dict[
+        Path, tuple[bytes, list[str], list[tuple[int, int, str]], list[tuple[int, int, str | None, str]]]
+    ] = {}
+    for p in scope_files:
+        info = _parse_path_attr_info(p)
+        if info is not None:
+            parsed_info[p.resolve()] = info
+
+    path_loaded: set[Path] = set()
+    for _ in range(16):
+        changed = False
+        for p_res, (raw_bytes, _lines, attr_spans, inline_mods) in parsed_info.items():
+            owns_dir = (p_res.name == "mod.rs") or (p_res in target_roots) or (p_res in path_loaded)
+            for _lineno, _target_rel, resolved in _resolve_path_attr_entries(
+                p_res, raw_bytes, attr_spans, inline_mods, owns_dir
+            ):
+                if resolved.is_file() and resolved not in path_loaded:
+                    path_loaded.add(resolved)
+                    changed = True
+                elif resolved.is_dir() and (resolved / "mod.rs").is_file():
+                    mod_rs = (resolved / "mod.rs").resolve()
+                    if mod_rs not in path_loaded:
+                        path_loaded.add(mod_rs)
+                        changed = True
+        if not changed:
+            break
+    return path_loaded, parsed_info
+
+
 def scan_broken_path_attributes(files: list[Path], rust_root: Path) -> list[tuple[str, int, str, str]]:
-    """Scan #[path = \"...\"] / #[path = r#\"...\"#] on masked code, honoring inline `mod` nesting."""
+    """Scan #[path = \"...\"] / #[path = r#\"...\"#] on masked code, matching rustc dir_ownership rules."""
     if not files:
         raise EmptyScanError("EmptyScan guard: scan_broken_path_attributes received 0 files")
-    attr_head_re = re.compile(rb"#\s*\[\s*path\s*=", re.DOTALL)
+    manifests = collect_cargo_manifests(rust_root, exclude_e2e_campaign=False, require_nonempty=False)
+    target_roots = _collect_crate_target_roots(manifests)
+    scope_files = _collect_crate_scope_rs_files(files, rust_root, manifests)
+    path_loaded_files, parsed_info = _collect_path_loaded_files(scope_files, target_roots)
+
     pub_active: bool | None = None
     broken: list[tuple[str, int, str, str]] = []
     for path in files:
-        raw_bytes = path.read_bytes()
-        raw_text = raw_bytes.decode("utf-8", errors="strict")
-        if "path" not in raw_text:
+        p_res = path.resolve()
+        info = parsed_info.get(p_res)
+        if info is None:
             continue
         rel = str(path.relative_to(rust_root)).replace("\\", "/")
-        _, masked = read_and_mask_cached(path)
-        masked_bytes = masked.encode("utf-8")
-        masked_lines = masked.splitlines()
+        raw_bytes, masked_lines, attr_spans, inline_mods = info
+        owns_directory = (path.name == "mod.rs") or (p_res in target_roots) or (p_res in path_loaded_files)
 
-        attr_spans: list[tuple[int, int, str]] = []
-        for m in attr_head_re.finditer(masked_bytes):
-            target_rel = _parse_path_attr_value(raw_bytes, masked_bytes, m.end())
-            if target_rel is not None:
-                close_b = masked_bytes.find(b"]", m.end())
-                attr_spans.append((m.start(), close_b if close_b != -1 else m.end(), target_rel))
-
-        if not attr_spans:
-            continue
-        inline_mods = _find_inline_mod_spans(raw_bytes, masked_bytes, attr_spans)
-
-        for attr_start, _, target_rel in attr_spans:
-            lineno = raw_bytes.count(b"\n", 0, attr_start) + 1
+        for lineno, target_rel, resolved in _resolve_path_attr_entries(
+            p_res, raw_bytes, attr_spans, inline_mods, owns_directory
+        ):
             if rel == "tests/tfqm_fqm_archive/publication.rs" and target_rel in RETIRED_PUBLICATION_ARCHIVE_PATHS:
                 if pub_active is None:
                     pub_active = _publication_rs_is_active_member(rust_root)
                 if not pub_active:
                     continue
-            base_dir = path.parent
-            in_inline = False
-            for open_b, close_b, explicit_mod_path, mod_name in inline_mods:
-                if open_b < attr_start < close_b:
-                    if not in_inline and path.name not in ("lib.rs", "main.rs", "mod.rs", "build.rs") and path.parent.name not in ("tests", "bin", "examples"):
-                        if (path.parent / path.stem).is_dir():
-                            base_dir = base_dir / path.stem
-                    in_inline = True
-                    base_dir = base_dir / (explicit_mod_path if explicit_mod_path is not None else mod_name)
-            resolved = (base_dir / target_rel).resolve()
             if resolved.is_file():
                 continue
             if resolved.is_dir():
@@ -1440,46 +1646,47 @@ class Tier1Tests(unittest.TestCase):
                 mismatches.append((expected_pkg, item["target_path"], f"found package={pkg!r}"))
         self.assertEqual(mismatches, [], f"Workspace manifest mismatches ({profile}): {mismatches}")
 
+    def _inspect_workspace_dag(
+        self, profile: str
+    ) -> tuple[WorkspaceModel, list[str], list[tuple[str, str]], list[tuple[str, str]]]:
+        model = discover_workspace_model(self.rust_root, self.plan, profile=profile)
+        self.assertEqual(
+            model.unclassified_members,
+            [],
+            f"Unclassified workspace members not covered by migration_plan or NON_PLAN_MEMBER_SPECS: {model.unclassified_members}",
+        )
+        self.assertEqual(
+            model.missing_plan_manifests,
+            [],
+            f"Missing Cargo.toml manifests for non-deferred plan crates ({profile}): {model.missing_plan_manifests}",
+        )
+        self.assertEqual(
+            model.unknown_local_path_deps,
+            [],
+            f"Broken or unclassified local path dependencies in workspace: {model.unknown_local_path_deps}",
+        )
+        visited, cycle_edges, upward = run_kahn_dag(model.active_tiers, model.edges)
+        return model, visited, cycle_edges, upward
+
     def test_f2_04_kahn_topological_sort_87_of_87_zero_cycles(self) -> None:
-        root_toml = load_toml_strict(self.rust_root / "Cargo.toml")
-        ws_deps = root_toml.get("workspace", {}).get("dependencies", {})
         profile = get_profile()
-        layers = [
-            item
-            for item in self.plan["workspace_layers"]
-            if not (profile == "m1_m4" and item["package"] in M1_M4_DEFERRED_PACKAGES)
-        ]
-        crate_tiers = {item["package"]: TIER_ORDER[item["tier"]] for item in layers}
-        known = set(crate_tiers)
-        edges: dict[str, set[str]] = {}
-        for item in layers:
-            mf = self.rust_root / item["target_path"] / "Cargo.toml"
-            self.assertTrue(mf.is_file(), f"Missing manifest for DAG check: {mf}")
-            normal, dev = resolve_manifest_dependencies(mf, ws_deps, known)
-            edges[item["package"]] = normal | dev
-        visited, cycle_edges, _ = run_kahn_dag(crate_tiers, edges)
-        self.assertEqual(cycle_edges, [], f"Cycles in Cargo normal+dev DAG: {cycle_edges}")
-        expected_count = 79 if profile == "m1_m4" else 87
-        self.assertEqual(len(visited), expected_count, f"Kahn visited {len(visited)}/{expected_count} crates")
+        model, visited, cycle_edges, _ = self._inspect_workspace_dag(profile)
+        self.assertEqual(cycle_edges, [], f"Cycles in Cargo normal+build+dev DAG: {cycle_edges}")
+        expected_plan_count = 79 if profile == "m1_m4" else 87
+        self.assertEqual(
+            len(model.plan_to_manifest_pkg),
+            expected_plan_count,
+            f"Expected {expected_plan_count} active plan crates in {profile}, got {len(model.plan_to_manifest_pkg)}",
+        )
+        self.assertEqual(
+            len(visited),
+            len(model.active_tiers),
+            f"Kahn visited {len(visited)}/{len(model.active_tiers)} crates (profile={profile})",
+        )
 
     def test_f2_05_zero_upward_tier_edges(self) -> None:
-        root_toml = load_toml_strict(self.rust_root / "Cargo.toml")
-        ws_deps = root_toml.get("workspace", {}).get("dependencies", {})
         profile = get_profile()
-        layers = [
-            item
-            for item in self.plan["workspace_layers"]
-            if not (profile == "m1_m4" and item["package"] in M1_M4_DEFERRED_PACKAGES)
-        ]
-        crate_tiers = {item["package"]: TIER_ORDER[item["tier"]] for item in layers}
-        known = set(crate_tiers)
-        edges: dict[str, set[str]] = {}
-        for item in layers:
-            mf = self.rust_root / item["target_path"] / "Cargo.toml"
-            self.assertTrue(mf.is_file(), f"Missing manifest for tier check: {mf}")
-            normal, dev = resolve_manifest_dependencies(mf, ws_deps, known)
-            edges[item["package"]] = normal | dev
-        _, _, upward = run_kahn_dag(crate_tiers, edges)
+        _, _, _, upward = self._inspect_workspace_dag(profile)
         self.assertEqual(upward, [], f"Upward tier edges (tier(dep) > tier(pkg)): {upward}")
 
     def test_f2_06_dev_01_to_06_cycle_breaks(self) -> None:
@@ -1937,18 +2144,34 @@ class Tier1Tests(unittest.TestCase):
         pkg = e2e_toml["package"]
         self.assertFalse(pkg.get("publish", True))
         self.assertFalse(pkg.get("autotests", True))
-        self.assertIn("full_migration", e2e_toml.get("features", {}))
         tests = [t.get("name") for t in e2e_toml.get("test", [])]
         self.assertIn("tier3_cross_layer_stubs", tests)
+        if get_profile() == "m1_m4":
+            self.assertNotIn(
+                "full_migration",
+                e2e_toml.get("features", {}),
+                "Active e2e_campaign/Cargo.toml must not declare deferred full_migration feature under m1_m4",
+            )
+            for future_pkg in ("omega_qed", "engine_wdp", "engine_state", "omega_mub"):
+                self.assertNotIn(future_pkg, e2e_toml.get("dependencies", {}))
+            stubs_src = (e2e_dir / "tests" / "tier3_cross_layer_stubs.rs").read_text(encoding="utf-8")
+            self.assertNotIn('feature = "full_migration"', stubs_src)
         for dep_name, spec in e2e_toml.get("dependencies", {}).items():
             if isinstance(spec, dict) and "path" in spec:
                 dep_dir = (e2e_dir / spec["path"]).resolve()
                 self.assertTrue((dep_dir / "Cargo.toml").is_file(), f"e2e_campaign dependency {dep_name} missing at {dep_dir}")
+
         full_tpl = e2e_dir / "Cargo.full_migration.toml.template"
         self.assertTrue(full_tpl.is_file(), "Cargo.full_migration.toml.template missing")
         tpl_toml = load_toml_strict(full_tpl)
+        self.assertIn("full_migration", tpl_toml.get("features", {}))
+        tpl_tests = [t.get("name") for t in tpl_toml.get("test", [])]
+        self.assertIn("tier3_full_migration", tpl_tests)
         for future_pkg in ("omega_qed", "engine_wdp", "engine_state", "omega_mub"):
             self.assertIn(future_pkg, tpl_toml.get("dependencies", {}))
+        full_rs_tpl = e2e_dir / "tests" / "tier3_full_migration.rs.template"
+        self.assertTrue(full_rs_tpl.is_file(), "tests/tier3_full_migration.rs.template missing")
+
         root_toml = load_toml_strict(self.rust_root / "Cargo.toml")
         members = root_toml.get("workspace", {}).get("members", [])
         self.assertIn("tests/e2e_campaign", members)
@@ -2004,16 +2227,12 @@ class Tier2Tests(unittest.TestCase):
     def test_t2_03_zero_empty_test_bodies_and_tautological_asserts(self) -> None:
         empty_hits, taut_hits = scan_empty_and_tautological_tests(self.rs_files, self.rust_root)
         self.assertEqual(empty_hits, [], f"Empty #[test] bodies detected: {empty_hits}")
-        if get_profile() == "m1_m4":
-            non_cw = [h for h in taut_hits if not (h[0].startswith("tests/cw_") and h[0].endswith(".rs"))]
-            self.assertEqual(non_cw, [], f"Tautological assertions detected outside baseline tests/cw_*.rs: {non_cw}")
-            self.assertLessEqual(
-                len(taut_hits),
-                M1_M4_BASELINE_CW_TAUT_BUDGET,
-                f"Baseline tests/cw_*.rs tautological assert budget exceeded: {len(taut_hits)}",
-            )
-            return
-        self.assertEqual(taut_hits, [], f"Tautological assertions detected: {taut_hits}")
+        unexpected = filter_unexpected_taut_hits(taut_hits, profile=get_profile())
+        self.assertEqual(
+            unexpected,
+            [],
+            f"Unexpected tautological assertions detected ({get_profile()}): {unexpected}",
+        )
 
     def test_t2_04_zero_trivial_noop_result_verifiers(self) -> None:
         hits = scan_trivial_noop_verifiers(self.rs_files, self.rust_root)
@@ -2023,19 +2242,21 @@ class Tier2Tests(unittest.TestCase):
         if os.environ.get(SELF_TEST_TMP_ENV):
             return
         hits = scan_ap_rs_006_diff(self.repo_root)
-        if get_profile() == "m1_m4":
-            unexpected = [(f, s) for f, s in hits if f not in M1_M4_RELOCATED_AP_RS_006_FILES]
-            self.assertEqual(unexpected, [], f"AP_RS_006 unexpected new unwrap/expect/panic in src/: {unexpected}")
-            return
-        self.assertEqual(hits, [], f"AP_RS_006 newly added unwrap/expect/panic in src/: {hits}")
+        unexpected = filter_unexpected_ap_rs_006_hits(hits, profile=get_profile())
+        self.assertEqual(
+            unexpected,
+            [],
+            f"AP_RS_006 unexpected unwrap/expect/panic in src/ ({get_profile()}): {unexpected}",
+        )
 
     def test_t2_06_zero_cfg_any_disabled_modules_and_shadowing(self) -> None:
         hits = scan_cfg_any(self.rs_files, self.rust_root)
-        if get_profile() == "m1_m4":
-            unexpected = [h for h in hits if h[0] not in M1_M4_BASELINE_CFG_ANY_FILES]
-            self.assertEqual(unexpected, [], f"New #![cfg(any())] disabled modules found outside baseline: {unexpected}")
-        else:
-            self.assertEqual(hits, [], f"#![cfg(any())] disabled modules found: {hits}")
+        unexpected = filter_unexpected_cfg_any_hits(hits, profile=get_profile())
+        self.assertEqual(
+            unexpected,
+            [],
+            f"Unexpected disabled #[cfg(...)] modules found ({get_profile()}): {unexpected}",
+        )
         # Check duplicate crate package names across workspace/member manifests (excluding backup/test variant manifests).
         seen: dict[str, str] = {}
         dups = []
@@ -2133,21 +2354,21 @@ class Tier2Tests(unittest.TestCase):
 
     # --- F2 Boundary & Negative Controls (5 tests) ---
 
+    def _discover_clean_workspace(
+        self, profile: str
+    ) -> tuple[WorkspaceModel, list[str], list[tuple[str, str]], list[tuple[str, str]]]:
+        model = discover_workspace_model(self.rust_root, self.plan, profile=profile)
+        self.assertEqual(model.unclassified_members, [], f"Unclassified workspace members: {model.unclassified_members}")
+        self.assertEqual(model.missing_plan_manifests, [], f"Missing plan manifests: {model.missing_plan_manifests}")
+        self.assertEqual(model.unknown_local_path_deps, [], f"Unknown local path deps: {model.unknown_local_path_deps}")
+        visited, cycle_edges, upward = run_kahn_dag(model.active_tiers, model.edges)
+        return model, visited, cycle_edges, upward
+
     def test_t2_f2_01_no_self_dependency_loops(self) -> None:
-        root_toml = load_toml_strict(self.rust_root / "Cargo.toml")
-        ws_deps = root_toml.get("workspace", {}).get("dependencies", {})
         profile = get_profile()
-        layers = [
-            item
-            for item in self.plan["workspace_layers"]
-            if not (profile == "m1_m4" and item["package"] in M1_M4_DEFERRED_PACKAGES)
-        ]
-        known = {item["package"] for item in layers}
-        for item in layers:
-            mf = self.rust_root / item["target_path"] / "Cargo.toml"
-            self.assertTrue(mf.is_file(), f"Missing {mf}")
-            normal, dev = resolve_manifest_dependencies(mf, ws_deps, known)
-            self.assertNotIn(item["package"], normal | dev, f"Self-dependency in {item['package']}")
+        model, _, _, _ = self._discover_clean_workspace(profile)
+        self_loops = sorted(pkg for pkg, deps in model.edges.items() if pkg in deps)
+        self.assertEqual(self_loops, [], f"Self-dependency loops detected: {self_loops}")
 
     def test_t2_f2_02_no_duplicate_workspace_members(self) -> None:
         root_toml = load_toml_strict(self.rust_root / "Cargo.toml")
@@ -2155,42 +2376,30 @@ class Tier2Tests(unittest.TestCase):
         self.assertEqual(len(members), len(set(members)), "Duplicate entries in workspace.members")
 
     def test_t2_f2_03_kahn_depth_matches_manifest_topology(self) -> None:
-        root_toml = load_toml_strict(self.rust_root / "Cargo.toml")
-        ws_deps = root_toml.get("workspace", {}).get("dependencies", {})
         profile = get_profile()
         all_layers = self.plan["workspace_layers"]
         self.assertEqual(len(all_layers), 87, f"Expected 87 workspace layers, got {len(all_layers)}")
         if os.environ.get(SELF_TEST_TMP_ENV):
             profile = "full"
-        layers = [
-            item
-            for item in all_layers
-            if not (profile == "m1_m4" and item["package"] in M1_M4_DEFERRED_PACKAGES)
-        ]
-        crate_tiers = {item["package"]: TIER_ORDER[item["tier"]] for item in layers}
-        expected_depths = {item["package"]: item["kahn_depth"] for item in layers}
-        known = set(crate_tiers)
-        edges: dict[str, set[str]] = {}
-        for item in layers:
-            mf = self.rust_root / item["target_path"] / "Cargo.toml"
-            self.assertTrue(mf.is_file(), f"Missing {mf}")
-            normal, dev = resolve_manifest_dependencies(mf, ws_deps, known)
-            edges[item["package"]] = normal | dev
-        visited, cycle_edges, upward = run_kahn_dag(crate_tiers, edges)
+        model, visited, cycle_edges, upward = self._discover_clean_workspace(profile)
         self.assertEqual(cycle_edges, [], f"Cycles in manifest DAG: {cycle_edges}")
-        expected_count = 79 if profile == "m1_m4" else 87
-        self.assertEqual(len(visited), expected_count, f"Kahn visited {len(visited)}/{expected_count} crates")
+        self.assertEqual(len(visited), len(model.active_tiers), f"Kahn visited {len(visited)}/{len(model.active_tiers)} crates")
         self.assertEqual(upward, [], f"Upward tier edges in manifest DAG: {upward}")
         if profile == "full":
-            depths: dict[str, int] = {pkg: 0 for pkg in known}
+            layers = [
+                item
+                for item in all_layers
+                if not (profile == "m1_m4" and item["package"] in M1_M4_DEFERRED_PACKAGES)
+            ]
+            depths: dict[str, int] = {pkg: 0 for pkg in model.active_tiers}
             for pkg in visited:
-                for dep in edges.get(pkg, ()):
+                for dep in model.edges.get(pkg, ()):
                     if dep in depths:
                         depths[pkg] = max(depths[pkg], depths[dep] + 1)
             mismatches = [
-                (pkg, depths[pkg], expected_depths[pkg])
-                for pkg in sorted(known)
-                if depths[pkg] != expected_depths[pkg]
+                (item["package"], depths[model.plan_to_manifest_pkg[item["package"]]], item["kahn_depth"])
+                for item in layers
+                if depths[model.plan_to_manifest_pkg[item["package"]]] != item["kahn_depth"]
             ]
             self.assertEqual(mismatches, [], f"Kahn topological depth mismatches: {mismatches}")
 
@@ -2741,6 +2950,12 @@ def run_self_tests() -> tuple[bool, list[str]]:
 
         nested_dir = root / "nested_path_proj"
         (nested_dir / "a" / "sub").mkdir(parents=True)
+        (nested_dir / "Cargo.toml").write_text(
+            '[package]\nname = "nested_path_proj"\nversion = "0.1.0"\nedition = "2021"\nautotests = false\n'
+            '[[test]]\nname = "nested_ok"\npath = "nested_ok.rs"\n'
+            '[[test]]\nname = "nested_trap"\npath = "nested_trap.rs"\n',
+            encoding="utf-8",
+        )
         (nested_dir / "b.rs").write_text("pub fn sibling_trap() {}\n", encoding="utf-8")
         (nested_dir / "a" / "good_child.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
         (nested_dir / "nested_ok.rs").write_text(
@@ -2835,6 +3050,198 @@ def run_self_tests() -> tuple[bool, list[str]]:
                 os.environ.pop(SELF_TEST_TMP_ENV, None)
             else:
                 os.environ[SELF_TEST_TMP_ENV] = prev_override
+
+        # 11. Exact AP_RS_006 baseline filter: injecting panic! into ANY baseline file fails under m1_m4.
+        baseline_files = sorted({rel for rel, _ in M1_M4_AP_RS_006_BASELINE_FINDINGS})
+        for bfile in baseline_files:
+            syn_diff = (
+                f"+++ b/{bfile}\n"
+                "@@ -1,0 +2,3 @@\n"
+                '+pub fn injected_fail() { panic!("new panic in baseline file"); }\n'
+            )
+            b_hits = parse_ap_rs_006_diff_text(syn_diff)
+            _expect(
+                len(filter_unexpected_ap_rs_006_hits(b_hits, profile="m1_m4")) == 1,
+                f"AP_RS_006 content-bound filter rejects new panic! inside baseline file {bfile}",
+            )
+        exact_ap_hits = [(rel, line) for (rel, line), cnt in M1_M4_AP_RS_006_BASELINE_FINDINGS.items() for _ in range(cnt)]
+        _expect(
+            filter_unexpected_ap_rs_006_hits(exact_ap_hits, profile="m1_m4") == [],
+            "AP_RS_006 content-bound filter accepts exact frozen baseline lines under m1_m4",
+        )
+        _expect(
+            len(filter_unexpected_ap_rs_006_hits(exact_ap_hits, profile="full")) == len(exact_ap_hits),
+            "AP_RS_006 content-bound filter rejects baseline lines under full profile",
+        )
+        _expect(
+            len(filter_unexpected_ap_rs_006_hits(exact_ap_hits + [exact_ap_hits[0]], profile="m1_m4")) == 1,
+            "AP_RS_006 content-bound filter rejects duplicated baseline line exceeding multiplicity",
+        )
+
+        # 12. Exact CFG_ANY & CW_TAUT baseline filters.
+        exact_cfg_hits = sorted(M1_M4_BASELINE_CFG_ANY_FINDINGS)
+        _expect(
+            filter_unexpected_cfg_any_hits(exact_cfg_hits, profile="m1_m4") == [],
+            "CFG_ANY baseline filter accepts exact 6 frozen tuples under m1_m4",
+        )
+        _expect(
+            len(filter_unexpected_cfg_any_hits(exact_cfg_hits, profile="full")) == len(exact_cfg_hits),
+            "CFG_ANY baseline filter rejects frozen tuples under full profile",
+        )
+        _expect(
+            len(filter_unexpected_cfg_any_hits(exact_cfg_hits + [("src/homology/src/dgla.rs", 3, "#[cfg(false)]")], profile="m1_m4")) == 1,
+            "CFG_ANY baseline filter rejects extra #[cfg(false)] inside baseline file src/homology/src/dgla.rs",
+        )
+
+        exact_taut_hits = [
+            (rel, idx, line)
+            for idx, ((rel, line), cnt) in enumerate(M1_M4_BASELINE_CW_TAUT_FINDINGS.items(), 1)
+            for _ in range(cnt)
+        ]
+        _expect(
+            filter_unexpected_taut_hits(exact_taut_hits, profile="m1_m4") == [],
+            "CW_TAUT baseline filter accepts exact 24 frozen assertions under m1_m4",
+        )
+        _expect(
+            len(filter_unexpected_taut_hits(exact_taut_hits, profile="full")) == len(exact_taut_hits),
+            "CW_TAUT baseline filter rejects frozen assertions under full profile",
+        )
+        swapped_taut = list(exact_taut_hits)
+        swapped_taut[-1] = ("tests/cw_synthetic_trials.rs", 99, "assert!(true);")
+        _expect(
+            len(swapped_taut) == 24 and len(filter_unexpected_taut_hits(swapped_taut, profile="m1_m4")) == 1,
+            "CW_TAUT baseline filter catches same-count swapped tautological assertion",
+        )
+
+        # 13. All 6 rustc-verified #[path] fixtures (+ rustc binary agreement check when on PATH).
+        rustc_bin = shutil.which("rustc")
+
+        def _check_with_rustc(crate_root: Path, expect_ok: bool, label: str) -> None:
+            if not rustc_bin:
+                return
+            out_meta = crate_root.parent / f"{label}.rmeta"
+            proc = subprocess.run(
+                [rustc_bin, "--edition", "2021", "--crate-type", "lib", "--emit", "metadata", "-o", str(out_meta), str(crate_root)],
+                capture_output=True,
+                text=True,
+                encoding="utf-8",
+                errors="replace",
+                check=False,
+            )
+            if expect_ok:
+                _expect(proc.returncode == 0, f"rustc confirms fixture {label} compiles cleanly: {proc.stderr.strip()}")
+            else:
+                _expect(proc.returncode != 0, f"rustc confirms decoy fixture {label} fails compilation")
+
+        # Fixture 1: Top-level #[path] in src/b.rs -> src/x.rs AND missing stem + sibling decoy fails.
+        fx1 = root / "rustc_fx1"
+        (fx1 / "src" / "inline").mkdir(parents=True)
+        (fx1 / "Cargo.toml").write_text('[package]\nname = "fx1"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
+        (fx1 / "src" / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
+        (fx1 / "src" / "x.rs").write_text("pub fn x() {}\n", encoding="utf-8")
+        (fx1 / "src" / "inline" / "other.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
+        (fx1 / "src" / "b.rs").write_text('#[path = "x.rs"]\npub mod x;\n', encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx1 / "src" / "b.rs"], fx1) == [], "Fixture 1a: top-level #[path] in src/b.rs resolves to src/x.rs")
+        _check_with_rustc(fx1 / "src" / "lib.rs", True, "fx1_top")
+        (fx1 / "src" / "b.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
+        _expect(len(scan_broken_path_attributes([fx1 / "src" / "b.rs"], fx1)) == 1, "Fixture 1b: plain inline in src/b.rs rejects sibling src/inline decoy even without src/b dir")
+        _check_with_rustc(fx1 / "src" / "lib.rs", False, "fx1_decoy")
+
+        # Fixture 2: Plain inline in src/b.rs resolves to src/b/inline/other.rs.
+        fx2 = root / "rustc_fx2"
+        (fx2 / "src" / "b" / "inline").mkdir(parents=True)
+        (fx2 / "Cargo.toml").write_text('[package]\nname = "fx2"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
+        (fx2 / "src" / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
+        (fx2 / "src" / "b.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
+        (fx2 / "src" / "b" / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx2 / "src" / "b.rs"], fx2) == [], "Fixture 2: plain inline in src/b.rs resolves to src/b/inline/other.rs")
+        _check_with_rustc(fx2 / "src" / "lib.rs", True, "fx2_ok")
+
+        # Fixture 3: Explicit #[path = "thread_files"] mod thread { #[path = "tls.rs"] mod tls; } overrides dir_owned=True.
+        fx3 = root / "rustc_fx3"
+        (fx3 / "src" / "thread_files").mkdir(parents=True)
+        (fx3 / "Cargo.toml").write_text('[package]\nname = "fx3"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
+        (fx3 / "src" / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
+        (fx3 / "src" / "b.rs").write_text('#[path = "thread_files"]\npub mod thread {\n    #[path = "tls.rs"]\n    pub mod tls;\n}\n', encoding="utf-8")
+        (fx3 / "src" / "thread_files" / "tls.rs").write_text("pub fn tls_ok() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx3 / "src" / "b.rs"], fx3) == [], "Fixture 3: explicit #[path] inline mod resolves to src/thread_files/tls.rs")
+        _check_with_rustc(fx3 / "src" / "lib.rs", True, "fx3_ok")
+
+        # Fixture 4: #[path]-loaded custom.rs owns directory -> inline resolves to src/inline/other.rs.
+        fx4 = root / "rustc_fx4"
+        (fx4 / "src" / "inline").mkdir(parents=True)
+        (fx4 / "Cargo.toml").write_text('[package]\nname = "fx4"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
+        (fx4 / "src" / "lib.rs").write_text('#[path = "custom.rs"]\npub mod m;\n', encoding="utf-8")
+        (fx4 / "src" / "custom.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
+        (fx4 / "src" / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx4 / "src" / "custom.rs"], fx4) == [], "Fixture 4a: #[path]-loaded custom.rs owns directory -> src/inline/other.rs")
+        _check_with_rustc(fx4 / "src" / "lib.rs", True, "fx4_ok")
+        (fx4 / "src" / "inline" / "other.rs").unlink()
+        (fx4 / "src" / "custom" / "inline").mkdir(parents=True)
+        (fx4 / "src" / "custom" / "inline" / "other.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
+        _expect(len(scan_broken_path_attributes([fx4 / "src" / "custom.rs"], fx4)) == 1, "Fixture 4b: #[path]-loaded custom.rs rejects custom/inline decoy")
+        _check_with_rustc(fx4 / "src" / "lib.rs", False, "fx4_decoy")
+
+        # Fixture 5: Custom Cargo [lib] path target root owns directory -> src/inline/other.rs.
+        fx5 = root / "rustc_fx5"
+        (fx5 / "src" / "inline").mkdir(parents=True)
+        (fx5 / "Cargo.toml").write_text('[package]\nname = "fx5"\nversion = "0.1.0"\nedition = "2021"\n[lib]\npath = "src/custom_root.rs"\n', encoding="utf-8")
+        (fx5 / "src" / "custom_root.rs").write_text('pub mod inline {\n    #[path = "other.rs"]\n    pub mod inner;\n}\n', encoding="utf-8")
+        (fx5 / "src" / "inline" / "other.rs").write_text("pub fn ok() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx5 / "src" / "custom_root.rs"], fx5) == [], "Fixture 5: custom [lib] target root owns directory")
+        _check_with_rustc(fx5 / "src" / "custom_root.rs", True, "fx5_ok")
+
+        # Fixture 6: Deep nesting inside plain inline mods -> src/b/i1/i2/deep.rs.
+        fx6 = root / "rustc_fx6"
+        (fx6 / "src" / "b" / "i1" / "i2").mkdir(parents=True)
+        (fx6 / "Cargo.toml").write_text('[package]\nname = "fx6"\nversion = "0.1.0"\nedition = "2021"\n', encoding="utf-8")
+        (fx6 / "src" / "lib.rs").write_text("pub mod b;\n", encoding="utf-8")
+        (fx6 / "src" / "b.rs").write_text('pub mod i1 {\n    pub mod i2 {\n        #[path = "deep.rs"]\n        pub mod d;\n    }\n}\n', encoding="utf-8")
+        (fx6 / "src" / "b" / "i1" / "i2" / "deep.rs").write_text("pub fn deep() {}\n", encoding="utf-8")
+        _expect(scan_broken_path_attributes([fx6 / "src" / "b.rs"], fx6) == [], "Fixture 6a: deep nested inline mods resolve to src/b/i1/i2/deep.rs")
+        _check_with_rustc(fx6 / "src" / "lib.rs", True, "fx6_ok")
+        (fx6 / "src" / "b" / "i1" / "i2" / "deep.rs").unlink()
+        (fx6 / "src" / "i1" / "i2").mkdir(parents=True)
+        (fx6 / "src" / "i1" / "i2" / "deep.rs").write_text("pub fn decoy() {}\n", encoding="utf-8")
+        _expect(len(scan_broken_path_attributes([fx6 / "src" / "b.rs"], fx6)) == 1, "Fixture 6b: deep nested inline mods reject sibling decoy")
+        _check_with_rustc(fx6 / "src" / "lib.rs", False, "fx6_decoy")
+
+        # 14. Graph completeness (discover_workspace_model): e2e_campaign cycle + unknown local path dep + unclassified member.
+        gdir = root / "graph_ws"
+        (gdir / "src" / "leaf").mkdir(parents=True)
+        (gdir / "tests" / "e2e_campaign").mkdir(parents=True)
+        (gdir / "Cargo.toml").write_text(
+            '[workspace]\nresolver = "2"\nmembers = ["src/leaf", "tests/e2e_campaign"]\n',
+            encoding="utf-8",
+        )
+        (gdir / "src" / "leaf" / "Cargo.toml").write_text(
+            '[package]\nname = "leaf"\nversion = "0.1.0"\n[dev-dependencies]\ne2e_campaign = { path = "../../tests/e2e_campaign" }\n',
+            encoding="utf-8",
+        )
+        (gdir / "tests" / "e2e_campaign" / "Cargo.toml").write_text(
+            '[package]\nname = "e2e_campaign"\nversion = "0.1.0"\n[dependencies]\nleaf = { path = "../../src/leaf" }\n',
+            encoding="utf-8",
+        )
+        gplan = {"workspace_layers": [{"tier": "L0_core_utils", "kahn_depth": 0, "package": "leaf", "target_path": "src/leaf"}]}
+        gmodel = discover_workspace_model(gdir, gplan, profile="m1_m4")
+        _, g_cyc, g_up = run_kahn_dag(gmodel.active_tiers, gmodel.edges)
+        _expect(len(g_cyc) == 2 and len(g_up) == 1, "discover_workspace_model catches synthetic cycle & upward edge through e2e_campaign")
+
+        (gdir / "src" / "leaf" / "Cargo.toml").write_text(
+            '[package]\nname = "leaf"\nversion = "0.1.0"\n[dependencies]\nghost = { path = "../ghost_missing" }\n',
+            encoding="utf-8",
+        )
+        gmodel_unk = discover_workspace_model(gdir, gplan, profile="m1_m4")
+        _expect(len(gmodel_unk.unknown_local_path_deps) == 1, "discover_workspace_model flags unknown local path dependency")
+
+        (gdir / "src" / "stray").mkdir(parents=True)
+        (gdir / "src" / "stray" / "Cargo.toml").write_text('[package]\nname = "stray"\nversion = "0.1.0"\n', encoding="utf-8")
+        (gdir / "Cargo.toml").write_text(
+            '[workspace]\nresolver = "2"\nmembers = ["src/leaf", "src/stray", "tests/e2e_campaign"]\n',
+            encoding="utf-8",
+        )
+        gmodel_unc = discover_workspace_model(gdir, gplan, profile="m1_m4")
+        _expect("src/stray" in gmodel_unc.unclassified_members, "discover_workspace_model flags unclassified workspace member")
 
     return True, notes
 

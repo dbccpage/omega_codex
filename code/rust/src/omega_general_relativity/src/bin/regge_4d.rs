@@ -16,35 +16,61 @@ use omega_general_relativity::exact_regge::{
 };
 use serde_json::{json, Value};
 
+fn strip_os_prefix(arg: &std::ffi::OsStr, prefix: &str) -> Option<std::ffi::OsString> {
+    #[cfg(unix)]
+    {
+        use std::os::unix::ffi::{OsStrExt, OsStringExt};
+        arg.as_bytes()
+            .strip_prefix(prefix.as_bytes())
+            .map(|rest| std::ffi::OsString::from_vec(rest.to_vec()))
+    }
+    #[cfg(windows)]
+    {
+        use std::os::windows::ffi::{OsStrExt, OsStringExt};
+        let prefix_w: Vec<u16> = prefix.encode_utf16().collect();
+        let arg_w: Vec<u16> = arg.encode_wide().collect();
+        arg_w
+            .strip_prefix(prefix_w.as_slice())
+            .map(std::ffi::OsString::from_wide)
+    }
+    #[cfg(not(any(unix, windows)))]
+    {
+        arg.to_str()
+            .and_then(|s| s.strip_prefix(prefix))
+            .map(std::ffi::OsString::from)
+    }
+}
+
 fn parse_output_arg<I>(args: I) -> Result<Option<std::path::PathBuf>, String>
 where
-    I: IntoIterator<Item = String>,
+    I: IntoIterator<Item = std::ffi::OsString>,
 {
     let mut iter = args.into_iter().skip(1);
     let mut output: Option<std::path::PathBuf> = None;
     while let Some(arg) = iter.next() {
-        if let Some(rest) = arg.strip_prefix("--output=") {
-            if rest.is_empty() {
+        if let Some(rest) = strip_os_prefix(arg.as_os_str(), "--output=") {
+            if rest.is_empty() || rest.to_string_lossy().trim().is_empty() {
                 return Err("--output requires a non-empty file path".to_string());
             }
             output = Some(std::path::PathBuf::from(rest));
         } else if arg == "--output" || arg == "-o" {
+            let arg_label = arg.to_string_lossy();
             let path = iter
                 .next()
-                .ok_or_else(|| format!("{arg} requires a file path argument"))?;
-            if path.trim().is_empty() {
-                return Err(format!("{arg} requires a non-empty file path"));
+                .ok_or_else(|| format!("{arg_label} requires a file path argument"))?;
+            if path.is_empty() || path.to_string_lossy().trim().is_empty() {
+                return Err(format!("{arg_label} requires a non-empty file path"));
             }
             output = Some(std::path::PathBuf::from(path));
         } else {
-            return Err(format!("unrecognized argument: {arg}"));
+            return Err(format!("unrecognized argument: {}", arg.to_string_lossy()));
         }
     }
     Ok(output)
 }
 
 fn main() -> std::process::ExitCode {
-    let output_path = match parse_output_arg(std::env::args()) {
+    let output_path = match parse_output_arg(std::env::args_os()) {
         Ok(path) => path,
         Err(err) => {
             eprintln!("error: {err}");
@@ -451,16 +477,25 @@ mod l4_boundary_tests_f0704ae3 {
 
     #[test]
     fn parse_output_arg_is_explicit_and_does_not_default_into_source_tree() {
-        assert_eq!(parse_output_arg(["regge_4d".to_string()]), Ok(None));
+        let os = |items: &[&str]| -> Vec<std::ffi::OsString> {
+            items.iter().map(std::ffi::OsString::from).collect()
+        };
+        assert_eq!(parse_output_arg(os(&["regge_4d"])), Ok(None));
         assert_eq!(
-            parse_output_arg(["regge_4d".to_string(), "--output".to_string(), "out/r.json".to_string()]),
+            parse_output_arg(os(&["regge_4d", "--output", "out/r.json"])),
             Ok(Some(std::path::PathBuf::from("out/r.json")))
         );
         assert_eq!(
-            parse_output_arg(["regge_4d".to_string(), "--output=out/r2.json".to_string()]),
+            parse_output_arg(os(&["regge_4d", "-o", "out/r_short.json"])),
+            Ok(Some(std::path::PathBuf::from("out/r_short.json")))
+        );
+        assert_eq!(
+            parse_output_arg(os(&["regge_4d", "--output=out/r2.json"])),
             Ok(Some(std::path::PathBuf::from("out/r2.json")))
         );
-        assert!(parse_output_arg(["regge_4d".to_string(), "--output".to_string()]).is_err());
-        assert!(parse_output_arg(["regge_4d".to_string(), "--bogus".to_string()]).is_err());
+        assert!(parse_output_arg(os(&["regge_4d", "--output"])).is_err());
+        assert!(parse_output_arg(os(&["regge_4d", "--output="])).is_err());
+        assert!(parse_output_arg(os(&["regge_4d", "-o", "   "])).is_err());
+        assert!(parse_output_arg(os(&["regge_4d", "--bogus"])).is_err());
     }
 }

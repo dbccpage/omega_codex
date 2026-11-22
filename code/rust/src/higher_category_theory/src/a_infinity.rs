@@ -602,16 +602,97 @@ pub struct FormalityChecker<R: Ring, A: AInfinityAlgebra<R>> {
 }
 
 const MAX_FORMALITY_TUPLES_PER_ARITY: usize = 4096;
+const MAX_FORMALITY_TOTAL_TUPLES: usize = 6000;
+const MAX_FORMALITY_ARITY: usize = 64;
 
 impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
+    fn evaluate_arity_tuples(
+        algebra: &A,
+        cocycles: &[A::Element],
+        arity: usize,
+        budget: usize,
+    ) -> Result<usize, FormalityResult> {
+        let len = cocycles.len();
+        let total_tuples = u32::try_from(arity).ok().and_then(|exp| len.checked_pow(exp));
+        if budget == 0 {
+            return Err(FormalityResult::BudgetExceeded {
+                arity,
+                checked_tuples: 0,
+                total_tuples,
+            });
+        }
+
+        let mut indices = vec![0usize; arity];
+        let mut checked = 0usize;
+        let mut wrapped = false;
+
+        loop {
+            if checked >= budget {
+                break;
+            }
+            checked += 1;
+
+            let op_result = if arity == 3 {
+                algebra.m3(
+                    &cocycles[indices[0]],
+                    &cocycles[indices[1]],
+                    &cocycles[indices[2]],
+                )
+            } else {
+                let elements: Vec<A::Element> =
+                    indices.iter().map(|&idx| cocycles[idx].clone()).collect();
+                algebra.m_n(arity, &elements)
+            };
+
+            if !algebra.is_zero(&op_result) {
+                let witness = if arity == 3 {
+                    format!(
+                        "m_3 nonzero element on cocycle triple ({}, {}, {})",
+                        indices[0], indices[1], indices[2]
+                    )
+                } else {
+                    format!("m_{} nonzero element on cocycle tuple {:?}", arity, indices)
+                };
+                return Err(FormalityResult::NonzeroHigherOperation { arity, witness });
+            }
+
+            // Advance Cartesian odometer in lexicographic order.
+            let mut pos = arity;
+            while pos > 0 {
+                pos -= 1;
+                indices[pos] += 1;
+                if indices[pos] < len {
+                    break;
+                }
+                indices[pos] = 0;
+                if pos == 0 {
+                    wrapped = true;
+                    break;
+                }
+            }
+            if wrapped {
+                break;
+            }
+        }
+
+        if !wrapped || total_tuples.map_or(true, |tot| checked < tot) {
+            return Err(FormalityResult::BudgetExceeded {
+                arity,
+                checked_tuples: checked,
+                total_tuples,
+            });
+        }
+        Ok(checked)
+    }
+
     /// Observe whether higher multiplications `m_3 ..= m_{max_n}` evaluate to nonzero elements
     /// on the supplied cocycle slice.
     ///
     /// Note: Because [`AInfinityAlgebra`] does not expose a coboundary (`im m_1`) decision procedure,
     /// a nonzero return from `m_n` yields [`FormalityResult::NonzeroHigherOperation`] rather than
     /// certifying non-formality in cohomology `H*(A)`. Passing exhaustively only checks the finite
-    /// supplied `cocycles` up to arity `max_n`.
-    pub fn check_vanishing_on_cohomology(
+    /// supplied `cocycles` up to arity `max_n` within per-arity, total-work, and arity bounds.
+    pub fn observe_higher_operations_on_samples(
         algebra: &A,
         cocycles: &[A::Element],
         max_n: usize,
@@ -624,91 +705,24 @@ impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
         }
 
         let len = cocycles.len();
-        let mut total_checked = 0usize;
-
-        // Check m_3 across ordered triples (i, j, k) with repetition, up to deterministic cap.
-        let mut checked_m3 = 0usize;
-        let total_m3 = len.checked_pow(3);
-        'outer_m3: for i in 0..len {
-            for j in 0..len {
-                for k in 0..len {
-                    if checked_m3 >= MAX_FORMALITY_TUPLES_PER_ARITY {
-                        break 'outer_m3;
-                    }
-                    checked_m3 += 1;
-                    let m3_result = algebra.m3(&cocycles[i], &cocycles[j], &cocycles[k]);
-                    if !algebra.is_zero(&m3_result) {
-                        return FormalityResult::NonzeroHigherOperation {
-                            arity: 3,
-                            witness: format!(
-                                "m_3 nonzero element on cocycle triple ({}, {}, {})",
-                                i, j, k
-                            ),
-                        };
-                    }
-                }
-            }
-        }
-        if total_m3.map_or(true, |tot| checked_m3 < tot) {
+        if max_n > MAX_FORMALITY_ARITY {
             return FormalityResult::BudgetExceeded {
-                arity: 3,
-                checked_tuples: checked_m3,
-                total_tuples: total_m3,
+                arity: max_n,
+                checked_tuples: 0,
+                total_tuples: u32::try_from(max_n).ok().and_then(|exp| len.checked_pow(exp)),
             };
         }
-        total_checked = total_checked.saturating_add(checked_m3);
 
-        // Check higher m_n (4..=max_n) over Cartesian tuples with repetition in lexicographic order.
-        for n in 4..=max_n {
-            let mut indices = vec![0usize; n];
-            let mut checked = 0usize;
-            let total_n = u32::try_from(n).ok().and_then(|exp| len.checked_pow(exp));
-            let mut wrapped = false;
-            loop {
-                if checked >= MAX_FORMALITY_TUPLES_PER_ARITY {
-                    break;
+        let mut total_checked = 0usize;
+        for arity in 3..=max_n {
+            let remaining_total = MAX_FORMALITY_TOTAL_TUPLES.saturating_sub(total_checked);
+            let budget = MAX_FORMALITY_TUPLES_PER_ARITY.min(remaining_total);
+            match Self::evaluate_arity_tuples(algebra, cocycles, arity, budget) {
+                Ok(checked) => {
+                    total_checked = total_checked.saturating_add(checked);
                 }
-                checked += 1;
-
-                let elements: Vec<A::Element> =
-                    indices.iter().map(|&idx| cocycles[idx].clone()).collect();
-                let mn_result = algebra.m_n(n, &elements);
-                if !algebra.is_zero(&mn_result) {
-                    return FormalityResult::NonzeroHigherOperation {
-                        arity: n,
-                        witness: format!(
-                            "m_{} nonzero element on cocycle tuple {:?}",
-                            n, indices
-                        ),
-                    };
-                }
-
-                // Advance Cartesian odometer in lexicographic order.
-                let mut pos = n;
-                while pos > 0 {
-                    pos -= 1;
-                    indices[pos] += 1;
-                    if indices[pos] < len {
-                        break;
-                    }
-                    indices[pos] = 0;
-                    if pos == 0 {
-                        wrapped = true;
-                        break;
-                    }
-                }
-                if wrapped {
-                    break;
-                }
+                Err(early) => return early,
             }
-            if !wrapped || total_n.map_or(true, |tot| checked < tot) {
-                return FormalityResult::BudgetExceeded {
-                    arity: n,
-                    checked_tuples: checked,
-                    total_tuples: total_n,
-                };
-            }
-            total_checked = total_checked.saturating_add(checked);
         }
 
         FormalityResult::NoObstructionObserved {
@@ -716,9 +730,18 @@ impl<R: Ring, A: AInfinityAlgebra<R>> FormalityChecker<R, A> {
             checked_tuples: total_checked,
         }
     }
+
+    /// Backward-compatible wrapper around [`FormalityChecker::observe_higher_operations_on_samples`].
+    pub fn check_vanishing_on_cohomology(
+        algebra: &A,
+        cocycles: &[A::Element],
+        max_n: usize,
+    ) -> FormalityResult {
+        Self::observe_higher_operations_on_samples(algebra, cocycles, max_n)
+    }
 }
 
-/// Observation reported by [`FormalityChecker::check_vanishing_on_cohomology`].
+/// Observation reported by [`FormalityChecker::observe_higher_operations_on_samples`].
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum FormalityResult {
     /// Every tuple at every arity `3..=checked_up_to` yielded `m_n(...) == 0`.
@@ -2637,5 +2660,277 @@ mod tests {
             ),
             ExtremeElem { val: 0, deg: 0 }
         );
+    }
+
+    #[derive(Clone)]
+    struct TargetedCubicWitnessAlg {
+        target: (usize, usize, usize),
+    }
+
+    impl AInfinityAlgebra<i64> for TargetedCubicWitnessAlg {
+        type Element = IndexedBasis;
+
+        fn m1(&self, _a: &Self::Element) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn m2(&self, _a: &Self::Element, _b: &Self::Element) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn m3(&self, a: &Self::Element, b: &Self::Element, c: &Self::Element) -> Self::Element {
+            if let (IndexedBasis::C(i), IndexedBasis::C(j), IndexedBasis::C(k)) = (a, b, c) {
+                if (*i, *j, *k) == self.target {
+                    return IndexedBasis::Z;
+                }
+            }
+            IndexedBasis::Zero
+        }
+        fn m_n(&self, _n: usize, _elements: &[Self::Element]) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn zero(&self) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn degree(&self, _a: &Self::Element) -> i32 {
+            0
+        }
+        fn add(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            match a {
+                IndexedBasis::Zero => b.clone(),
+                _ => a.clone(),
+            }
+        }
+        fn neg(&self, a: &Self::Element) -> Self::Element {
+            a.clone()
+        }
+        fn scale(&self, _r: &i64, a: &Self::Element) -> Self::Element {
+            a.clone()
+        }
+        fn is_zero(&self, a: &Self::Element) -> bool {
+            *a == IndexedBasis::Zero
+        }
+    }
+
+    #[derive(Clone, Default)]
+    struct TupleLogAlg {
+        log: std::sync::Arc<std::sync::Mutex<Vec<(usize, Vec<usize>)>>>,
+    }
+
+    impl AInfinityAlgebra<i64> for TupleLogAlg {
+        type Element = IndexedBasis;
+
+        fn m1(&self, _a: &Self::Element) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn m2(&self, _a: &Self::Element, _b: &Self::Element) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn m3(&self, a: &Self::Element, b: &Self::Element, c: &Self::Element) -> Self::Element {
+            if let (IndexedBasis::C(i), IndexedBasis::C(j), IndexedBasis::C(k)) = (a, b, c) {
+                if let Ok(mut guard) = self.log.lock() {
+                    guard.push((3, vec![*i, *j, *k]));
+                }
+            }
+            IndexedBasis::Zero
+        }
+        fn m_n(&self, n: usize, elements: &[Self::Element]) -> Self::Element {
+            let tuple: Option<Vec<usize>> = elements
+                .iter()
+                .map(|e| match e {
+                    IndexedBasis::C(idx) => Some(*idx),
+                    _ => None,
+                })
+                .collect();
+            if let Some(t) = tuple {
+                if let Ok(mut guard) = self.log.lock() {
+                    guard.push((n, t));
+                }
+            }
+            IndexedBasis::Zero
+        }
+        fn zero(&self) -> Self::Element {
+            IndexedBasis::Zero
+        }
+        fn degree(&self, _a: &Self::Element) -> i32 {
+            0
+        }
+        fn add(&self, a: &Self::Element, b: &Self::Element) -> Self::Element {
+            match a {
+                IndexedBasis::Zero => b.clone(),
+                _ => a.clone(),
+            }
+        }
+        fn neg(&self, a: &Self::Element) -> Self::Element {
+            a.clone()
+        }
+        fn scale(&self, _r: &i64, a: &Self::Element) -> Self::Element {
+            a.clone()
+        }
+        fn is_zero(&self, a: &Self::Element) -> bool {
+            *a == IndexedBasis::Zero
+        }
+    }
+
+    #[test]
+    fn formality_witness_boundary_1st_4096th_and_4097th_tuple() {
+        let cocycles: Vec<IndexedBasis> = (0..17).map(IndexedBasis::C).collect();
+
+        // 1st tuple: (0, 0, 0)
+        let first = FormalityChecker::observe_higher_operations_on_samples(
+            &TargetedCubicWitnessAlg { target: (0, 0, 0) },
+            &cocycles,
+            3,
+        );
+        assert!(matches!(first, FormalityResult::NonzeroHigherOperation { arity: 3, .. }));
+
+        // In base 17, zero-based index 4095 (4096th tuple) is 14*289 + 2*17 + 15 = (14, 2, 15).
+        let exact_last = FormalityChecker::observe_higher_operations_on_samples(
+            &TargetedCubicWitnessAlg { target: (14, 2, 15) },
+            &cocycles,
+            3,
+        );
+        assert!(
+            matches!(
+                exact_last,
+                FormalityResult::NonzeroHigherOperation { arity: 3, ref witness } if witness.contains("(14, 2, 15)")
+            ),
+            "4096th tuple must still be observed before budget expiry: {:?}",
+            exact_last
+        );
+
+        // Zero-based index 4096 (4097th tuple) is (14, 2, 16) -> must stop at BudgetExceeded.
+        let past_cap = FormalityChecker::observe_higher_operations_on_samples(
+            &TargetedCubicWitnessAlg { target: (14, 2, 16) },
+            &cocycles,
+            3,
+        );
+        assert_eq!(
+            past_cap,
+            FormalityResult::BudgetExceeded {
+                arity: 3,
+                checked_tuples: 4096,
+                total_tuples: Some(4913),
+            }
+        );
+    }
+
+    #[test]
+    fn formality_total_work_and_arity_caps_enforce_bounds() {
+        let alg = LateCubicWitnessAlg;
+        let four: Vec<IndexedBasis> = (0..4).map(IndexedBasis::C).collect();
+        // 4^3 + 4^4 + 4^5 + 4^6 = 64 + 256 + 1024 + 4096 = 5440 <= MAX_FORMALITY_TOTAL_TUPLES (6000)
+        assert_eq!(
+            FormalityChecker::observe_higher_operations_on_samples(&alg, &four, 6),
+            FormalityResult::NoObstructionObserved {
+                checked_up_to: 6,
+                checked_tuples: 5440,
+            }
+        );
+        // At max_n = 7, arity 7 receives remaining global budget 6000 - 5440 = 560 < 4096.
+        assert_eq!(
+            FormalityChecker::observe_higher_operations_on_samples(&alg, &four, 7),
+            FormalityResult::BudgetExceeded {
+                arity: 7,
+                checked_tuples: 560,
+                total_tuples: Some(16384),
+            }
+        );
+
+        let one = vec![IndexedBasis::C(0)];
+        assert_eq!(
+            FormalityChecker::observe_higher_operations_on_samples(&alg, &one, 64),
+            FormalityResult::NoObstructionObserved {
+                checked_up_to: 64,
+                checked_tuples: 62,
+            }
+        );
+        assert_eq!(
+            FormalityChecker::observe_higher_operations_on_samples(&alg, &one, 65),
+            FormalityResult::BudgetExceeded {
+                arity: 65,
+                checked_tuples: 0,
+                total_tuples: Some(1),
+            }
+        );
+    }
+
+    #[test]
+    fn formality_cartesian_odometer_matches_nested_loop_reference_enumeration() {
+        let alg = TupleLogAlg::default();
+        let three: Vec<IndexedBasis> = (0..3).map(IndexedBasis::C).collect();
+        let res = FormalityChecker::observe_higher_operations_on_samples(&alg, &three, 4);
+        assert_eq!(
+            res,
+            FormalityResult::NoObstructionObserved {
+                checked_up_to: 4,
+                checked_tuples: 27 + 81,
+            }
+        );
+        let mut expected = Vec::with_capacity(27 + 81);
+        for i in 0..3 {
+            for j in 0..3 {
+                for k in 0..3 {
+                    expected.push((3usize, vec![i, j, k]));
+                }
+            }
+        }
+        for i in 0..3 {
+            for j in 0..3 {
+                for k in 0..3 {
+                    for l in 0..3 {
+                        expected.push((4usize, vec![i, j, k, l]));
+                    }
+                }
+            }
+        }
+        let recorded = alg.log.lock().map(|g| g.clone()).unwrap_or_default();
+        assert_eq!(recorded, expected);
+    }
+
+    #[test]
+    fn composition_sign_parity_matches_wide_i128_reference_across_arities_1_to_4() {
+        let alg = ExtremeGradeAlg;
+        let degrees = [0, 1, -1, 2, i32::MAX, i32::MIN, i32::MIN + 1];
+
+        for n in 1..=4usize {
+            let mut partition = Vec::with_capacity(n);
+            let mut partitions: Vec<Vec<usize>> = Vec::new();
+            for_each_composition(n, &mut partition, &mut |p| partitions.push(p.to_vec()));
+
+            // Enumerate all n-tuples of extreme/mixed degrees from `degrees`.
+            let total = degrees.len().pow(n as u32);
+            for mut code in 0..total {
+                let mut elems = Vec::with_capacity(n);
+                for _ in 0..n {
+                    let deg = degrees[code % degrees.len()];
+                    code /= degrees.len();
+                    elems.push(ExtremeElem { val: 1, deg });
+                }
+
+                for parts in &partitions {
+                    let actual = composition_sign_parity(&alg, &elems, parts);
+                    let r = parts.len();
+                    let mut exp: i128 = 0;
+                    let mut offset = 0usize;
+                    for u in 0..r {
+                        let one_minus_iu = 1i128 - (parts[u] as i128);
+                        exp += ((r - 1 - u) as i128) * one_minus_iu;
+                        let block_deg: i128 = elems[offset..offset + parts[u]]
+                            .iter()
+                            .map(|e| e.deg as i128)
+                            .sum();
+                        for v in (u + 1)..r {
+                            exp += (1i128 - (parts[v] as i128)) * block_deg;
+                        }
+                        offset += parts[u];
+                    }
+                    let expected = if exp.rem_euclid(2) == 0 {
+                        Parity::Even
+                    } else {
+                        Parity::Odd
+                    };
+                    assert_eq!(actual, expected, "parity mismatch for n={n}, parts={parts:?}");
+                }
+            }
+        }
     }
 }

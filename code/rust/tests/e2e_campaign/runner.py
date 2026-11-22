@@ -8,15 +8,15 @@ Usage:
 from __future__ import annotations
 
 import argparse
-import collections
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
 import tempfile
-import tomllib
 import unittest
+import uuid
 from pathlib import Path
 from typing import Any
 
@@ -25,6 +25,12 @@ CAMPAIGN_DIR = Path(__file__).resolve().parent
 if str(CAMPAIGN_DIR) not in sys.path:
     sys.path.insert(0, str(CAMPAIGN_DIR))
 
+from campaign_model import (  # noqa: E402
+    M1_M4_DEFERRED_MANIFEST_PATHS,
+    CommandPlanError,
+    discover_workspace_model,
+    plan_crate_cargo_commands,
+)
 import test_tier1_tier2 as t12  # noqa: E402
 
 
@@ -218,6 +224,26 @@ def run_unittest_tier(
     return record
 
 
+_CARGO_TEST_RESULT_RE = re.compile(
+    r"^test result:\s+(?:ok|FAILED)\.\s+(\d+)\s+passed;\s+(\d+)\s+failed;\s+(\d+)\s+ignored;",
+    re.MULTILINE,
+)
+
+
+def _parse_cargo_test_counts(output: str) -> tuple[int, int, int, int]:
+    """Parse `cargo test` summary lines into (suites_reported, passed, failed, ignored)."""
+    suites = 0
+    passed = 0
+    failed = 0
+    ignored = 0
+    for m in _CARGO_TEST_RESULT_RE.finditer(output):
+        suites += 1
+        passed += int(m.group(1))
+        failed += int(m.group(2))
+        ignored += int(m.group(3))
+    return suites, passed, failed, ignored
+
+
 def _cargo_check_record(
     name: str,
     cmd: list[str],
@@ -225,6 +251,8 @@ def _cargo_check_record(
     cwd: Path,
     env: dict[str, str],
     timeout: int = 1200,
+    command_kind: str = "check",
+    min_expected_tests: int | None = None,
 ) -> dict[str, Any]:
     assert "--offline" in cmd, f"Cargo command missing --offline: {cmd}"
     if cmd[0] == "cargo" and cmd[1] in ("check", "build", "test", "run"):
@@ -236,14 +264,15 @@ def _cargo_check_record(
     print(f"[RUN] {' '.join(cmd)}", flush=True)
     rc, out, err = run_cmd(cmd, cwd=cwd, env=env, timeout=timeout)
     status = "PASS" if rc == 0 else "FAIL"
-    tail = "\n".join((out + "\n" + err).strip().splitlines()[-25:])
-    print(f"[{status}] {name} (exit={rc})", flush=True)
-    if rc != 0 and tail:
-        print(tail, flush=True)
+    effective_rc = rc
+    combined = out + "\n" + err
+    tail = "\n".join(combined.strip().splitlines()[-25:])
+
     record: dict[str, Any] = {
         "name": name,
         "status": status,
-        "exit_code": rc,
+        "exit_code": effective_rc,
+        "command_kind": command_kind,
         "cmd": cmd,
         "tail": tail,
     }
@@ -251,10 +280,52 @@ def _cargo_check_record(
         record["error_kind"] = "TIMEOUT"
     elif RUNNER_ERROR_MISSING_BINARY_PREFIX in err:
         record["error_kind"] = "MISSING_BINARY"
+
+    if command_kind == "test":
+        suites, passed, failed, ignored = _parse_cargo_test_counts(combined)
+        record["test_suites_reported"] = suites
+        record["executed_tests_passed"] = passed
+        record["executed_tests_failed"] = failed
+        record["executed_tests_ignored"] = ignored
+        record["min_expected_tests"] = min_expected_tests
+        if rc == 0 and min_expected_tests is not None:
+            if suites == 0 or passed == 0 or passed < min_expected_tests:
+                status = "FAIL"
+                effective_rc = 1
+                record["status"] = "FAIL"
+                record["exit_code"] = 1
+                record["error_kind"] = "VACUOUS_ZERO_TESTS" if passed == 0 else "INSUFFICIENT_TESTS_EXECUTED"
+                record["detail"] = (
+                    f"Expected >= {min_expected_tests} passing executed tests, got {passed} across {suites} suites"
+                )
+
+    print(f"[{status}] {name} (exit={effective_rc})", flush=True)
+    if effective_rc != 0 and tail:
+        print(tail, flush=True)
     return record
 
 
+def _check_full_profile_prerequisites(rust_root: Path, tier_label: str) -> list[dict[str, Any]] | None:
+    missing = [rel for rel in M1_M4_DEFERRED_MANIFEST_PATHS if not (rust_root / rel).is_file()]
+    if not missing:
+        return None
+    return [
+        {
+            "name": f"{tier_label}_full_migration_prerequisites",
+            "status": "BLOCKED_PREREQUISITE",
+            "exit_code": 3,
+            "missing_manifests": missing,
+            "reason": f"Profile 'full' requires deferred M5/M6 manifests not present on disk: {missing}",
+        }
+    ]
+
+
 def run_tier3(rust_root: Path, env: dict[str, str], *, profile: str = "m1_m4") -> list[dict[str, Any]]:
+    if profile == "full":
+        blocked = _check_full_profile_prerequisites(rust_root, "tier3")
+        if blocked is not None:
+            return blocked
+
     results: list[dict[str, Any]] = []
     root_manifest = rust_root / "Cargo.toml"
 
@@ -268,6 +339,8 @@ def run_tier3(rust_root: Path, env: dict[str, str], *, profile: str = "m1_m4") -
             e2e_cmd,
             cwd=rust_root,
             env=env,
+            command_kind="test",
+            min_expected_tests=13,
         )
     )
 
@@ -278,6 +351,8 @@ def run_tier3(rust_root: Path, env: dict[str, str], *, profile: str = "m1_m4") -
             ["cargo", "test", "--offline", "--locked", "-j", "1", "--manifest-path", str(root_manifest), "-p", "engine_contracts", "--lib"],
             cwd=rust_root,
             env=env,
+            command_kind="test",
+            min_expected_tests=1,
         )
     )
 
@@ -300,6 +375,8 @@ def run_tier3(rust_root: Path, env: dict[str, str], *, profile: str = "m1_m4") -
                 ["cargo", "test", "--offline", "--locked", "-j", "1", "--manifest-path", str(root_manifest), *pkgs, "--lib"],
                 cwd=rust_root,
                 env=env,
+                command_kind="test",
+                min_expected_tests=None,
             )
         )
 
@@ -329,6 +406,8 @@ def run_tier3(rust_root: Path, env: dict[str, str], *, profile: str = "m1_m4") -
             ["cargo", "test", "--offline", "-j", "1", "--manifest-path", str(l7_engine_manifest)],
             cwd=rust_root,
             env=env,
+            command_kind="test",
+            min_expected_tests=1,
         )
     )
     return results
@@ -488,95 +567,6 @@ def _run_source_inventory_audit(rust_root: Path, *, profile: str = "full") -> di
         }
 
 
-def _crate_cargo_commands(
-    rust_root: Path, root_manifest: Path, item: dict[str, Any]
-) -> list[tuple[str, list[str]]]:
-    pkg = item["package"]
-    tier_name = item["tier"]
-    crate_dir = rust_root / item["target_path"]
-    crate_mf = crate_dir / "Cargo.toml"
-    if not crate_mf.is_file():
-        return [
-            (
-                f"tier4_{tier_name}_{pkg}",
-                ["cargo", "test", "--offline", "-j", "1", "--manifest-path", str(root_manifest), "-p", pkg, "--lib"],
-            )
-        ]
-
-    crate_toml = t12.load_toml_strict(crate_mf)
-    is_standalone = "workspace" in crate_toml
-    has_lib = (
-        ("lib" in crate_toml)
-        or (crate_dir / "src" / "lib.rs").is_file()
-        or (crate_dir / "lib.rs").is_file()
-    )
-    autotests_enabled = crate_toml.get("package", {}).get("autotests", True)
-    has_tests = bool(crate_toml.get("test")) or (
-        autotests_enabled
-        and (crate_dir / "tests").is_dir()
-        and any((crate_dir / "tests").glob("*.rs"))
-    )
-    bins = crate_toml.get("bin", [])
-    device_only_bin = (
-        not has_lib
-        and not has_tests
-        and bool(bins)
-        and all(
-            b.get("test") is False and bool(b.get("required-features"))
-            for b in bins
-            if isinstance(b, dict)
-        )
-    )
-
-    if device_only_bin:
-        base_cmd = ["cargo", "check", "--offline", "-j", "1", "--manifest-path"]
-        if is_standalone:
-            return [(f"tier4_{tier_name}_{pkg}_host_check", [*base_cmd, str(crate_mf)])]
-        return [(f"tier4_{tier_name}_{pkg}_host_check", [*base_cmd, str(root_manifest), "-p", pkg])]
-
-    if is_standalone:
-        return [
-            (
-                f"tier4_{tier_name}_{pkg}_check",
-                ["cargo", "check", "--offline", "-j", "1", "--manifest-path", str(crate_mf), "--all-targets"],
-            ),
-            (
-                f"tier4_{tier_name}_{pkg}",
-                ["cargo", "test", "--offline", "-j", "1", "--manifest-path", str(crate_mf)],
-            ),
-        ]
-
-    if pkg == "omega_codex_kernels":
-        # Integration [[test]] targets of omega_codex_kernels run in tier4_omega_codex_kernels_tests.
-        return [
-            (
-                f"tier4_{tier_name}_{pkg}",
-                ["cargo", "test", "--offline", "-j", "1", "--manifest-path", str(root_manifest), "-p", pkg, "--lib"],
-            )
-        ]
-
-    if has_lib and has_tests:
-        return [
-            (
-                f"tier4_{tier_name}_{pkg}",
-                ["cargo", "test", "--offline", "-j", "1", "--manifest-path", str(root_manifest), "-p", pkg, "--lib", "--tests"],
-            )
-        ]
-    if has_lib:
-        return [
-            (
-                f"tier4_{tier_name}_{pkg}",
-                ["cargo", "test", "--offline", "-j", "1", "--manifest-path", str(root_manifest), "-p", pkg, "--lib"],
-            )
-        ]
-    return [
-        (
-            f"tier4_{tier_name}_{pkg}",
-            ["cargo", "test", "--offline", "-j", "1", "--manifest-path", str(root_manifest), "-p", pkg],
-        )
-    ]
-
-
 def _omega_codex_kernels_test_cmd(rust_root: Path, root_manifest: Path) -> list[str]:
     k_manifest = rust_root / "src" / "core" / "omega_codex_kernels" / "Cargo.toml"
     k_toml = t12.load_toml_strict(k_manifest)
@@ -591,6 +581,7 @@ def _omega_codex_kernels_test_cmd(rust_root: Path, root_manifest: Path) -> list[
         "cargo",
         "test",
         "--offline",
+        "--locked",
         "-j",
         "1",
         "--manifest-path",
@@ -610,9 +601,15 @@ def run_tier4(
     *,
     profile: str = "m1_m4",
 ) -> list[dict[str, Any]]:
+    if profile == "full":
+        blocked = _check_full_profile_prerequisites(rust_root, "tier4")
+        if blocked is not None:
+            return blocked
+
     results: list[dict[str, Any]] = []
     root_manifest = rust_root / "Cargo.toml"
     plan = t12.load_json_strict(rust_root / "migration_plan.json")
+    ws_model = discover_workspace_model(rust_root, plan, profile=profile)
 
     # 1. Full workspace check & build
     results.append(
@@ -621,6 +618,8 @@ def run_tier4(
             ["cargo", "check", "--offline", "--locked", "-j", "1", "--manifest-path", str(root_manifest), "--workspace", "--all-targets"],
             cwd=rust_root,
             env=env,
+            command_kind="check",
+            min_expected_tests=None,
         )
     )
     results.append(
@@ -629,10 +628,12 @@ def run_tier4(
             ["cargo", "build", "--offline", "--locked", "-j", "1", "--manifest-path", str(root_manifest), "--workspace"],
             cwd=rust_root,
             env=env,
+            command_kind="build",
+            min_expected_tests=None,
         )
     )
 
-    # 2. Sequential L0..L6 crate-by-crate cargo check/test (handling standalone [workspace], bin-only, and tests/)
+    # 2. Sequential L0..L6 crate-by-crate cargo check/test via campaign_model.plan_crate_cargo_commands
     by_tier: dict[str, list[dict[str, Any]]] = {t: [] for t in t12.TIER_ORDER}
     for item in plan["workspace_layers"]:
         by_tier[item["tier"]].append(item)
@@ -652,8 +653,29 @@ def run_tier4(
                     }
                 )
                 continue
-            for check_name, cmd in _crate_cargo_commands(rust_root, root_manifest, item):
-                results.append(_cargo_check_record(check_name, cmd, cwd=rust_root, env=env))
+            try:
+                specs = plan_crate_cargo_commands(rust_root, root_manifest, item, ws_model=ws_model)
+            except CommandPlanError as exc:
+                results.append(
+                    {
+                        "name": f"tier4_{tier_name}_{pkg}_plan",
+                        "status": "FAIL",
+                        "exit_code": 1,
+                        "detail": str(exc),
+                    }
+                )
+                continue
+            for spec in specs:
+                results.append(
+                    _cargo_check_record(
+                        spec.name,
+                        spec.cmd,
+                        cwd=rust_root,
+                        env=env,
+                        command_kind=spec.command_kind,
+                        min_expected_tests=spec.min_expected_tests,
+                    )
+                )
 
     # 3. All 11 L7 integration suites + ALL omega_codex_kernels [[test]] targets
     for item in by_tier["L7_integration_and_replay_tests"]:
@@ -664,6 +686,8 @@ def run_tier4(
                 ["cargo", "test", "--offline", "-j", "1", "--manifest-path", str(mf)],
                 cwd=rust_root,
                 env=env,
+                command_kind="test",
+                min_expected_tests=None,
             )
         )
 
@@ -684,6 +708,8 @@ def run_tier4(
                 _omega_codex_kernels_test_cmd(rust_root, root_manifest),
                 cwd=rust_root,
                 env=env,
+                command_kind="test",
+                min_expected_tests=11,
             )
         )
 
@@ -711,318 +737,569 @@ def run_tier4(
             continue
         if "-j" not in cmd and cmd[1] in ("build", "test", "check"):
             cmd = [cmd[0], cmd[1], "-j", "1", *cmd[2:]]
-        results.append(_cargo_check_record(f"tier4_gate_{gid}", cmd, cwd=repo_root, env=env, timeout=gate.get("timeout", 1200)))
+        cmd_kind = "test" if cmd[1] == "test" else ("build" if cmd[1] == "build" else "check")
+        results.append(
+            _cargo_check_record(
+                f"tier4_gate_{gid}",
+                cmd,
+                cwd=repo_root,
+                env=env,
+                timeout=gate.get("timeout", 1200),
+                command_kind=cmd_kind,
+                min_expected_tests=None,
+            )
+        )
 
     # 5. source_inventory.rs clean audit
     results.append(_run_source_inventory_audit(rust_root, profile=profile))
     return results
 
 
-def main() -> int:
+def _finalize_report(
+    report_path: str | None,
+    *,
+    run_id: str,
+    mode: str,
+    profile: str,
+    tier: str,
+    git_meta: dict[str, Any],
+    overall: str,
+    exit_code: int,
+    counts: dict[str, int],
+    checks: list[Any],
+    disk_free_bytes: int | None = None,
+    error: str | None = None,
+) -> None:
+    if not report_path:
+        return
+    payload: dict[str, Any] = {
+        **git_meta,
+        "run_id": run_id,
+        "mode": mode,
+        "profile": profile,
+        "tier": tier,
+        "status": overall,
+        "exit_code": exit_code,
+        "counts": counts,
+        "disk_free_bytes": disk_free_bytes,
+        "checks": checks,
+    }
+    if error is not None:
+        payload["error"] = error
+    _write_json_atomic(Path(report_path), payload)
+
+
+def _verify_preseeded_overwrite(
+    label: str,
+    rep_file: Path,
+    cmd: list[str],
+    *,
+    env: dict[str, str],
+    expected_status: str,
+) -> None:
+    rep_file.write_text(json.dumps({"status": "PASS", "run_id": "stale_preseeded"}), encoding="utf-8")
+    proc = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=120, check=False)
+    assert proc.returncode != 0, f"{label} expected non-zero exit, got {proc.returncode}: {proc.stdout}\n{proc.stderr}"
+    loaded = json.loads(rep_file.read_text(encoding="utf-8"))
+    assert loaded.get("status") != "PASS", f"{label} left stale PASS report: {loaded}"
+    assert loaded.get("status") == expected_status, f"{label} expected status={expected_status!r}, got {loaded}"
+    assert loaded.get("run_id") != "stale_preseeded", f"{label} preserved stale run_id: {loaded}"
+    assert loaded.get("exit_code") == proc.returncode, f"{label} exit_code mismatch: {loaded} vs {proc.returncode}"
+
+
+def _run_self_test_mode(
+    rust_root: Path,
+    repo_root: Path,
+    report_state: dict[str, Any],
+) -> tuple[str, int]:
+    ok, notes = t12.run_self_tests()
+    for n in notes:
+        print(n)
+    if not ok:
+        raise AssertionError("test_tier1_tier2.run_self_tests() returned False")
+    runner_checks: list[str] = []
+
+    # 1. Verify runner helpers: _evaluate_source_inventory_results negative & positive controls
+    # using the real dict[str, list[str]] schema emitted by tools/source_inventory.rs.
+    si_fail_import, _ = _evaluate_source_inventory_results(
+        rust_root,
+        {"rust_files": 10},
+        {"missing_crate_import_candidates": [{"head": "epk_engine", "source": "x.rs", "line": 1}], "missing_mod_candidates": [], "byte_identical_quarantine_groups": {}},
+        [],
+        [],
+    )
+    assert not si_fail_import, "source_inventory audit must fail on unresolved epk_engine crate import"
+    si_fail_mod, _ = _evaluate_source_inventory_results(
+        rust_root,
+        {"rust_files": 10},
+        {"missing_crate_import_candidates": [], "missing_mod_candidates": [{"source": "nonexistent/lib.rs", "line": 1, "name": "paper_derivation_controls"}], "byte_identical_quarantine_groups": {}},
+        [],
+        [],
+    )
+    assert not si_fail_mod, "source_inventory audit must fail on unresolved missing mod candidate"
+    si_fail_dup, _ = _evaluate_source_inventory_results(
+        rust_root,
+        {"rust_files": 10},
+        {"missing_crate_import_candidates": [], "missing_mod_candidates": [], "byte_identical_quarantine_groups": {"deadbeef": ["a.rs", "b.rs"]}},
+        [],
+        [],
+    )
+    assert not si_fail_dup, "source_inventory audit must fail on unexpected byte-identical group"
+    si_fail_bad_schema, _ = _evaluate_source_inventory_results(
+        rust_root,
+        {"rust_files": 10},
+        {"missing_crate_import_candidates": [], "missing_mod_candidates": [], "byte_identical_quarantine_groups": [{"sha256": "deadbeef", "paths": ["a.rs", "b.rs"]}]},
+        [],
+        [],
+    )
+    assert not si_fail_bad_schema, "source_inventory audit must fail closed when byte_identical_quarantine_groups is not a dict"
+    si_pass_q04, _ = _evaluate_source_inventory_results(
+        rust_root,
+        {"rust_files": 10},
+        {"missing_crate_import_candidates": [], "missing_mod_candidates": [], "byte_identical_quarantine_groups": {Q04_BUILD_RS_SHA256: ["crate_a/build.rs", "crate_b/build.rs"]}},
+        [],
+        [],
+    )
+    assert si_pass_q04, "source_inventory audit must allow Q-04 non-tfqm_import build.rs group"
+    si_fail_q04_tfqm, _ = _evaluate_source_inventory_results(
+        rust_root,
+        {"rust_files": 10},
+        {"missing_crate_import_candidates": [], "missing_mod_candidates": [], "byte_identical_quarantine_groups": {Q04_BUILD_RS_SHA256: ["crate_a/build.rs", "tfqm_import/crate_b/build.rs"]}},
+        [],
+        [],
+    )
+    assert not si_fail_q04_tfqm, "source_inventory audit must reject Q-04 build.rs group containing tfqm_import"
+    msg_si = "PASS: runner source_inventory audit validates dict[str, list[str]] schema, Q-04 exemption, and rejects bad imports/mods/dups"
+    print(msg_si)
+    runner_checks.append(msg_si)
+
+    # 2. End-to-end compile & execute tools/source_inventory.rs with rustc --edition 2021 on 3-file temp src/ fixtures
+    si_rs = rust_root / "tools" / "source_inventory.rs"
+    with tempfile.TemporaryDirectory(prefix="e2e_si_selftest_") as si_tmp:
+        si_tmp_dir = Path(si_tmp)
+        exe = si_tmp_dir / ("source_inventory.exe" if os.name == "nt" else "source_inventory")
+        comp_rc, _, comp_err = run_cmd(
+            ["rustc", "--edition", "2021", str(si_rs), "-O", "-o", str(exe)],
+            cwd=rust_root,
+            env=os.environ.copy(),
+            timeout=300,
+        )
+        assert comp_rc == 0, f"rustc --edition 2021 source_inventory.rs failed: {comp_err}"
+
+        clean_rust = si_tmp_dir / "clean_rust"
+        (clean_rust / "src" / "demo_pkg").mkdir(parents=True)
+        (clean_rust / "src" / "demo_pkg" / "lib.rs").write_text(
+            "pub mod alpha;\npub mod beta;\npub fn root_ok() -> i32 { alpha::a() + beta::b() }\n",
+            encoding="utf-8",
+        )
+        (clean_rust / "src" / "demo_pkg" / "alpha.rs").write_text("pub fn a() -> i32 { 1 }\n", encoding="utf-8")
+        (clean_rust / "src" / "demo_pkg" / "beta.rs").write_text(
+            "use crate::alpha;\npub fn b() -> i32 { alpha::a() + 1 }\n",
+            encoding="utf-8",
+        )
+        clean_inv = si_tmp_dir / "clean_inv.jsonl"
+        clean_miss = si_tmp_dir / "clean_miss.json"
+        rc_c, out_c, err_c = run_cmd(
+            [str(exe), str(clean_rust / "src"), str(clean_inv), str(clean_miss)],
+            cwd=clean_rust,
+            env=os.environ.copy(),
+            timeout=120,
+        )
+        assert rc_c == 0, f"source_inventory clean run failed: {err_c}"
+        sum_c = json.loads(out_c.strip().splitlines()[-1])
+        miss_c = json.loads(clean_miss.read_text(encoding="utf-8"))
+        assert isinstance(miss_c.get("byte_identical_quarantine_groups"), dict)
+        assert sum_c.get("rust_files") == 3
+        ok_c, det_c = _evaluate_source_inventory_results(clean_rust, sum_c, miss_c, [], [])
+        assert ok_c, f"clean 3-file source_inventory output failed evaluation: {det_c}"
+
+        dup_rust = si_tmp_dir / "dup_rust"
+        (dup_rust / "src" / "dup_pkg").mkdir(parents=True)
+        (dup_rust / "src" / "dup_pkg" / "lib.rs").write_text(
+            "pub mod alpha;\npub mod dup;\npub fn root_dup() -> i32 { alpha::a() + dup::a() }\n",
+            encoding="utf-8",
+        )
+        (dup_rust / "src" / "dup_pkg" / "alpha.rs").write_text("pub fn a() -> i32 { 7 }\n", encoding="utf-8")
+        (dup_rust / "src" / "dup_pkg" / "dup.rs").write_text("pub fn a() -> i32 { 7 }\n", encoding="utf-8")
+        dup_inv = si_tmp_dir / "dup_inv.jsonl"
+        dup_miss = si_tmp_dir / "dup_miss.json"
+        rc_d, out_d, err_d = run_cmd(
+            [str(exe), str(dup_rust / "src"), str(dup_inv), str(dup_miss)],
+            cwd=dup_rust,
+            env=os.environ.copy(),
+            timeout=120,
+        )
+        assert rc_d == 0, f"source_inventory dup run failed: {err_d}"
+        sum_d = json.loads(out_d.strip().splitlines()[-1])
+        miss_d = json.loads(dup_miss.read_text(encoding="utf-8"))
+        assert isinstance(miss_d.get("byte_identical_quarantine_groups"), dict) and len(miss_d["byte_identical_quarantine_groups"]) == 1
+        ok_d, det_d = _evaluate_source_inventory_results(dup_rust, sum_d, miss_d, [], [])
+        assert not ok_d and det_d["unexpected_byte_identical_groups"] == 1, f"duplicate 3-file fixture should fail: {det_d}"
+
+    msg_si_e2e = "PASS: rustc --edition 2021 compiles tools/source_inventory.rs and real missing_candidates.json integrates end-to-end"
+    print(msg_si_e2e)
+    runner_checks.append(msg_si_e2e)
+
+    # 3. Exhaustive campaign_model.plan_crate_cargo_commands across every active m1_m4 plan entry + standalone/missing-manifest controls
+    with tempfile.TemporaryDirectory(prefix="e2e_cmd_selftest_") as cmd_tmp:
+        cmd_root = Path(cmd_tmp)
+        standalone_dir = cmd_root / "src" / "standalone_demo"
+        standalone_dir.mkdir(parents=True)
+        (standalone_dir / "Cargo.toml").write_text(
+            '[workspace]\n[package]\nname = "standalone_demo"\nversion = "0.1.0"\nedition = "2021"\n',
+            encoding="utf-8",
+        )
+        sa_specs = plan_crate_cargo_commands(
+            cmd_root,
+            rust_root / "Cargo.toml",
+            {"package": "standalone_demo", "tier": "L0_core_utils", "target_path": "src/standalone_demo"},
+        )
+        assert any("--manifest-path" in s.cmd and str(standalone_dir / "Cargo.toml") in s.cmd and "--lib" not in s.cmd for s in sa_specs), sa_specs
+        missing_raised = False
+        try:
+            plan_crate_cargo_commands(
+                cmd_root,
+                rust_root / "Cargo.toml",
+                {"package": "ghost_pkg", "tier": "L0_core_utils", "target_path": "src/ghost_pkg"},
+            )
+        except CommandPlanError:
+            missing_raised = True
+        assert missing_raised, "plan_crate_cargo_commands must raise CommandPlanError on missing manifest"
+
+    plan = t12.load_json_strict(rust_root / "migration_plan.json")
+    ws_model = discover_workspace_model(rust_root, plan, profile="m1_m4")
+    checked_active = 0
+    seen_canonical: dict[str, str] = {}
+    for item in plan["workspace_layers"]:
+        if item["package"] in t12.M1_M4_DEFERRED_PACKAGES:
+            continue
+        mf_toml = t12.load_toml_strict(rust_root / item["target_path"] / "Cargo.toml")
+        declared_pkg = mf_toml["package"]["name"]
+        specs = plan_crate_cargo_commands(rust_root, rust_root / "Cargo.toml", item, ws_model=ws_model)
+        assert specs and all(s.canonical_package == declared_pkg for s in specs), specs
+        for s in specs:
+            if "-p" in s.cmd:
+                p_idx = s.cmd.index("-p")
+                assert s.cmd[p_idx + 1] == declared_pkg, (item["package"], declared_pkg, s.cmd)
+        seen_canonical[item["package"]] = declared_pkg
+        checked_active += 1
+    assert seen_canonical.get("three_role_gate") == "tfqm_three_role_gate", seen_canonical.get("three_role_gate")
+    assert seen_canonical.get("engine_integration_tests") == "tfqm_engine_integration_tests", seen_canonical.get("engine_integration_tests")
+    msg_cmds = f"PASS: plan_crate_cargo_commands verified on all {checked_active} active m1_m4 crates including alias resolution and missing-manifest refusal"
+    print(msg_cmds)
+    runner_checks.append(msg_cmds)
+
+    # 4. e2e_campaign active manifest + templates hygiene
+    e2e_toml = t12.load_toml_strict(CAMPAIGN_DIR / "Cargo.toml")
+    assert "workspace" not in e2e_toml, "e2e_campaign/Cargo.toml must not declare standalone [workspace]"
+    assert "full_migration" not in e2e_toml.get("features", {}), "Active e2e_campaign/Cargo.toml must not declare deferred full_migration feature"
+    tpl_toml = t12.load_toml_strict(CAMPAIGN_DIR / "Cargo.full_migration.toml.template")
+    assert "full_migration" in tpl_toml.get("features", {}), "Cargo.full_migration.toml.template missing full_migration feature"
+    assert (CAMPAIGN_DIR / "tests" / "tier3_full_migration.rs.template").is_file(), "tests/tier3_full_migration.rs.template missing"
+    root_toml = t12.load_toml_strict(rust_root / "Cargo.toml")
+    assert "tests/e2e_campaign" in root_toml.get("workspace", {}).get("members", []), "tests/e2e_campaign must be in workspace.members"
+    e2e_rs = t12.collect_rs_files(CAMPAIGN_DIR, subdirs=("src", "tests"), exclude_e2e_campaign=False)
+    assert t12.scan_todo_unimplemented(e2e_rs, CAMPAIGN_DIR) == [], "todo!/unimplemented! found in e2e_campaign"
+    empty_hits, taut_hits = t12.scan_empty_and_tautological_tests(e2e_rs, CAMPAIGN_DIR)
+    assert empty_hits == [] and taut_hits == [], f"Test-quality violation in e2e_campaign: {empty_hits} {taut_hits}"
+    msg_hygiene = f"PASS: e2e_campaign Cargo.toml, full templates & {len(e2e_rs)} Rust files pass self-hygiene"
+    print(msg_hygiene)
+    runner_checks.append(msg_hygiene)
+
+    # 5. Vacuous zero-test & full-profile BLOCKED_PREREQUISITE & fail-closed controls
+    class _EmptyCase(unittest.TestCase):
+        pass
+
+    empty_rec = run_unittest_tier(1, test_case_cls=_EmptyCase)
+    assert empty_rec["status"] == "FAIL" and empty_rec["tests_run"] == 0, empty_rec
+
+    agg_status, agg_rc, agg_counts = aggregate_campaign_results([
+        {"name": "ok_gate", "status": "PASS"},
+        {"name": "autop_s1", "status": "BLOCKED_PREREQUISITE"},
+        {"name": "deferred_m5", "status": "NOT_SELECTED"},
+    ])
+    assert agg_status == "BLOCKED_PREREQUISITE" and agg_rc == 3 and agg_counts["BLOCKED_PREREQUISITE"] == 1
+
+    zero_test_cmd = [
+        sys.executable,
+        "-c",
+        'print("running 0 tests\\n\\ntest result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s")',
+        "--offline",
+        "-j",
+        "1",
+    ]
+    vac_fail = _cargo_check_record(
+        "vacuous_required_probe",
+        zero_test_cmd,
+        cwd=rust_root,
+        env=os.environ.copy(),
+        timeout=30,
+        command_kind="test",
+        min_expected_tests=1,
+    )
+    assert vac_fail["status"] == "FAIL" and vac_fail.get("error_kind") == "VACUOUS_ZERO_TESTS" and vac_fail.get("executed_tests_passed") == 0, vac_fail
+    vac_opt = _cargo_check_record(
+        "vacuous_optional_probe",
+        zero_test_cmd,
+        cwd=rust_root,
+        env=os.environ.copy(),
+        timeout=30,
+        command_kind="test",
+        min_expected_tests=None,
+    )
+    assert vac_opt["status"] == "PASS" and vac_opt.get("executed_tests_passed") == 0, vac_opt
+    check_only = _cargo_check_record(
+        "check_only_probe",
+        zero_test_cmd,
+        cwd=rust_root,
+        env=os.environ.copy(),
+        timeout=30,
+        command_kind="check",
+        min_expected_tests=None,
+    )
+    assert check_only["status"] == "PASS", check_only
+    real_count_cmd = [
+        sys.executable,
+        "-c",
+        'print("test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s")',
+        "--offline",
+        "-j",
+        "1",
+    ]
+    req_pass = _cargo_check_record(
+        "required_threshold_pass_probe",
+        real_count_cmd,
+        cwd=rust_root,
+        env=os.environ.copy(),
+        timeout=30,
+        command_kind="test",
+        min_expected_tests=3,
+    )
+    assert req_pass["status"] == "PASS" and req_pass.get("executed_tests_passed") == 3, req_pass
+
+    full_t3 = run_tier3(rust_root, os.environ.copy(), profile="full")
+    assert len(full_t3) == 1 and full_t3[0]["status"] == "BLOCKED_PREREQUISITE" and full_t3[0]["exit_code"] == 3, full_t3
+    full_t4 = run_tier4(rust_root, repo_root, os.environ.copy(), profile="full")
+    assert len(full_t4) == 1 and full_t4[0]["status"] == "BLOCKED_PREREQUISITE" and full_t4[0]["exit_code"] == 3, full_t4
+
+    timeout_rec = _cargo_check_record(
+        "timeout_probe",
+        [sys.executable, "-c", "import time; time.sleep(2)", "--offline", "-j", "1"],
+        cwd=rust_root,
+        env=os.environ.copy(),
+        timeout=1,
+    )
+    assert timeout_rec["status"] == "FAIL" and timeout_rec.get("error_kind") == "TIMEOUT", timeout_rec
+    missing_rec = _cargo_check_record(
+        "missing_bin_probe",
+        ["nonexistent_binary_omega_e2e_probe", "--offline", "-j", "1"],
+        cwd=rust_root,
+        env=os.environ.copy(),
+        timeout=5,
+    )
+    assert missing_rec["status"] == "FAIL" and missing_rec.get("error_kind") == "MISSING_BINARY", missing_rec
+
+    # 6. R2-05 subprocess --json-report preseeded-"PASS" overwrite controls across all failure paths
+    with tempfile.TemporaryDirectory(prefix="e2e_report_overwrite_") as rep_tmp:
+        rep_file = Path(rep_tmp) / "sub" / "report.json"
+        rep_file.parent.mkdir(parents=True, exist_ok=True)
+
+        empty_path_env = {"PATH": ""}
+        if os.environ.get("SystemRoot"):
+            empty_path_env["SystemRoot"] = os.environ["SystemRoot"]
+        _verify_preseeded_overwrite(
+            "empty_PATH_missing_rustc",
+            rep_file,
+            [sys.executable, str(CAMPAIGN_DIR / "runner.py"), "--self-test", "--json-report", str(rep_file)],
+            env=empty_path_env,
+            expected_status="FAIL",
+        )
+
+        py_assert = (
+            "import sys; "
+            f"sys.path.insert(0, {str(CAMPAIGN_DIR)!r}); "
+            "import runner, test_tier1_tier2 as t12; "
+            "t12.run_self_tests = lambda: (_ for _ in ()).throw(AssertionError('injected selftest failure')); "
+            f"sys.exit(runner.main(['--self-test', '--json-report', {str(rep_file)!r}]))"
+        )
+        _verify_preseeded_overwrite(
+            "selftest_assertion_failure",
+            rep_file,
+            [sys.executable, "-c", py_assert],
+            env=os.environ.copy(),
+            expected_status="FAIL",
+        )
+
+        py_timeout = (
+            "import sys; "
+            f"sys.path.insert(0, {str(CAMPAIGN_DIR)!r}); "
+            "import runner; "
+            "orig = runner._cargo_check_record; "
+            "runner.run_tier3 = lambda rr, env, profile='m1_m4': [orig('t_probe', [sys.executable, '-c', 'import time; time.sleep(2)', '--offline', '-j', '1'], cwd=rr, env=env, timeout=1)]; "
+            f"sys.exit(runner.main(['--tier', '3', '--json-report', {str(rep_file)!r}]))"
+        )
+        _verify_preseeded_overwrite(
+            "tier3_timeout_failure",
+            rep_file,
+            [sys.executable, "-c", py_timeout],
+            env=os.environ.copy(),
+            expected_status="FAIL",
+        )
+
+        py_disk_preflight = (
+            "import sys; "
+            f"sys.path.insert(0, {str(CAMPAIGN_DIR)!r}); "
+            "import runner; "
+            "runner.check_disk_preflight = lambda *_a, **_kw: (False, 128); "
+            f"sys.exit(runner.main(['--tier', '3', '--json-report', {str(rep_file)!r}]))"
+        )
+        _verify_preseeded_overwrite(
+            "disk_preflight_blocked",
+            rep_file,
+            [sys.executable, "-c", py_disk_preflight],
+            env=os.environ.copy(),
+            expected_status="BLOCKED_PREREQUISITE",
+        )
+
+        _verify_preseeded_overwrite(
+            "full_profile_tier3_blocked",
+            rep_file,
+            [sys.executable, str(CAMPAIGN_DIR / "runner.py"), "--profile", "full", "--tier", "3", "--json-report", str(rep_file)],
+            env=os.environ.copy(),
+            expected_status="BLOCKED_PREREQUISITE",
+        )
+
+    msg_failclosed = (
+        "PASS: runner fail-closed controls (empty unittest, vacuous 0-test detection, full-profile prerequisite block, "
+        "TimeoutExpired/FileNotFoundError, and 5 preseeded-PASS report overwrite subprocess tests)"
+    )
+    print(msg_failclosed)
+    runner_checks.append(msg_failclosed)
+
+    all_checks = notes + runner_checks
+    passed_notes = sum(1 for n in notes if n.startswith("PASS:"))
+    total_self = len(all_checks)
+    print(f"SELF-TEST SUMMARY: {passed_notes + len(runner_checks)}/{total_self} passed")
+    report_state["checks"] = all_checks
+    report_state["counts"] = {"PASS": total_self, "FAIL": 0, "BLOCKED_PREREQUISITE": 0, "NOT_SELECTED": 0}
+    return "PASS", 0
+
+
+def _run_campaign_mode(
+    args: argparse.Namespace,
+    rust_root: Path,
+    repo_root: Path,
+    report_state: dict[str, Any],
+) -> tuple[str, int]:
+    tiers = ["1", "2", "3", "4"] if args.tier == "all" else [args.tier]
+    need_cargo = any(t in ("3", "4") for t in tiers)
+    disk_ok, free_bytes = check_disk_preflight(rust_root, args.target_dir)
+    report_state["disk_free_bytes"] = free_bytes
+    print(f"Pre-flight disk free: {free_bytes / (1024**3):.2f} GiB (min 5.00 GiB)", flush=True)
+    if need_cargo and not disk_ok:
+        print("FAIL: insufficient disk space (< 5 GiB) for Cargo compilation", file=sys.stderr)
+        report_state["checks"] = [
+            {"name": "disk_preflight", "status": "BLOCKED_PREREQUISITE", "reason": "less than 5 GiB free"}
+        ]
+        report_state["counts"] = {"PASS": 0, "FAIL": 0, "BLOCKED_PREREQUISITE": 1, "NOT_SELECTED": 0}
+        return "BLOCKED_PREREQUISITE", 2
+
+    env = cargo_env(args.target_dir)
+    all_checks: list[dict[str, Any]] = []
+    if "1" in tiers:
+        all_checks.append(run_unittest_tier(1))
+    if "2" in tiers:
+        all_checks.append(run_unittest_tier(2))
+    if "3" in tiers:
+        all_checks.extend(run_tier3(rust_root, env, profile=args.profile))
+    if "4" in tiers:
+        all_checks.extend(run_tier4(rust_root, repo_root, env, profile=args.profile))
+
+    overall, exit_code, counts = aggregate_campaign_results(all_checks)
+    report_state["checks"] = all_checks
+    report_state["counts"] = counts
+    return overall, exit_code
+
+
+def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Omega Codex Rust Migration E2E Campaign Runner")
     parser.add_argument("--tier", choices=("1", "2", "3", "4", "all"), default="1")
     parser.add_argument("--profile", choices=t12.VALID_PROFILES, default="m1_m4")
     parser.add_argument("--self-test", action="store_true", help="Run positive & negative controls on disposable fixtures")
     parser.add_argument("--json-report", type=str, default=None, help="Optional path to write JSON report")
     parser.add_argument("--target-dir", type=str, default=None, help="Optional isolated CARGO_TARGET_DIR")
-    args = parser.parse_args()
-    t12.set_profile(args.profile)
+    args = parser.parse_args(argv)
 
-    rust_root = t12.default_rust_root()
-    repo_root = t12.default_repo_root(rust_root)
-    git_meta = _git_head_metadata(repo_root)
-
-    if args.self_test:
-        ok, notes = t12.run_self_tests()
-        for n in notes:
-            print(n)
-        runner_checks: list[str] = []
-
-        # Verify runner helpers: _evaluate_source_inventory_results negative & positive controls
-        # using the real dict[str, list[str]] schema emitted by tools/source_inventory.rs.
-        si_fail_import, _ = _evaluate_source_inventory_results(
-            rust_root,
-            {"rust_files": 10},
-            {"missing_crate_import_candidates": [{"head": "epk_engine", "source": "x.rs", "line": 1}], "missing_mod_candidates": [], "byte_identical_quarantine_groups": {}},
-            [],
-            [],
-        )
-        assert not si_fail_import, "source_inventory audit must fail on unresolved epk_engine crate import"
-        si_fail_mod, _ = _evaluate_source_inventory_results(
-            rust_root,
-            {"rust_files": 10},
-            {"missing_crate_import_candidates": [], "missing_mod_candidates": [{"source": "nonexistent/lib.rs", "line": 1, "name": "paper_derivation_controls"}], "byte_identical_quarantine_groups": {}},
-            [],
-            [],
-        )
-        assert not si_fail_mod, "source_inventory audit must fail on unresolved missing mod candidate"
-        si_fail_dup, _ = _evaluate_source_inventory_results(
-            rust_root,
-            {"rust_files": 10},
-            {"missing_crate_import_candidates": [], "missing_mod_candidates": [], "byte_identical_quarantine_groups": {"deadbeef": ["a.rs", "b.rs"]}},
-            [],
-            [],
-        )
-        assert not si_fail_dup, "source_inventory audit must fail on unexpected byte-identical group"
-        si_fail_bad_schema, _ = _evaluate_source_inventory_results(
-            rust_root,
-            {"rust_files": 10},
-            {"missing_crate_import_candidates": [], "missing_mod_candidates": [], "byte_identical_quarantine_groups": [{"sha256": "deadbeef", "paths": ["a.rs", "b.rs"]}]},
-            [],
-            [],
-        )
-        assert not si_fail_bad_schema, "source_inventory audit must fail closed when byte_identical_quarantine_groups is not a dict"
-        si_pass_q04, _ = _evaluate_source_inventory_results(
-            rust_root,
-            {"rust_files": 10},
-            {"missing_crate_import_candidates": [], "missing_mod_candidates": [], "byte_identical_quarantine_groups": {Q04_BUILD_RS_SHA256: ["crate_a/build.rs", "crate_b/build.rs"]}},
-            [],
-            [],
-        )
-        assert si_pass_q04, "source_inventory audit must allow Q-04 non-tfqm_import build.rs group"
-        si_fail_q04_tfqm, _ = _evaluate_source_inventory_results(
-            rust_root,
-            {"rust_files": 10},
-            {"missing_crate_import_candidates": [], "missing_mod_candidates": [], "byte_identical_quarantine_groups": {Q04_BUILD_RS_SHA256: ["crate_a/build.rs", "tfqm_import/crate_b/build.rs"]}},
-            [],
-            [],
-        )
-        assert not si_fail_q04_tfqm, "source_inventory audit must reject Q-04 build.rs group containing tfqm_import"
-        msg_si = "PASS: runner source_inventory audit validates dict[str, list[str]] schema, Q-04 exemption, and rejects bad imports/mods/dups"
-        print(msg_si)
-        runner_checks.append(msg_si)
-
-        # End-to-end compile & execute tools/source_inventory.rs with rustc --edition 2021 on 3-file temp src/ fixtures
-        si_rs = rust_root / "tools" / "source_inventory.rs"
-        with tempfile.TemporaryDirectory(prefix="e2e_si_selftest_") as si_tmp:
-            si_tmp_dir = Path(si_tmp)
-            exe = si_tmp_dir / ("source_inventory.exe" if os.name == "nt" else "source_inventory")
-            comp_rc, _, comp_err = run_cmd(
-                ["rustc", "--edition", "2021", str(si_rs), "-O", "-o", str(exe)],
-                cwd=rust_root,
-                env=os.environ.copy(),
-                timeout=300,
-            )
-            assert comp_rc == 0, f"rustc --edition 2021 source_inventory.rs failed: {comp_err}"
-
-            # Clean 3-file fixture -> must PASS _evaluate_source_inventory_results
-            clean_rust = si_tmp_dir / "clean_rust"
-            (clean_rust / "src" / "demo_pkg").mkdir(parents=True)
-            (clean_rust / "src" / "demo_pkg" / "lib.rs").write_text(
-                "pub mod alpha;\npub mod beta;\npub fn root_ok() -> i32 { alpha::a() + beta::b() }\n",
-                encoding="utf-8",
-            )
-            (clean_rust / "src" / "demo_pkg" / "alpha.rs").write_text("pub fn a() -> i32 { 1 }\n", encoding="utf-8")
-            (clean_rust / "src" / "demo_pkg" / "beta.rs").write_text(
-                "use crate::alpha;\npub fn b() -> i32 { alpha::a() + 1 }\n",
-                encoding="utf-8",
-            )
-            clean_inv = si_tmp_dir / "clean_inv.jsonl"
-            clean_miss = si_tmp_dir / "clean_miss.json"
-            rc_c, out_c, err_c = run_cmd(
-                [str(exe), str(clean_rust / "src"), str(clean_inv), str(clean_miss)],
-                cwd=clean_rust,
-                env=os.environ.copy(),
-                timeout=120,
-            )
-            assert rc_c == 0, f"source_inventory clean run failed: {err_c}"
-            sum_c = json.loads(out_c.strip().splitlines()[-1])
-            miss_c = json.loads(clean_miss.read_text(encoding="utf-8"))
-            assert isinstance(miss_c.get("byte_identical_quarantine_groups"), dict)
-            assert sum_c.get("rust_files") == 3
-            ok_c, det_c = _evaluate_source_inventory_results(clean_rust, sum_c, miss_c, [], [])
-            assert ok_c, f"clean 3-file source_inventory output failed evaluation: {det_c}"
-
-            # Duplicate 3-file fixture -> real dict[str, list[str]] duplicate group must FAIL evaluation
-            dup_rust = si_tmp_dir / "dup_rust"
-            (dup_rust / "src" / "dup_pkg").mkdir(parents=True)
-            (dup_rust / "src" / "dup_pkg" / "lib.rs").write_text(
-                "pub mod alpha;\npub mod dup;\npub fn root_dup() -> i32 { alpha::a() + dup::a() }\n",
-                encoding="utf-8",
-            )
-            (dup_rust / "src" / "dup_pkg" / "alpha.rs").write_text("pub fn a() -> i32 { 7 }\n", encoding="utf-8")
-            (dup_rust / "src" / "dup_pkg" / "dup.rs").write_text("pub fn a() -> i32 { 7 }\n", encoding="utf-8")
-            dup_inv = si_tmp_dir / "dup_inv.jsonl"
-            dup_miss = si_tmp_dir / "dup_miss.json"
-            rc_d, out_d, err_d = run_cmd(
-                [str(exe), str(dup_rust / "src"), str(dup_inv), str(dup_miss)],
-                cwd=dup_rust,
-                env=os.environ.copy(),
-                timeout=120,
-            )
-            assert rc_d == 0, f"source_inventory dup run failed: {err_d}"
-            sum_d = json.loads(out_d.strip().splitlines()[-1])
-            miss_d = json.loads(dup_miss.read_text(encoding="utf-8"))
-            assert isinstance(miss_d.get("byte_identical_quarantine_groups"), dict) and len(miss_d["byte_identical_quarantine_groups"]) == 1
-            ok_d, det_d = _evaluate_source_inventory_results(dup_rust, sum_d, miss_d, [], [])
-            assert not ok_d and det_d["unexpected_byte_identical_groups"] == 1, f"duplicate 3-file fixture should fail: {det_d}"
-
-        msg_si_e2e = "PASS: rustc --edition 2021 compiles tools/source_inventory.rs and real missing_candidates.json integrates end-to-end"
-        print(msg_si_e2e)
-        runner_checks.append(msg_si_e2e)
-
-        # Verify standalone [workspace] (disposable fixture) & real workspace member/bin-only command generation
-        with tempfile.TemporaryDirectory(prefix="e2e_cmd_selftest_") as cmd_tmp:
-            cmd_root = Path(cmd_tmp)
-            standalone_dir = cmd_root / "src" / "standalone_demo"
-            standalone_dir.mkdir(parents=True)
-            (standalone_dir / "Cargo.toml").write_text(
-                '[workspace]\n[package]\nname = "standalone_demo"\nversion = "0.1.0"\nedition = "2021"\n',
-                encoding="utf-8",
-            )
-            sa_cmds = _crate_cargo_commands(cmd_root, rust_root / "Cargo.toml", {"package": "standalone_demo", "tier": "L0_core_utils", "target_path": "src/standalone_demo"})
-            assert any("--manifest-path" in c and str(standalone_dir / "Cargo.toml") in c and "--lib" not in c for _, c in sa_cmds), sa_cmds
-
-        ravera_cmds = _crate_cargo_commands(rust_root, rust_root / "Cargo.toml", {"package": "tfqm_ravera_dfm", "tier": "L0_core_utils", "target_path": "src/ravera_dfm"})
-        assert any("-p" in c and "tfqm_ravera_dfm" in c for _, c in ravera_cmds), ravera_cmds
-        atpu_fw_cmds = _crate_cargo_commands(rust_root, rust_root / "Cargo.toml", {"package": "omega_atpu_c5_firmware", "tier": "L2_algebra_categories_and_core", "target_path": "src/atpu/atpu_c5_firmware"})
-        assert len(atpu_fw_cmds) == 1 and "--lib" not in atpu_fw_cmds[0][1] and atpu_fw_cmds[0][1][1] == "check", atpu_fw_cmds
-        slope_cmds = _crate_cargo_commands(rust_root, rust_root / "Cargo.toml", {"package": "energy_slope_harness", "tier": "L0_core_utils", "target_path": "src/tools/energy_slope_harness"})
-        assert all("--lib" not in c for _, c in slope_cmds), slope_cmds
-        msg_cmds = "PASS: runner _crate_cargo_commands handles standalone [workspace] and bin-only crates"
-        print(msg_cmds)
-        runner_checks.append(msg_cmds)
-
-        # Verify e2e_campaign is a workspace member without standalone [workspace] & passes self-hygiene
-        e2e_toml = t12.load_toml_strict(CAMPAIGN_DIR / "Cargo.toml")
-        assert "workspace" not in e2e_toml, "e2e_campaign/Cargo.toml must not declare standalone [workspace]"
-        assert "full_migration" in e2e_toml.get("features", {}), "e2e_campaign/Cargo.toml must declare full_migration feature"
-        root_toml = t12.load_toml_strict(rust_root / "Cargo.toml")
-        assert "tests/e2e_campaign" in root_toml.get("workspace", {}).get("members", []), "tests/e2e_campaign must be in workspace.members"
-        e2e_rs = t12.collect_rs_files(CAMPAIGN_DIR, subdirs=("src", "tests"), exclude_e2e_campaign=False)
-        assert t12.scan_todo_unimplemented(e2e_rs, CAMPAIGN_DIR) == [], "todo!/unimplemented! found in e2e_campaign"
-        empty_hits, taut_hits = t12.scan_empty_and_tautological_tests(e2e_rs, CAMPAIGN_DIR)
-        assert empty_hits == [] and taut_hits == [], f"Test-quality violation in e2e_campaign: {empty_hits} {taut_hits}"
-        msg_hygiene = f"PASS: e2e_campaign Cargo.toml workspace membership & {len(e2e_rs)} Rust files pass self-hygiene"
-        print(msg_hygiene)
-        runner_checks.append(msg_hygiene)
-
-        # Verify empty unittest discovery fails closed, BLOCKED_PREREQUISITE prevents PASS, and timeout/atomic report work
-        class _EmptyCase(unittest.TestCase):
-            pass
-
-        empty_rec = run_unittest_tier(1, test_case_cls=_EmptyCase)
-        assert empty_rec["status"] == "FAIL" and empty_rec["tests_run"] == 0, empty_rec
-
-        agg_status, agg_rc, agg_counts = aggregate_campaign_results([
-            {"name": "ok_gate", "status": "PASS"},
-            {"name": "autop_s1", "status": "BLOCKED_PREREQUISITE"},
-            {"name": "deferred_m5", "status": "NOT_SELECTED"},
-        ])
-        assert agg_status == "BLOCKED_PREREQUISITE" and agg_rc == 3 and agg_counts["BLOCKED_PREREQUISITE"] == 1
-
-        timeout_rec = _cargo_check_record(
-            "timeout_probe",
-            [sys.executable, "-c", "import time; time.sleep(2)", "--offline", "-j", "1"],
-            cwd=rust_root,
-            env=os.environ.copy(),
-            timeout=1,
-        )
-        assert timeout_rec["status"] == "FAIL" and timeout_rec.get("error_kind") == "TIMEOUT", timeout_rec
-        missing_rec = _cargo_check_record(
-            "missing_bin_probe",
-            ["nonexistent_binary_omega_e2e_probe", "--offline", "-j", "1"],
-            cwd=rust_root,
-            env=os.environ.copy(),
-            timeout=5,
-        )
-        assert missing_rec["status"] == "FAIL" and missing_rec.get("error_kind") == "MISSING_BINARY", missing_rec
-
-        with tempfile.TemporaryDirectory(prefix="e2e_report_atomic_") as rep_tmp:
-            rep_file = Path(rep_tmp) / "sub" / "report.json"
-            _write_json_atomic(rep_file, {"status": agg_status, "timeout": timeout_rec["status"]})
-            loaded_rep = json.loads(rep_file.read_text(encoding="utf-8"))
-            assert loaded_rep["status"] == "BLOCKED_PREREQUISITE"
-
-        msg_failclosed = "PASS: runner fail-closed controls (empty unittest, BLOCKED_PREREQUISITE exit 3, TimeoutExpired/FileNotFoundError, atomic report)"
-        print(msg_failclosed)
-        runner_checks.append(msg_failclosed)
-
-        passed_notes = sum(1 for n in notes if n.startswith("PASS:"))
-        total_self = len(notes) + len(runner_checks)
-        print(f"SELF-TEST SUMMARY: {passed_notes + len(runner_checks)}/{total_self} passed")
-        if args.json_report:
-            _write_json_atomic(
-                Path(args.json_report),
-                {
-                    **git_meta,
-                    "mode": "self-test",
-                    "profile": args.profile,
-                    "status": "PASS" if ok else "FAIL",
-                    "checks": notes + runner_checks,
-                },
-            )
-        return 0 if ok else 1
-
-    tiers = ["1", "2", "3", "4"] if args.tier == "all" else [args.tier]
-    need_cargo = any(t in ("3", "4") for t in tiers)
-    disk_ok, free_bytes = check_disk_preflight(rust_root, args.target_dir)
-    print(f"Pre-flight disk free: {free_bytes / (1024**3):.2f} GiB (min 5.00 GiB)", flush=True)
-    if need_cargo and not disk_ok:
-        print("FAIL: insufficient disk space (< 5 GiB) for Cargo compilation", file=sys.stderr)
-        if args.json_report:
-            _write_json_atomic(
-                Path(args.json_report),
-                {
-                    **git_meta,
-                    "profile": args.profile,
-                    "tier": args.tier,
-                    "status": "BLOCKED_PREREQUISITE",
-                    "disk_free_bytes": free_bytes,
-                    "checks": [{"name": "disk_preflight", "status": "BLOCKED_PREREQUISITE", "reason": "less than 5 GiB free"}],
-                },
-            )
-        return 2
-
-    env = cargo_env(args.target_dir)
-    all_checks: list[dict[str, Any]] = []
-    overall = "FAIL"
-    exit_code = 1
-    counts: dict[str, int] = {st: 0 for st in VALID_STATUSES}
+    run_id = uuid.uuid4().hex
+    mode = "self-test" if args.self_test else "campaign"
+    git_meta: dict[str, Any] = {"commit_sha": "unknown", "dirty": None}
+    report_state: dict[str, Any] = {
+        "overall": "FAIL",
+        "exit_code": 1,
+        "counts": {st: 0 for st in VALID_STATUSES},
+        "checks": [],
+        "disk_free_bytes": None,
+        "error": None,
+    }
 
     try:
-        if "1" in tiers:
-            all_checks.append(run_unittest_tier(1))
-        if "2" in tiers:
-            all_checks.append(run_unittest_tier(2))
-        if "3" in tiers:
-            all_checks.extend(run_tier3(rust_root, env, profile=args.profile))
-        if "4" in tiers:
-            all_checks.extend(run_tier4(rust_root, repo_root, env, profile=args.profile))
-        overall, exit_code, counts = aggregate_campaign_results(all_checks)
+        t12.set_profile(args.profile)
+        rust_root = t12.default_rust_root()
+        repo_root = t12.default_repo_root(rust_root)
+        git_meta = _git_head_metadata(repo_root)
+        if args.self_test:
+            overall, exit_code = _run_self_test_mode(rust_root, repo_root, report_state)
+        else:
+            overall, exit_code = _run_campaign_mode(args, rust_root, repo_root, report_state)
+        report_state["overall"] = overall
+        report_state["exit_code"] = exit_code
     except Exception as exc:
-        all_checks.append(
-            {
-                "name": "runner_unhandled_exception",
-                "status": "FAIL",
-                "exit_code": 1,
-                "detail": f"{type(exc).__name__}: {exc}",
-            }
-        )
-        overall, exit_code, counts = aggregate_campaign_results(all_checks)
-        raise
-    finally:
-        print(
-            f"\nE2E CAMPAIGN RESULT: {overall} (profile={args.profile}, total={len(all_checks)}, "
-            f"pass={counts['PASS']}, fail={counts['FAIL']}, blocked_prerequisite={counts['BLOCKED_PREREQUISITE']}, "
-            f"not_selected={counts['NOT_SELECTED']})",
-            flush=True,
-        )
-        if args.json_report:
-            _write_json_atomic(
-                Path(args.json_report),
+        err_msg = f"{type(exc).__name__}: {exc}"
+        print(f"ERROR: {err_msg}", file=sys.stderr, flush=True)
+        report_state["error"] = err_msg
+        if isinstance(report_state["checks"], list):
+            report_state["checks"].append(
                 {
-                    **git_meta,
-                    "profile": args.profile,
-                    "tier": args.tier,
-                    "status": overall,
-                    "counts": counts,
-                    "disk_free_bytes": free_bytes,
-                    "checks": all_checks,
-                },
+                    "name": "runner_unhandled_exception",
+                    "status": "FAIL",
+                    "exit_code": 1,
+                    "detail": err_msg,
+                }
             )
+            overall, _, counts = aggregate_campaign_results(
+                [c for c in report_state["checks"] if isinstance(c, dict)]
+            )
+            report_state["overall"] = overall if overall != "PASS" else "FAIL"
+            report_state["counts"] = counts
+        else:
+            report_state["overall"] = "FAIL"
+        report_state["exit_code"] = 1
+    finally:
+        counts = report_state["counts"]
+        if not args.self_test:
+            print(
+                f"\nE2E CAMPAIGN RESULT: {report_state['overall']} (profile={args.profile}, "
+                f"total={len(report_state['checks'])}, pass={counts.get('PASS', 0)}, "
+                f"fail={counts.get('FAIL', 0)}, blocked_prerequisite={counts.get('BLOCKED_PREREQUISITE', 0)}, "
+                f"not_selected={counts.get('NOT_SELECTED', 0)})",
+                flush=True,
+            )
+        _finalize_report(
+            args.json_report,
+            run_id=run_id,
+            mode=mode,
+            profile=args.profile,
+            tier=args.tier,
+            git_meta=git_meta,
+            overall=report_state["overall"],
+            exit_code=report_state["exit_code"],
+            counts=counts,
+            checks=report_state["checks"],
+            disk_free_bytes=report_state["disk_free_bytes"],
+            error=report_state["error"],
+        )
 
-    return exit_code
+    return int(report_state["exit_code"])
 
 
 if __name__ == "__main__":

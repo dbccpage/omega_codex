@@ -601,6 +601,54 @@ mod tests {
         assert!(!qc.verify());
         assert_eq!(qc.verified_up_to(), None);
     }
+
+    #[test]
+    fn verifying_higher_dimension_failure_clears_cached_verification() {
+        let mut sset = SimplicialSet::new("HollowThreeHorn");
+        for v in 0..4 {
+            sset.add_simplex(Simplex::new(vec![v]));
+        }
+        for &(a, b) in &[(0, 1), (1, 2), (2, 3), (0, 2), (1, 3), (0, 3)] {
+            sset.add_simplex(Simplex::new(vec![a, b]));
+        }
+        for &(a, b, c) in &[(0, 1, 2), (0, 1, 3), (0, 2, 3), (1, 2, 3)] {
+            sset.add_simplex(Simplex::new(vec![a, b, c]));
+        }
+        // Omit the 3-simplex [0, 1, 2, 3] so dim <= 2 passes while dim 3 inner horn fails.
+        let mut qc = QuasiCategory::new(sset);
+        assert_eq!(qc.verify_up_to(2), Ok(()));
+        assert!(qc.is_inner_kan_verified());
+        assert_eq!(qc.verified_up_to(), Some(2));
+
+        assert!(qc.verify_up_to(3).is_err());
+        assert!(!qc.is_inner_kan_verified());
+        assert_eq!(qc.verified_up_to(), None);
+    }
+
+    #[test]
+    fn immutable_sset_accessor_preserves_cached_verification() {
+        let qc = nerve_quasi_category("Arrow", &[0, 1, 2], &[(0, 1), (1, 2), (0, 2)]);
+        let before_dim = qc.verified_up_to();
+        assert!(qc.is_inner_kan_verified());
+        let _edges = qc.sset().simplices_of_dim(1).len();
+        assert!(qc.is_inner_kan_verified());
+        assert_eq!(qc.verified_up_to(), before_dim);
+    }
+
+    #[test]
+    fn cloned_mutated_qc_does_not_invalidate_original_cache() {
+        let qc = nerve_quasi_category("Arrow", &[0, 1, 2], &[(0, 1), (1, 2), (0, 2)]);
+        let original_dim = qc.verified_up_to();
+        assert!(qc.is_inner_kan_verified());
+
+        let mut mutated = qc.clone();
+        mutated.sset_mut().add_simplex(Simplex::new(vec![3]));
+        assert!(!mutated.is_inner_kan_verified());
+        assert_eq!(mutated.verified_up_to(), None);
+
+        assert!(qc.is_inner_kan_verified());
+        assert_eq!(qc.verified_up_to(), original_dim);
+    }
 }
 
 #[cfg(test)]

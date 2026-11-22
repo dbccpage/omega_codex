@@ -14,8 +14,8 @@ doctest = false
 name = "tier3_cross_layer_stubs"
 path = "tests/tier3_cross_layer_stubs.rs"
 
-[features]
-full_migration = []
+[lints]
+workspace = true
 
 [dependencies]
 engine_kernel = { path = "../../src/core/kernel" }
