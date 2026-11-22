@@ -4,6 +4,8 @@ import json
 import unittest
 from fractions import Fraction
 from math import gcd
+from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import check_monograph as book
 
@@ -118,6 +120,20 @@ class EditionControls(unittest.TestCase):
     def test_rejects_dangling_proof_anchor(self):
         with self.assertRaisesRegex(ValueError, "Missing anchor"):
             book.check_link(book.LEDGER, "paper.md#absent-proof")
+
+    def test_fenced_examples_supply_no_link_targets(self):
+        with TemporaryDirectory() as directory:
+            for marker in ("`", "~"):
+                with self.subTest(marker=marker):
+                    path = Path(directory) / ("backticks.md" if marker == "`" else "tildes.md")
+                    path.write_text("\n".join(("# Before", marker * 4 + "text", "## Ghost", marker * 3,
+                                               '<a id="phantom"></a>', marker * 4, "## After")), encoding="utf-8")
+                    self.assertEqual(book.anchors(path), {"before", "after"})
+
+    def test_fenced_edges_supply_no_evidence(self):
+        row = "| OWE-08 | motivates_bridge | OWE-10 |"
+        with self.assertRaisesRegex(ValueError, "Incoming OWE-10"):
+            book.check_graph(self.ledger.replace(row, "~~~text\n" + row + "\n~~~"), self.graph, self.claims)
 
     def test_rejects_wrong_witness_from_correct_receipt(self):
         row = next(line for line in self.ledger.splitlines() if line.startswith("| P30 | DER-16203 |"))

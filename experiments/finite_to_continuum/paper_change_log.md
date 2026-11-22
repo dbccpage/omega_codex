@@ -1,5 +1,9 @@
 # Change log for Finite to Continuum in Omega Codex
 
+## PR #503 — Round three, published navigation and integration
+
+A heading or HTML anchor shown only inside a fenced example previously counted as a published destination. The checker now excludes fenced examples from navigation and evidence tables. After integration with main at 3fac0ce7a, all 17 tests passed and the checker matched 958 sources, 38 claims, 240 local link references, 25 DAG nodes, 28 edges, and 22 named declarations in 11 receipts.
+
 ## PR #503 — Round two, evidence substitution
 
 The original checker accepted an unrelated theorem from the correct receipt, an omitted negative control, and a deleted discharge edge. The corrected checker binds all 22 claim witnesses and checks the extension edges for G1–G4. All 15 tests passed, including regressions for these substitutions and duplicate declarations.

@@ -110,9 +110,27 @@ def check_index(snapshot):
     return counts
 
 
+def markdown_prose(text):
+    """Keep prose and blank out fenced examples, respecting the opening marker and length."""
+    opening = None
+    lines = []
+    for line in text.splitlines():
+        marker = re.match(r"^ {0,3}(`{3,}|~{3,})(.*)$", line)
+        if opening is not None:
+            if marker and marker[1].startswith(opening) and not marker[2].strip():
+                opening = None
+            lines.append("")
+        elif marker and (marker[1][0] == "~" or "`" not in marker[2]):
+            opening = marker[1]
+            lines.append("")
+        else:
+            lines.append(line)
+    return "\n".join(lines)
+
+
 @cache
 def anchors(path):
-    text = path.read_text(encoding="utf-8")
+    text = markdown_prose(path.read_text(encoding="utf-8"))
     tags = re.findall(r'<a (?:id|name)="([^"]+)"', text)
     require(len(set(tags)) == len(tags), f"Duplicate explicit anchor in {path.name}")
     result = set(tags)
@@ -144,17 +162,17 @@ def check_link(source, href):
 def check_navigation():
     ids = {}
     destinations = anchors(PAPER)
-    for anchor, label, chapter in CLAIM.findall(LEDGER.read_text(encoding="utf-8")):
+    for anchor, label, chapter in CLAIM.findall(markdown_prose(LEDGER.read_text(encoding="utf-8"))):
         require(label.lower() == anchor and label not in ids and chapter in destinations, f"Claim row: {label}")
         ids[label] = chapter
     require({f"P{i:02}" for i in range(1, 25)} <= ids.keys(), "An original claim ID is missing")
     require(CHAPTERS <= destinations, "Missing permanent manuscript anchor")
     total = 0
     for path in (PAPER, LEDGER, BOOK / "README.md", BOOK / "paper_change_log.md"):
-        text = re.sub(r"^```[^\n]*\n.*?^```[ \t]*$", "", path.read_text(encoding="utf-8"), flags=re.M | re.S)
+        text = markdown_prose(path.read_text(encoding="utf-8"))
         for href in LINK.findall(text):
             total += check_link(path, href)
-    paper_text = PAPER.read_text(encoding="utf-8")
+    paper_text = markdown_prose(PAPER.read_text(encoding="utf-8"))
     for href in LINK.findall(paper_text):
         match = re.fullmatch(r"paper_claim_ledger\.md#(p\d+)", href)
         if match:
@@ -166,7 +184,8 @@ def check_navigation():
         ROOT / "dag/derivations/08_finite_to_continuum/owe_10_n23_n26_profile_preorder_and_continuum_admission.md",
     )
     for entry in entries:
-        hrefs = [h for h in LINK.findall(entry.read_text(encoding="utf-8")) if "finite_to_continuum/paper" in h]
+        prose = markdown_prose(entry.read_text(encoding="utf-8"))
+        hrefs = [h for h in LINK.findall(prose) if "finite_to_continuum/paper" in h]
         require(any(h.partition("#")[0].endswith("/paper.md") for h in hrefs), f"Missing book entry: {entry}")
         for href in hrefs:
             check_link(entry, href)
@@ -180,7 +199,7 @@ def check_graph(ledger, graph, claims):
     recorded_nodes, recorded_edges, declarations = set(), set(), set()
     receipts = {}
     toolchain = (ROOT / "lean-toolchain").read_text(encoding="utf-8").strip()
-    for line in ledger.splitlines():
+    for line in markdown_prose(ledger).splitlines():
         cells = [c.strip() for c in line.strip("|").split("|")]
         if not line.startswith("|") or len(cells) < 3:
             continue
