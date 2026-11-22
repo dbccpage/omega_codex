@@ -2006,6 +2006,41 @@ dependencies = [
 ]
 
 [[package]]
+name = "omega_mub"
+version = "0.1.0"
+dependencies = [
+ "engine_certifiers",
+ "engine_contracts",
+ "engine_functional",
+ "engine_homotopy_type_theory",
+ "engine_kernel",
+ "engine_number_theory",
+ "engine_pipelines",
+ "engine_policy",
+ "engine_quantum_physics",
+ "engine_solvers",
+ "engine_state",
+ "engine_symbol_host_runtime",
+ "engine_types",
+ "engine_wdp",
+ "flate2",
+ "governance",
+ "linear_algebra",
+ "nalgebra",
+ "num-bigint",
+ "num-integer",
+ "num-rational",
+ "num-traits",
+ "proc-macro2",
+ "pyo3",
+ "serde",
+ "serde_json",
+ "sha2",
+ "syn 2.0.119",
+ "thiserror",
+]
+
+[[package]]
 name = "omega_qed"
 version = "0.1.0"
 dependencies = [
@@ -2947,38 +2982,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "tfqm_mub"
-version = "0.1.0"
-dependencies = [
- "engine_certifiers",
- "engine_contracts",
- "engine_functional",
- "engine_homotopy_type_theory",
- "engine_kernel",
- "engine_number_theory",
- "engine_pipelines",
- "engine_policy",
- "engine_quantum_physics",
- "engine_solvers",
- "engine_state",
- "engine_symbol_host_runtime",
- "engine_types",
- "flate2",
- "governance",
- "linear_algebra",
- "nalgebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "sha2",
- "tfqm_wdp",
- "thiserror",
-]
-
-[[package]]
 name = "tfqm_ravera_dfm"
 version = "0.1.0"
 dependencies = [
@@ -3103,13 +3106,13 @@ dependencies = [
  "num-rational",
  "num-traits",
  "omega_general_relativity",
+ "omega_mub",
  "omega_qed",
  "proptest",
  "serde",
  "serde_json",
  "sha2",
  "tfqm_fsp",
- "tfqm_mub",
  "tfqm_wdp",
  "thiserror",
  "toml_edit",

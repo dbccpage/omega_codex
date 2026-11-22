@@ -4,8 +4,8 @@
 
 use num_traits::Zero;
 
-use tfqm_mub::native::exact::mub6_firewall::FIREWALL;
-use tfqm_mub::native::exact::mub6_normalized_triples::{
+use omega_mub::native::exact::mub6_firewall::FIREWALL;
+use omega_mub::native::exact::mub6_normalized_triples::{
     corner_det_poly_cyc, corner_det_poly_rat, is_orthonormal_basis, transition_scaling_holds, extract_corner_param_3x3, extract_leading_corner_3x3,
     generate_normalized_triple_report, is_regular_corner_cyc, is_singular_corner_cyc,
     sample_normalized_fourier_triple, verify_transition_scaling_on_sample_pair, CornerParamCyc,
@@ -13,7 +13,7 @@ use tfqm_mub::native::exact::mub6_normalized_triples::{
 use engine_number_theory::cyclotomic::Cyc24;
 use engine_number_theory::rational::rq;
 
-fn identity6() -> tfqm_mub::native::exact::mub6_matrix6::Matrix6 {
+fn identity6() -> omega_mub::native::exact::mub6_matrix6::Matrix6 {
     std::array::from_fn(|i| std::array::from_fn(|j| if i == j { Cyc24::rat(rq(1, 1)) } else { Cyc24::zero() }))
 }
 
@@ -57,7 +57,7 @@ fn test_transition_scaling_requires_bases() {
     assert!(is_orthonormal_basis(&h));
     // Rank one: six copies of one normalized Fourier column. Every overlap with the standard
     // basis has squared modulus 1/6, but the matrix is not a basis, so the check refuses it.
-    let rank_one: tfqm_mub::native::exact::mub6_matrix6::Matrix6 =
+    let rank_one: omega_mub::native::exact::mub6_matrix6::Matrix6 =
         std::array::from_fn(|r| std::array::from_fn(|_| h[r][1].clone()));
     assert!(!is_orthonormal_basis(&rank_one));
     assert!(!transition_scaling_holds(&identity6(), &rank_one));
@@ -162,7 +162,7 @@ fn test_negative_controls() {
 
 #[test]
 fn test_ast_zero_float_discipline() {
-    let src = include_str!("../../src/tfqm_import/mub/native/mub6_normalized_triples.rs");
+    let src = include_str!("../../src/mub/native/mub6_normalized_triples.rs");
     assert!(
         !src.contains("f32"),
         "mub6_normalized_triples.rs must contain zero f32 occurrences"
@@ -175,5 +175,5 @@ fn test_ast_zero_float_discipline() {
 
 
 // Run the two archived cross-ratio spectra through the manifest's existing MUB target.
-#[path = "../../src/tfqm_import/tests/grade2_cross_ratios.rs"]
+#[path = "grade2_cross_ratios.rs"]
 mod grade2_cross_ratios;

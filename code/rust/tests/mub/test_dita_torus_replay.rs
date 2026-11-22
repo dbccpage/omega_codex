@@ -3,11 +3,11 @@ use num_rational::BigRational;
 use serde::Deserialize;
 use sha2::{Digest, Sha256};
 use std::{collections::BTreeMap, fs, path::Path};
-use tfqm_mub::dita_torus_replay::{verify, Claim, Scope, CHUNKS};
-use tfqm_mub::native::campaign::mub6_dita_seed_cover::{
+use omega_mub::dita_torus_replay::{verify, Claim, Scope, CHUNKS};
+use omega_mub::native::campaign::mub6_dita_seed_cover::{
     all_genuine_dita_seeds, dita_seed_triple_columns,
 };
-use tfqm_mub::native::exact::mub6_cover_run::gauge_fixed_torus_region;
+use omega_mub::native::exact::mub6_cover_run::gauge_fixed_torus_region;
 
 #[derive(Deserialize)]
 struct Receipt {
@@ -31,17 +31,17 @@ fn source_receipt_and_full_gauge_domain() {
         "code/rust/Cargo.lock",
         "code/rust/src/number_theory/src/cyclotomic.rs",
         "code/rust/src/number_theory/src/rational.rs",
-        "code/rust/src/tfqm_import/engine/engine_kernel/src/interval.rs",
-        "code/rust/src/tfqm_import/mub/dita_torus_replay.rs",
-        "code/rust/src/tfqm_import/mub/native/d6_exact_curvature_cochain.rs",
-        "code/rust/src/tfqm_import/mub/native/mub6_cover.rs",
-        "code/rust/src/tfqm_import/mub/native/mub6_cover_run.rs",
-        "code/rust/src/tfqm_import/mub/native/mub6_cyclotomic_enclosure.rs",
-        "code/rust/src/tfqm_import/mub/native/mub6_dita_seed_cover.rs",
-        "code/rust/src/tfqm_import/mub/native/mub6_f6_chart.rs",
-        "code/rust/src/tfqm_import/mub/native/mub6_f6_external_b3.rs",
-        "code/rust/src/tfqm_import/mub/native/mub6_field.rs",
-        "code/rust/src/tfqm_import/mub/native/mub6_interval_cover.rs",
+        "code/rust/src/core/kernel/src/interval.rs",
+        "code/rust/src/mub/dita_torus_replay.rs",
+        "code/rust/src/mub/native/d6_exact_curvature_cochain.rs",
+        "code/rust/src/mub/native/mub6_cover.rs",
+        "code/rust/src/mub/native/mub6_cover_run.rs",
+        "code/rust/src/mub/native/mub6_cyclotomic_enclosure.rs",
+        "code/rust/src/mub/native/mub6_dita_seed_cover.rs",
+        "code/rust/src/mub/native/mub6_f6_chart.rs",
+        "code/rust/src/mub/native/mub6_f6_external_b3.rs",
+        "code/rust/src/mub/native/mub6_field.rs",
+        "code/rust/src/mub/native/mub6_interval_cover.rs",
         "code/rust/tests/mub/test_dita_torus_replay.rs",
     ] {
         assert!(sources.contains_key(required), "missing replay source: {required}");
