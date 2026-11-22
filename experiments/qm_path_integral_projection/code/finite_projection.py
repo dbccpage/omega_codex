@@ -41,11 +41,17 @@ def mixed(dim):
     return tuple(tuple(Fraction(i == j, dim) for j in range(dim)) for i in range(dim))
 
 
-def partial_trace(rho, sites):
+def _qubit_count(rho):
     dim = len(rho)
     if dim < 1 or dim & (dim - 1) or any(len(row) != dim for row in rho):
         raise ValueError("expected a square matrix of qubit dimension")
-    if len(set(sites)) != len(sites) or any(j < 0 or 1 << j >= dim for j in sites):
+    return dim.bit_length() - 1
+
+
+def partial_trace(rho, sites):
+    n = _qubit_count(rho)
+    dim = len(rho)
+    if len(set(sites)) != len(sites) or any(not 0 <= j < n for j in sites):
         raise ValueError("retained sites must be distinct and in range")
     kept = sum(1 << j for j in sites)
     outside = (dim - 1) ^ kept
@@ -60,6 +66,8 @@ def partial_trace(rho, sites):
 
 
 def small_report(rho, n):
+    if n != _qubit_count(rho):
+        raise ValueError("site count must match the matrix dimension")
     return tuple(partial_trace(rho, sites) for size in (1, 2)
                  for sites in combinations(range(n), size))
 
@@ -100,6 +108,8 @@ def permute(rho, inverse):
 
 def hadamard(rho, site):
     """Conjugation by a single H. The two factors of 1/sqrt(2) give 1/2."""
+    if not 0 <= site < _qubit_count(rho):
+        raise ValueError("Hadamard site out of range")
     mask = 1 << site
 
     def at(x, y):
@@ -112,6 +122,9 @@ def hadamard(rho, site):
 
 
 def cnot(rho, control, target):
+    n = _qubit_count(rho)
+    if not (0 <= control < n and 0 <= target < n):
+        raise ValueError("CNOT sites out of range")
     if control == target:
         raise ValueError("control and target coincide")
     return permute(rho, lambda x: x ^ (1 << target) if x & (1 << control) else x)

@@ -22,6 +22,18 @@ class FiniteProjectionTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 walsh(malformed)
 
+    def test_report_and_gate_sites_match_the_carrier(self):
+        rho = density((1, 0, 0, 0))
+        for sites in (0, 1, 3):
+            with self.assertRaises(ValueError):
+                small_report(rho, sites)
+        for control, target in ((2, 0), (0, 2), (-1, 0), (0, -1)):
+            with self.assertRaises(ValueError):
+                cnot(rho, control, target)
+        with self.assertRaises(ValueError):
+            hadamard(rho, 2)
+        self.assertEqual(small_report(mixed(1), 0), ())
+
     def test_five_cycle_marginals_and_stabilizers(self):
         rho = density(graph_signs(5, cycle_edges(5)))
         for n in (1, 2):
