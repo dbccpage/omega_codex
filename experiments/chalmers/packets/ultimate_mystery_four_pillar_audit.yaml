@@ -1,0 +1,69 @@
+# Cross-Family PFP Packet 2: Four-Pillar Perspectival Obstruction Adversarial Audit
+# AuthorityEffect: None
+
+packet_id: ULTIMATE_MYSTERY_FOUR_PILLAR_AUDIT
+authority_effect: None
+template: templates/operad_family.yaml
+
+lineage:
+  family_name: four_pillar_perspectival_obstruction_family
+  generation_id: 1
+  parents:
+    - GR_N2_GATE0_FINITE_CORRESPONDENCE
+    - DOSSIER_V2_SEC10_PRIMARY_QUERY
+  mutation_kind: cross_pillar_countermodel_and_mimic_audit
+
+licensed_operators:
+  - "Op_report_descent_obstruction: target g: H -> Y fails to factor through projection q: H -> R iff exists h_1, h_2 in H with q(h_1) = q(h_2) and g(h_1) != g(h_2)"
+  - "Op_n2_correspondence_gate: coarse binary obstruction flag Obs in {0, 1} transports across domains while quotienting away domain-specific algebraic invariants (abelian vs nonabelian V_4, combinatorial cuts vs Heron Regge W_6/K_5)"
+  - "Op_quantum_ghz_vs_local_polytope: 3-qubit GHZ with D=(Z-X)/sqrt(2) achieves P_Q = (5+sqrt(2))/8 > 3/4 = P_L under spacelike local readouts, whereas sequential travelling probe A->B->C permits P_seq = 1 classically"
+  - "Op_gr_lapse_vs_flat_mimics: Schwarzschild static/orbital proper-time tally vs common-boost accelerated flat mimic separated only when local accelerometer bound or curvature invariant is supplied"
+  - "Op_reflective_mimic_hierarchy: finite lookup tables and fixed self-tag copiers tested against warrant-sensitive revision and rule-perturbation continuations under explicit state/bit cost measures"
+  - "Op_nt_bijection_pushforward: for any bijection e: E -> E on private appearance labels, pushing forward P' = e_* P and kernel K'(r | e(x)) = K(r | x) preserves every public intervention-report distribution"
+
+antibody_injections:
+  - id: AB_PILLAR_01_NO_COARSE_ISOMORPHISM_COLLAPSE
+    rule: >
+      Never claim that sharing a report-fiber collision or H^1 cocycle makes QM, GR, Self-Awareness, and Qualia
+      isomorphic or derives Hilbert space, Lorentzian metrics, or phenomenal character from classical finite sets.
+  - id: AB_PILLAR_02_CLASSICAL_AUTOMATA_EXHIBIT_DESCENT_FAILURE
+    rule: >
+      Classical 8-state XOR registers and 2-bit-per-site stabilizer toys (3,584 X/Z probe distributions) already
+      exhibit report-fiber collisions and non-semigroup projected dynamics without quantum amplitudes or gravity.
+  - id: AB_PILLAR_03_SEQUENTIAL_PROBE_LOOPHOLE
+    rule: >
+      A single physical probe visiting A -> B -> C sequentially opens a classical signaling channel from A to B, C
+      that defeats the Bell/GHZ 3/4 bound unless local readouts are spacelike separated (or causally isolated).
+  - id: AB_PILLAR_04_SHALLOW_SELF_TAG_MIMIC
+    rule: >
+      Appending a literal self-report string ("I revised because warrant x changed") does not establish reflective
+      self-identification; a 1-bit tag-copier reproduces static self-reports until its revision rule is perturbed on a held-out continuation.
+  - id: AB_PILLAR_05_LOWER_BOUND_TRIPLE_MANDATE
+    rule: >
+      Every minimality or lower-bound statement must declare (1) task, (2) comparison class, and (3) cost measure.
+
+operad_layers:
+  layer_0_environment:
+    candidate_common_grammar: "Perspectival Projection Obstructions on Local Terms: histories H, local projections q_i: H -> R_i, continuation menu C, and gluing/descent obstructions on overlaps"
+    four_target_pillars:
+      QM: "Contextuality & non-commuting local projections (5-spin ring, GHZ D=(Z-X)/sqrt(2), 2-copy triangle)"
+      GR: "Path-dependent proper-time tallies & diffeomorphism-invariant causalcones (Schwarzschild lapse vs flat accelerated charts)"
+      Self_Awareness: "6-role hierarchy (registration, responsiveness, witness-sensitive revision, retention, transfer, reflective rule-revision)"
+      Qualia: "Qualitative appearing & lived enactment under Non-Transfer schema NT and Strict Mirroring boundary"
+  layer_1_tree_skeleton:
+    operators:
+      - "g1 := Construct the sharpest classical finite-automaton countermodel showing Perspectival Projection Obstruction holds while BOTH QM (Bell/GHZ > 3/4) and GR (curved geodesic deviation / accelerometer separation) are absent"
+      - "g2 := Identify the exact irreducible domain terms that must be supplied on top of projection-obstruction grammar for (i) QM and (ii) GR"
+      - "g3 := Construct the smallest finite transducer mimic (declaring state count and transition table) that passes 4-packet warrant-sensitive revision + L7 4-state retention + static self-tagging, and specify the exact held-out rule-perturbation test that breaks it"
+      - "g4 := Prove via Op_nt_bijection_pushforward and Op_dark_copy_extension which aspects of Qualia are structurally constrained (incidences/binding GR-BIND, strict-order non-collapse) vs permanently uncertified across public agreements under NT"
+  layer_2_congruence_ideals:
+    - "IDEAL_N2_NON_COLLAPSE: Any claim that Perspectival Projection Obstruction alone derives complex amplitudes, Einstein curvature, or phenomenal presence without domain-specific terms fails congruence -> OBSTRUCTED"
+    - "IDEAL_MIMIC_COST_EXPLICIT: Every mimic and lower bound states exact (task, comparison_class, cost_measure)"
+    - "IDEAL_ZERO_FORBIDDEN_VOCAB: Strict claim discipline and 'terms' terminology throughout"
+
+user_prompt:
+  seed_question: |
+    Stress-test the candidate unifying thesis: "Perspectival Projection Obstructions on Local Terms underpins Quantum Mechanics, General Relativity, Self-Awareness, and Qualia."
+    1. Exhibit a concrete finite countermodel (<= 8 states) satisfying report-fiber collision, non-semigroup projected updates, and nontrivial 3-patch parity holonomy while remaining 100% classical, flat, non-reflective, and experiential-label-invariant under U x {0, 1}.
+    2. State for each of the four pillars (QM, GR, Self-Awareness, Qualia) the exact additional domain term required beyond bare projection-obstruction grammar, plus the smallest defeating mimic when that term is omitted.
+    3. Mine subtle cross-pillar conflation antibodies (e.g., mistaking coordinate-chart gauge freedom for quantum basis non-commutativity, mistaking table-lookup warrant selection for reflective agency, or mistaking relational binding incidence for phenomenal acquaintance).

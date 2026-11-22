@@ -19,6 +19,7 @@ Rules for this folder:
 | [Swarm3 archive](https://github.com/dbccpage/anomalon/tree/8c0a3919912078101362db744d557bd15b263691/omega_engine_ppo/architecture_review/swarm3) | Five-seat experiment with a frozen claim, advisory critique, and a local evidence step. | The source files moved to Anomalon alongside the Witnessed Reasoning Swarm design. The archived review records the finite p=5 findings and their replay. |
 | [Institutional knowledge transfer](institutional_knowledge_transfer/README.md) | Tracks what a receiver can decode, justify, apply and teach after disconnection. | [Research report](institutional_knowledge_transfer/research_report.md) and [joint paper collection](../atlas/archive/100_cognitive_warfare/README.md). |
 | [Institutional Darkening](institutional_dark_age/README.md) | Two-round Astra 6.2 (`effort=max`) investigation, adversarial review (`AST-08`), bounded repair (`REPAIR-01`), Lean 4.33.0 core formalizations, and claim adjudication on `institutional_dark_age_review_bundle`. | Relocated candidate Rust verifier (`code/rust/src/cognitive_warfare/src/institutional_dark_age.rs`), `8`-test integration suite (`code/rust/src/cognitive_warfare/tests/institutional_dark_age.rs`), flattened `code/rust/src/cognitive_warfare/src/` Papers 009–011 modules, and core Lean checks under `experiments/institutional_dark_age/lean4/` (`15 + 9` theorems in `{propext, Quot.sound}`). No DAG node promotion yet. |
+| [Chalmers](chalmers/README.md) | Consolidated working manuscript, finite quantum-clock and correction-carrier scripts, and relocated encounter and qualia probe sources (`chalmers/sources/`). | Encounter clock and testimony controls landed in `DER-16570` and `DER-16571` ([Encounter and replay](../dag/derivations/integration/encounter_and_replay/README.md)); the consolidated Chalmers manuscript and finite calculations have not landed as DAG nodes. |
 
 ## Swarm3 relocation
 
@@ -29,5 +30,19 @@ The `OWE-206` document reference leads here. The frozen problem was written for 
 The DER-14852 regression loads the frozen family and held-out manifest from the Omega Codex Git objects and checks their existing SHA-256 commitments. [Frozen learning swarm family](https://github.com/dbccpage/omega_codex/blob/13b2038047214bbb70fc225136fd3caa6ead497a/experiments/swarm3/families/learning_swarm.md) · [Frozen 32-obligation manifest](https://github.com/dbccpage/omega_codex/blob/13b2038047214bbb70fc225136fd3caa6ead497a/experiments/swarm3/problems/learning_swarm_03_heldout_32_manifest.md)
 
 The archived phase-kernel problem and its review retain the source for the quantum intake. [Phase-kernel problem](https://github.com/dbccpage/anomalon/blob/8c0a3919912078101362db744d557bd15b263691/omega_engine_ppo/architecture_review/swarm3/problems/phase_kernels_place_cost.md) · [Finite replay review](https://github.com/dbccpage/anomalon/blob/8c0a3919912078101362db744d557bd15b263691/omega_engine_ppo/architecture_review/swarm3/review_293.md)
+
+## Chalmers consolidation
+
+`experiments/chalmers/` consolidates the v1 Chalmers drafts (`sources/chalmers_v1/`), the 49 Git blobs of `experiments/gerunds_reunion_astra` (`sources/gerunds_reunion_astra/`), and the 8 Git blobs of `experiments/qualia_qm_gr_probe` (`sources/qualia_qm_gr_probe/`) with unchanged bytes from commit `c609ca44f29446275d8de494fe06940773584c3d`. Older evidence and historical scripts can still resolve the pre-consolidation paths at that revision. [Original `gerunds_reunion_astra` tree](https://github.com/dbccpage/omega_codex/tree/c609ca44f29446275d8de494fe06940773584c3d/experiments/gerunds_reunion_astra) · [Original `qualia_qm_gr_probe` tree](https://github.com/dbccpage/omega_codex/tree/c609ca44f29446275d8de494fe06940773584c3d/experiments/qualia_qm_gr_probe)
+
+The archived Encounter and Living Decision PowerShell gates locate the repository root by counting parent directories. To reproduce those gates against their original layout, run these commands from the repository root with a fresh worktree path. The unified package gate uses the relocated Python suites directly.
+
+```sh
+git worktree add --detach ../omega-reunion-replay c609ca44f29446275d8de494fe06940773584c3d
+pwsh -NoProfile -File ../omega-reunion-replay/experiments/gerunds_reunion_astra/scripts/verify_living_decision.ps1
+pwsh -NoProfile -File ../omega-reunion-replay/experiments/gerunds_reunion_astra/scripts/run_lean_gate_t01_t03_t06.ps1
+```
+
+The `DER-16570` and `DER-16571` document references and the [encounter replay guide](../dag/derivations/integration/encounter_and_replay/README.md) now point to [Relocated protocol and physical terms](chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md) and [Relocated finite fixtures](chalmers/sources/gerunds_reunion_astra/code/python/test_encounter_targets.py). [Original protocol and physical terms](https://github.com/dbccpage/omega_codex/blob/c609ca44f29446275d8de494fe06940773584c3d/experiments/gerunds_reunion_astra/docs/tally_and_experience.md)
 
 Started 2026-11-17 at Jeremy's request.

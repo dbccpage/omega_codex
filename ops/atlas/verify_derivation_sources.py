@@ -6,7 +6,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[2]
 DAG = "dag/derivations/"
-SOURCE_EDITION = "5644280510ac1d984746fdd5a947d2436e9efcb1"
+SOURCE_EDITION = "1ec5acfacd0a67b880f4ed90804824a13fc00eae"
 RECOVERED = ROOT / DAG / "integration/recovered_sources"
 
 # These catalogs were edited after the raw-source capture. Their SHA lists name this edition.
@@ -18,6 +18,8 @@ def verify():
     with (ROOT / "dag/derivation_layout.tsv").open(newline="") as stream:
         rows = list(csv.DictReader(stream, delimiter="\t"))
     moves = {row["previous_path"]: row["current_path"] for row in rows}
+    if len(moves) != len(rows):
+        raise ValueError("Repeated original path in derivation_layout.tsv")
     index = {}
     data = subprocess.check_output(["git", "ls-files", "--stage", "-z"], cwd=ROOT)
     for entry in data.split(b"\0"):
@@ -31,27 +33,33 @@ def verify():
             index[path] = mode, oid
 
     sources = [row for row in rows if row["kind"] == "lean-source"]
-    retained = {row["previous_path"]: row for row in sources}
+    inputs = [row for row in rows if row["kind"] == "proof-input"]
+    retained = {row["previous_path"]: row for row in sources + inputs}
+    seen = set()
     original_tree = subprocess.check_output(
         ["git", "ls-tree", "-rz", SOURCE_EDITION, "--", DAG], cwd=ROOT
     )
     for entry in original_tree.split(b"\0"):
         if entry:
             info, source = entry.decode().split("\t", 1)
-            if source.lower().endswith(".lean"):
+            if source.lower().endswith(".lean") or source in retained:
                 mode, _, oid = info.split()
                 row = retained.get(source)
-                if row is None or index.get(row["current_path"]) != (mode, oid):
+                if row is None or row["previous_git_blob"] != oid or index.get(row["current_path"]) != (mode, oid):
                     raise ValueError(f"Missing or changed source from {SOURCE_EDITION}: {source}")
 
-    for row in sources:
+                seen.add(source)
+    if seen != retained.keys():
+        raise ValueError(f"Unknown original paths: {sorted(retained.keys() - seen)}")
+
+    for row in sources + inputs:
         path = row["current_path"]
-        if not path.startswith("lean4/") or not path.endswith(".lean"):
+        if not path.startswith("lean4/") or (row["kind"] == "lean-source" and not path.endswith(".lean")):
             raise ValueError(f"Invalid Lean source destination: {path}")
         body = (ROOT / path).read_bytes()
         oid = hashlib.sha1(b"blob " + str(len(body)).encode() + b"\0" + body).hexdigest()
         if oid != row["previous_git_blob"] or index[path][1] != oid:
-            raise ValueError(f"Retained Lean source differs: {path}")
+            raise ValueError(f"Retained source or proof input differs: {path}")
 
     checks = 0
     for manifest in sorted(RECOVERED.rglob("SHA256SUMS.txt")):

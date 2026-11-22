@@ -1,0 +1,76 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/CutCensusBoundary.lean",
+  "source_sha256": "b948e5da21eb2508ed4963d9eb8ac02512c3a8f43d23208b9acea648a3bb19e6",
+  "direct_imports": {},
+  "import_closure": {},
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 16,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "filter_false_all": [
+      "propext"
+    ],
+    "positive_length": [],
+    "nodup_succ_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "range_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "subsets_length": [
+      "propext"
+    ],
+    "subset_member": [
+      "propext",
+      "Quot.sound"
+    ],
+    "include_absent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "include_cons_head": [
+      "propext",
+      "Quot.sound"
+    ],
+    "include_cons_other": [
+      "propext",
+      "Quot.sound"
+    ],
+    "include_present": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_absent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pair_excluded_absent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "equal_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "first_outside": [
+      "propext",
+      "Quot.sound"
+    ],
+    "second_outside": [
+      "propext",
+      "Quot.sound"
+    ],
+    "poison_no_lower_bound": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}

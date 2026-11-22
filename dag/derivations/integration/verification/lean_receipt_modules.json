@@ -2,6 +2,54 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.CutCensusBoundary",
+      "namespace": "Reasoning.CutCensusBoundary",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/CutCensusBoundary.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.CycleSumSlots",
+      "namespace": "Reasoning.CycleSumSlots",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/CycleSumSlots.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.LocalSectionAgreement",
+      "namespace": "Reasoning.LocalSectionAgreement",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/LocalSectionAgreement.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.StandingBudgets",
+      "namespace": "Reasoning.StandingBudgets",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/StandingBudgets.json",
+      "standalone": true
+    },
+    {
       "module": "Reasoning.GradeTwo.CycleSpectrumConstructive",
       "namespace": "Reasoning.GradeTwo.CycleSpectrumConstructive",
       "allowed_axioms": [
