@@ -88,7 +88,7 @@ cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 
   --bin check_grade_one_source_census -- "$PFP_CHECKOUT"
 ```
 
-For the fifteen rational decisions, build the existing original-host replay, then inspect the types themselves. Every printed signature has dependencies `[propext, Classical.choice, Quot.sound]`. The original mathematical carrier and the repository's constructive receipt policy would have to be reconciled for these rows to discharge. For the two topology rows, the reductions in ProofBoundaries give the logical principle required for arbitrary predicates.
+For the fifteen rational decisions, build the existing original-host replay, then inspect the types themselves. Every printed signature has dependencies `[propext, Classical.choice, Quot.sound]`. The original mathematical carrier and the repository's constructive receipt policy would have to be reconciled for these rows to discharge. For the two topology rows, the reductions in ProofBoundaries give the logical principle required for arbitrary predicates. The [copyable handoff](rational-gates-choice-prompt.txt) lists all fifteen source locations and includes the commands to replay the dependency paths and the OWE-4649 experiment.
 
 ```sh
 cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_grade_one_original_hosts

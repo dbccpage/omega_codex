@@ -10005,6 +10005,17 @@
       "standalone": true
     },
     {
+      "module": "Reasoning.GlyphRenamingExtension",
+      "namespace": "Reasoning.GlyphRenamingExtension.Action",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",
+      "standalone": true
+    },
+    {
       "module": "Reasoning.CarrierAndStationarity",
       "namespace": "Reasoning.CarrierAndStationarity",
       "allowed_axioms": [
@@ -10633,6 +10644,35 @@
         "GradeTwo.RecoveredContracts"
       ],
       "receipt": "dag/derivations/integration/grade2_agent2/bound_child/receipt.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "namespace": "Reasoning.AgentFour.GenesisResults.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Derivation.Apartness",
+        "Derivation.Attachment",
+        "Derivation.Bridge",
+        "Derivation.Composing",
+        "Derivation.Constitution",
+        "Derivation.ContactKernel",
+        "Derivation.ControllerCategory",
+        "Derivation.EndogenousFidelityGenerator",
+        "Derivation.Horizon",
+        "Derivation.InterpreterBoundary",
+        "Derivation.LadderGeneral",
+        "Derivation.NoOutside",
+        "Derivation.PresentationNaturality",
+        "Derivation.Refusal",
+        "Derivation.RefusalFrontier",
+        "Derivation.RenamingStructure",
+        "Derivation.WeightProfile"
+      ],
+      "receipt": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
       "scoped_project": true
     }
   ]

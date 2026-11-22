@@ -2,10 +2,10 @@
   "schema_version": "1.0.0",
   "title": "Omega Codex Tri-Partite Correspondence Audit",
   "claim_hygiene_scope": {
-    "supports": "A strict, deterministic audit of all 4726 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 865 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3842 nodes as non-perfected.",
+    "supports": "A strict, deterministic audit of all 4747 nodes in dag/derivation_dag.json across Lean 4 formalization, Rust mechanization, and mathematical prose, classifying 866 nodes as unconditionally perfected, 19 nodes as conditionally perfected, and 3862 nodes as non-perfected.",
     "does_not_support": "Any claim that non-perfected or conditional nodes are unconditionally discharged, or that toy model verification substitutes for continuous or continuum physical proof.",
-    "narrowest_defensible_claim": "All 865 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
-    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1396 remaining open bridge obligations."
+    "narrowest_defensible_claim": "All 866 perfected nodes possess verified Lean 4.33.0 theorems (zero sorry, zero Classical.choice), registered Rust checks present on disk (and source-bound Rust kernel suites or rust_modules on 461 nodes), a current, clean execution receipt for every environment-gated check (real-Lean mutation suites), dedicated mathematical prose documentation, and zero dependencies on open bridge obligations.",
+    "next_test_needed": "Adversarial gap cataloging across unit, integration, and mutation tests (Milestone 4) followed by constructive discharge of the 1373 remaining open bridge obligations."
   },
   "perfected_scope": {
     "certifies": [
@@ -21,35 +21,35 @@
     ]
   },
   "summary": {
-    "total_nodes": 4726,
-    "perfected_count": 865,
+    "total_nodes": 4747,
+    "perfected_count": 866,
     "conditionally_perfected_count": 19,
-    "non_perfected_count": 3842,
+    "non_perfected_count": 3862,
     "bucket_counts": {
-      "DERIVED": 2025,
+      "DERIVED": 2046,
       "OWED": 2691,
       "IMAGINED": 10
     },
     "facet_counts": {
-      "lean_verified": 1907,
+      "lean_verified": 1928,
       "lean_partial": 7,
       "lean_missing": 2812,
-      "checks_present": 1131,
-      "checks_missing": 3595,
+      "checks_present": 1132,
+      "checks_missing": 3615,
       "gated_nodes": 331,
       "gated_execution_verified": 192,
       "gated_recorded_under_python": 98,
       "rust_mechanized": 461,
-      "prose_documented": 4726,
+      "prose_documented": 4747,
       "prose_missing": 0,
-      "nodes_with_ungated_checks": 1116
+      "nodes_with_ungated_checks": 1117
     },
-    "lean_formalized_total_theorems": 22060,
-    "lean_formalized_total_modules": 923,
-    "unique_rust_checks": 675,
-    "nodes_with_rust_checks_count": 1131,
+    "lean_formalized_total_theorems": 22152,
+    "lean_formalized_total_modules": 925,
+    "unique_rust_checks": 676,
+    "nodes_with_rust_checks_count": 1132,
     "rust_verified": true,
-    "rust_files_present": 4399,
+    "rust_files_present": 4401,
     "rust_mechanized_nodes_count": 461
   },
   "perfected_nodes": [
@@ -917,7 +917,8 @@
     "DER-33015",
     "DER-33016",
     "DER-33017",
-    "DER-33018"
+    "DER-33018",
+    "DER-33698"
   ],
   "conditionally_perfected_nodes": [
     "DER-12",
@@ -4782,7 +4783,27 @@
     "DER-36248",
     "DER-36258",
     "DER-36287",
-    "DER-36282"
+    "DER-36282",
+    "DER-44914",
+    "DER-44915",
+    "DER-44916",
+    "DER-44917",
+    "DER-44918",
+    "DER-44919",
+    "DER-44921",
+    "DER-44922",
+    "DER-44923",
+    "DER-44925",
+    "DER-44926",
+    "DER-44927",
+    "DER-44928",
+    "DER-44934",
+    "DER-44970",
+    "DER-44971",
+    "DER-44972",
+    "DER-44974",
+    "DER-44975",
+    "DER-44976"
   ],
   "nodes": [
     {
@@ -121408,14 +121429,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "On the 4-renaming glyph carrier (dividers<=2, data<=3), held-set containment is necessary and sufficient \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3698). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-33698."
       ],
       "facets": {
         "lean_4": {
@@ -121449,9 +121468,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent2_glyph_renamings/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -121475,14 +121495,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Over a closed 8-inscription carrier, exactly 128 of 16,777,216 maps are equivariant, matching the \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3699). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-33698."
       ],
       "facets": {
         "lean_4": {
@@ -121516,9 +121534,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent2_glyph_renamings/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -121542,14 +121561,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "On the 175-inscription price carrier, invariant offered sets need >=2 successors to break one non-identity \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-3700). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-33698."
       ],
       "facets": {
         "lean_4": {
@@ -121583,9 +121600,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent2_glyph_renamings/README.md"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202338,14 +202356,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Apartness: oriented D2 and its reverse have the same symmetrization but differ as data; closure-of-family \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4914). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44914."
       ],
       "facets": {
         "lean_4": {
@@ -202379,9 +202395,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202405,14 +202422,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Bridge: single-token histories never yield two admitted tokens; no admitForm means no forms and no \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4915). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44915."
       ],
       "facets": {
         "lean_4": {
@@ -202446,9 +202461,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202472,14 +202488,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Composing: degenerate webs witness failure of existence, uniqueness and relational associativity of \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4916). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44916."
       ],
       "facets": {
         "lean_4": {
@@ -202513,9 +202527,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202539,14 +202554,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Constitution/Horizon: driver output equals supplied tower history (driver_reproduces_tower); generated \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4917). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44917."
       ],
       "facets": {
         "lean_4": {
@@ -202580,9 +202593,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202606,14 +202620,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "ContactKernel: WitnessedDiff kernels require a chosen nonzero pair, pair choice non-unique, no terminal \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4918). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44918."
       ],
       "facets": {
         "lean_4": {
@@ -202647,9 +202659,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202673,14 +202686,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "EndogenousFidelityGenerator: fidelity relation is the least equivalence containing admitted steps; no \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4919). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44919."
       ],
       "facets": {
         "lean_4": {
@@ -202714,9 +202725,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202806,14 +202818,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "InterpreterBoundary: family_missed and boundarySetting i5 boundary model satisfies A and F (declared).",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4921). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44921."
       ],
       "facets": {
         "lean_4": {
@@ -202847,9 +202857,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202873,14 +202884,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "LadderGeneral: passing shell guard admits the cell and strictly changes the complex \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4922). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44922."
       ],
       "facets": {
         "lean_4": {
@@ -202914,9 +202923,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -202940,14 +202950,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "NoOutside: certificate negation iff panel equivalence (certNeg_iff_panelEquiv); a unanimous panel can \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4923). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44923."
       ],
       "facets": {
         "lean_4": {
@@ -202981,9 +202989,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -203073,14 +203082,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "PresentationNaturality: four-element observer with fixed pair has a natural section \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4925). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44925."
       ],
       "facets": {
         "lean_4": {
@@ -203114,9 +203121,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -203140,14 +203148,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Refusal: non-reifying modes keep the carrier within one token; untagged reify equals occurrence admission; \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4926). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44926."
       ],
       "facets": {
         "lean_4": {
@@ -203181,9 +203187,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -203207,14 +203214,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "RefusalFrontier: silent repetition of present tokens is inert for any history length \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4927). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44927."
       ],
       "facets": {
         "lean_4": {
@@ -203248,9 +203253,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -203274,14 +203280,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "RenamingStructure: renamings of fixed size form a group acting on live states; act respects composition \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4928). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44928."
       ],
       "facets": {
         "lean_4": {
@@ -203315,9 +203319,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -203671,14 +203676,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "uninspected_tail_witness_refutes_budget_stop_claims: a concrete four-element cost/repair example refutes \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4934). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44934."
       ],
       "facets": {
         "lean_4": {
@@ -203712,9 +203715,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md"
+            "dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -206072,14 +206076,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4970). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44970."
       ],
       "facets": {
         "lean_4": {
@@ -206113,9 +206115,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -206139,14 +206142,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "StrictSim (preserves genesis and liveness) excludes constants but is still not unique (invariant-twist \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4971). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44971."
       ],
       "facets": {
         "lean_4": {
@@ -206180,9 +206181,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -206206,14 +206208,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "ResponseLive (refine+addCol+setBudget) is exactly the two-rule support (128 live controllers); full and \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4972). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44972."
       ],
       "facets": {
         "lean_4": {
@@ -206247,9 +206247,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -206339,14 +206340,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "worldAt n meets its spec, is quiescent and WF at every stage; budget saturation is a no-op and pins \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4974). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44974."
       ],
       "facets": {
         "lean_4": {
@@ -206380,9 +206379,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -206406,14 +206406,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "On positive totals, SameProfile l w v iff exists a,b>0 with a*w p = b*v p for p in l (a projective ray); \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4975). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44975."
       ],
       "facets": {
         "lean_4": {
@@ -206447,9 +206445,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -206473,14 +206472,12 @@
       "bucket": "OWED",
       "layer": "6_OWED_BRIDGES",
       "title": "Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is \u2026",
-      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "status_detail": "DISCHARGED_PROOF_OBLIGATION",
       "classification": "NON_PERFECTED",
       "is_perfected": false,
       "is_conditionally_perfected": false,
       "non_perfection_reasons": [
-        "Open bridge proof obligation (OWE-4976). Awaiting constructive discharge or minimal-premise reduction.",
-        "Lacks Lean 4 formalization.",
-        "Lacks Rust mechanization."
+        "Historical proof obligation. Checked discharge: DER-44976."
       ],
       "facets": {
         "lean_4": {
@@ -206514,9 +206511,10 @@
         },
         "prose": {
           "status": "DOCUMENTED",
-          "doc_files_count": 1,
+          "doc_files_count": 2,
           "doc_files": [
-            "dag/derivations/FILE_RECEIPTS.tsv"
+            "dag/derivations/FILE_RECEIPTS.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"
@@ -360478,6 +360476,1551 @@
           "doc_files_count": 1,
           "doc_files": [
             "dag/derivations/integration/grade_two_native_follow_up/README.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-33698",
+      "code": "GLYPH-RENAMING-EXTENSION",
+      "bucket": "DERIVED",
+      "layer": "2_MINIMAL_CHAIN_CORE",
+      "title": "Equivariant extension, finite map count and least invariant offers",
+      "status_detail": "LEAN4_AND_RUST_VERIFIED",
+      "classification": "PERFECTED",
+      "is_perfected": true,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.GlyphRenamingExtension",
+          "source_file": "lean4/Reasoning/GlyphRenamingExtension.lean",
+          "receipt_file": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",
+          "receipt_verified": true,
+          "theorems_count": 9,
+          "theorems": [
+            "held_necessary",
+            "undo",
+            "compatible",
+            "located",
+            "all_names",
+            "extend_orbit",
+            "outside",
+            "extend_equivariant",
+            "pair_extension_iff"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "PRESENT",
+          "language": "rust",
+          "scripts_count": 1,
+          "scripts": [
+            "code/rust/src/checks/checks_g05/src/bin/check_glyph_renamings.rs"
+          ],
+          "all_scripts_exist": true,
+          "presence_status": "ALL_PRESENT",
+          "execution_status": "NOT_EXECUTED_BY_AUDIT",
+          "verification_status": "NO_GATED_CHECKS",
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [
+            "code/rust/src/checks/checks_g05/src/bin/check_glyph_renamings.rs"
+          ],
+          "ungated_execution_evidence": "NONE_RECORDED",
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 1,
+          "doc_files": [
+            "dag/derivations/integration/agent2_glyph_renamings/README.md"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44914",
+      "code": "A4-GENESIS-4914",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Orientation and closure on two points",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "orientations_same_apartness",
+            "orientations_differ",
+            "clos_oriented_iff",
+            "oriented_family_trivial"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Apartness.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44915",
+      "code": "A4-GENESIS-4915",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "What a single-token history can record",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "single_token_carrier_bound",
+            "no_admitForm_no_forms",
+            "no_forms_no_witness",
+            "order_visible_to_metatheory",
+            "order_erased_at_object_level"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Bridge.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44916",
+      "code": "A4-GENESIS-4916",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Three counterexamples to composite laws",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "composition_may_fail",
+            "composite_may_be_nonunique",
+            "skew_not_relAssoc"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Composing.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44917",
+      "code": "A4-GENESIS-4917",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Tower reproduction and the descriptor budget",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "driver_reproduces_tower",
+            "allDescs_length",
+            "allDescs_complete",
+            "worldAt_spec",
+            "interp_budget_bound"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Constitution.lean",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44918",
+      "code": "A4-GENESIS-4918",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Nonzero pairs and kernel collectors",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "kernel_from_obs_iff_pair",
+            "pair_choice_not_unique",
+            "kernel_no_terminal_collector"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ContactKernel.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44919",
+      "code": "A4-GENESIS-4919",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Fidelity generated by coherent steps",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "fidelity_equivalence",
+            "admitted_step_has_fidelity_path",
+            "fidelity_is_least_equivalence_containing_admitted_steps",
+            "no_coherent_path_retains_multiplicity"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/EndogenousFidelityGenerator.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44921",
+      "code": "A4-GENESIS-4921",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "A missed interpreter and a declared boundary",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "family_missed",
+            "i5_boundary_is_A",
+            "i5_boundary_is_F"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/InterpreterBoundary.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44922",
+      "code": "A4-GENESIS-4922",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Shell guards and replay well-formedness",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "uniform_guarded_filler",
+            "shell_refuses_general",
+            "wf_nreplay"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/LadderGeneral.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44923",
+      "code": "A4-GENESIS-4923",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Panel certificates and outside separation",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "certNeg_iff_panelEquiv",
+            "certC_ceiling"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/NoOutside.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44925",
+      "code": "A4-GENESIS-4925",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Natural sections on specified observer families",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 2,
+          "theorems": [
+            "card4_natural_section",
+            "no_natural_section_of_endo"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/PresentationNaturality.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44926",
+      "code": "A4-GENESIS-4926",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Carrier bounds and erasure for refusal histories",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "nonreify_carrier_bound",
+            "reifyUntagged_replay_eq_occurrence",
+            "markers_invisible",
+            "nonreifying_history_bound"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Refusal.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44927",
+      "code": "A4-GENESIS-4927",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Silent repetition and judgment stores",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 3,
+          "theorems": [
+            "silent_repetition_inert",
+            "trace_erasure",
+            "judgment_carrier_bound"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RefusalFrontier.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44928",
+      "code": "A4-GENESIS-4928",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Group action and attachment under renaming",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 8,
+          "theorems": [
+            "comp_id",
+            "id_comp",
+            "comp_assoc",
+            "inv_comp",
+            "comp_inv",
+            "act_id",
+            "act_comp",
+            "act_up_comm_comp"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44934",
+      "code": "A4-GENESIS-4934",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "A four-candidate counterexample to a budget stop",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 1,
+          "theorems": [
+            "unchecked_tail"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "lean4/tfqm/PregenesisLiftChecklist.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44970",
+      "code": "A4-GENESIS-4970",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Legal tree extensions of equal cost",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "up_iff_legal",
+            "act_up_comm",
+            "path4_star4_not_isomorphic",
+            "equal_cost_non_isomorphic_extensions",
+            "equal_cost_supplies_no_law"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 4,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Attachment.lean",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/RenamingStructure.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44971",
+      "code": "A4-GENESIS-4971",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Strict simulations on reachable states",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "const_not_strict",
+            "strict_not_unique",
+            "strict_agree_on_reachable",
+            "reachable_step_excludes_constants"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44972",
+      "code": "A4-GENESIS-4972",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Two response rules and refusal on 1024 controllers",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 11,
+          "theorems": [
+            "allKinds_length",
+            "allKinds_complete",
+            "obst5_certified",
+            "live_census",
+            "tworule_executable_of_live",
+            "dead_without_addcol",
+            "dead_without_budget",
+            "dead_without_refine",
+            "nonrefuse_agree",
+            "refuse_distinguishes",
+            "live_iff_both_repairs"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/ControllerCategory.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44974",
+      "code": "A4-GENESIS-4974",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "World lawfulness and budget saturation",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 6,
+          "theorems": [
+            "worldAt_spec",
+            "worldAt_quiescent",
+            "worldAt_wf",
+            "interp_budget_bound",
+            "budget_saturation_noop",
+            "mark_saturation_all_descs"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/Horizon.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44975",
+      "code": "A4-GENESIS-4975",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "Projective profiles of positive finite weights",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 5,
+          "theorems": [
+            "profile_iff_ray",
+            "profile_equivalence_positive",
+            "profile_support",
+            "profile_order",
+            "profile_forgets_total"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
+          ],
+          "research_map_refs": [
+            "INTAKE-2026-11-16"
+          ],
+          "all_docs_exist": true
+        }
+      },
+      "admissions_and_bridges": {
+        "holds_on": [
+          "S0_lean_core_host"
+        ],
+        "defines_terms": [],
+        "open_bridge_dependencies": []
+      }
+    },
+    {
+      "id": "DER-44976",
+      "code": "A4-GENESIS-4976",
+      "bucket": "DERIVED",
+      "layer": "5_INTERNAL_METATHEORY",
+      "title": "The signed square-readout boundary",
+      "status_detail": "LEAN4_VERIFIED",
+      "classification": "NON_PERFECTED",
+      "is_perfected": false,
+      "is_conditionally_perfected": false,
+      "non_perfection_reasons": [
+        "Lacks Rust mechanization: no Rust check is registered."
+      ],
+      "facets": {
+        "lean_4": {
+          "status": "VERIFIED",
+          "module": "Reasoning.AgentFour.GenesisResults",
+          "source_file": "lean4/Reasoning/AgentFour/GenesisResults.lean",
+          "receipt_file": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
+          "receipt_verified": true,
+          "theorems_count": 4,
+          "theorems": [
+            "signed_square_presentations_split",
+            "claimedReadOutUniqueness_false",
+            "descent_iff_subsingleton_support",
+            "unsigned_decoration_determined"
+          ],
+          "allowed_axioms": [
+            "Quot.sound",
+            "propext"
+          ],
+          "zero_sorry": true,
+          "zero_classical_choice": true,
+          "source_file_exists": true,
+          "receipt_file_exists": true
+        },
+        "mechanization": {
+          "status": "MISSING",
+          "language": null,
+          "scripts_count": 0,
+          "scripts": [],
+          "all_scripts_exist": false,
+          "presence_status": "NONE",
+          "execution_status": null,
+          "verification_status": null,
+          "gated_execution_status": "NONE",
+          "gated_checks": [],
+          "ungated_checks": [],
+          "ungated_execution_evidence": null,
+          "rust_mechanization": null
+        },
+        "prose": {
+          "status": "DOCUMENTED",
+          "doc_files_count": 3,
+          "doc_files": [
+            "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
+            "dag/derivations/integration/agent4_grade_two_genesis/README.md",
+            "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4/Derivation/WeightProfile.lean"
           ],
           "research_map_refs": [
             "INTAKE-2026-11-16"

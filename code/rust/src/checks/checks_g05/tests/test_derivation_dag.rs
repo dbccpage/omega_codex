@@ -54,13 +54,13 @@ fn canonical_dag_validates() {
     assert!(!Source::repo().path("docs").exists(), "root docs directory must be absent");
     let summary = validate(&canonical()).unwrap();
     assert!(summary.valid);
-    assert_eq!(summary.total_nodes, 4726);
-    assert_eq!(summary.total_edges, 10983);
-    assert_eq!(summary.supplies_terms_edges, 4900);
+    assert_eq!(summary.total_nodes, 4747);
+    assert_eq!(summary.total_edges, 11028);
+    assert_eq!(summary.supplies_terms_edges, 4921);
     let counts: Vec<(&str, usize)> = summary.bucket_counts.iter().map(|(k, v)| (k.as_str(), *v)).collect();
-    assert_eq!(counts, vec![("DERIVED", 2025), ("IMAGINED", 10), ("OWED", 2691)]);
-    assert_eq!(summary.lean_modules_verified, 923);
-    assert_eq!(summary.total_lean_theorems, 22060);
+    assert_eq!(counts, vec![("DERIVED", 2046), ("IMAGINED", 10), ("OWED", 2691)]);
+    assert_eq!(summary.lean_modules_verified, 925);
+    assert_eq!(summary.total_lean_theorems, 22152);
 }
 
 #[test]
@@ -462,4 +462,36 @@ fn source_readout_table_matches_each_discharge() {
     let expected = [4853, 4855, 4856, 4912, 4913, 4920, 4924, 4929, 4930, 4931,
         4932, 4933, 4939, 4940, 4941, 4942, 4945, 4947, 4962, 4973].map(|n| format!("OWE-{n}"));
     assert_eq!(seen, expected.iter().map(String::as_str).collect());
+}
+
+#[test]
+fn agent4_genesis_owners_include_every_promised_clause() {
+    use std::collections::{BTreeMap, BTreeSet};
+
+    let table = Source::repo()
+        .read_text("dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv").unwrap();
+    let data = canonical();
+    let nodes: BTreeMap<_, _> = data.g("nodes").items().iter()
+        .map(|n| (n.g("id").as_str().unwrap(), n)).collect();
+    let mut targets = BTreeSet::new();
+    for row in table.lines().skip(1) {
+        let columns: Vec<_> = row.split('\t').collect();
+        let [target, owner, title, result, declarations, _sources] = columns[..] else {
+            panic!("invalid worksheet row {row}");
+        };
+        assert!(targets.insert(target), "duplicate {target}");
+        assert_eq!(nodes[target].g("status_detail").as_str(), Some("DISCHARGED_PROOF_OBLIGATION"));
+        assert_eq!(nodes[owner].g("title").as_str(), Some(title));
+        assert_eq!(nodes[owner].g("statement").as_str(), Some(result));
+        let artifacts = nodes[owner].g("artifacts");
+        assert_eq!(artifacts.g("lean_module").as_str(), Some("Reasoning.AgentFour.GenesisResults"));
+        let registered: Vec<_> = artifacts.g("lean_theorems").items().iter()
+            .map(|n| n.as_str().unwrap()).collect();
+        assert_eq!(registered, declarations.split(',').collect::<Vec<_>>(), "{target}");
+        assert!(data.g("edges").items().iter().any(|e| {
+            e.g("from").as_str() == Some(owner) && e.g("to").as_str() == Some(target)
+                && e.g("kind").as_str() == Some("extends_to")
+        }), "{owner} does not discharge {target}");
+    }
+    assert_eq!(targets.len(), 20);
 }
