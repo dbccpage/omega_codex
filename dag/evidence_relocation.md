@@ -8,6 +8,8 @@ Run `python ops/atlas/verify_derivation_sources.py` at the repository root to co
 
 The LGGR custody checks still compare 19 Rust implementations against their historical SHA-256 after restoring the original spelling of the quoted Lean paths. The [paired test digests](../operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv) bind both the tests in [their recorded edition](https://github.com/dbccpage/omega_codex/tree/2e314a187e30527e84399bb4e0fa50d261d88055/code/rust/checks/checks_g09/tests) and the updated readers.
 
+The [TFQM DAG](derivations/tfqm/) can also be replayed with its original relative paths. Run `git archive --output=tfqm-dag.zip 5644280510ac1d984746fdd5a947d2436e9efcb1:dag/derivations/tfqm` from the repository.
+
 The [finite-QM core](derivations/10_finite_qm_core/) includes the intake dossiers and four source papers. [WDP](derivations/06_wdp/) includes its presentation evidence. The [architecture review](derivations/architecture_review/README.md) records which material supports a DAG checkpoint or clock obligation and links to the original integration reviews.
 
 ## Numbered folders and replay evidence
@@ -25,8 +27,7 @@ numbered folder. Run transcripts, source editions, manifests, and program fixtur
 distinct physical names even when they have the same Git blob. Expand a file in the index to see those names.
 
 Derivation Markdown lives in its topic or named dossier. Native receipts and run outputs are grouped in
-the owning topic's or dossier's `evidence/` folder. Five interdependent F2 replay packages retain their
-bound paths. These are `f2_interval_domain`, `f2_fundamental_calculus`, `f2_dyadic_schedules`,
+the owning topic's or dossier's `evidence/` folder. Five interdependent F2 replay packages retain the paths in their original receipts. Their readers resolve relocated Lean inputs through the path table. These are `f2_interval_domain`, `f2_fundamental_calculus`, `f2_dyadic_schedules`,
 `f2_minimum_polynomial`, and `f2_score_bounds`. Six targets of links inside byte-pinned research documents also retain their original paths, so their links open in a checkout. Source archives and recorded package structures keep
 their original relative paths. The file index includes the contents of all of these folders.
 

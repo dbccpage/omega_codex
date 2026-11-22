@@ -6,6 +6,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[2]
 DAG = "dag/derivations/"
+SOURCE_EDITION = "5644280510ac1d984746fdd5a947d2436e9efcb1"
 RECOVERED = ROOT / DAG / "integration/recovered_sources"
 
 # These catalogs were edited after the raw-source capture. Their SHA lists name this edition.
@@ -30,6 +31,19 @@ def verify():
             index[path] = mode, oid
 
     sources = [row for row in rows if row["kind"] == "lean-source"]
+    retained = {row["previous_path"]: row for row in sources}
+    original_tree = subprocess.check_output(
+        ["git", "ls-tree", "-rz", SOURCE_EDITION, "--", DAG], cwd=ROOT
+    )
+    for entry in original_tree.split(b"\0"):
+        if entry:
+            info, source = entry.decode().split("\t", 1)
+            if source.lower().endswith(".lean"):
+                mode, _, oid = info.split()
+                row = retained.get(source)
+                if row is None or index.get(row["current_path"]) != (mode, oid):
+                    raise ValueError(f"Missing or changed source from {SOURCE_EDITION}: {source}")
+
     for row in sources:
         path = row["current_path"]
         if not path.startswith("lean4/") or not path.endswith(".lean"):

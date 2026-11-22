@@ -51,11 +51,14 @@ def main():
     paired_index = "dag/derivations/integration/grade_one_agent_1/paired/README.md"
     if paired_index in files:
         readme += f"Open {paired_index} for the 62 rows, their Lean sources, Rust tests and receipts.\n"
-    items = subprocess.check_output(["git", "ls-tree", "-rz", edition, "--", "dag", *sorted(sources)], cwd=ROOT)
+    roots = {"dag"} | {path.split("/", 1)[0] for path in sources}
+    items = subprocess.check_output(["git", "ls-tree", "-rz", edition, "--", *sorted(roots)], cwd=ROOT)
     entries = {}
     for row in items.split(b"\0"):
         if row:
             fields, name = row.decode().split("\t", 1)
+            if not name.startswith("dag/") and name not in sources:
+                continue
             mode, kind, oid = fields.split()
             if kind != "blob":
                 raise ValueError(f"Expected a file at {name}")

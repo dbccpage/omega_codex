@@ -49,10 +49,13 @@ def inventory(revision):
     external = {row["current_path"] for row in relocations if row["current_path"].startswith("lean4/")}
     files = {}
     copies = defaultdict(list)
-    for entry in git("ls-tree", "-r", "-l", "-z", revision, "--", "dag", *sorted(external)).split(b"\0"):
+    roots = ["dag", "lean4"] if external else ["dag"]
+    for entry in git("ls-tree", "-r", "-l", "-z", revision, "--", *roots).split(b"\0"):
         if not entry:
             continue
         info, name = entry.decode().split("\t", 1)
+        if not name.startswith("dag/") and name not in external:
+            continue
         mode, kind, oid, size = info.split()
         if kind != "blob":
             raise ValueError(f"Unexpected Git entry at {name}: {kind}")
