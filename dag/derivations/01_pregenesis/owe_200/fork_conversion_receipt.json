@@ -1,0 +1,85 @@
+{
+  "review": "OWE-200 fork quotient conversion and based identity elimination",
+  "workspace_base": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "packet": {
+    "name": "omega-codex-wall-atlas.zip",
+    "sha256": "9b2380761810892e82d36b96f4f5680dfc745cf119db8cde4376aea15dfd6fb2",
+    "source_baseline": "3a3156419a79ff802a0ebe9df868294a55c50b33",
+    "quoted_calculation_baseline": "c8f34250dbecbbf874fa3607fbe7fcb5a8b69c0e",
+    "module_path": "dag/derivations/01_pregenesis/owe_200/ForkQuotient.lean",
+    "task_sha256": "b81ff314cf3f6690257d6a9cafccff88e691798bcd2909b26dcf250e3c5ba887"
+  },
+  "toolchain": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "modules": {
+    "lean4/Owe200/ForkQuotient.lean": {
+      "sha256": "9721bff8f9a50c26572875dcde6418a209ba8fcdfa6e59a163a26563fde6bfbd",
+      "reported_axioms": {
+        "ForkQuotient.closure_map": [],
+        "ForkQuotient.sound": [],
+        "ForkQuotient.compute": [],
+        "ForkQuotient.lift_total_unique": [],
+        "ForkQuotient.ind_prop": [],
+        "ForkQuotient.along_class": [],
+        "ForkQuotient.natural": [],
+        "ForkQuotient.lift_substitution": [],
+        "ForkQuotient.along_substitution": [],
+        "ForkQuotient.no_left_only_classifier": []
+      }
+    },
+    "lean4/Owe200/ForkQuotientConversion.lean": {
+      "sha256": "4ca5d4734dbcf8e508e16d437aa5895a86da0f4d562d9f1e6a42d332166a5969",
+      "reported_axioms": {
+        "Owe200.ForkConversion.kernelConversion": [],
+        "Owe200.ForkConversion.rootPropext": [
+          "propext"
+        ],
+        "Owe200.ForkConversion.rootTruthAloneInsufficient": [],
+        "Owe200.ForkConversion.modelConversion": [],
+        "Owe200.ForkConversion.modelConversion_beta": [],
+        "Owe200.ForkConversion.modelConversion_substitution": [],
+        "Owe200.ForkConversion.propQuot_sound": [],
+        "Owe200.ForkConversion.propQuot_lift": [],
+        "Owe200.ForkConversion.propQuot_beta": [],
+        "Owe200.ForkConversion.decode_natural": []
+      }
+    },
+    "lean4/Owe200/ForkIdentityElimination.lean": {
+      "sha256": "c46c0841d1f49c67e05730b02d26a782174b0fd18caaa8c0c60c43014165c6ad",
+      "reported_axioms": {
+        "Owe200.ForkIdentity.diagonal_projection": [],
+        "Owe200.ForkIdentity.mapPoint_id": [],
+        "Owe200.ForkIdentity.mapPoint_comp": [],
+        "Owe200.ForkIdentity.eliminate": [],
+        "Owe200.ForkIdentity.eliminate_beta": [],
+        "Owe200.ForkIdentity.eliminate_unique": [],
+        "Owe200.ForkIdentity.eliminate_loop": [],
+        "Owe200.ForkIdentity.eliminate_natural": [],
+        "Owe200.ForkIdentity.eliminate_substitution": []
+      }
+    }
+  },
+  "successful_compilations": [
+    "ForkQuotient",
+    "ForkQuotientConversion",
+    "ForkIdentityElimination"
+  ],
+  "fresh_kernel_replays": [
+    {
+      "command": "leanchecker --fresh -v Owe200.ForkQuotientConversion",
+      "stdout": "replaying Owe200.ForkQuotientConversion with --fresh",
+      "exit_code": 0
+    },
+    {
+      "command": "leanchecker --fresh -v Owe200.ForkIdentityElimination",
+      "stdout": "replaying Owe200.ForkIdentityElimination with --fresh",
+      "exit_code": 0
+    }
+  ],
+  "negative_control": {
+    "source": "import Owe200.ForkQuotientConversion\n\nexample {X : Type} {R : X \u2192 X \u2192 Prop} (P : X \u2192 Type)\n    (h : \u2200 x y, R x y \u2192 P x = P y) (a b : X) (t : P a) :\n    Quot.lift P h (Quot.mk R b) := t\n",
+    "expected": "Reject using t : P a at the quotient constructor of independent b.",
+    "lean_exit_code": 1,
+    "diagnostic": "Type mismatch\n  t\nhas type\n  P a\nbut is expected to have type\n  Quot.lift P h (Quot.mk R b)"
+  },
+  "scope": "Local rule interpretations. Native 4.33.0 replays. The historical corrected-kernel receipt concerns earlier modules."
+}

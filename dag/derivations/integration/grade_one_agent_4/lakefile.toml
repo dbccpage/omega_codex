@@ -1,0 +1,9 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade_one_agent_4"
+defaultTargets = ["FiniteRecoveryChecks"]
+
+[[lean_lib]]
+name = "FiniteRecoveryChecks"
+srcDir = "lean4"
+roots = ["Reasoning.FiniteRecoveryChecks", "tfqm.PregenesisWdpBridgeObligations"]

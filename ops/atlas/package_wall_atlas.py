@@ -1,6 +1,7 @@
 """Package the wall editions and all indexed DAG files for offline browsing."""
 import argparse
 import csv
+import io
 from datetime import datetime, timezone
 from pathlib import Path
 import subprocess
@@ -36,8 +37,19 @@ def main():
 
     with (ATLAS / "derivation_files.tsv").open(newline="") as f:
         files = {r["path"]: (r["git_mode"], r["git_blob"]) for r in csv.DictReader(f, delimiter="\t")}
-    items = subprocess.check_output(["git", "ls-tree", "-rz", edition, "--", "dag", "lean-toolchain",
-                                     "lean4/WitnessedDifference/FiniteHostPrinciples.lean"], cwd=ROOT)
+    readme = READ_ME
+    sources = {"lean-toolchain", "lean4/WitnessedDifference/FiniteHostPrinciples.lean"}
+    queue = "dag/derivations/integration/grade_one_agent_1/queue.tsv"
+    if queue in files:
+        contents = subprocess.check_output(["git", "show", f"{edition}:{queue}"], cwd=ROOT, text=True)
+        for row in csv.DictReader(io.StringIO(contents), delimiter="\t"):
+            if row.get("rust_tests"):
+                sources.add(row["lean_module"])
+                sources.update(spec.split("#", 1)[0] for spec in row["rust_tests"].split(" | "))
+    paired_index = "dag/derivations/integration/grade_one_agent_1/paired/README.md"
+    if paired_index in files:
+        readme += f"Open {paired_index} for the 62 rows, their Lean sources, Rust tests and receipts.\n"
+    items = subprocess.check_output(["git", "ls-tree", "-rz", edition, "--", "dag", *sorted(sources)], cwd=ROOT)
     entries = {}
     for row in items.split(b"\0"):
         if row:
@@ -49,6 +61,9 @@ def main():
     if {p: entry for p, entry in entries.items() if p.startswith("dag/")} != files:
         raise ValueError("The file TSV and the pinned DAG tree differ")
 
+    missing = sources - entries.keys()
+    if missing:
+        raise ValueError(f"Missing pinned source files: {sorted(missing)}")
     with tempfile.TemporaryDirectory(dir=args.output.parent) as temp:
         candidate = Path(temp) / "atlas.zip"
         with zipfile.ZipFile(candidate, "w") as archive:
@@ -56,7 +71,7 @@ def main():
                                 ATLAS / "derivation_files.tsv"]):
                 if file.is_file() and file.suffix in {".html", ".svg", ".pdf", ".tsv"}:
                     write(archive, "atlas/" + file.name, file.read_bytes())
-            write(archive, "Open the wall map.txt", READ_ME.encode())
+            write(archive, "Open the wall map.txt", readme.encode())
             with subprocess.Popen(["git", "cat-file", "--batch"], cwd=ROOT, stdin=subprocess.PIPE,
                                   stdout=subprocess.PIPE) as objects:
                 for path, (mode, oid) in entries.items():

@@ -1,0 +1,25 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/BudgetGate.lean",
+  "source_sha256": "748ea35850cc8d85ac20895775c60f973400c1fca7e25c7000b7a2bd1c8aa7b2",
+  "direct_imports": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154"
+  },
+  "import_closure": {
+    "lean4/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 1,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "operations_and_pair_budget": [
+      "propext"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d2eec9a7d3010ceca719a1f0f16f33b0340e2515def3d5f278d0e6da120376d7"
+}

@@ -1,0 +1,50 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/agent4_grade_two_genesis"
+
+[[lean_lib]]
+name = "GenesisResults"
+srcDir = "lean4"
+roots = ["Reasoning.AgentFour.GenesisResults"]
+
+[[lean_lib]]
+name = "GenesisSource"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/19L57G1/lean4"
+roots = [
+  "Derivation.Apartness",
+  "Derivation.Attachment",
+  "Derivation.Basic",
+  "Derivation.Bridge",
+  "Derivation.Completion",
+  "Derivation.Composing",
+  "Derivation.Compression",
+  "Derivation.Constitution",
+  "Derivation.ContactBridge",
+  "Derivation.ContactKernel",
+  "Derivation.ControllerCategory",
+  "Derivation.DiffInterface",
+  "Derivation.EndogenousFidelityGenerator",
+  "Derivation.Erasure",
+  "Derivation.FidelityClosure",
+  "Derivation.HigherStructure",
+  "Derivation.Horizon",
+  "Derivation.Inertia",
+  "Derivation.Initiality",
+  "Derivation.InterpreterBoundary",
+  "Derivation.LadderGeneral",
+  "Derivation.NoOutside",
+  "Derivation.ObsDescent",
+  "Derivation.PresentationDescent",
+  "Derivation.PresentationNaturality",
+  "Derivation.PrimDiff",
+  "Derivation.PrimitiveCats",
+  "Derivation.PrimitiveContact",
+  "Derivation.PrimitiveCore",
+  "Derivation.PrimitivePassage",
+  "Derivation.QuotientRetention",
+  "Derivation.Refusal",
+  "Derivation.RefusalFrontier",
+  "Derivation.RenamingStructure",
+  "Derivation.Represented",
+  "Derivation.WeightProfile",
+]

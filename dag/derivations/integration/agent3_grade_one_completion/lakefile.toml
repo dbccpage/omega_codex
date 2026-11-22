@@ -1,0 +1,288 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/agent3_grade_one_completion"
+
+[[lean_lib]]
+name = "RecoverySources0"
+srcDir = "dag/derivations/integration/recovered_sources/archive/core"
+roots = [
+  "core_l025_30_diagonal_shortcut_refusal",
+]
+
+[[lean_lib]]
+name = "RecoverySources1"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"
+roots = [
+  "ExactRat",
+  "ExactRat.Basic",
+  "ExactRat.Laws",
+  "ExactRat.Linear",
+  "ExactRat.Poly",
+  "Expressivity",
+  "Family",
+  "FidelityAdequacy",
+  "GrammarCeiling",
+  "GrammarDepthCeiling",
+  "Level17HodgeDecomposition",
+  "Level18ZeroFloatLaw",
+  "LiftPatchSemantics",
+  "OperationTreeFold",
+  "RuntimeLimits",
+  "SLevel",
+  "Sweeper",
+  "TokenFrontier",
+  "TowerZeta",
+  "TriggerNotLicense",
+  "TypedPacketShadow",
+]
+
+[[lean_lib]]
+name = "RecoverySources2"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics"
+roots = [
+  "C750Definitions",
+  "C750Purity",
+  "C750Reduction",
+]
+
+[[lean_lib]]
+name = "RecoverySources3"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"
+roots = [
+  "Bicategory",
+  "Braided",
+  "CoherenceTheorems",
+  "CompactlyGenerated",
+  "DGCategory",
+  "DendroidalSet",
+  "DerivedCategory",
+  "DoubleCategory",
+  "Enriched",
+  "HigherFunctor",
+  "HigherNaturalTransformation",
+  "ModelCategory",
+  "Monoidal",
+  "OperadicNerve",
+  "Regression",
+  "Ribbon",
+  "SimplicialSet",
+  "StableInfinityCategory",
+  "Triangulated",
+  "TwoCategory",
+]
+
+[[lean_lib]]
+name = "RecoverySources4"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"
+roots = [
+  "AnswerKeeping",
+  "BoundAxioms",
+  "BudgetedReleases",
+  "ConfirmedRuns",
+  "CycleWords",
+  "DualEndpoints",
+  "FaceProducts",
+  "HingeDeficits",
+  "IsolatedRoots",
+  "JointPayoffs",
+  "LoopProducts",
+  "MirrorPairs",
+  "NamedFrames",
+  "OrderedLog",
+  "OutwardBounds",
+  "OverlapChoices",
+  "PatchedViews",
+  "ReindexedFibres",
+  "RimCochains",
+  "SameBackground",
+  "ScaleSteps",
+  "ScopeFence",
+  "SignedCells",
+  "SignedTotals",
+  "SizeKeeping",
+  "StableProfiles",
+  "StepWeights",
+  "TablePolynomial",
+  "TableRoots",
+  "UnitRows",
+  "UseOnceTerms",
+  "WeightedUpdate",
+  "WitnessedTriples",
+]
+
+[[lean_lib]]
+name = "RecoverySources5"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization"
+roots = [
+  "BoundedStabilization",
+]
+
+[[lean_lib]]
+name = "RecoverySources6"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland"
+roots = [
+  "ConcreteHintDPO",
+  "ConcretePromptRewrite",
+  "ExplicitGraftLaws",
+  "ExplicitInputAction",
+  "GateIdeal",
+  "PlanarTree",
+  "ProtectedRewrite",
+  "SlotSelection",
+  "SymmetricGateQuotient",
+]
+
+[[lean_lib]]
+name = "RecoverySources7"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop"
+roots = [
+  "Kernel",
+  "Semantics",
+  "Syntax",
+]
+
+[[lean_lib]]
+name = "RecoverySources8"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4"
+roots = [
+  "AuthorityResidual",
+  "ExceptionPipeline",
+  "QuotientBoundary",
+  "RoleFailure",
+]
+
+[[lean_lib]]
+name = "RecoverySources9"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/005_the_authority_gap/lean4"
+roots = [
+  "AuthorityGap",
+]
+
+[[lean_lib]]
+name = "RecoverySources10"
+srcDir = "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4"
+roots = [
+  "Topology50",
+]
+
+[[lean_lib]]
+name = "RecoverySources11"
+srcDir = "dag/derivations/integration/recovered_sources/l1_native_cohomology"
+roots = [
+  "l1c_general_certificate",
+  "l1c_lp_cochains",
+  "l1c_lp_duality",
+  "l1c_lp_strict_uniqueness",
+  "l1c_t01_attainment",
+  "l1c_t02_quotient_norm",
+  "l1c_t03_weak_duality",
+  "l1c_t04_complementary_slackness",
+]
+
+[[lean_lib]]
+name = "RecoverySources12"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4"
+roots = [
+  "lp_cochains",
+]
+
+[[lean_lib]]
+name = "RecoverySources13"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4"
+roots = [
+  "Representation",
+]
+
+[[lean_lib]]
+name = "RecoverySources14"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4"
+roots = [
+  "Proposal",
+]
+
+[[lean_lib]]
+name = "RecoverySources15"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4"
+roots = [
+  "FiniteBoundary",
+]
+
+[[lean_lib]]
+name = "RecoverySources16"
+srcDir = "dag/derivations/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4"
+roots = [
+  "IdentityTypes",
+  "TotalUnimodularity",
+]
+
+[[lean_lib]]
+name = "RecoverySources17"
+srcDir = "dag/derivations/integration/recovered_sources/tfqm"
+roots = [
+  "legacy.PrimitiveDifference",
+]
+
+[[lean_lib]]
+name = "RecoverySources18"
+srcDir = "dag/derivations/integration/recovered_sources/tfqm/legacy"
+roots = [
+  "Level20AutopoieticCohomology",
+]
+
+[[lean_lib]]
+name = "RecoverySources19"
+srcDir = "lean4"
+roots = [
+  "DerivationDagQMClosure",
+  "LGGR.PrimitiveDifference",
+  "Reasoning.GradeOne.AuthorityGaps",
+  "Reasoning.GradeOne.BoundaryRoles",
+  "Reasoning.GradeOne.CategoricalConstructions",
+  "Reasoning.GradeOne.CochainArithmetic",
+  "Reasoning.GradeOne.ConstructiveBounds",
+  "Reasoning.GradeOne.CutFactorization",
+  "Reasoning.GradeOne.DiagonalObstructions",
+  "Reasoning.GradeOne.EntropyReduction",
+  "Reasoning.GradeOne.FiniteCochainNorms",
+  "Reasoning.GradeOne.FiniteFixturesA",
+  "Reasoning.GradeOne.FiniteFixturesB",
+  "Reasoning.GradeOne.FiniteFixturesC",
+  "Reasoning.GradeOne.FiniteQuantumModels",
+  "Reasoning.GradeOne.Grammar",
+  "Reasoning.GradeOne.GrammarCeilingBound",
+  "Reasoning.GradeOne.HigherCategories",
+  "Reasoning.GradeOne.IdentityTypes",
+  "Reasoning.GradeOne.Incidence",
+  "Reasoning.GradeOne.IntegerDifferences",
+  "Reasoning.GradeOne.IntegerReadouts",
+  "Reasoning.GradeOne.LiftPatches",
+  "Reasoning.GradeOne.LpCochains",
+  "Reasoning.GradeOne.ObserverRuntime",
+  "Reasoning.GradeOne.OperatorProposals",
+  "Reasoning.GradeOne.QuotientFactors",
+  "Reasoning.GradeOne.RefusalRoles",
+  "Reasoning.GradeOne.Representation",
+  "Reasoning.GradeOne.RoleQuotients",
+  "Reasoning.GradeOne.ShadowReadouts",
+  "Reasoning.GradeOne.SheafStatus",
+  "Reasoning.GradeOne.Stabilization",
+  "Reasoning.GradeOne.TerminalPolicy",
+  "Reasoning.GradeOne.TerminalRouting",
+  "Reasoning.GradeOne.Topology",
+  "Reasoning.GradeOne.TowerCoordinates",
+  "Reasoning.GradeOne.TowerReadouts",
+  "Reasoning.GradeOne.TreeOperations",
+  "Reasoning.GradeOne.TypedSyntax",
+]
+
+[[lean_lib]]
+name = "RecoverySources20"
+srcDir = "lean4/tfqm"
+roots = [
+  "Imported.LegacyTopLevel.LGGR",
+  "Imported.LegacyTopLevel.LggrNonFactorization",
+  "Imported.LegacyTopLevel.PrimitiveDifference",
+  "Imported.LegacyTopLevel.SLevel",
+  "Imported.LegacyTopLevel.ShadowBoundary",
+  "Imported.LegacyTopLevel.TowerZeta",
+]

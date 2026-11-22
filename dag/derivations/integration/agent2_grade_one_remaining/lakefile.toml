@@ -1,0 +1,24 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/agent2_grade_one"
+defaultTargets = ["AgentTwoGradeOne"]
+
+[[lean_lib]]
+name = "AgentTwoGradeOne"
+srcDir = "lean4"
+roots = ["AdmissionReplay", "Computation.TagColouring", "Handoffs.LggrForest.ForestAcyclicity", "L1U1SelectorOtherSegment", "MinimalSeparation", "MirrorNonIdentification", "PrimitiveDifference", "Reasoning.ArchivedGradeOne", "Reasoning.DiagonalResidualCounterexample", "Reasoning.ExactRationalReplays", "Reasoning.OperationalCensus", "Reasoning.OrderedPolynomialControls", "Reasoning.PhaseAndAmplitude", "Reasoning.RegimeControls", "TorsorAndOperations", "WitnessedDifference.AdditiveTensorCompletion", "WitnessedDifference.CancellationCertificate", "WitnessedDifference.ChordSquareRepairPrice", "WitnessedDifference.ComponentReports", "WitnessedDifference.ConstructiveOrderedField", "WitnessedDifference.ConstructiveRationalHost", "WitnessedDifference.Core", "WitnessedDifference.DaggerObserverPairing", "WitnessedDifference.DecoderMinimax", "WitnessedDifference.DetectorCarrierCollapse", "WitnessedDifference.EditableChordSquare", "WitnessedDifference.FamilyClosureNaturality", "WitnessedDifference.FiberMinimaxAcceptor", "WitnessedDifference.FiniteHermitianization", "WitnessedDifference.GenerativeHistoryCompression", "WitnessedDifference.GenesisConstruction", "WitnessedDifference.GenesisIncidence", "WitnessedDifference.GuardedChainTransport", "WitnessedDifference.IdentificationUndo", "WitnessedDifference.LocalCalculus", "WitnessedDifference.NaturalSectionHolonomy", "WitnessedDifference.PairExcessCost", "WitnessedDifference.RationalLorentzBoost", "WitnessedDifference.SignedGraphBalance", "WitnessedDifference.TwoRelationChangeCost", "WitnessedDifference.WdpBatch4", "ZeroEquivalence"]
+
+[[lean_lib]]
+name = "RationalForest"
+srcDir = "dag/derivations/06_wdp/lggr_cochain_recovery"
+roots = ["RationalForest"]
+
+[[lean_lib]]
+name = "MinimaxRecovery"
+srcDir = "dag/derivations/09_information/lggr_minimax_recovery"
+roots = ["MinimaxRecovery"]
+
+[[lean_lib]]
+name = "AtpuC5Circuit"
+srcDir = "lean4/atpu"
+roots = ["AtpuC5Circuit"]

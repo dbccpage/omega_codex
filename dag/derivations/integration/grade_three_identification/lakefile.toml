@@ -1,0 +1,8 @@
+name = "omega_codex"
+version = "0.1.0"
+buildDir = ".lake/grade_three_identification"
+
+[[lean_lib]]
+name = "IdentificationCensus"
+srcDir = "lean4"
+roots = ["Reasoning.GradeThree.Identification"]

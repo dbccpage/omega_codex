@@ -1,0 +1,793 @@
+{
+  "obligation": "OWE-200",
+  "obligation_status": "OPEN_PROOF_OBLIGATION",
+  "local_base": "18104e53a94f4f4bd585a6f6f81a24b3aa73230e",
+  "corrected_kernel_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "corrected_release": "v4.33.1",
+  "lean4lean_revision": "67f63b0c818920dfaed2ad07ccff187a6a8fe1e3",
+  "lean4lean_original_toolchain": "leanprover/lean4:v4.33.0-rc2",
+  "batteries_revision": "76e1c118b0700b4ceafe99532e887d6431625e1a",
+  "conleche_revision": "cd2eceab2e9b10404c663b468639c8aa99d0d1f2",
+  "conleche_original_toolchain": "leanprover/lean4:v4.36.0",
+  "judgment": "Lean4Lean.VEnv.IsDefEq E U Γ t s A, with HasType as its reflexive case.",
+  "terms": {
+    "model": "Relative to ConLeche.SetTheory V. A root value consists of two leaf restrictions and a witness in the fibre over that pair. All possible leaf valuations are admitted in the typed-equality soundness theorem.",
+    "equality": "Every Lean4Lean.VEnv.IsDefEq derivation in the displayed environment and every checked ordinary extension is sound at the root and both leaves. The standard object equality at the root requires equal left values, right values and witnesses.",
+    "declarations": "The corrected Eq.{u}, Eq.refl.{u}, Iff, Iff.intro, propext, Eq.rec.{v,u} and Iff.rec.{v} headers and the two constructor computations are realized. Ordinary safe definitions, theorems and opaque declarations must type in their preceding reference environments.",
+    "verdicts": "For either published excluded-middle name, every such stream and every universe arity U, there is no closed reference proof of the proposition and no closed reference proof of its object negation. The displayed basis includes the actual object propext declaration.",
+    "forward": "Both open constructor conversions and equality K conversion translate with typed argument spines, with arbitrary well-formed contexts and permitted universe instantiations in ordered reference extensions. Both raw Iff projections with identified major type lower to typed recursor applications and have the checked constructor and structure eta laws.",
+    "dependencies": "Fork realization and independence report propext, Classical.choice and Quot.sound externally. The open forward and projection theorems report propext and Quot.sound. The base installs object propext and lacks object Classical.choice. A general stream only adds declarations whose bodies already check.",
+    "open": "The permitted native quotient extension admits Quot.lift, which no typing derivation in the displayed reference basis can assign a type. A general translation from all permitted corrected Lean 4.33.1 judgments and environments, including quotient, its standard soundness axiom and arbitrary inductives, remains open. Boolean comprehension and the two unique-choice schemata still require unrestricted arguments."
+  },
+  "upstream_git_blobs": {
+    "Batteries.CodeAction.Attr": "886fe20ef9cc7e7ee8a5f9084b5d436adb1c8f48",
+    "Batteries.CodeAction.Basic": "05fc1bf89f36776a75e61313ceafef493f4b1f75",
+    "Batteries.Lean.Position": "1d19c58b841a8b5ee9399a99a7dc7195c93bbe6f",
+    "Batteries.CodeAction.Misc": "62050408732ce4dbc7901666dd94ccca99bb38cd",
+    "Batteries.CodeAction.Deprecated": "1cb2ba4a49dd27890007a520eb2437b75bbbb2de",
+    "Batteries.Tactic.Alias": "2ef7bd902bc7035ae4805293ea5485c7aa581ebb",
+    "Batteries.Data.List.Basic": "bcf49991f263cdec635073a6120ff920b3f2b1a4",
+    "Batteries.CodeAction.Match": "b770f13b7f60384df0a47bde130a20e41980cce6",
+    "Batteries.CodeAction": "254bddf344ea69ae3321db7ea6d3e1f28dbabf76",
+    "Batteries.Control.ForInStep.Basic": "777dc5a8a6d9e6d01f432b33d1a4116e257e9a6a",
+    "Batteries.Control.ForInStep.Lemmas": "84f1958d2e8958dddfa976fcf15d011f9b9e3b21",
+    "Batteries.Data.List.Lemmas": "095f4906a19ccab8440e92f7035a4843cf6ca575",
+    "Batteries.Data.Array.Lemmas": "9ebdefe74464f6955350c029e1fa1355103f727d",
+    "Batteries.Lean.HashMap": "d38c0f5f2fbe6d6c8c34940a4491aa39d71bc908",
+    "Batteries.Data.HashMap.Basic": "c447b70b792dea6ccbdd801246758cf04e4c6bc1",
+    "Batteries.Tactic.Lint.Basic": "55161bb7c9e8baa6df56846d550874f709c6aeb0",
+    "Batteries.Tactic.Lint.Misc": "a8b8cdf74133573238fce78d946a841b32b45bd9",
+    "Batteries.Tactic.SeqFocus": "a425a8ad7cb9a8280c0e797090b2a7b347dd8bee",
+    "Batteries.Util.Panic": "de7ed79930046e39d16b6097e89a0d94dcb16601",
+    "Batteries.Data.UnionFind.Basic": "6ce66e19159f0a0c0ddeb9e979fe04e4a3df291e",
+    "Lean4Lean.Std.Basic": "2a057dbb1b9c33de192b601e1943872b1db0328d",
+    "Lean4Lean.Theory.VLevel": "e0b36f24839d5201ce475a06d9c896ccb82ca6b9",
+    "Lean4Lean.Theory.VExpr": "373a9fb97925005106897dcf54610bdaaf747db5",
+    "Lean4Lean.Theory.VEnv": "b0780ee9dbcfaff536498093cb4189b4bb262f9f",
+    "Lean4Lean.Theory.Typing.Basic": "c7ae89a909b77f0e53453ca129fb9238f8ec8ee9",
+    "Lean4Lean.Std.VariableBang": "b2280e8a1f7965c21b34cc1df8ec14aeed0cae50",
+    "Lean4Lean.Theory.Typing.Lemmas": "dd76144794424c7d43933ae65387ac7ec9e563f2",
+    "Lean4Lean.Theory.Typing.Strong": "de5591d0fdf4ef8d304cec7d33f3289161217f37",
+    "ConLeche.SetTheory.Core": "b4dde49694f5729c5f5dc7e9d6c92744d80233d5",
+    "ConLeche.SetTheory.Derive.Empty": "d7de5d4a5172c3c6b870a66ee5b03f46675a2b0f",
+    "ConLeche.SetTheory.Derive.Sep": "f24e7f2f3660a378058960ad466f556bb2cea73d",
+    "ConLeche.SetTheory.Derive.Pair": "ebe28e40ed760b0f2e0c213852cb60d2dd23844e",
+    "ConLeche.SetTheory.Derive.Universe": "41b681c6bce8250b64ceae0fc7b5ebed627a800c",
+    "ConLeche.SetTheory.Derive.Omega": "425429f72e1fefeda417d52f5c5debabb527b78c",
+    "ConLeche.SetTheory.Derive.Pt": "4dc11db63b147fbae00d84e69989c1040a5ff0ef",
+    "ConLeche.SetTheory.Derive.Graphs": "44342de8844a0723f41e129535c50f704436784a",
+    "ConLeche.SetTheory.Derive.Natrec": "c4919757b648bd729cb091bc3f24aca0f0f35f38",
+    "ConLeche.SetTheory.Derive.Tg": "47d3fd7ba8a0ce3082d4e108e4e0c33869948351",
+    "ConLeche.SetTheory.Derive.TypeU": "16f54de6ed681f9271c19e21b663a1b165a4ec71",
+    "ConLeche.SetTheory.Derive.Univ": "5b776fb6cb9ef294f9dc48ff486da514ec87eecc",
+    "ConLeche.SetTheory.Basic": "7687f6ff65ab22f2eea44f30d5d56f56ffb77888",
+    "ConLeche.SetModel.Ops": "0f7b891450dbdaa708cf8dc2c67e5feaadf296b5",
+    "Lean4Lean.Theory.VDecl": "f6825406e52883829fcded404b88b7a9e18ffbb4",
+    "Lean4Lean.Std.ToExpr": "7a96073131309ab1ac407394168e5eccfad70671",
+    "Batteries.Lean.Expr": "554be997081805e4428e1598711e62c0894c75a9",
+    "Lean4Lean.Std.Control": "d4c9e9d7391f558783a8485737bc67042b460f2e",
+    "Lean4Lean.Expr": "e9bf4da3459904763544469108fd8885aaa37d4d",
+    "Batteries.Tactic.OpenPrivate": "cae8e3d2256195c7441271608174bcb5b76d3c41",
+    "Lean4Lean.Environment.Basic": "afc942b34f7b2dfe2edd2f8688eba623fb679f1a",
+    "Lean4Lean.Inductive.Reduce": "cdac9f9e371750f60922a5ecee19612d158fc76a",
+    "Lean4Lean.Theory.Meta": "42ec4a3a00c3cefb1326935591bf4c0ed5d50b71"
+  },
+  "conleche_compiled_sha256": {
+    "ConLeche.SetTheory.Core": "52f54c7f8664a0d00ba04083d428ff81c2b89e7e68fbd6e24ffb349ef441f19a",
+    "ConLeche.SetTheory.Derive.Empty": "4f0fdeb14f0e5c5e0d0f76568f5b658e3c39d5f0e0efeb734e3cac9a6a81f510",
+    "ConLeche.SetTheory.Derive.Sep": "1fe549da676a4f398c6affb08ae33442c3b3f327534ecf006443a4abffb532f4",
+    "ConLeche.SetTheory.Derive.Pair": "0f1d0a0bbc8d0f35ce551d7dfe98a714473da5d8073e82163f960f1f27f7fe55",
+    "ConLeche.SetTheory.Derive.Universe": "57a24b4144088ac14dabdb9b6f88c49cf251a0659f8d4c073aad6682baeb099d",
+    "ConLeche.SetTheory.Derive.Omega": "c0b20ecd0cc88a74ff6091e5a88506269b587bbc6f1919f72cc63083d2f7e55a",
+    "ConLeche.SetTheory.Derive.Pt": "f057b46c813c813611cd05030aaf2db4e61b4c860583c2c5a6a2c4c36801a3c2",
+    "ConLeche.SetTheory.Derive.Graphs": "3dc2ebc9c7155fd5dba1afcf170c304fc0d4248378934a6175d25032277ff2e2",
+    "ConLeche.SetTheory.Derive.Natrec": "a37e6cf282ae06bb3bba7a26a2d692ac7ba310b3beb2571c84bb34ad9d0ae304",
+    "ConLeche.SetTheory.Derive.Tg": "6b2190c033c4e0bac6fceb84504e0353d407ed8e757c9834dc47f4a0f6c15234",
+    "ConLeche.SetTheory.Derive.TypeU": "d12ab2a1a3f133cab0b6a09314bc41332f52f1017c8ae87751b69df68aceecfa",
+    "ConLeche.SetTheory.Derive.Univ": "5ca7298ce344b2dc8905fc331a2844f03d94fdf242d8863a39d059898b5686b2",
+    "ConLeche.SetTheory.Basic": "4062238c6a77b54200898188fc8c38bb0e71f045d5b965d13551bea79d7509de",
+    "ConLeche.SetModel.Ops": "e041f2ea65b73ed5d9c2a80a450bd77e3a6a99f507b912b81cbfeb91829e472f"
+  },
+  "conleche_lemma_renames": {
+    "ite_eq_left": "if_pos",
+    "ite_eq_right": "if_neg",
+    "dite_eq_left": "dif_pos",
+    "dite_eq_right": "dif_neg"
+  },
+  "conleche_rename_counts": {
+    "ConLeche.SetTheory.Derive.Pt": {
+      "ite_eq_left": 1,
+      "ite_eq_right": 1
+    },
+    "ConLeche.SetTheory.Derive.Graphs": {
+      "ite_eq_left": 1,
+      "ite_eq_right": 2
+    },
+    "ConLeche.SetTheory.Derive.Natrec": {
+      "dite_eq_left": 1
+    },
+    "ConLeche.SetTheory.Derive.TypeU": {
+      "ite_eq_left": 2,
+      "ite_eq_right": 3
+    },
+    "ConLeche.SetModel.Ops": {
+      "ite_eq_left": 3,
+      "ite_eq_right": 3
+    }
+  },
+  "project_modules": [
+    {
+      "name": "CoreEvaluation",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/CoreEvaluation.lean",
+      "sha256": "b8cc1faf7e1a443de51ca2b168b81f5aa5b9e7f07ed0555fc531165928a1394d"
+    },
+    {
+      "name": "FiniteFamilies",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/FiniteFamilies.lean",
+      "sha256": "c019d4e78e277d2a9115ebab33be608e83376f56d1a0164c1f0c8e812f63ad40"
+    },
+    {
+      "name": "CoreSoundness",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/CoreSoundness.lean",
+      "sha256": "2100975257abd1e79da085d5973cdf1f6820014c0e406e11a522cf46af5d3608"
+    },
+    {
+      "name": "ClassicalSets",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/ClassicalSets.lean",
+      "sha256": "e0a8406d62db2e93ae11fc1abbc2e0e73d124fe514fab6be7d0d671615b6fc06"
+    },
+    {
+      "name": "ForkUniverse",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkUniverse.lean",
+      "sha256": "222e47193f7f8f92362f22c811277bbe3da92d334db986a7df1741ae73a8ffd3"
+    },
+    {
+      "name": "ForkFunctions",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkFunctions.lean",
+      "sha256": "fc2ebd6420aa5c7ebbac7e0e57355068e885d51ad44cba75acef087d43a91869"
+    },
+    {
+      "name": "ForkEvaluation",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkEvaluation.lean",
+      "sha256": "80f6f0aa7f700c01afc3ae7924ac3fc84d51e63dffd9ace1191a96ab81973fa8"
+    },
+    {
+      "name": "ForkSoundness",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkSoundness.lean",
+      "sha256": "2675122972a50dda8b6d8130a4b35f90f604906a625ac680ef56fb9ba673e48d"
+    },
+    {
+      "name": "ForkPropositions",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkPropositions.lean",
+      "sha256": "88aa3be083653754fc12764d72f458fdccc591f8e53bc73544af57b91d447c5d"
+    },
+    {
+      "name": "ForkDisjunction",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkDisjunction.lean",
+      "sha256": "33dce080d858ce1be0f6c1487734489ae34329d57f4bd836e7216e55216a5779"
+    },
+    {
+      "name": "OrdinaryDeclarations",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/OrdinaryDeclarations.lean",
+      "sha256": "7f53f2a4c2624fb5ce38d51f0cd3c8f16e88ffd030f93a3a51ff08726ea1ae33"
+    },
+    {
+      "name": "BodyCertificates",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/BodyCertificates.lean",
+      "sha256": "af891898fa58878140c32527fe55e1289866ee4bb10d5e4bb2adbef6fc6fae40"
+    },
+    {
+      "name": "CertifiedStream",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/CertifiedStream.lean",
+      "sha256": "dfc55a525238d7120ec22ed96a7bdc1a5a355d91f711847535468f3fe1e5be37"
+    },
+    {
+      "name": "ForkTelescope",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkTelescope.lean",
+      "sha256": "d3a6dfbfd8263c8dba9d73aad375d66f0571346a6d272587d9a73e5e6b57a824"
+    },
+    {
+      "name": "ForkOpenTerms",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkOpenTerms.lean",
+      "sha256": "3e34ff56cef8b7cadd460c3ba6e0b19db43aeada8a6ba0469005f126b0bde273",
+      "queries": {
+        "Owe200.ForkSets.OpenTerm.abstract_beta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.OpenTerm.abstract_typed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.OpenTerm.close_typed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "EnvironmentSemantics",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/EnvironmentSemantics.lean",
+      "sha256": "16c58e92a45680ec5fad99cee6c8e8b2fde9b0b1a230060870339d2daac91e05"
+    },
+    {
+      "name": "ForkDeclarations",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkDeclarations.lean",
+      "sha256": "0cf11fa54ca196830fb7b5da1a47506630038684441bb9e612d286760e6118cd"
+    },
+    {
+      "name": "KernelObservations",
+      "source": "dag/derivations/01_pregenesis/owe_200/corrected_host/KernelObservations.lean",
+      "sha256": "d8c4f3e3153bf9d65386907aa5b4a0f746e746420be1317b02c00bc8f21e615d"
+    },
+    {
+      "name": "TargetEnvironment",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/TargetEnvironment.lean",
+      "sha256": "ceb92519321b86568ab0769bcb0850b34a69e852d4502844d56a97899bb34ee6"
+    },
+    {
+      "name": "WitnessedDifference.ApartnessSchemaPrices",
+      "source": "lean4/WitnessedDifference/ApartnessSchemaPrices.lean",
+      "sha256": "36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5"
+    },
+    {
+      "name": "WitnessedDifference.NineReadings",
+      "source": "lean4/WitnessedDifference/NineReadings.lean",
+      "sha256": "55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f"
+    },
+    {
+      "name": "WitnessedDifference.PointedInitiality",
+      "source": "lean4/WitnessedDifference/PointedInitiality.lean",
+      "sha256": "24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a"
+    },
+    {
+      "name": "WitnessedDifference.PointingFloor",
+      "source": "lean4/WitnessedDifference/PointingFloor.lean",
+      "sha256": "d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85"
+    },
+    {
+      "name": "WitnessedDifference.LocatedCellPrices",
+      "source": "lean4/WitnessedDifference/LocatedCellPrices.lean",
+      "sha256": "2b4854e8053c3d53ebbc12479bd10ce2a1efaed3f9c9e1012186d34123c01c48"
+    },
+    {
+      "name": "WitnessedDifference.PointingExtraction",
+      "source": "lean4/WitnessedDifference/PointingExtraction.lean",
+      "sha256": "9a7c728b7798f447a066e31e5a5a0d94c9ae10c011c1b9e7ce9f61618727f5da"
+    },
+    {
+      "name": "FivePrinciples",
+      "source": "dag/derivations/01_pregenesis/owe_200/checked_environment/FivePrinciples.lean",
+      "sha256": "6ed525bc6c7907b5c25428a21b14f94e02f20543ec63a74f09466102074f95b6"
+    },
+    {
+      "name": "LogicalBasis",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/LogicalBasis.lean",
+      "sha256": "8483f5f92951aa26fad06a18f80b43e95dbf5ee4d6b5289d40d4de44592d7610"
+    },
+    {
+      "name": "EmptyProposition",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/EmptyProposition.lean",
+      "sha256": "971a8321402d121afbab63fffab6ab540ceafc956c7ab467c9d99af33ab2918c"
+    },
+    {
+      "name": "Owe200.ForkDependentProduct",
+      "source": "lean4/Owe200/ForkDependentProduct.lean",
+      "sha256": "297c25bc3c4cead5db56b27b4eb8d30424b4a908799d0d5341eaf14f469efa82"
+    },
+    {
+      "name": "ForkAbstraction",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/ForkAbstraction.lean",
+      "sha256": "6635cc91fc3af3be39092f2d30d66cc429060fb866fa8877160b130642d97d4f"
+    },
+    {
+      "name": "Owe200.AssemblyPrograms",
+      "source": "lean4/Owe200/AssemblyPrograms.lean",
+      "sha256": "196f417ead3920320bc1fb5ba5e67bf235b36df97067aff9d116a6a0086d2c20"
+    },
+    {
+      "name": "Owe200.AssemblyFamilies",
+      "source": "lean4/Owe200/AssemblyFamilies.lean",
+      "sha256": "9fea1e2393f668560876f66d1a2ed16e520246c72fce27f8421fed1ceef570fb"
+    },
+    {
+      "name": "EmptyElimination",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/EmptyElimination.lean",
+      "sha256": "5697aecb301e7be1875d73e4ac36a6742e7372ebe0e8b9cdcb73fdf215305132"
+    },
+    {
+      "name": "ForkEliminators",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkEliminators.lean",
+      "sha256": "d39558230c0706a710dbd703caaeb5e787008c1733cb9f802bb086b06a7eb70f"
+    },
+    {
+      "name": "ForkVerdicts",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkVerdicts.lean",
+      "sha256": "3b8beffbe1994e78cbd322937cc88663de742c71e2b24e6798b3a37f85b3ed34"
+    },
+    {
+      "name": "ForkRecursorRules",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkRecursorRules.lean",
+      "sha256": "07299537cbb7e2938e13baf33ebbe6376b20a5b42ef555d0012071a39374646d"
+    },
+    {
+      "name": "ForkIndependence",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_soundness/ForkIndependence.lean",
+      "sha256": "415f18c48f46a6ce6134964561115ac13cf6cdf8196c71254307cf0922554d50"
+    },
+    {
+      "name": "ForkHeaders",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkHeaders.lean",
+      "sha256": "bb9cf06edcc117aca155dc34714c5149883c8192d1eb214ced3d054760f97547",
+      "queries": {
+        "Owe200.ForkSets.Primitives.install_term": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.value_beta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.value_leaf_beta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ForkIdentityCode",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkIdentityCode.lean",
+      "sha256": "128dd2b5ee692ff239c70a19573ad98a67b302052baff19d4c0ea09a21427cde",
+      "queries": {
+        "Owe200.ForkSets.Primitives.identity_forced": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.eq_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.eq_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.refl_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ForkBiconditional",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkBiconditional.lean",
+      "sha256": "a6967a4b0fecfcc6976ebd575cd92f8e1e7dbe2658ee214eac90300bdb44e71f",
+      "queries": {
+        "Owe200.ForkSets.Primitives.iff_equal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.iff_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.intro_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ForkPropext",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkPropext.lean",
+      "sha256": "27b34c52d776e3f038247fefba12f7bd8e45017d33b6543bb7e3602607268f76",
+      "queries": {
+        "Owe200.ForkSets.Primitives.ext_ordered": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.propext_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ForkTransport",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkTransport.lean",
+      "sha256": "83cbd2af802bfbe9ea48f7aaa7763370c852071c66cb515bf499a0a7804b8c86",
+      "queries": {
+        "Owe200.ForkSets.Primitives.eqRec_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.transport_value": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.transport_leaf": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ForkIffElimination",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkIffElimination.lean",
+      "sha256": "32a6dac9f98403c88d63c80499fab393d3f4f056a9e3a1534f9e33df44d87071",
+      "queries": {
+        "Owe200.ForkSets.Primitives.recs_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.iff_eliminate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "PrimitiveRules",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/PrimitiveRules.lean",
+      "sha256": "32f79432f05ad0f027be7f4eaecd399625235b2fd873c2e2d13c171e7ce0e679",
+      "queries": {
+        "Owe200.ForkSets.Primitives.eq_rule_typed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.iff_rule_typed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.rules_ordered": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "OpenPrimitiveRules",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/OpenPrimitiveRules.lean",
+      "sha256": "de73cd14eaf5dbc6f8b08448bd8ab41a959bc121f694a74b37af5159db946bcb",
+      "queries": {
+        "Owe200.ForkSets.Primitives.eq_iota": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.iff_iota": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.OpenJudgment.substitute": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "EqualityK",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/EqualityK.lean",
+      "sha256": "731b2b5dd404674e8f58c315a56224d3946696d8c857c41377fe808cefbd58bd",
+      "queries": {
+        "Owe200.ForkSets.Primitives.eq_k": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "SourceConversions",
+      "source": "dag/derivations/01_pregenesis/owe_200/core_soundness/SourceConversions.lean",
+      "sha256": "c24c8e4685fa1ba4e800d490408b2a5ff890efab05cb209600b66a3df8cee4a6"
+    },
+    {
+      "name": "PrimitiveForward",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/PrimitiveForward.lean",
+      "sha256": "a005a5bde0cb2628c40919105abdb55b19819fa685539cc261f64783afc79e41",
+      "queries": {
+        "Owe200.ForkSets.Primitives.RuleKind.exact_shapes": [
+          "propext"
+        ],
+        "Owe200.ForkSets.Primitives.RuleKind.forward": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ProjectionTyping",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ProjectionTyping.lean",
+      "sha256": "bac8d8315c61fab1d2c8fc7bd0222ec58c1d0745c526ce03fa025e869945efff",
+      "queries": {
+        "Owe200.ForkSets.Primitives.checkProjection": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "IffProjections",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/IffProjections.lean",
+      "sha256": "bc819a62541a0329470f43de4f688da77e30213ad2bc0ba338c5bb4018cfa84b",
+      "queries": {
+        "Owe200.ForkSets.Primitives.Projection.field_typed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.Projection.decode_typed": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.Projection.forward": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.Projection.field_beta": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.Projection.structure_eta": [
+          "propext",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "ForkComputations",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkComputations.lean",
+      "sha256": "c00bc2d5f8e979c0912fe31d775f3995ecbdbec551c4dfff4efd10497f2442fb",
+      "queries": {
+        "Owe200.ForkSets.Primitives.eq_computation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.iff_computation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.rules_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "PrimitiveIndependence",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/PrimitiveIndependence.lean",
+      "sha256": "6605592a5ee5abac5adebc57d1b7345c4a8153d375fb7ae1600fe0ed99818cec",
+      "queries": {
+        "Owe200.ForkSets.Primitives.object_propext": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.choice_absent": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.missing_quotient_lift": [
+          "propext",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.extended_model": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Owe200.ForkSets.Primitives.independence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      },
+      "observations": []
+    },
+    {
+      "name": "NativePrimitiveReplay",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/NativePrimitiveReplay.lean",
+      "sha256": "926f323cbc3a2910cf2c1ed92bd2db9bd0ca70c31eb5a31736a2f14d8b672585",
+      "queries": {},
+      "observations": [
+        "Trust-zero replay matched seven headers and installed the standard object propext",
+        "Eq.rec and Iff.rec matched their K flags, indices, fields and stored branches",
+        "Owe200.ForkSets.Primitives.eqRedex: closed and open typed equations, three source patterns and open weak-head reduction matched",
+        "Owe200.ForkSets.Primitives.kRedex: closed and open typed equations, three source patterns and open weak-head reduction matched",
+        "Owe200.ForkSets.Primitives.iffRedex: closed and open typed equations, three source patterns and open weak-head reduction matched",
+        "Both raw Iff projections matched the recursor decoder and reduced to their selected constructor fields",
+        "Iff structure eta passed; wrong type, structure name and field index rejected by the decoder",
+        "Both named principles and both object negations retained their typed unfoldings",
+        "The permitted native quotient extension types Quot.lift, which is absent from the displayed reference basis"
+      ]
+    }
+  ],
+  "audit_query_counts": {
+    "total": 43,
+    "by_dependencies": [
+      {
+        "axioms": [
+          "propext"
+        ],
+        "count": 1
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "count": 24
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "count": 18
+      }
+    ]
+  },
+  "driver_source": "import NativePrimitiveReplay\n",
+  "negative_controls": [
+    {
+      "module": "DroppedRootWitness",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkIdentityCode.lean",
+      "original": "(x.witness = y.witness)",
+      "mutation": "True",
+      "proof_start": "theorem identity_forced",
+      "proof_end": "def eqBody"
+    },
+    {
+      "module": "MissingLeftEquivalence",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkBiconditional.lean",
+      "original": "((pt ∈ˢ P.left) ↔ (pt ∈ˢ Q.left)) ((pt ∈ˢ P.right)",
+      "mutation": "True ((pt ∈ˢ P.right)",
+      "proof_start": "theorem iff_equal",
+      "proof_end": "theorem leaf_equal"
+    },
+    {
+      "module": "WrongTransportMinor",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkTransport.lean",
+      "original": "value C eqRecH 6 (.var 2)",
+      "mutation": "value C eqRecH 6 (.var 1)",
+      "proof_start": "theorem eqRec_model",
+      "proof_end": "theorem transport_value"
+    },
+    {
+      "module": "WrongIffBranch",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/ForkIffElimination.lean",
+      "original": "(.ap (.var 1) (.fixed point))",
+      "mutation": "(.ap (.var 0) (.fixed point))",
+      "proof_start": "theorem recs_model",
+      "proof_end": "theorem iff_eliminate"
+    },
+    {
+      "module": "MissingKConversion",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/EqualityK.lean",
+      "original": "major.trans (.defeqDF align constructor)",
+      "mutation": "major.trans constructor",
+      "proof_start": "theorem eq_k",
+      "proof_end": "#print axioms eq_k"
+    },
+    {
+      "module": "WrongRecursorLevels",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/PrimitiveForward.lean",
+      "original": "apps ``Eq.rec [0,1] [A,a,m,d,a,r]",
+      "mutation": "apps ``Eq.rec [1,0] [A,a,m,d,a,r]",
+      "proof_start": "theorem exact_shapes",
+      "proof_end": "private theorem inScope"
+    },
+    {
+      "module": "SwappedProjection",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/IffProjections.lean",
+      "original": "return decode (index == 1)",
+      "mutation": "return decode (index == 0)",
+      "proof_start": "theorem forward",
+      "proof_end": "private def ctor"
+    },
+    {
+      "module": "WrongStoredRhs",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/NativePrimitiveReplay.lean",
+      "original": "lower eqRec.levelParams er.rhs = some eqRule.rhs",
+      "mutation": "lower eqRec.levelParams er.rhs = some eqRule.lhs",
+      "proof_start": "run_cmd do",
+      "proof_end": "end Owe200.ForkSets.Primitives.Native"
+    },
+    {
+      "module": "WrongNativeField",
+      "source": "dag/derivations/01_pregenesis/owe_200/fork_primitives/NativePrimitiveReplay.lean",
+      "original": "(Kernel.whnf env ctx (.proj ``Iff idx ctor)).toOption",
+      "mutation": "(Kernel.whnf env ctx (.proj ``Iff (1-idx) ctor)).toOption",
+      "proof_start": "run_cmd do",
+      "proof_end": "end Owe200.ForkSets.Primitives.Native"
+    }
+  ],
+  "review_file_sha256": {
+    "README.md": "22ecadb60d37fd8771d756a36a14a82583b1a7022ed6ab07a1f1700d5246dfa6",
+    "replay.py": "61f0f8446b364bdae3301275db356bee308e48c1807f3c5f3f437f14172a7c0a",
+    "../core_soundness/replay.py": "5f3ea0d2f8f42b93199c9d3b24846ddfaeb3db8003798936b57fa12d22287af0"
+  },
+  "verified_replay": {
+    "working_directory": "dag/derivations/01_pregenesis/owe_200/fork_primitives",
+    "command": "python3 replay.py /path/to/lean-4.33.1/bin /path/to/lean4lean /path/to/batteries /path/to/con-leche",
+    "upstream_sources_rebuilt": 51,
+    "project_sources_rebuilt": 53,
+    "project_flags": [
+      "-DwarningAsError=true"
+    ],
+    "negative_controls_rejected": [
+      "DroppedRootWitness",
+      "MissingLeftEquivalence",
+      "WrongTransportMinor",
+      "WrongIffBranch",
+      "MissingKConversion",
+      "WrongRecursorLevels",
+      "SwappedProjection",
+      "WrongStoredRhs",
+      "WrongNativeField"
+    ],
+    "axiom_queries_matched": 43,
+    "native_observation_lines_matched": 9,
+    "fresh_kernel_command": [
+      "leanchecker",
+      "--fresh",
+      "-v",
+      "SoundnessReview"
+    ],
+    "fresh_kernel_exit_code": 0,
+    "stdout": [
+      "replaying SoundnessReview with --fresh",
+      "Verified 43 dependency lists, the corrected native observations and 9 negative controls with Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)"
+    ],
+    "dag_validation": {
+      "valid": true,
+      "schema_version": "1.0.0",
+      "total_nodes": 3671,
+      "bucket_counts": {
+        "DERIVED": 970,
+        "OWED": 2691,
+        "IMAGINED": 10
+      },
+      "total_edges": 8341,
+      "supplies_terms_edges": 3841,
+      "lean_modules_verified": 718,
+      "total_lean_theorems": 19748,
+      "rust_checks_executed": 0,
+      "rust_checks_with_skipped_tests": {},
+      "rust_checks_executed_without_skips": 0
+    }
+  }
+}

@@ -47,3 +47,11 @@ proptest = "1.5"
 [[bin]]
 name = "emit_pfp_workpads"
 path = "src/bin/emit_pfp_workpads.rs"
+
+[[example]]
+name = "grade_two_readouts"
+path = "examples/grade_two_readouts.rs"
+
+[[example]]
+name = "grade_two_pauli"
+path = "examples/grade_two_pauli.rs"

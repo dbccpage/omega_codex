@@ -569,6 +569,8 @@ roots = [
   "WitnessedDifference.MarkedGraphBounds",
   "WitnessedDifference.StakeMenuTransport",
   "WitnessedDifference.TraceAndGluing",
+  "WitnessedDifference.ProbeAndLiftSelection",
+  "WitnessedDifference.ProbeAndLiftCountermodels",
   "WitnessedDifference.ClassicalComponentGluing",
   # Fourth slice of the three-action-principles study (finite Fisher form of arXiv:1506.02938 eq. 31); new statements, core only, no Mathlib.
   "WitnessedDifference.DiscreteFisher",
@@ -1253,7 +1255,7 @@ roots = [
 [[lean_lib]]
 name = "LggrQuotientSource"
 srcDir = "lean4"
-roots = ["LGGR.PrimitiveDifference"]
+roots = ["LGGR.PrimitiveDifference", "LGGR.LggrVIII"]
 
 [[lean_lib]]
 name = "RecoveredFiniteProjectors"

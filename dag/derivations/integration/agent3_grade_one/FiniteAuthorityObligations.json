@@ -1,0 +1,68 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/FiniteAuthorityObligations.lean",
+  "source_sha256": "00062d2bd94b741046eaf7985edcaa4f4c82fe47dd7d220d6a984891a92bfa0e",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
+    "dag/derivations/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
+    "dag/derivations/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
+    "dag/derivations/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
+    "dag/derivations/integration/recovered_sources/papers_lean_recovery/027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "counterfeit_status": [],
+    "halt_status": [],
+    "increase_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "demo_refined": [],
+    "demo_increase": [],
+    "demo_formula": [
+      "propext",
+      "Quot.sound"
+    ],
+    "two_point_lggr": [],
+    "two_point_has_split": [],
+    "three_point_not_lggr": [],
+    "c1_local_green_not_gamma2_global": [
+      "propext",
+      "Quot.sound"
+    ],
+    "contextual_local_green_not_global_gate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "degreeDsl_local_green_not_global_gate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diagnostic_local_green_not_acceptance_authority": [
+      "Quot.sound"
+    ],
+    "localGreenGlobalRed_context_obstruction_of_witness": [
+      "Quot.sound"
+    ],
+    "no_eval_no_acceptance": [
+      "propext"
+    ],
+    "bridge_mutual_exclusion": [],
+    "cochain_bridge_obstruction_not_auth_s": [],
+    "diagnostic_not_auth_s": [],
+    "is_auth_s_factors_through_is_auth": [],
+    "nat_residual_auth_empty": [],
+    "residual_not_auth": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "cb562fda14dfc32e17df9a6db0e6a5d96c290f96275b965855620d2b1b4f2c9f"
+}

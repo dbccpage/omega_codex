@@ -2,6 +2,193 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "Reasoning.CutCensusBoundary",
+      "namespace": "Reasoning.CutCensusBoundary",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/CutCensusBoundary.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.CycleSumSlots",
+      "namespace": "Reasoning.CycleSumSlots",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/CycleSumSlots.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.LocalSectionAgreement",
+      "namespace": "Reasoning.LocalSectionAgreement",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/LocalSectionAgreement.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.StandingBudgets",
+      "namespace": "Reasoning.StandingBudgets",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_two_first20/StandingBudgets.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.CycleSpectrumConstructive",
+      "namespace": "Reasoning.GradeTwo.CycleSpectrumConstructive",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.CycleSpectrumExact"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/CycleSpectrumConstructive.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.MatrixFixtures",
+      "namespace": "Reasoning.GradeTwo.MatrixFixtures",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.MatrixSteps"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/MatrixFixtures.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.EndpointCoverage",
+      "namespace": "Reasoning.GradeTwo.EndpointCoverage",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.IntervalBounds"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/interval/EndpointCoverage.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.V6Cyclotomic",
+      "namespace": "Reasoning.GradeTwo.V6Cyclotomic",
+      "allowed_axioms": [
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.V6Census"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_nine_row_follow_up/v6/V6Cyclotomic.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeThree.ThirdPartyCensus",
+      "namespace": "Reasoning.GradeThree.ThirdPartyCensus",
+      "allowed_axioms": [],
+      "imports": [
+        "Reasoning.GradeThree.Identification"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/third_party/ThirdPartyCensus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.RationalRepair",
+      "namespace": "Reasoning.GradeTwo.RationalRepair",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.DiscreteSchrodingerRefinement"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/RationalRepair.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Source25Future",
+      "namespace": "Reasoning.GradeTwo.Source25Future",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/Source25Future.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.IntervalBounds",
+      "namespace": "Reasoning.GradeTwo.IntervalBounds",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/IntervalBounds.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.MatrixSteps",
+      "namespace": "Reasoning.GradeTwo.MatrixSteps",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeTwo.RationalRepair"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/MatrixSteps.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.V6Census",
+      "namespace": "Reasoning.GradeTwo.V6Census",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_native_follow_up/V6Census.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwoAgentSix",
+      "namespace": "Reasoning.GradeTwoAgentSix",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeOne.FiniteGraphs"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
+      "scoped_project": true
+    },
+    {
       "module": "WitnessedDifference.ClockComparison",
       "namespace": "WitnessedDifference.ClockComparison",
       "allowed_axioms": [
@@ -8910,6 +9097,1681 @@
         "Expressivity"
       ],
       "receipt": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteProductObligations",
+      "namespace": "Reasoning.FiniteProductObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "AutoPFinite.Semantics",
+        "AtpuC5Circuit",
+        "Diagonalization"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteNormalFormObligations",
+      "namespace": "Reasoning.FiniteNormalFormObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "NormalFormsCore"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteNormalFormObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteAuthorityObligations",
+      "namespace": "Reasoning.FiniteAuthorityObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "FiniteAuthority",
+        "DegreeSeparation",
+        "ResidualNonCreation"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteAuthorityObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteGateObligations",
+      "namespace": "Reasoning.FiniteGateObligations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "tfqm.Imported.OperatorLifts.Lifts",
+        "Regulate"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one/FiniteGateObligations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.ShadowAugmentation",
+      "standalone": true,
+      "namespace": "Reasoning.ShadowAugmentation.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/ShadowAugmentation.json"
+    },
+    {
+      "module": "Reasoning.FiniteGluingExamples",
+      "standalone": true,
+      "namespace": "Reasoning.FiniteGluingExamples.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/FiniteGluingExamples.json"
+    },
+    {
+      "module": "Reasoning.FinitePauliSpread",
+      "standalone": true,
+      "namespace": "Reasoning.FinitePauliSpread.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/FinitePauliSpread.json"
+    },
+    {
+      "module": "Reasoning.DirectedTriangleRepair",
+      "namespace": "Reasoning.DirectedTriangleRepair.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.CycleL1Minimum"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/DirectedTriangleRepair.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteRecoveryChecks",
+      "namespace": "Reasoning.FiniteRecoveryChecks.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "tfqm.PregenesisWdpBridgeObligations"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.IncidenceCountermodels",
+      "namespace": "Reasoning.IncidenceCountermodels",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "IncidenceIdentity"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_receipts/IncidenceCountermodels.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.BinaryReceiptControls",
+      "namespace": "Reasoning.BinaryReceiptControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_receipts/BinaryReceiptControls.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Owe3095.IndexedIntervals",
+      "namespace": "ClockCore",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Owe3095.ClockCore"
+      ],
+      "receipt": "dag/derivations/08_succession/owe_3095/indexed_lean_receipt.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.AuthorityGaps",
+      "namespace": "Reasoning.GradeOne.AuthorityGaps.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "AuthorityGap"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/AuthorityGaps.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.BoundaryRoles",
+      "namespace": "Reasoning.GradeOne.BoundaryRoles.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "FiniteBoundary"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/BoundaryRoles.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.CategoricalConstructions",
+      "namespace": "Reasoning.GradeOne.CategoricalConstructions.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Regression",
+        "DerivedCategory",
+        "DGCategory",
+        "DendroidalSet",
+        "ModelCategory"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CategoricalConstructions.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.CochainArithmetic",
+      "namespace": "Reasoning.GradeOne.CochainArithmetic.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Level17HodgeDecomposition",
+        "Level18ZeroFloatLaw"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CochainArithmetic.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.ConstructiveBounds",
+      "namespace": "Reasoning.GradeOne.ConstructiveBounds.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "Level17HodgeDecomposition",
+        "l1c_lp_duality"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.CutFactorization",
+      "namespace": "Reasoning.GradeOne.CutFactorization.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "core_l025_30_diagonal_shortcut_refusal"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/CutFactorization.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.DiagonalObstructions",
+      "namespace": "Reasoning.GradeOne.DiagonalObstructions.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Level20AutopoieticCohomology"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/DiagonalObstructions.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.EntropyReduction",
+      "namespace": "Reasoning.GradeOne.EntropyReduction.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "C750Definitions",
+        "C750Purity",
+        "C750Reduction"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/EntropyReduction.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteCochainNorms",
+      "namespace": "Reasoning.GradeOne.FiniteCochainNorms.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "l1c_lp_cochains",
+        "l1c_lp_strict_uniqueness",
+        "l1c_t01_attainment",
+        "l1c_t02_quotient_norm",
+        "l1c_t04_complementary_slackness"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteCochainNorms.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteFixturesA",
+      "namespace": "Reasoning.GradeOne.FiniteFixturesA.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "AnswerKeeping",
+        "BoundAxioms",
+        "BudgetedReleases",
+        "ConfirmedRuns",
+        "CycleWords",
+        "DualEndpoints",
+        "FaceProducts",
+        "HingeDeficits",
+        "IsolatedRoots",
+        "JointPayoffs",
+        "LoopProducts"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesA.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteFixturesB",
+      "namespace": "Reasoning.GradeOne.FiniteFixturesB.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "MirrorPairs",
+        "NamedFrames",
+        "OrderedLog",
+        "OutwardBounds",
+        "OverlapChoices",
+        "PatchedViews",
+        "ReindexedFibres",
+        "RimCochains",
+        "SameBackground",
+        "ScaleSteps",
+        "ScopeFence"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesB.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteFixturesC",
+      "namespace": "Reasoning.GradeOne.FiniteFixturesC.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "SignedCells",
+        "SignedTotals",
+        "SizeKeeping",
+        "StableProfiles",
+        "StepWeights",
+        "TablePolynomial",
+        "TableRoots",
+        "UnitRows",
+        "UseOnceTerms",
+        "WeightedUpdate",
+        "WitnessedTriples"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteFixturesC.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteQuantumModels",
+      "namespace": "Reasoning.GradeOne.FiniteQuantumModels.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/FiniteQuantumModels.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.Grammar",
+      "namespace": "Reasoning.GradeOne.Grammar.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Family",
+        "FidelityAdequacy",
+        "GrammarDepthCeiling"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Grammar.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.GrammarCeilingBound",
+      "namespace": "Reasoning.GradeOne.GrammarCeilingBound.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "GrammarCeiling"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/GrammarCeilingBound.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.HigherCategories",
+      "namespace": "Reasoning.GradeOne.HigherCategories.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Bicategory",
+        "CoherenceTheorems",
+        "CompactlyGenerated",
+        "DGCategory",
+        "DendroidalSet",
+        "DerivedCategory",
+        "DoubleCategory",
+        "Enriched",
+        "ModelCategory",
+        "OperadicNerve",
+        "Ribbon",
+        "SimplicialSet",
+        "StableInfinityCategory",
+        "Triangulated",
+        "TwoCategory"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/HigherCategories.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.IdentityTypes",
+      "namespace": "Reasoning.GradeOne.IdentityTypes.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "IdentityTypes"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IdentityTypes.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.Incidence",
+      "namespace": "Reasoning.GradeOne.Incidence.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "TotalUnimodularity"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Incidence.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.IntegerDifferences",
+      "namespace": "Reasoning.GradeOne.IntegerDifferences.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "LGGR.PrimitiveDifference"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IntegerDifferences.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.IntegerReadouts",
+      "namespace": "Reasoning.GradeOne.IntegerReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "LGGR.PrimitiveDifference"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/IntegerReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.LiftPatches",
+      "namespace": "Reasoning.GradeOne.LiftPatches.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "LiftPatchSemantics"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/LiftPatches.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.LpCochains",
+      "namespace": "Reasoning.GradeOne.LpCochains.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "lp_cochains"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/LpCochains.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.ObserverRuntime",
+      "namespace": "Reasoning.GradeOne.ObserverRuntime.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "OperationTreeFold",
+        "RuntimeLimits",
+        "SLevel",
+        "Sweeper"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.OperatorProposals",
+      "namespace": "Reasoning.GradeOne.OperatorProposals.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Proposal"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/OperatorProposals.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.QuotientFactors",
+      "namespace": "Reasoning.GradeOne.QuotientFactors.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "LGGR.PrimitiveDifference"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/QuotientFactors.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.RefusalRoles",
+      "namespace": "Reasoning.GradeOne.RefusalRoles.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "AuthorityResidual",
+        "ExceptionPipeline"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/RefusalRoles.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.Representation",
+      "namespace": "Reasoning.GradeOne.Representation.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Representation"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Representation.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.RoleQuotients",
+      "namespace": "Reasoning.GradeOne.RoleQuotients.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "QuotientBoundary",
+        "RoleFailure"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/RoleQuotients.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.ShadowReadouts",
+      "namespace": "Reasoning.GradeOne.ShadowReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Imported.LegacyTopLevel.ShadowBoundary"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/ShadowReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.SheafStatus",
+      "namespace": "Reasoning.GradeOne.SheafStatus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Imported.LegacyTopLevel.LGGR",
+        "Imported.LegacyTopLevel.LggrNonFactorization"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/SheafStatus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.Stabilization",
+      "namespace": "Reasoning.GradeOne.Stabilization.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "BoundedStabilization"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Stabilization.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.TerminalRouting",
+      "namespace": "Reasoning.GradeOne.TerminalRouting.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeOne.TerminalPolicy"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TerminalRouting.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.Topology",
+      "namespace": "Reasoning.GradeOne.Topology.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Topology50"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/Topology.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.TowerCoordinates",
+      "namespace": "Reasoning.GradeOne.TowerCoordinates.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "TowerZeta"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TowerCoordinates.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.TowerReadouts",
+      "namespace": "Reasoning.GradeOne.TowerReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "TokenFrontier",
+        "TowerZeta",
+        "TriggerNotLicense",
+        "TypedPacketShadow"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TowerReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.TreeOperations",
+      "namespace": "Reasoning.GradeOne.TreeOperations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "ConcreteHintDPO",
+        "ConcretePromptRewrite",
+        "ExplicitInputAction",
+        "GateIdeal",
+        "PlanarTree",
+        "ProtectedRewrite",
+        "SlotSelection",
+        "SymmetricGateQuotient"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TreeOperations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.TypedSyntax",
+      "namespace": "Reasoning.GradeOne.TypedSyntax.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Kernel",
+        "Semantics"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_completion/TypedSyntax.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneRetained",
+      "namespace": "Reasoning.GradeOneRetained.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Derivation.PrimDiff",
+        "Derivation.Inertia",
+        "Derivation.HigherStructure",
+        "Derivation.InterpreterBoundary",
+        "CognitiveWarfare.Source.Institution",
+        "AutoPFinite.Semantics",
+        "AutoPFinite.Boundary"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneRetained.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneQuantum",
+      "namespace": "Reasoning.GradeOneQuantum.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "WitnessedDifference.BornNormalizationLaws",
+        "tfqm.GleasonCyclotomicObstruction",
+        "tfqm.Imported.LegacyTopLevel.Level21DiscreteRegge"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneFinite",
+      "namespace": "Reasoning.GradeOneFinite.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneFinite.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.GradeOneCensus",
+      "namespace": "Reasoning.GradeOneCensus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.CancellationCertificate"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCensus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneCompletion",
+      "namespace": "Reasoning.GradeOneCompletion.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.CompletionRelativeObstruction"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneCompletion.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOneCochains",
+      "namespace": "Reasoning.GradeOneCochains.",
+      "imports": [
+        "WitnessedDifference.Obstruction"
+      ],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/cochains/GradeOneCochains.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.DisjointBoxDistance",
+      "namespace": "Reasoning.DisjointBoxDistance.",
+      "imports": [],
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "receipt": "dag/derivations/integration/grade_one_agent_1/paired/DisjointBoxDistance.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.SwapCycleEvidence",
+      "namespace": "Reasoning.SwapCycleEvidence",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/SwapCycleEvidence.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.TapeAndProbeEvidence",
+      "namespace": "Reasoning.TapeAndProbeEvidence",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/TapeAndProbeEvidence.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.SideFreeExamples",
+      "namespace": "Reasoning.SideFreeExamples",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/SideFreeExamples.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.TriplePresentationEvidence",
+      "namespace": "Reasoning.TriplePresentationEvidence",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/TriplePresentationEvidence.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.BudgetAndCountEvidence",
+      "namespace": "Reasoning.BudgetAndCountEvidence",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/BudgetAndCountEvidence.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.RegimeControls",
+      "namespace": "Reasoning.RegimeControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "MinimalSeparation",
+        "AdmissionReplay",
+        "WitnessedDifference.IdentificationUndo",
+        "WitnessedDifference.CancellationCertificate"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.OperationalCensus",
+      "namespace": "Reasoning.OperationalCensus",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "AtpuC5Circuit"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.FiniteTableWitnesses",
+      "namespace": "Reasoning.FiniteTableWitnesses",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/FiniteTableWitnesses.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.HigherStageCensus",
+      "namespace": "Reasoning.HigherStageCensus",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/HigherStageCensus.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.ClosedTriangleEvidence",
+      "namespace": "Reasoning.ClosedTriangleEvidence",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ClosedTriangleEvidence.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.TriggerAndGuard",
+      "namespace": "Reasoning.TriggerAndGuard",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/TriggerAndGuard.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.ObserverResolution",
+      "namespace": "Reasoning.ObserverResolution",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.ElementaryGradeOne",
+      "namespace": "Reasoning.ElementaryGradeOne",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ElementaryGradeOne.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.ArchivedGradeOne",
+      "namespace": "Reasoning.ArchivedGradeOne",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "L1U1SelectorOtherSegment",
+        "MinimaxRecovery",
+        "Handoffs.LggrForest.ForestAcyclicity"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ArchivedGradeOne.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.ExactMatrixControls",
+      "namespace": "Reasoning.ExactMatrixControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ExactMatrixControls.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.FiniteAuditControls",
+      "namespace": "Reasoning.FiniteAuditControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/FiniteAuditControls.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.SmallGroupTables",
+      "namespace": "Reasoning.SmallGroupTables",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/SmallGroupTables.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.GlyphRenamingExtension",
+      "namespace": "Reasoning.GlyphRenamingExtension.Action",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_glyph_renamings/GlyphRenamingExtension.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.CarrierAndStationarity",
+      "namespace": "Reasoning.CarrierAndStationarity",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/CarrierAndStationarity.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.SourceReadouts",
+      "namespace": "Reasoning.SourceReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Derivation.Erasure",
+        "Derivation.GraphGenesis",
+        "Derivation.NoOutsideFidelity",
+        "QuotientFiber",
+        "tfqm.GleasonCyclotomicObstruction",
+        "tfqm.Mub4GaloisFieldContextuality",
+        "tfqm.PregenesisWdpPhiWellDefinedL1Duality"
+      ],
+      "receipt": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.BudgetGate",
+      "namespace": "Reasoning.GradeOne.BudgetGate.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/BudgetGate.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.CircuitCensus",
+      "namespace": "Reasoning.GradeOne.CircuitCensus.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean",
+        "Reasoning.FiniteProductObligations"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/CircuitCensus.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.ConstructiveTopology",
+      "namespace": "Reasoning.GradeOne.ConstructiveTopology.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Topology50"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/ConstructiveTopology.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteAlgebra",
+      "namespace": "Reasoning.GradeOne.FiniteAlgebra.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteAlgebra.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteControls",
+      "namespace": "Reasoning.GradeOne.FiniteControls.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std",
+        "WitnessedDifference.GroupoidCoordinates"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteControls.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteGraphs",
+      "namespace": "Reasoning.GradeOne.FiniteGraphs.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteGraphs.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FiniteReadouts",
+      "namespace": "Reasoning.GradeOne.FiniteReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.FrameIntegrity",
+      "namespace": "Reasoning.GradeOne.FrameIntegrity.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/FrameIntegrity.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.ProductRelations",
+      "namespace": "Reasoning.GradeOne.ProductRelations.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/ProductRelations.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.SmallMatrixFixtures",
+      "namespace": "Reasoning.GradeOne.SmallMatrixFixtures.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.ArithmeticControls",
+      "namespace": "Reasoning.ArithmeticControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ArithmeticControls.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.FiniteImageAndRoots",
+      "namespace": "Reasoning.FiniteImageAndRoots",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/FiniteImageAndRoots.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.RankAndSectorModels",
+      "namespace": "Reasoning.RankAndSectorModels",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RankAndSectorModels.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.AccountabilityEvaluations",
+      "namespace": "Reasoning.AccountabilityEvaluations",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/AccountabilityEvaluations.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.ExactRationalReplays",
+      "namespace": "Reasoning.ExactRationalReplays",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.RationalLorentzBoost",
+        "WitnessedDifference.ConstructiveRationalHost",
+        "WitnessedDifference.LocalCalculus"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ExactRationalReplays.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.OrderedPolynomialControls",
+      "namespace": "Reasoning.OrderedPolynomialControls",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveOrderedField"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.PhaseAndAmplitude",
+      "namespace": "Reasoning.PhaseAndAmplitude",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.DiagonalResidualCounterexample",
+      "namespace": "Reasoning.DiagonalResidualCounterexample",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveOrderedField"
+      ],
+      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/DiagonalResidualCounterexample.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Chains",
+      "namespace": "Reasoning.GradeTwo.Chains.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Chains.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.FiniteEvidence",
+      "namespace": "Reasoning.GradeTwo.FiniteEvidence.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Gram",
+      "namespace": "Reasoning.GradeTwo.Gram.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "WitnessedDifference.ConstructiveRationalHost"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Gram.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.SourceResults",
+      "namespace": "Reasoning.GradeTwo.SourceResults.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DendroidalSet",
+        "UseOnceTerms",
+        "IsolatedRoots",
+        "WitnessedDifference.LocalToGlobalConfluence"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/SourceResults.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Transport",
+      "namespace": "Reasoning.GradeTwo.Transport.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "ProjectionObstruction.Curvature.CurvedDerivation"
+      ],
+      "receipt": "dag/derivations/integration/grade_two_agent_5/Transport.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.Colourings",
+      "namespace": "Reasoning.GradeTwo.Colourings.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/Colourings.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.ProjectorKernels",
+      "namespace": "Reasoning.GradeTwo.ProjectorKernels.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/ProjectorKernels.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.QuantumReadouts",
+      "namespace": "Reasoning.GradeTwo.QuantumReadouts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "CoupledRelationalProjectors"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/QuantumReadouts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.StochasticRows",
+      "namespace": "Reasoning.GradeTwo.StochasticRows.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent4/StochasticRows.json",
+      "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.AgentTwo",
+      "namespace": "GradeTwo.AgentTwo.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "PrimitiveSpineSummary",
+        "Imported.LegacyTopLevel.FiniteConsequences",
+        "GradeTwo.NativeModelBridge"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/AgentTwo.json",
+      "scoped_project": true
+    },
+    {
+      "module": "GradeTwo.RecoveredContracts",
+      "namespace": "GradeTwo.RecoveredContracts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/RecoveredContracts.json",
+      "standalone": true
+    },
+    {
+      "module": "GradeTwo.FiniteLedgers",
+      "namespace": "GradeTwo.FiniteLedgers.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/FiniteLedgers.json",
+      "standalone": true
+    },
+    {
+      "module": "GradeTwo.TypedQuery",
+      "namespace": "GradeTwo.TypedQuery.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
+      "standalone": true
+    },
+    {
+      "module": "Reasoning.AgentFour.Aliases",
+      "namespace": "Reasoning.AgentFour.Aliases.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.AgentFour.EmptyContexts",
+        "Reasoning.AgentFour.FactorsAndCosts",
+        "Reasoning.AgentFour.FiniteReaders",
+        "Reasoning.AgentFour.MatrixWitnesses",
+        "Reasoning.AgentFour.ReportCalculus"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/Aliases.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.Constructive",
+      "namespace": "Reasoning.AgentFour.Constructive.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.AgentFour.Order",
+        "Reasoning.AgentFour.ReportCalculus"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/Constructive.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.ConstructiveMatrices",
+      "namespace": "Reasoning.AgentFour.ConstructiveMatrices.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.AgentFour.Order"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/ConstructiveMatrices.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.RecordFacts",
+      "namespace": "Reasoning.AgentFour.RecordFacts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/RecordFacts.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.UpstreamProofs",
+      "namespace": "Reasoning.AgentFour.UpstreamProofs.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.AgentFour.Legacy.BoundarySeed.Challenge3",
+        "Reasoning.AgentFour.Legacy.ConventionPrice.Promotion",
+        "Reasoning.AgentFour.Legacy.Cycle",
+        "Reasoning.AgentFour.Legacy.Depth",
+        "Reasoning.AgentFour.Legacy.DualCertificate",
+        "Reasoning.AgentFour.Legacy.ExchangeCoefficients",
+        "Reasoning.AgentFour.Legacy.FreshCharacters.Characters",
+        "Reasoning.AgentFour.Legacy.Obstruction",
+        "Reasoning.AgentFour.Legacy.ReachMeasure.Blindness",
+        "Reasoning.AgentFour.Legacy.Reachable",
+        "Reasoning.AgentFour.Legacy.Record",
+        "Reasoning.AgentFour.Legacy.ResearchConservationLadder.Reachable",
+        "Reasoning.AgentFour.Legacy.ResearchQmBridge.Instance",
+        "Reasoning.AgentFour.Legacy.StandingCommitment.Commitment"
+      ],
+      "receipt": "dag/derivations/integration/agent4_final_grade_one/UpstreamProofs.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.Remainder",
+      "namespace": "Reasoning.AgentFour.Remainder.",
+      "standalone": true,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Lean"
+      ],
+      "receipt": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json"
+    },
+    {
+      "module": "Reasoning.GradeTwo.RouteBridges",
+      "namespace": "Reasoning.GradeTwo.RouteBridges.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "DerivationDagQMClosure",
+        "tfqm.CoupledRelationalProjectors",
+        "Reasoning.GradeOne.FiniteGraphs"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent3/RouteBridges.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeTwo.SourceChecks",
+      "namespace": "Reasoning.GradeTwo.SourceChecks.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade2_agent3/SourceChecks.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeThree.Identification",
+      "namespace": "Reasoning.GradeThree.Identification.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/grade_three_identification/Identification.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
+      "namespace": "Reasoning.GradeOne.Remaining.ArchiveFacts.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Reasoning.GradeOne.Remaining.ArchiveData"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
+      "scoped_project": true,
+      "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
+    },
+    {
+      "module": "Reasoning.GradeOne.Remaining.FiniteCertificates",
+      "namespace": "Reasoning.GradeOne.Remaining.FiniteCertificates.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Std"
+      ],
+      "receipt": "dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json",
+      "scoped_project": true,
+      "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
+    },
+    {
+      "module": "Reasoning.GradeOne.Remaining.LabelledGraphs",
+      "namespace": "Reasoning.GradeOne.Remaining.LabelledGraphs.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent3_grade_one_final/LabelledGraphs.json",
+      "scoped_project": true,
+      "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
+    },
+    {
+      "module": "Reasoning.GradeOne.Remaining.ProofBoundaries",
+      "namespace": "Reasoning.GradeOne.Remaining.ProofBoundaries.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [],
+      "receipt": "dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json",
+      "scoped_project": true,
+      "scoped_lakefile": "dag/derivations/integration/agent3_grade_one_final/lakefile.toml"
+    },
+    {
+      "module": "GradeTwo.CallerBoundChild",
+      "namespace": "GradeTwo.CallerBoundChild.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "GradeTwo.RecoveredContracts"
+      ],
+      "receipt": "dag/derivations/integration/grade2_agent2/bound_child/receipt.json",
+      "scoped_project": true
+    },
+    {
+      "module": "Reasoning.AgentFour.GenesisResults",
+      "namespace": "Reasoning.AgentFour.GenesisResults.",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "imports": [
+        "Derivation.Apartness",
+        "Derivation.Attachment",
+        "Derivation.Bridge",
+        "Derivation.Composing",
+        "Derivation.Constitution",
+        "Derivation.ContactKernel",
+        "Derivation.ControllerCategory",
+        "Derivation.EndogenousFidelityGenerator",
+        "Derivation.Horizon",
+        "Derivation.InterpreterBoundary",
+        "Derivation.LadderGeneral",
+        "Derivation.NoOutside",
+        "Derivation.PresentationNaturality",
+        "Derivation.Refusal",
+        "Derivation.RefusalFrontier",
+        "Derivation.RenamingStructure",
+        "Derivation.WeightProfile"
+      ],
+      "receipt": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.json",
       "scoped_project": true
     }
   ]

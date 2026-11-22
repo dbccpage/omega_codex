@@ -22,6 +22,53 @@ pub fn repo_root() -> PathBuf {
 pub fn lean_module_source(module: &str) -> String {
     let suffix = format!("{}.lean", module.replace('.', "/"));
     let recovered_dir = match module {
+        "PointedObstructionClassifier" | "PrimitiveAdmissibleRepair" | "PrimitiveLiftCandidate" |
+        "PrimitiveLiftCertificate" | "PrimitiveObstructionPipeline" | "PrimitiveRepairBoundary" |
+        "PrimitiveRepairCertificate" | "PrimitiveRepairWitness" | "PrimitiveSpineSummary" |
+        "PrimitiveTerminalPacket" => Some("lean4/tfqm"),
+        _ if module.starts_with("Imported.LegacyTopLevel.") => Some("lean4/tfqm"),
+        "AnswerKeeping" | "BoundAxioms" | "BudgetedReleases" | "ConfirmedRuns" | "CycleWords" |
+        "DualEndpoints" | "FaceProducts" | "HingeDeficits" | "IsolatedRoots" | "JointPayoffs" |
+        "LoopProducts" | "MirrorPairs" | "NamedFrames" | "OrderedLog" | "OutwardBounds" |
+        "OverlapChoices" | "PatchedViews" | "ReindexedFibres" | "RimCochains" | "SameBackground" |
+        "ScaleSteps" | "ScopeFence" | "SignedCells" | "SignedTotals" | "SizeKeeping" |
+        "StableProfiles" | "StepWeights" | "TablePolynomial" | "TableRoots" | "UnitRows" |
+        "UseOnceTerms" | "WeightedUpdate" | "WitnessedTriples" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/level_engine"),
+        "AuthorityGap" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/005_the_authority_gap/lean4"),
+        "AuthorityResidual" | "ExceptionPipeline" | "QuotientBoundary" | "RoleFailure" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/004_role_non_impersonation_and_authority_preservation/lean4"),
+        "BoundedStabilization" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/prompt_civilization"),
+        "Braided" | "CoherenceTheorems" | "CompactlyGenerated" | "DendroidalSet" | "DoubleCategory" |
+        "Enriched" | "ModelCategory" | "OperadicNerve" | "Ribbon" | "SimplicialSet" |
+        "StableInfinityCategory" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory"),
+        "Family" | "GrammarCeiling" | "GrammarDepthCeiling" | "Level17HodgeDecomposition" | "Level18ZeroFloatLaw" |
+        "LiftPatchSemantics" | "OperationTreeFold" | "RuntimeLimits" | "Sweeper" | "TokenFrontier" |
+        "TowerZeta" | "TriggerNotLicense" | "TypedPacketShadow" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4"),
+        "FiniteBoundary" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/029_the_anomalon_boundary/lean4"),
+        "IdentityTypes" | "TotalUnimodularity" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/publication/author_review_2026_10_23/004/lean4"),
+        "Kernel" | "Semantics" | "Syntax" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/simplex/autop"),
+        "Level20AutopoieticCohomology" =>
+            Some("dag/derivations/integration/recovered_sources/tfqm/legacy"),
+        "Representation" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/003_representation_abundance_is_not_physical_authority/lean4"),
+        "Topology50" =>
+            Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4"),
+        "core_l025_30_diagonal_shortcut_refusal" =>
+            Some("dag/derivations/integration/recovered_sources/archive/core"),
+        "l1c_lp_duality" | "l1c_t04_complementary_slackness" =>
+            Some("dag/derivations/integration/recovered_sources/l1_native_cohomology"),
+        "legacy.PrimitiveDifference" =>
+            Some("dag/derivations/integration/recovered_sources/tfqm"),
+        "lp_cochains" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/003_l1_obstruction_framework/lean4"),
         _ if module.starts_with("AutoPFinite.") => Some("lean4/autop"),
         "AtpuC5Circuit" => Some("lean4/atpu"),
         "RationalForest" => Some("dag/derivations/06_wdp/lggr_cochain_recovery"),
@@ -30,6 +77,8 @@ pub fn lean_module_source(module: &str) -> String {
             Some("dag/derivations/integration/recovered_sources/l1_native_cohomology"),
         "FiniteAuthority" =>
             Some("dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/028_finite_authority_and_non_terminal_computation/lean4"),
+        "Regulate" =>
+            Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/018_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4"),
         "DegreeSeparation" =>
             Some("dag/derivations/integration/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4"),
         "Proposal" =>

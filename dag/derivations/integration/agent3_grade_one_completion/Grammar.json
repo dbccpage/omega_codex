@@ -1,0 +1,40 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/Grammar.lean",
+  "source_sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Family.lean": "74f9c49439b847603714a678f498d76494d7438e5fa6f47fdc23021a5e59a3f3",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/GrammarDepthCeiling.lean": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Expressivity.lean": "cb6ea864c35aed2c0d74f99255b41d210761ed8618a0316e57d8589a873c6117",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/Family.lean": "74f9c49439b847603714a678f498d76494d7438e5fa6f47fdc23021a5e59a3f3",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/GrammarDepthCeiling.lean": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a",
+    "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 4,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "expressivity_norm_le_grammar_ceiling_laws": [
+      "propext",
+      "Quot.sound"
+    ],
+    "expressivityNorm_le_length_mul_cap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_fidelity_clause_iff_laws": [
+      "propext"
+    ],
+    "fixed_alphabet_nesting_preserves_declarations_laws": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d9dde6ed8f13e92c450c70ae3f83576244d3477370633bfb42b2426d7727f022"
+}

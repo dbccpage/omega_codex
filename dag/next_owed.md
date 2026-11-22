@@ -9,7 +9,7 @@ motivates_bridge) is DERIVED. Ready obligations do not depend on each other, so
 each group below can be worked in parallel. The second wave becomes ready once
 the first lands. Start at the top: the main line first, then the bands, then intake.
 
-Open obligations: 2152. Ready now: 1795. Second wave: 1. Still blocked: 356.
+Open obligations: 1365. Ready now: 1081. Second wave: 0. Still blocked: 284.
 
 | Group | Ready now | Second wave |
 |---|---:|---:|
@@ -19,8 +19,8 @@ Open obligations: 2152. Ready now: 1795. Second wave: 1. Still blocked: 356.
 | B-GOV | 3 | 0 |
 | B-AUDIT | 1 | 0 |
 | B-BRANCH | 1 | 0 |
-| NONE | 61 | 0 |
-| B-INTAKE | 1725 | 1 |
+| NONE | 51 | 0 |
+| B-INTAKE | 1021 | 0 |
 
 ## R2
 
@@ -65,7 +65,6 @@ Open obligations: 2152. Ready now: 1795. Second wave: 1. Still blocked: 356.
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
-| OWE-5016 | 0 | 4 | Unrestated helpers of the nineteenth seed |
 | OWE-5000 | 0 | 3 | Unrestated helpers of the base seed |
 | OWE-5001 | 0 | 3 | Unrestated helpers of the second seed |
 | OWE-5002 | 0 | 3 | Unrestated helpers of the third seed |
@@ -73,14 +72,6 @@ Open obligations: 2152. Ready now: 1795. Second wave: 1. Still blocked: 356.
 | OWE-5006 | 0 | 3 | Unrestated helpers of the seventh seed |
 | OWE-5008 | 0 | 3 | Unrestated helpers of the ninth seed |
 | OWE-5009 | 0 | 3 | Unrestated helpers of the tenth seed |
-| OWE-5010 | 0 | 3 | Unrestated helpers of the eleventh seed |
-| OWE-5011 | 0 | 3 | Unrestated helpers of the twelfth seed |
-| OWE-5012 | 0 | 3 | Unrestated helpers of the thirteenth seed |
-| OWE-5013 | 0 | 3 | Unrestated helpers of the fourteenth seed |
-| OWE-5014 | 0 | 3 | Unrestated helpers of the fifteenth seed |
-| OWE-5015 | 0 | 3 | Unrestated helpers of the eighteenth seed |
-| OWE-5017 | 0 | 3 | Unrestated helpers of the twentieth seed |
-| OWE-5018 | 0 | 3 | Unrestated helpers of the twentyfirst seed |
 | OWE-5021 | 0 | 3 | Unrestated helpers of the twentyfourth seed |
 | OWE-5022 | 0 | 3 | Unrestated helpers of the twentyfifth seed |
 | OWE-5004 | 0 | 2 | Unrestated helpers of the fifth seed |
@@ -89,7 +80,6 @@ Open obligations: 2152. Ready now: 1795. Second wave: 1. Still blocked: 356.
 | OWE-5019 | 0 | 2 | Unrestated helpers of the twentysecond seed |
 | OWE-5020 | 0 | 2 | Unrestated helpers of the twentythird seed |
 | OWE-8111 | 0 | 2 | LGGR LP certificates for CF and N_min in Rust |
-| OWE-8000 | 0 | 1 | Contextual fraction against half an L1 distance stays unreconstructed |
 | OWE-8001 | 0 | 1 | Live-memory trials and native logs are host observations |
 | OWE-8002 | 0 | 1 | Async and rewiring notes are not a transport law |
 | OWE-8003 | 0 | 1 | Real Lipschitz envelopes and real simplex certificates stay unreconstructed |
@@ -105,13 +95,27 @@ Open obligations: 2152. Ready now: 1795. Second wave: 1. Still blocked: 356.
 | OWE-8013 | 0 | 1 | Host logs and the remaining search tables stay observations |
 | OWE-8014 | 0 | 1 | The choice-bearing transport direction stays unported |
 | OWE-8015 | 0 | 1 | Repair prose and pedagogy stay unformalized |
+| OWE-8016 | 0 | 1 | Host logs for papers 009 through 014 stay observations |
+| OWE-8017 | 0 | 1 | The all-step bound and exhaustive searches stay unported |
+| OWE-8018 | 0 | 1 | Curriculum prose stays unformalized |
+| OWE-8019 | 0 | 1 | Dossier host logs stay observations |
+| OWE-8020 | 0 | 1 | Narratives and measured rates stay unformalized |
+| OWE-8021 | 0 | 1 | Manuscript prose stays unformalized |
+| OWE-8022 | 0 | 1 | Individual ledger rows stay owed |
+| OWE-8023 | 0 | 1 | Change-log replay pointers stay observations |
+| OWE-8024 | 0 | 1 | Seat names and rumor text stay unformalized |
+| OWE-8025 | 0 | 1 | Actor names and flight labels stay unformalized |
 
-21 more ready in NONE.
+11 more ready in NONE.
 
 ## B-INTAKE
 
 | Node | Unblocks | Inputs | Title |
 |---|---:|---:|---|
+| OWE-4849 | 1 | 1 | Rational enclosure of -sum p ln p from the atanh series with a geometric tail bound (ln 2 in (2/3, 1)) |
+| OWE-4710 | 0 | 3 | Interval-report model: membership signature of a channel is constant on open gaps between endpoints, … |
+| OWE-4748 | 0 | 3 | Gauss-Jordan elimination with replayed no-solution certificate (y^t A = 0, y^t b != 0), inverse, … |
+| OWE-4758 | 0 | 3 | Congruence diagonalisation S*AS=D of Hermitian/symmetric rational matrices with certificate |
 | OWE-3003 | 0 | 2 | Let F be a finite field with 2 != 0, R a commutative domain with involution, and psi: F -> R a nontrivial … |
 | OWE-3006 | 0 | 2 | QM_020 Theorem 2b: for real p > 1 the l^p power sum is strictly subadditive on vectors with overlapping … |
 | OWE-3019 | 0 | 2 | Upstream (R): norm conservation on three sectors forces an additive (quadratic) readout … |
@@ -133,9 +137,5 @@ Open obligations: 2152. Ready now: 1795. Second wave: 1. Still blocked: 356.
 | OWE-3054 | 0 | 2 | Covariant square law D^2 = [F,-] for heterogeneous cochains |
 | OWE-3055 | 0 | 2 | CAR 4-site ring Trotter response matrix G over 8M labels has signature (4M, 1, 4M-1) for M=1..4 (not PSD); … |
 | OWE-3056 | 0 | 2 | Any trace-zero Hermitian Y with //Y//_1 <= //X//_1 is reached from X != 0 by an explicit … |
-| OWE-3058 | 0 | 2 | Stabilizer distance from commuting Pauli generators computed by search with logical witness: [[9,1,3]], … |
-| OWE-3059 | 0 | 2 | Gradient descent under vertex push-forward: T(dg)(a,b) = m_b s_a - m_a s_b; every gradient maps to a … |
-| OWE-3061 | 0 | 2 | Two-valued function 'third coordinate odd' on rational rays (box side 5) sums to 1 on every orthogonal … |
-| OWE-3062 | 0 | 2 | Peres 33 rays: 72 orthogonal pairs, 16 triads, no Kochen-Specker 0/1 colouring |
 
-1700 more ready in B-INTAKE.
+996 more ready in B-INTAKE.

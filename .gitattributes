@@ -608,3 +608,46 @@ experiments/institutional_dark_age/docs/ast07_media_protocol_preregistration.md 
 
 # The scoped Lean receipt hashes this Lake configuration byte for byte.
 /dag/derivations/integration/parallel_50_4305_4354/lakefile.toml text eol=lf
+/dag/derivations/integration/agent3_grade_one/lakefile.toml text eol=lf
+/dag/derivations/integration/grade_one_agent_4/lakefile.toml text eol=lf
+/lean4/Reasoning/FiniteRecoveryChecks.lean text eol=lf
+/dag/derivations/integration/grade_one_receipts/lakefile.toml text eol=lf
+
+# Preserve byte-pinned type-theory review files on every checkout.
+/dag/derivations/01_pregenesis/owe_200/** -text
+/dag/derivations/08_succession/owe_3095/** -text
+
+dag/derivations/08_succession/owe_3095/lakefile.toml text eol=lf
+lean4/Owe3095/*.lean text eol=lf
+
+lean4/Reasoning/SourceReadouts.lean text eol=lf
+dag/derivations/integration/agent4_source_readouts/**/*.lean text eol=lf
+dag/derivations/integration/agent4_source_readouts/**/lakefile.toml text eol=lf
+dag/derivations/integration/agent4_source_readouts/lakefile.toml text eol=lf
+/dag/derivations/integration/agent2_grade_one_remaining/lakefile.toml text eol=lf
+
+dag/derivations/integration/agent3_grade_one_fixtures/lakefile.toml text eol=lf
+lean4/Reasoning/GradeOne/BudgetGate.lean text eol=lf
+lean4/Reasoning/GradeOne/CircuitCensus.lean text eol=lf
+lean4/Reasoning/GradeOne/ConstructiveTopology.lean text eol=lf
+lean4/Reasoning/GradeOne/FiniteAlgebra.lean text eol=lf
+lean4/Reasoning/GradeOne/FiniteControls.lean text eol=lf
+lean4/Reasoning/GradeOne/FiniteGraphs.lean text eol=lf
+lean4/Reasoning/GradeOne/FiniteReadouts.lean text eol=lf
+lean4/Reasoning/GradeOne/FrameIntegrity.lean text eol=lf
+lean4/Reasoning/GradeOne/OriginalRationalGates.lean text eol=lf
+lean4/Reasoning/GradeOne/OriginalTopology.lean text eol=lf
+lean4/Reasoning/GradeOne/ProductRelations.lean text eol=lf
+lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean text eol=lf
+/dag/derivations/integration/grade_two_agent_5/lakefile.toml text eol=lf
+/dag/derivations/integration/grade2_agent2/lakefile.toml text eol=lf
+/lean4/Reasoning/AgentFour/*.lean text eol=lf
+/dag/derivations/integration/agent4_final_grade_one/* text eol=lf
+# Preserve the pinned module text through platform checkouts.
+/lean4/Reasoning/AgentFour/Legacy/** text eol=lf -whitespace
+/dag/derivations/integration/agent4_grade_one_remainder/* text eol=lf
+/dag/derivations/integration/grade_three_identification/lakefile.toml text eol=lf
+/dag/derivations/integration/agent3_grade_one_final/lakefile.toml text eol=lf
+/dag/derivations/integration/agent3_grade_one_final/*.tsv text eol=lf
+/dag/derivations/integration/agent4_grade_two_genesis/lakefile.toml text eol=lf
+/dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv text eol=lf

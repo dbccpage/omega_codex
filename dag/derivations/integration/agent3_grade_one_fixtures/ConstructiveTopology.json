@@ -1,0 +1,50 @@
+{
+  "verified": true,
+  "source": "lean4/Reasoning/GradeOne/ConstructiveTopology.lean",
+  "source_sha256": "6e4a8a6b8be4d1a5c4f6be0f5da07f9412345afc032ed3e7b7cffe177e66db97",
+  "direct_imports": {
+    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4/Topology50.lean": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6"
+  },
+  "import_closure": {
+    "dag/derivations/integration/recovered_sources/external_sources/proposal_fidelity_protocol_pfp/papers/publication/author_review_2026_10_23/004/lean4/Topology50.lean": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "benchmark_41_43": [],
+    "benchmark_45_50": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separate_finite": [],
+    "compact_hausdorff_closed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "compact_finite_union": [
+      "propext"
+    ],
+    "connected_surjective_image": [
+      "propext",
+      "Quot.sound"
+    ],
+    "continuous_constant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "benchmark_24_39": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relative_open_preimage": [],
+    "product_rectangle_preimage": [],
+    "compact_singleton": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "d2eec9a7d3010ceca719a1f0f16f33b0340e2515def3d5f278d0e6da120376d7"
+}
