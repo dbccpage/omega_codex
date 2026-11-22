@@ -1,0 +1,8 @@
+--- a/Init/Data/Rat/Basic.lean
++++ b/Init/Data/Rat/Basic.lean
+@@ -86 +86,4 @@ theorem Rat.normalize.reduced {num : Int} {den g : Nat} (den_nz : den ≠ 0)
+-    rw [Int.natAbs_ediv_of_dvd (dvd_num e), Int.natAbs_natCast]
++    have hg : 0 < g := e ▸ Nat.gcd_pos_of_pos_right _ (Nat.pos_of_ne_zero den_nz)
++    have h := congrArg Int.natAbs (Int.ediv_mul_cancel (dvd_num e))
++    rw [Int.natAbs_mul, Int.natAbs_natCast] at h
++    rw [← h, Nat.mul_div_cancel _ hg]

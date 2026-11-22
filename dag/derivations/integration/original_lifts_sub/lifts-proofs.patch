@@ -1,0 +1,18 @@
+--- a/tfqm/Imported/OperatorLifts/Lifts.lean
++++ b/tfqm/Imported/OperatorLifts/Lifts.lean
+@@ -15,0 +16,2 @@ arithmetic only.
++import Reasoning.GradeOne.OriginalLiftsSub.Order
++
+@@ -218,2 +220,2 @@ theorem trace_gap_identity (xs ys : List Int) (hlen : xs.length = ys.length)
+-theorem not_lt_of_gt (a b e : Rat) (he : 0 ≤ e) (h : a < b) : ¬ b < a - e := by
+-  grind
++theorem not_lt_of_gt (a b e : Rat) (he : 0 ≤ e) (h : a < b) : ¬ b < a - e :=
++  Reasoning.GradeOne.OriginalLiftsSub.no_decrease_of_increase a b e he h
+@@ -245 +247 @@ theorem primary_increase_rejects
+-  have hnotGate : ¬ rMax < cand.rcl := by grind
++  have hnotGate : ¬ rMax < cand.rcl := Rat.not_lt.mpr hgate
+@@ -256,2 +258,2 @@ theorem secondary_increase_rejects
+-  have hnotDown : ¬ cand.phi < cur.phi - eps := by grind
+-  have hnotInc : ¬ cur.phi < cand.phi := by grind
++  have hnotDown : ¬ cand.phi < cur.phi - eps := Rat.not_lt.mpr hlo
++  have hnotInc : ¬ cur.phi < cand.phi := Rat.not_lt.mpr hhi
