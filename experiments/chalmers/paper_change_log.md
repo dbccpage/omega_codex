@@ -2,6 +2,21 @@
 
 **AuthorityEffect:** None.
 
+## 2026-11-22 (Wave 7) — Lossless `qm_path_integral_projection` Merge & Six-Advance Sustained Witnessed Difference Program
+
+Relocated all `7` files of `experiments/qm_path_integral_projection` (`cb6c5f298`) via `git mv` into `experiments/chalmers/sources/qm_path_integral_projection/` with zero byte modifications and launched the **Sustained Witnessed Difference & Presentation-Independent Action-Phase Program**:
+
+1. **Byte-Preserved Relocation & Convention Reconciliation ([`paper.md`](paper.md) §3.3; [`paper_claim_ledger.md`](paper_claim_ledger.md) `PI-01..06`; [`../README.md`](../README.md)):**
+   - Moved all `7` tracked files of `experiments/qm_path_integral_projection/` (`paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`, `docs/sources.md`, `lean4/FiniteProjection.lean`, `code/finite_projection.py`, `code/tests/test_finite_projection.py`) cleanly into `sources/qm_path_integral_projection/` (`R100`, verified against `cb6c5f298` Git blobs under `--verify-history`).
+   - Reconciled the `+1` graph-circuit convention (`prod CZ H^5 ket0^5` in [`sources/qm_path_integral_projection/lean4/FiniteProjection.lean`](sources/qm_path_integral_projection/lean4/FiniteProjection.lean)) with `CH-05`'s `-1` Ising state (`e^{-i pi/4 sum Z_j Z_{j+1}} ket+^5` in `verify_paper.py`) via exact factorized $\bigotimes_{j=0}^4 Z_j$ conjugation preserving all `180` $q_{\le 2}$ marginal entries, and kept both lower-bound triples (`1/2` for arbitrary $f(q_{\le 2}(\sigma))$ on $\{\rho_{C_5}, I_{32}/32\}$ vs $r \approx 0.682328$ for factorized product states across `15` observables) separate (`AB-SD-02`, `PI-02`, `PI-03`).
+2. **Standalone Lean `4.33.0` Calculus (`35` New Theorems; [`lean4/EnactedProcessCalculus.lean`](lean4/EnactedProcessCalculus.lean); [`lean4/README.md`](lean4/README.md)):**
+   - Mechanized Advances 1–6 and Targets A & B using `import Init` only, zero `Classical.choice`, zero `sorryAx`, and axioms strictly within `{propext, Quot.sound}` (`15 []`, `5 [propext]`, `15 [propext, Quot.sound]`), expanding total checked Lean coverage across the package's `5` files (`UnifiedPullbackObstruction.lean`, `GhzBellSeparation.lean`, `ReflectiveRevisionBoundary.lean`, `EnactedProcessCalculus.lean`, and preserved `FiniteProjection.lean`) to **`128` public theorems** (`79 []`, `27 [propext]`, `22 [propext, Quot.sound]`).
+3. **Exact Zero-Float Python Verifier, Program Monograph, PFP Packet & Extended Master Gate:**
+   - Added [`code/python/sustained_difference_calculus.py`](code/python/sustained_difference_calculus.py) (`6` generation suites + `2` replay-only receipt tests = `8` checks over exact `int`, `bool`, `Fraction`, `QSqrt2`, `QSqrt2I` with [`evidence/sustained_difference_calculus_receipt.json`](evidence/sustained_difference_calculus_receipt.json)), [`docs/sustained_witnessed_difference_program.md`](docs/sustained_witnessed_difference_program.md), [`packets/enacted_process_presentation_audit.yaml`](packets/enacted_process_presentation_audit.yaml), `AB-SD-01..08` in [`docs/antibody_catalog.md`](docs/antibody_catalog.md) (`54` antibodies total), `SD-01..08` and `PI-01..06` in [`paper_claim_ledger.md`](paper_claim_ledger.md) (`47` canonical rows across `6` families and all `7` statuses), and §6.3 in [`paper.md`](paper.md).
+   - Extended [`code/python/check_unified_package.py`](code/python/check_unified_package.py) to execute `10` offline Python suites (including relocated `test_finite_projection.py` and `sustained_difference_calculus.py`), check all `4` AST zero-float Python verifiers, verify all `5` Lean `4.33.0` modules (`FiniteProjection.lean` exempt-pinned as preserved `import Std`), enforce Claim Hygiene/`Terms` and relative links across the new monograph and YAML packet, verify `sustained_difference_calculus_receipt.json` alongside existing receipts, and confirm `cb6c5f298` Git blob parity under `--verify-history`.
+
+---
+
 ## 2026-11-21 (Wave 6) — PR #492 Round 3 Review Remediation
 
 Addressed all three findings (`P1` GHZ detector loss, `P2` #1 detector outcome-independence on `M-ORB-PAD`, `P2` #2 self-audit receipt generation vs replay counts) and the `51/100` raw-ballot synthesis from Round 3 review on `569b8a1`:
@@ -93,7 +108,7 @@ Completed the Wave 3 synthesis and offline verification gate across `experiments
 
 ## Four-Point Claim Hygiene Summary
 
-1. **What this log supports:** An auditable, non-destructive record of Waves 1–6 consolidation, protocol/synthesis/kernel verification, manuscript/ledger/gate integration, and PR #492 Round 1–3 review remediations across `experiments/chalmers/`.
+1. **What this log supports:** An auditable, non-destructive record of Waves 1–7 consolidation, protocol/synthesis/kernel verification, manuscript/ledger/gate integration, PR #492 Round 1–3 review remediations, and Wave 7 `qm_path_integral_projection` consolidation + Sustained Witnessed Difference Program integration across `experiments/chalmers/`.
 2. **What this log does not support:** A change-log entry is provenance metadata rather than independent mathematical or empirical evidence; verification resides solely in the executable scripts, Lean modules, and JSON receipts cited above.
-3. **The narrowest defensible claim:** All pre-consolidation files from `chalmers_v1`, `gerunds_reunion_astra`, and `qualia_qm_gr_probe` retain their original bytes under `sources/`, while the unified root manuscript, ledger, Python verifiers, and standalone Lean `4.33.0` modules pass `check_unified_package.py --verify-history` offline.
+3. **The narrowest defensible claim:** All pre-consolidation files from `chalmers_v1`, `gerunds_reunion_astra`, `qualia_qm_gr_probe`, and `qm_path_integral_projection` retain their original bytes under `sources/`, while the unified root manuscript, Wave 7 monograph, `47`-row ledger, Python verifiers, and standalone Lean `4.33.0` modules (`128` public theorems) pass `check_unified_package.py --verify-history` offline.
 4. **The next test needed:** Re-run `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history` after any future edit before proposing slice-by-slice promotion to mainline `dag/`, `lean4/`, or `code/rust/`.

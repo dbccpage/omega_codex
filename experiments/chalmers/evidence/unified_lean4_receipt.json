@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-22T04:05:17Z",
+  "generated_at_utc": "2026-11-22T06:39:42Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,13 +10,13 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "5b2357206ef699e7377e0234026277343c3b30352300dcf818058648f2b37166",
+  "readme_sha256": "a28d04c3033da334e76637dc027f4fb428327b584dc25b2004058b88091c9e8d",
   "totals": {
-    "module_count": 3,
-    "theorem_count": 87,
-    "axiom_free_theorem_count": 63,
-    "propext_only_theorem_count": 17,
-    "propext_and_quot_sound_theorem_count": 7,
+    "module_count": 5,
+    "theorem_count": 128,
+    "axiom_free_theorem_count": 79,
+    "propext_only_theorem_count": 27,
+    "propext_and_quot_sound_theorem_count": 22,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -653,6 +653,355 @@
         "'Chalmers.ReflectiveRevisionBoundary.four_case_matched_movie_separates_joint_from_motor_and_frames' depends on axioms: [propext]",
         "'Chalmers.ReflectiveRevisionBoundary.rung4_two_state_last_answer_mimic_minimal' does not depend on any axioms",
         "'Chalmers.ReflectiveRevisionBoundary.raw_ballot_same_51_100_hides_phase' depends on axioms: [propext, Quot.sound]"
+      ]
+    },
+    {
+      "module": "EnactedProcessCalculus",
+      "source_path": "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
+      "sha256": "ec865ecb50a572cc18764830ddc233b8e8485c8ba834998b544d5629b05b996f",
+      "command": "lean experiments/chalmers/lean4/EnactedProcessCalculus.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 35,
+      "theorems": [
+        "Chalmers.EnactedProcessCalculus.gaussInt_ext",
+        "Chalmers.EnactedProcessCalculus.gVec4_ext",
+        "Chalmers.EnactedProcessCalculus.gMat4_ext",
+        "Chalmers.EnactedProcessCalculus.cnotQW_involutive",
+        "Chalmers.EnactedProcessCalculus.cnotQW_eq_conjMat4",
+        "Chalmers.EnactedProcessCalculus.cnot_echo_endpoint_identity_and_intermediate_collision",
+        "Chalmers.EnactedProcessCalculus.disjoint_swap_preserves_incidence_and_channel",
+        "Chalmers.EnactedProcessCalculus.walsh_summand_cancellation_not_enacted_occurrence",
+        "Chalmers.EnactedProcessCalculus.phase_echo_actual_vs_projected_gap",
+        "Chalmers.EnactedProcessCalculus.branch_flag_preserves_visibility_vs_which_way_erasure",
+        "Chalmers.EnactedProcessCalculus.clock_record_visibility_exact_angles",
+        "Chalmers.EnactedProcessCalculus.backward_closure_stabilizes_le_codim",
+        "Chalmers.EnactedProcessCalculus.two_qubit_cnot_pullback_exits_local_subspace",
+        "Chalmers.EnactedProcessCalculus.mMul_assoc",
+        "Chalmers.EnactedProcessCalculus.mId_mul",
+        "Chalmers.EnactedProcessCalculus.mMul_id",
+        "Chalmers.EnactedProcessCalculus.mMul_zero",
+        "Chalmers.EnactedProcessCalculus.mZero_mul",
+        "Chalmers.EnactedProcessCalculus.mMul_sub",
+        "Chalmers.EnactedProcessCalculus.mSub_mul",
+        "Chalmers.EnactedProcessCalculus.linear_continuation_defect_factorization_and_covariance",
+        "Chalmers.EnactedProcessCalculus.defect_depends_on_reconstruction_section",
+        "Chalmers.EnactedProcessCalculus.marginal_product_nonlinear_yet_locally_covariant",
+        "Chalmers.EnactedProcessCalculus.active_syndrome_repair_sustains_capacity_vs_passive_trace",
+        "Chalmers.EnactedProcessCalculus.repPerm3_id",
+        "Chalmers.EnactedProcessCalculus.repPerm3_comp",
+        "Chalmers.EnactedProcessCalculus.nonabelian_transport_commutator_lost_in_abelian_shadow",
+        "Chalmers.EnactedProcessCalculus.enacted_process_joint_gauge_invariance",
+        "Chalmers.EnactedProcessCalculus.five_way_transport_diagnostic_separation",
+        "Chalmers.EnactedProcessCalculus.coupled_stiffness_action_vs_zero_stiffness_degeneracy",
+        "Chalmers.EnactedProcessCalculus.branching_fission_not_equivalence",
+        "Chalmers.EnactedProcessCalculus.merge_origin_recovery_iff_retained",
+        "Chalmers.EnactedProcessCalculus.report_copy_vs_fresh_use_occurrence",
+        "Chalmers.EnactedProcessCalculus.freeze_thaw_vs_transcript_reload_separation",
+        "Chalmers.EnactedProcessCalculus.scalar_summary_collides_adverbial_modes"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.gaussInt_ext",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.gVec4_ext",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.gMat4_ext",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.cnotQW_involutive",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.cnotQW_eq_conjMat4",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.cnot_echo_endpoint_identity_and_intermediate_collision",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.disjoint_swap_preserves_incidence_and_channel",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.walsh_summand_cancellation_not_enacted_occurrence",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.phase_echo_actual_vs_projected_gap",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.branch_flag_preserves_visibility_vs_which_way_erasure",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.clock_record_visibility_exact_angles",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.backward_closure_stabilizes_le_codim",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.two_qubit_cnot_pullback_exits_local_subspace",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.mMul_assoc",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.mId_mul",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.mMul_id",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.mMul_zero",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.mZero_mul",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.mMul_sub",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.mSub_mul",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.linear_continuation_defect_factorization_and_covariance",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.defect_depends_on_reconstruction_section",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.marginal_product_nonlinear_yet_locally_covariant",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.active_syndrome_repair_sustains_capacity_vs_passive_trace",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.repPerm3_id",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.repPerm3_comp",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.nonabelian_transport_commutator_lost_in_abelian_shadow",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.enacted_process_joint_gauge_invariance",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.five_way_transport_diagnostic_separation",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.coupled_stiffness_action_vs_zero_stiffness_degeneracy",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.branching_fission_not_equivalence",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.merge_origin_recovery_iff_retained",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.report_copy_vs_fresh_use_occurrence",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.freeze_thaw_vs_transcript_reload_separation",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.EnactedProcessCalculus.scalar_summary_collides_adverbial_modes",
+          "axioms": []
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.EnactedProcessCalculus.gaussInt_ext' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.gVec4_ext' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.gMat4_ext' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.cnotQW_involutive' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.cnotQW_eq_conjMat4' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.cnot_echo_endpoint_identity_and_intermediate_collision' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.disjoint_swap_preserves_incidence_and_channel' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.walsh_summand_cancellation_not_enacted_occurrence' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.phase_echo_actual_vs_projected_gap' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.branch_flag_preserves_visibility_vs_which_way_erasure' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.clock_record_visibility_exact_angles' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.backward_closure_stabilizes_le_codim' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.two_qubit_cnot_pullback_exits_local_subspace' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.mMul_assoc' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.mId_mul' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.mMul_id' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.mMul_zero' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.mZero_mul' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.mMul_sub' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.mSub_mul' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.linear_continuation_defect_factorization_and_covariance' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.defect_depends_on_reconstruction_section' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.marginal_product_nonlinear_yet_locally_covariant' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.active_syndrome_repair_sustains_capacity_vs_passive_trace' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.repPerm3_id' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.repPerm3_comp' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.nonabelian_transport_commutator_lost_in_abelian_shadow' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.enacted_process_joint_gauge_invariance' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.five_way_transport_diagnostic_separation' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.coupled_stiffness_action_vs_zero_stiffness_degeneracy' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.EnactedProcessCalculus.branching_fission_not_equivalence' depends on axioms: [propext]",
+        "'Chalmers.EnactedProcessCalculus.merge_origin_recovery_iff_retained' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.report_copy_vs_fresh_use_occurrence' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.freeze_thaw_vs_transcript_reload_separation' does not depend on any axioms",
+        "'Chalmers.EnactedProcessCalculus.scalar_summary_collides_adverbial_modes' does not depend on any axioms"
+      ]
+    },
+    {
+      "module": "FiniteProjection",
+      "source_path": "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
+      "sha256": "f038b22d4aa9b7501667bb5fae0858064fe2a3576b28da8cb8e2fe5a38a5c979",
+      "command": "lean experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
+      "exit_code": 0,
+      "imports": [
+        "Std"
+      ],
+      "theorem_count": 6,
+      "theorems": [
+        "FiniteProjection.report_shape",
+        "FiniteProjection.action_marginals",
+        "FiniteProjection.equal_reports",
+        "FiniteProjection.stabilizer_values",
+        "FiniteProjection.no_stabilizer_from_report",
+        "FiniteProjection.future_factors_iff"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "FiniteProjection.report_shape",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "FiniteProjection.action_marginals",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "FiniteProjection.equal_reports",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "FiniteProjection.stabilizer_values",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "FiniteProjection.no_stabilizer_from_report",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "FiniteProjection.future_factors_iff",
+          "axioms": []
+        }
+      ],
+      "print_axioms_stdout": [
+        "'FiniteProjection.report_shape' depends on axioms: [propext]",
+        "'FiniteProjection.action_marginals' depends on axioms: [propext]",
+        "'FiniteProjection.equal_reports' depends on axioms: [propext]",
+        "'FiniteProjection.stabilizer_values' depends on axioms: [propext]",
+        "'FiniteProjection.no_stabilizer_from_report' depends on axioms: [propext]",
+        "'FiniteProjection.future_factors_iff' does not depend on any axioms"
       ]
     }
   ]

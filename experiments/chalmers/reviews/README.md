@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-This document records (1) the initial cross-model mathematical reviews of the v1 Chalmers draft, (2) the Wave 2–6 adversarial red-team audit across [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md) (`46` failure modes), (3) the live cross-family Proposal Fidelity Protocol (PFP) Symbol-Game countermodel harvest, and (4) the Wave 4–6 remediations of PR #492 Round 1, Round 2, and Round 3 reviews.
+This document records (1) the initial cross-model mathematical reviews of the v1 Chalmers draft, (2) the Wave 2–7 adversarial red-team audit across [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md) (`54` failure modes), (3) the live cross-family Proposal Fidelity Protocol (PFP) Symbol-Game countermodel harvest across [`../packets/`](../packets/enacted_process_presentation_audit.yaml), and (4) the Wave 4–7 remediations and action-phase program integration.
 
 ---
 
@@ -75,10 +75,11 @@ Live Symbol-Game dispatches on [`../packets/chalmers_stalk_adversary.yaml`](../p
 
 - **Wave 2A–6 algebraic/protocol receipt:** [`../evidence/unified_ghz_bell_probe_receipt.json`](../evidence/unified_ghz_bell_probe_receipt.json)
 - **Wave 2B–6 transducer/freshness/non-collapse receipt:** [`../evidence/self_awareness_revision_audit_receipt.json`](../evidence/self_awareness_revision_audit_receipt.json)
-- **Wave 2C–6 standalone Lean `4.33.0` receipt (`87` theorems):** [`../evidence/unified_lean4_receipt.json`](../evidence/unified_lean4_receipt.json)
-- **Wave 3–6 unified package gate receipt:** [`../evidence/unified_package_receipt.json`](../evidence/unified_package_receipt.json)
+- **Wave 7 sustained difference & action-phase calculus receipt (`PI-01..06`, `SD-01..08`, [`../packets/enacted_process_presentation_audit.yaml`](../packets/enacted_process_presentation_audit.yaml)):** [`../evidence/sustained_difference_calculus_receipt.json`](../evidence/sustained_difference_calculus_receipt.json)
+- **Wave 2C–7 standalone Lean `4.33.0` receipt (`128` theorems across `5` files):** [`../evidence/unified_lean4_receipt.json`](../evidence/unified_lean4_receipt.json)
+- **Wave 3–7 unified package gate receipt:** [`../evidence/unified_package_receipt.json`](../evidence/unified_package_receipt.json)
 
-1. **What this review summary supports:** Independent multi-model mathematical scrutiny, `46` explicit red-team antibodies, PR #492 Round 1–3 remediations, and live cross-family PFP countermodel mining shaped and verified the consolidated equations, causal fences, Lean `4.33.0` theorems (`87` total), and scope boundaries in `experiments/chalmers/`.
+1. **What this review summary supports:** Independent multi-model mathematical scrutiny, `54` explicit red-team antibodies (`AB-PHYS-01..15`, `AB-WAVE2-01..09`, `AB-PHEN-01..12`, `AB-GOV-01..04`, `AB-MINED-01..06`, `AB-SD-01..08`), PR #492 Round 1–3 remediations, live cross-family PFP countermodel mining, and Wave 7 presentation-level adversarial framing shaped and verified the consolidated equations, causal fences, Lean `4.33.0` theorems (`128` total), and scope boundaries in `experiments/chalmers/`.
 2. **What this review summary does not support:** Clearing adversarial review and formal verification gates does not substitute for empirical human/hardware data or resolve the modal status of `Proposition 2`'s dark copy.
-3. **The narrowest defensible claim:** Every documented mathematical, causal, copy-lineage, dyadic-channel, lexical, and mimic-inflation failure mode in [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md) is matched by an explicit theorem, exact zero-float Python assertion, or automated Claim Hygiene gate in [`../code/python/check_unified_package.py`](../code/python/check_unified_package.py).
-4. **The next test needed:** Re-run `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history` in clean read-only mode to confirm zero regressions across Wave 1–6 artifacts.
+3. **The narrowest defensible claim:** Every documented mathematical, causal, copy-lineage, dyadic-channel, lexical, presentation-level, and mimic-inflation failure mode in [`../docs/antibody_catalog.md`](../docs/antibody_catalog.md) is matched by an explicit theorem, exact zero-float Python assertion, or automated Claim Hygiene gate in [`../code/python/check_unified_package.py`](../code/python/check_unified_package.py).
+4. **The next test needed:** Re-run `py -3.12 experiments/chalmers/code/python/check_unified_package.py --verify-history` in clean read-only mode to confirm zero regressions across Wave 1–7 artifacts.

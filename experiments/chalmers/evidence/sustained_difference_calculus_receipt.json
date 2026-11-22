@@ -1,0 +1,132 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.sustained_difference_calculus.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-22T06:32:13+00:00",
+  "generation_command": "py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py --write-receipt experiments/chalmers/evidence/sustained_difference_calculus_receipt.json",
+  "command": "py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py -v",
+  "python_version": "3.12.10",
+  "arithmetic_domain": "exact_int_bool_fraction_qsqrt2_qsqrt2i_only",
+  "zero_float_ast_verified": true,
+  "source_path": "experiments/chalmers/code/python/sustained_difference_calculus.py",
+  "source_sha256": "36b2c9d4afc64fe50f59e86ea90bf8b3f6af0a7e8953b3c393c178eae7c6c4d4",
+  "generation_tests_run": 6,
+  "generation_tests_passed": 6,
+  "generation_test_names": [
+    "test_advance1_echo_and_presentation_hierarchy",
+    "test_advance2_unified_three_qubit_phase_record_clock_carrier",
+    "test_advance3_target_a_backward_span_and_target_b_defect",
+    "test_advance4_and_5_enacted_process_transport_and_coupled_action",
+    "test_advance6_participant_continuity_and_adverbial_binding",
+    "test_zero_float_and_test_hygiene_ast"
+  ],
+  "post_write_binding_check": {
+    "function": "verify_receipt_file",
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "command": "py -3.12 experiments/chalmers/code/python/sustained_difference_calculus.py -v",
+    "executed_during_generation": false,
+    "total_test_count": 8,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default"
+    ],
+    "all_test_names": [
+      "test_advance1_echo_and_presentation_hierarchy",
+      "test_advance2_unified_three_qubit_phase_record_clock_carrier",
+      "test_advance3_target_a_backward_span_and_target_b_defect",
+      "test_advance4_and_5_enacted_process_transport_and_coupled_action",
+      "test_advance6_participant_continuity_and_adverbial_binding",
+      "test_receipt_binding_when_present",
+      "test_write_receipt_custom_path_with_stale_default",
+      "test_zero_float_and_test_hygiene_ast"
+    ]
+  },
+  "audit_summary": {
+    "advance1": {
+      "pauli_basis_preserved_by_cnot_echo": 16,
+      "zz_idle_vs_echo_mid": [
+        "0",
+        "1"
+      ],
+      "disjoint_3q_linearizations_matched": 6,
+      "overlapping_same_site_commutes": false,
+      "c5_bridge_q_le_2_entries": 180,
+      "c5_plus1_to_minus1_stabilizers_all_flipped": true
+    },
+    "advance2": {
+      "phase_echo_y_q_actual_vs_projected_vs_classical": [
+        "1",
+        "0",
+        "0"
+      ],
+      "branch_flag_visibility_sq": "1",
+      "which_way_local_visibility_sq": "0",
+      "which_way_joint_contrast": "1",
+      "clock_six_angles_v_sq": {
+        "0": "1",
+        "pi/4": "1/2 + (1/4)*sqrt(2)",
+        "pi/3": "3/4",
+        "pi/2": "1/2",
+        "2pi/3": "1/4",
+        "pi": "0"
+      },
+      "flat_vs_curved_v_sq_collision": "1/2"
+    },
+    "advance3": {
+      "backward_closure_z_dims": [
+        2
+      ],
+      "backward_closure_partial_dims": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "backward_closure_partial_steps": 3,
+      "backward_closure_full_dims": [
+        2,
+        3,
+        5,
+        9,
+        13,
+        15,
+        16
+      ],
+      "backward_closure_full_steps": 6,
+      "codimension_bound_14_respected": true,
+      "linear_defect_rank": 2,
+      "linear_defect_gauge_covariant": true,
+      "section_sensitivity_distinct": true,
+      "pi_nonlinear_yet_locally_covariant": true,
+      "active_vs_passive_score": [
+        "1",
+        "1/2"
+      ]
+    },
+    "advance4_5": {
+      "s3_rep_homomorphism_pairs_checked": 36,
+      "enacted_local_process_components": 6,
+      "s3_commutator_non_id_shadow_zero": true,
+      "five_way_transport_distinct_signatures": 5,
+      "coupled_action_k_star_species_a": "7/2",
+      "coupled_action_k_star_species_b": "2",
+      "alpha_zero_dichotomy_verified": true
+    },
+    "advance6": {
+      "merge_recoverable_vs_blocked_of_16": [
+        4,
+        12
+      ],
+      "token_2state_reread_separations": 0,
+      "enacted_locus_reread_vs_fresh": [
+        1,
+        2
+      ],
+      "freeze_thaw_separates_from_reload": true,
+      "adverbial_3modes_2scalar_all_collide": true
+    }
+  }
+}
