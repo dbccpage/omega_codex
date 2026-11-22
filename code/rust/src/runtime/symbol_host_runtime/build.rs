@@ -16,7 +16,7 @@
 //!
 //! AuthorityEffect: None.
 
-include!("../../../core/contracts/build_support/contract_shapes_build.rs");
+include!("../../core/contracts/build_support/contract_shapes_build.rs");
 
 fn main() {
     if let Err(error) = census_runtime_contracts("engine_symbol_host_runtime") {
