@@ -125,6 +125,7 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
     "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
@@ -140,6 +141,7 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/monograph_completion_plan.md",
 )
 
 TRACKED_PACKAGE_FILES = (
@@ -159,6 +161,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
     "experiments/chalmers/docs/Chalmers_condensed.md",
@@ -1265,6 +1268,7 @@ def write_package_receipt_atomic(
     with tempfile.NamedTemporaryFile(
         mode="w",
         encoding="utf-8",
+        newline="\n",
         dir=receipt_path.parent,
         prefix=f".{receipt_path.name}.",
         suffix=".tmp",
