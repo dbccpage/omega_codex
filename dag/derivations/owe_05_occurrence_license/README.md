@@ -41,8 +41,8 @@ Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are
 | 7 | 2027-01-08 | Search the OWE-02 and DER-14100 routes for a construction of a split. Return a dependency trace ending at its first supplied witness or an earlier rule. |
 | 8 | 2027-01-15 | Decide whether either interpretation from week 4 violates an earlier rule. Remove invalid examples. Advance a positive candidate only with its rule and provenance written down. |
 | 9 | 2027-01-22 | Encode the common receipt interface and the two interpretations in Lean, using the existing literal and occurrence types. |
-| 10 | 2027-01-29 | Prove equality of the observable receipt traces under the retained operations, or exhibit the shortest authorized observation that separates them. |
-| 11 | 2027-02-05 | Test a candidate licence on empty, singleton, two-occupant and duplicated-fiber carriers. Save the smallest false acceptance. |
+| 10 | 2027-01-29 | Prove equality of the observable receipt traces under the retained operations, or exhibit an authorized observation that separates them. A shortest claim requires a cost measure and a bound over the allowed traces. |
+| 11 | 2027-02-05 | Test a candidate licence on empty, singleton, two-occupant and duplicated-fiber carriers. Save the smallest false acceptance found, with carrier size and search range. |
 | 12 | 2027-02-12 | Prove exchange invariance for the candidate or show which rule singles out one end. Keep that term explicit. |
 | 13 | 2027-02-19 | Review the candidate against the singleton obstruction. Continue the construction only if it derives the split. Otherwise fix the precise signature for an underdetermination theorem. |
 | 14 | 2027-02-26 | On the positive route derive distinctness. On the negative route prove that the split expansion has an unordered occurrence and the singleton expansion has none. |
@@ -57,7 +57,7 @@ Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are
 | 23 | 2027-04-30 | Replay the narrow Lean proof and Rust controls from a clean checkout. Record revision, commands, source hashes, verdicts and proof dependencies. |
 | 24 | 2027-05-07 | Have a reader reconstruct the licence or the separating pair from the shared terms alone. Resolve any extra choice the reader had to make. |
 | 25 | 2027-05-14 | Write the proposed DAG evidence with an implication for each supplied term. Mark any claim about actual arrival as requiring a performed receipt. |
-| 26 | 2027-05-21 | Deliver the exchange-invariant construction, the verified countermodel on a named interface, or the first unproved inference with its smallest failing case. Recommend a DAG status only on that evidence. |
+| 26 | 2027-05-21 | Deliver the exchange-invariant construction, the verified countermodel on a named interface, or the first unproved inference with a replayable failing case. Recommend a DAG status only on that evidence. |
 
 ## Six-month decision
 

@@ -17,7 +17,7 @@ The [task graph](jobs.json) contains the 32 mathematical tasks and six PFP integ
 From this folder, print the source packet and terms for one task with:
 
 ```sh
-jq --arg id '05-C' '
+jq -e --arg id '05-C' '
   . as $graph | .jobs[] | select(.id == $id)
   | . + {contract: ($graph.source_groups[.source_group]
     | .sources |= map(. as $key | $graph.sources[$key]))}
@@ -25,7 +25,7 @@ jq --arg id '05-C' '
 ```
 
 1. Freeze the carrier, source pins, supplied terms, observations and allowed operations, comparison class, target and equality. For each term cite its owner and mark it source-derived, supplied, proposed or unresolved. Keep the root contract and its digest with every attempt. Change one search choice per child. Changing a premise or observation starts a new contract.
-2. Read the named controls. Record which were inspected and which were replayed. For each incoming edge check the actual artifact and carry forward every unresolved term. An inventory can unlock conditional work. An unverified premise cannot unlock a claim that needs it. A proof on Thread still needs a realization in X. A finite table equivalence still needs an encoding to cover a larger domain.
+2. Read the named controls. Record which were inspected and which were replayed. For each incoming edge check the actual artifact and carry forward every unresolved term. Cross-program jobs also list required input artifacts. Bind the selected mathematical leaf and its sources as well as the PFP sources. An absent artifact leaves the job pending. An inventory can unlock conditional work. An unverified premise cannot unlock a claim that needs it. A proof on Thread still needs a realization in X. A finite table equivalence still needs an encoding to cover a larger domain.
 3. Try one proposal, one independent challenge and at most one repair, with at most two child tasks. Record the measured usage and spend, or leave them unknown. On a repeat of the same missing premise without a new artifact, stop. If reduced, replay the witness after each edit and report the search class and size measure. Use “smallest found” until a bound or exhaustive search establishes minimality.
 4. Return the task ID, pins, exact claim, ledger, observations, comparison class, artifact, falsifier result, remaining terms and one justified next task or a terminal reason. Record schema validity separately from the checker name, version, command, inputs, outcome and claim it covers. For a kernel result retain the statement and its axiom dependencies. Distinguish a construction on supplied terms, a selector from earlier terms and a measurement reading.
 
@@ -64,8 +64,8 @@ The PFP entries propose a portable workflow at revision `7f3eb7d14e7a02b032844f3
 | PFP-B · Challenge | With a concrete candidate and the same contract, try its advertised falsifier and a different one. Independently verify both memberships for a separating pair. |
 | PFP-C · Reduce | With a checked obstruction, shrink one element at a time. Declare the ordering on carrier size, rules and observations. Replay after every accepted edit. |
 | PFP-D · Formalize | With a scoped statement and dependencies, match a kernel receipt to the exact claim. Model agreement and schema validation have their own recorded outcomes. |
-| PFP-E · Propose a guard | With an independently checked failure, draft an answer-free constraint scoped to the task and source. Keep a failing case, a valid conditional result and content-distinct held-out cases. The configured external review and promotion procedure owns activation. |
-| PFP-F · Test loading | After PFP-E, compare a baseline and a treatment on unseen variants with equal reader configuration and budgets. Bind the actual loaded prompt bytes to each fresh reply and host verdict. Test a changed claim, a clean conditional case and fresh-process replay. Report false rejections, accepted artifacts, unresolved cases and measured spend. |
+| PFP-E · Propose a guard | With an independently checked failure, draft an answer-free constraint scoped to the task and source. Keep a failing case and a valid conditional result. Reserve content-distinct held-out cases with an evaluator independent of the rule author. The configured external review and promotion procedure owns activation. |
+| PFP-F · Test loading | After PFP-E and permission to load the candidate through the configured trial path, compare a baseline and a treatment on unseen variants with equal reader configuration and budgets. Bind the actual loaded prompt bytes to each fresh reply and host verdict. Test a changed claim, a clean conditional case and fresh-process replay. Report false rejections, accepted artifacts, unresolved cases and measured spend. |
 
 A coverage guard should flag an inference about an unseen occupant while allowing transfer with explicit coverage and report preservation. A sector guard should flag an extension to the whole tensor carrier while allowing the symmetric-sector identity. These are candidates for test design. WF26's existing oracle recognizes its own polynomial failure classes. Its use on these tasks needs a domain predicate. A prompt-family repair also requires external acceptance and an exact residual.
 

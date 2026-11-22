@@ -188,7 +188,8 @@
       "deliverable": "A declaration-and-line dependency ledger, with one unresolved source edge.",
       "check": "Read the declaration types and mark every introduced field.",
       "falsifier": "A supposedly derived distinction is already a constructor field or theorem hypothesis.",
-      "stop": "One unresolved edge; do not redesign the whole chain."
+      "stop": "One unresolved edge; do not redesign the whole chain.",
+      "follow_up": "Try a model pair under the frozen contract."
     },
     {
       "id": "05-B",
@@ -201,7 +202,8 @@
       "deliverable": "A checked same-signature separating pair, or an authorized distinguishing observation (include a lower bound if claiming shortest).",
       "check": "Evaluate all shared operations in both interpretations and compare the allowed traces.",
       "falsifier": "One model violates a retained premise, or an allowed observation distinguishes the alleged equal traces.",
-      "stop": "Pair, separator, or first unverified model obligation."
+      "stop": "Pair, separator, or first unverified model obligation.",
+      "follow_up": "Use any separator to identify the next visible field to audit."
     },
     {
       "id": "05-C",
@@ -214,7 +216,8 @@
       "deliverable": "One forward bridge theorem and a finite missing-coverage counterexample.",
       "check": "Use indexed uniqueness and lift arbitrary X occupants by surjectivity. Evaluate the uncovered-third-occupant mutant.",
       "falsifier": "Accepted bits [false,true] cover only a,b of {a,b,c}, whose reports are false,true,false.",
-      "stop": "Bridge and counterexample; no replacement receipt framework."
+      "stop": "Bridge and counterexample; no replacement receipt framework.",
+      "follow_up": "Remove one transfer premise in 05-E."
     },
     {
       "id": "05-D",
@@ -227,7 +230,8 @@
       "deliverable": "The exact selector premise or a scoped equivariance obstruction.",
       "check": "Transport the actual input and output through the swap and test equivariance.",
       "falsifier": "Complement the report while holding fixed only the data declared unordered.",
-      "stop": "One selector premise or obstruction; do not claim all selection is impossible."
+      "stop": "One selector premise or obstruction; do not claim all selection is impossible.",
+      "follow_up": "Test the source of the first orientation-bearing datum."
     },
     {
       "id": "05-E",
@@ -241,7 +245,8 @@
       "deliverable": "An ablation table with witnesses, checked scope and size measure.",
       "check": "Replay the retained licence predicate on every named finite case before and after removing a premise.",
       "falsifier": "A new premise merely repackages the target occurrence, endpoints or full coverage without a source.",
-      "stop": "One tested sufficient premise set; claim minimality only over an exhaustively checked class."
+      "stop": "One tested sufficient premise set; claim minimality only over an exhaustively checked class.",
+      "follow_up": "Return the first premise whose provenance is still open."
     },
     {
       "id": "05-F",
@@ -254,7 +259,8 @@
       "deliverable": "Three distinct obligations, the triangle control, and a conditional bridge or countermodel for each.",
       "check": "Enumerate the eight Boolean colourings and test single-valued partner descent on the three edges.",
       "falsifier": "No local collapse holds on the triangle, but no Boolean coloring separates all edges and a has two proposed partners.",
-      "stop": "Do not infer global orientation or partner descent from local distinctness alone."
+      "stop": "Do not infer global orientation or partner descent from local distinctness alone.",
+      "follow_up": "Test one proposed gluing condition against the triangle."
     },
     {
       "id": "10-A",
@@ -265,7 +271,8 @@
       "deliverable": "A specification ledger with attribution and unresolved decisions.",
       "check": "Compare each quoted obligation with its owner and type-check proposed domains/codomains separately.",
       "falsifier": "A proposed target is attributed to an absent source statement, or profile equality becomes state equality.",
-      "stop": "A reviewable specification, not a proof of an invented full-discharge target."
+      "stop": "A reviewable specification, not a proof of an invented full-discharge target.",
+      "follow_up": "Take the first specified target in 10-B through 10-E."
     },
     {
       "id": "10-B",
@@ -278,7 +285,8 @@
       "deliverable": "One source-justified extension lemma or the first missing generation premise.",
       "check": "Check reachability, observational preservation and freshness from the proposed step.",
       "falsifier": "Duplicate labels, identified fine lifts, overlapping probes, or Fin(n+1) introduced solely by the output type.",
-      "stop": "One extension step; no unearned infinite growth conclusion."
+      "stop": "One extension step; no unearned infinite growth conclusion.",
+      "follow_up": "Try iterating the one-step extension while preserving reachability."
     },
     {
       "id": "10-C",
@@ -291,7 +299,8 @@
       "deliverable": "Source provenance for one selecting premise, or a surviving alternative tower.",
       "check": "Apply the mixed-tower lemmas at an arbitrary cutoff and compare element orders at size four.",
       "falsifier": "A mixed dyadic/triadic tower; a binary vector group whose four-element stage has no element of order four.",
-      "stop": "Selector or alternative, without reproving existing conditional doubling results."
+      "stop": "Selector or alternative, without reproving existing conditional doubling results.",
+      "follow_up": "Audit the remaining topology in 10-F."
     },
     {
       "id": "10-D",
@@ -304,7 +313,8 @@
       "deliverable": "One new implication on X with its premise ledger, or a countermodel.",
       "check": "Match the proposed rule to the premises of closed_iff_onto and test on integer_control.",
       "falsifier": "Integer states satisfy the proposed rule but miss inverse-three; alternatively the rule simply restates surjectivity.",
-      "stop": "The first unsupported implication on X."
+      "stop": "The first unsupported implication on X.",
+      "follow_up": "Check whether the proposed realizer returns to X in 10-E."
     },
     {
       "id": "10-E",
@@ -317,7 +327,8 @@
       "deliverable": "A valid realization bridge, or a typed account of why completing answers does not realize states in X.",
       "check": "Type-check the codomain of the constructed limit and test the inverse-three thread.",
       "falsifier": "The prefix (1,3,3,11) is realizable by 11, but all inverse-three prefixes together would force an integer m with 3m=1.",
-      "stop": "The carrier boundary; do not replace X by Thread and claim the original target."
+      "stop": "The carrier boundary; do not replace X by Thread and claim the original target.",
+      "follow_up": "Trace the first missing return map to the earlier system."
     },
     {
       "id": "10-F",
@@ -331,7 +342,8 @@
       "deliverable": "One conditional theorem plus the exact additional topology or realization premise.",
       "check": "Compare restrictions to finite subgroups and exhibit an open-set or convergence distinction on the union.",
       "falsifier": "The same finite-stage topologies extend to different topologies on the union; an algebraic colimit is cited as a topological colimit.",
-      "stop": "The first missing selection law; no geometric upgrade."
+      "stop": "The first missing selection law; no geometric upgrade.",
+      "follow_up": "Record the extra topology term for the week-13 comparison."
     },
     {
       "id": "350-A",
@@ -342,7 +354,8 @@
       "deliverable": "The existing soundness statement, fixed rule theory, and first missing semantic obligation.",
       "check": "Apply check_sound to the fixed rules. Test a nonisomorphism using an explicitly added rule as a control.",
       "falsifier": "Inject one source-to-target rule for two nonisomorphic presentations and observe that arbitrary reach then becomes trivial.",
-      "stop": "A fixed rule contract or NEEDS_TERM; do not invent an R7 language silently."
+      "stop": "A fixed rule contract or NEEDS_TERM; do not invent an R7 language silently.",
+      "follow_up": "Enumerate the maps in 350-B or interpret one eligible primitive in 350-C."
     },
     {
       "id": "350-B",
@@ -355,7 +368,8 @@
       "deliverable": "Full map witnesses and exact counts 1,2,2, or the first mismatch.",
       "check": "Enumerate both bijections and check the binary readout and zero predicate on their entire domains.",
       "falsifier": "XOR identity/flip collapse; the spare-symbol swap is lost; zero is checked only on the binary readout image.",
-      "stop": "A count without the maps is insufficient."
+      "stop": "A count without the maps is insufficient.",
+      "follow_up": "Use these map witnesses in 350-D once a primitive interpretation exists."
     },
     {
       "id": "350-C",
@@ -368,7 +382,8 @@
       "deliverable": "One sound composition lemma with primitive semantic dependencies.",
       "check": "Compose retained words, verify matching endpoints and check the claimed interpretation against run_append.",
       "falsifier": "Mismatched middle endpoints, reversed order, or a nonexistent inverse.",
-      "stop": "Lemma or first missing primitive interpretation."
+      "stop": "Lemma or first missing primitive interpretation.",
+      "follow_up": "Use the interpreted primitives in 350-D with the finite controls."
     },
     {
       "id": "350-D",
@@ -382,7 +397,8 @@
       "deliverable": "One finite round-trip theorem with an inventory of any added rules.",
       "check": "Check D(E(i)) pointwise on both complete finite maps.",
       "falsifier": "Independent relabeling, spare readout swaps, malformed inverse tables, or acceptance obtained from a target-specific new rule.",
-      "stop": "The finite-domain result or smallest rejected table."
+      "stop": "The finite-domain result or smallest rejected table.",
+      "follow_up": "Attempt the certificate round trip in 350-E."
     },
     {
       "id": "350-E",
@@ -395,7 +411,8 @@
       "deliverable": "A joining derivation or a precise missing-relation witness.",
       "check": "Exhibit a derivation from the declared relations and verify whiskering preserves it.",
       "falsifier": "Equal transport maps with no available derivable join; or a quotient that collapses the distinct XOR loops.",
-      "stop": "One relation gap; do not call equality of interpretations a proved native completeness theorem."
+      "stop": "One relation gap; do not call equality of interpretations a proved native completeness theorem.",
+      "follow_up": "Take the resulting congruence to the domain audit in 350-F."
     },
     {
       "id": "350-F",
@@ -409,7 +426,8 @@
       "deliverable": "A finite theorem and explicit extension obligations, or a source-bound obstruction.",
       "check": "Compare both round trips and their domain with the Cubical statement and its host dependencies.",
       "falsifier": "An arbitrary set replaces an enumerated carrier without an encoder, or nontrivial paths collapse into proof equality.",
-      "stop": "The stated domain; full OWE closure requires the original judgment and scope."
+      "stop": "The stated domain; full OWE closure requires the original judgment and scope.",
+      "follow_up": "Record the first unencoded class or missing R7 rule."
     },
     {
       "id": "10601-A",
@@ -420,7 +438,8 @@
       "deliverable": "One common interface and model-by-premise verification table.",
       "check": "Check a model-by-premise table for common preparations, interventions and observations.",
       "falsifier": "A selector type already contains rank one, Q(i), unit edges or the target quadratic norm.",
-      "stop": "The first unmatched premise. A numerical contrast alone is not an upstream obstruction."
+      "stop": "The first unmatched premise. A numerical contrast alone is not an upstream obstruction.",
+      "follow_up": "Choose the disputed architectural term and take the corresponding task B through F."
     },
     {
       "id": "10601-B",
@@ -433,7 +452,8 @@
       "deliverable": "Exact matrices, state vectors and conservation receipts.",
       "check": "Compute all ten columns using rationals and test both matrix products against the identity.",
       "falsifier": "A wrong coin sign, wrong wrapped index, or operator that preserves only the selected input.",
-      "stop": "First failing matrix entry or exact finite pass; no floating-point tolerance."
+      "stop": "First failing matrix entry or exact finite pass; no floating-point tolerance.",
+      "follow_up": "Compare graph extractions in 10601-G."
     },
     {
       "id": "10601-C",
@@ -446,7 +466,8 @@
       "deliverable": "An observational-equivalence theorem or the exact allowed distinguishing operation.",
       "check": "Induct on t in the intertwining identity, then test each allowed intervention on the embedded subspace.",
       "falsifier": "A source-authorized preparation in the second component, or an explicit source term requiring reachability or minimality.",
-      "stop": "The restricted-interface verdict; do not claim both models satisfy unaudited upstream rules."
+      "stop": "The restricted-interface verdict; do not claim both models satisfy unaudited upstream rules.",
+      "follow_up": "Audit the first source operation claimed to reach the hidden sector."
     },
     {
       "id": "10601-D",
@@ -459,7 +480,8 @@
       "deliverable": "A conditional general lemma and an exact hypothesis list.",
       "check": "Expand the extreme autocorrelation on the declared support and check wraparound at p=3,4.",
       "falsifier": "p3/p4 wrap aliases, zero-divisor coefficients, noninjective involution, or a missing unitarity premise.",
-      "stop": "The algebraic lemma or first missing hypothesis; architecture selection remains separate."
+      "stop": "The algebraic lemma or first missing hypothesis; architecture selection remains separate.",
+      "follow_up": "Check the first period where extreme taps alias."
     },
     {
       "id": "10601-E",
@@ -472,7 +494,8 @@
       "deliverable": "q=w|z|² conditional on explicit premises, plus a calibration and nonquadratic control.",
       "check": "Compare quadratic coefficients over the declared ordered scalar field, then test rescaling.",
       "falsifier": "Two positive scales remain when q(1)=1 is absent; conservation alone also admits sum |f|⁴ or max |f|².",
-      "stop": "The conditional norm classification, with provenance for every selecting term."
+      "stop": "The conditional norm classification, with provenance for every selecting term.",
+      "follow_up": "Trace the first source for quadraticity or calibration."
     },
     {
       "id": "10601-F",
@@ -485,7 +508,8 @@
       "deliverable": "A separating allowed experiment or a restricted observational-equivalence statement, with the metric scale ledger.",
       "check": "Interpret generated coefficients under extension and compare all authorized observations and length readings.",
       "falsifier": "A unique ambient field or unit edge length is claimed despite identical permitted observations after extension or positive rescaling.",
-      "stop": "Generated structure versus ambient freedom; no uniqueness by stipulation."
+      "stop": "Generated structure versus ambient freedom; no uniqueness by stipulation.",
+      "follow_up": "Test one authorized observation under field extension or a length rescaling."
     },
     {
       "id": "10601-G",
@@ -494,11 +518,12 @@
       "requires": [
         "10601-B"
       ],
-      "task": "Generate the component-resolved and site-identified active graphs through two steps using the same extraction rule. Compute both cycle ranks. Locate the first same-component interference. Flip one internal sign in the step-two return state and compare current and next-step site masses. Relate the graph to its chosen tally without asserting a physical phase reading.",
+      "task": "Generate the component-resolved and site-identified active graphs through two steps using the same extraction rule. Compute both cycle ranks. Trace where distinct paths first contribute nonzero amplitudes to the same output component, extending one time step if needed. Flip one internal sign in the step-two return state and compare current and next-step site masses. Relate the graph to its chosen tally without asserting a physical phase reading.",
       "deliverable": "Both graphs, exact counts, phase-control vectors and the missing interpretation bridge.",
       "check": "Construct the two time-layered simple graphs and independently step the phase-flipped input.",
       "falsifier": "Distinct step-two components are treated as one coherent output amplitude, or equal current masses are assumed to determine future masses.",
-      "stop": "Extraction/closure verdict; a chosen graph tally is not automatically a measured phase."
+      "stop": "Extraction/closure verdict; a chosen graph tally is not automatically a measured phase.",
+      "follow_up": "Audit the first source term identifying a graph tally with a measured quantity."
     },
     {
       "id": "10702-A",
@@ -509,7 +534,8 @@
       "deliverable": "Rv_r=(r+1)v_(r+1) and Lv_r=(n−r+1)v_(r−1), with endpoint conventions and counting proofs.",
       "check": "Enumerate target-subset preimages, including both endpoints, then prove the general count.",
       "falsifier": "The two singleton-to-top routes at n=2 are collapsed into one.",
-      "stop": "The two multiplicity lemmas or smallest failed case."
+      "stop": "The two multiplicity lemmas or smallest failed case.",
+      "follow_up": "Use the counted flips in 10702-B or 10702-C."
     },
     {
       "id": "10702-B",
@@ -522,21 +548,22 @@
       "deliverable": "The squared norm identity, weighted counterexample and norm-provenance ledger.",
       "check": "Compute the binomial Gram diagonal, both norm ratios at n=2 and the adjoint test.",
       "falsifier": "Exchange-invariant weighting changes the upper coefficient squared from 2 to 8 and breaks the addition/deletion adjoint relation.",
-      "stop": "The finite norm result; no area interpretation."
+      "stop": "The finite norm result; no area interpretation.",
+      "follow_up": "Test Gram-preserving compression in 10702-D."
     },
     {
       "id": "10702-C",
       "title": "Build the integer Casimir bridge",
       "source_group": "owe10702",
       "requires": [
-        "10702-A",
-        "10702-B"
+        "10702-A"
       ],
       "task": "Set Kv_r=(2r−n)v_r and derive (4LR+K²+2K)v_r=n(n+2)v_r on the symmetric orbit-sum sector. Use 0≤r≤n, define k=2r−n, and prove its bounds and parity. Only the final adapter may reference AreaSpectrumLadder.ladder.",
       "deliverable": "A small formal statement, dependency list and doubled-label comparison.",
       "check": "Evaluate Q on orbit sums, including endpoints, and check parity before comparison with ladder.",
       "falsifier": "n=1,k=0 is admitted as a weight although it has the wrong parity.",
-      "stop": "The symmetric-sector bridge; the existing polynomial identity has a wider algebraic domain."
+      "stop": "The symmetric-sector bridge; the existing polynomial identity has a wider algebraic domain.",
+      "follow_up": "Use the n=2 sector check in 10702-E."
     },
     {
       "id": "10702-D",
@@ -550,7 +577,8 @@
       "deliverable": "A transport certificate for operators and norm in the compressed basis.",
       "check": "Compare embedding and compressed actions and verify equality of inner products with the inherited Gram matrix.",
       "falsifier": "Replace G by identity while retaining the raw coefficients; exhibit the n=2 failure.",
-      "stop": "Finite compression; no implicit orthonormalization or square roots."
+      "stop": "Finite compression; no implicit orthonormalization or square roots.",
+      "follow_up": "Test the same operators with the altered Gram matrix."
     },
     {
       "id": "10702-E",
@@ -563,18 +591,20 @@
       "deliverable": "A sector regression rejecting an all-tensor-state extension.",
       "check": "Apply Q directly to the n=2 symmetric and antisymmetric vectors.",
       "falsifier": "The antisymmetric vector is killed by R,L,K but is assigned the symmetric eigenvalue.",
-      "stop": "The guard and counterexample; no full representation classification."
+      "stop": "The guard and counterexample; no full representation classification.",
+      "follow_up": "Return the carrier restriction to the algebraic verdict."
     },
     {
       "id": "10702-F",
       "title": "Attack the area selector independently",
       "source_group": "owe10702",
       "requires": [],
-      "task": "Fix one-crossing/no-crossing records, orientation reversal, Casimir label C, positivity, monotonicity and calibration at C0=3/4. Compare A(C)=sqrt(C/C0) and B(C)=C/C0 through squared readings. Check every retained law and the disagreement at j=1. This task can run before the new ladder proof.",
+      "task": "Fix one-crossing/no-crossing records, orientation reversal, Casimir label C, zero on a miss and at spin zero, positivity on a crossing with j>0, monotonicity and calibration at C0=3/4. Compare A(C)=sqrt(C/C0) and B(C)=C/C0 through squared readings. Check every retained law and the disagreement at j=1. This task can run before the new ladder proof.",
       "deliverable": "An exact common signature and two valid, calibrated, distinct readings.",
       "check": "Evaluate the two squared readings at the same two spins and verify the retained crossing laws separately.",
       "falsifier": "An earlier allowed measurement law distinguishes the readings, or the comparison silently inserts A²=λC.",
-      "stop": "The underdetermination of this stated signature, not a universal impossibility claim."
+      "stop": "The underdetermination of this stated signature, not a universal impossibility claim.",
+      "follow_up": "Look for a distinguishing law in 10702-G."
     },
     {
       "id": "10702-G",
@@ -587,7 +617,8 @@
       "deliverable": "One source-grounded selector or the first missing measurement premise.",
       "check": "Trace a sourced measurement law and test its predictions on both calibrated readings.",
       "falsifier": "Area is defined to equal the desired function; one-point calibration or additive sums alone are claimed to select it.",
-      "stop": "The first unresolved selector; no semantic closure by definition."
+      "stop": "The first unresolved selector; no semantic closure by definition.",
+      "follow_up": "Return the missing measurement law or the scoped conditional result."
     },
     {
       "id": "PFP-A",
@@ -598,7 +629,11 @@
       "deliverable": "An adapter design with supported fields and typed missing-capability outcomes.",
       "check": "Compare the proposed mapping against pinned registry and runtime types, including absent values.",
       "falsifier": "An unknown registry name is accepted, a reader changes without a new node, or an unmeasured value becomes zero.",
-      "stop": "Record the reviewed field mapping or the first unsupported field and its effect on dispatch."
+      "stop": "Record the reviewed field mapping or the first unsupported field and its effect on dispatch.",
+      "follow_up": "Select an artifact and bind the matching challenge or replay task.",
+      "required_inputs": [
+        "A selected mathematical task ID, its pinned sources and its pilot fixtures."
+      ]
     },
     {
       "id": "PFP-B",
@@ -611,7 +646,11 @@
       "deliverable": "A replayable counterexample candidate or a scoped challenge report with open checks.",
       "check": "Replay both falsifiers under the frozen contract using a checker independent of the proposal.",
       "falsifier": "The challenge changes premises, leaks a forbidden observation, or relies on the same erroneous computation as the proposer.",
-      "stop": "One concrete obstruction or exhausted challenge budget."
+      "stop": "One concrete obstruction or exhausted challenge budget.",
+      "follow_up": "Send a checked failure to PFP-C or PFP-E, or a scoped statement to PFP-D.",
+      "required_inputs": [
+        "The candidate artifact, its mathematical task ID and its frozen contract."
+      ]
     },
     {
       "id": "PFP-C",
@@ -624,7 +663,11 @@
       "deliverable": "A smaller checked witness, replay trace and precise minimality status.",
       "check": "Recheck every retained premise and failure after each shrinking step.",
       "falsifier": "The reduced model ceases to satisfy a premise or no longer falsifies the target.",
-      "stop": "A local fixed point or exhausted budget; 'smallest found' unless exhaustive minimality was proved."
+      "stop": "A local fixed point or exhausted budget; 'smallest found' unless exhaustive minimality was proved.",
+      "follow_up": "Give the reduced checked failure to PFP-E.",
+      "required_inputs": [
+        "An independently checked obstruction with a replayable premise and failure check."
+      ]
     },
     {
       "id": "PFP-D",
@@ -637,7 +680,11 @@
       "deliverable": "A kernel-checked scoped proof receipt, or a proof candidate with explicit unverified obligations.",
       "check": "Match exact statement and dependencies to a pinned kernel replay and record its trust basis.",
       "falsifier": "A proof of strengthened premises is reported as the original theorem, or compilation is claimed without execution.",
-      "stop": "One formal leaf; no DAG discharge follows automatically."
+      "stop": "One formal leaf; no DAG discharge follows automatically.",
+      "follow_up": "Return the receipt or residual to the originating mathematical task.",
+      "required_inputs": [
+        "A scoped mathematical statement, its dependency ledger and its supporting controls."
+      ]
     },
     {
       "id": "PFP-E",
@@ -646,11 +693,15 @@
       "requires": [
         "PFP-A"
       ],
-      "task": "From one independently checked semantic failure, propose a short answer-free constraint with source/task guards. Supply the bad fixture, a legitimate conditional proof it must allow, and unseen variants for a held-out trial. Keep source-case identity content-bound. Identify the configured external review and promotion route. A WF26 in-run guard has only the scope of that run.",
+      "task": "From one independently checked semantic failure, propose a short answer-free constraint with source/task guards. Supply the bad fixture, a legitimate conditional proof it must allow, and a specification for separate evaluation on content-distinct variants withheld from the rule author. Keep source-case identity content-bound. Identify the configured external review and promotion route. A WF26 in-run guard has only the scope of that run.",
       "deliverable": "A candidate rule, trigger contract, positive/negative panels and promotion requirements.",
       "check": "Evaluate a source-bound rule against a failed fixture, a clean conditional proof and content-distinct held-out variants.",
       "falsifier": "The guard rejects the legitimate conditional proof, leaks the answer, or is evaluated only on its originating case.",
-      "stop": "CANDIDATE pending the actual configured review/trial path; no automatic activation."
+      "stop": "CANDIDATE pending the actual configured review/trial path; no automatic activation.",
+      "follow_up": "Consider PFP-F once a separate evaluator and the configured trial path are available.",
+      "required_inputs": [
+        "An independently checked mathematical failure, its originating task and a clean conditional control."
+      ]
     },
     {
       "id": "PFP-F",
@@ -664,7 +715,11 @@
       "deliverable": "A paired live trial report and replayable load-to-verdict chain, or a precise unavailable capability.",
       "check": "Audit the loaded prompt bytes and fresh replies in matched arms and replay each exact host verdict.",
       "falsifier": "Only recorded answers are graded without proof of loading; schema-valid wrong math passes; source-case relabeling pretends to be holdout.",
-      "stop": "The bounded trial result. Do not infer general model improvement from offline fixtures or a single successful reply."
+      "stop": "The bounded trial result. Do not infer general model improvement from offline fixtures or a single successful reply.",
+      "follow_up": "Return the held-out result and measured cost to the pilot owner.",
+      "required_inputs": [
+        "A pilot task and candidate eligible for the configured trial path, independent held-out cases, a semantic checker and a reader capable of recording actual loaded bytes."
+      ]
     }
   ]
 }

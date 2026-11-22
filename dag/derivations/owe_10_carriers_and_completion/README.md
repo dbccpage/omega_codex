@@ -54,11 +54,11 @@ Plan for 26 weeks, Monday 23 November 2026 through Sunday 23 May 2027. Dates are
 | 20 | 2027-04-09 | State whether the target reached is a set-level inverse limit, a topological completion, or a geometric continuum. Give the additional map required for each stronger reading. |
 | 21 | 2027-04-16 | Formalize the strongest new implication on the actual state carrier, or both sides of a separating pair, reusing `Owe10TowerSelection`. |
 | 22 | 2027-04-23 | Stress-test independent mutations: repeat a vertex, identify both fine lifts, change one multiplier, and replace global realization with prefix surjectivity. |
-| 23 | 2027-04-30 | Recheck the N25 simplex and closure statements on the new carrier. State what is still conditional if a global thread result solved only N26. |
+| 23 | 2027-04-30 | Recheck the finite simplex result and the proposed N25 closure target from week 1. List each missing source term even if realization on the selected tower succeeded. |
 | 24 | 2027-05-07 | Replay the focused Lean declarations and regenerate the bounded residue examples. Archive exact failures along with the passing cases. |
 | 25 | 2027-05-14 | Have a reviewer select an arbitrary cutoff and propose a mixed tower beyond it. State why the candidate rule detects it, or accept it as a surviving model. |
 | 26 | 2027-05-21 | Deliver a theorem or explicit missing term for each of growth, tower selection and full realization. Trace what OWE-4778 and OWE-6309 may use from the result. |
 
 ## Six-month decision
 
-The positive endpoint includes an actual supply of distinct vertices and a realization theorem for states of the source system on the declared tower. A finite-positive result plus a verified proper dense image records an obstruction to surjectivity on that carrier. Record a separate status for the topological reading.
+For the proposed program, return an operation producing fresh vertices, an earlier rule selecting the tower, and a realization theorem on the original state carrier X, or a precise residual for each. The source owner leaves the full OWE discharge criterion open. A finite-positive result plus a verified proper dense image records an obstruction to surjectivity on that carrier. Record a separate status for the topological reading.
