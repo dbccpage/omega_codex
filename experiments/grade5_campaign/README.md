@@ -2,6 +2,8 @@
 
 This experiment asks which parts of OWE-05, OWE-10, OWE-350, OWE-10601 and OWE-10702 follow from their recorded terms. The coordinator sends a bounded proposal or challenge to a model, preserves the request and reply, and binds a result to an independent host check. All five parent obligations are open. The 32 mathematical task receipts and six PFP stage receipts describe the scoped results. [Campaign evidence](../../dag/derivations/integration/grade5_directed_search/campaign_evidence/README.md)
 
+The next fifteen targets continue the five open derivations. Ranks 14–18 can start in parallel. Each target has a source, an acceptance test and a control. [Next fifteen targets, ranks 14–28](next_15_targets.md)
+
 ## Run from the repository root
 
 ```sh
