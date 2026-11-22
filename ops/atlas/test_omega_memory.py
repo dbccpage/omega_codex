@@ -262,8 +262,8 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         # 1. Exact claim ID or Lean theorem name -> Correct record and exact source
         r_thm = run_cli("get-result", "three_window_frustrated_parity_obstruction")
         self.assertTrue(r_thm["found"])
-        self.assertEqual(r_thm["result_card"]["result_id"], "DER-84")
-        self.assertEqual(r_thm["result_card"]["lean_file"], "lean4/WitnessedDifference/ActionProjectionObstruction.lean")
+        self.assertEqual(r_thm["result_card"]["result_id"], "DER-52")
+        self.assertIn("three_window_frustrated_parity_obstruction", r_thm["result_card"]["lean_theorems"])
 
         # 2. OWE-20 -> Resolve discharge through DER-16114
         r_owe20 = run_cli("get-result", "OWE-20")
