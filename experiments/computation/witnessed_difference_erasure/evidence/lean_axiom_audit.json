@@ -912,7 +912,7 @@
     },
     "Computation.CountDerivLowerBounds": {
       "source": "lean4/Computation/CountDerivLowerBounds.lean",
-      "source_sha256": "7447b984aa53b21d4653b923d35cd654280a2985059a6e6d40c1fc41f1e463ca",
+      "source_sha256": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_count_deriv_lower_bounds_verification.json",
       "theorems_checked": 34,
       "zero_axiom_theorems": 2,

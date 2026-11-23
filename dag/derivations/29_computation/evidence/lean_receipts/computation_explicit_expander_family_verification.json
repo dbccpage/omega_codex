@@ -3,10 +3,10 @@
   "source": "lean4/Computation/ExplicitExpanderFamily.lean",
   "source_sha256": "41f6a41a32ff916ec3093a179bd85e533b5fd0a650d483d8434b72dcfc634ca8",
   "direct_imports": {
-    "lean4/Computation/CountDerivLowerBounds.lean": "7447b984aa53b21d4653b923d35cd654280a2985059a6e6d40c1fc41f1e463ca"
+    "lean4/Computation/CountDerivLowerBounds.lean": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914"
   },
   "import_closure": {
-    "lean4/Computation/CountDerivLowerBounds.lean": "7447b984aa53b21d4653b923d35cd654280a2985059a6e6d40c1fc41f1e463ca",
+    "lean4/Computation/CountDerivLowerBounds.lean": "251323a192f93342d8ce14684d2088eb513eb3e30c807dfc4c733e6cc5b0f914",
     "lean4/Computation/DifferencePatchAlgebra.lean": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd",
     "lean4/Computation/LocalReplacementObstructions.lean": "3fe3988616a33afcfd6b06fde1e6eadf59a9f9effeeb703ba5f1653c3ee69772",
     "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",

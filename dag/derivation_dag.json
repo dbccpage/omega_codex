@@ -174281,8 +174281,8 @@
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
-      "title": "Treewidth Balanced-Cut and Exact-Integer Rank-Width Lower Bounds on CountDeriv",
-      "statement": "In lean4/Computation/CountDerivLowerBounds.lean (core-only Lean 4.33.0, 34 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): establishes treewidth and rank-width lower bounds for natural-number weighted local replacement CountDeriv (DER-44984) alongside a sharp constant-arity chain upper bound. (1) Every complete read-once ContractionDeriv absorbing all reports of rs (|rs| >= 2) has a 1/3-2/3 balanced subtree whose live ports contain every boundary port shared across the cut (ContractionDeriv.leaves_nodup, shared_port_mem_ports, contraction_balanced_subtree), forcing peakArity >= b and totalEntries >= 2^b whenever every balanced subset has >= b boundary ports (contraction_lower_bound_of_balanced_boundary). (2) Using exhaustive interior connectivity of ag23TenPatch over all 1024 report subsets (ag23Ten_interior_connected), any bounded-degree graph assembly (deg <= D, 2E = Dn) with [n/16, 15n/16] cut expansion >= cCut forces >= min (E/12) (min (n/16) (cCut/D)) boundary ports on every balanced report subset (graphAssembly_balanced_boundary_from_cut), contrasting with chainAssembly (t + 1) which admits an explicit CountDeriv at peakArity <= 9 and totalEntries <= 9020 * (t + 1) for every t : Nat (chainBlockCountDeriv_eval, chain_countDeriv_bounded_arity). (3) Via exact Int Gaussian elimination (int_linear_dep_of_lt, identity_factor_rank_ge), any general CountDeriv permitting arbitrary report reuse that computes k-wire parallel equality across ports 0..k-1 vs k..2k-1 has factor-rank >= 2^k (parallel_eq_factor_rank_ge_two_pow) bounded above by 2^|leftPorts| and 2^|rightPorts| (countDeriv_factorRank_le_left, countDeriv_factorRank_le_right), forcing ports.length >= 2k, peakArity >= 2k, and totalEntries >= 2^(2k) (parallel_eq_countDeriv_ports_ge). Scope: bounds local weighted derivations without ruling out non-read-once 0-port scalar refutations or settling OWE-51.",
+      "title": "Treewidth Balanced-Cut and Exact-Integer Factor-Rank Lower Bounds on CountDeriv",
+      "statement": "In lean4/Computation/CountDerivLowerBounds.lean (core-only Lean 4.33.0, 34 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): establishes treewidth and factor-rank lower bounds for natural-number weighted local replacement CountDeriv (DER-44984) alongside an explicit constant-arity chain upper bound. (1) Every complete read-once ContractionDeriv absorbing all reports of rs (|rs| >= 2) has a 1/3-2/3 balanced subtree whose live ports contain every boundary port shared across the cut (ContractionDeriv.leaves_nodup, shared_port_mem_ports, contraction_balanced_subtree), forcing peakArity >= b and totalEntries >= 2^b whenever every balanced subset has >= b boundary ports (contraction_lower_bound_of_balanced_boundary). (2) Using exhaustive interior connectivity of ag23TenPatch over all 1024 report subsets (ag23Ten_interior_connected), any bounded-degree graph assembly (deg <= D, 2E = Dn) with [n/16, 15n/16] cut expansion >= cCut forces >= min (E/12) (min (n/16) (cCut/D)) boundary ports on every balanced report subset (graphAssembly_balanced_boundary_from_cut), contrasting with chainAssembly (t + 1) which admits an explicit CountDeriv at peakArity <= 9 and totalEntries <= 9020 * (t + 1) for every t : Nat (chainBlockCountDeriv_eval, chain_countDeriv_bounded_arity). (3) Via exact Int Gaussian elimination (int_linear_dep_of_lt, identity_factor_rank_ge), any general CountDeriv permitting arbitrary report reuse that computes k-wire parallel equality across ports 0..k-1 vs k..2k-1 has factor-rank >= 2^k (parallel_eq_factor_rank_ge_two_pow) bounded above by 2^|leftPorts| and 2^|rightPorts| (countDeriv_factorRank_le_left, countDeriv_factorRank_le_right), forcing ports.length >= 2k, peakArity >= 2k, and totalEntries >= 2^(2k) (parallel_eq_countDeriv_ports_ge). Scope: bounds local weighted derivations without ruling out non-read-once 0-port scalar refutations or settling OWE-51.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -241316,7 +241316,7 @@
       "from": "DER-44984",
       "to": "DER-44988",
       "kind": "derives",
-      "note": "imports CountDeriv, chainAssembly, and graphAssembly from DER-44984 to establish treewidth and rank-width lower bounds."
+      "note": "imports CountDeriv, chainAssembly, and graphAssembly from DER-44984 to establish treewidth and factor-rank lower bounds."
     },
     {
       "from": "DER-44984",
@@ -241346,7 +241346,7 @@
       "from": "DER-44988",
       "to": "OWE-51",
       "kind": "motivates_bridge",
-      "note": "Establishes treewidth and exact-integer rank-width lower bounds on CountDeriv contrasting with constant-arity chains without settling OWE-51."
+      "note": "Establishes treewidth and exact-integer factor-rank lower bounds on CountDeriv contrasting with constant-arity chains without settling OWE-51."
     },
     {
       "from": "DER-44989",

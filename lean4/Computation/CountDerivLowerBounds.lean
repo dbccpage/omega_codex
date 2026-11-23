@@ -1,10 +1,10 @@
 import Computation.ReplacementCostAndReversalBarrier
 
 /-!
-# Treewidth / Balanced-Cut and Rank-Width (Factor-Rank) Lower Bounds on `CountDeriv`
+# Treewidth / Balanced-Cut and Factor-Rank Lower Bounds on `CountDeriv`
 
 Slice 12 of the Witnessed-Difference Erasure campaign (`OWE-51`).
-Establishes quantitative structural lower and upper bounds on the exact-multiplicity local
+Establishes quantitative structural lower and upper bounds on the natural-number weighted local
 replacement calculus `CountDeriv` (`DER-44984`):
 
 1. **Read-Once Contraction / Treewidth Lower Bound (`ContractionDeriv`):**
@@ -21,19 +21,19 @@ replacement calculus `CountDeriv` (`DER-44984`):
      lifting graph edge-expansion of `graphAssembly edges` directly to balanced report-partition
      vertex boundaries (using internal connectivity of `ag23TenPatch` on its 7 private interior
      ports, `ag23Ten_interior_connected`).
-2. **Sharp `O(1)`-Arity Upper Bound on Chains (`chain_countDeriv_bounded_arity`):**
+2. **Explicit `O(1)`-Arity Upper Bound on Chains (`chain_countDeriv_bounded_arity`):**
    - Constructs an explicit `CountDeriv (chainAssembly t)` computing exact endpoint equality
      `if ρ 0 = ρ (8 * t) then 1 else 0` for every `t ≥ 1` with constant `peakArity ≤ 9` and
-     linear `totalEntries ≤ 20000 * t`.
-3. **Exact `Int` Factor-Rank (Rank-Width) Lower Bound for General `CountDeriv` (Arbitrary Reuse):**
+     linear `totalEntries ≤ 9020 * t`.
+3. **Exact `Int` Factor-Rank Lower Bound for General `CountDeriv` (Arbitrary Reuse):**
    - Defines `HasFactorRank f r` over `Int` and proves exact algebraic laws:
-     multiplication (`hasFactorRank_mul`: `r₁ * r₂`), addition (`hasFactorRank_add`: `r₁ + r₂`),
+     multiplication (`hasFactorRank_mul`: `r₁ * r₂`),
      one-sided projection invariance (`hasFactorRank_project_left` / `right`), and table-arity
      bounding (`countDeriv_factorRank_le_left` / `right`).
    - Proves division-free `Int` Gaussian elimination (`int_linear_dep_of_lt`) and the **Identity
      Matrix Factor-Rank Theorem** (`identity_factor_rank_ge`: any factorization of `I_N` over `Int`
      needs `N ≤ r`).
-   - Instantiates to `k` parallel `ag23TenPatch` equality wires (`parallel_eq_factor_rank_ge_two_pow`,
+   - Applies to the equality table on `k` parallel wires (`parallel_eq_factor_rank_ge_two_pow`,
      `parallel_eq_countDeriv_ports_ge`): ANY `CountDeriv` (even with arbitrary report reuse!) whose
      output realizes `k`-wire exact equality across a cut requires factor-rank `≥ 2 ^ k`, at least
      `k` live ports on each side (`peakArity ≥ 2 * k`), and `totalEntries ≥ 2 ^ (2 * k)`.
@@ -1096,7 +1096,7 @@ theorem graphAssembly_balanced_boundary_from_cut {n D cCut : Nat}
         exact h1
       exact Nat.le_trans (Nat.min_le_right _ _) (Nat.le_trans (Nat.min_le_right _ _) hdiv)
 
-/-! ## Part 3. Sharp `O(1)`-Arity Upper Bound on Chains (`chain_countDeriv_bounded_arity`) -/
+/-! ## Part 3. Explicit `O(1)`-Arity Upper Bound on Chains (`chain_countDeriv_bounded_arity`) -/
 
 /-- Lift a `CountDeriv rs₁` to `CountDeriv rs₂` along any list inclusion `rs₁ ⊆ rs₂`, preserving
     `ports`, `eval`, `peakArity`, and `totalEntries` identically. -/
@@ -1442,7 +1442,7 @@ theorem chain_countDeriv_bounded_arity (t : Nat) :
       rw [updPort_ne hne0, updPort_ne hne0, updPort_eq, updPort_eq, updPort_ne hne2, updPort_ne hne2, heq2]
       cases ρ 0 <;> cases ρ (8 * (t + 2)) <;> decide
 
-/-! ## Part 4. Exact `Int` Factor-Rank (Rank-Width) Lower Bound for General `CountDeriv` (With Reuse) -/
+/-! ## Part 4. Exact `Int` Factor-Rank Lower Bound for General `CountDeriv` (With Reuse) -/
 
 /-- Exact finite sum over `Fin n` in `Int` (core-only, zero Mathlib). -/
 def finSum : {n : Nat} → (Fin n → Int) → Int
@@ -2316,7 +2316,7 @@ theorem countDeriv_factorRank_le_right {rs : List (Report Nat)} (k : Nat) (d : C
     exact finSum_delta y₀ _
   rw [hsum, hlocal]
 
-/-- **General `CountDeriv` Rank-Width / Port-Arity Lower Bound (Arbitrary Report Reuse Permitted):**
+/-- **General `CountDeriv` Factor-Rank / Port-Arity Lower Bound (Arbitrary Report Reuse Permitted):**
     If ANY `CountDeriv rs` (not restricted to read-once contractions!) computes `k`-wire exact
     equality across ports `0..k-1` vs `k..2k-1`, then it MUST retain at least `k` live ports on the
     left side AND at least `k` live ports on the right side, forcing `peakArity ≥ 2 * k` and
