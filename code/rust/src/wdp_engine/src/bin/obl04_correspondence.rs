@@ -10,7 +10,7 @@
 //! Paths are relative to the current directory (the repository root when the
 //! evidence gate runs it). The program
 //!
-//! 1. checks that the vendored `PricedObservation.lean` has the bytes the pin names;
+//! 1. checks that the vendored and executed `PricedObservation.lean` files match the pin;
 //! 2. builds and runs the Lean evaluator `obl04_eval` (unless `--lean-stream` names
 //!    a stream that an earlier run wrote, which is for local mutation runs only);
 //! 3. enumerates the same families here, independently, and for each instance runs
@@ -386,6 +386,36 @@ fn check_pin(pin: &Path) -> Result<Value, String> {
     }))
 }
 
+fn evaluator_sources(package: &Path, pin: &Value) -> Result<BTreeMap<String, String>, String> {
+    let files = pin["files"].as_array().ok_or("pin names no files")?;
+    let mut models = files.iter().filter(|row| {
+        row["path"]
+            .as_str()
+            .and_then(|path| Path::new(path).file_name())
+            .is_some_and(|name| name == "PricedObservation.lean")
+    });
+    let model = models.next().ok_or("pin names no PricedObservation.lean")?;
+    if models.next().is_some() {
+        return Err("pin names more than one PricedObservation.lean".into());
+    }
+    let mut hashes = BTreeMap::new();
+    let mut names = vec!["PricedObservation.lean", "Obl04Eval.lean", "lean-toolchain"];
+    names.extend(
+        ["lakefile.toml", "lakefile.lean", "lake-manifest.json"]
+            .into_iter()
+            .filter(|name| package.join(name).is_file()),
+    );
+    for name in names {
+        let path = package.join(name);
+        let data = std::fs::read(&path).map_err(|err| format!("{}: {err}", path.display()))?;
+        hashes.insert(name.to_owned(), sha256_hex(&data));
+    }
+    if model["sha256"].as_str() != hashes.get("PricedObservation.lean").map(String::as_str) {
+        return Err("LEAN_PACKAGE_SOURCE_CHANGED: package model differs from the pin".into());
+    }
+    Ok(hashes)
+}
+
 fn run_lean(args: &Args) -> Result<PathBuf, String> {
     let build = Command::new(&args.lake).args(["build", "obl04_eval"]).current_dir(&args.package)
         .output().map_err(|e| format!("lake: {e}"))?;
@@ -419,10 +449,19 @@ fn main() {
         std::process::exit(1)
     };
     let source = check_pin(&args.pin).unwrap_or_else(|e| fail(e));
-    let (stream, ran_lean) = match &args.stream {
-        Some(s) => (s.clone(), false),
-        None => (run_lean(&args).unwrap_or_else(|e| fail(e)), true),
+    let (stream, executed_sources) = match &args.stream {
+        Some(s) => (s.clone(), None),
+        None => {
+            let before = evaluator_sources(&args.package, &source).unwrap_or_else(|e| fail(e));
+            let stream = run_lean(&args).unwrap_or_else(|e| fail(e));
+            let after = evaluator_sources(&args.package, &source).unwrap_or_else(|e| fail(e));
+            if before != after {
+                fail("LEAN_PACKAGE_SOURCE_CHANGED: evaluator inputs changed during the run".into());
+            }
+            (stream, Some(before))
+        }
     };
+    let ran_lean = executed_sources.is_some();
     let bytes = std::fs::read(&stream).unwrap_or_else(|e| fail(format!("{}: {e}", stream.display())));
     let stream_sha = sha256_hex(&bytes);
     let lines = decode_stream(&bytes).unwrap_or_else(|error| fail(error));
@@ -461,6 +500,7 @@ fn main() {
         "ticket": "OBL-04",
         "operation": "observation-cost/solve and observation-cost/verify",
         "lean_source": source,
+        "executed_evaluator_sources_sha256": executed_sources,
         "relation": "states, instruments and labels by index (labels s<x>, i<i>, decimal values; only label equality is used, A4); a Rust BigRational r relates to the Lean numerator v over den when r * den = v; Rust None relates to Lean inf; masks use bit x for state x and bit i for instrument i",
         "method": "the Lean evaluator obl04_eval (compiled; trusts the Lean compiler) prints the proved model's fixedOpt, cost/sufficientB rows, V/pick rows, adaptiveOpt and separators-empty bad pairs for every member of each family; this program enumerates the same families independently, runs observation_cost::solve and compares every field, checks Rust's fixed-suite and infeasible-pair choices against the Lean rows, and runs verify_certificate_json on a certificate built from the Lean rows",
         "families_declared": {
@@ -493,7 +533,32 @@ fn main() {
 
 #[cfg(test)]
 mod stream_tests {
-    use super::decode_stream;
+    use super::{decode_stream, evaluator_sources, json, sha256_hex};
+    use std::fs;
+    use std::time::{SystemTime, UNIX_EPOCH};
+
+    #[test]
+    fn executed_model_must_match_the_pin() {
+        let stamp = SystemTime::now().duration_since(UNIX_EPOCH).unwrap().as_nanos();
+        let package = std::env::temp_dir().join(format!("obl04_pin_{}_{stamp}", std::process::id()));
+        fs::create_dir(&package).unwrap();
+        fs::write(package.join("PricedObservation.lean"), b"model").unwrap();
+        fs::write(package.join("Obl04Eval.lean"), b"evaluator").unwrap();
+        fs::write(package.join("lean-toolchain"), b"toolchain").unwrap();
+        let source = json!({"files": [{
+            "path": "lean4/PricedObservation.lean",
+            "sha256": sha256_hex(b"model")
+        }]});
+        let matching = evaluator_sources(&package, &source);
+        fs::write(package.join("PricedObservation.lean"), b"other model").unwrap();
+        let substituted = evaluator_sources(&package, &source);
+        for name in ["PricedObservation.lean", "Obl04Eval.lean", "lean-toolchain"] {
+            fs::remove_file(package.join(name)).unwrap();
+        }
+        fs::remove_dir(package).unwrap();
+        assert_eq!(matching.unwrap()["Obl04Eval.lean"], sha256_hex(b"evaluator"));
+        assert!(substituted.unwrap_err().starts_with("LEAN_PACKAGE_SOURCE_CHANGED:"));
+    }
 
     #[test]
     fn complete_stream_retains_every_line() {
