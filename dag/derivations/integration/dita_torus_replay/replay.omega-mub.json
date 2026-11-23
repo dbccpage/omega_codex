@@ -1,0 +1,170 @@
+{
+  "target": "OWE-3528",
+  "owner": "DER-16572",
+  "historical_source": {
+    "repository": "dbccpage/theory_of_finite_quantum_mechanics",
+    "commit": "e45ed2e133920aa3790af8c5e072ee9829898490",
+    "artifact_directory": "code/rust/tests/mub/artifacts",
+    "git_blobs": {
+      "dita_seed_f6_0_16_gauge_fixed_5_torus_presplit6_merged_complete.json": "37548528f0988c58e941d55e7c273955dd593c96",
+      "dita_seed_f6_0_16_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "302c79b6464f05c9507a2e0250d2fd097931fa4b",
+      "dita_seed_f6_0_8_gauge_fixed_5_torus_presplit6_merged_complete.json": "13ab3677401d04f862e16bc0e1c6e2dcaecf0801",
+      "dita_seed_f6_0_8_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "e3b1877a3ec906e6f27145bdee31c93836d461cb",
+      "dita_seed_f6_16_0_gauge_fixed_5_torus_presplit6_merged_complete.json": "8d435f4cfea56f91a8b7507f93d419179a181782",
+      "dita_seed_f6_16_0_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "bbc879f2080458a2e00aa24d9a4d63ed9601a84f",
+      "dita_seed_f6_16_16_gauge_fixed_5_torus_presplit6_merged_complete.json": "03fc426d04f459feb11aefdf02d357c07c8c61f6",
+      "dita_seed_f6_16_16_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "6c5bee181fb116f3b5d9675215f75904bb2db0b1",
+      "dita_seed_f6_8_0_gauge_fixed_5_torus_presplit6_merged_complete.json": "0d8b0c240133bef0437bc83e7c852bfbf6edba71",
+      "dita_seed_f6_8_0_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "1c7ba95f01b4544c0c35ce1079fced4259eb62ff",
+      "dita_seed_f6_8_8_gauge_fixed_5_torus_presplit6_merged_complete.json": "57e68a06c71bde76f785c6a1d646b6e175560957",
+      "dita_seed_f6_8_8_neigh_delta_1_1000_gauge_fixed_5_torus_presplit6_merged_complete.json": "578e6d10f38522c0d92ae34e4499586c07d17231"
+    }
+  },
+  "command": "cargo test --release --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --test dita_torus_replay",
+  "scope_terms": {
+    "vector_grid_denominator": 160000,
+    "coefficient_grid_denominator": 1000000000000,
+    "gap_unit": "1/1000000000000 in squared overlap",
+    "neighborhood_half_width": "1/1000 per real or imaginary component of bases 2 and 3",
+    "chunks_per_cover": 64
+  },
+  "sources_sha256": {
+    "code/rust/Cargo.lock": "ba1c6318be42739d3ffcc577c330627a2555b77e6b5adbaef2f229268ef83c96",
+    "code/rust/src/core/kernel/src/interval.rs": "8ef0038d21954d85580e75a863c3c5c212b05b234eba3470f0d28368334f10db",
+    "code/rust/src/mub/dita_torus_replay.rs": "87c4412f558aed886640672e7514b4b5f336dfd09211ada915a633694f8ee99d",
+    "code/rust/src/mub/native/d6_exact_curvature_cochain.rs": "6bc54bfe8df3a0d066eb37d010fa1a314576e4fd08a2e784d28a342fd6fdf287",
+    "code/rust/src/mub/native/mub6_cover.rs": "8575645c2724a13aa69a3eef18188e41687dc8d8be4beae8eff7cfc648d50500",
+    "code/rust/src/mub/native/mub6_cover_run.rs": "a680c4cc647bca1670653de347745f1a7f8a786154396eb549ec9065934ab8c8",
+    "code/rust/src/mub/native/mub6_cyclotomic_enclosure.rs": "200c6be44dbe22a3cf97944ff6a897fd761987b55e7b3b3df27709b7e205afe3",
+    "code/rust/src/mub/native/mub6_dita_seed_cover.rs": "6aeba7cef02e57a054c4d8235a679863e312d998be9abd0afb3b28b7af13b15d",
+    "code/rust/src/mub/native/mub6_f6_chart.rs": "ff7e0d77797de3d4879df1e8f750d80465c51767c1cee97d4534fcc4f94c980e",
+    "code/rust/src/mub/native/mub6_f6_external_b3.rs": "357a96d49668830e04689bc8c84399cf82c263c75f0974844b95f387f5fd10b8",
+    "code/rust/src/mub/native/mub6_field.rs": "20081e24e17de4bbb1f32ae9848fba869d20dc08f18c0dd5e67eee8c7646247f",
+    "code/rust/src/mub/native/mub6_interval_cover.rs": "48e28d6f97e0773f7848971a18347145d5620bb9de7434bfedd1280f3c165413",
+    "code/rust/src/number_theory/src/cyclotomic.rs": "ef94a3bba77d413e675d805063cb30b6a4d2886892103a72881b4615343fe9d9",
+    "code/rust/src/number_theory/src/rational.rs": "0c872b94afe092543ec14006d718713a1490c8d901df86c39fefc3774b838f24",
+    "code/rust/tests/mub/test_dita_torus_replay.rs": "1e12bbc2a93f01fef0e7d3de8fbfbfa89356069503bf93a64aadaa7053e3ef71"
+  },
+  "claims": [
+    {
+      "dx": 0,
+      "dy": 16,
+      "qa": 2,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 0,
+      "dy": 16,
+      "qa": 2,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 0,
+      "dy": 8,
+      "qa": 1,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 0,
+      "dy": 8,
+      "qa": 1,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 16,
+      "dy": 0,
+      "qa": 2,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 16,
+      "dy": 0,
+      "qa": 2,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 16,
+      "dy": 16,
+      "qa": 1,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 16,
+      "dy": 16,
+      "qa": 1,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 8,
+      "dy": 0,
+      "qa": 1,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 8,
+      "dy": 0,
+      "qa": 1,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    },
+    {
+      "dx": 8,
+      "dy": 8,
+      "qa": 2,
+      "scope": "point",
+      "certified": 1035821,
+      "off_torus": 858895,
+      "max_local_depth": 32,
+      "min_gap_ticks": 25458170
+    },
+    {
+      "dx": 8,
+      "dy": 8,
+      "qa": 2,
+      "scope": "neighborhood",
+      "certified": 1138055,
+      "off_torus": 954386,
+      "max_local_depth": 32,
+      "min_gap_ticks": 31931570
+    }
+  ]
+}

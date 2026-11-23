@@ -1,5 +1,6 @@
 //! DER-219 transport: actual proof replay, exact oracles and source-runtime parity.
-use codex_check_common::recorded_path;
+#[path = "../../checks_g09/tests/support/lggr_custody.rs"]
+mod lggr_custody;
 use codex_check_common::{repo_root, sha256_hex};
 use num_rational::BigRational as Q;
 use num_traits::{Signed, ToPrimitive, Zero};
@@ -30,21 +31,17 @@ fn verify_inputs() {
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");
     let pins: serde_json::Value = serde_json::from_str(&raw).unwrap();
     for p in pins["files"].as_array().unwrap() {
-        let b = fs::read(recorded_path(&root, p["path"].as_str().unwrap())).unwrap();
-        let b = if p["raw"] == true {
-            b
+        if p["raw"] == true {
+            lggr_custody::check_bytes(&root, p);
         } else {
-            String::from_utf8(b)
-                .unwrap()
-                .replace("\r\n", "\n")
-                .into_bytes()
-        };
-        assert_eq!(
-            sha256_hex(&b),
-            p["sha256"].as_str().unwrap(),
-            "{}",
-            p["path"]
-        );
+            lggr_custody::check_text(
+                &root,
+                &serde_json::json!({
+                    "path": p["path"],
+                    "sha256_lf": p["sha256"],
+                }),
+            );
+        }
     }
 }
 fn tables() -> Vec<Vec<(i64, Q)>> {
@@ -296,7 +293,7 @@ fn native_proofs_source_bridges_and_rational_oracle() {
             .unwrap(),
         "canonical dependencies",
     );
-    let source_dir = "dag/derivations/09_information/lggr_collision_recovery/source/lean4";
+    let source_dir = "lean4/DerivationSources/09_information/lggr_collision_recovery/source/lean4";
     for (dir, module) in [
         (source_dir, "LggrVII"),
         (source_dir, "LggrVIII"),

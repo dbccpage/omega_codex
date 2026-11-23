@@ -1,4 +1,4 @@
-use theory_of_finite_qm::campaigns::quantum_correlation::{q1_bounded_witness, Q1_MAX_AT_BOUND_STR};
+use engine_quantum_physics::campaigns::quantum_correlation::{q1_bounded_witness, Q1_MAX_AT_BOUND_STR};
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/quantum_correlation.rs Claim: urn:fqm:quantum-correlation:pythagorean-denominator-five-chsh AuthorityEffect: None";
 const SAMPLE: i64 = 5;
 const EXPECTED: i64 = 25;

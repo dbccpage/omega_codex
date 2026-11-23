@@ -1,0 +1,50 @@
+{
+  "schema": "omega_codex.gated_execution_receipt/2",
+  "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
+  "nodes": [
+    "DER-9114"
+  ],
+  "command": [
+    "cargo",
+    "test",
+    "--offline",
+    "--manifest-path",
+    "code/rust/src/checks/checks_g09/Cargo.toml",
+    "--test",
+    "test_lggr_defect_moments",
+    "--",
+    "--nocapture"
+  ],
+  "environment": {
+    "OMEGA_TEST_LEAN_MUTATIONS": "1"
+  },
+  "commit": "cd47bb3dd28f8c92062a786f199c8ec14374cca3",
+  "worktree_clean_for_bound_files": true,
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "rustc_version": "1.100.0",
+  "platform": "linux-x86_64",
+  "recorded_at": "2026-11-22T07:39:59+00:00",
+  "exit_code": 0,
+  "tests_run": 4,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "result": "PASS",
+  "bound_sha256": {
+    "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs": "0040282a15a3c1603dbcfcf64eb74a18a96bd72faa87f5687d94439ec7c0fd89",
+    "dag/derivations/09_information/der_9114/evidence/lean.json": "7da60ff2bea98dc8321e4015a06ca8b4c2b8fa8abed438532cf6ef7f99f7f4ce",
+    "lean4/WitnessedDifference/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+    "lean4/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
+    "lean4/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",
+    "lean4/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",
+    "lean4/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
+    "lean4/WitnessedDifference/LggrIDecomposition.lean": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
+    "lean4/WitnessedDifference/LggrIDefectMoments.lean": "18036948506bf014241a0d436514bbcf66550406d4abf11d39b116633ec51d4e",
+    "lean4/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
+    "lean4/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
+    "lean4/WitnessedDifference/LggrISignedBalance.lean": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
+    "lean4/WitnessedDifference/LggrITwoRateDashboard.lean": "43169e8cb7c43ca0e425b8f927b1e1bd34929f41d9d0939585a074f8c9e6a119",
+    "lean4/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42"
+  },
+  "scope": "One execution of the gated test target with its gate set. It establishes that the listed tests ran on the bound bytes; it does not re-run on later bytes."
+}

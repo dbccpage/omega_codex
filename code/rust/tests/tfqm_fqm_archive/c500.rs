@@ -3,7 +3,7 @@ use serde_json::Value;
 use std::collections::BTreeMap;
 use std::fs;
 use std::path::Path;
-use theory_of_finite_qm::qm::campaigns::weyl_ccr_residual as weyl;
+use engine_quantum_physics::campaigns::weyl_ccr_residual as weyl;
 
 fn archive(file: &str) -> Value {
     let path = Path::new(env!("CARGO_MANIFEST_DIR"))

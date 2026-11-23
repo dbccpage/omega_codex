@@ -1,6 +1,6 @@
 //! Stage 08 square and sector-law examples using the TFQM quadratic-form implementation.
-use theory_of_finite_qm::linear_algebra::{q, scalars::qr};
-use theory_of_finite_qm::qm::inner_product_uniqueness::{
+use algebraic_fields::linear_algebra::{q, scalars::qr};
+use engine_quantum_physics::qm::inner_product_uniqueness::{
     diag12, disjoint_support, is_symmetric, orbits, permute, quadratic_form,
     sector_additivity_defect, unif12, Matrix,
 };

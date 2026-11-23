@@ -1,4 +1,4 @@
-use theory_of_finite_qm::campaigns::import_bundle::{authority_fence, ImportSlot};
+use engine_quantum_physics::campaigns::import_bundle::{authority_fence, ImportSlot};
 const PROVENANCE: &str = "Origin: code/rust/src/general_relativity/certified_authority_fence.rs Claim: urn:fqm:authority-fence:negated-proved-and-global-green AuthorityEffect: None";
 const SAMPLE: i64 = 2;
 const EXPECTED: i64 = 2;

@@ -55,7 +55,7 @@ fn classify_emission_request(args: &[String]) -> Result<PathBuf, EmissionError> 
         return Ok(PathBuf::from(&args[2]));
     }
     Ok(PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../tfqm_import/engine/tests/engine_quantum_physics/fixtures/pfp_workpads"))
+        .join("fixtures/pfp_workpads"))
 }
 
 fn census_emitted(written: &[PathBuf]) -> Result<u64, EmissionError> {

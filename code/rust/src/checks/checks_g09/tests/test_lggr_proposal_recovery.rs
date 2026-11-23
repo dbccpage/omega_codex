@@ -1,5 +1,7 @@
 //! Exact P5 recovery through existing finite sums and independent-corpus composition.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
+use lggr_custody::input_path as recorded_path;
 use codex_check_common::{repo_root,sha256_hex};
 use checks_g09::lean_mutation::{run_captured,Compiled};
 use std::{env,fs,path::Path,process::Command,time::{Duration,SystemTime,UNIX_EPOCH}};
@@ -47,12 +49,13 @@ fn rows(v:usize)->Vec<(Vec<usize>,Vec<usize>)> {
 fn exact_proposal_source_and_independent_corpus() {
     raw_pins_match_archive();
     let root=repo_root();
-    for (p,h)in LF_PINS {assert_eq!(sha256_hex(fs::read_to_string(recorded_path(&root, p)).unwrap().replace("\r\n","\n").as_bytes()),*h,"input {p}");}
+    for (p,h)in LF_PINS {lggr_custody::check_text(&root,&serde_json::json!({"path":p,"sha256_lf":h}));}
     for (p,h)in RAW_PINS {assert_eq!(sha256_hex(&fs::read(recorded_path(&root, p)).unwrap()),*h,"published {p}");}
     let scratch=root.join(".lake/lggr_proposal_recovery").join(format!("{}-{}",std::process::id(),SystemTime::now().duration_since(UNIX_EPOCH).unwrap().as_nanos()));fs::create_dir_all(&scratch).unwrap();
     let mut build=Command::new("lake");build.args(["build","WitnessedDifference.LggrIKernelComposition"]).current_dir(&root);
     success(run_captured(build,Some(Duration::from_secs(180))),"canonical build");
-    for n in SOURCE_ORDER {let src=root.join(ARCHIVE).join(format!("{n}.lean"));let obj=scratch.join(format!("{n}.olean"));let r=lean(&root,&scratch,&["-R",ARCHIVE,"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);fs::write(scratch.join(format!("source-{n}.txt")),&r.out).unwrap();success(r,n);}
+    let archive_dir = recorded_path(&root, ARCHIVE);
+    for n in SOURCE_ORDER {let src=archive_dir.join(format!("{n}.lean"));let obj=scratch.join(format!("{n}.olean"));let r=lean(&root,&scratch,&["-R",archive_dir.to_str().unwrap(),"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);fs::write(scratch.join(format!("source-{n}.txt")),&r.out).unwrap();success(r,n);}
     let src=root.join(LEAN_DIR).join("ProposalRecovery.lean");let obj=scratch.join("ProposalRecovery.olean");let r=lean(&root,&scratch,&["-R",LEAN_DIR,"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);fs::write(scratch.join("proof.txt"),&r.out).unwrap();let proof=success(r,"recovery");
     for name in ["sum_transport","flatten_map_transport","cartesian_transport","row_factor_from_omega","matrix_factor_from_omega","recover_P5_source","recover_P5_independent_corpus"] {
         let prefix=format!("'LggrProposalRecovery.{name}' ");let line=proof.lines().find(|l|l.starts_with(&prefix)).expect("missing axiom audit");

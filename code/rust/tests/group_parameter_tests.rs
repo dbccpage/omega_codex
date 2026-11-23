@@ -1,4 +1,4 @@
-use theory_of_finite_qm::group_parameter::{build_frozen_inventory, classify_group_parameter, ParameterVerdict, SubgroupType};
+use engine_quantum_physics::group_parameter::{build_frozen_inventory, classify_group_parameter, ParameterVerdict, SubgroupType};
 const PROVENANCE: &str = "Origin: code/rust/src/qm/group_param.rs Claim: urn:fqm:group-parameter:identity-carried-and-fifteen-refused AuthorityEffect: None";
 const SAMPLE: i64 = 18;
 const EXPECTED: i64 = 15;

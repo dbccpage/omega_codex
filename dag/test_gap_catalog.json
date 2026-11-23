@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0.0",
   "title": "Two-Person Adversarial Test Gap Catalog across 4768 Derivation DAG Nodes",
-  "generated_at": "2026-11-22T04:02:58.366175+00:00",
+  "generated_at": "2026-11-22T08:59:06.880086+00:00",
   "auditors": [
     {
       "role": "Adversary 1 (Formal Soundness and Mathematical Prose)",
@@ -134,9 +134,9 @@
   ],
   "census_summary": {
     "total_nodes_audited": 4768,
-    "perfected_nodes": 867,
+    "perfected_nodes": 908,
     "conditionally_perfected_nodes": 19,
-    "non_perfected_nodes": 3882,
+    "non_perfected_nodes": 3841,
     "nodes_missing_standalone_rust_mechanization": 29,
     "zero_assertion_check_scripts_count": 3,
     "total_missing_unit_tests": 2410,
@@ -144,8 +144,8 @@
     "total_missing_end_to_end_tests": 1955,
     "total_missing_mutation_tests": 2018,
     "total_missing_test_items": 8366,
-    "existing_tests_with_sufficient_execution_evidence": 231,
-    "existing_tests_with_insufficient_execution_evidence": 214
+    "existing_tests_with_sufficient_execution_evidence": 332,
+    "existing_tests_with_insufficient_execution_evidence": 113
   },
   "nodes": {
     "DER-52": {
@@ -994,7 +994,7 @@
       "code": "N28-N33-ZERO-EQUIVALENCE-AND-RESIDUAL-QUOTIENT",
       "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Kernel Zero-Equivalence, Residual Quotient Factorization, and Boundary Non-Determination",
       "current_coverage": {
@@ -1057,8 +1057,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -3143,7 +3143,7 @@
       "code": "WDP-COCHAIN-TRANSPORT-NATURALITY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Cochain Repair Transport, Retraction Reflection, and Homotopy on Closed Classes",
       "current_coverage": {
@@ -3206,8 +3206,8 @@
         {
           "check": "code/rust/src/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -4002,7 +4002,7 @@
       "code": "WDP-OBSTRUCTION-COHOMOLOGY-AND-WEAK-STRONG-DUALITY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Witnessed-Difference Repair Quotient Q^1 = C^1 / im(d0), First Cohomology H^1 = ker(kappa), Exact Sequence 0 -> H^1 -> Q^1 -> im(d1) -> 0, Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm",
       "current_coverage": {
@@ -4066,8 +4066,8 @@
         {
           "check": "code/rust/src/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -19556,7 +19556,7 @@
       "code": "PFP-CYCLE-L1-MINIMUM-LIGHTEST-EDGE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Weighted L1 Minimum w_min*|h| on a k-Cycle, Uniqueness on a Strictly Lightest Edge, Tie Countermodel and C4 Fixture",
       "current_coverage": {
@@ -19624,8 +19624,8 @@
         {
           "check": "code/rust/src/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -19634,7 +19634,7 @@
       "code": "PO-DUAL-WITNESS-GENERAL-BOX-COCYCLE-CERTIFICATE",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "General Box-Cocycle Certificate Derives Weak Duality Field",
       "current_coverage": {
@@ -19701,8 +19701,8 @@
         {
           "check": "code/rust/src/checks/checks_g05/tests/test_lggr_rational_duality.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -22323,7 +22323,7 @@
       "code": "CW-LGGR-FIBER-MINIMAX-GREATEST-SOUND-ACCEPTOR-K-PAIR-FLOOR",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Greatest Sound Report-Only Acceptor, Verdict Ceiling and k-Pair Error Floor",
       "current_coverage": {
@@ -22392,8 +22392,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g07/tests/test_lggr_collision_recovery.rs",
@@ -22972,7 +22972,7 @@
       "code": "LGGR-EVALUATOR-GLUING-DEFECT-BOOL-CORE-AND-CARRIER-MIXING",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing",
       "current_coverage": {
@@ -23041,14 +23041,14 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_detector_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -28844,7 +28844,7 @@
       "code": "WDP-PREFIX-ENDPOINT-ADMISSIBILITY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Prefix versus Endpoint Admissibility of Int Histories: Breach Persistence, Step and Unsigned-Report Collisions, Checkpoint and Chord-Drop Masking",
       "current_coverage": {
@@ -28913,14 +28913,14 @@
         {
           "check": "code/rust/src/checks/checks_g05/tests/test_lggr_history_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g05/tests/test_lggr_transport_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -29281,7 +29281,7 @@
       "code": "WDP-DETECTOR-CARRIER-COLLAPSE-FOREST-DIGON-HOLONOMY-BASIS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Detector Carrier Collapse: Peeling-Order (Forest) Cochains Are Exact, Sink In-Stars Are Coboundaries, Triangle and Digon Countermodels, and Basis-Dependent Holonomy Sums on K4",
       "current_coverage": {
@@ -29348,8 +29348,8 @@
         {
           "check": "code/rust/src/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -29639,7 +29639,7 @@
       "code": "CW-DECODER-MINIMAX-HALF-MAX-FIBRE-WIDTH",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Decoder Minimax on a Finite History Set: Half the Maximal Fibre Width, Attained by the Midpoint Decoder",
       "current_coverage": {
@@ -29707,8 +29707,8 @@
         {
           "check": "code/rust/src/checks/checks_g05/tests/test_lggr_minimax_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -32972,7 +32972,7 @@
       "code": "ACT-PATH-SUM-COMPOSITION",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Finite Path Sums: Composition over a Supplied List of Middle Configurations and a Noncancelling Two-Configuration Sign Fixture",
       "current_coverage": {
@@ -33039,8 +33039,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34193,7 +34193,7 @@
       "code": "LGGR-I-C1-INDEPENDENT-CORPUS-COMPOSITION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I C1: evaluated kernel composition on independent complete finite corpora",
       "current_coverage": {
@@ -34282,8 +34282,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34440,7 +34440,7 @@
       "code": "LGGR-I-D4-CANCELLATION-RETAINS-POINTWISE-DEFECTS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I D4: cancellation retains nonzero pointwise defects",
       "current_coverage": {
@@ -34486,26 +34486,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_cancellation.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34514,7 +34514,7 @@
       "code": "LGGR-I-E1-EXACT-METRIC-DEFINITIONS-AND-DENOMINATORS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E1: exact sample rates and kernel-error normalization",
       "current_coverage": {
@@ -34560,26 +34560,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34588,7 +34588,7 @@
       "code": "LGGR-I-E2-SIGNED-COUNT-GAP-CORRESPONDENCE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E2: pass-count gap equals the signed defect sum",
       "current_coverage": {
@@ -34634,26 +34634,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_count_gap.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34662,7 +34662,7 @@
       "code": "LGGR-I-E3-EXACT-LOCAL-DASHBOARD-COUNTERMODEL",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E3: local-pass count does not determine global, NGD or signed counts",
       "current_coverage": {
@@ -34708,26 +34708,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34736,7 +34736,7 @@
       "code": "LGGR-I-E4-EXACT-LOCAL-QUOTIENT-OBSTRUCTION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E4: the local-only quotient cannot carry global verdict or signed defect",
       "current_coverage": {
@@ -34782,26 +34782,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_local_quotient.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34810,7 +34810,7 @@
       "code": "LGGR-I-E5-ARITHMETIC-BOOLEAN-NORMAL-FORMS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E5: exact arithmetic and Boolean defect normal forms",
       "current_coverage": {
@@ -34856,26 +34856,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_normal_forms.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34884,7 +34884,7 @@
       "code": "LGGR-I-E6-ARBITRARY-LIST-ZERO-GATE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E6: exact arbitrary-list EGD zero gate",
       "current_coverage": {
@@ -34930,26 +34930,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -34958,7 +34958,7 @@
       "code": "LGGR-I-E7-ADDITIVE-DECOMPOSITION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E7: exact arbitrary-list EGD decomposition",
       "current_coverage": {
@@ -35004,26 +35004,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_decomposition.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35032,7 +35032,7 @@
       "code": "LGGR-I-E8-SIGNED-DEFECT-BALANCE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E8: exact arbitrary-list signed defect balance",
       "current_coverage": {
@@ -35078,26 +35078,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_signed_balance.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35106,7 +35106,7 @@
       "code": "LGGR-I-E9-TWO-RATE-DASHBOARD",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E9: exact two-rate dashboard counterexample",
       "current_coverage": {
@@ -35152,26 +35152,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35180,7 +35180,7 @@
       "code": "LGGR-I-E10-DEFECT-MOMENTS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E10: exact defect moment reconstruction",
       "current_coverage": {
@@ -35226,26 +35226,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_moments.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35254,7 +35254,7 @@
       "code": "LGGR-I-E11-NGD-EXPOSURE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E11: NGD exposure decomposition and local-pass bound",
       "current_coverage": {
@@ -35300,26 +35300,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35328,7 +35328,7 @@
       "code": "LGGR-I-E12-DIAGNOSTIC-QUOTIENT",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E12: full defect packet through the diagnostic quotient",
       "current_coverage": {
@@ -35374,26 +35374,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35402,7 +35402,7 @@
       "code": "LGGR-I-E13-PACKET-INSUFFICIENCY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E13: full defect packet does not determine either verdict",
       "current_coverage": {
@@ -35448,26 +35448,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35476,7 +35476,7 @@
       "code": "LGGR-I-E14-ONE-BIT-RECONSTRUCTION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E14: full packet plus either verdict reconstructs the dashboard",
       "current_coverage": {
@@ -35522,26 +35522,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35550,7 +35550,7 @@
       "code": "LGGR-I-E15-DEFECT-KIND-NORMAL-FORM",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E15: exact defect-kind normal form and verdict reconstruction",
       "current_coverage": {
@@ -35596,26 +35596,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35624,7 +35624,7 @@
       "code": "LGGR-I-E16-BOOL-KEY-MINIMALITY",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E16: no Boolean key and the exact four-class diagnostic quotient",
       "current_coverage": {
@@ -35670,26 +35670,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35698,7 +35698,7 @@
       "code": "LGGR-I-E17-CARRIER-KERNEL-QUOTIENT",
       "layer": "2_SEAL_AND_ZERO_EQUIVALENCE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E17: exact carrier-kernel quotient and induced readout transport",
       "current_coverage": {
@@ -35744,26 +35744,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -35772,7 +35772,7 @@
       "code": "LGGR-I-E18-GLOBAL-FAILURE-PARTITION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR I E18: global-failure partition and exact source count transport",
       "current_coverage": {
@@ -35818,26 +35818,26 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
           "item": "[Adversary 1 - Formal Soundness] (1) Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_lggr_global_failure.rs",
           "item": "[Adversary 2 - Mechanization] Run code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -37415,7 +37415,7 @@
       "code": "LGGR-F2-INTERVAL-DOMAIN",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: interval curves and extension-independent interior derivatives",
       "current_coverage": {
@@ -37466,14 +37466,14 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_f2_interval_domain.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         },
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_f2_registration.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ]
     },
@@ -39701,7 +39701,7 @@
       "code": "LGGR-F2-FUNDAMENTAL-CALCULUS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: a conditional fundamental theorem of calculus from local linear models and controlled remainders",
       "current_coverage": {
@@ -39737,8 +39737,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_f2_fundamental_calculus.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_NO_RECEIPT",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39748,7 +39748,7 @@
       "code": "LGGR-F2-DYADIC-SCHEDULES",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: cofinal dyadic partition schedules and quantitative rational convergence",
       "current_coverage": {
@@ -39784,8 +39784,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -39834,7 +39834,7 @@
       "code": "LGGR-F2-SCORE-BOUNDS",
       "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "LGGR F2: quantitative linear controls for the activation score and Horner polynomial bounds",
       "current_coverage": {
@@ -39870,8 +39870,8 @@
         {
           "check": "code/rust/src/checks/checks_g07/tests/test_f2_score_bounds.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -151684,7 +151684,7 @@
       "code": "LEFT-TAIL-STAGE1-U0-MINIMALITY",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Floor minimality of U0 inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites",
       "current_coverage": {
@@ -151721,8 +151721,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -151732,7 +151732,7 @@
       "code": "LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Parameter-free OneClosed type-former closure preserves AtMostOne across single-mode Lean core formers while off-diagonal pair witness or Bool marks two-ness entry",
       "current_coverage": {
@@ -151769,8 +151769,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -151780,7 +151780,7 @@
       "code": "LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES",
       "layer": "2_SYMMETRY_QUOTIENT_AND_LOGIC",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Choice, global decidable-equality, and generic RelUndone schema prices on U0 families and global Z/2-equivariant selector separations",
       "current_coverage": {
@@ -151817,8 +151817,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -151828,7 +151828,7 @@
       "code": "UNIVERSES-STAGE2-TARSKI-CODE-UNIVERSE-TWONESS",
       "layer": "1_PRE_SEAL_MARK_AND_TORSOR",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Reflected Tarski code universe U F with decoding El : U F -> Type, choice-free host former equivalences, NoFloor closure, and exact internal floor two-ness entry",
       "current_coverage": {
@@ -151865,8 +151865,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -151876,7 +151876,7 @@
       "code": "UNIVERSES-STAGE2-W-CODE-SUCCESSION-AND-STEP-RECURSION",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "W-code succession naturals and occurrence histories without host Nat or List, Type-valued step recursion and commutative cancellative addition, and cyclic non-initial obstruction",
       "current_coverage": {
@@ -151913,8 +151913,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"
@@ -151924,7 +151924,7 @@
       "code": "UNIVERSES-STAGE2-R3-TRANSLATION-AND-RECORD-TOTALS",
       "layer": "6_WDP_CANONICAL_REPLAY_AND_BRIDGE",
       "bucket": "DERIVED",
-      "tripartite_status": "NON_PERFECTED",
+      "tripartite_status": "PERFECTED",
       "status_detail": "LEAN4_AND_RUST_VERIFIED",
       "title": "Commuting-translation event-list non-uniqueness vs run-injective sufficient uniqueness and all-states leftover-record to aggregate-totals step/potential homomorphism",
       "current_coverage": {
@@ -151961,8 +151961,8 @@
         {
           "check": "code/rust/src/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
           "item": "Gated suite execution evidence.",
-          "execution_status": "GATED_RECEIPT_STALE",
-          "sufficient": false
+          "execution_status": "MUTATION_EXECUTION_VERIFIED",
+          "sufficient": true
         }
       ],
       "adversarial_review": "PENDING"

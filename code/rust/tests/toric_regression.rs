@@ -1,5 +1,5 @@
 use engine_quantum_physics::pauli::Pauli;
-use theory_of_finite_qm::campaigns::toric::ToricCode2x2;
+use engine_quantum_physics::campaigns::toric::ToricCode2x2;
 const PROVENANCE: &str = "Origin: code/rust/src/qm/campaigns/toric.rs Claim: urn:fqm:toric:logical-braid-one-and-euler-zero AuthorityEffect: None";
 const SAMPLE: i64 = 8;
 const EXPECTED: i64 = 1;
