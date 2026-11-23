@@ -1143,6 +1143,7 @@ roots = [
   "PhaseKernels.QuadraticMassKeeping",
   "PhaseKernels.GaussNorm",
   "PhaseKernels.FiniteFieldGaussNorm",
+  "PhaseKernels.PrimeGaussSignLaw",
   "PhaseKernels.QuadraticCycle",
   "PhaseKernels.RootOrderForced",
   "PhaseKernels.RootOrderAllModuli",

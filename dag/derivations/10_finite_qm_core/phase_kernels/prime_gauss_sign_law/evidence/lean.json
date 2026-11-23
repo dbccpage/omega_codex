@@ -1,0 +1,249 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/PrimeGaussSignLaw.lean",
+  "source_sha256": "a67fb7ad816bdc4ee046d98bb91c09e8b1d8b910f51b703fea595f3e56132c21",
+  "direct_imports": {
+    "lean4/PhaseKernels/FiniteFieldGaussNorm.lean": "e058b2d17b19be100d4783c8c0afa4bdba79a0ed437a2bb20ad453d8f0b5490d"
+  },
+  "import_closure": {
+    "lean4/PhaseKernels/FiniteFieldGaussNorm.lean": "e058b2d17b19be100d4783c8c0afa4bdba79a0ed437a2bb20ad453d8f0b5490d",
+    "lean4/PhaseKernels/GaussNorm.lean": "00b266b92ac92857d18e351417c399645787f24d9d618dde040a7d132013577f",
+    "lean4/PhaseKernels/QuadraticMassKeeping.lean": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 61,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "mul_eq_zero_of_dvd_strict_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_eq_one_of_dvd_between": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumList_append": [],
+    "finRange_succ_perm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumTo_eq_sumFin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_length_le_of_subset": [
+      "propext",
+      "Quot.sound"
+    ],
+    "surj_of_inj_fin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "list_map_sum_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countEq_append": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countEq_perm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countEq_pos_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countEq_eq_zero_of_not_mem": [],
+    "sum_countEq_finRange": [
+      "propext",
+      "Quot.sound"
+    ],
+    "all_eq_two_of_le_two_and_sum": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countEq_le_one_of_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "countEq_finRange_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "perm_of_countEq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFin_bijection_of_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_prime_ge_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "odd_prime_mod4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_mod_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "exists_mul_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invFin_mul_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invFin_ne_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invFin_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invFin_involutive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "invFin_fixed_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prodInt_append": [
+      "propext"
+    ],
+    "prodInt_perm": [
+      "propext"
+    ],
+    "dvd_prodInt_map_sub": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prodInt_map_mul": [
+      "propext"
+    ],
+    "not_dvd_prodInt": [],
+    "mem_unitsFin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitsFin_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unitsFin_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fermat_little": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_one_not_square_of_mod4_eq_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prodInt_involution": [
+      "propext",
+      "Quot.sound"
+    ],
+    "pm1_sq_mod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wilson_units": [
+      "propext",
+      "Quot.sound"
+    ],
+    "neg_one_is_square_of_mod4_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussSum_mul_partner": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussSumScaled_of_isSquare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quad_fiber_count_le_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "quad_zero_fiber_count_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gaussSumScaled_of_not_isSquare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_partner_mod4_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_partner_mod4_eq_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_sq_mod4_eq_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_sq_mod4_eq_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_real_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "map_sumTo_hom": [],
+    "map_pow_hom": [],
+    "hom_gaussSum_eq_scaled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_hom_isSquare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prime_gauss_sum_hom_not_isSquare": [
+      "propext",
+      "Quot.sound"
+    ],
+    "g3_eisenstein_sq_eq_neg_three": [
+      "propext",
+      "Quot.sound"
+    ],
+    "euclid5": [
+      "propext",
+      "Quot.sound"
+    ],
+    "g5_mod11_sq_eq_five": [
+      "propext",
+      "Quot.sound"
+    ],
+    "char2_gf4_real_iff_countermodel": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
