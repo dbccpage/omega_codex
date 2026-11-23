@@ -2,21 +2,21 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-22T21:52:57Z",
-  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "generated_at_utc": "2026-11-23T00:54:28Z",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
     "propext",
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "c146cd98248a21b0b35afe2f952cd583acbf3bcc674e0c543bc70d24cb726da1",
+  "readme_sha256": "426b68b87f5f4d4e43b99cd35a810dc9efc1950b18ea038f68da11b627800b84",
   "totals": {
-    "module_count": 6,
-    "theorem_count": 166,
-    "axiom_free_theorem_count": 101,
-    "propext_only_theorem_count": 40,
-    "propext_and_quot_sound_theorem_count": 25,
+    "module_count": 7,
+    "theorem_count": 185,
+    "axiom_free_theorem_count": 111,
+    "propext_only_theorem_count": 47,
+    "propext_and_quot_sound_theorem_count": 27,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -1219,6 +1219,159 @@
         "'Chalmers.Prop2DarkCopyResolution.reprobing_invariance_countermodel' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.referential_lexical_revision_separates_omega1_omega2_yet_preserves_dark_copy' does not depend on any axioms",
         "'Chalmers.Prop2DarkCopyResolution.coherence_clause_allows_unnoticed_gap_without_law' does not depend on any axioms"
+      ]
+    },
+    {
+      "module": "ContinuingCorrectionJunction",
+      "source_path": "experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
+      "sha256": "583676657263e1f9ee4fc37dff3f96ac2c9fc665c309c501fb22200efbe3a7d2",
+      "command": "lean experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
+      "exit_code": 0,
+      "imports": [
+        "Init"
+      ],
+      "theorem_count": 19,
+      "theorems": [
+        "Chalmers.ContinuingCorrectionJunction.local_identity_iff",
+        "Chalmers.ContinuingCorrectionJunction.reading_iff_answer",
+        "Chalmers.ContinuingCorrectionJunction.path_has_one_junction",
+        "Chalmers.ContinuingCorrectionJunction.disjoint_has_no_junction",
+        "Chalmers.ContinuingCorrectionJunction.fin3_no_fixed_point_free_involution",
+        "Chalmers.ContinuingCorrectionJunction.fin3_no_surjective_equivariant_split",
+        "Chalmers.ContinuingCorrectionJunction.pathFill_not_end_exchange_equivariant",
+        "Chalmers.ContinuingCorrectionJunction.fin3_census_27_8_4_0",
+        "Chalmers.ContinuingCorrectionJunction.split_with_return_characterizes_anchored_four_to_two",
+        "Chalmers.ContinuingCorrectionJunction.look2_flip_swaps_return_copy_bit",
+        "Chalmers.ContinuingCorrectionJunction.bool_pair_256_equivariant_census",
+        "Chalmers.ContinuingCorrectionJunction.bool_pair_split_report_minimal_four_to_two",
+        "Chalmers.ContinuingCorrectionJunction.look1_to_look2_junction_inherits_obstruction_on_fixed_verdict",
+        "Chalmers.ContinuingCorrectionJunction.two_look_junction_uncurried_half_score_vs_carried_locus",
+        "Chalmers.ContinuingCorrectionJunction.rim_live_access_vs_occluded_replay_and_motor_recoil_separation",
+        "Chalmers.ContinuingCorrectionJunction.continuing_correction_gate_separates_from_static_homeostat",
+        "Chalmers.ContinuingCorrectionJunction.lifted_trace_projects_to_base",
+        "Chalmers.ContinuingCorrectionJunction.two_look_junction_dark_copy_product_invariant",
+        "Chalmers.ContinuingCorrectionJunction.bit_coupled_readout_breaks_dark_copy_parity"
+      ],
+      "missing_axiom_prints": [],
+      "disallowed_axioms": [],
+      "axiom_census": [
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.local_identity_iff",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.reading_iff_answer",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.path_has_one_junction",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.disjoint_has_no_junction",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.fin3_no_fixed_point_free_involution",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.fin3_no_surjective_equivariant_split",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.pathFill_not_end_exchange_equivariant",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.fin3_census_27_8_4_0",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.split_with_return_characterizes_anchored_four_to_two",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.look2_flip_swaps_return_copy_bit",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.bool_pair_256_equivariant_census",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.bool_pair_split_report_minimal_four_to_two",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.look1_to_look2_junction_inherits_obstruction_on_fixed_verdict",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.two_look_junction_uncurried_half_score_vs_carried_locus",
+          "axioms": [
+            "propext",
+            "Quot.sound"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.rim_live_access_vs_occluded_replay_and_motor_recoil_separation",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.continuing_correction_gate_separates_from_static_homeostat",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.lifted_trace_projects_to_base",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.two_look_junction_dark_copy_product_invariant",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.bit_coupled_readout_breaks_dark_copy_parity",
+          "axioms": []
+        }
+      ],
+      "print_axioms_stdout": [
+        "'Chalmers.ContinuingCorrectionJunction.local_identity_iff' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.reading_iff_answer' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.path_has_one_junction' depends on axioms: [propext]",
+        "'Chalmers.ContinuingCorrectionJunction.disjoint_has_no_junction' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.fin3_no_fixed_point_free_involution' depends on axioms: [propext]",
+        "'Chalmers.ContinuingCorrectionJunction.fin3_no_surjective_equivariant_split' depends on axioms: [propext]",
+        "'Chalmers.ContinuingCorrectionJunction.pathFill_not_end_exchange_equivariant' depends on axioms: [propext]",
+        "'Chalmers.ContinuingCorrectionJunction.fin3_census_27_8_4_0' depends on axioms: [propext]",
+        "'Chalmers.ContinuingCorrectionJunction.split_with_return_characterizes_anchored_four_to_two' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.look2_flip_swaps_return_copy_bit' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.bool_pair_256_equivariant_census' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.bool_pair_split_report_minimal_four_to_two' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.look1_to_look2_junction_inherits_obstruction_on_fixed_verdict' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.ContinuingCorrectionJunction.two_look_junction_uncurried_half_score_vs_carried_locus' depends on axioms: [propext, Quot.sound]",
+        "'Chalmers.ContinuingCorrectionJunction.rim_live_access_vs_occluded_replay_and_motor_recoil_separation' depends on axioms: [propext]",
+        "'Chalmers.ContinuingCorrectionJunction.continuing_correction_gate_separates_from_static_homeostat' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.lifted_trace_projects_to_base' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.two_look_junction_dark_copy_product_invariant' depends on axioms: [propext]",
+        "'Chalmers.ContinuingCorrectionJunction.bit_coupled_readout_breaks_dark_copy_parity' does not depend on any axioms"
       ]
     },
     {

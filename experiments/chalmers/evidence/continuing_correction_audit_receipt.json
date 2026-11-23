@@ -1,0 +1,104 @@
+{
+  "AuthorityEffect": "None",
+  "schema": "omega_codex.chalmers.continuing_correction_audit.v1",
+  "status": "PASS",
+  "checked_at_utc": "2026-11-23T00:51:55Z",
+  "command": "py -3.12 experiments/chalmers/code/python/continuing_correction_audit.py -v",
+  "python_version": "3.12.10",
+  "arithmetic_domain": "exact_int_bool_fraction_only",
+  "zero_non_exact_ast_verified": true,
+  "source_path": "experiments/chalmers/code/python/continuing_correction_audit.py",
+  "source_sha256": "7a80ae8e7a998ffbbcd254a1c7b43f24ae7b14ea290f03b43900a0601cc4a8a6",
+  "m1b_swarm_receipt_path": "experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json",
+  "m1b_swarm_receipt_sha256": "803ba0b7362820524234b4fd1877994f2661ded2397bf101836de4ec65a2d692",
+  "generation_tests_run": 7,
+  "generation_tests_passed": 7,
+  "generation_test_names": [
+    "test_dark_copy_product_trace_parity",
+    "test_fin3_obstruction_and_bool_pair_four_to_two_split",
+    "test_m1b_swarm_receipt_custody_offline",
+    "test_semantic_mutants_rejected",
+    "test_two_look_rim_junction_and_c_rim_fresh_controls",
+    "test_um02_continuing_correction_vs_der16412_homeostat",
+    "test_zero_non_exact_ast_gate"
+  ],
+  "post_write_binding_check": {
+    "verified_target_after_write": true
+  },
+  "full_suite_replay": {
+    "executed_during_generation": false,
+    "replay_only_test_count": 2,
+    "replay_only_test_names": [
+      "test_receipt_file_verifies_on_replay",
+      "test_write_receipt_custom_path_isolated"
+    ],
+    "total_test_count": 9
+  },
+  "audit_summary": {
+    "fin3_and_bool_pair_splits": {
+      "fin3_total_maps": 27,
+      "fin3_fpf_maps": 8,
+      "fin3_involution_maps": 4,
+      "fin3_fpf_involution_maps": 0,
+      "fin3_fpf_involution_ratio_over_fpf": "0",
+      "fin3_fpf_involution_ratio_over_all": "0",
+      "path_fill_equivariant_fin3_maps": 0,
+      "fin3_bool_splits_total": 8,
+      "fin3_three_cycle_equivariant_bool_counts": [
+        0,
+        0
+      ],
+      "small_carrier_disjoint_split_counts": {
+        "Fin_0": 0,
+        "Fin_1": 0,
+        "Fin_2": 0,
+        "Fin_3": 0
+      },
+      "bool_pair_total_maps": 256,
+      "bool_pair_equivariant_maps": 16,
+      "bool_pair_bijective_disjoint_maps": 8,
+      "bool_pair_four_to_two_orbit_maps": 8,
+      "pole_to_bool_total_maps": 16,
+      "pole_to_bool_equivariant_maps": 4,
+      "pole_to_bool_anchored_maps": 2,
+      "anchored_matches_explicit_return_bit": true,
+      "look2_flip_swaps_return_bit": true
+    },
+    "two_look_rim_junction_and_c_rim_fresh": {
+      "path_and_fresh_locally_distinct": true,
+      "fixed_verdict_observations_identical": true,
+      "touch_labels_path_vs_fresh": [
+        true,
+        false
+      ],
+      "uncarried_classifier_win_rates": [
+        "1/2",
+        "1/2"
+      ],
+      "carried_locus_win_rate": "1",
+      "c_rim_fresh_factorial_cells": 16,
+      "posture_recoil_zero_effect": true,
+      "occluded_replay_zero_revision": true,
+      "live_haloed_revision_cells": 2
+    },
+    "um02_vs_der16412_homeostat": {
+      "policy_filter_16_4_2_1": [
+        16,
+        4,
+        2,
+        1
+      ],
+      "gate_blind_static_max_regime_ratio": "1/3",
+      "closed_loop_two_probe_regime_ratio": "1",
+      "der16412_distinct_absorbing_halt_sims": true,
+      "der16412_absorbing_sims_commute_all_events": true
+    },
+    "dark_copy_product_parity": {
+      "rim_two_step_schedules_checked": 16,
+      "rim_all_dark_lit_traces_equal": true,
+      "rim_bit_coupled_all_differ": true,
+      "controller_state_sequence_pairs_checked": 1500,
+      "controller_all_dark_lit_traces_equal": true
+    }
+  }
+}
