@@ -58,6 +58,21 @@ def _load_sibling_module(mod_name: str) -> ModuleType:
 
 verify_ghz_receipt_file = _load_sibling_module("unified_ghz_bell_probe").verify_receipt_file
 verify_sd_receipt_file = _load_sibling_module("sustained_difference_calculus").verify_receipt_file
+_m1b_audit_mod = _load_sibling_module("continuing_correction_audit")
+verify_m1b_receipt_file = _m1b_audit_mod.verify_receipt_file
+verify_m1b_swarm_receipt_offline = _m1b_audit_mod.verify_m1b_swarm_receipt_offline
+_m2_audit_mod = _load_sibling_module("closed_interferometer_regge_audit")
+verify_m2_receipt_file = _m2_audit_mod.verify_receipt_file
+verify_m2_swarm_receipt = _m2_audit_mod.verify_m2_swarm_receipt
+_m5_harness_mod = _load_sibling_module("preregistered_tabletop_harness")
+verify_m5_harness_receipt_file = _m5_harness_mod.verify_receipt_file
+verify_m5_swarm_receipt_custody = _m5_harness_mod.verify_m5_swarm_receipt_custody
+_wse_audit_mod = _load_sibling_module("witnessed_second_end_audit")
+verify_wse_receipt_file = _wse_audit_mod.verify_receipt_file
+_swarm_mod = _load_sibling_module("run_chalmers_derivation_swarm")
+verify_swarm_receipt_bundle_aware = _swarm_mod.verify_swarm_receipt
+resolve_swarm_env_endpoints = _swarm_mod.resolve_env_endpoints
+DEFAULT_WAVE1_BUNDLE_RELPATH = str(_swarm_mod.DEFAULT_WAVE1_BUNDLE_RELPATH)
 
 SCRIPT_PATH = Path(__file__).resolve()
 CHALMERS_ROOT = SCRIPT_PATH.parents[2]
@@ -78,18 +93,31 @@ REQUIRED_LEDGER_STATUSES = frozenset(
     }
 )
 
+CHALMERS_CORE_MODULE = "experiments/chalmers/lean4/ChalmersCore.lean"
+
 LEAN_MODULES = (
+    CHALMERS_CORE_MODULE,
     "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
     "experiments/chalmers/lean4/GhzBellSeparation.lean",
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
     "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
     "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+    "experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
+    "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
+    "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
+    "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
     "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
 )
 
 PRESERVED_STD_LEAN_MODULES = frozenset(
     {
         "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
+    }
+)
+
+CORE_DEPENDENT_LEAN_MODULES: frozenset[str] = frozenset(
+    {
+        "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
     }
 )
 
@@ -110,6 +138,11 @@ ZERO_FLOAT_PYTHON_FILES = (
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
     "experiments/chalmers/code/python/sustained_difference_calculus.py",
     "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
+    "experiments/chalmers/code/python/continuing_correction_audit.py",
+    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
+    "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
+    "experiments/chalmers/code/python/witnessed_second_end_audit.py",
+    "experiments/chalmers/code/python/test_review_524_preflight.py",
     "experiments/chalmers/code/python/check_unified_package.py",
 )
 
@@ -125,6 +158,10 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/continuing_correction_and_junction.md",
+    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
+    "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
+    "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
@@ -141,6 +178,10 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/continuing_correction_and_junction.md",
+    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
+    "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
+    "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
 )
 
@@ -152,15 +193,24 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/reviews/README.md",
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/lean4/README.md",
+    "experiments/chalmers/lean4/ChalmersCore.lean",
     "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
     "experiments/chalmers/lean4/GhzBellSeparation.lean",
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
     "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
     "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+    "experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
+    "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
+    "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
+    "experiments/chalmers/lean4/WitnessedSecondEndErasure.lean",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
     "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/continuing_correction_and_junction.md",
+    "experiments/chalmers/docs/closed_interferometer_and_multi_hinge_regge.md",
+    "experiments/chalmers/docs/preregistered_tabletop_execution_guide.md",
+    "experiments/chalmers/docs/witnessed_second_end_computation_shadow.md",
     "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
@@ -174,6 +224,7 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/manifests/m2_sr_gr_holonomy_manifest.json",
     "experiments/chalmers/manifests/m3_unified_carrier_pi_manifest.json",
     "experiments/chalmers/manifests/m4_dark_copy_fork_manifest.json",
+    "experiments/chalmers/manifests/m5_tabletop_harness_manifest.json",
     "experiments/chalmers/code/python/verify_paper.py",
     "experiments/chalmers/code/python/correction_carriers.py",
     "experiments/chalmers/code/python/classical_control.py",
@@ -181,6 +232,11 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
     "experiments/chalmers/code/python/sustained_difference_calculus.py",
     "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
+    "experiments/chalmers/code/python/continuing_correction_audit.py",
+    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
+    "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
+    "experiments/chalmers/code/python/witnessed_second_end_audit.py",
+    "experiments/chalmers/code/python/test_review_524_preflight.py",
     "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
     "experiments/chalmers/code/python/run_chalmers_derivation_swarm.py",
     "experiments/chalmers/code/python/promote_verified_swarm_packets.py",
@@ -190,6 +246,14 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/evidence/sustained_difference_calculus_receipt.json",
     "experiments/chalmers/evidence/prop2_dark_copy_audit_receipt.json",
     "experiments/chalmers/evidence/prop2_dark_copy_swarm_receipt.json",
+    "experiments/chalmers/evidence/continuing_correction_audit_receipt.json",
+    "experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json",
+    "experiments/chalmers/evidence/closed_interferometer_regge_receipt.json",
+    "experiments/chalmers/evidence/m2_sr_gr_holonomy_swarm_receipt.json",
+    "experiments/chalmers/evidence/preregistered_tabletop_harness_receipt.json",
+    "experiments/chalmers/evidence/m5_tabletop_seal_harness_swarm_receipt.json",
+    "experiments/chalmers/evidence/witnessed_second_end_audit_receipt.json",
+    "experiments/chalmers/evidence/wave1_swarm_runs_bundle.tar.gz",
     "experiments/chalmers/evidence/unified_lean4_receipt.json",
     "experiments/chalmers/sources/chalmers_v1/paper_v1.md",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper.md",
@@ -251,10 +315,17 @@ def git_head(repo_root: Path) -> str:
     return proc.stdout.strip()
 
 
-def run_checked_command(label: str, argv: list[str], cwd: Path) -> dict[str, object]:
+def run_checked_command(
+    label: str,
+    argv: list[str],
+    cwd: Path,
+    extra_env: dict[str, str] | None = None,
+) -> dict[str, object]:
     env = dict(os.environ)
     env["PYTHONUTF8"] = "1"
     env["PYTHONIOENCODING"] = "utf-8"
+    if extra_env:
+        env.update(extra_env)
     proc = subprocess.run(
         argv,
         cwd=cwd,
@@ -340,6 +411,10 @@ def check_zero_float_ast() -> dict[str, object]:
 def verify_wave2_python_receipts(
     sa_replay_tests_ran: int,
     sd_replay_tests_ran: int,
+    m1b_replay_tests_ran: int,
+    m2_replay_tests_ran: int,
+    m5_replay_tests_ran: int,
+    wse_replay_tests_ran: int,
 ) -> dict[str, object]:
     ghz_receipt_path = CHALMERS_ROOT / "evidence" / "unified_ghz_bell_probe_receipt.json"
     sa_receipt_path = (
@@ -435,6 +510,161 @@ def verify_wave2_python_receipts(
             "Unexpected test count in prop2_dark_copy_audit_receipt.json"
         )
 
+    m1b_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "continuing_correction_audit_receipt.json"
+    )
+    m1b_swarm_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "m1b_twolook_junction_swarm_receipt.json"
+    )
+    m2_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "closed_interferometer_regge_receipt.json"
+    )
+    m2_swarm_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "m2_sr_gr_holonomy_swarm_receipt.json"
+    )
+    m5_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "preregistered_tabletop_harness_receipt.json"
+    )
+    m5_swarm_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "m5_tabletop_seal_harness_swarm_receipt.json"
+    )
+    wave1_bundle_path = REPO_ROOT / DEFAULT_WAVE1_BUNDLE_RELPATH
+    if not wave1_bundle_path.is_file():
+        raise PackageGateError(f"Missing Wave-1 swarm bundle: {wave1_bundle_path}")
+
+    for label_name, rpath in (
+        ("Wave 10 M1b audit receipt", m1b_receipt_path),
+        ("Wave 10 M1b swarm receipt", m1b_swarm_receipt_path),
+        ("Wave 10 M2 audit receipt", m2_receipt_path),
+        ("Wave 10 M2 swarm receipt", m2_swarm_receipt_path),
+        ("Wave 10 M5 audit receipt", m5_receipt_path),
+        ("Wave 10 M5 swarm receipt", m5_swarm_receipt_path),
+    ):
+        if not rpath.exists():
+            raise PackageGateError(f"Missing {label_name}: {rpath}")
+        if b"\r" in rpath.read_bytes():
+            raise PackageGateError(f"CR/CRLF byte detected in {rpath}")
+
+    try:
+        m1b_payload = verify_m1b_receipt_file(m1b_receipt_path)
+        m1b_swarm_meta = verify_m1b_swarm_receipt_offline(
+            m1b_swarm_receipt_path, REPO_ROOT
+        )
+        verify_m2_receipt_file(m2_receipt_path)
+        m2_swarm_info = verify_m2_swarm_receipt(m2_swarm_receipt_path)
+        verify_m5_harness_receipt_file(m5_receipt_path)
+        m5_swarm_info = verify_m5_swarm_receipt_custody()
+    except ValueError as exc:
+        raise PackageGateError(str(exc)) from exc
+
+    _endpoints, swarm_guard = resolve_swarm_env_endpoints(REPO_ROOT)
+    for sw_rcpt in (
+        m1b_swarm_receipt_path,
+        m2_swarm_receipt_path,
+        m5_swarm_receipt_path,
+    ):
+        sw_ok, sw_errs = verify_swarm_receipt_bundle_aware(
+            sw_rcpt, REPO_ROOT, swarm_guard, bundle_path=wave1_bundle_path
+        )
+        if not sw_ok:
+            raise PackageGateError(
+                f"Full artifact/bundle swarm verification failed on {sw_rcpt.name}: "
+                + "; ".join(sw_errs)
+            )
+
+    m1b_gen_run = m1b_payload.get("generation_tests_run")
+    m1b_gen_passed = m1b_payload.get("generation_tests_passed")
+    m1b_post_chk = m1b_payload.get("post_write_binding_check")
+    m1b_replay_meta = m1b_payload.get("full_suite_replay")
+    if (
+        m1b_gen_run != 8
+        or m1b_gen_passed != 8
+        or not isinstance(m1b_post_chk, dict)
+        or m1b_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(m1b_replay_meta, dict)
+        or m1b_replay_meta.get("executed_during_generation") is not False
+        or m1b_replay_meta.get("total_test_count") != 10
+        or m1b_replay_meta.get("replay_only_test_count") != 2
+        or m1b_replay_tests_ran != m1b_replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in continuing_correction_audit_receipt.json"
+        )
+
+    m2_payload = json.loads(m2_receipt_path.read_text(encoding="utf-8"))
+    m2_gen_run = m2_payload.get("generation_tests_run")
+    m2_gen_passed = m2_payload.get("generation_tests_passed")
+    m2_post_chk = m2_payload.get("post_write_binding_check")
+    m2_replay_meta = m2_payload.get("full_suite_replay")
+    if (
+        m2_gen_run != 5
+        or m2_gen_passed != 5
+        or not isinstance(m2_post_chk, dict)
+        or m2_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(m2_replay_meta, dict)
+        or m2_replay_meta.get("executed_during_generation") is not False
+        or m2_replay_meta.get("total_test_count") != 7
+        or m2_replay_meta.get("replay_only_test_count") != 2
+        or m2_replay_tests_ran != m2_replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in closed_interferometer_regge_receipt.json"
+        )
+
+    m5_payload = json.loads(m5_receipt_path.read_text(encoding="utf-8"))
+    m5_gen_run = m5_payload.get("generation_tests_run")
+    m5_gen_passed = m5_payload.get("generation_tests_passed")
+    m5_post_chk = m5_payload.get("post_write_binding_check")
+    m5_replay_meta = m5_payload.get("full_suite_replay")
+    if (
+        m5_gen_run != 19
+        or m5_gen_passed != 19
+        or m5_payload.get("live_human_trials_claimed") != 0
+        or m5_payload.get("live_hardware_trials_claimed") != 0
+        or not isinstance(m5_post_chk, dict)
+        or m5_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(m5_replay_meta, dict)
+        or m5_replay_meta.get("executed_during_generation") is not False
+        or m5_replay_meta.get("total_test_count") != 21
+        or m5_replay_meta.get("replay_only_test_count") != 2
+        or m5_replay_tests_ran != m5_replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in preregistered_tabletop_harness_receipt.json"
+        )
+
+    wse_receipt_path = (
+        CHALMERS_ROOT / "evidence" / "witnessed_second_end_audit_receipt.json"
+    )
+    if not wse_receipt_path.exists():
+        raise PackageGateError(
+            f"Missing WitnessedSecondEnd audit receipt: {wse_receipt_path}"
+        )
+    if b"\r" in wse_receipt_path.read_bytes():
+        raise PackageGateError(f"CR/CRLF byte detected in {wse_receipt_path}")
+    try:
+        wse_payload = verify_wse_receipt_file(wse_receipt_path)
+    except ValueError as exc:
+        raise PackageGateError(str(exc)) from exc
+    wse_gen_run = wse_payload.get("generation_tests_run")
+    wse_gen_passed = wse_payload.get("generation_tests_passed")
+    wse_post_chk = wse_payload.get("post_write_binding_check")
+    wse_replay_meta = wse_payload.get("full_suite_replay")
+    if (
+        wse_gen_run != 6
+        or wse_gen_passed != 6
+        or not isinstance(wse_post_chk, dict)
+        or wse_post_chk.get("verified_target_after_write") is not True
+        or not isinstance(wse_replay_meta, dict)
+        or wse_replay_meta.get("executed_during_generation") is not False
+        or wse_replay_meta.get("total_test_count") != 8
+        or wse_replay_meta.get("replay_only_test_count") != 2
+        or wse_replay_tests_ran != wse_replay_meta.get("total_test_count")
+    ):
+        raise PackageGateError(
+            "Invalid generation vs full-replay test accounting in witnessed_second_end_audit_receipt.json"
+        )
+
     return {
         "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
@@ -447,6 +677,30 @@ def verify_wave2_python_receipts(
         "sustained_difference_full_replay_tests_passed": int(sd_replay_tests_ran),
         "prop2_audit_receipt_sha256": sha256_file(prop2_receipt_path),
         "prop2_audit_tests_passed": int(prop2_payload["tests_passed"]),
+        "continuing_correction_receipt_sha256": sha256_file(m1b_receipt_path),
+        "continuing_correction_generation_tests_passed": int(m1b_gen_passed),
+        "continuing_correction_post_write_binding_verified": True,
+        "continuing_correction_full_replay_tests_passed": int(m1b_replay_tests_ran),
+        "m1b_swarm_receipt_sha256": str(m1b_swarm_meta["receipt_sha256"]),
+        "m1b_swarm_verified_packets": int(m1b_swarm_meta["verified_count"]),
+        "closed_interferometer_regge_receipt_sha256": sha256_file(m2_receipt_path),
+        "closed_interferometer_regge_generation_tests_passed": int(m2_gen_passed),
+        "closed_interferometer_regge_post_write_binding_verified": True,
+        "closed_interferometer_regge_full_replay_tests_passed": int(m2_replay_tests_ran),
+        "m2_swarm_receipt_sha256": str(m2_swarm_info["receipt_sha256"]),
+        "m2_swarm_verified_packets": int(m2_swarm_info["verified_packets"]),
+        "m5_harness_receipt_sha256": sha256_file(m5_receipt_path),
+        "m5_harness_generation_tests_passed": int(m5_gen_passed),
+        "m5_harness_post_write_binding_verified": True,
+        "m5_harness_full_replay_tests_passed": int(m5_replay_tests_ran),
+        "m5_swarm_receipt_sha256": sha256_file(m5_swarm_receipt_path),
+        "m5_swarm_verified_packets": int(m5_swarm_info["verified_packets"]),
+        "witnessed_second_end_receipt_sha256": sha256_file(wse_receipt_path),
+        "witnessed_second_end_generation_tests_passed": int(wse_gen_passed),
+        "witnessed_second_end_post_write_binding_verified": True,
+        "witnessed_second_end_full_replay_tests_passed": int(wse_replay_tests_ran),
+        "wave1_swarm_runs_bundle_sha256": sha256_file(wave1_bundle_path),
+        "wave1_swarm_bundle_full_verify": True,
     }
 
 
@@ -502,8 +756,148 @@ def strip_lean_comments(text: str) -> str:
     return "".join(out)
 
 
+
+def _extract_top_level_lean_decl_tokens(cleaned_text: str) -> dict[str, list[str]]:
+    """Extract normalized whitespace-separated token lists per top-level structure/inductive/def/abbrev."""
+    decl_head_re = re.compile(
+        r"^\s*(?:structure|inductive|def|abbrev)\s+([A-Za-z0-9_.']+)"
+    )
+    stop_re = re.compile(
+        r"^\s*(?:private\s+|protected\s+)?(?:theorem|structure|inductive|def|abbrev|namespace|end|#print)\b"
+    )
+    lines = cleaned_text.splitlines()
+    blocks: dict[str, list[str]] = {}
+    idx = 0
+    while idx < len(lines):
+        m = decl_head_re.match(lines[idx])
+        if not m:
+            idx += 1
+            continue
+        name = m.group(1)
+        collected = [lines[idx]]
+        idx += 1
+        while idx < len(lines):
+            ln = lines[idx]
+            if stop_re.match(ln):
+                break
+            collected.append(ln)
+            idx += 1
+        tokens = " ".join(collected).split()
+        if name not in blocks:
+            blocks[name] = tokens
+    return blocks
+
+
+def check_core_definitional_parity() -> dict[str, object]:
+    """Verify exact declaration-body token parity between ChalmersCore.lean and frozen Wave 2C-10 modules."""
+    core_path = REPO_ROOT / CHALMERS_CORE_MODULE
+    if not core_path.is_file():
+        raise PackageGateError(f"Missing {CHALMERS_CORE_MODULE}")
+    core_decls = _extract_top_level_lean_decl_tokens(
+        strip_lean_comments(core_path.read_text(encoding="utf-8"))
+    )
+
+    parity_specs: tuple[tuple[str, tuple[str, ...]], ...] = (
+        (
+            "experiments/chalmers/lean4/UnifiedPullbackObstruction.lean",
+            (
+                "Pullback",
+                "InImage",
+                "CompatibleNullLift",
+                "Dist",
+                "mapDist",
+                "scaleDist",
+                "bindDist",
+                "eventWeight",
+                "AdaptiveProtocol",
+                "runKernel",
+                "liftKernel",
+                "liftReadout",
+            ),
+        ),
+        (
+            "experiments/chalmers/lean4/GhzBellSeparation.lean",
+            ("QSqrt2",),
+        ),
+        (
+            "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
+            (
+                "GaussInt",
+                "GVec4",
+                "GMat4",
+                "Matrix",
+                "S3",
+                "evalS3",
+                "ofTripleS3",
+                "mulS3",
+                "invS3",
+                "signS3",
+                "commS3",
+                "mTranspose",
+                "repS3",
+                "PhaseMu4",
+                "phaseToGauss",
+                "Vec3",
+                "e0Vec3",
+                "dot3",
+                "EnactedInterferometerProcess",
+                "EnactedInterferometerProcess.Compatible",
+            ),
+        ),
+        (
+            "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
+            (
+                "Mealy",
+                "runMealy",
+                "liftMealy",
+                "ReflMode",
+                "evalReflMode",
+                "ReflInput",
+                "ReflState9",
+                "ReflOutput",
+                "classifyMode",
+                "mRefl",
+                "FactorsThrough",
+            ),
+        ),
+        (
+            "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
+            ("ErasedConnectionLoopRecord",),
+        ),
+    )
+
+    verified_count = 0
+    for peer_rel, decl_names in parity_specs:
+        peer_path = REPO_ROOT / peer_rel
+        peer_decls = _extract_top_level_lean_decl_tokens(
+            strip_lean_comments(peer_path.read_text(encoding="utf-8"))
+        )
+        for dname in decl_names:
+            if dname not in core_decls:
+                raise PackageGateError(
+                    f"ChalmersCore.lean missing required shared declaration {dname!r}"
+                )
+            if dname not in peer_decls:
+                raise PackageGateError(
+                    f"{peer_rel} missing peer declaration {dname!r} for parity check"
+                )
+            if core_decls[dname] != peer_decls[dname]:
+                raise PackageGateError(
+                    f"Definitional parity drift on {dname!r} between ChalmersCore.lean and {peer_rel}:\n"
+                    f"  core={core_decls[dname]}\n  peer={peer_decls[dname]}"
+                )
+            verified_count += 1
+
+    return {
+        "core_module": CHALMERS_CORE_MODULE,
+        "declarations_verified": verified_count,
+        "exact_token_parity": True,
+    }
+
+
 def check_standalone_lean_modules(
     write_lean_receipt: bool = False,
+    single_module_rel: str | None = None,
 ) -> dict[str, object]:
     ver_run = run_checked_command("lean --version", ["lean", "--version"], REPO_ROOT)
     lean_version_line = str(ver_run["stdout"]).strip()
@@ -521,7 +915,10 @@ def check_standalone_lean_modules(
 
     modules_by_path: dict[str, dict[str, object]] = {}
     lean_receipt: dict[str, object] = {}
-    if not write_lean_receipt:
+    target_modules: tuple[str, ...] = (
+        (single_module_rel,) if single_module_rel is not None else LEAN_MODULES
+    )
+    if not write_lean_receipt and single_module_rel is None:
         if not lean_receipt_path.is_file():
             raise PackageGateError(f"Missing Wave 2C Lean receipt: {lean_receipt_path}")
         lean_receipt = json.loads(lean_receipt_path.read_text(encoding="utf-8"))
@@ -551,153 +948,189 @@ def check_standalone_lean_modules(
     propext_only_count = 0
     propext_quot_count = 0
 
-    for rel in LEAN_MODULES:
-        path = REPO_ROOT / rel
-        if not path.exists():
-            raise PackageGateError(f"Missing standalone Lean module: {rel}")
-        raw = path.read_text(encoding="utf-8")
-        cleaned = strip_lean_comments(raw)
+    with tempfile.TemporaryDirectory(prefix="chalmers_core_pkg_") as core_tmp_dir:
+        core_olean_path = Path(core_tmp_dir) / "ChalmersCore.olean"
+        core_compiled = False
 
-        imports = re.findall(r"^\s*import\s+([A-Za-z0-9_.]+)", cleaned, flags=re.M)
-        expected_imports = ["Std"] if rel in PRESERVED_STD_LEAN_MODULES else ["Init"]
-        if imports != expected_imports:
-            raise PackageGateError(
-                f"{rel} must use 'import {expected_imports[0]}' only, found imports: {imports}"
-            )
-
-        for bad_tok in (r"\bsorry\b", r"\bsorryAx\b", r"\badmit\b", r"^\s*axiom\b"):
-            if re.search(bad_tok, cleaned, flags=re.M):
-                raise PackageGateError(
-                    f"Forbidden token matching {bad_tok} found in {rel}"
+        def ensure_core_olean() -> dict[str, str]:
+            nonlocal core_compiled
+            if not core_compiled:
+                run_checked_command(
+                    f"lean -o ChalmersCore.olean {CHALMERS_CORE_MODULE}",
+                    ["lean", "-o", str(core_olean_path), CHALMERS_CORE_MODULE],
+                    REPO_ROOT,
                 )
+                core_compiled = True
+            return {"LEAN_PATH": core_tmp_dir}
 
-        ns_matches = re.findall(r"^\s*namespace\s+([A-Za-z0-9_.]+)", cleaned, flags=re.M)
-        if not ns_matches:
-            raise PackageGateError(f"No namespace declaration found in {rel}")
-        primary_ns = ns_matches[0]
+        for rel in target_modules:
+            path = REPO_ROOT / rel
+            if not path.exists():
+                raise PackageGateError(f"Missing standalone Lean module: {rel}")
+            raw = path.read_text(encoding="utf-8")
+            cleaned = strip_lean_comments(raw)
 
-        declared_theorems: list[str] = []
-        active_ns: list[str] = []
-        for line in cleaned.splitlines():
-            ns_open = re.match(r"^\s*namespace\s+([A-Za-z0-9_.]+)\s*$", line)
-            if ns_open:
-                active_ns.append(ns_open.group(1))
-                continue
-            ns_end = re.match(r"^\s*end\s+([A-Za-z0-9_.]+)\s*$", line)
-            if ns_end and active_ns:
-                ended = ns_end.group(1)
-                if active_ns[-1] == ended:
-                    active_ns.pop()
-                continue
-            thm_match = re.match(
-                r"^\s*(?:protected\s+)?theorem\s+([A-Za-z0-9_']+)\b", line
-            )
-            if thm_match:
-                prefix = ".".join(active_ns)
-                full_name = (
-                    f"{prefix}.{thm_match.group(1)}" if prefix else thm_match.group(1)
-                )
-                declared_theorems.append(full_name)
-
-        if not declared_theorems:
-            raise PackageGateError(f"Zero theorems found in {rel}")
-
-        run = run_checked_command(f"lean {rel}", ["lean", rel], REPO_ROOT)
-        if str(run["stderr"]).strip():
-            raise PackageGateError(
-                f"Non-empty stderr from lean {rel}: {run['stderr']}"
-            )
-
-        printed_axioms: dict[str, list[str]] = {}
-        stdout_lines: list[str] = []
-        for out_line in str(run["stdout"]).splitlines():
-            line_s = out_line.strip()
-            if not line_s:
-                continue
-            if out_line.startswith("'") or not stdout_lines:
-                stdout_lines.append(line_s)
+            imports = re.findall(r"^\s*import\s+([A-Za-z0-9_.]+)", cleaned, flags=re.M)
+            if rel in PRESERVED_STD_LEAN_MODULES:
+                expected_options = (["Std"],)
+            elif rel in CORE_DEPENDENT_LEAN_MODULES or (
+                single_module_rel is not None and "ChalmersCore" in imports
+            ):
+                expected_options = (["Init", "ChalmersCore"], ["ChalmersCore"])
             else:
-                stdout_lines[-1] = f"{stdout_lines[-1]} {line_s}"
-        for line_s in stdout_lines:
-            m_none = re.fullmatch(
-                r"'([^']+)' does not depend on any axioms", line_s
-            )
-            if m_none:
-                printed_axioms[m_none.group(1)] = []
-                continue
-            m_some = re.fullmatch(
-                r"'([^']+)' depends on axioms: \[([^\]]+)\]", line_s
-            )
-            if m_some:
-                axs = [a.strip() for a in m_some.group(2).split(",") if a.strip()]
-                printed_axioms[m_some.group(1)] = axs
-                continue
-            raise PackageGateError(
-                f"Unexpected stdout line from lean {rel}: {line_s}"
-            )
-
-        if set(printed_axioms) != set(declared_theorems):
-            raise PackageGateError(
-                f"Printed axiom names differ from declared theorems in {rel}"
-            )
-        if not write_lean_receipt:
-            census = modules_by_path[rel]["axiom_census"]
-            expected_axioms = {
-                row["theorem"]: sorted(row["axioms"]) for row in census
-            }
-            actual_axioms = {
-                name: sorted(axioms) for name, axioms in printed_axioms.items()
-            }
-            if len(census) != len(expected_axioms) or expected_axioms != actual_axioms:
+                expected_options = (["Init"],)
+            if imports not in expected_options:
                 raise PackageGateError(
-                    f"Per-theorem axioms differ from the Lean receipt for {rel}"
+                    f"{rel} disallowed imports {imports}; expected one of {expected_options}"
                 )
 
-        for thm_name, axs in printed_axioms.items():
-            disallowed = [a for a in axs if a not in ALLOWED_LEAN_AXIOMS]
-            if disallowed:
-                raise PackageGateError(
-                    f"Disallowed axioms on {thm_name} in {rel}: {disallowed}"
-                )
-            ax_set = set(axs)
-            if not ax_set:
-                axiom_free_count += 1
-            elif ax_set == {"propext"}:
-                propext_only_count += 1
-            elif ax_set == {"propext", "Quot.sound"}:
-                propext_quot_count += 1
-            else:
-                propext_quot_count += 1
+            for bad_tok in (r"\bsorry\b", r"\bsorryAx\b", r"\badmit\b", r"^\s*axiom\b"):
+                if re.search(bad_tok, cleaned, flags=re.M):
+                    raise PackageGateError(
+                        f"Forbidden token matching {bad_tok} found in {rel}"
+                    )
 
-        total_theorems += len(declared_theorems)
-        file_sha = sha256_file(path)
-        module_summaries.append(
-            {
-                "path": rel,
-                "namespace": primary_ns,
-                "sha256": file_sha,
-                "theorem_count": len(declared_theorems),
-            }
-        )
-        receipt_module_entries.append(
-            {
-                "module": path.stem,
-                "source_path": rel,
-                "sha256": file_sha,
-                "command": f"lean {rel}",
-                "exit_code": 0,
-                "imports": imports,
-                "theorem_count": len(declared_theorems),
-                "theorems": declared_theorems,
-                "missing_axiom_prints": [],
-                "disallowed_axioms": [],
-                "axiom_census": [
-                    {"theorem": t, "axioms": printed_axioms[t]}
-                    for t in declared_theorems
-                ],
-                "print_axioms_stdout": stdout_lines,
-            }
-        )
+            ns_matches = re.findall(r"^\s*namespace\s+([A-Za-z0-9_.]+)", cleaned, flags=re.M)
+            if not ns_matches:
+                raise PackageGateError(f"No namespace declaration found in {rel}")
+            primary_ns = ns_matches[0]
+
+            declared_theorems: list[str] = []
+            active_ns: list[str] = []
+            for line in cleaned.splitlines():
+                ns_open = re.match(r"^\s*namespace\s+([A-Za-z0-9_.]+)\s*$", line)
+                if ns_open:
+                    active_ns.append(ns_open.group(1))
+                    continue
+                ns_end = re.match(r"^\s*end\s+([A-Za-z0-9_.]+)\s*$", line)
+                if ns_end and active_ns:
+                    ended = ns_end.group(1)
+                    if active_ns[-1] == ended:
+                        active_ns.pop()
+                    continue
+                thm_match = re.match(
+                    r"^\s*(?:protected\s+)?theorem\s+([A-Za-z0-9_']+)\b", line
+                )
+                if thm_match:
+                    prefix = ".".join(active_ns)
+                    full_name = (
+                        f"{prefix}.{thm_match.group(1)}" if prefix else thm_match.group(1)
+                    )
+                    declared_theorems.append(full_name)
+
+            if not declared_theorems:
+                raise PackageGateError(f"Zero theorems found in {rel}")
+
+            extra_lean_env = ensure_core_olean() if "ChalmersCore" in imports else None
+            run = run_checked_command(
+                f"lean {rel}", ["lean", rel], REPO_ROOT, extra_env=extra_lean_env
+            )
+            if str(run["stderr"]).strip():
+                raise PackageGateError(
+                    f"Non-empty stderr from lean {rel}: {run['stderr']}"
+                )
+
+            printed_axioms: dict[str, list[str]] = {}
+            stdout_lines: list[str] = []
+            for out_line in str(run["stdout"]).splitlines():
+                line_s = out_line.strip()
+                if not line_s:
+                    continue
+                if out_line.startswith("'") or not stdout_lines:
+                    stdout_lines.append(line_s)
+                else:
+                    stdout_lines[-1] = f"{stdout_lines[-1]} {line_s}"
+            for line_s in stdout_lines:
+                m_none = re.fullmatch(
+                    r"'([^']+)' does not depend on any axioms", line_s
+                )
+                if m_none:
+                    printed_axioms[m_none.group(1)] = []
+                    continue
+                m_some = re.fullmatch(
+                    r"'([^']+)' depends on axioms: \[([^\]]+)\]", line_s
+                )
+                if m_some:
+                    axs = [a.strip() for a in m_some.group(2).split(",") if a.strip()]
+                    printed_axioms[m_some.group(1)] = axs
+                    continue
+                raise PackageGateError(
+                    f"Unexpected stdout line from lean {rel}: {line_s}"
+                )
+
+            if set(printed_axioms) != set(declared_theorems):
+                raise PackageGateError(
+                    f"Printed axiom names differ from declared theorems in {rel}"
+                )
+            if not write_lean_receipt and single_module_rel is None:
+                census = modules_by_path[rel]["axiom_census"]
+                expected_axioms = {
+                    row["theorem"]: sorted(row["axioms"]) for row in census
+                }
+                actual_axioms = {
+                    name: sorted(axioms) for name, axioms in printed_axioms.items()
+                }
+                if len(census) != len(expected_axioms) or expected_axioms != actual_axioms:
+                    raise PackageGateError(
+                        f"Per-theorem axioms differ from the Lean receipt for {rel}"
+                    )
+
+            for thm_name, axs in printed_axioms.items():
+                disallowed = [a for a in axs if a not in ALLOWED_LEAN_AXIOMS]
+                if disallowed:
+                    raise PackageGateError(
+                        f"Disallowed axioms on {thm_name} in {rel}: {disallowed}"
+                    )
+                ax_set = set(axs)
+                if not ax_set:
+                    axiom_free_count += 1
+                elif ax_set == {"propext"}:
+                    propext_only_count += 1
+                elif ax_set == {"propext", "Quot.sound"}:
+                    propext_quot_count += 1
+                else:
+                    propext_quot_count += 1
+
+            total_theorems += len(declared_theorems)
+            file_sha = sha256_file(path)
+            module_summaries.append(
+                {
+                    "path": rel,
+                    "namespace": primary_ns,
+                    "sha256": file_sha,
+                    "theorem_count": len(declared_theorems),
+                }
+            )
+            receipt_module_entries.append(
+                {
+                    "module": path.stem,
+                    "source_path": rel,
+                    "sha256": file_sha,
+                    "command": f"lean {rel}",
+                    "exit_code": 0,
+                    "imports": imports,
+                    "theorem_count": len(declared_theorems),
+                    "theorems": declared_theorems,
+                    "missing_axiom_prints": [],
+                    "disallowed_axioms": [],
+                    "axiom_census": [
+                        {"theorem": t, "axioms": printed_axioms[t]}
+                        for t in declared_theorems
+                    ],
+                    "print_axioms_stdout": stdout_lines,
+                }
+            )
+    if single_module_rel is not None:
+        return {
+            "lean_version": {"version": "4.33.0", "commit": actual.group(1)},
+            "module_count": len(module_summaries),
+            "theorem_count": total_theorems,
+            "axiom_free_theorem_count": axiom_free_count,
+            "propext_only_theorem_count": propext_only_count,
+            "propext_and_quot_sound_theorem_count": propext_quot_count,
+            "disallowed_axiom_count": 0,
+            "modules": module_summaries,
+        }
 
     readme_rel = "experiments/chalmers/lean4/README.md"
     readme_sha = sha256_file(REPO_ROOT / readme_rel)
@@ -729,6 +1162,7 @@ def check_standalone_lean_modules(
         with tempfile.NamedTemporaryFile(
             mode="w",
             encoding="utf-8",
+            newline="\n",
             dir=lean_receipt_path.parent,
             prefix=f".{lean_receipt_path.name}.",
             suffix=".tmp",
@@ -779,8 +1213,8 @@ def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, o
     seen_ids: set[str] = set()
     status_counts: dict[str, int] = {st: 0 for st in sorted(REQUIRED_LEDGER_STATUSES)}
 
-    row_prefix_re = re.compile(r"^\|\s*(?:CH|GR|PI|QP|SD|UM)-")
-    id_cell_re = re.compile(r"^((?:CH|GR|PI|QP|SD|UM)-[A-Z0-9-]+)\s+<a id=\"([^\"]+)\"></a>$")
+    row_prefix_re = re.compile(r"^\|\s*(?:CH|CS|GR|PI|QP|SD|UM)-")
+    id_cell_re = re.compile(r"^((?:CH|CS|GR|PI|QP|SD|UM)-[A-Z0-9-]+)\s+<a id=\"([^\"]+)\"></a>$")
 
     for line_no, line in enumerate(lines, 1):
         if not row_prefix_re.match(line):
@@ -839,7 +1273,7 @@ def parse_and_validate_claim_ledger() -> tuple[list[dict[str, str]], dict[str, o
             f"paper_claim_ledger.md missing required status categories: {missing_statuses}"
         )
 
-    for prefix in ("CH-", "GR-", "PI-", "QP-", "SD-", "UM-"):
+    for prefix in ("CH-", "CS-", "GR-", "PI-", "QP-", "SD-", "UM-"):
         if not any(c["id"].startswith(prefix) for c in claims):
             raise PackageGateError(
                 f"paper_claim_ledger.md missing claim family {prefix}*"
@@ -1101,6 +1535,46 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                 ],
             ),
             (
+                "continuing_correction_audit.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/continuing_correction_audit.py",
+                    "-v",
+                ],
+            ),
+            (
+                "closed_interferometer_regge_audit.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
+                    "-v",
+                ],
+            ),
+            (
+                "preregistered_tabletop_harness.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
+                    "-v",
+                ],
+            ),
+            (
+                "witnessed_second_end_audit.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/witnessed_second_end_audit.py",
+                    "-v",
+                ],
+            ),
+            (
+                "test_review_524_preflight.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/test_review_524_preflight.py",
+                    "-v",
+                ],
+            ),
+            (
                 "run_prop2_dark_copy_swarm_verify",
                 [
                     py,
@@ -1126,6 +1600,10 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
     reunion_claim_rows_verified = 0
     self_awareness_replay_tests_ran = 0
     sustained_difference_replay_tests_ran = 0
+    continuing_correction_replay_tests_ran = 0
+    closed_interferometer_replay_tests_ran = 0
+    m5_harness_replay_tests_ran = 0
+    wse_audit_replay_tests_ran = 0
     for label, argv in commands:
         res = run_checked_command(label, argv, REPO_ROOT)
         if label == "reunion_check_paper.py":
@@ -1162,6 +1640,45 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                 raise PackageGateError(
                     f"Expected 9 non-skipped tests in prop2_dark_copy_audit.py replay, got:\n{combined_out[-300:]}"
                 )
+        if label == "continuing_correction_audit.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 10 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 10 non-skipped tests in continuing_correction_audit.py replay, got:\n{combined_out[-300:]}"
+                )
+            continuing_correction_replay_tests_ran = int(m_ran.group(1))
+        if label == "closed_interferometer_regge_audit.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 7 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 7 non-skipped tests in closed_interferometer_regge_audit.py replay, got:\n{combined_out[-300:]}"
+                )
+            closed_interferometer_replay_tests_ran = int(m_ran.group(1))
+        if label == "preregistered_tabletop_harness.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 21 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 21 non-skipped tests in preregistered_tabletop_harness.py replay, got:\n{combined_out[-300:]}"
+                )
+            m5_harness_replay_tests_ran = int(m_ran.group(1))
+        if label == "witnessed_second_end_audit.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 8 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 8 non-skipped tests in witnessed_second_end_audit.py replay, got:\n{combined_out[-300:]}"
+                )
+            wse_audit_replay_tests_ran = int(m_ran.group(1))
+        if label == "test_review_524_preflight.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 4 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 4 non-skipped tests in test_review_524_preflight.py replay, got:\n{combined_out[-300:]}"
+                )
         executed.append(
             {
                 "label": label,
@@ -1178,6 +1695,10 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         "reunion_archive_claim_rows_verified": reunion_claim_rows_verified,
         "self_awareness_replay_tests_ran": self_awareness_replay_tests_ran,
         "sustained_difference_replay_tests_ran": sustained_difference_replay_tests_ran,
+        "continuing_correction_replay_tests_ran": continuing_correction_replay_tests_ran,
+        "closed_interferometer_replay_tests_ran": closed_interferometer_replay_tests_ran,
+        "m5_harness_replay_tests_ran": m5_harness_replay_tests_ran,
+        "wse_audit_replay_tests_ran": wse_audit_replay_tests_ran,
         "suites": executed,
     }
 
@@ -1197,6 +1718,7 @@ def build_deterministic_summary(
     ast_gate: dict[str, object],
     wave2_receipts: dict[str, object],
     lean_gate: dict[str, object],
+    core_parity: dict[str, object],
     ledger_summary: dict[str, object],
     link_summary: dict[str, object],
     hygiene_summary: dict[str, object],
@@ -1210,6 +1732,7 @@ def build_deterministic_summary(
         "zero_float_ast": ast_gate,
         "wave2_receipt_bindings": wave2_receipts,
         "standalone_lean4": lean_gate,
+        "core_definitional_parity": core_parity,
         "unified_claim_ledger": ledger_summary,
         "markdown_links_and_anchors": link_summary,
         "claim_hygiene_and_terms_gate": hygiene_summary,
@@ -1310,6 +1833,12 @@ def main(argv: list[str] | None = None) -> int:
         help="Regenerate evidence/unified_lean4_receipt.json from standalone Lean runs.",
     )
     parser.add_argument(
+        "--lean-module",
+        type=str,
+        default=None,
+        help="Fast single-module Lean 4.33.0 check (with ephemeral ChalmersCore LEAN_PATH).",
+    )
+    parser.add_argument(
         "--claims-json",
         action="store_true",
         help="Print parsed unified claim rows as JSON after passing all gates.",
@@ -1317,6 +1846,14 @@ def main(argv: list[str] | None = None) -> int:
     args = parser.parse_args(argv)
 
     try:
+        if args.lean_module is not None:
+            single_rel = Path(args.lean_module).as_posix()
+            single_res = check_standalone_lean_modules(
+                write_lean_receipt=False, single_module_rel=single_rel
+            )
+            print(json.dumps(single_res, indent=2))
+            return 0
+
         if args.write_receipt is not None and not str(args.write_receipt).strip():
             raise PackageGateError("--write-receipt destination path must not be empty")
         pending_receipt = (
@@ -1325,6 +1862,7 @@ def main(argv: list[str] | None = None) -> int:
             else None
         )
         ast_gate = check_zero_float_ast()
+        core_parity = check_core_definitional_parity()
         claims, ledger_summary = parse_and_validate_claim_ledger()
         link_summary = validate_markdown_links_and_anchors(
             pending_receipt_path=pending_receipt
@@ -1334,6 +1872,10 @@ def main(argv: list[str] | None = None) -> int:
         wave2_receipts = verify_wave2_python_receipts(
             sa_replay_tests_ran=int(python_suites["self_awareness_replay_tests_ran"]),
             sd_replay_tests_ran=int(python_suites["sustained_difference_replay_tests_ran"]),
+            m1b_replay_tests_ran=int(python_suites["continuing_correction_replay_tests_ran"]),
+            m2_replay_tests_ran=int(python_suites["closed_interferometer_replay_tests_ran"]),
+            m5_replay_tests_ran=int(python_suites["m5_harness_replay_tests_ran"]),
+            wse_replay_tests_ran=int(python_suites["wse_audit_replay_tests_ran"]),
         )
         lean_gate = check_standalone_lean_modules(
             write_lean_receipt=bool(args.write_lean_receipt)
@@ -1344,6 +1886,7 @@ def main(argv: list[str] | None = None) -> int:
             ast_gate=ast_gate,
             wave2_receipts=wave2_receipts,
             lean_gate=lean_gate,
+            core_parity=core_parity,
             ledger_summary=ledger_summary,
             link_summary=link_summary,
             hygiene_summary=hygiene_summary,
