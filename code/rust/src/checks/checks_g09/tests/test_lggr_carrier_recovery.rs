@@ -1,5 +1,7 @@
 //! Exact published carrier statements recovered through existing Omega proofs.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
+use lggr_custody::input_path as recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use checks_g09::lean_mutation::{run_captured, Compiled};
 use std::{env, fs, path::Path, process::Command, time::{Duration, SystemTime, UNIX_EPOCH}};
@@ -54,21 +56,21 @@ fn source_carrier_family_recovers_with_actual_lean() {
     }
     let manifest: serde_json::Value = serde_json::from_slice(&fs::read(root.join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_recovery.json")).unwrap()).unwrap();
     for (path, expected) in manifest["inputs_sha256_lf"].as_object().unwrap() {
-        let source = fs::read_to_string(recorded_path(&root, path)).unwrap().replace("\r\n", "\n");
-        assert_eq!(sha256_hex(source.as_bytes()), expected.as_str().unwrap(), "changed checked input {path}");
+        lggr_custody::check_text(&root, &serde_json::json!({"path": path, "sha256_lf": expected}));
     }
     for source in manifest["published_sources"].as_array().unwrap() {
-        assert_eq!(sha256_hex(&fs::read(root.join(source["omega_path"].as_str().unwrap())).unwrap()), source["sha256"].as_str().unwrap());
+        assert_eq!(sha256_hex(&fs::read(recorded_path(&root, source["omega_path"].as_str().unwrap())).unwrap()), source["sha256"].as_str().unwrap());
     }
     let scratch = root.join(".lake/lggr_carrier_recovery").join(format!("{}-{}", std::process::id(), SystemTime::now().duration_since(UNIX_EPOCH).unwrap().as_nanos()));
     fs::create_dir_all(&scratch).unwrap();
     let mut build = Command::new("lake");
     build.args(["build", "WitnessedDifference.EvaluatorGluingDefect", "WitnessedDifference.FiberMinimaxAcceptor", "ZeroEquivalence"]).current_dir(&root);
     ok(run_captured(build, Some(Duration::from_secs(120))), "canonical modules");
+    let archive_dir = recorded_path(&root, ARCHIVE);
     for name in SOURCE_ORDER {
-        let source = root.join(ARCHIVE).join(format!("{name}.lean"));
+        let source = archive_dir.join(format!("{name}.lean"));
         let object = scratch.join(format!("{name}.olean"));
-        ok(lean(&root, &scratch, &["-R", ARCHIVE, "-o", object.to_str().unwrap(), source.to_str().unwrap()]), name);
+        ok(lean(&root, &scratch, &["-R", archive_dir.to_str().unwrap(), "-o", object.to_str().unwrap(), source.to_str().unwrap()]), name);
     }
     let source = root.join(LEAN_DIR).join("CarrierRecovery.lean");
     let object = scratch.join("CarrierRecovery.olean");

@@ -134,6 +134,12 @@ def draw_spine(svg, data):
         text(node, 107, y+2, rung["name"], 25, family=SERIF)
         text(node, 619, y+1, label, 13, color, MONO, text_anchor="end", font_weight="bold")
         text(node, 108, y+30, caption, 17, MUTED)
+        if rung["key"] == "R1" and "DER-9167" in data["nodes"]:
+            junction = record(svg, data["nodes"]["DER-9167"])
+            path(junction, f"M227 {y-5} h15 m10 0 h15 M293 {y} l14 -12 14 12", GREEN, 2)
+            for x, dy in [(227, -5), (242, -5), (252, -5), (267, -5), (293, 0), (307, -12), (321, 0)]:
+                element(junction, "circle", cx=x, cy=y+dy, r=2.8, fill=GREEN)
+            text(junction, 334, y, "Do the edges meet?", 15, GREEN)
         if rung["key"] in ("R3", "R4"):
             sheet = "succession" if rung["key"] == "R3" else "information"
             companion = link(svg, f"reconstruction_{sheet}_wall.svg", f"Open the {rung['name']} wall sheet")

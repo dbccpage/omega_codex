@@ -322,7 +322,11 @@ pub fn expected_command(check: &str) -> Vec<String> {
         .collect();
     if matches!(
         check.strip_prefix("code/rust/src/checks/").or_else(|| check.strip_prefix("code/rust/checks/")),
-        Some("checks_g09/tests/test_f2_interval_domain.rs" | "checks_g09/tests/test_f2_registration.rs")
+        Some(
+            "checks_g09/tests/test_f2_fundamental_calculus.rs"
+                | "checks_g09/tests/test_f2_interval_domain.rs"
+                | "checks_g09/tests/test_f2_registration.rs"
+        )
     ) {
         command.push("--include-ignored".into());
     }
@@ -1306,7 +1310,7 @@ mod tests {
             expected_command("code/rust/src/checks/checks_g07/tests/test_x_mutations.rs"),
             ["cargo", "test", "--offline", "--manifest-path", "code/rust/src/checks/checks_g07/Cargo.toml", "--test", "test_x_mutations", "--", "--nocapture"]
         );
-        for target in ["test_f2_interval_domain", "test_f2_registration"] {
+        for target in ["test_f2_fundamental_calculus", "test_f2_interval_domain", "test_f2_registration"] {
             let check = format!("code/rust/src/checks/checks_g09/tests/{target}.rs");
             assert_eq!(
                 expected_command(&check),

@@ -1,0 +1,72 @@
+# Bounded PFP Packet 1: Non-Constitutive Candidate Escapes & SD-08/UMS-08 Audit
+# AuthorityEffect: None
+
+packet_id: PROP2_DARK_COPY_ESCAPES
+authority_effect: None
+template: templates/operad_family.yaml
+
+lineage:
+  family_name: chalmers_phenomenal_boundary_family
+  generation_id: 2
+  parents:
+    - CHALMERS_STALK_ADVERSARY
+  mutation_kind: non_constitutive_escape_exhaustion
+
+licensed_operators:
+  - "Op_dark_copy_product: U_dark := U x {0, 1} with lifted transitions T_lift(u, e) = (T(u), e) and U-factored physical readouts O_lift(u, e) = O(u)"
+  - "Op_pointwise_pullback: U x_X V := {(u, v) in U x V : r(u) = s(v)} with grounded null subset V_0 = {bot} subset V"
+  - "Op_m_refl_lift: 9-state closed-loop reflective transducer M_refl on (rho, self_tag) in {0,1,2}^2 lifted onto S_refl x {0, 1}"
+  - "Op_gr_bind_incidence: ordered tuple incidence relation {(red, square), (blue, circle)} vs flat feature bags lifted onto U x {0, 1}"
+  - "Op_sd08_cross_basis_carrier: Genesis Rung 8 (SD-08 / PGW-RUNG8-ELEMENT-COUNT-ACROSS-ISO) cross-basis isomorphism-invariant clean-regime count lifted onto U x {0, 1}"
+  - "Op_strict_mirroring_conditional: P_s(c, O) => (v_phys(c) < v_phys(O) => phi(c) <_Q phi(O)) into poset (Q_bot, <_Q)"
+
+antibody_injections:
+  - id: AB_DISAMBIGUATE_SD08_UMS08
+    rule: >
+      Keep SD-08 (Genesis Rung 8 PGW-RUNG8-ELEMENT-COUNT-ACROSS-ISO, zero occurrences in experiments/chalmers/)
+      strictly distinct from UMS-08 (ultimate_mystery_synthesis.md:306, the Chalmers dark-copy OPEN_BRIDGE row
+      paired with CH-11 and UM-07). Test whether SD-08-style cross-basis carrier invariance changes U x {0, 1}
+      without conflating the two identifiers.
+  - id: AB_CHALMERS_01_LEXICAL_NOT_BODILY
+    rule: >
+      'The pink edge made me withdraw glowed' (revised to 'haloed') is strictly lexical word withdrawal,
+      not bodily retreat or actuator retraction.
+  - id: AB_PHEN_03_PROP2_SURVIVAL
+    rule: >
+      Adding physical observables (GHZ D=(Z-X)/sqrt(2), 5-spin K_j, Schwarzschild clocks, or M_refl transitions)
+      enlarges U without breaking U x {0, 1} invariance so long as transitions preserve e and readouts factor through U.
+  - id: AB_PHEN_04_COMPARATOR_HORN
+    rule: >
+      Any purely physical/functional stalk r_func(u) = 1_X that bars s(V_0) from 1_X also excludes null lifts
+      for a minimal 2-state physical comparator satisfying r_func(c) = 1_X unless a constitutive bridge is added.
+  - id: AB_MINED_05_KEEP_NT_DISTINCT
+    rule: >
+      Keep Non-Transfer (NT) label-permutation bijections on |E| >= 2 distinct from Proposition 2 absent-qualia
+      product extensions U x {0, 1}.
+
+operad_layers:
+  layer_0_environment:
+    physical_carrier_U: "Physical/operational histories u including live rim re-probing ('glowed' -> 'haloed'), 9-state M_refl self-audit, GR-BIND tuple incidence, and Genesis SD-08-style cross-basis carrier counts"
+    experiential_carrier_V: "Experiential characterizations V with grounded null subset V_0 = {bot}"
+    shared_stalk_X: "Candidate relational stalk X with restriction maps r: U -> X and s: V -> X"
+  layer_1_tree_skeleton:
+    operators:
+      - "g1 := Test re-probing invariance X_reprobe (multi-path convergence on rim residual) and referential/indexical answerability ('haloed' answering to this edge) against U x {0, 1} and the 2-state comparator horn"
+      - "g2 := Test M_refl 9-state closed-loop self-audit (S_refl x {0, 1}) and GR-BIND tuple incidence under U x {0, 1} lifting"
+      - "g3 := Test Chalmers organizational invariance / fading-qualia / dancing-qualia coherence: identify the hidden contingent psychophysical or noticing premise needed to exclude (u, 0)"
+      - "g4 := Test Genesis SD-08-style cross-basis isomorphism-invariant carrier counts under U x {0, 1} lifting, and test what non-product physical coupling (breaking T(u,e)=(T(u),e) or O(u,e)=O(u)) would be required to break Prop. 2 without a constitutive law"
+  layer_2_congruence_ideals:
+    - "IDEAL_NO_EXTERNAL_HOMUNCULUS: r(u) may depend only on declared physical/operational structure of u"
+    - "IDEAL_DUPLICATE_PHYSICAL_PARITY: Duplicate D shares 100% of u in U, including self-audit and verbal assertion tokens"
+    - "IDEAL_NON_CIRCULAR_BRIDGE_CHECK: Trigger OBSTRUCTED if any step infers P_D(c, O) or s(V_0) exclusion from U-parity alone without either an explicit constitutive term or an explicit physical non-factorization witness"
+
+user_prompt:
+  seed_question: |
+    Audit whether Proposition 2's dark-copy question (CH-11, UM-07, UMS-08; with explicit disambiguation from Genesis SD-08) can be resolved WITHOUT an independent constitutive law.
+    Evaluate each candidate non-constitutive escape in Layer 1 (g1-g4):
+    (1) multi-path re-probing invariance X_reprobe and referential/indexical answerability,
+    (2) M_refl 9-state closed-loop self-audit and GR-BIND tuple incidence,
+    (3) Chalmers fading/dancing-qualia organizational coherence,
+    (4) Genesis SD-08-style cross-basis isomorphism-invariant carrier constraints, and
+    (5) non-product physical constraints breaking U x {0, 1} factorization.
+    For each candidate, state the exact mathematical boundary: either a finite witness showing why it fails under IDEAL_NON_CIRCULAR_BRIDGE_CHECK (leaving (u, 0) intact or hitting the comparator horn), OR the exact non-U-factoring premise it requires. State all claims on declared terms without hype vocabulary.

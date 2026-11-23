@@ -1,0 +1,59 @@
+{
+  "campaign": "m1b_twolook_junction",
+  "packets": [
+    {
+      "packet_id": "01_proposer_fugu_ultra",
+      "milestone": "M1b",
+      "role": "proposer",
+      "provider": "fugu",
+      "wire": "responses",
+      "model": "fugu-ultra",
+      "reasoning_effort": "high",
+      "require_lean_check": true,
+      "allowed_imports": [
+        "Init"
+      ],
+      "require_zero_float_python": true,
+      "max_repairs": 2,
+      "timeout_sec": 1800,
+      "instructions": "You are a constructive Lean 4.33.0 formalizer (import Init only, 0 Classical.choice, 0 sorryAx). Return strict JSON matching schema.",
+      "prompt": "Formalize in Init-only Lean 4.33.0 the Fin 3 end-exchange-equivariant 3-to-2 split-report obstruction (0/8 valid maps) and construct the Bool x Bool 4-to-2 equivariant witness with explicit return-copy choice."
+    },
+    {
+      "packet_id": "02_opponent_openai_frontier",
+      "milestone": "M1b",
+      "role": "opponent",
+      "provider": "openai",
+      "wire": "responses",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "require_lean_check": true,
+      "allowed_imports": [
+        "Init"
+      ],
+      "require_zero_float_python": true,
+      "max_repairs": 2,
+      "timeout_sec": 600,
+      "instructions": "You are Black Rod / Symmetry Hunter. Attempt to construct a counterexample or formalize a tighter U x Bool dark-copy lift boundary in Init-only Lean 4.",
+      "prompt": "Test whether Look-1-to-Look-2 retained comparison on fixed (word, verdict) can exceed 1/2 without carried participant locus state, and formalize its U x Bool product-lift invariance."
+    },
+    {
+      "packet_id": "03_hygiene_gpt54_mini",
+      "milestone": "M1b",
+      "role": "hygiene",
+      "provider": "openai",
+      "wire": "responses",
+      "model": "gpt-5.4-mini",
+      "reasoning_effort": "low",
+      "require_lean_check": false,
+      "allowed_imports": [
+        "Init"
+      ],
+      "require_zero_float_python": true,
+      "max_repairs": 1,
+      "timeout_sec": 300,
+      "instructions": "Audit claim-ledger scope and 4-point Claim Hygiene boundaries. Leave lean_module_source empty and theorem_names empty.",
+      "prompt": "Audit UM-02, SD-07, and CH-01 wording so finite formal ceilings are strictly separated from unperformed human tabletop trials."
+    }
+  ]
+}

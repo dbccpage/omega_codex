@@ -1,8 +1,9 @@
 //! Scoped F2 interval proofs, exact extension comparisons and hypothesis controls.
 //! Run with --include-ignored --test-threads=1 to execute the Lean checks.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
 use checks_g09::lean_mutation::{run_captured, Harness, Mutation, TempDir};
-use codex_check_common::{repo_root, sha256_hex};
+use codex_check_common::{recorded_path, repo_root};
 use std::{process::Command, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_interval_domain";
@@ -60,9 +61,7 @@ fn source_custody_and_anchors() {
     H.assert_table_well_formed(MUTANTS);
     let m: serde_json::Value = serde_json::from_str(&read("sources.json")).unwrap();
     for i in m["inputs"].as_array().unwrap() {
-        let p = i["path"].as_str().unwrap();
-        let bytes = std::fs::read(recorded_path(&repo_root(), p)).unwrap();
-        assert_eq!(sha256_hex(&bytes), i["sha256"].as_str().unwrap(), "{p}");
+        lggr_custody::check_bytes(&repo_root(), i);
     }
     assert_eq!(m["complete_f2_import"], false);
     assert_eq!(m["lggr_deletion_eligible"], false);

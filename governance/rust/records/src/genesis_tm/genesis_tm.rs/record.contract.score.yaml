@@ -202,6 +202,75 @@
       "sha256": "357edbd152947e226385a93bee6b5133f63088d152f29590c1743e94206d9dda"
     },
     {
+      "bytes": 1874,
+      "original_paths": [
+        "code/rust/src/genesis_tm/genesis_tm.contract.score.yaml#m6-crate-relocation"
+      ],
+      "raw_utf8": "{\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Finite exact computation on explicit instances; a passing check is not a general proof.\",\n    \"The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.\",\n    \"Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.\",\n    \"No physical Church-Turing claim and no claim of a smallest general-purpose machine.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:comp-utm:genesis-tm:534229c42ad1e7517968\",\n  \"evidence\": [\n    \"dag/derivations/29_computation/genesis_to_universal_computation.md\"\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and the declared kernel-checked statements of this source are claimed.\",\n    \"Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target.\"\n  ],\n  \"schema_id\": \"finite-qm.code-companion.v1\",\n  \"source_sha256\": \"534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6\",\n  \"subject\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n  \"symbols\": [\n    \"Mark\",\n    \"Word\",\n    \"TmError\",\n    \"Rule\",\n    \"Srs\",\n    \"Verdict\",\n    \"reach_set_bounded\",\n    \"decide_reach\",\n    \"config_space_size\",\n    \"Dir\",\n    \"Stmt\",\n    \"Machine\",\n    \"Config\",\n    \"tm_step\",\n    \"Marks\",\n    \"encode\",\n    \"decode\",\n    \"rules_of\",\n    \"check_step_simulation\",\n    \"run_both\",\n    \"incrementer\",\n    \"busy_beaver_2\",\n    \"right_runner\",\n    \"Regime\",\n    \"Event\",\n    \"step_e\",\n    \"replay_e\",\n    \"unary_sep\",\n    \"collapsed\",\n    \"pairwise_separated\",\n    \"canonical_regime\",\n    \"first_separation_history\",\n    \"GCtx\",\n    \"contexts\",\n    \"plug1\",\n    \"code_width\",\n    \"encode_binary\",\n    \"decode_binary\"\n  ],\n  \"rebind_note\": \"The M6 crate documentation changed. This entry binds the new source bytes and retains the previous assessment.\"\n}\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Finite exact computation on explicit instances; a passing check is not a general proof.",
+          "The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.",
+          "Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.",
+          "No physical Church-Turing claim and no claim of a smallest general-purpose machine."
+        ],
+        "contract_urn": "urn:finite-qm:comp-utm:genesis-tm:534229c42ad1e7517968",
+        "evidence": [
+          "dag/derivations/29_computation/genesis_to_universal_computation.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
+          "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
+        "subject": "code/rust/src/genesis_tm/genesis_tm.rs",
+        "symbols": [
+          "Mark",
+          "Word",
+          "TmError",
+          "Rule",
+          "Srs",
+          "Verdict",
+          "reach_set_bounded",
+          "decide_reach",
+          "config_space_size",
+          "Dir",
+          "Stmt",
+          "Machine",
+          "Config",
+          "tm_step",
+          "Marks",
+          "encode",
+          "decode",
+          "rules_of",
+          "check_step_simulation",
+          "run_both",
+          "incrementer",
+          "busy_beaver_2",
+          "right_runner",
+          "Regime",
+          "Event",
+          "step_e",
+          "replay_e",
+          "unary_sep",
+          "collapsed",
+          "pairwise_separated",
+          "canonical_regime",
+          "first_separation_history",
+          "GCtx",
+          "contexts",
+          "plug1",
+          "code_width",
+          "encode_binary",
+          "decode_binary"
+        ],
+        "rebind_note": "The M6 crate documentation changed. This entry binds the new source bytes and retains the previous assessment."
+      },
+      "sha256": "09fb6b27a12717920ee47ff5362e7c4610e4ac5b5d150889b7f1916e450583f4"
+    },
+    {
       "bytes": 1870,
       "original_paths": [
         "governance/rust/records/src/genesis_tm/genesis_tm.rs/record.contract.score.yaml#phase1-rebind"

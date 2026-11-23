@@ -83,6 +83,7 @@ LEAN_MODULES = (
     "experiments/chalmers/lean4/GhzBellSeparation.lean",
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
     "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
+    "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
     "experiments/chalmers/sources/qm_path_integral_projection/lean4/FiniteProjection.lean",
 )
 
@@ -108,6 +109,7 @@ ZERO_FLOAT_PYTHON_FILES = (
     "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
     "experiments/chalmers/code/python/sustained_difference_calculus.py",
+    "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
     "experiments/chalmers/code/python/check_unified_package.py",
 )
 
@@ -122,6 +124,8 @@ CLAIM_HYGIENE_MARKDOWN_FILES = (
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
+    "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
     "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
@@ -136,6 +140,8 @@ LINK_CHECK_EXPLICIT_FILES = (
     "experiments/chalmers/reviews/README.md",
     "experiments/chalmers/code/rust/README.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
+    "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/monograph_completion_plan.md",
 )
 
 TRACKED_PACKAGE_FILES = (
@@ -150,25 +156,40 @@ TRACKED_PACKAGE_FILES = (
     "experiments/chalmers/lean4/GhzBellSeparation.lean",
     "experiments/chalmers/lean4/ReflectiveRevisionBoundary.lean",
     "experiments/chalmers/lean4/EnactedProcessCalculus.lean",
+    "experiments/chalmers/lean4/Prop2DarkCopyResolution.lean",
     "experiments/chalmers/docs/unified_experiment_protocol.md",
     "experiments/chalmers/docs/ultimate_mystery_synthesis.md",
     "experiments/chalmers/docs/sustained_witnessed_difference_program.md",
+    "experiments/chalmers/docs/prop2_dark_copy_resolution.md",
+    "experiments/chalmers/docs/monograph_completion_plan.md",
     "experiments/chalmers/docs/antibody_catalog.md",
     "experiments/chalmers/docs/correction_carriers.md",
     "experiments/chalmers/docs/Chalmers_condensed.md",
     "experiments/chalmers/packets/chalmers_stalk_adversary.yaml",
     "experiments/chalmers/packets/ultimate_mystery_four_pillar_audit.yaml",
     "experiments/chalmers/packets/enacted_process_presentation_audit.yaml",
+    "experiments/chalmers/packets/prop2_dark_copy_escapes.yaml",
+    "experiments/chalmers/packets/prop2_dark_copy_adversary.yaml",
+    "experiments/chalmers/manifests/m1b_swarm_manifest.json",
+    "experiments/chalmers/manifests/m2_sr_gr_holonomy_manifest.json",
+    "experiments/chalmers/manifests/m3_unified_carrier_pi_manifest.json",
+    "experiments/chalmers/manifests/m4_dark_copy_fork_manifest.json",
     "experiments/chalmers/code/python/verify_paper.py",
     "experiments/chalmers/code/python/correction_carriers.py",
     "experiments/chalmers/code/python/classical_control.py",
     "experiments/chalmers/code/python/unified_ghz_bell_probe.py",
     "experiments/chalmers/code/python/self_awareness_revision_audit.py",
     "experiments/chalmers/code/python/sustained_difference_calculus.py",
+    "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
+    "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
+    "experiments/chalmers/code/python/run_chalmers_derivation_swarm.py",
+    "experiments/chalmers/code/python/promote_verified_swarm_packets.py",
     "experiments/chalmers/code/python/check_unified_package.py",
     "experiments/chalmers/evidence/unified_ghz_bell_probe_receipt.json",
     "experiments/chalmers/evidence/self_awareness_revision_audit_receipt.json",
     "experiments/chalmers/evidence/sustained_difference_calculus_receipt.json",
+    "experiments/chalmers/evidence/prop2_dark_copy_audit_receipt.json",
+    "experiments/chalmers/evidence/prop2_dark_copy_swarm_receipt.json",
     "experiments/chalmers/evidence/unified_lean4_receipt.json",
     "experiments/chalmers/sources/chalmers_v1/paper_v1.md",
     "experiments/chalmers/sources/gerunds_reunion_astra/paper.md",
@@ -394,6 +415,26 @@ def verify_wave2_python_receipts(
             "Invalid generation vs full-replay test accounting in sustained_difference_calculus_receipt.json"
         )
 
+    prop2_receipt_path = CHALMERS_ROOT / "evidence" / "prop2_dark_copy_audit_receipt.json"
+    if not prop2_receipt_path.exists():
+        raise PackageGateError(f"Missing Wave 9 Prop. 2 audit receipt: {prop2_receipt_path}")
+    prop2_payload = json.loads(prop2_receipt_path.read_text(encoding="utf-8"))
+    if prop2_payload.get("status") != "PASS":
+        raise PackageGateError("prop2_dark_copy_audit_receipt.json status != PASS")
+    prop2_source_path = "experiments/chalmers/code/python/prop2_dark_copy_audit.py"
+    prop2_src = REPO_ROOT / prop2_source_path
+    if (
+        prop2_payload.get("source_path") != prop2_source_path
+        or sha256_file(prop2_src) != prop2_payload.get("source_sha256")
+    ):
+        raise PackageGateError(
+            "SHA-256 mismatch in prop2_dark_copy_audit_receipt.json"
+        )
+    if prop2_payload.get("tests_passed") != 9 or prop2_payload.get("tests_run") != 9:
+        raise PackageGateError(
+            "Unexpected test count in prop2_dark_copy_audit_receipt.json"
+        )
+
     return {
         "ghz_receipt_sha256": sha256_file(ghz_receipt_path),
         "self_awareness_receipt_sha256": sha256_file(sa_receipt_path),
@@ -404,6 +445,8 @@ def verify_wave2_python_receipts(
         "sustained_difference_generation_tests_passed": int(sd_gen_passed),
         "sustained_difference_post_write_binding_verified": True,
         "sustained_difference_full_replay_tests_passed": int(sd_replay_tests_ran),
+        "prop2_audit_receipt_sha256": sha256_file(prop2_receipt_path),
+        "prop2_audit_tests_passed": int(prop2_payload["tests_passed"]),
     }
 
 
@@ -1049,6 +1092,22 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                     "-v",
                 ],
             ),
+            (
+                "prop2_dark_copy_audit.py",
+                [
+                    py,
+                    "experiments/chalmers/code/python/prop2_dark_copy_audit.py",
+                    "-v",
+                ],
+            ),
+            (
+                "run_prop2_dark_copy_swarm_verify",
+                [
+                    py,
+                    "experiments/chalmers/code/python/run_prop2_dark_copy_swarm.py",
+                    "--verify-receipt",
+                ],
+            ),
         ]
     )
 
@@ -1096,6 +1155,13 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
                     f"Expected 9 non-skipped tests in sustained_difference_calculus.py replay, got:\n{combined_out[-300:]}"
                 )
             sustained_difference_replay_tests_ran = int(m_ran.group(1))
+        if label == "prop2_dark_copy_audit.py":
+            combined_out = f"{res['stdout']}\n{res['stderr']}"
+            m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
+            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
+                raise PackageGateError(
+                    f"Expected 9 non-skipped tests in prop2_dark_copy_audit.py replay, got:\n{combined_out[-300:]}"
+                )
         executed.append(
             {
                 "label": label,
@@ -1208,6 +1274,7 @@ def write_package_receipt_atomic(
     with tempfile.NamedTemporaryFile(
         mode="w",
         encoding="utf-8",
+        newline="\n",
         dir=receipt_path.parent,
         prefix=f".{receipt_path.name}.",
         suffix=".tmp",

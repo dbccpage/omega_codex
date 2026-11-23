@@ -13,6 +13,8 @@ doctest = false
 [features]
 default = []
 external_mub_certificates = []
+# Positive isolation on the original 120 and 84 boxes remains a research check.
+szollosi_raw_isolation_research = []
 python = ["dep:pyo3"]
 extension-module = ["python", "pyo3/extension-module"]
 

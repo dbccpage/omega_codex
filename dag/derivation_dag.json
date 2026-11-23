@@ -9945,6 +9945,17 @@
         "propext"
       ],
       "scoped_project": true
+    },
+    {
+      "module": "WitnessedDifference.EdgeWithoutNodes",
+      "source": "lean4/WitnessedDifference/EdgeWithoutNodes.lean",
+      "receipt": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
+      "theorems_checked": 7,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "scoped_project": true
     }
   ],
   "nodes": [
@@ -147073,7 +147084,8 @@
       "artifacts": {
         "doc_refs": [
           "dag/derivations/integration/dita_torus_replay/README.md",
-          "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json"
+          "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json",
+          "dag/derivations/integration/dita_torus_replay/replay.omega-mub.json"
         ],
         "rust_checks": [
           "code/rust/tests/mub/test_dita_torus_replay.rs"
@@ -173303,6 +173315,41 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-9167",
+      "code": "EDGE-WITHOUT-NODES",
+      "title": "An edge without nodes",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "1_MINIMAL_CHAIN_CORE",
+      "research_map_refs": [
+        "N00",
+        "N01"
+      ],
+      "statement": "A supplied occurrence has two formal positions. Within-occurrence equality is invariant under exchange, and every locally distinct filling gives the same answers. Two disjoint edges on four occupants and a path on three agree on every such question. Only the path has a shared end. No predicate of the complete local answer table classifies touching in every locally distinct filling. An inhabited occurrence index also excludes a filling on the empty vertex type. OWE-05 remains open for the binding and coverage of a received mark.",
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/WitnessedDifference/EdgeWithoutNodes.lean",
+        "lean_module": "WitnessedDifference.EdgeWithoutNodes",
+        "receipt_json": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
+        "lean_theorems": [
+          "exchange_preserves_answer",
+          "no_exchange_fixed_port",
+          "reading_iff_answer",
+          "no_empty_filling",
+          "path_has_one_junction",
+          "disjoint_has_no_junction",
+          "no_local_junction_classifier"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md"
         ]
       }
     }
@@ -239817,6 +239864,24 @@
       "to": "OWE-3706",
       "kind": "extends_to",
       "note": "All 156 growth parents in the four pinned total_apart trees are demand-free and their children have at most one demand. There are 134 one-demand children and 22 zero-demand children. A parent with two data and a recorded instance has a one-demand child, refuting the off-viewless per-growth count n."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-9167",
+      "kind": "supplies_terms",
+      "note": "Supplies Lean core for the local syntax and comparisons."
+    },
+    {
+      "from": "DER-9140",
+      "to": "DER-9167",
+      "kind": "derives",
+      "note": "Reuses tagged poles, the fresh filling and the within-occurrence equality theorem."
+    },
+    {
+      "from": "DER-9167",
+      "to": "OWE-05",
+      "kind": "motivates_bridge",
+      "note": "The same local answers permit either disjoint or touching edges. A received mark still requires its binding to the participants and coverage."
     }
   ],
   "terms_catalog": {
@@ -239939,7 +240004,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2067,
+      "count": 2068,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {

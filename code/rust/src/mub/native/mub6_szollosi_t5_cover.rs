@@ -78,6 +78,7 @@ pub fn uniformize_root_box(rbox: &RayBox10D) -> RayBox10D {
     uniformize_root_box_scaled(rbox, 1)
 }
 
+#[cfg(test)]
 fn boxes_are_disjoint(a: &RayBox10D, b: &RayBox10D) -> bool {
     (0..10).any(|k| {
         a.intervals[k].hi() < b.intervals[k].lo() || b.intervals[k].hi() < a.intervals[k].lo()
@@ -1065,10 +1066,7 @@ mod tests {
 
     #[test]
     fn test_uniform_rational_radius_delta_cover() {
-        let (sys, known_boxes) = match load_generic_replay() {
-            Ok(pair) => pair,
-            Err(_) => return,
-        };
+        let (sys, known_boxes) = load_generic_replay().expect("read bundled generic replay");
 
         assert_eq!(known_boxes.len(), 84);
 

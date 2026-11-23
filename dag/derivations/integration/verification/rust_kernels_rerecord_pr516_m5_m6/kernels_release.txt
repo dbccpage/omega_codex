@@ -1,0 +1,50 @@
+   Compiling autocfg v1.5.1
+   Compiling num-traits v0.2.19
+   Compiling num-integer v0.1.47
+   Compiling num-bigint v0.4.8
+   Compiling num-rational v0.4.2
+   Compiling omega_codex_kernels v0.1.0 (<workspace>\code\rust\src\core\omega_codex_kernels)
+warning: function `gcd` is never used
+   --> src\core\omega_codex_kernels\..\..\spine\succession\quadratic_path_sum.rs:115:4
+    |
+115 | fn gcd(a: i128, b: i128) -> i128 {
+    |    ^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: `omega_codex_kernels` (lib) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 9m 55s
+     Running ..\..\..\tests\e2e\test_trimodal_pipeline_e2e.rs (<cargo-target>\release\deps\e2e_trimodal_pipeline-ce34abe273857b13.exe)
+
+running 1 test
+test test_end_to_end_genesis_to_obstruction_and_projection_pipeline ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ..\..\..\tests\integration\test_wdp_po_integration.rs (<cargo-target>\release\deps\integration_wdp_po-e8ef756c7198d9cf.exe)
+
+running 1 test
+test test_l1_weak_and_strong_duality_on_frustrated_triangle ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ..\..\..\tests\mutation\test_adversarial_mutations.rs (<cargo-target>\release\deps\mutation_adversarial-5a1e57b0a40c8133.exe)
+
+running 1 test
+test test_adversarial_mutations_refused_fail_closed ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running ..\..\..\tests\unit\test_kernels_unit.rs (<cargo-target>\release\deps\unit_kernels-487d9cb4ac0d8aaa.exe)
+
+running 8 tests
+test test_coboundary_exactness_d1_d0_is_zero ... ok
+test test_exact_rat_256bit_comparison_and_overflow_guards ... ok
+test test_exact_rat_equality_agrees_with_order ... ok
+test test_higher_cell_projection_idempotence_and_marginal_preservation ... ok
+test test_exact_rat_reduction_and_arithmetic ... ok
+test test_multi_ledger_replay_acceptance_and_budget ... ok
+test test_prime_triad_router_bijection_mod_30 ... ok
+test test_exact_rat_new_reduced_refuses_unreduced - should panic ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s

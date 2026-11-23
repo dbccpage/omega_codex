@@ -11383,6 +11383,17 @@ For three supplied binary edge tables with uniform singles and disagreement nume
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/03_finite_obstruction/triangle_negative_mass/README.md) · [Lean](../lean4/WitnessedDifference/TriangleNegativeMass.lean) · [Lean receipt](../dag/derivations/03_finite_obstruction/triangle_negative_mass/evidence/lean.json) · [Rust check](../code/rust/src/checks/checks_g09/tests/test_triangle_negative_mass.rs).
 
+<a id="der-9167"></a>
+
+## DER-9167 · An edge without nodes
+
+**DERIVED** · `LEAN4_VERIFIED` · Floor
+
+A supplied occurrence has two formal positions. Within-occurrence equality is invariant under exchange, and every locally distinct filling gives the same answers. Two disjoint edges on four occupants and a path on three agree on every such question. Only the path has a shared end. No predicate of the complete local answer table classifies touching in every locally distinct filling. An inhabited occurrence index also excludes a filling on the empty vertex type. OWE-05 remains open for the binding and coverage of a received mark.
+
+- Built on [DER-9140](#der-9140) and the host supplied by [OWE-01](#owe-01). Bears on [OWE-05](#owe-05).
+- [Derivation](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md) · [Lean](../lean4/WitnessedDifference/EdgeWithoutNodes.lean) · [Receipt](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json)
+
 <a id="der-11100"></a>
 
 ## DER-11100 · Tally ladder: exact gluing of two- and three-run tallies of the isotropic Bell report, and the cap 2p^2 < d^2 at every number of runs N >= 1

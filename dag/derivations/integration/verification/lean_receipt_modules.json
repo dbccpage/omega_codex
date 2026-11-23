@@ -2,6 +2,14 @@
   "description": "Scoped Lean modules of the theorem census: namespace prefix, allowed axioms, expected direct imports (in source order) and the reviewed receipt of each. Read by code/rust/checks/checks_g02 (check_primitive_difference).",
   "modules": [
     {
+      "module": "WitnessedDifference.EdgeWithoutNodes",
+      "namespace": "WitnessedDifference.EdgeWithoutNodes",
+      "allowed_axioms": ["Quot.sound", "propext"],
+      "imports": ["IncidenceIdentity"],
+      "receipt": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
+      "scoped_project": true
+    },
+    {
       "module": "Reasoning.GradeTwo.NoetherLadderCensus",
       "namespace": "Reasoning.GradeTwo.NoetherLadderCensus",
       "allowed_axioms": ["Quot.sound", "propext"],

@@ -1,5 +1,7 @@
 //! Execute unchanged source definitions and recovered proofs, then compare independent finite tables.
-use codex_check_common::recorded_path;
+#[path = "support/lggr_custody.rs"]
+mod lggr_custody;
+use lggr_custody::input_path as recorded_path;
 use codex_check_common::{repo_root,sha256_hex};
 use checks_g09::lean_mutation::{run_captured,Compiled};
 use checks_g09::lggr_epk::{DetectorAdequacyGuard,DetectorAdequacyStatus::*,EvaluatorVerdictTriple};
@@ -55,9 +57,10 @@ fn exact_detector_source_recovery() {
     fs::create_dir_all(&scratch).unwrap();
     let mut build=Command::new("lake");build.args(["build","WitnessedDifference.EvaluatorGluingDefect"]).current_dir(&root);
     success(run_captured(build,Some(Duration::from_secs(120))),"canonical build");
+    let archive_dir = recorded_path(&root, ARCHIVE);
     for name in SOURCE_ORDER {
-        let src=root.join(ARCHIVE).join(format!("{name}.lean"));let obj=scratch.join(format!("{name}.olean"));
-        let r=lean(&root,&scratch,&["-R",ARCHIVE,"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);
+        let src=archive_dir.join(format!("{name}.lean"));let obj=scratch.join(format!("{name}.olean"));
+        let r=lean(&root,&scratch,&["-R",archive_dir.to_str().unwrap(),"-o",obj.to_str().unwrap(),src.to_str().unwrap()]);
         fs::write(scratch.join(format!("source-{name}.txt")),&r.out).unwrap();success(r,name);
     }
     let obj=scratch.join("DetectorRecovery.olean");let src=root.join(LEAN_DIR).join("DetectorRecovery.lean");
