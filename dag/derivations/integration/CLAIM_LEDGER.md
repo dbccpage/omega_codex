@@ -24957,7 +24957,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`
+  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Priced bridge obligation (`bucket: OWED`, `status_detail: PRICED_PROOF_OBLIGATION`). Supplies the priced term(s) (`recovered_claim_intake_2026_11_16`) to conditional downstream derivations; discharging the bridge unconditionally requires a constructive derivation of `recovered_claim_intake_2026_11_16` from weaker upstream terms.
 
@@ -25143,7 +25143,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`
+  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Priced bridge obligation (`bucket: OWED`, `status_detail: PRICED_PROOF_OBLIGATION`). Supplies the priced term(s) (`recovered_claim_intake_2026_11_16`) to conditional downstream derivations; discharging the bridge unconditionally requires a constructive derivation of `recovered_claim_intake_2026_11_16` from weaker upstream terms.
 
@@ -25166,7 +25166,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`
+  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Priced bridge obligation (`bucket: OWED`, `status_detail: PRICED_PROOF_OBLIGATION`). Supplies the priced term(s) (`recovered_claim_intake_2026_11_16`) to conditional downstream derivations; discharging the bridge unconditionally requires a constructive derivation of `recovered_claim_intake_2026_11_16` from weaker upstream terms.
 
@@ -27567,7 +27567,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `see discharging node(s) `DER-24823``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-24823`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`
+  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-24823`. Retrieve `DER-24823` for its exact statement, terms, and evidence.
 
@@ -27770,7 +27770,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `see discharging node(s) `DER-24832``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-24832`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`
+  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-24832`. Retrieve `DER-24832` for its exact statement, terms, and evidence.
 
@@ -27836,7 +27836,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `see discharging node(s) `DER-24835``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-24835`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`
+  - **Dossier / source references**: `dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md`, `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-24835`. Retrieve `DER-24835` for its exact statement, terms, and evidence.
 
@@ -36232,7 +36232,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Supplies the repository verification host for the registered evidence.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_all_m_inertia.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: Exact inertia of the four-site CAR ring response at each M=1,2,3,4 has (positive, negative, zero)=(4M,1,4M−1) on 8M labels.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_all_m_inertia.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: Exact inertia of the four-site CAR ring response at each M=1,2,3,4 has (positive, negative, zero)=(4M,1,4M−1) on 8M labels.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -36316,7 +36316,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Supplies the repository verification host for the registered evidence.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/tfqm_import/qm/born_effect_valuation.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On all rational unit-ray representatives generated at box bound 5, third-coordinate parity sums to one on every enumerated orthogonal triple. Six rays give an inconsistent system for any symmetric quadratic realization.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/quantum_physics/src/born_effect_valuation.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On all rational unit-ray representatives generated at box bound 5, third-coordinate parity sums to one on every enumerated orthogonal triple. Six rays give an inconsistent system for any symmetric quadratic realization.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -36358,7 +36358,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Supplies the repository verification host for the registered evidence.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/tfqm_import/qm/campaigns/gleason.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: A trace-one 4×4 Cabello witness gives all 18 expectations in [0,1] and unit context sums, yet its exhibited eigenvector has eigenvalue −1/2.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/quantum_physics/src/campaigns/gleason.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: A trace-one 4×4 Cabello witness gives all 18 expectations in [0,1] and unit context sums, yet its exhibited eigenvector has eigenvalue −1/2.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -36379,7 +36379,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Supplies the repository verification host for the registered evidence.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/tfqm_import/qm/discrete_time_stone.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: A rational planar rotation (c,s) has a rational rotation half-step exactly when (1+c)/2 is a rational square. The rotation (3/5,4/5) fails. The rational commutant candidate calculation also excludes a general rational matrix root for that example.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/quantum_physics/src/discrete_time_stone.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: A rational planar rotation (c,s) has a rational rotation half-step exactly when (1+c)/2 is a rational square. The rotation (3/5,4/5) fails. The rational commutant candidate calculation also excludes a general rational matrix root for that example.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -36400,7 +36400,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Supplies the repository verification host for the registered evidence.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/tfqm_import/wdp/po000_exact.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The exact characteristic-polynomial, square-free factorization and Sturm routines enclose the eigenvalues of Gaussian-rational Hermitian matrices with multiplicities. The Heisenberg bond has spectrum −3,1,1,1, operator norm 3 and trace norm 6.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/wdp_engine/src/po000_exact.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The exact characteristic-polynomial, square-free factorization and Sturm routines enclose the eigenvalues of Gaussian-rational Hermitian matrices with multiplicities. The Heisenberg bond has spectrum −3,1,1,1, operator norm 3 and trace norm 6.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -39744,7 +39744,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Supplies the core host terms for the Lean proof and its checked finite cover.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `DitaTorus` (`lean4/DitaTorus.lean`) and Rust implementation `code/rust/src/tfqm_import/mub/dita_torus_replay.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: In ℂ⁶ no unit vector is unbiased to all three bases I, F₆(dx,dy) and Y₂ ⊗ Qₐ at (0,8), (8,0), (16,16) for a=1 or (0,16), (8,8), (16,0) for a=2. The exclusion holds when each real and imaginary entry of the two latter matrices varies independently by at most 1/1000. For every vector unbiased to the first basis, at least one of the twelve squared overlaps differs from 1/6 by strictly more than 1/40000. The Lean proof verifies 121577 terminal boxes of a single widened cover and transports each column witness to the original seed. Per seed the exact integer replay certifies 1035821 leaves and prunes 858895 off the gauge-fixed torus at the center, and certifies 1138055 and prunes 954386 in the neighborhood. Each of the twelve covers includes all 64 chunks and has zero unresolved leaves.
+  Constructed and checked in Lean module `DitaTorus` (`lean4/DitaTorus.lean`) and Rust implementation `code/rust/src/mub/dita_torus_replay.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: In ℂ⁶ no unit vector is unbiased to all three bases I, F₆(dx,dy) and Y₂ ⊗ Qₐ at (0,8), (8,0), (16,16) for a=1 or (0,16), (8,8), (16,0) for a=2. The exclusion holds when each real and imaginary entry of the two latter matrices varies independently by at most 1/1000. For every vector unbiased to the first basis, at least one of the twelve squared overlaps differs from 1/6 by strictly more than 1/40000. The Lean proof verifies 121577 terminal boxes of a single widened cover and transports each column witness to the original seed. Per seed the exact integer replay certifies 1035821 leaves and prunes 858895 off the gauge-fixed torus at the center, and certifies 1138055 and prunes 954386 in the neighborhood. Each of the twelve covers includes all 64 chunks and has zero unresolved leaves.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (6)**: `gauge_cover_gap`, `six_seed_neighborhood_gap`, `six_seed_no_common_vector`, `six_seed_centers`, `rejects_missing_circle_boundary`, `checks_leaf_column`
   - **Lean verification receipt**: `dag/derivations/integration/dita_torus_replay/DitaTorus.json`
@@ -50606,7 +50606,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent4_source_readouts/SourceReadouts.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent4_source_readouts/results.tsv`, `dag/derivations/integration/agent4_source_readouts/README.md`, `code/rust/src/tfqm_import/qm/campaigns/gleason.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent4_source_readouts/results.tsv`, `dag/derivations/integration/agent4_source_readouts/README.md`, `code/rust/src/quantum_physics/src/campaigns/gleason.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/SourceReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -50927,7 +50927,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteControls.json`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g02/src/bin/check_grade_one_finite_fixtures.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md`, `code/rust/src/tfqm_import/wdp/question_preserving_encoding.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md`, `code/rust/src/wdp_engine/src/question_preserving_encoding.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteControls.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -50969,7 +50969,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteControls.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md`, `code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/rewriting/operation_tests.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md`, `code/rust/src/runtime/symbol_host_runtime/src/rewriting/operation_tests.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteControls.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51032,7 +51032,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteGraphs.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md`, `code/rust/src/tfqm_import/qm/campaigns/dressed_qed.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md`, `code/rust/src/qed/src/campaigns/dressed_qed.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteGraphs.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51116,7 +51116,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteGraphs.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md`, `code/rust/src/tfqm_import/qm/campaigns/contextuality_f2.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md`, `code/rust/src/quantum_physics/src/campaigns/contextuality_f2.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteGraphs.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51179,7 +51179,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g02/src/bin/check_grade_one_finite_fixtures.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md`, `code/rust/src/tfqm_import/wdp/derivation_controls/wdp_o10_signed_measure_positivity.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md`, `code/rust/src/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51263,7 +51263,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md`, `code/rust/src/tfqm_import/qm/observer_functor.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md`, `code/rust/src/quantum_physics/src/observer_functor.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51284,7 +51284,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_19.md`, `code/rust/src/tfqm_import/qm/u1_phase_completion.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_19.md`, `code/rust/src/quantum_physics/src/u1_phase_completion.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51305,7 +51305,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g02/src/bin/check_grade_one_finite_fixtures.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md`, `code/rust/src/tfqm_import/wdp/derivation_controls/wdp_o12_real_time.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md`, `code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_real_time.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51326,7 +51326,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md`, `code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_gaussian_limits.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md`, `code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_gaussian_limits.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51347,7 +51347,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md`, `code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_uniform_volume.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md`, `code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51368,7 +51368,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_03_tfqm_wdp.md`, `code/rust/src/tfqm_import/wdp/derivation_controls/wdp_appw_uniform_volume.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_03_tfqm_wdp.md`, `code/rust/src/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51389,7 +51389,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/FiniteReadouts.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md`, `code/rust/src/tfqm_import/wdp/amplitude_bridge.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md`, `code/rust/src/wdp_engine/src/amplitude_bridge.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/FiniteReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51767,7 +51767,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g4.md`, `code/rust/src/tfqm_import/wdp/stochastic_package.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g4.md`, `code/rust/src/wdp_engine/src/stochastic_package.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -51788,7 +51788,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md`, `code/rust/src/tfqm_import/wdp/derivation_controls/wdp_ch17_semiring_classification.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md`, `code/rust/src/wdp_engine/tests/derivation_controls/wdp_ch17_semiring_classification.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/SmallMatrixFixtures.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -52419,7 +52419,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/grade_two_agent_5/Gram.json`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g04/tests/test_gamma_reconciliation.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/grade_two_agent_5/README.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md`, `code/rust/src/tfqm_import/wdp/solver_of_solvers.rs`
+  - **Dossier / source references**: `dag/derivations/integration/grade_two_agent_5/README.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md`, `code/rust/src/wdp_engine/src/solver_of_solvers.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeTwo/Gram.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -52923,7 +52923,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/grade2_agent4/QuantumReadouts.json`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/grade2_agent4/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md`, `code/rust/src/tfqm_import/qm/campaigns/channel_census.rs`
+  - **Dossier / source references**: `dag/derivations/integration/grade2_agent4/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md`, `code/rust/src/quantum_physics/src/campaigns/channel_census.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeTwo/QuantumReadouts.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -52944,7 +52944,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/grade2_agent4/StochasticRows.json`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/grade2_agent4/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md`, `code/rust/src/quantum_physics/src/busch_effects.rs`, `code/rust/src/tfqm_import/qm/campaigns/busch_effects.rs`
+  - **Dossier / source references**: `dag/derivations/integration/grade2_agent4/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md`, `code/rust/src/quantum_physics/src/busch_effects.rs`, `code/rust/src/quantum_physics/src/campaigns/busch_effects.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeTwo/StochasticRows.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -52965,7 +52965,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/grade2_agent4/ProjectorKernels.json`
   - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/grade2_agent4/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md`, `code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/stabilizer/solver.rs`, `code/rust/src/quantum_physics/examples/grade_two_pauli.rs`
+  - **Dossier / source references**: `dag/derivations/integration/grade2_agent4/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md`, `code/rust/src/runtime/symbol_host_runtime/src/stabilizer/solver.rs`, `code/rust/src/quantum_physics/examples/grade_two_pauli.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeTwo/ProjectorKernels.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -56122,7 +56122,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md`, `code/rust/src/quantum_physics/src/regge_gravity_ghz_chern_finite_maps.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md`, `code/rust/src/quantum_physics/src/regge_gravity_ghz_chern_finite_maps.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -56143,7 +56143,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md`, `code/rust/src/tfqm_import/wdp/coda/q/finite_shadow_exact.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md`, `code/rust/src/wdp_engine/src/coda/q/finite_shadow_exact.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -56164,7 +56164,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_final/ProofBoundaries.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md`, `code/rust/src/tfqm_import/wdp/observation_cost.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md`, `code/rust/src/wdp_engine/src/observation_cost.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/Remaining/ProofBoundaries.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -56185,7 +56185,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md`, `code/rust/src/tfqm_import/mub/native/d6_exact_tangent_obstruction.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md`, `code/rust/src/mub/native/d6_exact_tangent_obstruction.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -56206,7 +56206,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md`, `code/rust/src/tfqm_import/engine/engine_symbol_host_runtime/src/rewriting/permutation.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md`, `code/rust/src/runtime/symbol_host_runtime/src/rewriting/permutation.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -56227,7 +56227,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md`, `code/rust/src/category_theory/src/adjunction/galois_connection.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md`, `code/rust/src/category_theory/src/adjunction/galois_connection.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean`; no unconstructed continuum or external physical closure is claimed.
 
@@ -56248,7 +56248,7 @@ This last count equals the Frobenius-Mednykh value |G|^3 sum_R d_R^-2 = 512 * 17
   - **Lean verification receipt**: `dag/derivations/integration/agent3_grade_one_final/FiniteCertificates.json`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/tfqm_import/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md`, `code/rust/src/homotopy_type_theory/src/pi_type.rs`
+  - **Dossier / source references**: `dag/derivations/integration/agent3_grade_one_final/RESULTS.md`, `code/rust/src/mub/examples/grade_one_remaining.rs`, `dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md`, `code/rust/src/homotopy_type_theory/src/pi_type.rs`
 - **5. Conditional, Unverified, or Owed Scope**:
   Holds conditionally (`status_detail: LEAN4_VERIFIED`, audit classification `NON_PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `lean4/Reasoning/GradeOne/Remaining/FiniteCertificates.lean`; no unconstructed continuum or external physical closure is claimed.
 
