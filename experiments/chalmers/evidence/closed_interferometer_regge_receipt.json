@@ -2,14 +2,14 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.closed_interferometer_regge.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-23T02:34:45+00:00",
+  "checked_at_utc": "2026-11-23T04:36:27+00:00",
   "generation_command": "py -3.12 experiments/chalmers/code/python/closed_interferometer_regge_audit.py --write-receipt experiments/chalmers/evidence/closed_interferometer_regge_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/closed_interferometer_regge_audit.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_qsqrt2_qsqrt2i_only",
   "zero_float_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/closed_interferometer_regge_audit.py",
-  "source_sha256": "a5c173541307e09637b034dc6bb08947d0d669e9eb791a62663533e4228c8915",
+  "source_sha256": "170918e58638b81cdf0b9605391ee68721bd2ed7943e72d44fb364636f527890",
   "generation_tests_run": 5,
   "generation_tests_passed": 5,
   "generation_test_names": [
@@ -86,6 +86,7 @@
         "gr_legs_sr_conn": "1",
         "sr_flat_phase_i": "1/2"
       },
+      "erased_connection_loses_holonomy_and_readout": true,
       "carroll_radial_boost_rectangle": {
         "rindler_loop": "0",
         "schwarzschild_r1_rate": "9/32",
