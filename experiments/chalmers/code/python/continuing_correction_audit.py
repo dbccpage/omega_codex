@@ -376,8 +376,59 @@ def readout_self_tag(state: tuple[str, str, str]) -> str | None:
     return None if status == "halted" else self_tag
 
 
+REPAIR_ACTS: tuple[str, str, str, str] = (
+    "keep",
+    "flipPol",
+    "swapWire",
+    "swapWireFlipPol",
+)
+
+
+def apply_repair_act(act: str, mode: str) -> str:
+    if act == "keep":
+        return mode
+    if act == "flipPol":
+        if mode == MODE_DIRECT:
+            return MODE_INVERTED
+        if mode == MODE_INVERTED:
+            return MODE_DIRECT
+        return MODE_FAULT_Z
+    if act == "swapWire":
+        return MODE_DIRECT if mode == MODE_FAULT_Z else MODE_FAULT_Z
+    if act == "swapWireFlipPol":
+        return MODE_INVERTED if mode == MODE_FAULT_Z else MODE_FAULT_Z
+    raise ValueError(f"Unknown repair act: {act}")
+
+
+def select_repair_from_tag(self_tag: str, target_pol: bool) -> str:
+    if self_tag == MODE_DIRECT:
+        return "flipPol" if target_pol else "keep"
+    if self_tag == MODE_INVERTED:
+        return "keep" if target_pol else "flipPol"
+    if self_tag == MODE_FAULT_Z:
+        return "swapWireFlipPol" if target_pol else "swapWire"
+    raise ValueError(f"Unknown self_tag: {self_tag}")
+
+
+def repair_from_audit(
+    target_pol: bool, state: tuple[str, str, str]
+) -> tuple[str, str, str]:
+    status, rho, self_tag = state
+    if status == "halted":
+        return state
+    target_mode = MODE_INVERTED if target_pol else MODE_DIRECT
+    repaired_rho = apply_repair_act(
+        select_repair_from_tag(self_tag, target_pol), rho
+    )
+    return ("active", repaired_rho, target_mode)
+
+
+def external_warrant_verdict(target_pol: bool, x: bool) -> bool:
+    return target_pol != x
+
+
 def audit_um02_vs_der16412_homeostat() -> dict[str, object]:
-    """Audit UM-02 continuing correction vs static homeostat and DER-16412 constant halt."""
+    """Audit UM-02 two-query policy identification, varying-warrant repair, and DER-16412."""
     all_policies_16 = list(product(BOOLS, repeat=4))
 
     def idx_of(x: bool, z: bool) -> int:
@@ -410,6 +461,56 @@ def audit_um02_vs_der16412_homeostat() -> dict[str, object]:
         if mode_rows[probe_active_gate(lambda x, z, m=m: eval_gate_mode(m, x, z))]
         == mode_rows[m]
     )
+
+    # Reviewer perturbation witness: selfAudit on faultZ updates self_tag to faultZ
+    # while leaving active policy rho=faultZ un-repaired (failing external warrant).
+    fault_audited = step_continuing_controller(
+        ("selfAudit", None), ("active", MODE_FAULT_Z, MODE_DIRECT)
+    )
+    self_audit_identifies_faultz_without_repair = (
+        fault_audited == ("active", MODE_FAULT_Z, MODE_FAULT_Z)
+        and readout_self_tag(fault_audited) == MODE_FAULT_Z
+        and eval_gate_mode(fault_audited[1], True, False)
+        != external_warrant_verdict(False, True)
+        and eval_gate_mode(fault_audited[1], False, False)
+        != external_warrant_verdict(True, False)
+    )
+
+    # Joint 24-trial grid: 3 policies x 2 varied external warrants x 4 packets
+    total_grid_trials = 0
+    always_direct_hits = 0
+    unrepaired_self_audit_hits = 0
+    repaired_after_audit_hits = 0
+    for rho in GATE_MODES:
+        for target_pol in BOOLS:
+            audited_st = step_continuing_controller(
+                ("selfAudit", None), ("active", rho, MODE_DIRECT)
+            )
+            repaired_st = repair_from_audit(target_pol, audited_st)
+            for x, z in POLES_BOOL:
+                total_grid_trials += 1
+                expected = external_warrant_verdict(target_pol, x)
+                if x == expected:
+                    always_direct_hits += 1
+                if eval_gate_mode(audited_st[1], x, z) == expected:
+                    unrepaired_self_audit_hits += 1
+                if eval_gate_mode(repaired_st[1], x, z) == expected:
+                    repaired_after_audit_hits += 1
+
+    audit_blind_max_hits = 0
+    for act_false, act_true in product(REPAIR_ACTS, repeat=2):
+        blind_hits = 0
+        for rho in GATE_MODES:
+            for target_pol in BOOLS:
+                chosen_act = act_true if target_pol else act_false
+                new_rho = apply_repair_act(chosen_act, rho)
+                for x, z in POLES_BOOL:
+                    if eval_gate_mode(new_rho, x, z) == external_warrant_verdict(
+                        target_pol, x
+                    ):
+                        blind_hits += 1
+        if blind_hits > audit_blind_max_hits:
+            audit_blind_max_hits = blind_hits
 
     # Check DER-16412 absorbing-halt constant simulations across all reachable states and events
     events: tuple[tuple[str, str | None], ...] = (
@@ -449,6 +550,22 @@ def audit_um02_vs_der16412_homeostat() -> dict[str, object]:
         ),
         "closed_loop_two_probe_regime_ratio": str(
             Fraction(probed_matches, len(GATE_MODES))
+        ),
+        "self_audit_identifies_faultz_without_repair": (
+            self_audit_identifies_faultz_without_repair
+        ),
+        "varied_warrant_grid_trials": total_grid_trials,
+        "always_direct_varied_warrant_ratio": str(
+            Fraction(always_direct_hits, total_grid_trials)
+        ),
+        "unrepaired_self_audit_varied_warrant_ratio": str(
+            Fraction(unrepaired_self_audit_hits, total_grid_trials)
+        ),
+        "audit_blind_repair_max_varied_warrant_ratio": str(
+            Fraction(audit_blind_max_hits, total_grid_trials)
+        ),
+        "repaired_after_audit_varied_warrant_ratio": str(
+            Fraction(repaired_after_audit_hits, total_grid_trials)
         ),
         "der16412_distinct_absorbing_halt_sims": distinct_halt_targets,
         "der16412_absorbing_sims_commute_all_events": const_sims_commute,
@@ -723,6 +840,50 @@ class ContinuingCorrectionAuditTests(unittest.TestCase):
         self.assertEqual(res["closed_loop_two_probe_regime_ratio"], "1")
         self.assertTrue(res["der16412_distinct_absorbing_halt_sims"])
         self.assertTrue(res["der16412_absorbing_sims_commute_all_events"])
+
+    def test_self_audit_unrepaired_faultz_and_repair_from_audit_varied_warrant(
+        self,
+    ) -> None:
+        res = audit_um02_vs_der16412_homeostat()
+        self.assertTrue(res["self_audit_identifies_faultz_without_repair"])
+        self.assertEqual(res["varied_warrant_grid_trials"], 24)
+        self.assertEqual(res["always_direct_varied_warrant_ratio"], "1/2")
+        self.assertEqual(res["unrepaired_self_audit_varied_warrant_ratio"], "1/2")
+        self.assertEqual(res["audit_blind_repair_max_varied_warrant_ratio"], "2/3")
+        self.assertEqual(res["repaired_after_audit_varied_warrant_ratio"], "1")
+
+        # Also check U x Bool trace parity across audit -> repairFromAudit schedules
+        for rho in GATE_MODES:
+            for target_pol in BOOLS:
+                init_st = ("active", rho, MODE_DIRECT)
+
+                def step_audit_repair(
+                    pol: bool, st: tuple[str, str, str]
+                ) -> tuple[str, str, str]:
+                    return repair_from_audit(
+                        pol, step_continuing_controller(("selfAudit", None), st)
+                    )
+
+                def readout_row(st: tuple[str, str, str]) -> tuple[bool, ...]:
+                    return tuple(eval_gate_mode(st[1], x, z) for x, z in POLES_BOOL)
+
+                base = run_trace(
+                    step_audit_repair, readout_row, (target_pol,), init_st
+                )
+                dark = run_trace(
+                    lambda p, ub: (step_audit_repair(p, ub[0]), ub[1]),
+                    lambda ub: readout_row(ub[0]),
+                    (target_pol,),
+                    (init_st, False),
+                )
+                lit = run_trace(
+                    lambda p, ub: (step_audit_repair(p, ub[0]), ub[1]),
+                    lambda ub: readout_row(ub[0]),
+                    (target_pol,),
+                    (init_st, True),
+                )
+                self.assertEqual(dark, base)
+                self.assertEqual(lit, base)
 
     def test_dark_copy_product_trace_parity(self) -> None:
         res = audit_dark_copy_product_parity()

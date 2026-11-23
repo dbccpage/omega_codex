@@ -2,21 +2,22 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.continuing_correction_audit.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-23T00:51:55Z",
+  "checked_at_utc": "2026-11-23T02:31:56Z",
   "command": "py -3.12 experiments/chalmers/code/python/continuing_correction_audit.py -v",
   "python_version": "3.12.10",
   "arithmetic_domain": "exact_int_bool_fraction_only",
   "zero_non_exact_ast_verified": true,
   "source_path": "experiments/chalmers/code/python/continuing_correction_audit.py",
-  "source_sha256": "7a80ae8e7a998ffbbcd254a1c7b43f24ae7b14ea290f03b43900a0601cc4a8a6",
+  "source_sha256": "0a327043546572eb96c7d3b738fb604ce286d6fc91489fdcce3b9caa93f2e955",
   "m1b_swarm_receipt_path": "experiments/chalmers/evidence/m1b_twolook_junction_swarm_receipt.json",
   "m1b_swarm_receipt_sha256": "803ba0b7362820524234b4fd1877994f2661ded2397bf101836de4ec65a2d692",
-  "generation_tests_run": 7,
-  "generation_tests_passed": 7,
+  "generation_tests_run": 8,
+  "generation_tests_passed": 8,
   "generation_test_names": [
     "test_dark_copy_product_trace_parity",
     "test_fin3_obstruction_and_bool_pair_four_to_two_split",
     "test_m1b_swarm_receipt_custody_offline",
+    "test_self_audit_unrepaired_faultz_and_repair_from_audit_varied_warrant",
     "test_semantic_mutants_rejected",
     "test_two_look_rim_junction_and_c_rim_fresh_controls",
     "test_um02_continuing_correction_vs_der16412_homeostat",
@@ -32,7 +33,7 @@
       "test_receipt_file_verifies_on_replay",
       "test_write_receipt_custom_path_isolated"
     ],
-    "total_test_count": 9
+    "total_test_count": 10
   },
   "audit_summary": {
     "fin3_and_bool_pair_splits": {
@@ -90,6 +91,12 @@
       ],
       "gate_blind_static_max_regime_ratio": "1/3",
       "closed_loop_two_probe_regime_ratio": "1",
+      "self_audit_identifies_faultz_without_repair": true,
+      "varied_warrant_grid_trials": 24,
+      "always_direct_varied_warrant_ratio": "1/2",
+      "unrepaired_self_audit_varied_warrant_ratio": "1/2",
+      "audit_blind_repair_max_varied_warrant_ratio": "2/3",
+      "repaired_after_audit_varied_warrant_ratio": "1",
       "der16412_distinct_absorbing_halt_sims": true,
       "der16412_absorbing_sims_commute_all_events": true
     },

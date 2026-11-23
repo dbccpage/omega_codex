@@ -615,15 +615,19 @@ def constHaltedSim (tag : GateMode) (_ : ControllerState) : ControllerState :=
 
 /-!
 Task / Class / Score for `continuing_correction_gate_separates_from_static_homeostat` (`UM-02` vs `DER-16412`):
-- Task: satisfy warrant-gated 4-packet local revision at `.direct`, synchronize `selfTag`
-  and 4-packet policy rows across unannounced gate regimes `{.direct, .inverted, .faultZ}`
-  under fixed `announcedCmd = .direct`, and avoid absorbing-halt collapse (`DER-16412`).
+- Task: satisfy warrant-gated 4-packet local revision at `.direct`, identify the active
+  known policy in `{.direct, .inverted, .faultZ}` in 2 queries under fixed
+  `announcedCmd = .direct`, and avoid absorbing-halt collapse (`DER-16412`).
+- Scope note: `selfAudit` alone updates `selfTag` while leaving `rho` in place; post-audit
+  policy restoration against a varying external warrant requires an explicit repair step
+  (`repairFromAudit` below), and open-ended correction beyond a finite known-policy table
+  remains open.
 - Comparison class: gate-blind static homeostats / open-loop command-ID copiers
   `GateMode → PacketPolicy` receiving only `announcedCmd = .direct` vs the 2-query
-  closed-loop `probeActiveGate` continuing-correction gate.
-- Score measure: exact 4-packet regime matches out of `3` (`<= 1` for every gate-blind
-  homeostat/copier vs `3` for `continuingCorrectedPolicy`, while `constHaltedSim` yields
-  distinct absorbing halted simulations `.halted .direct ≠ .halted .inverted`).
+  `probeActiveGate` identifier.
+- Score measure: exact 4-packet policy-identification matches out of `3` (`<= 1` for every
+  gate-blind homeostat/copier vs `3` for `continuingCorrectedPolicy`, while `constHaltedSim`
+  yields distinct absorbing halted simulations `.halted .direct ≠ .halted .inverted`).
 -/
 theorem continuing_correction_gate_separates_from_static_homeostat :
     (warrantResponsiveB (evalGateMode .direct) = true ∧
@@ -656,6 +660,121 @@ theorem continuing_correction_gate_separates_from_static_homeostat :
     cases m <;> rfl
   · intro tag ev s
     rfl
+
+def evalActiveControllerPacket (s : ControllerState) (x z : Bool) : Option Bool :=
+  match s with
+  | .active rho _ => some (evalGateMode rho x z)
+  | .halted _ => none
+
+def externalWarrantVerdict (targetPol x : Bool) : Bool :=
+  Bool.xor targetPol x
+
+theorem self_audit_identifies_faultZ_without_repairing_active_policy :
+    let sFault := ControllerState.active .faultZ .direct
+    let sAudited := stepContinuingController .selfAudit sFault
+    readoutSelfTag sAudited = some .faultZ ∧
+    sAudited = .active .faultZ .faultZ ∧
+    evalActiveControllerPacket sAudited true false = some false ∧
+    externalWarrantVerdict false true = true ∧
+    evalActiveControllerPacket sAudited true false ≠ some (externalWarrantVerdict false true) ∧
+    evalActiveControllerPacket sAudited false false ≠ some (externalWarrantVerdict true false) := by
+  decide
+
+inductive RepairAct where
+  | keep
+  | flipPol
+  | swapWire
+  | swapWireFlipPol
+  deriving DecidableEq, Repr
+
+def applyRepairAct : RepairAct → GateMode → GateMode
+  | .keep, m => m
+  | .flipPol, .direct => .inverted
+  | .flipPol, .inverted => .direct
+  | .flipPol, .faultZ => .faultZ
+  | .swapWire, .faultZ => .direct
+  | .swapWire, .direct => .faultZ
+  | .swapWire, .inverted => .faultZ
+  | .swapWireFlipPol, .faultZ => .inverted
+  | .swapWireFlipPol, .direct => .faultZ
+  | .swapWireFlipPol, .inverted => .faultZ
+
+def selectRepairFromTag : GateMode → Bool → RepairAct
+  | .direct, false => .keep
+  | .direct, true => .flipPol
+  | .inverted, false => .flipPol
+  | .inverted, true => .keep
+  | .faultZ, false => .swapWire
+  | .faultZ, true => .swapWireFlipPol
+
+def repairFromAudit (targetPol : Bool) (s : ControllerState) : ControllerState :=
+  match s with
+  | .halted tag => .halted tag
+  | .active rho selfTag =>
+      let targetMode := if targetPol then GateMode.inverted else .direct
+      .active (applyRepairAct (selectRepairFromTag selfTag targetPol) rho) targetMode
+
+def allGateModes3 : List GateMode := [.direct, .inverted, .faultZ]
+
+def boolHit (actual expected : Bool) : Nat :=
+  if actual = expected then 1 else 0
+
+def sumOverGrid24 (policyFor : GateMode → Bool → PacketPolicy) : Nat :=
+  allGateModes3.foldl (fun accRho rho =>
+    allBools.foldl (fun accPol targetPol =>
+      allPoles4.foldl (fun accPkt p =>
+        accPkt + boolHit (policyFor rho targetPol p.1 p.2)
+          (externalWarrantVerdict targetPol p.1)) accPol) accRho) 0
+
+def alwaysDirectGridScore24 : Nat :=
+  sumOverGrid24 (fun _ _ x _ => x)
+
+def unrepairedSelfAuditGridScore24 : Nat :=
+  sumOverGrid24 (fun rho _ x z =>
+    match stepContinuingController .selfAudit (.active rho .direct) with
+    | .active r _ => evalGateMode r x z
+    | .halted _ => false)
+
+def auditBlindRepairGridScore24 (actFalse actTrue : RepairAct) : Nat :=
+  sumOverGrid24 (fun rho targetPol x z =>
+    let act := if targetPol then actTrue else actFalse
+    evalGateMode (applyRepairAct act rho) x z)
+
+def repairedAfterAuditGridScore24 : Nat :=
+  sumOverGrid24 (fun rho targetPol x z =>
+    match repairFromAudit targetPol (stepContinuingController .selfAudit (.active rho .direct)) with
+    | .active r _ => evalGateMode r x z
+    | .halted _ => false)
+
+/-!
+Task / Class / Score for `repair_from_audit_beats_always_direct_and_audit_blind_on_varied_warrant`:
+- Task: match the independent external warrant `externalWarrantVerdict targetPol x = targetPol xor x`
+  across all `3 x 2 x 4 = 24` joint `(rho, targetPol, (x, z))` trials after unannounced
+  gate perturbations `rho in {.direct, .inverted, .faultZ}` and varying trial warrant `targetPol in Bool`.
+- Comparison classes: (1) memoryless / always-`direct` baseline `(x, _z) -> x`;
+  (2) un-repaired `selfAudit`-only execution (`stepContinuingController .selfAudit` without `repairFromAudit`);
+  (3) all `16` audit-blind relative repair policies `Bool -> RepairAct` ignoring `selfTag`; and
+  (4) closed-loop `selfAudit -> repairFromAudit targetPol` over the 3-policy family.
+- Score measure: exact warranted packet hits out of `24` (`12/24` for always-`direct`,
+  `12/24` for un-repaired `selfAudit`, `<= 16/24` for every audit-blind relative repair policy,
+  and `24/24` for `selfAudit -> repairFromAudit`).
+-/
+theorem repair_from_audit_beats_always_direct_and_audit_blind_on_varied_warrant :
+    alwaysDirectGridScore24 = 12 ∧
+    alwaysDirectGridScore24 < 24 ∧
+    unrepairedSelfAuditGridScore24 = 12 ∧
+    unrepairedSelfAuditGridScore24 < 24 ∧
+    (∀ actFalse actTrue : RepairAct, auditBlindRepairGridScore24 actFalse actTrue ≤ 16) ∧
+    repairedAfterAuditGridScore24 = 24 ∧
+    (∀ (rho : GateMode) (targetPol x z : Bool),
+      evalActiveControllerPacket
+        (repairFromAudit targetPol (stepContinuingController .selfAudit (.active rho .direct))) x z =
+          some (externalWarrantVerdict targetPol x)) := by
+  refine ⟨by decide, by decide, by decide, by decide, ?_, by decide, ?_⟩
+  · intro actFalse actTrue
+    cases actFalse <;> cases actTrue <;> decide
+  · intro rho targetPol x z
+    cases rho <;> cases targetPol <;> cases x <;> cases z <;> rfl
 
 -- ============================================================================
 -- Section 5: U × Bool Dark-Copy Product-Lift Invariance & Coupling Boundary
@@ -744,6 +863,8 @@ end Chalmers.ContinuingCorrectionJunction
 #print axioms Chalmers.ContinuingCorrectionJunction.two_look_junction_uncurried_half_score_vs_carried_locus
 #print axioms Chalmers.ContinuingCorrectionJunction.rim_live_access_vs_occluded_replay_and_motor_recoil_separation
 #print axioms Chalmers.ContinuingCorrectionJunction.continuing_correction_gate_separates_from_static_homeostat
+#print axioms Chalmers.ContinuingCorrectionJunction.self_audit_identifies_faultZ_without_repairing_active_policy
+#print axioms Chalmers.ContinuingCorrectionJunction.repair_from_audit_beats_always_direct_and_audit_blind_on_varied_warrant
 #print axioms Chalmers.ContinuingCorrectionJunction.lifted_trace_projects_to_base
 #print axioms Chalmers.ContinuingCorrectionJunction.two_look_junction_dark_copy_product_invariant
 #print axioms Chalmers.ContinuingCorrectionJunction.bit_coupled_readout_breaks_dark_copy_parity

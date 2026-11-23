@@ -1219,9 +1219,9 @@ def run_all_python_suites(verify_history: bool) -> dict[str, object]:
         if label == "continuing_correction_audit.py":
             combined_out = f"{res['stdout']}\n{res['stderr']}"
             m_ran = re.search(r"Ran\s+(\d+)\s+tests\b", combined_out)
-            if not m_ran or int(m_ran.group(1)) != 9 or "skipped" in combined_out.lower():
+            if not m_ran or int(m_ran.group(1)) != 10 or "skipped" in combined_out.lower():
                 raise PackageGateError(
-                    f"Expected 9 non-skipped tests in continuing_correction_audit.py replay, got:\n{combined_out[-300:]}"
+                    f"Expected 10 non-skipped tests in continuing_correction_audit.py replay, got:\n{combined_out[-300:]}"
                 )
             continuing_correction_replay_tests_ran = int(m_ran.group(1))
         executed.append(

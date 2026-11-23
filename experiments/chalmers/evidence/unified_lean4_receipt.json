@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-23T00:54:28Z",
+  "generated_at_utc": "2026-11-23T02:35:14Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,11 +10,11 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "426b68b87f5f4d4e43b99cd35a810dc9efc1950b18ea038f68da11b627800b84",
+  "readme_sha256": "7dc8e30521f6d0a598719086f55963ac9621a2f91011050b91bc99dde7c4f1d4",
   "totals": {
     "module_count": 7,
-    "theorem_count": 185,
-    "axiom_free_theorem_count": 111,
+    "theorem_count": 187,
+    "axiom_free_theorem_count": 113,
     "propext_only_theorem_count": 47,
     "propext_and_quot_sound_theorem_count": 27,
     "disallowed_axiom_theorem_count": 0,
@@ -1224,13 +1224,13 @@
     {
       "module": "ContinuingCorrectionJunction",
       "source_path": "experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
-      "sha256": "583676657263e1f9ee4fc37dff3f96ac2c9fc665c309c501fb22200efbe3a7d2",
+      "sha256": "a974ac0cf015c9fbb8661beeb8c4217cdaccc77f47c9e7004c8ea28e3599bfe2",
       "command": "lean experiments/chalmers/lean4/ContinuingCorrectionJunction.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 19,
+      "theorem_count": 21,
       "theorems": [
         "Chalmers.ContinuingCorrectionJunction.local_identity_iff",
         "Chalmers.ContinuingCorrectionJunction.reading_iff_answer",
@@ -1248,6 +1248,8 @@
         "Chalmers.ContinuingCorrectionJunction.two_look_junction_uncurried_half_score_vs_carried_locus",
         "Chalmers.ContinuingCorrectionJunction.rim_live_access_vs_occluded_replay_and_motor_recoil_separation",
         "Chalmers.ContinuingCorrectionJunction.continuing_correction_gate_separates_from_static_homeostat",
+        "Chalmers.ContinuingCorrectionJunction.self_audit_identifies_faultZ_without_repairing_active_policy",
+        "Chalmers.ContinuingCorrectionJunction.repair_from_audit_beats_always_direct_and_audit_blind_on_varied_warrant",
         "Chalmers.ContinuingCorrectionJunction.lifted_trace_projects_to_base",
         "Chalmers.ContinuingCorrectionJunction.two_look_junction_dark_copy_product_invariant",
         "Chalmers.ContinuingCorrectionJunction.bit_coupled_readout_breaks_dark_copy_parity"
@@ -1338,6 +1340,14 @@
           "axioms": []
         },
         {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.self_audit_identifies_faultZ_without_repairing_active_policy",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.ContinuingCorrectionJunction.repair_from_audit_beats_always_direct_and_audit_blind_on_varied_warrant",
+          "axioms": []
+        },
+        {
           "theorem": "Chalmers.ContinuingCorrectionJunction.lifted_trace_projects_to_base",
           "axioms": []
         },
@@ -1369,6 +1379,8 @@
         "'Chalmers.ContinuingCorrectionJunction.two_look_junction_uncurried_half_score_vs_carried_locus' depends on axioms: [propext, Quot.sound]",
         "'Chalmers.ContinuingCorrectionJunction.rim_live_access_vs_occluded_replay_and_motor_recoil_separation' depends on axioms: [propext]",
         "'Chalmers.ContinuingCorrectionJunction.continuing_correction_gate_separates_from_static_homeostat' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.self_audit_identifies_faultZ_without_repairing_active_policy' does not depend on any axioms",
+        "'Chalmers.ContinuingCorrectionJunction.repair_from_audit_beats_always_direct_and_audit_blind_on_varied_warrant' does not depend on any axioms",
         "'Chalmers.ContinuingCorrectionJunction.lifted_trace_projects_to_base' does not depend on any axioms",
         "'Chalmers.ContinuingCorrectionJunction.two_look_junction_dark_copy_product_invariant' depends on axioms: [propext]",
         "'Chalmers.ContinuingCorrectionJunction.bit_coupled_readout_breaks_dark_copy_parity' does not depend on any axioms"
