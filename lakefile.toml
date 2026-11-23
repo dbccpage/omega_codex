@@ -180,6 +180,7 @@ roots = [
   "WitnessedDifference.MarkBytePositions",
   "WitnessedDifference.OmegaOneHandoff",
   "WitnessedDifference.OmegaOnePaths",
+  "WitnessedDifference.OmegaOneSubstitution",
   "WitnessedDifference.ReceiptPartnerIncidence",
   "WitnessedDifference.FourIntervalGluing",
   "WitnessedDifference.SharedCarrierGluing",
