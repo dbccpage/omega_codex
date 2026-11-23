@@ -557,7 +557,7 @@
     },
     "Computation.ReplacementCostAndReversalBarrier": {
       "source": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
-      "source_sha256": "06dcf76dd338cb5da7370dc4000da5a8b364047c779fa21c46169db7321beb23",
+      "source_sha256": "b3ac504ca6cd3dff152d110ce0243469bbdd1ac1941d9996b384a21502f09ff7",
       "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json",
       "theorems_checked": 26,
       "zero_axiom_theorems": 3,

@@ -28,7 +28,7 @@ exact `×1` `ag23TenPatch` equality blocks):
      port, `10t`-report chain reverses with peak simultaneous defect `≤ 2`.
    - **Bounded-Degree Graph / Expander Reversal Theorem (`graph_expander_reversal_barrier`):**
      on any graph `G` with `n` vertices and edge-disjoint `ag23TenPatch` edge blocks (so a
-     `d`-regular graph has max occurrence degree `≤ 3d`, independent of `n`), if every `k`-vertex
+     `d`-regular graph has max occurrence degree `≤ max 4 (3*d)`: private ports occur at most four times), if every `k`-vertex
      cut crosses at least `h` edges, then every single-occurrence-flip path reversing the global
      pole must pass through an intermediate state with at least `h` simultaneously violated reports.
    - **Concrete 3-Regular Petersen Witness (`petersen_3regular`, `petersen_bisection_ge_five`, `petersen_reversal_barrier`):**
@@ -140,7 +140,7 @@ theorem supportDeriv_refutation_sound {rs : List (Report Nat)} (d : SupportDeriv
   rw [href ρ] at h1
   exact Bool.noConfusion h1
 
-/-- A local-replacement derivation in the **exact-multiplicity** system (`CountDeriv rs`):
+/-- A local-replacement derivation with natural-number weights (`CountDeriv rs`):
     replaces `&&` by exact `Nat` multiplication and `||` by exact `Nat` summation over `x ∈ {false, true}`. -/
 inductive CountDeriv (rs : List (Report Nat)) where
   | init (r : Report Nat) (hmem : r ∈ rs)
@@ -167,6 +167,7 @@ def CountDeriv.totalEntries {rs : List (Report Nat)} : CountDeriv rs → Nat
   | .combine d₁ d₂ => 2 ^ (mergePorts d₁.ports d₂.ports).length + d₁.totalEntries + d₂.totalEntries
   | .project d x => 2 ^ (removePort d.ports x).length + d.totalEntries
 
+/-- A satisfying assignment has positive weight. Repeated projection can count a bit twice. -/
 theorem countDeriv_sound {rs : List (Report Nat)} (d : CountDeriv rs) :
     ∀ ρ : Nat → Bool, AllMixed ρ rs → 0 < d.eval ρ := by
   induction d with
@@ -262,6 +263,11 @@ theorem singleEdge_two_system_fixture :
     simp only [updPort, (by decide : (0 : Nat) ≠ 2), (by decide : (1 : Nat) ≠ 2), if_false, if_true]
     rfl
 
+-- After eliminating port 2, eliminating it again doubles the weight on the same boundary.
+example :
+    let d : CountDeriv [Report.mk 0 1 2] := .project (.init ⟨0, 1, 2⟩ (List.mem_cons_self ..)) 2
+    d.eval (fun _ => false) = 1 ∧ (d.project 2).eval (fun _ => false) = 2 := by decide
+
 /-- **Acyclic `|B| ≤ 3` Blindness of `SupportSystem`:**
     Over any finite 3-uniform hyperforest `H` (`DER-44979`), any `SupportDeriv H` whose output
     ports lie inside three distinct non-edge ports `{a, b, c}` evaluates to `true` on every
@@ -324,6 +330,11 @@ theorem fano_support_refutation :
 /-! ## Part 2. Reversal Defect Barrier: `Review526` witnesses + All-Length Chain + Bounded-Degree Expander -/
 
 def tenReportsNat : List (Report Nat) := ag23TenPatch 0 1 2 3 4 5 6 7 8
+
+-- Endpoints use ports 0 and 1. Private port 4 occurs four times even for one edge.
+example : ([0, 1, 2, 3, 4, 5, 6, 7, 8] : List Nat).map
+    (fun p => (tenReportsNat.filter fun r => (portsOf r).contains p).length) =
+    [2, 3, 3, 3, 4, 4, 3, 4, 4] := by decide
 
 /-- Empty-context counting regression from `Review526.lean`: unfiltered `countModels 3 [] = 8`,
     while punctured Fano has `10` models and double-punctured `AG(2,3)` has `2`. -/

@@ -29,7 +29,7 @@ Updating those four Rust paths and restoring the exact LF `lean-toolchain` resto
 - Command 2 (explicit formal Lean replay—required because `formal_replay_of_bound_original_lean_files` returns early if `elan` is absent):
   - `elan --version` -> `elan 4.1.2 (58e8d545e 2025-05-26)`
   - `code/rust/target/debug/auth_incompleteness_replay.exe --formal-replay` (uses `DEFAULT_TOOLCHAIN = "leanprover/lean4:v4.35.0"`)
-  - Result (exit `0`): `"verification_status": "verified"`, `"formal_replay": "pass"`, `"terminal": "open"`, saved verbatim to [`experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json`](../../../experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json).
+  - Result (exit `0`): `"verification_status": "verified"`, `"formal_replay": "pass"`, `"terminal": "open"`, saved with the additional run metadata `elan_version` and `formal_replay_toolchain` in [`experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json`](../../../experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json).
 
 ## 3. Why `OWE-4264` Remains Open Under `validate_derivation_dag`
 
