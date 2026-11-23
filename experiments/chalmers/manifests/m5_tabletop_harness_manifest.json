@@ -1,0 +1,59 @@
+{
+  "campaign": "m5_tabletop_seal_harness",
+  "packets": [
+    {
+      "packet_id": "01_proposer_fugu_ultra",
+      "milestone": "M5",
+      "role": "proposer",
+      "provider": "fugu",
+      "wire": "responses",
+      "model": "fugu-ultra",
+      "reasoning_effort": "high",
+      "require_lean_check": true,
+      "allowed_imports": [
+        "Init"
+      ],
+      "require_zero_float_python": true,
+      "max_repairs": 2,
+      "timeout_sec": 1800,
+      "instructions": "You are a constructive Lean 4.33.0 formalizer (import Init only) and exact zero-float Python protocol engineer. Return strict JSON matching the schema. CRITICAL GATES: (1) In lean_module_source, use ONLY 'import Init' (no Std, no Mathlib, no tactics like ring/linarith/norm_num; use decide, rfl, cases, or omega). (2) NEVER write any of the forbidden substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'axiom', 'unsafe', 'partial', or '#eval' ANYWHERE in lean_module_source, NOT EVEN INSIDE COMMENTS. (3) Every name in theorem_names MUST match the exact fully-qualified Lean declaration name (e.g. 'M5Proposer.seal_admissibility_controls' if inside 'namespace M5Proposer'); do NOT append '#print axioms' yourself because the verifier appends it automatically. (4) In python_exact_witness, use ONLY stdlib int, bool, fractions.Fraction, and hashlib.sha256 with ZERO floating-point literals (never write 0.5, 1.0, 1e-6) and ZERO float() calls.",
+      "prompt": "Formalize in Init-only Lean 4.33.0 (namespace M5Proposer) the preregistered tabletop commitment-seal and statistical gate predicates aligned with DER-16571 (EncounterTestimony): (1) Answer (yes | no | cannotTell | noticedLater) and SealedAccount with speaker, event, commitTick, reviewTick, sealedBeforeReview, confirmedAtReadback, and commitMatchesReveal, plus an attribution/unsealing predicate that returns some Bool ONLY when speaker and event match, commitTick < reviewTick, sealedBeforeReview = true, confirmedAtReadback = true, commitMatchesReveal = true, and Answer is yes/no (returning none on retrospective noticedLater, cannotTell, unsealed, unconfirmed, or late-commit records); (2) ScheduledBlock postselection-bias detector (AB-PHYS-09) requiring issuedSlots > 0, recordedSlots == issuedSlots, and every missed click mapped to a predeclared fallback rather than dropped from the denominator; (3) Exact cleared-denominator integer paired-error zero-covariance gate (AB-PHYS-13): for N > 0 paired residuals (rA, rB) in Int x Int, exactZeroCov N sumA sumB sumAB := (N * sumAB == sumA * sumB), proving sound acceptance on independent balanced dry-run cells and rejection on correlated errors; (4) Combined TrialArmGate covering M_ORB_PAD (QP-03), C_RIM_FRESH (CH-01), and SD_04B_SHIFT (SD-04B). Also provide a self-contained zero-float Python witness in python_exact_witness using int, bool, Fraction, and hashlib.sha256 HMAC/salted commitment sealing for synthetic dry-run blocks (explicitly 0 live human/hardware trials claimed)."
+    },
+    {
+      "packet_id": "02_opponent_openai_frontier",
+      "milestone": "M5",
+      "role": "opponent",
+      "provider": "openai",
+      "wire": "responses",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "high",
+      "require_lean_check": true,
+      "allowed_imports": [
+        "Init"
+      ],
+      "require_zero_float_python": true,
+      "max_repairs": 2,
+      "timeout_sec": 900,
+      "instructions": "You are Black Rod / Jester, an adversarial protocol red-teamer in Init-only Lean 4.33.0 and exact zero-float Python. Return strict JSON matching the schema. CRITICAL GATES: (1) In lean_module_source, use ONLY 'import Init' (no Std, no Mathlib; prefer finite types, Bool/Int/Nat, decide, rfl, cases, omega). (2) NEVER write any of the forbidden substrings 'sorry', 'admit', 'sorryAx', 'Classical.choice', 'axiom', 'unsafe', 'partial', or '#eval' ANYWHERE in lean_module_source, NOT EVEN INSIDE COMMENTS. (3) List exact fully-qualified theorem names in theorem_names (e.g. 'M5Opponent.retrospective_forgery_rejected' if inside 'namespace M5Opponent') and do NOT put '#print axioms' in lean_module_source. (4) In python_exact_witness, use ZERO floating-point literals and ZERO float() calls (use int, bool, fractions.Fraction, hashlib.sha256).",
+      "prompt": "Construct explicit adversarial counterexamples in Init-only Lean 4.33.0 (namespace M5Opponent) and exact zero-float Python across M-ORB-PAD (QP-03), C-RIM-FRESH (CH-01), and unannounced coupling-shift (SD-04B): (1) Retrospective unsealed testimony forgery (DER-16571: sealedBeforeReview = false, confirmedAtReadback = false, commitTick >= reviewTick, payload hash tamper, or Answer.noticedLater) attempting to mimic a valid pre-review account, and show the seal gate rejects every forgery while admitting a valid preregistered dry-run witness; (2) Selective missed-click postselection (AB-PHYS-09) where dropping non-coincident/missed slots inflates apparent win rate on retained trials (e.g. 4/4 on retained subset vs 6/8 = 3/4 across all 8 scheduled slots, or postselected CHSH 4 vs all-slot 3/2), and show the scheduled-slot completeness gate rejects any dropped-trial denominator while admitting fair-fallback / bit-0-fallback full-denominator logs; (3) Correlated paired-error covariance attack (AB-PHYS-13: shared hidden fair sign Z in {-1, +1} with rA = Z * ellA * kA and rB = Z * ellB * kB where marginal sums vanish sumA = 0 and sumB = 0 yet cleared-denominator covariance N * sumAB - sumA * sumB != 0) plus C-RIM-FRESH initial-word postselection and SD-04B unannounced-shift yoked-replay leakage, proving the exact integer gates reject every attack while admitting clean synthetic dry-run controls."
+    },
+    {
+      "packet_id": "03_hygiene_gpt54_mini",
+      "milestone": "M5",
+      "role": "hygiene",
+      "provider": "openai",
+      "wire": "responses",
+      "model": "gpt-5.4-mini",
+      "reasoning_effort": "low",
+      "require_lean_check": false,
+      "allowed_imports": [
+        "Init"
+      ],
+      "require_zero_float_python": true,
+      "max_repairs": 1,
+      "timeout_sec": 300,
+      "instructions": "You are the Claim Hygiene and Terms lexicon auditor for M5-Harness. Return strict JSON matching the schema. Leave lean_module_source as the empty string \"\" and theorem_names as []. In python_exact_witness, write a short stdlib Python snippet using ONLY int, bool, fractions.Fraction, and re (ZERO float literals, ZERO float() calls) that checks claim-status tags and forbidden vocabulary.",
+      "prompt": "Audit the strict epistemic boundary between offline preregistration software readiness (M5-Harness commitment sealer, AB-PHYS-09 postselection gate, AB-PHYS-13 exact integer covariance gate) and unperformed empirical trials: verify that CH-01, QP-03, SD-04B, and GR-08 remain strictly EMPIRICAL_HYPOTHESIS with 0 live human or hardware trials claimed, use Terms vocabulary (Terms, supplies_terms, holds_on) with zero forbidden hype or presupposition words, state explicit (task, comparison class, cost/score measure) triples on bounds, and provide a 4-point Claim Hygiene summary in adversarial_notes."
+    }
+  ]
+}
