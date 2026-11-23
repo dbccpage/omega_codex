@@ -1,0 +1,438 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/genesis_tm/genesis_tm.rs",
+  "assurance": "Current identity/schema repaired only; prior contracts, scores and evidence remain in history. No completed score inferred.",
+  "contract": {
+    "authority_effect": "None",
+    "boundaries": [
+      "Finite exact computation on explicit instances; a passing check is not a general proof.",
+      "The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.",
+      "Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.",
+      "No physical Church-Turing claim and no claim of a smallest general-purpose machine."
+    ],
+    "contract_urn": "urn:finite-qm:comp-utm:genesis-tm:5ac31a360716dd646e3a",
+    "evidence": [
+      "dag/derivations/29_computation/genesis_to_universal_computation.md"
+    ],
+    "owned_invariants": [
+      "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
+      "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
+    ],
+    "schema_id": "finite-qm.code-companion.v1",
+    "source_sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
+    "subject": "code/rust/src/genesis_tm/genesis_tm.rs",
+    "symbols": [
+      "Mark",
+      "Word",
+      "TmError",
+      "Rule",
+      "Srs",
+      "Verdict",
+      "reach_set_bounded",
+      "decide_reach",
+      "config_space_size",
+      "Dir",
+      "Stmt",
+      "Machine",
+      "Config",
+      "tm_step",
+      "Marks",
+      "encode",
+      "decode",
+      "rules_of",
+      "check_step_simulation",
+      "run_both",
+      "incrementer",
+      "busy_beaver_2",
+      "right_runner",
+      "Regime",
+      "Event",
+      "step_e",
+      "replay_e",
+      "unary_sep",
+      "collapsed",
+      "pairwise_separated",
+      "canonical_regime",
+      "first_separation_history",
+      "GCtx",
+      "contexts",
+      "plug1",
+      "code_width",
+      "encode_binary",
+      "decode_binary"
+    ],
+    "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+  },
+  "contract_history": [
+    {
+      "bytes": 1427,
+      "original_paths": [
+        "code/rust/src/wdp/genesis_tm.rs.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/wdp/genesis_tm.rs\nsource_sha256: 5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4\nauthority_effect: None\ncontract_urn: urn:finite-qm:comp-utm:genesis-tm:5ac31a360716dd646e3a\nsymbols:\n- Mark\n- Word\n- TmError\n- Rule\n- Srs\n- Verdict\n- reach_set_bounded\n- decide_reach\n- config_space_size\n- Dir\n- Stmt\n- Machine\n- Config\n- tm_step\n- Marks\n- encode\n- decode\n- rules_of\n- check_step_simulation\n- run_both\n- incrementer\n- busy_beaver_2\n- right_runner\n- Regime\n- Event\n- step_e\n- replay_e\n- unary_sep\n- collapsed\n- pairwise_separated\n- canonical_regime\n- first_separation_history\n- GCtx\n- contexts\n- plug1\n- code_width\n- encode_binary\n- decode_binary\nowned_invariants:\n- 'Only the literal definitions and the declared kernel-checked statements of this source are claimed.'\n- 'Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target.'\nboundaries:\n- 'Finite exact computation on explicit instances; a passing check is not a general proof.'\n- 'The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.'\n- 'Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.'\n- 'No physical Church-Turing claim and no claim of a smallest general-purpose machine.'\nevidence:\n- dag/research/genesis_to_universal_computation.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Finite exact computation on explicit instances; a passing check is not a general proof.",
+          "The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.",
+          "Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.",
+          "No physical Church-Turing claim and no claim of a smallest general-purpose machine."
+        ],
+        "contract_urn": "urn:finite-qm:comp-utm:genesis-tm:5ac31a360716dd646e3a",
+        "evidence": [
+          "dag/research/genesis_to_universal_computation.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
+          "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4",
+        "subject": "code/rust/src/wdp/genesis_tm.rs",
+        "symbols": [
+          "Mark",
+          "Word",
+          "TmError",
+          "Rule",
+          "Srs",
+          "Verdict",
+          "reach_set_bounded",
+          "decide_reach",
+          "config_space_size",
+          "Dir",
+          "Stmt",
+          "Machine",
+          "Config",
+          "tm_step",
+          "Marks",
+          "encode",
+          "decode",
+          "rules_of",
+          "check_step_simulation",
+          "run_both",
+          "incrementer",
+          "busy_beaver_2",
+          "right_runner",
+          "Regime",
+          "Event",
+          "step_e",
+          "replay_e",
+          "unary_sep",
+          "collapsed",
+          "pairwise_separated",
+          "canonical_regime",
+          "first_separation_history",
+          "GCtx",
+          "contexts",
+          "plug1",
+          "code_width",
+          "encode_binary",
+          "decode_binary"
+        ]
+      },
+      "sha256": "d984ca2b67cedc33f518d63b2d19f2a4f1298a5b00b4ef838795a70196acf69b"
+    },
+    {
+      "bytes": 1825,
+      "original_paths": [
+        "code/rust/src/genesis_tm/genesis_tm.contract.score.yaml#omega-math-relocation"
+      ],
+      "raw_utf8": "{\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Finite exact computation on explicit instances; a passing check is not a general proof.\",\n    \"The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.\",\n    \"Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.\",\n    \"No physical Church-Turing claim and no claim of a smallest general-purpose machine.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:comp-utm:genesis-tm:5ac31a360716dd646e3a\",\n  \"evidence\": [\n    \"dag/derivations/29_computation/genesis_to_universal_computation.md\"\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and the declared kernel-checked statements of this source are claimed.\",\n    \"Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target.\"\n  ],\n  \"schema_id\": \"finite-qm.code-companion.v1\",\n  \"source_sha256\": \"5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4\",\n  \"subject\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n  \"symbols\": [\n    \"Mark\",\n    \"Word\",\n    \"TmError\",\n    \"Rule\",\n    \"Srs\",\n    \"Verdict\",\n    \"reach_set_bounded\",\n    \"decide_reach\",\n    \"config_space_size\",\n    \"Dir\",\n    \"Stmt\",\n    \"Machine\",\n    \"Config\",\n    \"tm_step\",\n    \"Marks\",\n    \"encode\",\n    \"decode\",\n    \"rules_of\",\n    \"check_step_simulation\",\n    \"run_both\",\n    \"incrementer\",\n    \"busy_beaver_2\",\n    \"right_runner\",\n    \"Regime\",\n    \"Event\",\n    \"step_e\",\n    \"replay_e\",\n    \"unary_sep\",\n    \"collapsed\",\n    \"pairwise_separated\",\n    \"canonical_regime\",\n    \"first_separation_history\",\n    \"GCtx\",\n    \"contexts\",\n    \"plug1\",\n    \"code_width\",\n    \"encode_binary\",\n    \"decode_binary\"\n  ],\n  \"rebind_note\": \"Relocated package. Existing evidence and assessment retained.\"\n}\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Finite exact computation on explicit instances; a passing check is not a general proof.",
+          "The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.",
+          "Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.",
+          "No physical Church-Turing claim and no claim of a smallest general-purpose machine."
+        ],
+        "contract_urn": "urn:finite-qm:comp-utm:genesis-tm:5ac31a360716dd646e3a",
+        "evidence": [
+          "dag/derivations/29_computation/genesis_to_universal_computation.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
+          "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4",
+        "subject": "code/rust/src/genesis_tm/genesis_tm.rs",
+        "symbols": [
+          "Mark",
+          "Word",
+          "TmError",
+          "Rule",
+          "Srs",
+          "Verdict",
+          "reach_set_bounded",
+          "decide_reach",
+          "config_space_size",
+          "Dir",
+          "Stmt",
+          "Machine",
+          "Config",
+          "tm_step",
+          "Marks",
+          "encode",
+          "decode",
+          "rules_of",
+          "check_step_simulation",
+          "run_both",
+          "incrementer",
+          "busy_beaver_2",
+          "right_runner",
+          "Regime",
+          "Event",
+          "step_e",
+          "replay_e",
+          "unary_sep",
+          "collapsed",
+          "pairwise_separated",
+          "canonical_regime",
+          "first_separation_history",
+          "GCtx",
+          "contexts",
+          "plug1",
+          "code_width",
+          "encode_binary",
+          "decode_binary"
+        ],
+        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+      },
+      "sha256": "357edbd152947e226385a93bee6b5133f63088d152f29590c1743e94206d9dda"
+    },
+    {
+      "bytes": 1870,
+      "original_paths": [
+        "governance/rust/records/src/genesis_tm/genesis_tm.rs/record.contract.score.yaml#phase1-rebind"
+      ],
+      "raw_utf8": "{\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Finite exact computation on explicit instances; a passing check is not a general proof.\",\n    \"The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.\",\n    \"Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.\",\n    \"No physical Church-Turing claim and no claim of a smallest general-purpose machine.\"\n  ],\n  \"contract_urn\": \"urn:finite-qm:comp-utm:genesis-tm:5ac31a360716dd646e3a\",\n  \"evidence\": [\n    \"dag/derivations/29_computation/genesis_to_universal_computation.md\"\n  ],\n  \"owned_invariants\": [\n    \"Only the literal definitions and the declared kernel-checked statements of this source are claimed.\",\n    \"Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target.\"\n  ],\n  \"schema_id\": \"finite-qm.code-companion.v1\",\n  \"source_sha256\": \"534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6\",\n  \"subject\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n  \"symbols\": [\n    \"Mark\",\n    \"Word\",\n    \"TmError\",\n    \"Rule\",\n    \"Srs\",\n    \"Verdict\",\n    \"reach_set_bounded\",\n    \"decide_reach\",\n    \"config_space_size\",\n    \"Dir\",\n    \"Stmt\",\n    \"Machine\",\n    \"Config\",\n    \"tm_step\",\n    \"Marks\",\n    \"encode\",\n    \"decode\",\n    \"rules_of\",\n    \"check_step_simulation\",\n    \"run_both\",\n    \"incrementer\",\n    \"busy_beaver_2\",\n    \"right_runner\",\n    \"Regime\",\n    \"Event\",\n    \"step_e\",\n    \"replay_e\",\n    \"unary_sep\",\n    \"collapsed\",\n    \"pairwise_separated\",\n    \"canonical_regime\",\n    \"first_separation_history\",\n    \"GCtx\",\n    \"contexts\",\n    \"plug1\",\n    \"code_width\",\n    \"encode_binary\",\n    \"decode_binary\"\n  ],\n  \"rebind_note\": \"Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates.\"\n}\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Finite exact computation on explicit instances; a passing check is not a general proof.",
+          "The identity convention and the unbounded supply of fresh blank marks are declared inputs, not derived.",
+          "Genesis Step3 is not shown to be a word rewriting step; Mathlib computability theory is imported, not re-derived.",
+          "No physical Church-Turing claim and no claim of a smallest general-purpose machine."
+        ],
+        "contract_urn": "urn:finite-qm:comp-utm:genesis-tm:5ac31a360716dd646e3a",
+        "evidence": [
+          "dag/derivations/29_computation/genesis_to_universal_computation.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared kernel-checked statements of this source are claimed.",
+          "Source bytes and axiom receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "534229c42ad1e7517968c45c47733da0f778e643e20aff08985cbbfe6b5d99f6",
+        "subject": "code/rust/src/genesis_tm/genesis_tm.rs",
+        "symbols": [
+          "Mark",
+          "Word",
+          "TmError",
+          "Rule",
+          "Srs",
+          "Verdict",
+          "reach_set_bounded",
+          "decide_reach",
+          "config_space_size",
+          "Dir",
+          "Stmt",
+          "Machine",
+          "Config",
+          "tm_step",
+          "Marks",
+          "encode",
+          "decode",
+          "rules_of",
+          "check_step_simulation",
+          "run_both",
+          "incrementer",
+          "busy_beaver_2",
+          "right_runner",
+          "Regime",
+          "Event",
+          "step_e",
+          "replay_e",
+          "unary_sep",
+          "collapsed",
+          "pairwise_separated",
+          "canonical_regime",
+          "first_separation_history",
+          "GCtx",
+          "contexts",
+          "plug1",
+          "code_width",
+          "encode_binary",
+          "decode_binary"
+        ],
+        "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+      },
+      "sha256": "96bbff36bb4aae70e1e2bbad85dfec37ec340d922bb8997daba43d4f75a7a372"
+    }
+  ],
+  "current_contract": "96bbff36bb4aae70e1e2bbad85dfec37ec340d922bb8997daba43d4f75a7a372",
+  "current_scoring": "f0b0f0920299bfc844d1ac979bc663a66f16400342ca8573287579c198bc6b81",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/wdp/genesis_tm.rs.contract.yaml": "d984ca2b67cedc33f518d63b2d19f2a4f1298a5b00b4ef838795a70196acf69b",
+    "code/rust/src/wdp/genesis_tm.rs.score.yaml": "6b1eab24427a7572e39bea71b012af12429745305153e3bfb4be8504b3f54ba1"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 886,
+      "original_paths": [
+        "code/rust/src/wdp/genesis_tm.rs.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: code/rust/src/wdp/genesis_tm.rs\nsource_sha256: 5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and exact finite-replay receipts support only their stated bounded scopes.\nevidence:\n- dag/research/genesis_to_universal_computation.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/research/genesis_to_universal_computation.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and exact finite-replay receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4",
+        "subject": "code/rust/src/wdp/genesis_tm.rs"
+      },
+      "sha256": "6b1eab24427a7572e39bea71b012af12429745305153e3bfb4be8504b3f54ba1"
+    },
+    {
+      "bytes": 1724,
+      "original_paths": [
+        "code/rust/src/wdp/genesis_tm.contract.score.yaml#unassessed-schema-repair"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/wdp/genesis_tm.rs\",\n    \"sha256\": \"5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4\"\n  },\n  \"assessment_id\": \"code-quality-schema-repair-2026-10-26\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-26T04:00:27.926041+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/wdp/genesis_tm.rs\",\n      \"sha256\": \"5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.\",\n  \"previous_assessment_sha256\": \"6b1eab24427a7572e39bea71b012af12429745305153e3bfb4be8504b3f54ba1\",\n  \"profile\": \"Non-Numeric\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/wdp/genesis_tm.rs",
+          "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
+        },
+        "assessment_id": "code-quality-schema-repair-2026-10-26",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-26T04:00:27.926041+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/wdp/genesis_tm.rs",
+            "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.",
+        "previous_assessment_sha256": "6b1eab24427a7572e39bea71b012af12429745305153e3bfb4be8504b3f54ba1",
+        "profile": "Non-Numeric",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "71e46157cc39fc0c1c321cb4a77f21754b31bc45aec2c0ce6255bc4c6dbb260d"
+    },
+    {
+      "bytes": 1858,
+      "original_paths": [
+        "code/rust/src/genesis_tm/genesis_tm.contract.score.yaml#omega-math-relocation"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Rust\",\n    \"path\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n    \"sha256\": \"5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4\"\n  },\n  \"assessment_id\": \"code-quality-schema-repair-2026-10-26-omega-math-relocation\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-26T04:00:27.926041+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"code/rust/src/genesis_tm/genesis_tm.rs\",\n      \"sha256\": \"5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.\",\n  \"previous_assessment_sha256\": \"71e46157cc39fc0c1c321cb4a77f21754b31bc45aec2c0ce6255bc4c6dbb260d\",\n  \"profile\": \"Non-Numeric\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"governance/tfqm/SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null,\n  \"rebind_note\": \"Relocated package. Existing evidence and assessment retained.\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Rust",
+          "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+          "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
+        },
+        "assessment_id": "code-quality-schema-repair-2026-10-26-omega-math-relocation",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-26T04:00:27.926041+00:00",
+        "evidence": [
+          {
+            "path": "code/rust/src/genesis_tm/genesis_tm.rs",
+            "sha256": "5ac31a360716dd646e3aa897a7a1fe2e73d74246e262aa4bc93fd9e8df720cb4"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Companion schema/source binding repaired; no new semantic, safety or capability certification. Previous records remain in immutable history.",
+        "previous_assessment_sha256": "71e46157cc39fc0c1c321cb4a77f21754b31bc45aec2c0ce6255bc4c6dbb260d",
+        "profile": "Non-Numeric",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "governance/tfqm/SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null,
+        "rebind_note": "Relocated package. Existing evidence and assessment retained."
+      },
+      "sha256": "f0b0f0920299bfc844d1ac979bc663a66f16400342ca8573287579c198bc6b81"
+    }
+  ]
+}

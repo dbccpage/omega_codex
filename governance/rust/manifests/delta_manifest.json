@@ -1,21 +1,21 @@
 {
   "schema_version": "omega.rust-delta-manifest.v1",
-  "total_live_rust_sources": 4011,
+  "total_live_rust_sources": 4017,
   "tier_counts": {
-    "INCOMPLETE(L1)": 636,
+    "INCOMPLETE(L1)": 637,
     "INCOMPLETE(UNSET)": 1,
-    "L1D": 5,
+    "L1D": 7,
     "L2D": 2,
     "L3D": 3,
     "L4C": 1,
     "L4D": 78,
-    "UNTRACKED": 3285
+    "UNTRACKED": 3288
   },
   "binding_counts": {
-    "MISSING_RECORD": 3285,
-    "OK": 174,
-    "RECOVERED_FROM_BASE": 326,
-    "STALE_HASH": 219,
+    "MISSING_RECORD": 3288,
+    "OK": 177,
+    "RECOVERED_FROM_BASE": 327,
+    "STALE_HASH": 218,
     "TFQM_IMPORTABLE": 7
   },
   "entries": [
@@ -26,6 +26,15 @@
       "latest_assessment_hash": "",
       "binding_status": "MISSING_RECORD",
       "crate": "<unowned>",
+      "record_path": ""
+    },
+    {
+      "module_path": "code/rust/src/algebraic_fields/build.rs",
+      "current_tier": "UNTRACKED",
+      "missing_gates": "G1|G2|G3|G4|G5",
+      "latest_assessment_hash": "",
+      "binding_status": "MISSING_RECORD",
+      "crate": "algebraic_fields",
       "record_path": ""
     },
     {
@@ -485,7 +494,7 @@
       "latest_assessment_hash": "380ffc2aae4289962cc0cc6406c5a7e5ddcf5520bfbca9fa981f1ded00a40de8",
       "binding_status": "OK",
       "crate": "tfqm_auth_incompleteness",
-      "record_path": "code/rust/src/auth_incompleteness/carrier_candidates.contract.score.yaml"
+      "record_path": "governance/rust/records/src/auth_incompleteness/carrier_candidates.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/auth_incompleteness/lib.rs",
@@ -494,7 +503,7 @@
       "latest_assessment_hash": "223ceb4dc4e218b12340d3768bec19d8dc36bd9665615d4a796cf4629c926208",
       "binding_status": "OK",
       "crate": "tfqm_auth_incompleteness",
-      "record_path": "code/rust/src/auth_incompleteness/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/auth_incompleteness/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/auth_incompleteness/main.rs",
@@ -503,7 +512,7 @@
       "latest_assessment_hash": "8366ae1fb92410d2ceb942055fe60ff2185d081f7e27be1522974ac8a7338819",
       "binding_status": "OK",
       "crate": "tfqm_auth_incompleteness",
-      "record_path": "code/rust/src/auth_incompleteness/main.contract.score.yaml"
+      "record_path": "governance/rust/records/src/auth_incompleteness/main.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/auth_incompleteness/replay_packet.rs",
@@ -512,7 +521,7 @@
       "latest_assessment_hash": "895a8e6d6dea42bfa2f52536576fd09f13ffaf17e7ede73393887b056ab9474e",
       "binding_status": "OK",
       "crate": "tfqm_auth_incompleteness",
-      "record_path": "code/rust/src/auth_incompleteness/replay_packet.contract.score.yaml"
+      "record_path": "governance/rust/records/src/auth_incompleteness/replay_packet.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/auth_incompleteness/strict_json.rs",
@@ -521,7 +530,7 @@
       "latest_assessment_hash": "9ed241f696d02d6d1e4dad64fb62872fe223fb280cb3e42b49e3301ebc52bae4",
       "binding_status": "OK",
       "crate": "tfqm_auth_incompleteness",
-      "record_path": "code/rust/src/auth_incompleteness/strict_json.contract.score.yaml"
+      "record_path": "governance/rust/records/src/auth_incompleteness/strict_json.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/auth_incompleteness/tests/carrier_candidates.rs",
@@ -530,7 +539,7 @@
       "latest_assessment_hash": "882b00b44c96149b14848e85cd1da19fd33957eb99e262d140c344247ddecb69",
       "binding_status": "OK",
       "crate": "tfqm_auth_incompleteness",
-      "record_path": "code/rust/src/auth_incompleteness/tests/carrier_candidates.contract.score.yaml"
+      "record_path": "governance/rust/records/src/auth_incompleteness/tests/carrier_candidates.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/auth_incompleteness/tests/replay_packet.rs",
@@ -539,7 +548,7 @@
       "latest_assessment_hash": "8241a1a665962754811b4211d17b4218a364bb7b6026b45954a37a67125e1e00",
       "binding_status": "OK",
       "crate": "tfqm_auth_incompleteness",
-      "record_path": "code/rust/src/auth_incompleteness/tests/replay_packet.contract.score.yaml"
+      "record_path": "governance/rust/records/src/auth_incompleteness/tests/replay_packet.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/autop/autop_s1/src/kernel.rs",
@@ -10934,7 +10943,7 @@
       "latest_assessment_hash": "b2c0856dd3f9d3129295e36465826636466cc54d6e44323d462b136e7e106265",
       "binding_status": "OK",
       "crate": "tfqm_chsh_norm_admission",
-      "record_path": "code/rust/src/chsh_norm_admission/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/chsh_norm_admission/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/chsh_norm_admission/main.rs",
@@ -10943,7 +10952,7 @@
       "latest_assessment_hash": "af89f41acee41e15ed0e4275e096815903ae2b04be910b32b1cc16f76f34731e",
       "binding_status": "OK",
       "crate": "tfqm_chsh_norm_admission",
-      "record_path": "code/rust/src/chsh_norm_admission/main.contract.score.yaml"
+      "record_path": "governance/rust/records/src/chsh_norm_admission/main.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/chsh_norm_admission/tests/replay.rs",
@@ -10952,7 +10961,7 @@
       "latest_assessment_hash": "66cb905dece4d4691fa41b22cbb7261058b342c3dbe878f6d0e03a1e48a8b5cd",
       "binding_status": "OK",
       "crate": "tfqm_chsh_norm_admission",
-      "record_path": "code/rust/src/chsh_norm_admission/tests/replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/chsh_norm_admission/tests/replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/classical_action_wave/build.rs",
@@ -10970,7 +10979,7 @@
       "latest_assessment_hash": "1255dc8616258c46fa96ea054831ab1df3f4b848351ff4f9bd85eafc05934760",
       "binding_status": "OK",
       "crate": "tfqm_classical_action_wave",
-      "record_path": "code/rust/src/classical_action_wave/cases.contract.score.yaml"
+      "record_path": "governance/rust/records/src/classical_action_wave/cases.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/classical_action_wave/laurent.rs",
@@ -10979,7 +10988,7 @@
       "latest_assessment_hash": "86ba0c2698e632a4b4752a0c6eb7ffd174a5071622aa18ef5862b0426d46341c",
       "binding_status": "OK",
       "crate": "tfqm_classical_action_wave",
-      "record_path": "code/rust/src/classical_action_wave/laurent.contract.score.yaml"
+      "record_path": "governance/rust/records/src/classical_action_wave/laurent.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/classical_action_wave/lib.rs",
@@ -10988,7 +10997,7 @@
       "latest_assessment_hash": "7761f392a7a0d1436b741b268b0771f2aeb4b043d0dced4edd298275240d45f9",
       "binding_status": "OK",
       "crate": "tfqm_classical_action_wave",
-      "record_path": "code/rust/src/classical_action_wave/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/classical_action_wave/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/classical_action_wave/tests/case_tests.rs",
@@ -10997,7 +11006,7 @@
       "latest_assessment_hash": "151694ab04c0bf03f85d0f329caa929a085e1dcdad479a8e1f77fbdc2b9e1b3d",
       "binding_status": "OK",
       "crate": "tfqm_classical_action_wave",
-      "record_path": "code/rust/src/classical_action_wave/tests/case_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/src/classical_action_wave/tests/case_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/classical_action_wave/tests/mutation_campaign.rs",
@@ -11006,7 +11015,7 @@
       "latest_assessment_hash": "077d7fc30e55de76a42dbd8a58e19e451f2ffe1a90f0b0f647233343f0d9c63c",
       "binding_status": "OK",
       "crate": "tfqm_classical_action_wave",
-      "record_path": "code/rust/src/classical_action_wave/tests/mutation_campaign.contract.score.yaml"
+      "record_path": "governance/rust/records/src/classical_action_wave/tests/mutation_campaign.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/classical_action_wave/tests/properties.rs",
@@ -11015,7 +11024,7 @@
       "latest_assessment_hash": "076945e4ee4cf0a117759c030d0fb4dbbdc1d6dbdcce98805d0665c7625c366a",
       "binding_status": "OK",
       "crate": "tfqm_classical_action_wave",
-      "record_path": "code/rust/src/classical_action_wave/tests/properties.contract.score.yaml"
+      "record_path": "governance/rust/records/src/classical_action_wave/tests/properties.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/classical_action_wave/tests/published_boundary_examples.rs",
@@ -11042,7 +11051,7 @@
       "latest_assessment_hash": "a1ed7769e3c55f129f8ec6e6cc89e40ebda073344aa763a64970ab89a3c46acc",
       "binding_status": "OK",
       "crate": "tfqm_classical_action_wave",
-      "record_path": "code/rust/src/classical_action_wave/tests/reference_agreement.contract.score.yaml"
+      "record_path": "governance/rust/records/src/classical_action_wave/tests/reference_agreement.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/classical_action_wave/wave.rs",
@@ -11051,7 +11060,7 @@
       "latest_assessment_hash": "a056055082f7d3774959bd1ecbc59ca50bc88bbde6d005f7cf7c304d41806cb5",
       "binding_status": "OK",
       "crate": "tfqm_classical_action_wave",
-      "record_path": "code/rust/src/classical_action_wave/wave.contract.score.yaml"
+      "record_path": "governance/rust/records/src/classical_action_wave/wave.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/code_manipulation/src/bin/code_manipulation_arena.rs",
@@ -15551,7 +15560,7 @@
       "latest_assessment_hash": "c61f458dee4e688918fa6afbddabe60699aeb9b8d337762d38a28c081bd5bab5",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/bell_joint_extension.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/bell_joint_extension.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/bell_separator_extension.rs",
@@ -15560,7 +15569,7 @@
       "latest_assessment_hash": "c940f31371677816adb323077899d0e02f100dcdece7c4efbd85b9802d7e0bc4",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/bell_separator_extension.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/bell_separator_extension.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/born_boundary_exact.rs",
@@ -15569,7 +15578,7 @@
       "latest_assessment_hash": "b265d3f1dc5a9344e17c25ac351b8014c969d5482b275a5db9fdabe0e7744cde",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/born_boundary_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/born_boundary_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/born_gap.rs",
@@ -15578,7 +15587,7 @@
       "latest_assessment_hash": "7af7937a21b68a136a02a54de23ec0c1535950cabc34f0dd93b8ec5c9f8bc8ee",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/born_gap.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/born_gap.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/born_ray.rs",
@@ -15587,7 +15596,7 @@
       "latest_assessment_hash": "1469b495ce6d6dcdb20d305b5519f5bf3a2d3860d4706f478357019f1b87ce39",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/born_ray.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/born_ray.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/boundaries_exact.rs",
@@ -15596,7 +15605,7 @@
       "latest_assessment_hash": "b76ad78bfd5eb7912e0309c8d76297cd04badea184842982ae8746be7a884f89",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/boundaries_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/boundaries_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/build.rs",
@@ -15605,7 +15614,7 @@
       "latest_assessment_hash": "8940ef7ef062421d7ce2813a4237fc83ba9b855676dce6c95a4a96799c1319c0",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/build.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/build.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/c500_ledger.rs",
@@ -15614,7 +15623,7 @@
       "latest_assessment_hash": "9f5f7ba415859e58904e6b2d4165fe4ef6846dfe4ddc9ebc2562eb36da7b7e46",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/c500_ledger.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/c500_ledger.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/cabello_certificates.rs",
@@ -15623,7 +15632,7 @@
       "latest_assessment_hash": "ce72bdbb00d42f3a0e5c18aa3ed15352729c1c951ffa623ae2838e6d865e2221",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/cabello_certificates.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/cabello_certificates.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/cabello_obstruction.rs",
@@ -15632,7 +15641,7 @@
       "latest_assessment_hash": "37485e561c3b6e82c7de6dfc1fc567aed4d33716e491d15fa64c833fb4324628",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/cabello_obstruction.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/cabello_obstruction.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/carrier_contract.rs",
@@ -15641,7 +15650,7 @@
       "latest_assessment_hash": "b335a0968e042d4091f244ae92c995687f802c7481b4ef28ca3ab3ccbdda2b82",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/carrier_contract.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/carrier_contract.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/cech_f2.rs",
@@ -15650,7 +15659,7 @@
       "latest_assessment_hash": "ae220f20723b27ce4d695491cea19d39b807d79230c86105151c7fe6edae59c7",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/cech_f2.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/cech_f2.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/classical_instrument.rs",
@@ -15659,7 +15668,7 @@
       "latest_assessment_hash": "76e830df10f5c0dd66574bc834b3892d4e9323e17debe43cf345c220d768372f",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/classical_instrument.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/classical_instrument.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/complex_selection.rs",
@@ -15668,7 +15677,7 @@
       "latest_assessment_hash": "b77100fa2de7b5cd250082583d5128ec33bf5422847487d5388c30ad18eb39e3",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/complex_selection.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/complex_selection.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/declared_interface.rs",
@@ -15677,7 +15686,7 @@
       "latest_assessment_hash": "ab21390f25f1cddc32b23e83247c95ecd759ab5c395b08409e7f865caaa83018",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/declared_interface.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/declared_interface.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/dynamics_exact.rs",
@@ -15686,7 +15695,7 @@
       "latest_assessment_hash": "537d8ac94abbe8761ff247b8a90e44ca4a6d8fd07556da20a131d0703ff4a07e",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/dynamics_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/dynamics_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/entropy_exact.rs",
@@ -15695,7 +15704,7 @@
       "latest_assessment_hash": "db6149d61fdea360003b377cfec69d6dc27bf0aeeca63c37f2687cceef45d5e5",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/entropy_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/entropy_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/error.rs",
@@ -15704,7 +15713,7 @@
       "latest_assessment_hash": "64c6de40ecc279b4aeaba47c698e0acd6c5e413f0385e7f316d9f132d52088be",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/error.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/error.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/bell_operad_replay.rs",
@@ -15713,7 +15722,7 @@
       "latest_assessment_hash": "bfc257af018112cbd3b630a78ad95842b3bf04ae4e54dbd8cd4d1a8b2dee6c37",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/bell_operad_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/bell_operad_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/bell_separator_replay.rs",
@@ -15722,7 +15731,7 @@
       "latest_assessment_hash": "067753532fea34e96aa83925c21adae040857ddd58a87ad13413d12f9e488444",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/bell_separator_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/bell_separator_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.rs",
@@ -15731,7 +15740,7 @@
       "latest_assessment_hash": "ac9a3046488e1854558d1145ea8279ef42379526d045cab47820548b1bfd59d4",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/born_boundary_exact_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/born_boundary_exact_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/born_gap_replay.rs",
@@ -15740,7 +15749,7 @@
       "latest_assessment_hash": "3d7fd4d6bfc47aa01117b58f03929a992ecfff7ede761e64418e7aacb75af09a",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/born_gap_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/born_gap_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/born_ray_replay.rs",
@@ -15749,7 +15758,7 @@
       "latest_assessment_hash": "938e983b63ccf1ca20f4a72bddcf80383ce17779816f97819c12c6dc85af9f61",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/born_ray_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/born_ray_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/boundaries_exact_replay.rs",
@@ -15758,7 +15767,7 @@
       "latest_assessment_hash": "158b44dc95dc85f1fc76fd040236865b0312f4d71e429e82d5ef7092b94f9558",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/boundaries_exact_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/boundaries_exact_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/c500_ledger_replay.rs",
@@ -15767,7 +15776,7 @@
       "latest_assessment_hash": "82a1370aa51dad64c3453bc4b8abd0a7170ebb1a48fba5b44770cfbed91dd306",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/c500_ledger_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/c500_ledger_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/cabello_obstruction_replay.rs",
@@ -15776,7 +15785,7 @@
       "latest_assessment_hash": "5b6cf25665ef3f308ff5069737c0f0f9c4e3d61f7c281bbac618c0f118c9d290",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/cabello_obstruction_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/cabello_obstruction_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/cabello_replay.rs",
@@ -15785,7 +15794,7 @@
       "latest_assessment_hash": "4aae0eef9dbe197819de9004096e7014b418d81cf94e51b4a1be737fd1db7c34",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/cabello_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/cabello_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/carrier_contract_replay.rs",
@@ -15794,7 +15803,7 @@
       "latest_assessment_hash": "4c5440dc709ea0dec836aebfaef412a1b3bb517d13f8d98b3c6da4e7ec2a9922",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/carrier_contract_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/carrier_contract_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/cech_f2_replay.rs",
@@ -15803,7 +15812,7 @@
       "latest_assessment_hash": "4c7cb587b604f12440673f68cb767c9997384d360b8dfa13edbcf0d011fe427c",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/cech_f2_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/cech_f2_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/declared_interface_replay.rs",
@@ -15812,7 +15821,7 @@
       "latest_assessment_hash": "f6e09fab4dbd4355d90ebabae6c9608f3fe92b09b7e5a162e1900821c924cea0",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/declared_interface_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/declared_interface_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/dynamics_exact_replay.rs",
@@ -15821,7 +15830,7 @@
       "latest_assessment_hash": "a1c3011eb0c75730d84fbae9b0753c8af5637b90ad04b0965015e89cf047d8e0",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/dynamics_exact_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/dynamics_exact_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/entropy_exact_replay.rs",
@@ -15830,7 +15839,7 @@
       "latest_assessment_hash": "10ccfc76a88a15f7cc14e29318da5a3011828226192420fe68a659e6a8ee4723",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/entropy_exact_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/entropy_exact_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/genesis_impl_exact_replay.rs",
@@ -15839,7 +15848,7 @@
       "latest_assessment_hash": "44fd084656850cd74390bcb4a10383b5afaf9b538e23a6a605a21b222f9413f5",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/genesis_impl_exact_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/genesis_impl_exact_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/l1_import_exact_replay.rs",
@@ -15848,7 +15857,7 @@
       "latest_assessment_hash": "fd92e7afd7206fc53f3eadee61754406aa52cf586075cdf298e209c111bd65ff",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/l1_import_exact_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/l1_import_exact_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_admission_floor_replay.rs",
@@ -15857,7 +15866,7 @@
       "latest_assessment_hash": "14bdb8f1b8767b303760f76d464cac80da0ad770daaf90ef4203c2f9e4dd9bfb",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_admission_floor_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_admission_floor_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_chain_retraction_replay.rs",
@@ -15866,7 +15875,7 @@
       "latest_assessment_hash": "8c19db9cf36d06ac333057485b99c865f896f39062e4657b409db8dfbb3680c9",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_chain_retraction_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_chain_retraction_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_collapse_barrier_replay.rs",
@@ -15875,7 +15884,7 @@
       "latest_assessment_hash": "010edd2072b387ff77f0c64eb329639957c264020d63f99464ffa721df798c17",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_collapse_barrier_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_collapse_barrier_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_demand_accounting_replay.rs",
@@ -15884,7 +15893,7 @@
       "latest_assessment_hash": "aa84aa02c784012e18074da734b735bacfb83324936b9632cfc37e9cfeeed031",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_demand_accounting_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_demand_accounting_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_free_monoid_noniso_replay.rs",
@@ -15893,7 +15902,7 @@
       "latest_assessment_hash": "0407cbd82605eb9b6bec0c6489a1f076697aeb6ca9db2bdfa79513881450cab0",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_free_monoid_noniso_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_free_monoid_noniso_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_history_report_replay.rs",
@@ -15902,7 +15911,7 @@
       "latest_assessment_hash": "bea8bf688cf4e2940453410b8f680a5f3f088f0a411aa8b032b9a9e9bcc7e46c",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_history_report_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_history_report_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_inert_diamond_replay.rs",
@@ -15911,7 +15920,7 @@
       "latest_assessment_hash": "57cb8411fb1bafab7d099dcbcd47e928893ace14ac875972d68667f9cf11ecf7",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_inert_diamond_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_inert_diamond_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_obligation_monoid_replay.rs",
@@ -15920,7 +15929,7 @@
       "latest_assessment_hash": "0ec1223bc4fee44b401859034a62361bb3ed7d0f75e23935c9022046e9da59d7",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_obligation_monoid_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_obligation_monoid_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_old_image_injective_replay.rs",
@@ -15929,7 +15938,7 @@
       "latest_assessment_hash": "9ecc60613dd857b5b9e27374abcc88cc23d0ca3ec900311b53760afa9e507ed4",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_old_image_injective_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_old_image_injective_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_phase_blind_fiber_replay.rs",
@@ -15938,7 +15947,7 @@
       "latest_assessment_hash": "feeed6e30570541884fc17b0932127105b478cb3ac11bb3a60b5e1e9d51e92eb",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_phase_blind_fiber_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_phase_blind_fiber_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_pregen_constructive_replay.rs",
@@ -15947,7 +15956,7 @@
       "latest_assessment_hash": "4e0aa960d17d2eb6a82345428ff1a33fbc958bad40c7f2d72cd491dcdfb07861",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_pregen_constructive_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_pregen_constructive_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_primdiff_axioms_replay.rs",
@@ -15956,7 +15965,7 @@
       "latest_assessment_hash": "5edd8ee47c87af06ba916004fc638f4213d1c270b91647450c14c250797990f8",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_primdiff_axioms_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_primdiff_axioms_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_realification_j_replay.rs",
@@ -15965,7 +15974,7 @@
       "latest_assessment_hash": "0cce1da202445e9bc21c28881f808799bc5a405523a114539e4b5cb6ce208707",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_realification_j_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_realification_j_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_refine_separates_replay.rs",
@@ -15974,7 +15983,7 @@
       "latest_assessment_hash": "cea1645322905bbc32e0038a232b81e3a6baf0f95424dface7c8d33ec92517bc",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_refine_separates_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_refine_separates_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_residual_sector_weights_replay.rs",
@@ -15983,7 +15992,7 @@
       "latest_assessment_hash": "2a253a4b5a3617e3fa15d33f4f27265139a3bddff95736cc593f9dec65aaa09e",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_residual_sector_weights_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_residual_sector_weights_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_root_diff_structure_replay.rs",
@@ -15992,7 +16001,7 @@
       "latest_assessment_hash": "8e1b7b3b2d2bcd07083a6d61bf538eda6feb661988c356eb65eb9b750bd613c4",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_root_diff_structure_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_root_diff_structure_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_six_operations_replay.rs",
@@ -16001,7 +16010,7 @@
       "latest_assessment_hash": "cea0aeb72023e1af191b72ea2849b63f6571065c7f51e48e768cce9f43006469",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_six_operations_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_six_operations_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_sn_carrier_replay.rs",
@@ -16010,7 +16019,7 @@
       "latest_assessment_hash": "d028b59d4e7ca6cd25b3bc70201cbacccc2d18c7a0ff7a7b8eeb6c48efbd55b6",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_sn_carrier_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_sn_carrier_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_sn_off_image_replay.rs",
@@ -16019,7 +16028,7 @@
       "latest_assessment_hash": "7f851a072d961a21951236da507301a91a28847c351f2b07b94269c357ca01a1",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_sn_off_image_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_sn_off_image_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_u1_selector_segment_replay.rs",
@@ -16028,7 +16037,7 @@
       "latest_assessment_hash": "de919e072e6d71902f963b63b817781eb4753a1d1e0e084b086b6ee5c36183cd",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_u1_selector_segment_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_u1_selector_segment_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_wdp_bridge_obligations_replay.rs",
@@ -16037,7 +16046,7 @@
       "latest_assessment_hash": "eeb5d82b977b43e2d908f95615400b30c5c551f91f9e57fcb9f65e4b34b19c23",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_wdp_bridge_obligations_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_wdp_bridge_obligations_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_wdp_degree1_window_replay.rs",
@@ -16046,7 +16055,7 @@
       "latest_assessment_hash": "cac9c71a6e7647fd02982892a59fbbee38e0311b24559d20d7f75a44d9757836",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_wdp_degree1_window_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_wdp_degree1_window_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_wdp_diagnostic_routing_replay.rs",
@@ -16055,7 +16064,7 @@
       "latest_assessment_hash": "7becff6600d006af8bdfb1b7eead20141247c5add5099130a3ae08568344e9cd",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_wdp_diagnostic_routing_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_wdp_diagnostic_routing_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs",
@@ -16064,7 +16073,7 @@
       "latest_assessment_hash": "1bdb8af8abdd7c06a120ce6d29d8fdf28ff0ed464314d33191c3ae94c1199d74",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_wdp_growth_no_repair_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_wdp_protected_questions_replay.rs",
@@ -16073,7 +16082,7 @@
       "latest_assessment_hash": "41621be65174ee49f29eee5883cb360d99d870bd5a7eb694290a097d04d1ae70",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_wdp_protected_questions_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_wdp_protected_questions_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/pfp_wdp_quotient_sequence_replay.rs",
@@ -16082,7 +16091,7 @@
       "latest_assessment_hash": "f533910c965875754b916069dddd26bacddb5b8307bf779fa7121511acff1a6b",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/pfp_wdp_quotient_sequence_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/pfp_wdp_quotient_sequence_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/phase_scope_replay.rs",
@@ -16091,7 +16100,7 @@
       "latest_assessment_hash": "f1960f54d19de690feb84e78afe6a8a99bd7bb88571fe2cecdae21a85972f435",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/phase_scope_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/phase_scope_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/rational_bell_replay.rs",
@@ -16100,7 +16109,7 @@
       "latest_assessment_hash": "ea6c0c135b863114734ab634e7509c528750396a901cebe209ab23d140ab55c5",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/rational_bell_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/rational_bell_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/resources_exact_replay.rs",
@@ -16109,7 +16118,7 @@
       "latest_assessment_hash": "9d23e097a3712c3727837529dd4568fd5076697bed18c3bad92c676befb6cc99",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/resources_exact_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/resources_exact_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/examples/structure_exact_replay.rs",
@@ -16118,7 +16127,7 @@
       "latest_assessment_hash": "fd30d6bcf8c707636df60d770dd56ef314494d77eb0caea0ca6177de506f1c0e",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/examples/structure_exact_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/examples/structure_exact_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/finite_mass.rs",
@@ -16136,7 +16145,7 @@
       "latest_assessment_hash": "3a2b8a2b6e7f5cc204ec5514c9339c7bd35f159f18c5e8d27ff32b8685381442",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/finite_set.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/finite_set.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/finite_valuation.rs",
@@ -16145,7 +16154,7 @@
       "latest_assessment_hash": "3e8af9f06b9b7ab38fda97b2f93488382429ecc4e1791e806f0e8ef3d0f39869",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/finite_valuation.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/finite_valuation.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/frame_polytope.rs",
@@ -16154,7 +16163,7 @@
       "latest_assessment_hash": "ed210a5e729d5d595a3dda938e7ba7a410a2399bda6d00e8b341abbc0c2777e6",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/frame_polytope.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/frame_polytope.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/genesis_impl_exact.rs",
@@ -16163,7 +16172,7 @@
       "latest_assessment_hash": "b643343d5626776935dfb9a0ee1663805a5fd5bbea365209acb8d97dcc88d5e4",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/genesis_impl_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/genesis_impl_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/joint_table.rs",
@@ -16172,7 +16181,7 @@
       "latest_assessment_hash": "bc7771083eed218c87e52bf1f1294bc5a328ebe472b32b5acfd729d852cadd07",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/joint_table.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/joint_table.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/l1_import_exact.rs",
@@ -16181,7 +16190,7 @@
       "latest_assessment_hash": "e77bacae5a895c413d7d7c87c32fcc95461b2facee42dd4d87f0fe9ac30bc180",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/l1_import_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/l1_import_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/lib.rs",
@@ -16190,7 +16199,7 @@
       "latest_assessment_hash": "7c9b664d8fda4e889a3f2abfed02bba4696697e03c995b02c194e078ca32cac9",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/local_deterministic.rs",
@@ -16199,7 +16208,7 @@
       "latest_assessment_hash": "efdf7466e1c8ef445489b0b680a5e746fda62500433dfd0b6c98ead2181de679",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/local_deterministic.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/local_deterministic.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/log_form.rs",
@@ -16208,7 +16217,7 @@
       "latest_assessment_hash": "440e170f0bc5a8ee6761ed441cd50fe97beb2aeeb9c278ab75d13ce4475fbbf1",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/log_form.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/log_form.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/majorization.rs",
@@ -16217,7 +16226,7 @@
       "latest_assessment_hash": "75026571294f83ea11c46d21672fa58091b90cbdd29944b90b95f8bf7080aca1",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/majorization.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/majorization.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/marginal_compatibility.rs",
@@ -16226,7 +16235,7 @@
       "latest_assessment_hash": "38d4614819b3cb42c01813356d1ab204d66be438c0fb9cb2eabf321747b13e3d",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/marginal_compatibility.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/marginal_compatibility.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/markov_chain.rs",
@@ -16235,7 +16244,7 @@
       "latest_assessment_hash": "9c3172ffc7ec9656a117ad71608cba77ec17ef4ab4dbbc2ea48026525498cf7f",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/markov_chain.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/markov_chain.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/operational_filters.rs",
@@ -16244,7 +16253,7 @@
       "latest_assessment_hash": "b7da5ea319f0ef173fa9337f9a6d60f757ea2a4f9c78228f7b606beff0d9f56f",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/operational_filters.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/operational_filters.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/operational_independence.rs",
@@ -16253,7 +16262,7 @@
       "latest_assessment_hash": "1ad3911e839f310c9fb9b7df7a9c2a3de03661265e4cfbee1284419da9da0f5f",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/operational_independence.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/operational_independence.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/operational_tomography.rs",
@@ -16262,7 +16271,7 @@
       "latest_assessment_hash": "0df6876e5833468b5d452d669323e642a4cd15ba1dee24888cc752a20bbbbf0b",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/operational_tomography.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/operational_tomography.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/paired_tests.rs",
@@ -16271,7 +16280,7 @@
       "latest_assessment_hash": "8eee6b0abf3863bb2fe57369f2fa8ae2937d9f163b4df09fd0b7e1f4b65b3edc",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/paired_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/paired_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_admission_floor.rs",
@@ -16280,7 +16289,7 @@
       "latest_assessment_hash": "e70c249aadc0c81f373eb045e67ecb94a5b8bc08e11aa52570b63a525b7a9818",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_admission_floor.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_admission_floor.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_chain_retraction.rs",
@@ -16289,7 +16298,7 @@
       "latest_assessment_hash": "1733d2599a237a197c4d22f229cefe1031f01c566a534237c9c9dea1c9732104",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_chain_retraction.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_chain_retraction.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_collapse_barrier.rs",
@@ -16298,7 +16307,7 @@
       "latest_assessment_hash": "47a701f7a5c2d67003db81a12e0993a84cb59648975c3bcdf1df3381ef0085a6",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_collapse_barrier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_collapse_barrier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_demand_accounting.rs",
@@ -16307,7 +16316,7 @@
       "latest_assessment_hash": "c35fe25ba4dfcb88364191680f1630caecc07c29e886bc4cc7057fe2683c1fc0",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_demand_accounting.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_demand_accounting.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_exact.rs",
@@ -16316,7 +16325,7 @@
       "latest_assessment_hash": "35474efae3c84ca465758670359457c455c660513298fa581c1f4032e78fd5bc",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_free_monoid_noniso.rs",
@@ -16325,7 +16334,7 @@
       "latest_assessment_hash": "f6d4920ef4ae495d2e78ae3cd3f2d284f9387267f0ef6e3165447a98e9e11df0",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_free_monoid_noniso.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_free_monoid_noniso.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_history_report.rs",
@@ -16334,7 +16343,7 @@
       "latest_assessment_hash": "fbff7abd85923bde43ed1eaeaee9f0c15b7bc23589144d0ab5c99386f8ece810",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_history_report.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_history_report.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_inert_diamond.rs",
@@ -16343,7 +16352,7 @@
       "latest_assessment_hash": "2eaa4efff2fd757d2bc2cdb82798a70adfa8bd6b93891475b4c849529b4db25d",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_inert_diamond.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_inert_diamond.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_obligation_monoid.rs",
@@ -16352,7 +16361,7 @@
       "latest_assessment_hash": "3539ef647e49be59d319128f8d3dba8348514537de57bff86acd94d37ec395e4",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_obligation_monoid.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_obligation_monoid.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_old_image_injective.rs",
@@ -16361,7 +16370,7 @@
       "latest_assessment_hash": "14cebfb87e3981d03403a131e37d6451ef192a80694293b8509293a729fcfc06",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_old_image_injective.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_old_image_injective.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.rs",
@@ -16370,7 +16379,7 @@
       "latest_assessment_hash": "b4d21a1dd9c06e8a5a9886a5c31a046307edee93aef595a86fcfd702438738b2",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_phase_blind_fiber.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_phase_blind_fiber.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_pregen_constructive.rs",
@@ -16379,7 +16388,7 @@
       "latest_assessment_hash": "d1a5901c19b2161aa955b7bedb733800df99ced877aa920349b8211e889b8800",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_pregen_constructive.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_pregen_constructive.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_primdiff_axioms.rs",
@@ -16388,7 +16397,7 @@
       "latest_assessment_hash": "e73a39c2278ceb632037e15b8dc8894d1f06dba5e8c1a754d5e94784cc474fd7",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_primdiff_axioms.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_primdiff_axioms.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_realification_j.rs",
@@ -16397,7 +16406,7 @@
       "latest_assessment_hash": "30778b884123a7d69f0ae4d77a12d51661acc59033c77026e691ae4a6d583dd0",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_realification_j.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_realification_j.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_refine_separates.rs",
@@ -16406,7 +16415,7 @@
       "latest_assessment_hash": "4f6156d6aa1b5b6c2a443307b8c87a06c8481d65e26835ac69ee40443b2b96f4",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_refine_separates.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_refine_separates.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_residual_sector_weights.rs",
@@ -16415,7 +16424,7 @@
       "latest_assessment_hash": "fca7c665feff9262be43d771c60ed0a44904cd4c65954823055c8ea5495ed792",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_residual_sector_weights.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_residual_sector_weights.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_root_diff_structure.rs",
@@ -16424,7 +16433,7 @@
       "latest_assessment_hash": "785569bf3dfc0c71d060cbfb788a1e89788dac73f10826133afbb0b1530de7d0",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_root_diff_structure.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_root_diff_structure.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_six_operations.rs",
@@ -16433,7 +16442,7 @@
       "latest_assessment_hash": "439985fde9a5029a330e1e696f9981c54931ad3640819523c88c586a194ff281",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_six_operations.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_six_operations.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_sn_carrier.rs",
@@ -16442,7 +16451,7 @@
       "latest_assessment_hash": "fd4e593100f7efe2063f3f04c0af331b22c97242f696c8ce3f5de9c69ae815cc",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_sn_carrier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_sn_carrier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_sn_off_image.rs",
@@ -16451,7 +16460,7 @@
       "latest_assessment_hash": "60f2285941f00e1fb649ad82b60fea5ac8987a204bc92588346ca3968c450d4e",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_sn_off_image.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_sn_off_image.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_u1_selector_segment.rs",
@@ -16460,7 +16469,7 @@
       "latest_assessment_hash": "59b7c0a7028e48448ced90a7b181122e680de63d92ee2b4ab00e46f1d0956120",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_u1_selector_segment.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_u1_selector_segment.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_wdp_bridge_obligations.rs",
@@ -16469,7 +16478,7 @@
       "latest_assessment_hash": "7abd16d58e4b64d1437dfa9b6847cb3af7c42ddb4bd24cff83a7b6adaf03780f",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_wdp_bridge_obligations.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_wdp_bridge_obligations.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
@@ -16478,7 +16487,7 @@
       "latest_assessment_hash": "58048cb09b549ff9e1ccec08268860119696d6582a38079b2b382c04d67cd53b",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_wdp_degree1_window.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_wdp_degree1_window.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.rs",
@@ -16487,7 +16496,7 @@
       "latest_assessment_hash": "ae5b609f5e81872db80e8353047364312c8bc1e274389b830f2e39f871429f09",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_wdp_diagnostic_routing.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_wdp_diagnostic_routing.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_wdp_growth_no_repair.rs",
@@ -16496,7 +16505,7 @@
       "latest_assessment_hash": "92049fb07f5ed129bbfe500d72f745f4226bde3818dce16499e29158723e1841",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_wdp_growth_no_repair.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_wdp_growth_no_repair.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.rs",
@@ -16505,7 +16514,7 @@
       "latest_assessment_hash": "0471e855be6be5ac66a9fdcdcdf294435cbca3e21423384d4807f69c4e0adcdb",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_wdp_protected_questions.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_wdp_protected_questions.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.rs",
@@ -16514,7 +16523,7 @@
       "latest_assessment_hash": "c00ad3f6f0521461a55bd44346697918ec6b082c02d48fd37e61213262fbe7b9",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/pfp_wdp_quotient_sequence.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/pfp_wdp_quotient_sequence.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/phase_scope.rs",
@@ -16523,7 +16532,7 @@
       "latest_assessment_hash": "2bd7d0c5d7ec37c959d4c7c2302522aa7a87103e51631834c0e1787c7a730155",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/phase_scope.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/phase_scope.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/rational_bell.rs",
@@ -16532,7 +16541,7 @@
       "latest_assessment_hash": "6858601d84f18479da41727a33cb387831e496877e6c4863d2014266c2173c26",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/rational_bell.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/rational_bell.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/resources_exact.rs",
@@ -16541,7 +16550,7 @@
       "latest_assessment_hash": "88bb2f418dde4010f19e47f124eb95020ce70787d0d93d86cfea548147359186",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/resources_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/resources_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/signed_representation.rs",
@@ -16550,7 +16559,7 @@
       "latest_assessment_hash": "0d2512b454a502f7f50ff5f7f1e7af8deb03d115ee5e6dfa2f5cd0b0708d5dff",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/signed_representation.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/signed_representation.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/simplex.rs",
@@ -16559,7 +16568,7 @@
       "latest_assessment_hash": "4fe51a8ecdf635b6f6f5909ce7926c5b44713d8a592be746e814f846115e8cea",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/simplex.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/simplex.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/stochastic_map.rs",
@@ -16568,7 +16577,7 @@
       "latest_assessment_hash": "270f48303f8c4c2e7f296aba0f65e20d8a5d7d60e2f36167373cdc1615966593",
       "binding_status": "STALE_HASH",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/stochastic_map.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/stochastic_map.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/structure_exact.rs",
@@ -16577,7 +16586,7 @@
       "latest_assessment_hash": "86d48b95e304190d1a81db5fce23dc3f40665364b58bba2a0a3772ab3da7db92",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/structure_exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/structure_exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/finite_probability/test_support.rs",
@@ -16586,7 +16595,7 @@
       "latest_assessment_hash": "0f3aeaec628bf7a17a1d38d051b9d7cf89f591798c7be38850327bdcc21af0cd",
       "binding_status": "OK",
       "crate": "engine_finite_probability",
-      "record_path": "code/rust/src/finite_probability/test_support.contract.score.yaml"
+      "record_path": "governance/rust/records/src/finite_probability/test_support.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/bqnf.rs",
@@ -16595,7 +16604,7 @@
       "latest_assessment_hash": "35b5502cff2ccdc63cc0b1a9048c542e240aeabcd04a7c21016dc73354a3dd1d",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/bqnf.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/bqnf.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/build.rs",
@@ -16604,7 +16613,7 @@
       "latest_assessment_hash": "662ac598865702433375855c1bd73cc6efc1408a7e1fd13f0d6f68d4f91a069a",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/build.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/build.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/fock.rs",
@@ -16613,7 +16622,7 @@
       "latest_assessment_hash": "5b8944104dedaa9d608be6eb38bcb801d5e8852ed0507952276e633dcec93b12",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/fock.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/fock.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/foliated_fracton_lineon.rs",
@@ -16622,7 +16631,7 @@
       "latest_assessment_hash": "7d99b12909eecffefc05c3203b2328190afcc6cf29d4dfb40b811719b29f3d6d",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/foliated_fracton_lineon.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/foliated_fracton_lineon.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/gin.rs",
@@ -16631,7 +16640,7 @@
       "latest_assessment_hash": "96a7c44c9097a924cedfab0045951a0be4bbc2b630a5ee5092db73b3d9c844e3",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/gin.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/gin.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/hubbard.rs",
@@ -16640,7 +16649,7 @@
       "latest_assessment_hash": "c61ddefa9518b149e025f869ec4a5b0c6a516f5b6597db1a7496eac22d70a85c",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/hubbard.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/hubbard.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/lib.rs",
@@ -16649,7 +16658,7 @@
       "latest_assessment_hash": "b04b0772ebd4cd2e8adc5532f4a4eb4f5e168942e77203943c88e72eba16fc9c",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/normal_forms.rs",
@@ -16658,7 +16667,7 @@
       "latest_assessment_hash": "06984d9b987d2967088cb40956df07c2ac71b40b3361ffcd30f2749ed8d209be",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/normal_forms.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/normal_forms.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs",
@@ -16667,7 +16676,7 @@
       "latest_assessment_hash": "19379b287ced983dbf03830197206f2e72ec33ad05ba724420f7cdfc1350e6ca",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/tests/jordan_wigner_hop_sign.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/tests/jordan_wigner_hop_sign.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/fsp/witness.rs",
@@ -16676,7 +16685,7 @@
       "latest_assessment_hash": "03b01790a1dc5ad43de68bc51ea9b8f732077407089ec84355d89f46cb3451b4",
       "binding_status": "OK",
       "crate": "tfqm_fsp",
-      "record_path": "code/rust/src/fsp/witness.contract.score.yaml"
+      "record_path": "governance/rust/records/src/fsp/witness.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/functional/src/aggregation.rs",
@@ -17162,16 +17171,16 @@
       "latest_assessment_hash": "3ac2b3fdfdcdba78eb0649e6e717f12423810d44a1e0c8fbae95b8908562269e",
       "binding_status": "OK",
       "crate": "tfqm_genesis_tm",
-      "record_path": "code/rust/src/genesis_tm/build.contract.score.yaml"
+      "record_path": "governance/rust/records/src/genesis_tm/build.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/genesis_tm/genesis_tm.rs",
       "current_tier": "INCOMPLETE(L1)",
       "missing_gates": "G1|G2|G3|G4|G5",
       "latest_assessment_hash": "f0b0f0920299bfc844d1ac979bc663a66f16400342ca8573287579c198bc6b81",
-      "binding_status": "STALE_HASH",
+      "binding_status": "OK",
       "crate": "tfqm_genesis_tm",
-      "record_path": "code/rust/src/genesis_tm/genesis_tm.contract.score.yaml"
+      "record_path": "governance/rust/records/src/genesis_tm/genesis_tm.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/build.rs",
@@ -17189,7 +17198,7 @@
       "latest_assessment_hash": "780e437b34c6889388334a13f05715a34522c0e050dec120b1966af0983a9e66",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/development.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/development.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/exact.rs",
@@ -17198,7 +17207,7 @@
       "latest_assessment_hash": "a3f449bc15d4ec821862d973bafe66591cb195ed0ea368c749d51a34f6be697f",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/exact.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/exact.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/finite.rs",
@@ -17207,7 +17216,7 @@
       "latest_assessment_hash": "1c3d4475e120e05aedd7b69aff269d1227a90975b7f89b62afe30c5fc6ad272b",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/finite.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/finite.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/gauss.rs",
@@ -17216,7 +17225,7 @@
       "latest_assessment_hash": "5da77206cb92c81d33d4c46be6cd9e987812e44ab9c6da5f021b33f5c8896041",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/gauss.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/gauss.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/herm_form.rs",
@@ -17225,7 +17234,7 @@
       "latest_assessment_hash": "90a44ad4761da3edaa74f92574a958e6eb8db869baa8697be1ab3dfdcbd69900",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/herm_form.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/herm_form.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/json.rs",
@@ -17234,7 +17243,7 @@
       "latest_assessment_hash": "0033957d03b873b8c23910f419195f9fa10f7cee6fe78cb9402bde862ea4112a",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/json.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/json.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/ks_no_colouring.rs",
@@ -17243,7 +17252,7 @@
       "latest_assessment_hash": "98bcab18be11e75876322d4a1bca1284adcb37d268947331a13613f6999de6d4",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/ks_no_colouring.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/ks_no_colouring.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/lean_audit.rs",
@@ -17252,7 +17261,7 @@
       "latest_assessment_hash": "7bef3794036423fc2d0a17e0511fc6d820d55d381341338e109bfa7aa7c3cdbd",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/lean_audit.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/lean_audit.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/lean_source.rs",
@@ -17261,7 +17270,7 @@
       "latest_assessment_hash": "648346c33d8d22b4ffc09fc002fef148f1059daf1ba4fa926c2340d130cab1bd",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/lean_source.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/lean_source.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/lib.rs",
@@ -17270,7 +17279,7 @@
       "latest_assessment_hash": "3643ee1e49a698fb5ad169577df20161a6a1b98a317f1906350759bc4f1b8d31",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/main.rs",
@@ -17279,7 +17288,7 @@
       "latest_assessment_hash": "2c3a1056590651259c5e3909bce3e11202e8e0bcddd9757139f405559443b2fd",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/main.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/main.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/padic.rs",
@@ -17288,7 +17297,7 @@
       "latest_assessment_hash": "4ebcf1c123cc545100a69bda74262a6dbb35da5206a44c39d924b8f756b625d7",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/padic.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/padic.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/rays.rs",
@@ -17297,7 +17306,7 @@
       "latest_assessment_hash": "6685ab7ea73859d6eaea0d5123080d36f7415f66dd058a0e1b9053dcbd31262a",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/rays.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/rays.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/receipt.rs",
@@ -17306,7 +17315,7 @@
       "latest_assessment_hash": "b2c0daf12454bc3d71f40ff49edf965cea4738750bcc0dca7793402769a32938",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/receipt.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/receipt.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/scenario.rs",
@@ -17315,7 +17324,7 @@
       "latest_assessment_hash": "5f3229fa164c8e08fb53f1207dbcc0f713491e65b8d48424c13bb6fb36fe4271",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/scenario.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/scenario.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/shadow.rs",
@@ -17324,7 +17333,7 @@
       "latest_assessment_hash": "b82ecfeb9c748b3db492cd612da0056d1f718347ce27ededf6fdd4d5c8a37d47",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/shadow.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/shadow.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/spine.rs",
@@ -17333,7 +17342,7 @@
       "latest_assessment_hash": "691db87f8d9fd27a12e26eb5324a96f8c5b0b71308c9c8fe8db7631ba184190c",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/spine.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/spine.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/tfq_0307.rs",
@@ -17342,7 +17351,7 @@
       "latest_assessment_hash": "9489259a8c5c73351718b721b746da5ebf6d1c65df6d07b41144069665c4caee",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/tfq_0307.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/tfq_0307.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/tfq_1057_s10.rs",
@@ -17351,7 +17360,7 @@
       "latest_assessment_hash": "1f1fcfb4ad1323b258cac7cea34749b0ed2808669e545b882e9625e30b71f316",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/tfq_1057_s10.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/tfq_1057_s10.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/tfq_1057_s11.rs",
@@ -17360,7 +17369,7 @@
       "latest_assessment_hash": "e4879c49f0fb8e1b0315bfde8c19a9b4601cfeb715727a6e37fa0233e429c2b4",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/tfq_1057_s11.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/tfq_1057_s11.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/tfq_1057_s12.rs",
@@ -17369,7 +17378,7 @@
       "latest_assessment_hash": "421a78bd47368b0f6aa495d81ec9580ca2b5fc63299b7a351ed5c04f943f8a88",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/tfq_1057_s12.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/tfq_1057_s12.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/src/tfq_1057_s9.rs",
@@ -17378,7 +17387,7 @@
       "latest_assessment_hash": "9bfaa8fa48d0a7286448c1eabfd905f04621e18ab5166f4ae749510d96e9bc61",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/src/tfq_1057_s9.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/src/tfq_1057_s9.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/tests/lean_audit.rs",
@@ -17387,7 +17396,7 @@
       "latest_assessment_hash": "7c8b3fe6ff05ef02f40ad684f78f2c2de643dd29aac95130c1ad8512eb67de0b",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/tests/lean_audit.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/tests/lean_audit.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/tests/negative_controls.rs",
@@ -17396,7 +17405,7 @@
       "latest_assessment_hash": "09fb811652cb16032f612c8325101332c54ff5f3e9448a5070541ce2948afa24",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/tests/negative_controls.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/tests/negative_controls.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/gleason_checks/tests/receipt_parity.rs",
@@ -17405,7 +17414,7 @@
       "latest_assessment_hash": "b3cb291712bbcecb52d5c2bbb705ee1894571b70e8c8945cf39a5f8504b68ab7",
       "binding_status": "OK",
       "crate": "tfqm_gleason_checks",
-      "record_path": "code/rust/src/gleason_checks/tests/receipt_parity.contract.score.yaml"
+      "record_path": "governance/rust/records/src/gleason_checks/tests/receipt_parity.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/hook/build.rs",
@@ -17414,25 +17423,25 @@
       "latest_assessment_hash": "c9dc33eebb76244395c82f782fa180796d16776f538c15cae2b836979b1a929a",
       "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/hook/build.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/hook/build.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/src/bin/governance-check.rs",
       "current_tier": "L4D",
       "missing_gates": "NONE",
-      "latest_assessment_hash": "1d40c786620ccbc3c59fdd9c5b9e8b9eeb2bea1106d131157c7626dea32f0017",
+      "latest_assessment_hash": "2eeba585e0cb340d609db5d5946f687dc4aab69d2bcf2578db617a83782ff144",
       "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/src/bin/governance-check.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/src/bin/governance-check.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/src/buildtime.rs",
       "current_tier": "L4D",
       "missing_gates": "NONE",
-      "latest_assessment_hash": "140de168dad48a5cf7bcb11404b5a2c1d98a31f4f26919f6403e71e6a3dc4308",
-      "binding_status": "STALE_HASH",
+      "latest_assessment_hash": "be1fce3f89e235eed9876f693cc4bb45a0b69a9cdb27862b39e2e22851abdb30",
+      "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/src/buildtime.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/src/buildtime.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/src/descriptor.rs",
@@ -17441,25 +17450,25 @@
       "latest_assessment_hash": "a8827d16f03d04d873c505680ac011955dc48d5dd365b1c21885dc6c469d422d",
       "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/src/descriptor.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/src/descriptor.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/src/lib.rs",
       "current_tier": "L4D",
       "missing_gates": "NONE",
-      "latest_assessment_hash": "20c00e75f276aa530980bb551e4d303843746eb70babd7645dd255752b3dae72",
+      "latest_assessment_hash": "51116aa5b0e32cae44fa7a6138ededc53970e30a4061ce7116ef8312f0efc518",
       "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/src/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/src/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/src/policy.rs",
       "current_tier": "L4D",
       "missing_gates": "NONE",
-      "latest_assessment_hash": "6cc6d433706b19733cd58f4eb51d0c63731986aa28a6ba6174a593a024799ba1",
+      "latest_assessment_hash": "021fff08a7ea731eefacf953e0b4da5c55cbd3e7f7cab2b9b13217db52dfe8d7",
       "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/src/policy.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/src/policy.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/src/repo.rs",
@@ -17468,25 +17477,25 @@
       "latest_assessment_hash": "57d01bf00c243b7e23ce898867ebcaa811c641c360ee98c62ed7a1bf392a1729",
       "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/src/repo.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/src/repo.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/src/score.rs",
       "current_tier": "L4D",
       "missing_gates": "NONE",
-      "latest_assessment_hash": "f92fe87db9c9e23c8bb0c75521c4f65acc396470405cccb610e428f19f9e40b0",
+      "latest_assessment_hash": "04796806d752561820347145e225b281914559f1a53f00f840e154be60928742",
       "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/src/score.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/src/score.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/governance/src/verify.rs",
       "current_tier": "L4D",
       "missing_gates": "NONE",
-      "latest_assessment_hash": "cc4c7644cbce8e5c70cac853684d141a03eeb2857da11da28e49df4e9b0e4612",
+      "latest_assessment_hash": "e92e29f69a54ee2a6c3631ea383062cf711d5d96abbddc962c87006582b4224d",
       "binding_status": "OK",
       "crate": "governance",
-      "record_path": "code/rust/src/governance/src/verify.contract.score.yaml"
+      "record_path": "governance/rust/records/src/governance/src/verify.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/higher_category_theory/src/a_infinity.rs",
@@ -17693,7 +17702,7 @@
       "latest_assessment_hash": "6d122fb3b40f47e87fc77bb67a04e98cb10baf8e764a7d54e2ebeaf63ce51442",
       "binding_status": "OK",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/build.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/build.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/connection.rs",
@@ -17702,7 +17711,7 @@
       "latest_assessment_hash": "6c11825214188ddb05d04c354982954acf45bd716fa5aca7364c11774adbe93a",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/connection.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/connection.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/curvature.rs",
@@ -17711,7 +17720,7 @@
       "latest_assessment_hash": "752f21914f9f7fdc932ef81bf0af0e0002b3f69a87f3134d5e03c19bbb3674b0",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/curvature.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/curvature.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/error.rs",
@@ -17720,7 +17729,7 @@
       "latest_assessment_hash": "bfba6bfcbf8e8fa27d278a351e18094bfd9804f945f6d575fa5e00190754c58b",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/error.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/error.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/functional_graph.rs",
@@ -17729,7 +17738,7 @@
       "latest_assessment_hash": "948b3bd5cc6dbdfd09dbdaab41526b9f029f41722bcbc97ea70027ddc3b5a4fc",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/functional_graph.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/functional_graph.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/gauge_fixing.rs",
@@ -17738,7 +17747,7 @@
       "latest_assessment_hash": "ad82f084be7a15d297ab77c9114cef5fed08cee5781f565194b338ca61396ce5",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/gauge_fixing.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/gauge_fixing.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/gauge_quotient.rs",
@@ -17747,7 +17756,7 @@
       "latest_assessment_hash": "710909485e39c8b56211d1ef9300be906ba3c0717fbb56dc170a0a9ad54e5faa",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/gauge_quotient.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/gauge_quotient.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/graph.rs",
@@ -17756,7 +17765,7 @@
       "latest_assessment_hash": "86a5a6a93698d6cba48ccb4d77bcd23095c46bebd39ed8b1a47083be6c516f88",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/graph.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/graph.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/holonomy.rs",
@@ -17765,7 +17774,7 @@
       "latest_assessment_hash": "d2099336789e8e6456ad52d03f7c1dcbbf4c3f8bec0922c36f0cc911add571c7",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/holonomy.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/holonomy.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/laplacian.rs",
@@ -17774,7 +17783,7 @@
       "latest_assessment_hash": "545887b5339e0995cf0a1f3331ae6c4b8698781d1c74dbfd8c7c5fba52e668cf",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/laplacian.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/laplacian.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/lib.rs",
@@ -17783,7 +17792,7 @@
       "latest_assessment_hash": "02f2fc3e155c1010ba2f7ebfbb0cddf9ee704ad133622d697129f0b97337c8df",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/matrix.rs",
@@ -17792,7 +17801,7 @@
       "latest_assessment_hash": "898b208c5e7099d240578124da6e037bd31214733c35d41ef30fc4b949e1f413",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/matrix.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/matrix.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/matrix2.rs",
@@ -17810,7 +17819,7 @@
       "latest_assessment_hash": "5e8013c3c73463df6a653cf3fd83c274dc6125e4b2d4773dca38051dc9ccd0d9",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/signed_transport.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/signed_transport.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/tests/curvature_contracts.rs",
@@ -17819,7 +17828,7 @@
       "latest_assessment_hash": "755abfc19d3a5dfdc8556449d2703422734f460a3d10109f8ea73da88146be0b",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/tests/curvature_contracts.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/tests/curvature_contracts.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/holonomy/tests/matrix_contracts.rs",
@@ -17828,7 +17837,16 @@
       "latest_assessment_hash": "f2e03eaaac5a0fc5347d6c0f5b3504c4b8edd3e27318eb47647ba8d52729f80f",
       "binding_status": "STALE_HASH",
       "crate": "engine_holonomy",
-      "record_path": "code/rust/src/holonomy/tests/matrix_contracts.contract.score.yaml"
+      "record_path": "governance/rust/records/src/holonomy/tests/matrix_contracts.rs/record.contract.score.yaml"
+    },
+    {
+      "module_path": "code/rust/src/homology/build.rs",
+      "current_tier": "UNTRACKED",
+      "missing_gates": "G1|G2|G3|G4|G5",
+      "latest_assessment_hash": "",
+      "binding_status": "MISSING_RECORD",
+      "crate": "engine_homology",
+      "record_path": ""
     },
     {
       "module_path": "code/rust/src/homology/src/a_infinity_algebra.rs",
@@ -19349,7 +19367,7 @@
       "latest_assessment_hash": "242ae396d399060d2666a773292fa119d2a9ca499b0f3fa5794481e6d6a8c389",
       "binding_status": "OK",
       "crate": "least_action_replay",
-      "record_path": "code/rust/src/least_action_replay/bin.contract.score.yaml"
+      "record_path": "governance/rust/records/src/least_action_replay/bin.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/least_action_replay/lib.rs",
@@ -19358,7 +19376,7 @@
       "latest_assessment_hash": "1e762a64a4ea292a477239fd4a5831494f6ffdb30b1f5cb5ea7d260a37e4c8e4",
       "binding_status": "OK",
       "crate": "least_action_replay",
-      "record_path": "code/rust/src/least_action_replay/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/least_action_replay/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/lggr/bell.rs",
@@ -21077,7 +21095,7 @@
       "latest_assessment_hash": "dd9eb202309918727fdd65b70a947296bb4dc01536a52069baa39600e9029794",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub6_conj2_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub6_conj2_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub6_gap_solver.rs",
@@ -21086,7 +21104,7 @@
       "latest_assessment_hash": "cdecec32b486445fd5d03b3fcda53577d3ab5db9312026b0b7ab3e536e076bd5",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub6_gap_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub6_gap_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.rs",
@@ -21095,7 +21113,7 @@
       "latest_assessment_hash": "c7c45dff1e0637396f250f16233527db615c5d8b9cfad57a9b8ab6f6a2d1195f",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub6_prompt05_campaign_checks.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub6_prompt05_campaign_checks.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub6_smale_sentry.rs",
@@ -21104,7 +21122,7 @@
       "latest_assessment_hash": "5215ac283d9f1caf5c69d555c482a564b035f4245ff6a9b44436e748469ca9f0",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub6_smale_sentry.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub6_smale_sentry.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_collar_solver.rs",
@@ -21113,7 +21131,7 @@
       "latest_assessment_hash": "a77d9c3f84ac3140da3d3d65698db65d5f14f62de39cacea7e0ef3938333ae82",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_collar_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_collar_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_continuous_manifold_residue.rs",
@@ -21122,7 +21140,7 @@
       "latest_assessment_hash": "08291f8bb514760db7ad560a8fd85a329e454752b958eef269c5541106bb182f",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_continuous_manifold_residue.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_continuous_manifold_residue.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_deep_run.rs",
@@ -21131,7 +21149,7 @@
       "latest_assessment_hash": "c3d192cc2b9fd19bd9e6964909bd325c7be910304ab89aaea97e5e3255c12c18",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_deep_run.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_deep_run.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_deltoid_cusp_verifier.rs",
@@ -21140,7 +21158,7 @@
       "latest_assessment_hash": "17ddb735707d2b15efe358fb9f20325e56197e8a84df32dc6ebaa34cc705ecc8",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_deltoid_cusp_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_deltoid_cusp_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_dita_seed_cover.rs",
@@ -21149,7 +21167,7 @@
       "latest_assessment_hash": "b41c070beef007b0115a9eb9fa5a2618e7d13192ab968e966c4afb439abacbe1",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_dita_seed_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_dita_seed_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_emit.rs",
@@ -21158,7 +21176,7 @@
       "latest_assessment_hash": "6e1c1a6fee2892a0ff39e5fb5626d087073d6c5964b2a93d50b08c220de12649",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_emit.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_emit.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_frame_potential_verifier.rs",
@@ -21167,7 +21185,7 @@
       "latest_assessment_hash": "a4a2b00b8002d7156d5684fa82e992735910116fb1274effa17b9ac382bdc9a1",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_frame_potential_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_frame_potential_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_grand_unified_verifier.rs",
@@ -21176,7 +21194,7 @@
       "latest_assessment_hash": "44be9bc41ebfc956fe77a15eea2c30b6f6a78cfa708e800e6eef343c62df2f12",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_grand_unified_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_grand_unified_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_haagerup_cover.rs",
@@ -21185,7 +21203,7 @@
       "latest_assessment_hash": "f96d735bd1d3b131d01ad42548518dbe3b8e911e97ab487a8f185cefee251420",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_haagerup_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_haagerup_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_hyper_gramian_verifier.rs",
@@ -21194,7 +21212,7 @@
       "latest_assessment_hash": "7aa79076a1170494c8ec3af43a6194f312c58be607bc86dd3c7d851d6feb4ddf",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_hyper_gramian_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_hyper_gramian_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_karlsson_volume_cover.rs",
@@ -21203,7 +21221,7 @@
       "latest_assessment_hash": "4b28ce16293c1d9675b9db526ed862d2562dbf38f9ebfac8dc7f87e30a26072e",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_karlsson_volume_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_karlsson_volume_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_quad_incompatibility_verifier.rs",
@@ -21212,7 +21230,7 @@
       "latest_assessment_hash": "b7e51789f98070ba3324229b71914e7e9858152e6936271921c91a054a0293c7",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_quad_incompatibility_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_quad_incompatibility_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_quadratic_lift.rs",
@@ -21221,7 +21239,7 @@
       "latest_assessment_hash": "8fe6fa5cfc667af4019bd675c5d35b19c13d855384ee44f90c48944b62d61954",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_quadratic_lift.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_quadratic_lift.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_szollosi_deltoid_cover.rs",
@@ -21230,7 +21248,7 @@
       "latest_assessment_hash": "a0839c2bd566e204a21c85ee58f21e09ea6c0bf7f6596b2510c7f4025c3dbe77",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_szollosi_deltoid_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_szollosi_deltoid_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_szollosi_triad_search.rs",
@@ -21239,7 +21257,7 @@
       "latest_assessment_hash": "3c44bc779111f880bd26e948b505abb52e52ea4317d8e657d64ee956b372dfe6",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_szollosi_triad_search.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_szollosi_triad_search.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_tao_confluence_verifier.rs",
@@ -21248,7 +21266,7 @@
       "latest_assessment_hash": "eb26eca6282b30d70b70239eb8a715640b6ab5607d8662732ddcb2e336eb4dd5",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_tao_confluence_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_tao_confluence_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_tao_cover.rs",
@@ -21257,7 +21275,7 @@
       "latest_assessment_hash": "d260386a629b7c522a17065e45c19ebbb2b29bbc29e14e326d51c53c36701cb6",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_tao_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_tao_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/bin/mub_verify_all.rs",
@@ -21266,7 +21284,16 @@
       "latest_assessment_hash": "d916b2dbcd5a126a4863f6dc1975c73decf4bdcca0f1d5721dd8cfdb6b1b01bc",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/bin/mub_verify_all.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/bin/mub_verify_all.rs/record.contract.score.yaml"
+    },
+    {
+      "module_path": "code/rust/src/mub/build.rs",
+      "current_tier": "L1D",
+      "missing_gates": "NONE",
+      "latest_assessment_hash": "d39141d7127f59d450c5f9340c4fba0f9cb442ded461b38af2f24dccc7503518",
+      "binding_status": "OK",
+      "crate": "omega_mub",
+      "record_path": "governance/rust/records/src/mub/build.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/deep_run/mod.rs",
@@ -21275,7 +21302,7 @@
       "latest_assessment_hash": "a99fcbdd65a79a4520d84f4b607616238f598ba41dc6e57273870be0b2aaf27f",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/deep_run/mod.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/deep_run/mod.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/deep_run/tests.rs",
@@ -21284,7 +21311,7 @@
       "latest_assessment_hash": "f3530a7c2a78aca17ad2cf77b76061592bc2463d0c7d4d980b045e339844744b",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/deep_run/tests.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/deep_run/tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/dita_torus_replay.rs",
@@ -21338,7 +21365,7 @@
       "latest_assessment_hash": "dcda679d79225759edb35e8289dc7b7879897f161f685a356d5eaa7bba641f4f",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/mod.rs",
@@ -21347,7 +21374,7 @@
       "latest_assessment_hash": "bfe688113752ba21ec347b5ec26b77a14db83fbbde74ca63cb0ca34b67dd9c9d",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/mod.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/mod.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/basis_gluing_gate.rs",
@@ -21356,7 +21383,7 @@
       "latest_assessment_hash": "5ab01e6cb879a12361c01e23a0b6b8816bbd841f0e4010de7366a005cd2826ec",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/basis_gluing_gate.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/basis_gluing_gate.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/campaign/mod.rs",
@@ -21365,7 +21392,7 @@
       "latest_assessment_hash": "87d4506c977758d45fc64bd5edb9e8d5e009bf2811a596917a61073870dd20b1",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/campaign/mod.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/campaign/mod.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/census/mod.rs",
@@ -21374,7 +21401,7 @@
       "latest_assessment_hash": "cf88aae97ac3f0633d24ba27e9481ad4469d0454f7dd1841126523a624f04e2e",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/census/mod.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/census/mod.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/char_two_parametric_gate.rs",
@@ -21383,7 +21410,7 @@
       "latest_assessment_hash": "ec506d485bcd3ba7ccb6dd07a819879c24743fb6b15ffd6c0221df7fdce9287c",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/char_two_parametric_gate.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/char_two_parametric_gate.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d10_gtfoc_cross_validation.rs",
@@ -21392,7 +21419,7 @@
       "latest_assessment_hash": "459673e2fd38f16ef1da13ddc4dcf7c9b1f3bfca8a77c0150296bafb896247e3",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d10_gtfoc_cross_validation.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d10_gtfoc_cross_validation.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d10_wall_status.rs",
@@ -21401,7 +21428,7 @@
       "latest_assessment_hash": "a3224975b66157d37dc87245d8468b2ae4218bb0aebbf5626d78e4073bd2dacc",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d10_wall_status.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d10_wall_status.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_curvature_cochain.rs",
@@ -21410,7 +21437,7 @@
       "latest_assessment_hash": "308f98827cdfb96db74497d8f5908791770aaa017a63f35ae4501f00c91b79e6",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_curvature_cochain.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_curvature_cochain.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_deformation_invariance_probe.rs",
@@ -21419,7 +21446,7 @@
       "latest_assessment_hash": "d0f25fb4e52b1c64015ba4ad1de222076355a659a198b2a0c6e5852c6dda4276",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_deformation_invariance_probe.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_deformation_invariance_probe.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_deformation_invariance_probe_b.rs",
@@ -21428,7 +21455,7 @@
       "latest_assessment_hash": "689ce2fc2e9893d3378c8461ee7e644c9f761d3f6fd86157e9c532e2c3c25daf",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_deformation_invariance_probe_b.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_deformation_invariance_probe_b.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_lift_repair.rs",
@@ -21437,7 +21464,7 @@
       "latest_assessment_hash": "473a8ebbd87b105c88632c77ae3ec5ef821ec54390049ab29043b0037f801f10",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_lift_repair.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_lift_repair.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_maurer_cartan.rs",
@@ -21446,7 +21473,7 @@
       "latest_assessment_hash": "895dc4e1efe81be3fb3dfb66b3a73526e580b65ae0c8de6bf7fb6940be4746ec",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_maurer_cartan.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_maurer_cartan.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.rs",
@@ -21455,7 +21482,7 @@
       "latest_assessment_hash": "50f79fb20720908608dfaefa15139e12e305a45d79b3617d69e676b2bd932c86",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_obstruction_cohomology.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_obstruction_cohomology.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_path_b_gate_candidates.rs",
@@ -21464,7 +21491,7 @@
       "latest_assessment_hash": "79a309a31a62abb584746ee2df3529b41b29eef359d6c24355be956d33a99adc",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_path_b_gate_candidates.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_path_b_gate_candidates.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_second_basepoint_probe.rs",
@@ -21473,7 +21500,7 @@
       "latest_assessment_hash": "797326b151f0ad107f5c97f3620e99ed0f85d6bba7abcf489ce9fb53bb73d35d",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_second_basepoint_probe.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_second_basepoint_probe.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_sos.rs",
@@ -21482,7 +21509,7 @@
       "latest_assessment_hash": "4d7242e1a4c7f310fa2cfb39d8c802af9e9c5667ca13310b580d4398692c44f5",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_sos.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_sos.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_sos_gram.rs",
@@ -21491,7 +21518,7 @@
       "latest_assessment_hash": "f6399bec5208b04b9503522e067befdcac0fe28a813f4557962356175c4ac5b6",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_sos_gram.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_sos_gram.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_sos_real.rs",
@@ -21500,7 +21527,7 @@
       "latest_assessment_hash": "61f379a79818d9c7fe43de17cd6b2784a4acaba9815857ed4e2b99526175ef05",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_sos_real.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_sos_real.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_exact_tangent_obstruction.rs",
@@ -21509,7 +21536,7 @@
       "latest_assessment_hash": "593fbbc5f2dc5ad9e281f8434ea45d1bf24d6293bf3937ec1a576ced0f0f6c0c",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_exact_tangent_obstruction.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_exact_tangent_obstruction.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_gtfoc_wall_cross_validation.rs",
@@ -21518,7 +21545,7 @@
       "latest_assessment_hash": "78ffce7dc0cad37de54597e9e912fd6e6869ad8fba5fd6933f6759f702773728",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_gtfoc_wall_cross_validation.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_gtfoc_wall_cross_validation.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/d6_sos_float_sdp.rs",
@@ -21527,7 +21554,7 @@
       "latest_assessment_hash": "a9190d52abcdfcdfb73ae186992f4b8773da4f1f5bf7ac01908365a1e0c6aa71",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/d6_sos_float_sdp.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/d6_sos_float_sdp.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/dual_witness.rs",
@@ -21536,7 +21563,7 @@
       "latest_assessment_hash": "5c36b9a0416645efed3d83061ba4a1c2b1a28bd89cfe83079639db6dc8ca572f",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/dual_witness.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/dual_witness.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/exact/mod.rs",
@@ -21545,7 +21572,7 @@
       "latest_assessment_hash": "bb102e9ebed88d322eac555bbbb494afceb000faec506a8b917addd19e7ad533",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/exact/mod.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/exact/mod.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/extension.rs",
@@ -21554,7 +21581,7 @@
       "latest_assessment_hash": "10b812a05b42464b1642a4d5ecef1fddc5fe4c9e452a0efbe528185ba00304df",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/extension.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/extension.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/float_check/mod.rs",
@@ -21563,7 +21590,7 @@
       "latest_assessment_hash": "cd0b95f3798a45895b7ddd27d45c123539d168d74182119bc1591855bf5982a5",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/float_check/mod.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/float_check/mod.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/global_atlas.rs",
@@ -21572,7 +21599,7 @@
       "latest_assessment_hash": "aa4b322e2536f7b715202581f04e5cecdabfdb1794be718335cbaff1c951eede",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/global_atlas.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/global_atlas.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/gtfoc_float_wall.rs",
@@ -21581,7 +21608,7 @@
       "latest_assessment_hash": "92ac0771843fe6530bf91d1f654bb5818d32e7fb0ae216d8e40795fe9af36dec",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/gtfoc_float_wall.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/gtfoc_float_wall.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/gtor_gttc_gate.rs",
@@ -21590,7 +21617,7 @@
       "latest_assessment_hash": "8696502d913932285e1d54c6e5cec27d05665293ce130c6f0770adcbcfb911a1",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/gtor_gttc_gate.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/gtor_gttc_gate.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/local_transport.rs",
@@ -21599,7 +21626,7 @@
       "latest_assessment_hash": "4997cf88ba5bbbd4b7b14ba29cbf834fb2acad0c463bb8690c17149c3dc683ea",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/local_transport.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/local_transport.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mod.rs",
@@ -21608,7 +21635,7 @@
       "latest_assessment_hash": "fe03e3301c552fd6a1fe6e1185b054a88fad8fc12924a0871390272abe703d13",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mod.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mod.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_atlas_c2.rs",
@@ -21617,7 +21644,7 @@
       "latest_assessment_hash": "30e4a5edfae3a88bdc5c5faa0206e1373848e6eb93ced001c08e50664724de0f",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_atlas_c2.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_atlas_c2.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_atlas_gluing_verifier.rs",
@@ -21626,7 +21653,7 @@
       "latest_assessment_hash": "004a6b9a99c11e59185e2c0b7f314777e20bae3b050da7a82aa666dff36383a8",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_atlas_gluing_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_atlas_gluing_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_balance_system_solver.rs",
@@ -21635,7 +21662,7 @@
       "latest_assessment_hash": "0f479035e38a4b59b2f9bac288cd3708789f8da84969ef3d2ac7f502cf887863",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_balance_system_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_balance_system_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_balanced_table_replay.rs",
@@ -21644,7 +21671,7 @@
       "latest_assessment_hash": "5ade0ba472547ae929397c8f6da1b876cd0f00f0ce7edc4fdbcfb0f81731a04e",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_balanced_table_replay.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_balanced_table_replay.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_basis_cover.rs",
@@ -21653,7 +21680,7 @@
       "latest_assessment_hash": "0d283376b2fb7a068de2a1a0eda9c2d86b49bc0c40e45a19ea8c30dcca99e01a",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_basis_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_basis_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_basis_extension_packet.rs",
@@ -21662,7 +21689,7 @@
       "latest_assessment_hash": "90c6451d3868584133dcd99cb09dc0b422b911714e7a8d7b74f03815cd8c5b97",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_basis_extension_packet.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_basis_extension_packet.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_bianchi_contraction_solver.rs",
@@ -21671,7 +21698,7 @@
       "latest_assessment_hash": "b01749a8d2d8642ef8437319a0f7c02950900cb081fad2e45ce3e88cf8270352",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_bianchi_contraction_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_bianchi_contraction_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_chm_registry.rs",
@@ -21680,7 +21707,7 @@
       "latest_assessment_hash": "6c1102b25a591d5cef305adceb7f7f596f878021284245a9de46aaa3210c92bc",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_chm_registry.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_chm_registry.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_chunked_reflection_engine.rs",
@@ -21689,7 +21716,7 @@
       "latest_assessment_hash": "23f5244a8d743bf258cf779b84db7258431fdd6a872cc3c72f4e15254d55794c",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_chunked_reflection_engine.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_chunked_reflection_engine.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_claim_gate.rs",
@@ -21698,7 +21725,7 @@
       "latest_assessment_hash": "1377bb1869c3753098f31a0e9561942ad8ef5811b66da2efb996d21c6640858a",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_claim_gate.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_claim_gate.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_collar_boundary.rs",
@@ -21707,7 +21734,7 @@
       "latest_assessment_hash": "1b5f9a3ba5bd8840ccf4ff2623872d2165b38cd6cc82eb83ded0f97a73cd7bac",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_collar_boundary.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_collar_boundary.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_collar_cover.rs",
@@ -21716,7 +21743,7 @@
       "latest_assessment_hash": "369dc9bee087184c6a58308b16b4a5383c130fdd941e88c88368171067e7bc62",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_collar_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_collar_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_collar_solver.rs",
@@ -21725,7 +21752,7 @@
       "latest_assessment_hash": "362dc160a356b1d51a812b70209f9e31bf4443a76b21a3330cc3345f715d681e",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_collar_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_collar_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_column_gauge_verifier.rs",
@@ -21734,7 +21761,7 @@
       "latest_assessment_hash": "4b2a2ffd83fa450d15595ba4315a533fd4eb2a0d871de3a2cd85ff8a83e61767",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_column_gauge_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_column_gauge_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_constants.rs",
@@ -21743,7 +21770,7 @@
       "latest_assessment_hash": "53769a3acda9c13931129856dd58218863c0f198069ec482a165af32bcd621f2",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_constants.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_constants.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_continuous_chaining/anchor.rs",
@@ -21752,7 +21779,7 @@
       "latest_assessment_hash": "592c27e61c650ae155080aec167022e930f29157bbd057bc406494bf870020ab",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_continuous_chaining/anchor.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_continuous_chaining/anchor.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_continuous_chaining/curve.rs",
@@ -21761,7 +21788,7 @@
       "latest_assessment_hash": "0aa8df794ab12f7d3b39a527a6f237fcfa28ed39cc10fb34106fce528c9a722f",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_continuous_chaining/curve.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_continuous_chaining/curve.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_continuous_chaining/mod.rs",
@@ -21770,7 +21797,7 @@
       "latest_assessment_hash": "b1876c63142f32d887f6a90b189050acee86ff5759cee36c1fd6374a0bcca138",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_continuous_chaining/mod.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_continuous_chaining/mod.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.rs",
@@ -21779,7 +21806,7 @@
       "latest_assessment_hash": "e696a1c37eaabe6d267bbd5d3ce34d267cac3d7168c085b5543740d3000b7d35",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_continuous_homotopy_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_continuous_homotopy_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_continuous_manifold_residue.rs",
@@ -21788,7 +21815,7 @@
       "latest_assessment_hash": "f6665a25c7976a89906c4c29318215a502eeedd552ed1ce78c2d64e943af6ea9",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_continuous_manifold_residue.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_continuous_manifold_residue.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_cover.rs",
@@ -21797,7 +21824,7 @@
       "latest_assessment_hash": "5247b198a47d36f7649b4f69fa8c51376123a1dbd7ea4094839da8f95a7295eb",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_cover_run.rs",
@@ -21806,7 +21833,7 @@
       "latest_assessment_hash": "9f2d8b95dfab18ff62d630cf4b34113dc4077ecad78121fc112f9f9efb0fed64",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_cover_run.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_cover_run.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_cover_tree.rs",
@@ -21815,7 +21842,7 @@
       "latest_assessment_hash": "dbd5ec030ca9f9a1528091dc96c5b95ab5a8dc7f7f72ac29a93fc42d94f01d39",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_cover_tree.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_cover_tree.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_curvature_wall_solver.rs",
@@ -21824,7 +21851,7 @@
       "latest_assessment_hash": "a75326310769ee9a9955dc9bb18be73f34dac15ce7f9deaae1863ddf80795f72",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_curvature_wall_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_curvature_wall_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_cyclotomic_enclosure.rs",
@@ -21833,7 +21860,7 @@
       "latest_assessment_hash": "6579b135ce2358e99641fb4d2f93ce77e08d7eb6fae3be18317b400934c462b8",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_cyclotomic_enclosure.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_cyclotomic_enclosure.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_degree2_sdp.rs",
@@ -21842,7 +21869,7 @@
       "latest_assessment_hash": "ed006dd84cbf4b4a4508f52cbb3c022070d843c11f5c3659f1c78c5117b6ad3b",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_degree2_sdp.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_degree2_sdp.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_degree4_sdp.rs",
@@ -21851,7 +21878,7 @@
       "latest_assessment_hash": "fa51891c86401942fdf0d8754dabc29c547a02f64d1132fb098ca6a3fa4605cf",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_degree4_sdp.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_degree4_sdp.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_degree6_sdp.rs",
@@ -21860,7 +21887,7 @@
       "latest_assessment_hash": "d75fa12838bd2d95501848bfacdff9e2e28094849d35c6cbfa50dcd5d7493867",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_degree6_sdp.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_degree6_sdp.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_degree8_sdp.rs",
@@ -21869,7 +21896,7 @@
       "latest_assessment_hash": "be56ea09b13b31d4b4b9a0477fe193f270f48db1324665203cd0649a9fedeb99",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_degree8_sdp.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_degree8_sdp.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_deltoid_cusp.rs",
@@ -21878,7 +21905,7 @@
       "latest_assessment_hash": "54d4ce23f5d73b9f1084bc7bc10a3e3350e35bf5122f67b2e0424505dcb6e884",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_deltoid_cusp.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_deltoid_cusp.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_deltoid_cusp_asymptotics.rs",
@@ -21887,7 +21914,7 @@
       "latest_assessment_hash": "b023a9c2ee2c70726771d1dda03c22dac10828fdeb1dce70dc67fa624a6e25ad",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_deltoid_cusp_asymptotics.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_deltoid_cusp_asymptotics.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_deltoid_cusp_collar_solver.rs",
@@ -21896,7 +21923,7 @@
       "latest_assessment_hash": "42c3a177d6ac1b642489ebc2e6de3a34fce31242e46bab628889b157d5ccec44",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_deltoid_cusp_collar_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_deltoid_cusp_collar_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_dita_seed_cover.rs",
@@ -21905,7 +21932,7 @@
       "latest_assessment_hash": "6e5b6f28cda2a9465bbb41975aa4775ea6712691efa7b47b31375175fafc5261",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_dita_seed_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_dita_seed_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_f6_chart.rs",
@@ -21914,7 +21941,7 @@
       "latest_assessment_hash": "3395b2a58fb3e086fe762da17e60454c4a828eaa67675afadbc79f4d2e3f0415",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_f6_chart.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_f6_chart.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_f6_external_b3.rs",
@@ -21923,7 +21950,7 @@
       "latest_assessment_hash": "37eaf60c61f0047fc7a7c5997e89ff96dbf1f9483d3cdc5a2be308a3828f1671",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_f6_external_b3.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_f6_external_b3.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_field.rs",
@@ -21932,7 +21959,7 @@
       "latest_assessment_hash": "cbdca5269c66c4737e911b43457a6eb367727720f07566e8996c0328ae71f858",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_field.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_field.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_firewall.rs",
@@ -21941,7 +21968,7 @@
       "latest_assessment_hash": "3b8f176e8ab77f9e951437ea9fc91781be98a156ddb3ed4d46370de7c1afc208",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_firewall.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_firewall.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_fixtures.rs",
@@ -21950,7 +21977,7 @@
       "latest_assessment_hash": "2a1027778567c9d5db53a73f05b4d75631a45a2394c8ab25c3337005907be6b8",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_fixtures.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_fixtures.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_flat_extension_certifier.rs",
@@ -21959,7 +21986,7 @@
       "latest_assessment_hash": "aaf6cfc3f5d8f44201864d2e6086fdc5bc1483a33e4dbf592f02f8dbf6d0e126",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_flat_extension_certifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_flat_extension_certifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_flat_moment_extractor.rs",
@@ -21968,7 +21995,7 @@
       "latest_assessment_hash": "8aa82650d04f830afa1d22a48cc4960450065ca4a824cc918add838d4fe86a43",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_flat_moment_extractor.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_flat_moment_extractor.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_fourier_landing_verifier.rs",
@@ -21977,7 +22004,7 @@
       "latest_assessment_hash": "361e09f605f3e658c6926104b3a25b90bc2569663ca219739e7bd868831bb4da",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_fourier_landing_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_fourier_landing_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_frame_potential.rs",
@@ -21986,7 +22013,7 @@
       "latest_assessment_hash": "19eeba8c95f2183d543dfb969124c85c4b164dc05efcd7bd8ca23e76019fd0cf",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_frame_potential.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_frame_potential.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_g1_variety.rs",
@@ -21995,7 +22022,7 @@
       "latest_assessment_hash": "b92afc55239e0efdcc93755b87dd025b1db16895030a5fc301269680b4994c7f",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_g1_variety.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_g1_variety.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_gap_propagation.rs",
@@ -22004,7 +22031,7 @@
       "latest_assessment_hash": "a4c022dfb36e9bb8165ab100449c5b31be5b3dd9c4971c0f5e5800caa2f57f7e",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_gap_propagation.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_gap_propagation.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_global_cover.rs",
@@ -22013,7 +22040,7 @@
       "latest_assessment_hash": "01acd1f2b18a267752f3ec9ba3cb27773688cdfa0930697d67c275b48a15dc9f",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_global_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_global_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_global_gluing.rs",
@@ -22022,7 +22049,7 @@
       "latest_assessment_hash": "b9e17854ad87ae31753e08cceec85cffbe0761b39d08286602dbe02c7279bf7b",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_global_gluing.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_global_gluing.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_gluing_bridge_verifier.rs",
@@ -22031,7 +22058,7 @@
       "latest_assessment_hash": "c15e96a847f108fe83ffa71fc6910d8130665e5ee04b8dcf2f71bd2e91c3caf0",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_gluing_bridge_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_gluing_bridge_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_grand_synthesis.rs",
@@ -22040,7 +22067,7 @@
       "latest_assessment_hash": "6a23aa05c0cfc050ec21e597e36242d7e38c15963349d278804e8424e208bb05",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_grand_synthesis.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_grand_synthesis.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_groebner_slice_solver.rs",
@@ -22049,7 +22076,7 @@
       "latest_assessment_hash": "edfc343d7712bea550f7934902d18b133ffbcaf08b0620dfd2f6e179f235bea3",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_groebner_slice_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_groebner_slice_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_haagerup.rs",
@@ -22058,7 +22085,7 @@
       "latest_assessment_hash": "f311b4a074da980dbc27a7e1645ec356dba0110719546140406093fd27a149e7",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_haagerup.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_haagerup.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_haagerup_cover.rs",
@@ -22067,7 +22094,7 @@
       "latest_assessment_hash": "d73a4597f2fa729f38dfac9d4a1798554e30ab301093971910c931dc1f6ef8a6",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_haagerup_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_haagerup_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_hyper_gramian.rs",
@@ -22076,7 +22103,7 @@
       "latest_assessment_hash": "81cdfb62f5945f80b64dbc66ca16e91790e6aa97b00b46b39d0ca0b785a7ec15",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_hyper_gramian.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_hyper_gramian.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_interval_cover.rs",
@@ -22085,7 +22112,7 @@
       "latest_assessment_hash": "6fcb1fce2727dff4368162cc260f2f2b156ccaddf3fa27bac35b8a00498305ff",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_interval_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_interval_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_karlsson_volume_cover.rs",
@@ -22094,7 +22121,7 @@
       "latest_assessment_hash": "a1f76cdb6f66749b4721c5ecb9cda19309ae1c38691703985f208376cb4f78f6",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_karlsson_volume_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_karlsson_volume_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_manifold_integration.rs",
@@ -22103,7 +22130,7 @@
       "latest_assessment_hash": "94c381da03cd5a860183605ea4eaaadea08a02191aaccbbaee6e8dc7d608c4c0",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_manifold_integration.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_manifold_integration.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_matolcsi_weiner_conj2.rs",
@@ -22112,7 +22139,7 @@
       "latest_assessment_hash": "f6264295325053bb09d00032584c537079be79ffeed7502b82ac612378826c96",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_matolcsi_weiner_conj2.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_matolcsi_weiner_conj2.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_matrix6.rs",
@@ -22121,7 +22148,7 @@
       "latest_assessment_hash": "d1ecbab010aa0a8924f857b9619c6ee8aa92c0fbb57185f2a889aab0e75b3a23",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_matrix6.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_matrix6.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_matrix_residuals.rs",
@@ -22130,7 +22157,7 @@
       "latest_assessment_hash": "5849d3dc8cd27ec2973d063fa872a945b2885661cba33099b72dc501b0219fac",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_matrix_residuals.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_matrix_residuals.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_moduli_atlas.rs",
@@ -22139,7 +22166,7 @@
       "latest_assessment_hash": "67d7205c2f664c74d003e69787a7db93db59cf89faf5f89573619da2eb34b5f4",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_moduli_atlas.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_moduli_atlas.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_moment_flatness_verifier.rs",
@@ -22148,7 +22175,7 @@
       "latest_assessment_hash": "32c4dd024c451fd816c032764c7af7d763aa6639712fcf8ce9391d0f88f4368c",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_moment_flatness_verifier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_moment_flatness_verifier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_moment_ledger.rs",
@@ -22157,7 +22184,7 @@
       "latest_assessment_hash": "8a107784af54a894a440701283e1933ed14dd70cbe13fb4bc9245774d4549160",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_moment_ledger.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_moment_ledger.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_multi_chart_cocycle.rs",
@@ -22166,7 +22193,7 @@
       "latest_assessment_hash": "6247f8c88a4c38b667ae5af6c0929530ce9b1fb69f41cd3d8aaa1cb4473df35a",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_multi_chart_cocycle.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_multi_chart_cocycle.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_nerve_chaining.rs",
@@ -22175,7 +22202,7 @@
       "latest_assessment_hash": "03f33646821194087eeb4553789316c553aef68ec46a6da8a118ad5d62bf8ac1",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_nerve_chaining.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_nerve_chaining.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_nerve_homotopy_solver.rs",
@@ -22184,7 +22211,7 @@
       "latest_assessment_hash": "f328548068e7378808b12106cb55f2157e724cdca9741f24989484d9d0932c7b",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_nerve_homotopy_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_nerve_homotopy_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_normalized_triples.rs",
@@ -22193,7 +22220,7 @@
       "latest_assessment_hash": "e98da565c875658498bb925bdd904c807340c5dd2578aaa888529339d7a5a2d6",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_normalized_triples.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_normalized_triples.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_option_b_master_assembly.rs",
@@ -22202,7 +22229,7 @@
       "latest_assessment_hash": "cb41ad8e629847f6f36e5cb0cf89938dbde779334b6acf235d39a7d1d233c27a",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_option_b_master_assembly.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_option_b_master_assembly.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_orbit_exhaustiveness.rs",
@@ -22211,7 +22238,7 @@
       "latest_assessment_hash": "72a0d504358d41253be6cf0cf3108ca5873c0cb9236e21b7d11fe4adf1d25dd8",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_orbit_exhaustiveness.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_orbit_exhaustiveness.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_prompt05_campaign_checks.rs",
@@ -22220,7 +22247,7 @@
       "latest_assessment_hash": "9408ad2dfabc74c18e3fb1b33fac50a4cdf3788566f5ec3d5c7c8442a97a0c92",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_prompt05_campaign_checks.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_prompt05_campaign_checks.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_quad_sdp.rs",
@@ -22229,7 +22256,7 @@
       "latest_assessment_hash": "a10b5470582132829664e5820fe90adce3ab4e5aea0d9abe2253c48d52ce4ec2",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_quad_sdp.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_quad_sdp.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_quadratic_lift.rs",
@@ -22238,7 +22265,7 @@
       "latest_assessment_hash": "83e254d03abb738f2bee569998ae1580b87ca21feb23c9517f54fc4768c4b8df",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_quadratic_lift.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_quadratic_lift.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_r1_parametric_cover.rs",
@@ -22247,7 +22274,7 @@
       "latest_assessment_hash": "2fe61500d20b1cd35e6388ef717a1a355412271f46bee7ea37255fd0c52318b4",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_r1_parametric_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_r1_parametric_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_r7_positivstellensatz_solver.rs",
@@ -22256,7 +22283,7 @@
       "latest_assessment_hash": "9afa6a1e379c9badb2828ce4617db2bdb9dfb00b4c2529665c487ee3000e4aa5",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_r7_positivstellensatz_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_r7_positivstellensatz_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_rectangular_exclusion_solver.rs",
@@ -22265,7 +22292,7 @@
       "latest_assessment_hash": "65bd8be36fd178d40bba6898208ded57adac8b92cda11b868bb3e96c62d0904a",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_rectangular_exclusion_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_rectangular_exclusion_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_smale_sentry.rs",
@@ -22274,7 +22301,7 @@
       "latest_assessment_hash": "cd217e734ae64cc5888ff9a0d93591911ca2c69b905eb21b26ad5623b472939b",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_smale_sentry.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_smale_sentry.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_smale_sentry_inspector.rs",
@@ -22283,7 +22310,7 @@
       "latest_assessment_hash": "f3b94232390887ebb78f17f5a46ddbfa8674e6c4420264df51d80bc21788d954",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_smale_sentry_inspector.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_smale_sentry_inspector.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_sporadic_chm_solver.rs",
@@ -22292,7 +22319,7 @@
       "latest_assessment_hash": "d2cd91daf640862475599cda4d9d9a669ec6fcf702d8d1de038b47dced270aa2",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_sporadic_chm_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_sporadic_chm_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_szollosi_deltoid_cover.rs",
@@ -22301,7 +22328,7 @@
       "latest_assessment_hash": "af802173c1857ce78abad482d25cc94ecb1444372f8abe8ff7c735f34143b682",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_szollosi_deltoid_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_szollosi_deltoid_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_szollosi_executable.rs",
@@ -22310,7 +22337,7 @@
       "latest_assessment_hash": "8980f10042b99289a7a00905079664124b3f8c8c4b11a1dd75b273e0f0bd8260",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_szollosi_executable.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_szollosi_executable.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.rs",
@@ -22319,7 +22346,7 @@
       "latest_assessment_hash": "01a5ccc12a3eacd80e2c01c26717dc2d976f5b45eb75470171e0b05f9f67344b",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_szollosi_t5_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_szollosi_t5_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_tao_chart.rs",
@@ -22328,7 +22355,7 @@
       "latest_assessment_hash": "e1c67f2afd5f1e3665d56afe9b8945362b4ec881e386e9451684f3764504709b",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_tao_chart.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_tao_chart.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_tao_confluence.rs",
@@ -22337,7 +22364,7 @@
       "latest_assessment_hash": "fc330fb26530d969365e2ef15d44a18b24c1481f0de1010fec92493c44ed160c",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_tao_confluence.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_tao_confluence.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_tao_cover.rs",
@@ -22346,7 +22373,7 @@
       "latest_assessment_hash": "c3628256174948ca02b7d861be8cf1b120a7ee58778e628636829057e2b0987d",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_tao_cover.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_tao_cover.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs",
@@ -22355,7 +22382,7 @@
       "latest_assessment_hash": "b704cd57421309f70ddd41fb0c5b64ebdf240b2bff3af95facf67ccf360d556c",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_tao_obstruction_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_tao_obstruction_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/mub6_zerorel_variety.rs",
@@ -22364,7 +22391,7 @@
       "latest_assessment_hash": "a525596aebe4c55e221dcb2e1b1a9eb360a6ea227b4186fc517c5be1ff59acb1",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/mub6_zerorel_variety.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/mub6_zerorel_variety.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/operator_ladder.rs",
@@ -22373,7 +22400,7 @@
       "latest_assessment_hash": "e3169268c1bec1f92334f9107d03afe0fbf09fede8e02dea3920e7dbd94254e5",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/operator_ladder.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/operator_ladder.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/native/szollosi_triad_solver.rs",
@@ -22382,7 +22409,7 @@
       "latest_assessment_hash": "fa382a6119c4a581d1d3cd92b90b3b8efcfcdb079f462b71c1712364b549469a",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/native/szollosi_triad_solver.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/native/szollosi_triad_solver.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/primitive_map.rs",
@@ -22391,7 +22418,7 @@
       "latest_assessment_hash": "21bf0cc8fbaf087e5aabb46795bb5f640dd3f353872ddb0528e88354b18d1fda",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/primitive_map.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/primitive_map.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/python.rs",
@@ -22400,7 +22427,7 @@
       "latest_assessment_hash": "834ee1a6ab3006e1c59d2a52e43e6d8a63e37329aba070db4d6de774437c8e85",
       "binding_status": "OK",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/python.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/python.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/mub/runtime_adapter.rs",
@@ -22409,7 +22436,7 @@
       "latest_assessment_hash": "bf33c9b2b6d2e311138d54bf7b116bcb48982710a817137e7e38c3f6138a7f14",
       "binding_status": "STALE_HASH",
       "crate": "omega_mub",
-      "record_path": "code/rust/src/mub/runtime_adapter.contract.score.yaml"
+      "record_path": "governance/rust/records/src/mub/runtime_adapter.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/number_theory/src/algebraic_real.rs",
@@ -23771,6 +23798,15 @@
       "record_path": ""
     },
     {
+      "module_path": "code/rust/src/qed/build.rs",
+      "current_tier": "UNTRACKED",
+      "missing_gates": "G1|G2|G3|G4|G5",
+      "latest_assessment_hash": "",
+      "binding_status": "MISSING_RECORD",
+      "crate": "omega_qed",
+      "record_path": ""
+    },
+    {
       "module_path": "code/rust/src/qed/src/atomic_dirac_lamb_hartree_fock.rs",
       "current_tier": "UNTRACKED",
       "missing_gates": "G1|G2|G3|G4|G5",
@@ -23903,6 +23939,15 @@
       "latest_assessment_hash": "",
       "binding_status": "MISSING_RECORD",
       "crate": "omega_qed",
+      "record_path": ""
+    },
+    {
+      "module_path": "code/rust/src/quantum_physics/build.rs",
+      "current_tier": "UNTRACKED",
+      "missing_gates": "G1|G2|G3|G4|G5",
+      "latest_assessment_hash": "",
+      "binding_status": "MISSING_RECORD",
+      "crate": "engine_quantum_physics",
       "record_path": ""
     },
     {
@@ -26931,12 +26976,12 @@
     },
     {
       "module_path": "code/rust/src/quantum_physics/tests/cli_review.rs",
-      "current_tier": "UNTRACKED",
+      "current_tier": "INCOMPLETE(L1)",
       "missing_gates": "G1|G2|G3|G4|G5",
-      "latest_assessment_hash": "",
-      "binding_status": "MISSING_RECORD",
+      "latest_assessment_hash": "1844f7bebcbcbdf26b90fb7dea1b21f071825ec2985e2bbbf5d6eaa4ff099ded",
+      "binding_status": "STALE_HASH",
       "crate": "engine_quantum_physics",
-      "record_path": ""
+      "record_path": "governance/rust/records/src/quantum_physics/tests/cli_review.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/ravera_dfm/lib.rs",
@@ -26945,7 +26990,7 @@
       "latest_assessment_hash": "5bc645740f85bb07fb15944fc573e1116ce321bfb8cd8e55a140f27d6a452f13",
       "binding_status": "OK",
       "crate": "tfqm_ravera_dfm",
-      "record_path": "code/rust/src/ravera_dfm/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/ravera_dfm/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/ravera_dfm/main.rs",
@@ -26954,7 +26999,7 @@
       "latest_assessment_hash": "932f69996407ae4724e95e32d9934ac64d86ce98f8270e24ce8b335294293968",
       "binding_status": "OK",
       "crate": "tfqm_ravera_dfm",
-      "record_path": "code/rust/src/ravera_dfm/main.contract.score.yaml"
+      "record_path": "governance/rust/records/src/ravera_dfm/main.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/ravera_dfm/tests/dossier.rs",
@@ -26963,7 +27008,7 @@
       "latest_assessment_hash": "dfb11a526c60ac6f849d9dc725427f3c968c8ea7475e4e70f388f54a2ffa910b",
       "binding_status": "OK",
       "crate": "tfqm_ravera_dfm",
-      "record_path": "code/rust/src/ravera_dfm/tests/dossier.contract.score.yaml"
+      "record_path": "governance/rust/records/src/ravera_dfm/tests/dossier.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/reconstruction_certificate.rs",
@@ -30806,7 +30851,7 @@
       "latest_assessment_hash": "237f598b4c233fd514702530d868877ee8d317da86bd1d7ba0cfccfc4aa2a979",
       "binding_status": "OK",
       "crate": "tfqm_tensor_composition",
-      "record_path": "code/rust/src/tfqm_tensor_composition/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/tfqm_tensor_composition/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
@@ -30815,7 +30860,7 @@
       "latest_assessment_hash": "2268f9348dae8073f47d82699790aaa389df756e221dff679879af34066e04ca",
       "binding_status": "OK",
       "crate": "tfqm_tensor_composition",
-      "record_path": "code/rust/src/tfqm_tensor_composition/tests/witnesses.contract.score.yaml"
+      "record_path": "governance/rust/records/src/tfqm_tensor_composition/tests/witnesses.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/three_role_gate/lib.rs",
@@ -30824,7 +30869,7 @@
       "latest_assessment_hash": "617f469b66ef5490d941bc302a15f41c5f57b509530ba63aa28d9a70d42c6df5",
       "binding_status": "OK",
       "crate": "tfqm_three_role_gate",
-      "record_path": "code/rust/src/three_role_gate/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/three_role_gate/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/three_role_gate/tests/gate.rs",
@@ -30833,7 +30878,7 @@
       "latest_assessment_hash": "55f4794d34c78a6a6cc3112de9fd412d621aac965171a996cde1974382e54796",
       "binding_status": "OK",
       "crate": "tfqm_three_role_gate",
-      "record_path": "code/rust/src/three_role_gate/tests/gate.contract.score.yaml"
+      "record_path": "governance/rust/records/src/three_role_gate/tests/gate.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/tools/archive/speculative_source_packet_2026_11_10/005_victoria_porozova/000/000_problem_rust_the_victoria_conundrum.rs",
@@ -30950,7 +30995,7 @@
       "latest_assessment_hash": "343c7351189c842eff915d7b627f41857ed3213815514ffe857270a7a9b65b72",
       "binding_status": "OK",
       "crate": "tfqm_variety_fisher",
-      "record_path": "code/rust/src/variety_fisher/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/variety_fisher/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
@@ -30959,7 +31004,7 @@
       "latest_assessment_hash": "6459cf452bd516c5be08ce2af566486d3350fbc9832d480f958ef197109236ca",
       "binding_status": "OK",
       "crate": "tfqm_variety_fisher",
-      "record_path": "code/rust/src/variety_fisher/tests/fisher_q_identities.contract.score.yaml"
+      "record_path": "governance/rust/records/src/variety_fisher/tests/fisher_q_identities.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/variety_graph/build.rs",
@@ -30977,7 +31022,7 @@
       "latest_assessment_hash": "a4099f1b01d6ec02ab73c147ffddf465bb4429d50cc311b1279793fefb080672",
       "binding_status": "OK",
       "crate": "tfqm_variety_graph",
-      "record_path": "code/rust/src/variety_graph/lib.contract.score.yaml"
+      "record_path": "governance/rust/records/src/variety_graph/lib.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/wdp/canonical_chapters.rs",
@@ -31329,6 +31374,15 @@
       "binding_status": "MISSING_RECORD",
       "crate": "<unowned>",
       "record_path": ""
+    },
+    {
+      "module_path": "code/rust/src/wdp_engine/build.rs",
+      "current_tier": "L1D",
+      "missing_gates": "RECOVERED_NEEDS_REBIND",
+      "latest_assessment_hash": "048e45b1a2c3f03e9e6809f7d5fb46c12d315ba621414027e7ecdc81f0bc2ce0",
+      "binding_status": "RECOVERED_FROM_BASE",
+      "crate": "engine_wdp",
+      "record_path": "governance/rust/retired/pr516_recovered/src/tfqm_import/wdp/build.contract.score.yaml"
     },
     {
       "module_path": "code/rust/src/wdp_engine/examples/grade_one_quadratic_encoding.rs",
@@ -34775,7 +34829,7 @@
       "latest_assessment_hash": "b422c75238dcad0325b23151511d3c494ffec26eb7a86dd4dbc385d405823b2a",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/born_normalization_lift.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/born_normalization_lift.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/buildability_criterion_hosts.rs",
@@ -34784,7 +34838,7 @@
       "latest_assessment_hash": "29405e13cc13408a67b847e20cd8959acc8ad79cb7aaec3d92b386d77288aed8",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/buildability_criterion_hosts.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/buildability_criterion_hosts.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/causal_order_tests.rs",
@@ -34793,7 +34847,7 @@
       "latest_assessment_hash": "bc50c9fd3531a9b618acfd7847e7218e708c84072e0007c0cdbb45dc7f0e29fe",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/causal_order_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/causal_order_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/causal_price_list_tests.rs",
@@ -34802,7 +34856,7 @@
       "latest_assessment_hash": "427401c01d77827b99660776888c7dea12b4687ca788b83410c7ca35382e715a",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/causal_price_list_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/causal_price_list_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/certified_authority_fence.rs",
@@ -34811,7 +34865,7 @@
       "latest_assessment_hash": "54ed0944e18dd8101c76c5bcccf5c239249c6493b2a78930b594a984f4cbe8ce",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/certified_authority_fence.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/certified_authority_fence.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/cochain_repair_capacity.rs",
@@ -34820,7 +34874,7 @@
       "latest_assessment_hash": "9029e9ce8ad4b69f90c455737c314703372b1afdcd38b84242fb3e0dc587a536",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/cochain_repair_capacity.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/cochain_repair_capacity.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/commuting_observables_tests.rs",
@@ -34829,7 +34883,7 @@
       "latest_assessment_hash": "f7a588b31ad7121b7dad0ebbc5e930edc70a11bcb872f48353b9a4ee58ee9bb2",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/commuting_observables_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/commuting_observables_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/comparison_propagation.rs",
@@ -34847,7 +34901,7 @@
       "latest_assessment_hash": "1cb3cf3a939552b6ef9a510401f16f38b22110753008204344836d29065abe16",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/contextuality_obstruction_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/contextuality_obstruction_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/cw_atlas_spine.rs",
@@ -35009,7 +35063,7 @@
       "latest_assessment_hash": "3e5aeba44d57765fa03fd9da40836955e51648dcdb79f74be2589db728534c0e",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/diagonal_residual_density.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/diagonal_residual_density.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/e2e/test_trimodal_pipeline_e2e.rs",
@@ -35045,7 +35099,7 @@
       "latest_assessment_hash": "9c7fa71f62b40a49369990d1a3f2047f87817463ed9842f96223e067ead994c2",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/engine_bridge_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/engine_bridge_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/entropy_tests.rs",
@@ -35054,7 +35108,7 @@
       "latest_assessment_hash": "a2d9a9335a5b58d025ece03640b3352b95b8e76dc5140fb5d3d18d53c4ae1aa0",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/entropy_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/entropy_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/finite_chain_clock.rs",
@@ -35072,7 +35126,7 @@
       "latest_assessment_hash": "41653851e8afb5aa443ed3bc76ec96ed564401372886a16a8c20737f1b17334c",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/finite_descent_interface.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/finite_descent_interface.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/finite_frame_and_quotient.rs",
@@ -35081,7 +35135,7 @@
       "latest_assessment_hash": "ddf883fa05e3e788db73c1976f1c527eea12998a1471a298a8e0dfd0efb0a199",
       "binding_status": "OK",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/finite_frame_and_quotient.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/finite_frame_and_quotient.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/finite_hilbert_boundary_hosts.rs",
@@ -35090,7 +35144,7 @@
       "latest_assessment_hash": "1d94f38a110dafc07602f43a5b8c26b7898c59a7000e3a916562764c8235e9de",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/finite_hilbert_boundary_hosts.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/finite_hilbert_boundary_hosts.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/finite_m2_packet.rs",
@@ -35099,7 +35153,7 @@
       "latest_assessment_hash": "1f3750c70d4c0ccdc843144eb518568e7571c26753e2d7951efc1882d584593d",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/finite_m2_packet.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/finite_m2_packet.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/finite_qm_integration_tests.rs",
@@ -35108,7 +35162,7 @@
       "latest_assessment_hash": "73397ca1d0da205fad64913c31a0f2b5787420dc5f504eff703d8505dcf1abf8",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/finite_qm_integration_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/finite_qm_integration_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/fixture_register.rs",
@@ -35126,7 +35180,7 @@
       "latest_assessment_hash": "614f0b3f53fbeb1db484d18da0b6904dc822c1ad66d3593011280ce9bf9e7266",
       "binding_status": "OK",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/foliated_fracton_lineon_test.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/foliated_fracton_lineon_test.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/fqcd_strong_coupling_area_law_test.rs",
@@ -35135,7 +35189,7 @@
       "latest_assessment_hash": "bdfa744f17f3378e25a33978826a007b7ba7105e8b19b945b2726e31b4872e70",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/fqcd_strong_coupling_area_law_test.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/fqcd_strong_coupling_area_law_test.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/fsp_euler_paths.rs",
@@ -35144,7 +35198,7 @@
       "latest_assessment_hash": "3587b16fa4c574a0944aa22a2966495674ceac67949a9056d4b4ffdd365391ce",
       "binding_status": "OK",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/fsp_euler_paths.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/fsp_euler_paths.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/genesis_tm_census.rs",
@@ -35153,7 +35207,7 @@
       "latest_assessment_hash": "2ac7623ad489eb395d194ef68e190348e3de11361fb387c2b6966d05cc6d8eb3",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/genesis_tm_census.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/genesis_tm_census.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/group_parameter_tests.rs",
@@ -35162,7 +35216,7 @@
       "latest_assessment_hash": "0322211322ba9252cd89935ea0b3c55cda746e25b7194db49a50680674ccd5f2",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/group_parameter_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/group_parameter_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/import_independence.rs",
@@ -35171,7 +35225,7 @@
       "latest_assessment_hash": "351205c0007e8d1bad264ad11e433bdee90e4cda09e54109cb520682949241a9",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/import_independence.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/import_independence.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/ingredient_ladder.rs",
@@ -35180,7 +35234,7 @@
       "latest_assessment_hash": "0ef0ac82d1281b7b14c12cf2f0d335c098d10f5a6564f8add440997f510a383d",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/ingredient_ladder.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/ingredient_ladder.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/integration/test_wdp_po_integration.rs",
@@ -35324,7 +35378,7 @@
       "latest_assessment_hash": "31869103948b17b54c54d3fee04e64f64de34b821a29568c6279de8d909a6387",
       "binding_status": "OK",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/majorana_syndrome_readout.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/majorana_syndrome_readout.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/measurement_conditioning.rs",
@@ -35333,7 +35387,7 @@
       "latest_assessment_hash": "2d1166325c0af1ffff55b18d752a5ad3a801f826743d51f44d38f6fc8b2a16ba",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/measurement_conditioning.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/measurement_conditioning.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/mub/fixture_receipts.rs",
@@ -35387,7 +35441,7 @@
       "latest_assessment_hash": "3af53c0c42ab48b10b2b2d87f04ce4d5d108c73098a473d42e1cc23529a5cd45",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/no_signalling_rivals.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/no_signalling_rivals.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/normal_forms_cochain_bqnf_fsign.rs",
@@ -35396,7 +35450,7 @@
       "latest_assessment_hash": "d0cfd82eee17057d1188e145b692107d1dc9e2b93910f85392c5c2d4603c3b79",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/normal_forms_cochain_bqnf_fsign.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/normal_forms_cochain_bqnf_fsign.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/normal_forms_cochain_pyval.rs",
@@ -35405,7 +35459,7 @@
       "latest_assessment_hash": "f7ad1c26a8cdc67abf77d5e982312c915c01207c160a4666d79c9f0d06333dd7",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/normal_forms_cochain_pyval.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/normal_forms_cochain_pyval.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/normal_forms_cochain_quantile_boundaries.rs",
@@ -35414,7 +35468,7 @@
       "latest_assessment_hash": "84997d9d7aa95e15463c187aa986f9561964552efc4c7585e3448cd584cf0f35",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/normal_forms_cochain_quantile_boundaries.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/normal_forms_cochain_quantile_boundaries.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/normal_forms_cochain_store.rs",
@@ -35423,7 +35477,7 @@
       "latest_assessment_hash": "cae97d3b2767d1a2b5ce82fb7932c0743b742b4795a553ff870165cce5a9552d",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/normal_forms_cochain_store.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/normal_forms_cochain_store.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/normal_forms_cochain_streams.rs",
@@ -35432,7 +35486,7 @@
       "latest_assessment_hash": "3a41c70362a7d007752f98811801eef8b8c543506563612b15ed20d573cfd89f",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/normal_forms_cochain_streams.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/normal_forms_cochain_streams.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/normal_forms_quantum_forms_reference.rs",
@@ -35441,7 +35495,7 @@
       "latest_assessment_hash": "054e9a37a4bd71b5c4b0ee3e66f67ed03ca2737c0d6f0fe326b48a82087ab7f6",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/normal_forms_quantum_forms_reference.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/normal_forms_quantum_forms_reference.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/observe.rs",
@@ -35459,7 +35513,7 @@
       "latest_assessment_hash": "93a3036f8b03b6cf19956e586f28a2d0379f56c31bfe864e6661f054a25faef0",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/obstruction_management_firewall.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/obstruction_management_firewall.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/physics_route_parity.rs",
@@ -35468,7 +35522,7 @@
       "latest_assessment_hash": "66adcc5c5eeb0364356c03c2b846832ead52985bc3b09be187136c248db58d63",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/physics_route_parity.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/physics_route_parity.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/port/genesis_bridges.rs",
@@ -35675,7 +35729,7 @@
       "latest_assessment_hash": "33ba69de9adb8d67ae3f3cc86bf986a33299a99f223dbd4ce72a10877bc93d1d",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/qm_atlas_loc.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/qm_atlas_loc.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/qm_parity_proptests.rs",
@@ -35684,7 +35738,7 @@
       "latest_assessment_hash": "bc4b8e05bd75a2bcae33dd0305d38bb0ffd0012ba43581c2c42b14cbb9413cd8",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/qm_parity_proptests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/qm_parity_proptests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/quantum_correlation_tests.rs",
@@ -35693,7 +35747,7 @@
       "latest_assessment_hash": "4d9cc6a5fea1d2540d04ed0efae10c2fdd564b780eec93d7f7403a89856a45ed",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/quantum_correlation_tests.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/quantum_correlation_tests.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/queue_contextuality.rs",
@@ -35747,7 +35801,7 @@
       "latest_assessment_hash": "18de78c989854fa8dcfc673ca2ec9d013b859ba48112886ff32dcf21b7e0f198",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/residual_density_boundary.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/residual_density_boundary.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/rust_metrics.rs",
@@ -35765,7 +35819,7 @@
       "latest_assessment_hash": "a55459aaa655e35cef57ca0956a2b7b708bc2740022a8173b3581e142b2733d2",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/show_the_packet_protocol.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/show_the_packet_protocol.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/spine/distinction.rs",
@@ -35846,7 +35900,7 @@
       "latest_assessment_hash": "63713414690d16aab292489f112dbfe9c80cb802fae904d0b8b5ac1362ff80ee",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/suite_report.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/suite_report.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/test_fsp.rs",
@@ -35855,7 +35909,7 @@
       "latest_assessment_hash": "db7e28de49004caca7e6c65b9dd2be0dcf171303bf6d11961bd907a89f6e89ea",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/test_fsp.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/test_fsp.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/tfqm/ravera_dfm/dossier.rs",
@@ -36080,7 +36134,7 @@
       "latest_assessment_hash": "6a87b06eefa6fed6ca18c8268557097006345fc749cd137e90cc9b58e7f46bc9",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/toric_regression.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/toric_regression.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/tower_walk_registry.rs",
@@ -36089,7 +36143,7 @@
       "latest_assessment_hash": "a653656c9338a5fd7b8197d66a37e338998e80f2328e3881c1473f44c377795f",
       "binding_status": "STALE_HASH",
       "crate": "tfqm_fixture_register_review",
-      "record_path": "code/rust/tests/tower_walk_registry.contract.score.yaml"
+      "record_path": "governance/rust/records/tests/tower_walk_registry.rs/record.contract.score.yaml"
     },
     {
       "module_path": "code/rust/tests/unit/test_kernels_unit.rs",

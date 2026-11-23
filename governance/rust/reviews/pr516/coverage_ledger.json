@@ -23650,7 +23650,7 @@
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/checks/checks_g04/src/exact.rs",
+          "path": "code/rust/src/quantum_physics/src/lib.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -24013,11 +24013,11 @@
           "shared_pub_symbols": 10
         },
         {
-          "path": "code/rust/src/core/types/src/coherence_structures.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/linear_algebra/src/basis.rs",
+          "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_extrema.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -24041,11 +24041,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/checks/normal_forms/src/contracts/evaluator.rs",
+          "path": "code/rust/src/checks/normal_forms/src/cochain/evaluator.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/checks/normal_forms/src/cochain/evaluator.rs",
+          "path": "code/rust/src/checks/normal_forms/src/contracts/evaluator.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -24145,11 +24145,11 @@
           "shared_pub_symbols": 6
         },
         {
-          "path": "code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs",
+          "path": "code/rust/src/runtime/lifts/src/level_engine/mod.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/runtime/lifts/src/level_engine/mod.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/pfp_gate/mod.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -24313,7 +24313,7 @@
           "shared_pub_symbols": 6
         },
         {
-          "path": "code/rust/src/wdp_engine/src/po000_exact.rs",
+          "path": "code/rust/src/quantum_physics/src/cptp_trajectory_verifier.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -24453,11 +24453,11 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/homology/src/lib.rs",
+          "path": "code/rust/src/fusion_categories/src/lib.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/fusion_categories/src/lib.rs",
+          "path": "code/rust/src/homology/src/lib.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -24557,11 +24557,11 @@
           "shared_pub_symbols": 20
         },
         {
-          "path": "code/rust/src/cognitive_warfare/src/py.rs",
+          "path": "code/rust/src/checks/normal_forms/src/cochain/pyval.rs",
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/checks/normal_forms/src/cochain/pyval.rs",
+          "path": "code/rust/src/cognitive_warfare/src/py.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -24585,11 +24585,11 @@
           "shared_pub_symbols": 12
         },
         {
-          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/qcd_beta0_wilson_confinement_control.rs",
+          "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/rational.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/number_theory/src/dyadic_presentation.rs",
+          "path": "code/rust/src/mub/native/mub6_rectangular_exclusion_solver.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -24617,11 +24617,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/holonomy/matrix.rs",
+          "path": "code/rust/src/checks/checks_g04/src/local_tomography.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/checks/checks_g05/src/tsirelson_sos.rs",
+          "path": "code/rust/src/holonomy/matrix.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -24725,7 +24725,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/homology/src/tfqm/mod.rs",
+          "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs",
           "shared_pub_symbols": 1
         },
         {
@@ -24834,7 +24834,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/tfqm_tensor_composition/lib.rs",
+          "path": "code/rust/src/quantum_physics/src/cptp_trajectory_verifier.rs",
           "shared_pub_symbols": 4
         }
       ],
@@ -25025,7 +25025,7 @@
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/checks/checks_g08/src/lean_mutation.rs",
+          "path": "code/rust/src/governance/src/verify.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25054,7 +25054,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/wdp_engine/src/ddc/ddc_alphabet.rs",
+          "path": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -25078,11 +25078,11 @@
           "shared_pub_symbols": 10
         },
         {
-          "path": "code/rust/src/core/types/src/coherence_structures.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/linear_algebra/src/basis.rs",
+          "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_extrema.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25106,11 +25106,11 @@
           "shared_pub_symbols": 6
         },
         {
-          "path": "code/rust/src/homology/src/tfqm/mod.rs",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_scope.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_scope.rs",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_2.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25134,11 +25134,11 @@
           "shared_pub_symbols": 13
         },
         {
-          "path": "code/rust/src/core/types/src/coherence_structures.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/linear_algebra/src/basis.rs",
+          "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_extrema.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25199,7 +25199,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/runtime/pipelines/src/loop_step.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/cochain.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -25228,7 +25228,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/src/ddc/transition_effects.rs",
+          "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -25252,11 +25252,11 @@
           "shared_pub_symbols": 7
         },
         {
-          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/qcd_beta0_wilson_confinement_control.rs",
+          "path": "code/rust/src/wdp_quantum_supplements/core.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/src/po000_exact.rs",
+          "path": "code/rust/src/quantum_physics/src/cptp_trajectory_verifier.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -25280,11 +25280,11 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs",
+          "path": "code/rust/src/solvers/src/solver_descent_gradient.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/sql_normal_form.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25308,11 +25308,11 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs",
+          "path": "code/rust/src/solvers/src/solver_descent_gradient.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/sql_normal_form.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25336,11 +25336,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs",
+          "path": "code/rust/src/solvers/src/solver_descent_gradient.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/sql_normal_form.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25364,11 +25364,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs",
+          "path": "code/rust/src/solvers/src/solver_descent_gradient.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/sql_normal_form.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25392,11 +25392,11 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs",
+          "path": "code/rust/src/solvers/src/solver_descent_gradient.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/sql_normal_form.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25420,11 +25420,11 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs",
+          "path": "code/rust/src/solvers/src/solver_descent_gradient.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/sql_normal_form.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25448,11 +25448,11 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs",
+          "path": "code/rust/src/solvers/src/solver_descent_gradient.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/sql_normal_form.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25476,11 +25476,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/algebraic_fields/src/entropy_dichotomy.rs",
+          "path": "code/rust/src/solvers/src/solver_descent_gradient.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/src/sql_normal_form.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25508,7 +25508,7 @@
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/sheaf_theory/src/epistemic_observer.rs",
+          "path": "code/rust/src/wdp_engine/src/coda/q/finite_shadow_exact.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25612,7 +25612,7 @@
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/tfqm_tensor_composition/lib.rs",
+          "path": "code/rust/src/wdp_quantum_supplements/core.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25792,7 +25792,7 @@
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/core/types/src/q_continuum.rs",
+          "path": "code/rust/src/runtime/lifts/src/level_engine/ladder_cert.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25848,7 +25848,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/core/types/src/detector_adequacy.rs",
+          "path": "code/rust/src/wdp_engine/src/coda/q/spectral_membrane.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -25934,7 +25934,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/core/types/src/coherence_structures.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25962,11 +25962,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/product_vertical_slice.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/runtime/pipelines/src/runtime.rs",
+          "path": "code/rust/src/core/replay/src/run_folder.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -25996,7 +25996,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/combinatorics/src/weyl_systems.rs",
+          "path": "code/rust/src/combinatorics/src/finite_geometry.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -26050,11 +26050,11 @@
           "shared_pub_symbols": 6
         },
         {
-          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_scope.rs",
+          "path": "code/rust/src/operad_theory/src/kernel/cells.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/gleason_checks/src/gauss.rs",
+          "path": "code/rust/src/quantum_physics/src/projective_preservers.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -26358,11 +26358,11 @@
           "shared_pub_symbols": 14
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/coda_cs_adapter.rs",
+          "path": "code/rust/src/lggr/evaluation/verified_continuation_context_v2.rs",
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/core/contracts/src/certificate_promotion.rs",
+          "path": "code/rust/src/wdp_engine/src/coda/q/coda_cs_adapter.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -26412,11 +26412,11 @@
           "shared_pub_symbols": 7
         },
         {
-          "path": "code/rust/src/solvers/src/data_cochain_packet.rs",
+          "path": "code/rust/src/mub/native/mub6_continuous_chaining/curve.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/checks/checks_g04/src/f2_degree_tower.rs",
+          "path": "code/rust/src/solvers/src/data_cochain_packet.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -26472,11 +26472,11 @@
           "shared_pub_symbols": 30
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/finite_shadow_exact.rs",
+          "path": "code/rust/src/finite_probability/joint_table.rs",
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/finite_probability/joint_table.rs",
+          "path": "code/rust/src/wdp_engine/src/coda/q/finite_shadow_exact.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -26507,7 +26507,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/bridge_packet.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -26538,7 +26538,7 @@
           "shared_pub_symbols": 8
         },
         {
-          "path": "code/rust/src/quantum_physics/src/quantum_import_finite_maps/qcd_beta0_wilson_confinement_control.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_exact.rs",
           "shared_pub_symbols": 7
         }
       ],
@@ -26562,11 +26562,11 @@
           "shared_pub_symbols": 30
         },
         {
-          "path": "code/rust/src/majorana/src/lib.rs",
+          "path": "code/rust/src/three_role_gate/lib.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/three_role_gate/lib.rs",
+          "path": "code/rust/src/majorana/src/lib.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -26618,11 +26618,11 @@
           "shared_pub_symbols": 9
         },
         {
-          "path": "code/rust/src/core/types/src/coherence_structures.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/linear_algebra/src/basis.rs",
+          "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_extrema.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -26650,7 +26650,7 @@
           "shared_pub_symbols": 7
         },
         {
-          "path": "code/rust/src/runtime/symbol_host_runtime/src/f2.rs",
+          "path": "code/rust/src/quantum_physics/src/cptp_trajectory_verifier.rs",
           "shared_pub_symbols": 4
         }
       ],
@@ -26674,11 +26674,11 @@
           "shared_pub_symbols": 7
         },
         {
-          "path": "code/rust/src/core/types/src/coherence_structures.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/linear_algebra/src/basis.rs",
+          "path": "code/rust/src/checks/normal_forms/src/cochain/bqnf_extrema.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -26906,7 +26906,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/core/types/src/coherence_structures.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -26930,11 +26930,11 @@
           "shared_pub_symbols": 70
         },
         {
-          "path": "code/rust/src/core/wire_primitives/src/alpha_projection_obstruction/transfer.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/contextuality_f2.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/qed/src/campaigns/atomic_dirac.rs",
+          "path": "code/rust/src/core/replay/src/run_folder.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -26958,11 +26958,11 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/linear_algebra/src/scalars.rs",
+          "path": "code/rust/src/core/contracts/src/sealed.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/core/contracts/src/sealed.rs",
+          "path": "code/rust/src/linear_algebra/src/scalars.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -27046,7 +27046,7 @@
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/core/policy/src/local_ci_gates.rs",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_2.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -27094,15 +27094,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -27122,15 +27122,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -27150,15 +27150,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -27178,15 +27178,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -27206,7 +27206,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27214,7 +27214,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27234,7 +27234,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27242,7 +27242,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27262,7 +27262,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27270,7 +27270,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27290,7 +27290,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27298,7 +27298,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27318,7 +27318,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27326,7 +27326,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27346,7 +27346,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27354,7 +27354,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27374,7 +27374,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27382,7 +27382,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27402,7 +27402,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27410,7 +27410,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27430,7 +27430,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27438,7 +27438,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27458,7 +27458,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27466,7 +27466,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27486,7 +27486,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27494,7 +27494,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27514,7 +27514,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27522,7 +27522,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27709,7 +27709,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27717,7 +27717,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27737,7 +27737,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27745,7 +27745,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27765,7 +27765,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27773,7 +27773,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27793,7 +27793,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27801,7 +27801,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27961,7 +27961,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27969,7 +27969,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -27989,7 +27989,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -27997,7 +27997,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28037,7 +28037,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28045,7 +28045,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28065,7 +28065,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28073,7 +28073,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28093,7 +28093,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28101,7 +28101,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28121,7 +28121,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28129,7 +28129,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28149,7 +28149,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28157,7 +28157,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28177,7 +28177,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28185,7 +28185,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28205,7 +28205,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28213,7 +28213,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28233,7 +28233,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28241,7 +28241,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28261,7 +28261,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28269,7 +28269,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28289,7 +28289,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28297,7 +28297,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28317,7 +28317,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28325,7 +28325,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28345,7 +28345,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28353,7 +28353,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28373,7 +28373,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28381,7 +28381,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28401,7 +28401,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28409,7 +28409,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28429,7 +28429,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28437,7 +28437,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28457,7 +28457,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28465,7 +28465,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28485,7 +28485,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28493,7 +28493,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28513,7 +28513,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -28521,7 +28521,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -28541,15 +28541,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28569,15 +28569,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28597,15 +28597,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28625,15 +28625,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28653,15 +28653,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28681,15 +28681,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28709,15 +28709,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28737,15 +28737,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28765,15 +28765,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28793,15 +28793,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28821,15 +28821,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28849,15 +28849,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28877,15 +28877,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28905,15 +28905,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28933,15 +28933,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28961,15 +28961,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -28989,15 +28989,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -29017,15 +29017,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -29045,15 +29045,15 @@
       ],
       "top_symbol_overlap": [
         {
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
+          "shared_pub_symbols": 3
+        },
+        {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_appm_m4_remainder.rs",
           "shared_pub_symbols": 3
         },
         {
           "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
-          "shared_pub_symbols": 3
-        },
-        {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -29161,7 +29161,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -29169,7 +29169,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -29381,7 +29381,7 @@
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/finite_probability/born_ray.rs",
+          "path": "code/rust/src/autop/autop_s1/src/lib.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -29405,7 +29405,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/src/ddc/agent_contract.rs",
+          "path": "code/rust/src/three_role_gate/lib.rs",
           "shared_pub_symbols": 1
         },
         {
@@ -29457,7 +29457,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/core/types/src/routing.rs",
+          "path": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -29545,7 +29545,7 @@
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_kernel_next_1.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/prod_p1_next_1.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -29833,11 +29833,11 @@
           "shared_pub_symbols": 5
         },
         {
-          "path": "code/rust/src/spine/information/local_observation.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
+          "path": "code/rust/src/solvers/src/solver_lp_bounded_candidate.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -29940,7 +29940,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -29964,11 +29964,11 @@
           "shared_pub_symbols": 6
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -29992,11 +29992,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30044,7 +30044,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30052,7 +30052,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30072,7 +30072,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30080,7 +30080,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30132,11 +30132,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30160,11 +30160,11 @@
           "shared_pub_symbols": 5
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30188,11 +30188,11 @@
           "shared_pub_symbols": 8
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30216,11 +30216,11 @@
           "shared_pub_symbols": 12
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30240,7 +30240,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30248,7 +30248,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30272,11 +30272,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/cognitive_warfare/src/proof_obligations.rs",
+          "path": "code/rust/src/core/policy/src/pr_audit/verify.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/cognitive_warfare/src/finite_decisions/replay.rs",
+          "path": "code/rust/src/cognitive_warfare/src/economics_benchmark/evidence.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -30300,11 +30300,11 @@
           "shared_pub_symbols": 5
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30332,7 +30332,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o8_susceptibility.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -30356,11 +30356,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30380,7 +30380,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30388,7 +30388,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30436,7 +30436,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30444,7 +30444,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30468,11 +30468,11 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30520,11 +30520,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30544,7 +30544,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30552,7 +30552,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30576,11 +30576,11 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/lggr/evaluation/lggr_v.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
+          "path": "code/rust/src/linear_algebra/src/self_adjoint.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -30604,11 +30604,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/lggr/evaluation/lggr_v.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/finite_probability/pfp_wdp_degree1_window.rs",
+          "path": "code/rust/src/linear_algebra/src/self_adjoint.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -30628,7 +30628,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30636,7 +30636,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30656,7 +30656,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30664,7 +30664,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30704,7 +30704,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30712,7 +30712,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30844,11 +30844,11 @@
           "shared_pub_symbols": 6
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30868,7 +30868,7 @@
       ],
       "top_symbol_overlap": [
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/frame_function.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/interference.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -30876,7 +30876,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/quantum_physics/src/campaigns/everett_tree.rs",
+          "path": "code/rust/src/quantum_physics/src/campaigns/gleason_cyclotomic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -30904,7 +30904,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31016,7 +31016,7 @@
           "shared_pub_symbols": 10
         },
         {
-          "path": "code/rust/src/spine/information/discrete_schrodinger_refinement.rs",
+          "path": "code/rust/src/spine/information/relativity_stage7.rs",
           "shared_pub_symbols": 6
         }
       ],
@@ -31088,11 +31088,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31116,11 +31116,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31142,11 +31142,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31170,11 +31170,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/bridge_nc_identity.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31198,11 +31198,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_qp_9.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/plan_wdp_math_premises.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wdp_o12_xlm_comparison.rs",
+          "path": "code/rust/src/wdp_engine/tests/derivation_controls/wf_research_bind_prompts.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31284,11 +31284,11 @@
           "shared_pub_symbols": 6
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/bridge_packet.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/src/connection.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31549,7 +31549,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/bridge_packet.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31577,7 +31577,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/atpu/atpu_c5_protocol/src/lib.rs",
+          "path": "code/rust/src/homology/src/block_embedding.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31642,7 +31642,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/category_theory/src/adjunction/adjunction.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31698,7 +31698,7 @@
           "shared_pub_symbols": 5
         },
         {
-          "path": "code/rust/src/core/types/src/detector_adequacy.rs",
+          "path": "code/rust/src/lggr/evaluation/prime_seam.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -31784,7 +31784,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/coda_cs_adapter.rs",
+          "path": "code/rust/src/lggr/evaluation/verified_continuation_context_v2.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -31813,7 +31813,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/spine/succession/sink_totalised.rs",
+          "path": "code/rust/src/wdp_engine/src/genesis_guard_report.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -31842,7 +31842,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/runtime/symbol_host_runtime/src/stabilizer/mod.rs",
+          "path": "code/rust/src/checks/checks_g07/src/check_identification_undo_census.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -32038,7 +32038,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/bridge_packet.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -32146,11 +32146,11 @@
           "shared_pub_symbols": 30
         },
         {
-          "path": "code/rust/src/cognitive_warfare/src/longitudinal.rs",
+          "path": "code/rust/src/solvers/src/finite_belief_game.rs",
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/solvers/src/finite_belief_game.rs",
+          "path": "code/rust/src/cognitive_warfare/src/longitudinal.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -32174,11 +32174,11 @@
           "shared_pub_symbols": 6
         },
         {
-          "path": "code/rust/src/wdp_engine/src/coda/q/bridge_packet.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/runtime/pipelines/src/rewrite_scheduler.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -32206,7 +32206,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/src/genesis_passage.rs",
+          "path": "code/rust/src/core/wire_primitives/src/obstruction.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -32366,11 +32366,11 @@
           "shared_pub_symbols": 17
         },
         {
-          "path": "code/rust/src/core/contracts/src/improvement_types.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
+          "path": "code/rust/src/gleason_checks/src/lean_audit.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -32395,11 +32395,11 @@
           "shared_pub_symbols": 21
         },
         {
-          "path": "code/rust/src/homology/src/homology_class.rs",
+          "path": "code/rust/src/po/simplicial.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/spine/succession/naturals.rs",
+          "path": "code/rust/src/homology/src/homology_class.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -32531,11 +32531,11 @@
           "shared_pub_symbols": 9
         },
         {
-          "path": "code/rust/src/quantum_physics/src/mub.rs",
+          "path": "code/rust/src/wdp_engine/src/prime_algos/prime_algorithm_2.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/runtime/pipelines/src/runtime.rs",
+          "path": "code/rust/src/quantum_physics/src/mub.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -32893,7 +32893,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/combinatorics/src/weyl_systems.rs",
+          "path": "code/rust/src/combinatorics/src/finite_geometry.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -33034,7 +33034,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/core/types/src/coherence_structures.rs",
+          "path": "code/rust/src/runtime/runtime/src/obstruction_runtime.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -33091,11 +33091,11 @@
           "shared_pub_symbols": 12
         },
         {
-          "path": "code/rust/src/autop/autop_s2/src/value.rs",
+          "path": "code/rust/src/lggr/evaluation/lggr_iv.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/category_theory/src/finite_partial_structure.rs",
+          "path": "code/rust/src/category_theory/src/hott_topos_bridge.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -33123,7 +33123,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/checks/normal_forms/tests/composition_support/mod.rs",
+          "path": "code/rust/src/wdp_engine/src/genesis_admission_execution.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -33149,11 +33149,11 @@
           "shared_pub_symbols": 9
         },
         {
-          "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs",
+          "path": "code/rust/src/wdp_engine/src/ddc/mod.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/src/ddc/mod.rs",
+          "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/model.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -33207,11 +33207,11 @@
           "shared_pub_symbols": 7
         },
         {
-          "path": "code/rust/src/mub/runtime_adapter.rs",
+          "path": "code/rust/src/runtime/pipelines/src/finite_lambda_adapter.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/runtime/pipelines/src/finite_lambda_adapter.rs",
+          "path": "code/rust/src/runtime/pipelines/src/rewrite_scheduler.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -33259,7 +33259,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/wdp_engine/src/genesis_report_runtime.rs",
+          "path": "code/rust/src/wdp_engine/src/wdp_lggr_chromatic.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -33287,7 +33287,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/omega_general_relativity/src/regge_deficit_holonomy.rs",
+          "path": "code/rust/src/divergence/src/lib.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -33314,7 +33314,7 @@
           "shared_pub_symbols": 13
         },
         {
-          "path": "code/rust/src/presentation/completions/constraints.rs",
+          "path": "code/rust/src/core/types/src/refinement_tower.rs",
           "shared_pub_symbols": 2
         },
         {
@@ -33349,7 +33349,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/checks/checks_g05/src/tsirelson_sos.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_exact.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -33393,11 +33393,11 @@
           "shared_pub_symbols": 10
         },
         {
-          "path": "code/rust/src/wdp_engine/src/ddc/agent_contract.rs",
+          "path": "code/rust/src/core/contracts/src/schema.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/core/contracts/src/schema.rs",
+          "path": "code/rust/src/wdp_engine/src/ddc/agent_contract.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -33529,7 +33529,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/combinatorics/src/lib.rs",
+          "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/mod.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -33629,11 +33629,11 @@
           "shared_pub_symbols": 21
         },
         {
-          "path": "code/rust/src/core/policy/src/lib.rs",
+          "path": "code/rust/src/runtime/symbol_host_runtime/src/packets.rs",
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/wdp_engine/src/ddc/ddc_alphabet.rs",
+          "path": "code/rust/src/lggr/evaluation/prime_seam.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -33873,11 +33873,11 @@
           "shared_pub_symbols": 22
         },
         {
-          "path": "code/rust/src/three_role_gate/lib.rs",
+          "path": "code/rust/src/wdp_engine/src/genesis_admission_execution.rs",
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/src/genesis_admission_execution.rs",
+          "path": "code/rust/src/three_role_gate/lib.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -33929,11 +33929,11 @@
           "shared_pub_symbols": 22
         },
         {
-          "path": "code/rust/src/checks/checks_g07/src/check_fixed_basis_fit.rs",
+          "path": "code/rust/src/quantum_physics/src/cptp_trajectory_verifier.rs",
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/quantum_physics/src/cptp_trajectory_verifier.rs",
+          "path": "code/rust/src/checks/checks_g07/src/check_fixed_basis_fit.rs",
           "shared_pub_symbols": 4
         }
       ],
@@ -33962,7 +33962,7 @@
           "shared_pub_symbols": 2
         },
         {
-          "path": "code/rust/src/checks/checks_g08/src/ftc_neville.rs",
+          "path": "code/rust/src/checks/checks_g07/src/check_probe_acquisition_census.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -34097,11 +34097,11 @@
           "shared_pub_symbols": 40
         },
         {
-          "path": "code/rust/src/core/types/src/prime.rs",
+          "path": "code/rust/src/lggr/evaluation/prime_seam.rs",
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/wdp_engine/src/empirical_adapter.rs",
+          "path": "code/rust/src/core/types/src/prime.rs",
           "shared_pub_symbols": 3
         }
       ],
@@ -34215,7 +34215,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/operad_theory/src/kernel/model.rs",
+          "path": "code/rust/src/core/types/src/authority.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -34241,11 +34241,11 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/combinatorics/src/lib.rs",
+          "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/mod.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/mub/native/mub6_firewall.rs",
+          "path": "code/rust/src/combinatorics/src/finite_geometry.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -34273,7 +34273,7 @@
           "shared_pub_symbols": 4
         },
         {
-          "path": "code/rust/src/wdp_engine/src/genesis_report_runtime.rs",
+          "path": "code/rust/src/wdp_engine/src/po000_projection_obstruction.rs",
           "shared_pub_symbols": 2
         }
       ],
@@ -34297,11 +34297,11 @@
           "shared_pub_symbols": 31
         },
         {
-          "path": "code/rust/src/runtime/runtime/src/quantum/prompt_density.rs",
+          "path": "code/rust/src/autop/autop_s1/src/lib.rs",
           "shared_pub_symbols": 1
         },
         {
-          "path": "code/rust/src/autop/autop_s1/src/lib.rs",
+          "path": "code/rust/src/runtime/runtime/src/quantum/prompt_density.rs",
           "shared_pub_symbols": 1
         }
       ],
@@ -34360,7 +34360,7 @@
           "shared_pub_symbols": 3
         },
         {
-          "path": "code/rust/src/combinatorics/src/lib.rs",
+          "path": "code/rust/src/sheaf_theory/src/empirical_presheaf/mod.rs",
           "shared_pub_symbols": 1
         }
       ],

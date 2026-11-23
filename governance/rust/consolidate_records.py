@@ -950,9 +950,9 @@ def consolidate_tfqm_and_delta_manifest(
         return "<unowned>"
 
     live_rs = [
-        p
-        for p in git_out(repo, "ls-tree", "-r", "--name-only", HEAD_REV, "--", "code/rust").splitlines()
-        if p.endswith(".rs")
+        p.relative_to(repo).as_posix()
+        for p in sorted((repo / "code/rust").rglob("*.rs"))
+        if "target" not in p.parts
     ]
     delta_rows: list[dict[str, Any]] = []
     for src_rel in sorted(live_rs):

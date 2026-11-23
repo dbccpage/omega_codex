@@ -1,5 +1,6 @@
 module_path,current_tier,missing_gates,latest_assessment_hash,binding_status,crate
 code/rust/build.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
+code/rust/src/algebraic_fields/build.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,algebraic_fields
 code/rust/src/algebraic_fields/src/bareiss_det.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,algebraic_fields
 code/rust/src/algebraic_fields/src/basic_matrix.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,algebraic_fields
 code/rust/src/algebraic_fields/src/char_poly.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,algebraic_fields
@@ -1904,7 +1905,7 @@ code/rust/src/gauge_selection/gs002_so_k.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RE
 code/rust/src/gauge_selection/gs003_observer_geometries.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
 code/rust/src/gauge_selection/mod.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
 code/rust/src/genesis_tm/build.rs,L1D,NONE,3ac2b3fdfdcdba78eb0649e6e717f12423810d44a1e0c8fbae95b8908562269e,OK,tfqm_genesis_tm
-code/rust/src/genesis_tm/genesis_tm.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,f0b0f0920299bfc844d1ac979bc663a66f16400342ca8573287579c198bc6b81,STALE_HASH,tfqm_genesis_tm
+code/rust/src/genesis_tm/genesis_tm.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,f0b0f0920299bfc844d1ac979bc663a66f16400342ca8573287579c198bc6b81,OK,tfqm_genesis_tm
 code/rust/src/gleason_checks/build.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,tfqm_gleason_checks
 code/rust/src/gleason_checks/src/development.rs,L4D,NONE,780e437b34c6889388334a13f05715a34522c0e050dec120b1966af0983a9e66,OK,tfqm_gleason_checks
 code/rust/src/gleason_checks/src/exact.rs,L4D,NONE,a3f449bc15d4ec821862d973bafe66591cb195ed0ea368c749d51a34f6be697f,OK,tfqm_gleason_checks
@@ -1932,14 +1933,14 @@ code/rust/src/gleason_checks/tests/lean_audit.rs,L4D,NONE,7c8b3fe6ff05ef02f40ad6
 code/rust/src/gleason_checks/tests/negative_controls.rs,L4D,NONE,09fb811652cb16032f612c8325101332c54ff5f3e9448a5070541ce2948afa24,OK,tfqm_gleason_checks
 code/rust/src/gleason_checks/tests/receipt_parity.rs,L4D,NONE,b3cb291712bbcecb52d5c2bbb705ee1894571b70e8c8945cf39a5f8504b68ab7,OK,tfqm_gleason_checks
 code/rust/src/governance/hook/build.rs,L1D,NONE,c9dc33eebb76244395c82f782fa180796d16776f538c15cae2b836979b1a929a,OK,governance
-code/rust/src/governance/src/bin/governance-check.rs,L4D,NONE,1d40c786620ccbc3c59fdd9c5b9e8b9eeb2bea1106d131157c7626dea32f0017,OK,governance
-code/rust/src/governance/src/buildtime.rs,L4D,NONE,140de168dad48a5cf7bcb11404b5a2c1d98a31f4f26919f6403e71e6a3dc4308,STALE_HASH,governance
+code/rust/src/governance/src/bin/governance-check.rs,L4D,NONE,2eeba585e0cb340d609db5d5946f687dc4aab69d2bcf2578db617a83782ff144,OK,governance
+code/rust/src/governance/src/buildtime.rs,L4D,NONE,be1fce3f89e235eed9876f693cc4bb45a0b69a9cdb27862b39e2e22851abdb30,OK,governance
 code/rust/src/governance/src/descriptor.rs,L4D,NONE,a8827d16f03d04d873c505680ac011955dc48d5dd365b1c21885dc6c469d422d,OK,governance
-code/rust/src/governance/src/lib.rs,L4D,NONE,20c00e75f276aa530980bb551e4d303843746eb70babd7645dd255752b3dae72,OK,governance
-code/rust/src/governance/src/policy.rs,L4D,NONE,6cc6d433706b19733cd58f4eb51d0c63731986aa28a6ba6174a593a024799ba1,OK,governance
+code/rust/src/governance/src/lib.rs,L4D,NONE,51116aa5b0e32cae44fa7a6138ededc53970e30a4061ce7116ef8312f0efc518,OK,governance
+code/rust/src/governance/src/policy.rs,L4D,NONE,021fff08a7ea731eefacf953e0b4da5c55cbd3e7f7cab2b9b13217db52dfe8d7,OK,governance
 code/rust/src/governance/src/repo.rs,L4D,NONE,57d01bf00c243b7e23ce898867ebcaa811c641c360ee98c62ed7a1bf392a1729,OK,governance
-code/rust/src/governance/src/score.rs,L4D,NONE,f92fe87db9c9e23c8bb0c75521c4f65acc396470405cccb610e428f19f9e40b0,OK,governance
-code/rust/src/governance/src/verify.rs,L4D,NONE,cc4c7644cbce8e5c70cac853684d141a03eeb2857da11da28e49df4e9b0e4612,OK,governance
+code/rust/src/governance/src/score.rs,L4D,NONE,04796806d752561820347145e225b281914559f1a53f00f840e154be60928742,OK,governance
+code/rust/src/governance/src/verify.rs,L4D,NONE,e92e29f69a54ee2a6c3631ea383062cf711d5d96abbddc962c87006582b4224d,OK,governance
 code/rust/src/higher_category_theory/src/a_infinity.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_higher_category_theory
 code/rust/src/higher_category_theory/src/bicategory.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_higher_category_theory
 code/rust/src/higher_category_theory/src/bounded_derived.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_higher_category_theory
@@ -1978,6 +1979,7 @@ code/rust/src/holonomy/matrix2.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engin
 code/rust/src/holonomy/signed_transport.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,5e8013c3c73463df6a653cf3fd83c274dc6125e4b2d4773dca38051dc9ccd0d9,STALE_HASH,engine_holonomy
 code/rust/src/holonomy/tests/curvature_contracts.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,755abfc19d3a5dfdc8556449d2703422734f460a3d10109f8ea73da88146be0b,STALE_HASH,engine_holonomy
 code/rust/src/holonomy/tests/matrix_contracts.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,f2e03eaaac5a0fc5347d6c0f5b3504c4b8edd3e27318eb47647ba8d52729f80f,STALE_HASH,engine_holonomy
+code/rust/src/homology/build.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_homology
 code/rust/src/homology/src/a_infinity_algebra.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_homology
 code/rust/src/homology/src/alpha_complex.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_homology
 code/rust/src/homology/src/barcode.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_homology
@@ -2360,6 +2362,7 @@ code/rust/src/mub/bin/mub_szollosi_triad_search.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5
 code/rust/src/mub/bin/mub_tao_confluence_verifier.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,eb26eca6282b30d70b70239eb8a715640b6ab5607d8662732ddcb2e336eb4dd5,STALE_HASH,omega_mub
 code/rust/src/mub/bin/mub_tao_cover.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,d260386a629b7c522a17065e45c19ebbb2b29bbc29e14e326d51c53c36701cb6,STALE_HASH,omega_mub
 code/rust/src/mub/bin/mub_verify_all.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,d916b2dbcd5a126a4863f6dc1975c73decf4bdcca0f1d5721dd8cfdb6b1b01bc,STALE_HASH,omega_mub
+code/rust/src/mub/build.rs,L1D,NONE,d39141d7127f59d450c5f9340c4fba0f9cb442ded461b38af2f24dccc7503518,OK,omega_mub
 code/rust/src/mub/deep_run/mod.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,a99fcbdd65a79a4520d84f4b607616238f598ba41dc6e57273870be0b2aaf27f,STALE_HASH,omega_mub
 code/rust/src/mub/deep_run/tests.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,f3530a7c2a78aca17ad2cf77b76061592bc2463d0c7d4d980b045e339844744b,STALE_HASH,omega_mub
 code/rust/src/mub/dita_torus_replay.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,omega_mub
@@ -2638,6 +2641,7 @@ code/rust/src/presentation/observers/pair_transport.rs,UNTRACKED,G1|G2|G3|G4|G5,
 code/rust/src/presentation/observers/reflection.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
 code/rust/src/presentation/observers/rewriting.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
 code/rust/src/presentation/sameness.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
+code/rust/src/qed/build.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,omega_qed
 code/rust/src/qed/src/atomic_dirac_lamb_hartree_fock.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,omega_qed
 code/rust/src/qed/src/campaigns/atomic_dirac.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,omega_qed
 code/rust/src/qed/src/campaigns/dressed_qed.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,omega_qed
@@ -2653,6 +2657,7 @@ code/rust/src/qed/src/lattice_dirac_doubling.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSIN
 code/rust/src/qed/src/lib.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,omega_qed
 code/rust/src/qed/src/qed_weak_hadronic_finite_maps.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,omega_qed
 code/rust/src/qed/src/vacuum_polarization_lamb_shift.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,omega_qed
+code/rust/src/quantum_physics/build.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_quantum_physics
 code/rust/src/quantum_physics/examples/grade_two_pauli.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_quantum_physics
 code/rust/src/quantum_physics/examples/grade_two_readouts.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_quantum_physics
 code/rust/src/quantum_physics/src/adaptive_integrator.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_quantum_physics
@@ -2989,7 +2994,7 @@ code/rust/src/quantum_physics/src/unitary_operator.rs,UNTRACKED,G1|G2|G3|G4|G5,,
 code/rust/src/quantum_physics/src/w_state.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_quantum_physics
 code/rust/src/quantum_physics/src/wigner.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_quantum_physics
 code/rust/src/quantum_physics/src/yang_baxter_equation.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_quantum_physics
-code/rust/src/quantum_physics/tests/cli_review.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_quantum_physics
+code/rust/src/quantum_physics/tests/cli_review.rs,INCOMPLETE(L1),G1|G2|G3|G4|G5,1844f7bebcbcbdf26b90fb7dea1b21f071825ec2985e2bbbf5d6eaa4ff099ded,STALE_HASH,engine_quantum_physics
 code/rust/src/ravera_dfm/lib.rs,L4D,NONE,5bc645740f85bb07fb15944fc573e1116ce321bfb8cd8e55a140f27d6a452f13,OK,tfqm_ravera_dfm
 code/rust/src/ravera_dfm/main.rs,L4D,NONE,932f69996407ae4724e95e32d9934ac64d86ce98f8270e24ce8b335294293968,OK,tfqm_ravera_dfm
 code/rust/src/ravera_dfm/tests/dossier.rs,L4D,NONE,dfb11a526c60ac6f849d9dc725427f3c968c8ea7475e4e70f388f54a2ffa910b,OK,tfqm_ravera_dfm
@@ -3478,6 +3483,7 @@ code/rust/src/wdp/rejection_and_compression.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING
 code/rust/src/wdp/sameness_and_refinement.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
 code/rust/src/wdp/swap_coherence.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
 code/rust/src/wdp/witness.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,<unowned>
+code/rust/src/wdp_engine/build.rs,L1D,RECOVERED_NEEDS_REBIND,048e45b1a2c3f03e9e6809f7d5fb46c12d315ba621414027e7ecdc81f0bc2ce0,RECOVERED_FROM_BASE,engine_wdp
 code/rust/src/wdp_engine/examples/grade_one_quadratic_encoding.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_wdp
 code/rust/src/wdp_engine/src/amplitude_bridge.rs,UNTRACKED,G1|G2|G3|G4|G5,,MISSING_RECORD,engine_wdp
 code/rust/src/wdp_engine/src/application_kernel.rs,INCOMPLETE(L1),RECOVERED_NEEDS_REBIND,0785d7f67921cc5ee22bd195dfb62c56fe81cd4f079bdddb33851d8cea63ad7f,RECOVERED_FROM_BASE,engine_wdp

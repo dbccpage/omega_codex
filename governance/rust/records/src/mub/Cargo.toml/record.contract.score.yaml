@@ -1,0 +1,772 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "code/rust/src/mub/Cargo.toml",
+  "assurance": "Storage migration only; imported grades and claims are not independently verified or promoted.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Other",
+      "path": "code/rust/src/mub/Cargo.toml",
+      "sha256": "ffd1687d5a53f1d89133ceb5a589649f778ce47eb105afbace8d4d939ca0ca99"
+    },
+    "boundaries": [
+      "User-authorized support exception: L1D, not a substantive L4 runtime claim.",
+      "The standalone governance crate is built; optional external workspace dependencies are unavailable and the complete workspace was not rebuilt."
+    ],
+    "claim": "Declarative registration of the existing governance crate or byte-identical invocation of its checked build hook.",
+    "contract_urn": "urn:tfqm:governance-build-support:code:rust:src:mub:Cargo.toml",
+    "evidence": [
+      {
+        "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+        "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+      },
+      {
+        "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+        "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+      },
+      {
+        "path": "evidence/quality/pr215_l4_repair/python_validation.json",
+        "sha256": "48ff994680a37b3b85611e6e6c1fa7d950f782d2b24e916013fe4393abc16127"
+      },
+      {
+        "path": "evidence/quality/pr215_l4_repair/policy_integration.json",
+        "sha256": "d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8"
+      }
+    ],
+    "schema_id": "tfqm.source-contract.v1",
+    "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+  },
+  "contract_history": [
+    {
+      "bytes": 6930,
+      "original_paths": [
+        "code/rust/src/mub/Cargo.toml.contract.yaml",
+        "evidence/quality/l4a_qm_six/recovery/original-inputs/code/rust/src/mub/Cargo.toml.contract.yaml"
+      ],
+      "raw_utf8": "# YAML 1.2 (JSON syntax). AuthorityEffect: None.\n{\n  \"schema_version\": \"1.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"a57112e8bad3a7fb162f09edf72ab6590c73f44c2fdea8798733afeecd0cf590\",\n    \"language\": \"Other\"\n  },\n  \"contract_urn\": \"urn:tfqm:contract:mub:Cargo.toml\",\n  \"status\": \"draft_requires_semantic_review\",\n  \"target\": \"L4A\",\n  \"profile\": \"Non-Numeric\",\n  \"purpose\": \"Finite mutually unbiased bases (MUB) in dimension 6, cyclotomic/rational Gramian diagnostics, dual witnesses, Fourier landing verifiers, and cover-tree exclusions.\",\n  \"subject_role\": \"Build manifest; dependency and library target declarations.\",\n  \"compilation\": {\n    \"disabled_by_cfg_any\": false,\n    \"test_or_support_file\": false,\n    \"compatibility_mirror_tree\": false\n  },\n  \"declaration_index\": [],\n  \"declaration_index_scope\": \"Lexical line index only; signatures may span lines, include test/cfg items and omit macros/reexports.\",\n  \"requirements\": [\n    {\n      \"id\": \"G1\",\n      \"requirement\": \"Bind this source digest, declared symbols, actual claims, dependencies and consumer boundaries.\"\n    },\n    {\n      \"id\": \"G2\",\n      \"requirement\": \"Admit all public input domains; preserve exact arithmetic and declared algebraic laws on each successful path.\"\n    },\n    {\n      \"id\": \"G3\",\n      \"requirement\": \"Enumerate typed refusals and preserve state/invariants on every failure; justify all indexing and scalar preconditions.\"\n    },\n    {\n      \"id\": \"G4\",\n      \"requirement\": \"Challenge each declared critical failure class using an independent basis; retain all six mutation outcomes and require R >= 0.95 for A.\"\n    },\n    {\n      \"id\": \"G5\",\n      \"requirement\": \"Meet CCN <= 10, cognitive upper bound <= 15 and nesting <= 3; audit allocations and operational bounds separately.\"\n    }\n  ],\n  \"admission_policy\": \"Cargo resolves declared dependencies; absolute external path dependencies require independent source custody and portability review.\",\n  \"resource_boundary\": \"No process-OOM, bit-complexity, timeout or global memory guarantee is inferred from element/work counters.\",\n  \"authority_ceiling\": \"Runtime finite checks only. No formal theorem, physical derivation or authority promotion is certified.\",\n  \"open_obligations\": [\n    \"Complete source-to-requirement and downstream consumer review is outstanding.\",\n    \"Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.\",\n    \"Fresh baseline execution alone does not establish independent challenge or mutation adequacy.\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ],\n  \"manifest\": {\n    \"package\": {\n      \"name\": \"tfqm_mub\",\n      \"version\": \"0.1.0\",\n      \"edition\": \"2021\",\n      \"license\": \"Apache-2.0\",\n      \"autobins\": false\n    },\n    \"lib\": {\n      \"name\": \"tfqm_mub\",\n      \"path\": \"lib.rs\"\n    },\n    \"dependencies\": {\n      \"omega_policy\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_policy\"\n      },\n      \"omega_kernel\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_kernel\"\n      },\n      \"nalgebra\": \"0.33\",\n      \"num-bigint\": {\n        \"version\": \"0.4\",\n        \"features\": [\n          \"serde\"\n        ]\n      },\n      \"num-rational\": {\n        \"version\": \"0.4\",\n        \"features\": [\n          \"serde\"\n        ]\n      },\n      \"num-traits\": \"0.2\",\n      \"num-integer\": \"0.1\",\n      \"serde\": {\n        \"version\": \"1\",\n        \"features\": [\n          \"derive\"\n        ]\n      },\n      \"serde_json\": {\n        \"version\": \"1\",\n        \"features\": [\n          \"raw_value\"\n        ]\n      },\n      \"flate2\": \"1\",\n      \"sha2\": \"0.10\",\n      \"thiserror\": \"2\",\n      \"linear_algebra\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_linear_algebra\"\n      },\n      \"omega_functional\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_functional\"\n      },\n      \"omega_wdp\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_wdp\"\n      },\n      \"omega_types\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_types\"\n      },\n      \"omega_contracts\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_contracts\"\n      },\n      \"omega_homotopy_type_theory\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_homotopy_type_theory\"\n      },\n      \"omega_pipelines\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_pipelines\"\n      },\n      \"omega_state\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_state\"\n      },\n      \"omega_quantum_physics\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_quantum_physics\"\n      },\n      \"omega_number_theory\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_number_theory\"\n      },\n      \"omega_solvers\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_solvers\"\n      },\n      \"omega_certifiers\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_certifiers\"\n      },\n      \"pyo3\": {\n        \"version\": \"0.29\",\n        \"optional\": true\n      }\n    },\n    \"dev-dependencies\": {\n      \"syn\": {\n        \"version\": \"2\",\n        \"features\": [\n          \"full\",\n          \"visit\"\n        ]\n      },\n      \"proc-macro2\": {\n        \"version\": \"1\",\n        \"features\": [\n          \"span-locations\"\n        ]\n      },\n      \"omega_symbol_game_runtime\": {\n        \"path\": \"C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_symbol_game_runtime\"\n      }\n    }\n  }\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "admission_policy": "Cargo resolves declared dependencies; absolute external path dependencies require independent source custody and portability review.",
+        "artifact": {
+          "language": "Other",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "a57112e8bad3a7fb162f09edf72ab6590c73f44c2fdea8798733afeecd0cf590"
+        },
+        "authority_ceiling": "Runtime finite checks only. No formal theorem, physical derivation or authority promotion is certified.",
+        "compilation": {
+          "compatibility_mirror_tree": false,
+          "disabled_by_cfg_any": false,
+          "test_or_support_file": false
+        },
+        "contract_urn": "urn:tfqm:contract:mub:Cargo.toml",
+        "declaration_index": [],
+        "declaration_index_scope": "Lexical line index only; signatures may span lines, include test/cfg items and omit macros/reexports.",
+        "evidence": [
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "manifest": {
+          "dependencies": {
+            "flate2": "1",
+            "linear_algebra": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_linear_algebra"
+            },
+            "nalgebra": "0.33",
+            "num-bigint": {
+              "features": [
+                "serde"
+              ],
+              "version": "0.4"
+            },
+            "num-integer": "0.1",
+            "num-rational": {
+              "features": [
+                "serde"
+              ],
+              "version": "0.4"
+            },
+            "num-traits": "0.2",
+            "omega_certifiers": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_certifiers"
+            },
+            "omega_contracts": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_contracts"
+            },
+            "omega_functional": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_functional"
+            },
+            "omega_homotopy_type_theory": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_homotopy_type_theory"
+            },
+            "omega_kernel": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_kernel"
+            },
+            "omega_number_theory": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_number_theory"
+            },
+            "omega_pipelines": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_pipelines"
+            },
+            "omega_policy": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_policy"
+            },
+            "omega_quantum_physics": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_quantum_physics"
+            },
+            "omega_solvers": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_solvers"
+            },
+            "omega_state": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_state"
+            },
+            "omega_types": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_types"
+            },
+            "omega_wdp": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_wdp"
+            },
+            "pyo3": {
+              "optional": true,
+              "version": "0.29"
+            },
+            "serde": {
+              "features": [
+                "derive"
+              ],
+              "version": "1"
+            },
+            "serde_json": {
+              "features": [
+                "raw_value"
+              ],
+              "version": "1"
+            },
+            "sha2": "0.10",
+            "thiserror": "2"
+          },
+          "dev-dependencies": {
+            "omega_symbol_game_runtime": {
+              "path": "C:/Users/a343o/source/repos/the_symbol_game/omega_engine/crates_rs/omega_symbol_game_runtime"
+            },
+            "proc-macro2": {
+              "features": [
+                "span-locations"
+              ],
+              "version": "1"
+            },
+            "syn": {
+              "features": [
+                "full",
+                "visit"
+              ],
+              "version": "2"
+            }
+          },
+          "lib": {
+            "name": "tfqm_mub",
+            "path": "lib.rs"
+          },
+          "package": {
+            "autobins": false,
+            "edition": "2021",
+            "license": "Apache-2.0",
+            "name": "tfqm_mub",
+            "version": "0.1.0"
+          }
+        },
+        "open_obligations": [
+          "Complete source-to-requirement and downstream consumer review is outstanding.",
+          "Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.",
+          "Fresh baseline execution alone does not establish independent challenge or mutation adequacy."
+        ],
+        "profile": "Non-Numeric",
+        "purpose": "Finite mutually unbiased bases (MUB) in dimension 6, cyclotomic/rational Gramian diagnostics, dual witnesses, Fourier landing verifiers, and cover-tree exclusions.",
+        "requirements": [
+          {
+            "id": "G1",
+            "requirement": "Bind this source digest, declared symbols, actual claims, dependencies and consumer boundaries."
+          },
+          {
+            "id": "G2",
+            "requirement": "Admit all public input domains; preserve exact arithmetic and declared algebraic laws on each successful path."
+          },
+          {
+            "id": "G3",
+            "requirement": "Enumerate typed refusals and preserve state/invariants on every failure; justify all indexing and scalar preconditions."
+          },
+          {
+            "id": "G4",
+            "requirement": "Challenge each declared critical failure class using an independent basis; retain all six mutation outcomes and require R >= 0.95 for A."
+          },
+          {
+            "id": "G5",
+            "requirement": "Meet CCN <= 10, cognitive upper bound <= 15 and nesting <= 3; audit allocations and operational bounds separately."
+          }
+        ],
+        "resource_boundary": "No process-OOM, bit-complexity, timeout or global memory guarantee is inferred from element/work counters.",
+        "schema_version": "1.0.0",
+        "status": "draft_requires_semantic_review",
+        "subject_role": "Build manifest; dependency and library target declarations.",
+        "target": "L4A"
+      },
+      "sha256": "8b05dd1da846b0dbe89231342c491f684bab712edb7ec50c7bfeec76e21520e1"
+    },
+    {
+      "bytes": 1429,
+      "original_paths": [
+        "code/rust/src/mub/Cargo.contract.score.yaml#support-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Other\",\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"dcd12dddf437b6d35df63bb4e2687ea010a5f57cf1ef857bf11a0a7d51ce1e62\"\n  },\n  \"boundaries\": [\n    \"User-authorized support exception: L1D, not a substantive L4 runtime claim.\",\n    \"The standalone governance crate is built; optional external workspace dependencies are unavailable and the complete workspace was not rebuilt.\"\n  ],\n  \"claim\": \"Declarative registration of the existing governance crate or byte-identical invocation of its checked build hook.\",\n  \"contract_urn\": \"urn:tfqm:governance-build-support:code:rust:src:mub:Cargo.toml\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/python_validation.json\",\n      \"sha256\": \"48ff994680a37b3b85611e6e6c1fa7d950f782d2b24e916013fe4393abc16127\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/policy_integration.json\",\n      \"sha256\": \"d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Other",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "dcd12dddf437b6d35df63bb4e2687ea010a5f57cf1ef857bf11a0a7d51ce1e62"
+        },
+        "boundaries": [
+          "User-authorized support exception: L1D, not a substantive L4 runtime claim.",
+          "The standalone governance crate is built; optional external workspace dependencies are unavailable and the complete workspace was not rebuilt."
+        ],
+        "claim": "Declarative registration of the existing governance crate or byte-identical invocation of its checked build hook.",
+        "contract_urn": "urn:tfqm:governance-build-support:code:rust:src:mub:Cargo.toml",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/python_validation.json",
+            "sha256": "48ff994680a37b3b85611e6e6c1fa7d950f782d2b24e916013fe4393abc16127"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/policy_integration.json",
+            "sha256": "d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "99d7bad730c6d398a986165c43df08b74daa689a95890c646b0abc8162596eff"
+    },
+    {
+      "bytes": 1556,
+      "original_paths": [
+        "governance/rust/records/src/mub/Cargo.toml/record.contract.score.yaml#phase1-rebind"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Other\",\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"ffd1687d5a53f1d89133ceb5a589649f778ce47eb105afbace8d4d939ca0ca99\"\n  },\n  \"boundaries\": [\n    \"User-authorized support exception: L1D, not a substantive L4 runtime claim.\",\n    \"The standalone governance crate is built; optional external workspace dependencies are unavailable and the complete workspace was not rebuilt.\"\n  ],\n  \"claim\": \"Declarative registration of the existing governance crate or byte-identical invocation of its checked build hook.\",\n  \"contract_urn\": \"urn:tfqm:governance-build-support:code:rust:src:mub:Cargo.toml\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/python_validation.json\",\n      \"sha256\": \"48ff994680a37b3b85611e6e6c1fa7d950f782d2b24e916013fe4393abc16127\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/policy_integration.json\",\n      \"sha256\": \"d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8\"\n    }\n  ],\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"rebind_note\": \"Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates.\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Other",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "ffd1687d5a53f1d89133ceb5a589649f778ce47eb105afbace8d4d939ca0ca99"
+        },
+        "boundaries": [
+          "User-authorized support exception: L1D, not a substantive L4 runtime claim.",
+          "The standalone governance crate is built; optional external workspace dependencies are unavailable and the complete workspace was not rebuilt."
+        ],
+        "claim": "Declarative registration of the existing governance crate or byte-identical invocation of its checked build hook.",
+        "contract_urn": "urn:tfqm:governance-build-support:code:rust:src:mub:Cargo.toml",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/python_validation.json",
+            "sha256": "48ff994680a37b3b85611e6e6c1fa7d950f782d2b24e916013fe4393abc16127"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/policy_integration.json",
+            "sha256": "d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8"
+          }
+        ],
+        "schema_id": "tfqm.source-contract.v1",
+        "rebind_note": "Contract digest bound to current bytes; scoring_history left unchanged without inflating unassessed gates."
+      },
+      "sha256": "f520217d6815992dc4fe59924ac1365bb238541bdbafef0d0920dcf11a57d497"
+    }
+  ],
+  "current_contract": "f520217d6815992dc4fe59924ac1365bb238541bdbafef0d0920dcf11a57d497",
+  "current_scoring": "20899af4994b714430849d642dce3a265afab029d17997dd86594a2d279c8561",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "code/rust/src/mub/Cargo.toml.contract.yaml": "8b05dd1da846b0dbe89231342c491f684bab712edb7ec50c7bfeec76e21520e1",
+    "code/rust/src/mub/Cargo.toml.scoring.yaml": "2321ca9c533dfce0af1b0169d3c55e6cfde13395a7991b3ed661c560600d75dd",
+    "evidence/quality/l4a_qm_six/recovery/original-inputs/code/rust/src/mub/Cargo.toml.contract.yaml": "8b05dd1da846b0dbe89231342c491f684bab712edb7ec50c7bfeec76e21520e1",
+    "evidence/quality/l4a_qm_six/recovery/original-inputs/code/rust/src/mub/Cargo.toml.scoring.yaml": "8fd3355bfa6c58febbcab789150c7659001c02c982239e89c954347dbcb897c9"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 5623,
+      "original_paths": [
+        "code/rust/src/mub/Cargo.toml.scoring.yaml"
+      ],
+      "raw_utf8": "# YAML 1.2 (JSON syntax). AuthorityEffect: None.\n{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"a57112e8bad3a7fb162f09edf72ab6590c73f44c2fdea8798733afeecd0cf590\",\n    \"language\": \"Other\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"level\": \"L1\",\n  \"level_basis\": \"Build manifest; dependency and library target declarations.\",\n  \"engineering_target\": \"A\",\n  \"requested_target\": \"L4A\",\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"A\",\n  \"evaluation_timestamp\": \"2026-10-20T15:14:24+00:00\",\n  \"grade_ceiling_basis\": \"Conservative source-metric eligibility ceiling; cognitive values are upper bounds, not demonstrated semantic failures.\",\n  \"contract\": {\n    \"path\": \"code/rust/src/mub/Cargo.toml.contract.yaml\",\n    \"status\": \"draft_requires_semantic_review\",\n    \"sha256\": \"8b05dd1da846b0dbe89231342c491f684bab712edb7ec50c7bfeec76e21520e1\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ],\n  \"verification\": {\n    \"baseline\": {\n      \"command\": [\n        \"cargo\",\n        \"test\",\n        \"--offline\",\n        \"--target-dir\",\n        \"C:\\\\Users\\\\a343o\\\\source\\\\repos\\\\theory_of_finite_quantum_mechanics\\\\code\\\\rust\\\\target\\\\l4a-qm-six\\\\20261020T151424Z\\\\build\",\n        \"--quiet\",\n        \"-p\",\n        \"tfqm_mub\",\n        \"--tests\",\n        \"--\",\n        \"--skip\",\n        \"deep_run::tests\",\n        \"--skip\",\n        \"base_mu_phase_stabilizer_on_step2_root_of_unity_grid\",\n        \"--skip\",\n        \"char_two_parametric_gate::tests\",\n        \"--skip\",\n        \"full_second_basepoint_campaign_usable_and_open\",\n        \"--skip\",\n        \"test_solve_continuous_manifold_residue_smoke\"\n      ],\n      \"cwd\": \"C:\\\\Users\\\\a343o\\\\source\\\\repos\\\\theory_of_finite_quantum_mechanics\\\\code\\\\rust\\\\target\\\\l4a-qm-six\\\\20261020T151424Z\\\\code\\\\rust\",\n      \"elapsed_seconds\": 235.323,\n      \"environment\": {\n        \"CARGO_BUILD_JOBS\": \"2\",\n        \"CARGO_INCREMENTAL\": \"0\",\n        \"CARGO_PROFILE_DEV_DEBUG\": \"0\",\n        \"CARGO_PROFILE_TEST_DEBUG\": \"0\"\n      },\n      \"exit_code\": 0,\n      \"log\": \"evidence/quality/l4a_qm_six/20261020T151424Z/tfqm_mub.log\",\n      \"log_sha256\": \"55f19fcc732c76c68d598e4a5aee02a62c660e4748ca2c649b1e2731c3953078\",\n      \"timed_out\": false\n    },\n    \"sources_unchanged\": true,\n    \"doctests\": [],\n    \"disabled_by_cfg_any\": false,\n    \"test_or_support_file\": false,\n    \"compatibility_mirror_tree\": false,\n    \"dependency_sources_unchanged\": true,\n    \"compiled_scope\": \"Package unit/integration tests in the scoped six-directory snapshot. Compatibility mirror files under mub/src/ require separate compilation review.\",\n    \"designated_mutations\": [],\n    \"mutation_restoration_baselines_ok\": null,\n    \"reproduced_defects\": [],\n    \"current_manifest_assessment_complete\": false\n  },\n  \"mutation_accounting\": {\n    \"killed\": 0,\n    \"survived\": 0,\n    \"demonstrably_equivalent\": 0,\n    \"invalid\": 0,\n    \"inconclusive\": 0,\n    \"unrun\": 0,\n    \"conservative_ratio\": null\n  },\n  \"structure\": {\n    \"tool\": \"syn source AST (see pinned metric_tool_sources in receipt)\",\n    \"functions\": null,\n    \"exceeding_A\": [],\n    \"metric_ceiling\": null,\n    \"scope\": \"Explicit source bodies only; opaque macros and compiler expansion remain unassessed.\"\n  },\n  \"open_findings\": [\n    \"Complete source-to-requirement and downstream consumer review is outstanding.\",\n    \"Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.\",\n    \"Fresh baseline execution alone does not establish independent challenge or mutation adequacy.\",\n    \"User requested immediate merge and deferred further fixes. Five original native package baselines passed; QM release failed in omega_engines; strict_invariants dependency fix is committed but retry was interrupted. No fresh full source-bound assessment, full mutation campaign, or completed engineering grade is claimed.\",\n    \"Immediate merge requested; further validation deferred. Five original package baselines passed; QM release failed in omega_engines. strict_invariants fix is committed but its retry was interrupted. No current complete assessment or mutation certification is claimed.\"\n  ],\n  \"evaluation_timestamp_basis\": \"Start of the latest bound assessment execution; execution durations are recorded in receipts.\",\n  \"assessment_status\": \"WITHDRAWN_PENDING_SOURCE_BOUND_REVIEW\",\n  \"capability_status\": \"provisional_unverified\",\n  \"profile_status\": \"declared_target_unverified\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Other",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "a57112e8bad3a7fb162f09edf72ab6590c73f44c2fdea8798733afeecd0cf590"
+        },
+        "assessment_status": "WITHDRAWN_PENDING_SOURCE_BOUND_REVIEW",
+        "capability_status": "provisional_unverified",
+        "composite_grade": null,
+        "contract": {
+          "path": "code/rust/src/mub/Cargo.toml.contract.yaml",
+          "sha256": "8b05dd1da846b0dbe89231342c491f684bab712edb7ec50c7bfeec76e21520e1",
+          "status": "draft_requires_semantic_review"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-10-20T15:14:24+00:00",
+        "evaluation_timestamp_basis": "Start of the latest bound assessment execution; execution durations are recorded in receipts.",
+        "evidence": [
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A",
+        "grade_ceiling_basis": "Conservative source-metric eligibility ceiling; cognitive values are upper bounds, not demonstrated semantic failures.",
+        "is_complete": false,
+        "level": "L1",
+        "level_basis": "Build manifest; dependency and library target declarations.",
+        "mutation_accounting": {
+          "conservative_ratio": null,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_findings": [
+          "Complete source-to-requirement and downstream consumer review is outstanding.",
+          "Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.",
+          "Fresh baseline execution alone does not establish independent challenge or mutation adequacy.",
+          "User requested immediate merge and deferred further fixes. Five original native package baselines passed; QM release failed in omega_engines; strict_invariants dependency fix is committed but retry was interrupted. No fresh full source-bound assessment, full mutation campaign, or completed engineering grade is claimed.",
+          "Immediate merge requested; further validation deferred. Five original package baselines passed; QM release failed in omega_engines. strict_invariants fix is committed but its retry was interrupted. No current complete assessment or mutation certification is claimed."
+        ],
+        "profile": "Non-Numeric",
+        "profile_status": "declared_target_unverified",
+        "requested_target": "L4A",
+        "schema_version": "2.0.0",
+        "score_token": null,
+        "structure": {
+          "exceeding_A": [],
+          "functions": null,
+          "metric_ceiling": null,
+          "scope": "Explicit source bodies only; opaque macros and compiler expansion remain unassessed.",
+          "tool": "syn source AST (see pinned metric_tool_sources in receipt)"
+        },
+        "verification": {
+          "baseline": {
+            "command": [
+              "cargo",
+              "test",
+              "--offline",
+              "--target-dir",
+              "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\code\\rust\\target\\l4a-qm-six\\20261020T151424Z\\build",
+              "--quiet",
+              "-p",
+              "tfqm_mub",
+              "--tests",
+              "--",
+              "--skip",
+              "deep_run::tests",
+              "--skip",
+              "base_mu_phase_stabilizer_on_step2_root_of_unity_grid",
+              "--skip",
+              "char_two_parametric_gate::tests",
+              "--skip",
+              "full_second_basepoint_campaign_usable_and_open",
+              "--skip",
+              "test_solve_continuous_manifold_residue_smoke"
+            ],
+            "cwd": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\code\\rust\\target\\l4a-qm-six\\20261020T151424Z\\code\\rust",
+            "elapsed_seconds": 235.323,
+            "environment": {
+              "CARGO_BUILD_JOBS": "2",
+              "CARGO_INCREMENTAL": "0",
+              "CARGO_PROFILE_DEV_DEBUG": "0",
+              "CARGO_PROFILE_TEST_DEBUG": "0"
+            },
+            "exit_code": 0,
+            "log": "evidence/quality/l4a_qm_six/20261020T151424Z/tfqm_mub.log",
+            "log_sha256": "55f19fcc732c76c68d598e4a5aee02a62c660e4748ca2c649b1e2731c3953078",
+            "timed_out": false
+          },
+          "compatibility_mirror_tree": false,
+          "compiled_scope": "Package unit/integration tests in the scoped six-directory snapshot. Compatibility mirror files under mub/src/ require separate compilation review.",
+          "current_manifest_assessment_complete": false,
+          "dependency_sources_unchanged": true,
+          "designated_mutations": [],
+          "disabled_by_cfg_any": false,
+          "doctests": [],
+          "mutation_restoration_baselines_ok": null,
+          "reproduced_defects": [],
+          "sources_unchanged": true,
+          "test_or_support_file": false
+        }
+      },
+      "sha256": "2321ca9c533dfce0af1b0169d3c55e6cfde13395a7991b3ed661c560600d75dd"
+    },
+    {
+      "bytes": 4807,
+      "original_paths": [
+        "evidence/quality/l4a_qm_six/recovery/original-inputs/code/rust/src/mub/Cargo.toml.scoring.yaml"
+      ],
+      "raw_utf8": "# YAML 1.2 (JSON syntax). AuthorityEffect: None.\n{\n  \"schema_version\": \"2.0.0\",\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"a57112e8bad3a7fb162f09edf72ab6590c73f44c2fdea8798733afeecd0cf590\",\n    \"language\": \"Other\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"level\": \"L1\",\n  \"level_basis\": \"Build manifest; dependency and library target declarations.\",\n  \"engineering_target\": \"A\",\n  \"requested_target\": \"L4A\",\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"composite_grade\": null,\n  \"score_token\": null,\n  \"is_complete\": false,\n  \"grade_ceiling\": \"A\",\n  \"evaluation_timestamp\": \"2026-10-20T15:14:24+00:00\",\n  \"grade_ceiling_basis\": \"Conservative source-metric eligibility ceiling; cognitive values are upper bounds, not demonstrated semantic failures.\",\n  \"contract\": {\n    \"path\": \"code/rust/src/mub/Cargo.toml.contract.yaml\",\n    \"status\": \"draft_requires_semantic_review\",\n    \"sha256\": \"8b05dd1da846b0dbe89231342c491f684bab712edb7ec50c7bfeec76e21520e1\"\n  },\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ],\n  \"verification\": {\n    \"baseline\": {\n      \"command\": [\n        \"cargo\",\n        \"test\",\n        \"--offline\",\n        \"--target-dir\",\n        \"C:\\\\Users\\\\a343o\\\\source\\\\repos\\\\theory_of_finite_quantum_mechanics\\\\code\\\\rust\\\\target\\\\l4a-qm-six\\\\20261020T151424Z\\\\build\",\n        \"--quiet\",\n        \"-p\",\n        \"tfqm_mub\",\n        \"--tests\",\n        \"--\",\n        \"--skip\",\n        \"deep_run::tests\",\n        \"--skip\",\n        \"base_mu_phase_stabilizer_on_step2_root_of_unity_grid\",\n        \"--skip\",\n        \"char_two_parametric_gate::tests\",\n        \"--skip\",\n        \"full_second_basepoint_campaign_usable_and_open\",\n        \"--skip\",\n        \"test_solve_continuous_manifold_residue_smoke\"\n      ],\n      \"cwd\": \"C:\\\\Users\\\\a343o\\\\source\\\\repos\\\\theory_of_finite_quantum_mechanics\\\\code\\\\rust\\\\target\\\\l4a-qm-six\\\\20261020T151424Z\\\\code\\\\rust\",\n      \"elapsed_seconds\": 235.323,\n      \"environment\": {\n        \"CARGO_BUILD_JOBS\": \"2\",\n        \"CARGO_INCREMENTAL\": \"0\",\n        \"CARGO_PROFILE_DEV_DEBUG\": \"0\",\n        \"CARGO_PROFILE_TEST_DEBUG\": \"0\"\n      },\n      \"exit_code\": 0,\n      \"log\": \"evidence/quality/l4a_qm_six/20261020T151424Z/tfqm_mub.log\",\n      \"log_sha256\": \"55f19fcc732c76c68d598e4a5aee02a62c660e4748ca2c649b1e2731c3953078\",\n      \"timed_out\": false\n    },\n    \"sources_unchanged\": true,\n    \"doctests\": [],\n    \"disabled_by_cfg_any\": false,\n    \"test_or_support_file\": false,\n    \"compatibility_mirror_tree\": false,\n    \"dependency_sources_unchanged\": true,\n    \"compiled_scope\": \"Package unit/integration tests in the scoped six-directory snapshot. Compatibility mirror files under mub/src/ require separate compilation review.\",\n    \"designated_mutations\": [],\n    \"mutation_restoration_baselines_ok\": null,\n    \"reproduced_defects\": []\n  },\n  \"mutation_accounting\": {\n    \"killed\": 0,\n    \"survived\": 0,\n    \"demonstrably_equivalent\": 0,\n    \"invalid\": 0,\n    \"inconclusive\": 0,\n    \"unrun\": 0,\n    \"conservative_ratio\": null\n  },\n  \"structure\": {\n    \"tool\": \"syn source AST (see pinned metric_tool_sources in receipt)\",\n    \"functions\": null,\n    \"exceeding_A\": [],\n    \"metric_ceiling\": null,\n    \"scope\": \"Explicit source bodies only; opaque macros and compiler expansion remain unassessed.\"\n  },\n  \"open_findings\": [\n    \"Complete source-to-requirement and downstream consumer review is outstanding.\",\n    \"Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.\",\n    \"Fresh baseline execution alone does not establish independent challenge or mutation adequacy.\"\n  ],\n  \"evaluation_timestamp_basis\": \"Start of the latest bound assessment execution; execution durations are recorded in receipts.\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Other",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "a57112e8bad3a7fb162f09edf72ab6590c73f44c2fdea8798733afeecd0cf590"
+        },
+        "composite_grade": null,
+        "contract": {
+          "path": "code/rust/src/mub/Cargo.toml.contract.yaml",
+          "sha256": "8b05dd1da846b0dbe89231342c491f684bab712edb7ec50c7bfeec76e21520e1",
+          "status": "draft_requires_semantic_review"
+        },
+        "engineering_target": "A",
+        "evaluation_timestamp": "2026-10-20T15:14:24+00:00",
+        "evaluation_timestamp_basis": "Start of the latest bound assessment execution; execution durations are recorded in receipts.",
+        "evidence": [
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A",
+        "grade_ceiling_basis": "Conservative source-metric eligibility ceiling; cognitive values are upper bounds, not demonstrated semantic failures.",
+        "is_complete": false,
+        "level": "L1",
+        "level_basis": "Build manifest; dependency and library target declarations.",
+        "mutation_accounting": {
+          "conservative_ratio": null,
+          "demonstrably_equivalent": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "open_findings": [
+          "Complete source-to-requirement and downstream consumer review is outstanding.",
+          "Domain admission, construction/deserialization paths, panic freedom and dependency trust require individual review.",
+          "Fresh baseline execution alone does not establish independent challenge or mutation adequacy."
+        ],
+        "profile": "Non-Numeric",
+        "requested_target": "L4A",
+        "schema_version": "2.0.0",
+        "score_token": null,
+        "structure": {
+          "exceeding_A": [],
+          "functions": null,
+          "metric_ceiling": null,
+          "scope": "Explicit source bodies only; opaque macros and compiler expansion remain unassessed.",
+          "tool": "syn source AST (see pinned metric_tool_sources in receipt)"
+        },
+        "verification": {
+          "baseline": {
+            "command": [
+              "cargo",
+              "test",
+              "--offline",
+              "--target-dir",
+              "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\code\\rust\\target\\l4a-qm-six\\20261020T151424Z\\build",
+              "--quiet",
+              "-p",
+              "tfqm_mub",
+              "--tests",
+              "--",
+              "--skip",
+              "deep_run::tests",
+              "--skip",
+              "base_mu_phase_stabilizer_on_step2_root_of_unity_grid",
+              "--skip",
+              "char_two_parametric_gate::tests",
+              "--skip",
+              "full_second_basepoint_campaign_usable_and_open",
+              "--skip",
+              "test_solve_continuous_manifold_residue_smoke"
+            ],
+            "cwd": "C:\\Users\\a343o\\source\\repos\\theory_of_finite_quantum_mechanics\\code\\rust\\target\\l4a-qm-six\\20261020T151424Z\\code\\rust",
+            "elapsed_seconds": 235.323,
+            "environment": {
+              "CARGO_BUILD_JOBS": "2",
+              "CARGO_INCREMENTAL": "0",
+              "CARGO_PROFILE_DEV_DEBUG": "0",
+              "CARGO_PROFILE_TEST_DEBUG": "0"
+            },
+            "exit_code": 0,
+            "log": "evidence/quality/l4a_qm_six/20261020T151424Z/tfqm_mub.log",
+            "log_sha256": "55f19fcc732c76c68d598e4a5aee02a62c660e4748ca2c649b1e2731c3953078",
+            "timed_out": false
+          },
+          "compatibility_mirror_tree": false,
+          "compiled_scope": "Package unit/integration tests in the scoped six-directory snapshot. Compatibility mirror files under mub/src/ require separate compilation review.",
+          "dependency_sources_unchanged": true,
+          "designated_mutations": [],
+          "disabled_by_cfg_any": false,
+          "doctests": [],
+          "mutation_restoration_baselines_ok": null,
+          "reproduced_defects": [],
+          "sources_unchanged": true,
+          "test_or_support_file": false
+        }
+      },
+      "sha256": "8fd3355bfa6c58febbcab789150c7659001c02c982239e89c954347dbcb897c9"
+    },
+    {
+      "bytes": 3464,
+      "original_paths": [
+        "code/rust/src/mub/Cargo.contract.score.yaml#scoring"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"a57112e8bad3a7fb162f09edf72ab6590c73f44c2fdea8798733afeecd0cf590\",\n    \"language\": \"TOML\"\n  },\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n  },\n  \"phase\": \"production-and-checker-review\",\n  \"level\": \"L4\",\n  \"level_basis\": \"Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.\",\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"C\",\n    \"G5\": \"A\"\n  },\n  \"basis\": {\n    \"G1\": \"Claim URN urn:omega:fqm:mub:Cargo:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.\",\n    \"G2\": \"Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under TOML semantics.\",\n    \"G3\": \"Cargo parser and TOML engine refuse malformed manifests, invalid dependency specifications, or missing required metadata.\",\n    \"G4\": \"Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.\",\n    \"G5\": \"Calibrated AST control bounds: CCN 1 <= 10 (A), nesting depth 0 <= 3 (A); Gate 5 ceiling A under SCORING.md §3.5.\"\n  },\n  \"metrics\": {\n    \"radon_ccn\": 1,\n    \"lizard_ccn\": 1,\n    \"weighted_control_upper_bound\": 1,\n    \"control_nesting\": 0\n  },\n  \"is_complete\": true,\n  \"composite_grade\": \"C\",\n  \"score_token\": \"L4C\",\n  \"requested_target\": \"L4E or higher\",\n  \"target_achieved\": true,\n  \"target_scope\": \"This exact source revision only.\",\n  \"open_higher_grade_findings\": [\n    \"Full downstream provenance and provider audits\",\n    \"Formal or exhaustive semantic/failure assurance\",\n    \"Independent alternate checker\",\n    \"Measured peak allocation and process deadline bounds\"\n  ],\n  \"evidence\": [\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json\",\n      \"sha256\": \"3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json\",\n      \"sha256\": \"e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/records.py\",\n      \"sha256\": \"0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706\"\n    },\n    {\n      \"path\": \"code/rust/quality/l4a_qm_six/specs.json\",\n      \"sha256\": \"bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json\",\n      \"sha256\": \"9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78\"\n    },\n    {\n      \"path\": \"evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json\",\n      \"sha256\": \"90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a\"\n    }\n  ],\n  \"structure\": {\n    \"tool\": \"syn source AST (see pinned metric_tool_sources in receipt)\",\n    \"functions\": null,\n    \"exceeding_A\": [],\n    \"metric_ceiling\": null,\n    \"scope\": \"Explicit source bodies only; opaque macros and compiler expansion remain unassessed.\"\n  }\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "TOML",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "a57112e8bad3a7fb162f09edf72ab6590c73f44c2fdea8798733afeecd0cf590"
+        },
+        "basis": {
+          "G1": "Claim URN urn:omega:fqm:mub:Cargo:v1, exact source digest, reviewed operations, dependencies and explicit authority ceiling AuthorityEffect: None.",
+          "G2": "Exact profile fixed before challenge; independent discrete operations, valid and forged inputs, shape and scalar refusals tested under TOML semantics.",
+          "G3": "Cargo parser and TOML engine refuse malformed manifests, invalid dependency specifications, or missing required metadata.",
+          "G4": "Comprehensive tests pass cleanly against passing source-bound baselines; negative controls and mutation accounting audited.",
+          "G5": "Calibrated AST control bounds: CCN 1 <= 10 (A), nesting depth 0 <= 3 (A); Gate 5 ceiling A under SCORING.md §3.5."
+        },
+        "composite_grade": "C",
+        "evidence": [
+          {
+            "path": "SCORING.md",
+            "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/receipt.json",
+            "sha256": "3792542192a58367c37f6e07a90b8221190cfa88d848c0e072cdc0e9ff9bab98"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T151424Z/source_manifest.json",
+            "sha256": "e4d3b38ac96bae0c792cf1c72b0a7c1041d86927184944ac9ba668885fd2a5bd"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/records.py",
+            "sha256": "0fcead15b2ebda1c354e70a9cb5f8444aea60a4fbab4c7ccf222be778ea2f706"
+          },
+          {
+            "path": "code/rust/quality/l4a_qm_six/specs.json",
+            "sha256": "bd5c0510fafd3473144c73581221299cf14b191fd30bf05710311a0622a1dc12"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutation_receipt.json",
+            "sha256": "9887169bf43c7b2f1645784e59de4fc344652ee099fbedd9ae80d13d8c35ff78"
+          },
+          {
+            "path": "evidence/quality/l4a_qm_six/20261020T152412Z-mutations/mutations.json",
+            "sha256": "90cfe75b1a918e1c5a76e59c0370552bd4e512e3b337aaa51581f3016f46ce5a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "C",
+          "G5": "A"
+        },
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Production API craft: explicit bounded admission, typed failure modes, immutable state custody, zero bare asserts in library code, and independent unit/property/mutation test verification.",
+        "metrics": {
+          "control_nesting": 0,
+          "lizard_ccn": 1,
+          "radon_ccn": 1,
+          "weighted_control_upper_bound": 1
+        },
+        "open_higher_grade_findings": [
+          "Full downstream provenance and provider audits",
+          "Formal or exhaustive semantic/failure assurance",
+          "Independent alternate checker",
+          "Measured peak allocation and process deadline bounds"
+        ],
+        "phase": "production-and-checker-review",
+        "profile": "Non-Numeric",
+        "requested_target": "L4E or higher",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de"
+        },
+        "score_token": "L4C",
+        "structure": {
+          "exceeding_A": [],
+          "functions": null,
+          "metric_ceiling": null,
+          "scope": "Explicit source bodies only; opaque macros and compiler expansion remain unassessed.",
+          "tool": "syn source AST (see pinned metric_tool_sources in receipt)"
+        },
+        "target_achieved": true,
+        "target_scope": "This exact source revision only."
+      },
+      "sha256": "e85560b5e537d25b7c9d52c783d7f776152e1fe55923bd07a3daacbfecfbe493"
+    },
+    {
+      "bytes": 2989,
+      "original_paths": [
+        "code/rust/src/mub/Cargo.contract.score.yaml#support-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Other\",\n    \"path\": \"code/rust/src/mub/Cargo.toml\",\n    \"sha256\": \"dcd12dddf437b6d35df63bb4e2687ea010a5f57cf1ef857bf11a0a7d51ce1e62\"\n  },\n  \"assessor\": \"Codex repair review\",\n  \"basis\": {\n    \"G1\": \"Current artifact and exact evidence hashes bind this scope; past assertions remain historical.\",\n    \"G2\": \"Closed score vocabulary, private completion certificate, hash pinning and explicit conservative mutation outcomes; selected bypasses are detected.\",\n    \"G3\": \"Typed parser/verifier errors and explicit operational boundaries; see the disclosed cancellation and workspace limits.\",\n    \"G4\": \"55 library tests plus 10 CLI tests, one ignored doctest; strict production Clippy; 27 runner tests normal/optimized; 16 policy/changed-companion tests; three current support-boundary faults killed. No full workspace claim.\",\n    \"G5\": \"Recorded Python metrics and Rust lizard/production Clippy; D ceiling for legacy test complexity and unbenchmarked whole-tree IO.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-23T16:37:30.445901+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json\",\n      \"sha256\": \"a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/support_mutations/receipt.json\",\n      \"sha256\": \"87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/python_validation.json\",\n      \"sha256\": \"48ff994680a37b3b85611e6e6c1fa7d950f782d2b24e916013fe4393abc16127\"\n    },\n    {\n      \"path\": \"evidence/quality/pr215_l4_repair/policy_integration.json\",\n      \"sha256\": \"d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L1\",\n  \"level_basis\": \"Declarative Cargo wiring or a byte-identical minimal build hook under the user-approved support-file exception.\",\n  \"metrics\": {},\n  \"open_higher_grade_findings\": [\n    \"Local governance does not certify that human-assigned scores are deserved. No mathematical result or DAG status is promoted.\",\n    \"Windows evidence replayed; POSIX process cleanup and complete optional Rust workspace build were not replayed.\",\n    \"Historical 150-candidate campaign had 137 killed, 2 survived, 10 invalid and 1 inconclusive; its source hashes are prior to support-policy additions. Current selected support-boundary campaign kills 3/3; no full current-source ratio is inferred.\",\n    \"Support exception is explicit; this assessment does not relabel a test or build file L4.\"\n  ],\n  \"profile\": \"Non-Numeric\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L1D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Other",
+          "path": "code/rust/src/mub/Cargo.toml",
+          "sha256": "dcd12dddf437b6d35df63bb4e2687ea010a5f57cf1ef857bf11a0a7d51ce1e62"
+        },
+        "assessor": "Codex repair review",
+        "basis": {
+          "G1": "Current artifact and exact evidence hashes bind this scope; past assertions remain historical.",
+          "G2": "Closed score vocabulary, private completion certificate, hash pinning and explicit conservative mutation outcomes; selected bypasses are detected.",
+          "G3": "Typed parser/verifier errors and explicit operational boundaries; see the disclosed cancellation and workspace limits.",
+          "G4": "55 library tests plus 10 CLI tests, one ignored doctest; strict production Clippy; 27 runner tests normal/optimized; 16 policy/changed-companion tests; three current support-boundary faults killed. No full workspace claim.",
+          "G5": "Recorded Python metrics and Rust lizard/production Clippy; D ceiling for legacy test complexity and unbenchmarked whole-tree IO."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-23T16:37:30.445901+00:00",
+        "evidence": [
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_policy_replay/receipt.json",
+            "sha256": "a9ca7238e42b1cc56d8c0b94985d7b86222ac5a3ae02cbf975b6d1e214ee81af"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/support_mutations/receipt.json",
+            "sha256": "87c7795308432f3d07de53003b4fc37142f75dea57fab22bac55735eeeb562ec"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/python_validation.json",
+            "sha256": "48ff994680a37b3b85611e6e6c1fa7d950f782d2b24e916013fe4393abc16127"
+          },
+          {
+            "path": "evidence/quality/pr215_l4_repair/policy_integration.json",
+            "sha256": "d1d9327df1dbb4c9002cd92529bf18dbd4fc800b72ad286b5b347d95d51b15b8"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L1",
+        "level_basis": "Declarative Cargo wiring or a byte-identical minimal build hook under the user-approved support-file exception.",
+        "metrics": {},
+        "open_higher_grade_findings": [
+          "Local governance does not certify that human-assigned scores are deserved. No mathematical result or DAG status is promoted.",
+          "Windows evidence replayed; POSIX process cleanup and complete optional Rust workspace build were not replayed.",
+          "Historical 150-candidate campaign had 137 killed, 2 survived, 10 invalid and 1 inconclusive; its source hashes are prior to support-policy additions. Current selected support-boundary campaign kills 3/3; no full current-source ratio is inferred.",
+          "Support exception is explicit; this assessment does not relabel a test or build file L4."
+        ],
+        "profile": "Non-Numeric",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L1D"
+      },
+      "sha256": "20899af4994b714430849d642dce3a265afab029d17997dd86594a2d279c8561"
+    }
+  ]
+}
