@@ -7,11 +7,11 @@ Implements the strict evidence-state and section-classification contracts:
      - `prose_referenced`: tracked doc_refs exist in the Git snapshot.
      - `lean_source_present`: `lean_file` exists in the Git snapshot.
      - `lean_receipt_verified`: `receipt_json` (or relocated target) exists in the Git snapshot
-       AND is verified (`lean_4.receipt_verified` in audit OR valid `"status": "PASS"` / `"verified": true` in receipt JSON).
+       and the verified receipt binds the source and its recorded imports at that revision.
      - `rust_check_registered`: `rust_checks` path(s) exist in the Git snapshot.
      - `rust_execution_recorded`: gated receipt exists in the Git snapshot (`status: MUTATION_EXECUTION_VERIFIED` or `EXECUTION_RECORDED` or Python historical receipt).
      - `rust_current_receipt`: gated receipt bindings match current inputs (`gated_execution_summary` in `{"VERIFIED", "INDEPENDENTLY_REPLAYED"}`).
-     - `rust_independently_replayed`: gated receipt has verified independent replay (`gated_execution_summary == "INDEPENDENTLY_REPLAYED"` or `independent_replay.agrees == true`).
+     - `rust_independently_replayed`: gated receipt has verified independent replay in the per-check audit rows for those same inputs.
      - `automated_tripartite_classification`: preserved in its own field (`PERFECTED`, `CONDITIONALLY_PERFECTED`, `NON_PERFECTED`), NEVER conflated with `human_reviewed`.
      - `human_reviewed`: attached ONLY when an explicit `human_review_record` (with `reviewer`, `reviewed_version`, `scope`, and `review_record`) is present on the node.
 2. Modeling separation of derivation vs. discharge vs. motivation:
@@ -29,7 +29,14 @@ import json
 import re
 import subprocess
 from collections import defaultdict
+from contextlib import contextmanager
+from functools import cache
 from pathlib import Path
+
+
+def file_sha256(path: Path) -> str:
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
 
 
 def slugify(text: str) -> str:
@@ -72,6 +79,7 @@ def resolve_evidence_state(
     tracked_set: set,
     reloc_map: dict,
     git_json_loader,
+    source_digest,
 ) -> dict:
     """Single source of truth for evidence state and permitted verification labels across
     exporter, result cards, inference steps, and packet warnings.
@@ -92,19 +100,22 @@ def resolve_evidence_state(
     actual_rec = reloc_map.get(raw_rec, raw_rec) if raw_rec else None
     lean_receipt_present = bool(actual_rec and actual_rec in tracked_set)
 
-    # Check if Lean receipt is actually verified (either via tripartite audit or by inspecting the receipt JSON in Git)
+    def matches(path, expected):
+        path = reloc_map.get(path, path)
+        return isinstance(expected, str) and path in tracked_set and source_digest(path) == expected
+
     lean_receipt_verified = False
     if lean_source_present and lean_receipt_present:
-        if lean_af.get("receipt_verified") is True and lean_af.get("zero_sorry") is True:
-            lean_receipt_verified = True
-        elif not an:
-            rec_data = git_json_loader(actual_rec)
-            if isinstance(rec_data, dict) and (
-                rec_data.get("status") in {"PASS", "VERIFIED", "LEAN4_VERIFIED"}
-                or rec_data.get("verified") is True
-                or rec_data.get("zero_sorry") is True
-            ):
-                lean_receipt_verified = True
+        record = git_json_loader(actual_rec) or {}
+        imports = record.get("import_closure", record.get("direct_imports", {}))
+        lean_receipt_verified = (
+            record.get("verified") is True
+            and record.get("source") == lean_file
+            and matches(lean_file, record.get("source_sha256"))
+            and isinstance(imports, dict)
+            and all(matches(path, expected) for path, expected in imports.items())
+            and (not lean_af or (lean_af.get("receipt_verified") is True and lean_af.get("zero_sorry") is True))
+        )
 
     registered_rust_paths = arts.get("rust_checks", [])
     existing_rust_checks = [r for r in registered_rust_paths if r in tracked_set]
@@ -116,47 +127,40 @@ def resolve_evidence_state(
     gated_checks = mech_af.get("gated_checks") or an.get("gated_checks", [])
     gated_receipts = [g.get("receipt") for g in gated_checks if g.get("receipt") and g.get("receipt") in tracked_set]
 
-    # Always inspect current/v2/, current/, and root gated_execution_receipts for existing_rust_checks
-    # so newly recorded or independently replayed current/v2/ receipts are detected accurately
-    for rc in existing_rust_checks:
-        stem = Path(rc).stem
-        for cand_rec in (
-            f"dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/{stem}.json",
-            f"dag/derivations/integration/verification/evidence/gated_execution_receipts/current/{stem}.json",
-            f"dag/derivations/integration/verification/evidence/gated_execution_receipts/{stem}.json",
-        ):
-            if cand_rec in tracked_set:
-                if cand_rec not in gated_receipts:
-                    gated_receipts.append(cand_rec)
-                rec_obj = git_json_loader(cand_rec)
-                if isinstance(rec_obj, dict):
-                    st = rec_obj.get("status", "")
-                    res_val = rec_obj.get("result", "")
-                    rep = rec_obj.get("independent_replay", {})
-                    if (st == "MUTATION_EXECUTION_VERIFIED" or res_val == "PASS") and rep.get("agrees") is True:
-                        gated_summary = "INDEPENDENTLY_REPLAYED"
-                    elif (
-                        st in {"MUTATION_EXECUTION_VERIFIED", "EXECUTION_RECORDED"}
-                        or (res_val == "PASS" and rec_obj.get("exit_code") == 0 and "/current/" in cand_rec)
-                    ) and gated_summary != "INDEPENDENTLY_REPLAYED":
-                        gated_summary = "VERIFIED"
-                    elif (
-                        st == "RECORDED_UNDER_PYTHON"
-                        or (res_val == "PASS" and "/current/" not in cand_rec)
-                    ) and gated_summary not in {"VERIFIED", "INDEPENDENTLY_REPLAYED"}:
-                        gated_summary = "RECORDED_UNDER_PYTHON"
-                break
-
-    rust_execution_recorded = bool(
-        gated_receipts
-        and gated_summary in {"INDEPENDENTLY_REPLAYED", "VERIFIED", "RECORDED_UNDER_PYTHON", "STALE"}
-    )
-    rust_current_receipt = bool(
-        gated_receipts and gated_summary in {"INDEPENDENTLY_REPLAYED", "VERIFIED"}
-    )
-    rust_independently_replayed = bool(
-        gated_receipts and gated_summary == "INDEPENDENTLY_REPLAYED"
-    )
+    # The Rust audit checks the suite's expected input set, run counts and command.
+    # Bind its positive rows to this Git snapshot before exporting a current label.
+    rust_execution_recorded = bool(gated_receipts)
+    rust_current_receipt = False
+    rust_independently_replayed = False
+    if gated_summary in {"VERIFIED", "INDEPENDENTLY_REPLAYED"} and gated_checks:
+        current = []
+        replayed = []
+        for row in gated_checks:
+            path, check = row.get("receipt"), row.get("check")
+            record = (git_json_loader(path) or {}) if path in tracked_set else {}
+            bindings = record.get("bound_sha256", {})
+            recorded_check = record.get("check")
+            valid = (
+                row.get("status") == "MUTATION_EXECUTION_VERIFIED"
+                and row.get("commit_binding") == "MATCH"
+                and check in existing_rust_checks
+                and isinstance(recorded_check, str)
+                and isinstance(bindings, dict)
+                and recorded_check in bindings
+                and nid in record.get("nodes", [])
+                and record.get("schema") == "omega_codex.gated_execution_receipt/2"
+                and record.get("result") == "PASS"
+                and record.get("exit_code") == 0 and record.get("tests_run", 0) > 0
+                and all(record.get(key) == 0 for key in ("errors", "failures", "skipped"))
+                and all(matches(check if p == recorded_check else p, h) for p, h in bindings.items())
+            )
+            current.append(valid)
+            replayed.append(valid and row.get("attestation") == "INDEPENDENTLY_REPLAYED"
+                            and row.get("independent_replay", {}).get("agrees") is True)
+        rust_current_receipt = all(current)
+        rust_independently_replayed = all(replayed)
+        gated_summary = ("INDEPENDENTLY_REPLAYED" if rust_independently_replayed else
+                         "VERIFIED" if rust_current_receipt else "UNVERIFIED")
 
     # Human review requires an explicit human_review_record object with reviewer, reviewed_version, scope, review_record
     hr = n.get("human_review_record")
@@ -175,7 +179,7 @@ def resolve_evidence_state(
         ver_types.append("reported_by_source")
     if lean_receipt_verified:
         ver_types.append("formally_checked")
-    if rust_source_or_check_registered := rust_check_registered:
+    if rust_check_registered:
         ver_types.append("rust_check_registered")
     if rust_execution_recorded:
         ver_types.append("execution_recorded")
@@ -1078,21 +1082,51 @@ def main():
         ["git", "rev-parse", args.revision], cwd=repo_root, text=True
     ).strip()
 
-    # Load DAG, tripartite audit, and relocations if present in repo (gracefully handle small test fixture repos!)
-    def git_show_json(rel_p: str, default_val=None):
-        try:
-            raw = subprocess.check_output(
-                ["git", "show", f"{commit_sha}:{rel_p}"],
-                cwd=repo_root,
-                stderr=subprocess.DEVNULL,
-            ).decode("utf-8")
-            return json.loads(raw)
-        except Exception:
-            return default_val
+    with snapshot_blobs(repo_root, commit_sha) as (blobs, read_blob):
+        export_snapshot(args, out_dir, commit_sha, blobs, read_blob)
 
-    dag = git_show_json("dag/derivation_dag.json", {"nodes": [], "edges": []})
-    audit = git_show_json("dag/tripartite_correspondence_audit.json", {"nodes": []})
-    reloc_map = git_show_json("dag/derivations/lean_receipt_relocations.json", {})
+
+@contextmanager
+def snapshot_blobs(repo_root, revision):
+    entries = subprocess.check_output(["git", "ls-tree", "-rz", revision], cwd=repo_root)
+    blobs = {}
+    for entry in entries.split(b"\0"):
+        if entry:
+            meta, path = entry.split(b"\t", 1)
+            _, kind, oid = meta.split()
+            if kind == b"blob":
+                blobs[path.decode("utf-8")] = oid
+    with subprocess.Popen(["git", "cat-file", "--batch"], cwd=repo_root,
+                          stdin=subprocess.PIPE, stdout=subprocess.PIPE) as process:
+        def read_blob(path):
+            oid = blobs[path]
+            process.stdin.write(oid + b"\n")
+            process.stdin.flush()
+            got, kind, size = process.stdout.readline().split()
+            data = process.stdout.read(int(size))
+            if got != oid or kind != b"blob" or len(data) != int(size) or process.stdout.read(1) != b"\n":
+                raise ValueError(f"Invalid Git blob response for {path}")
+            return data
+        try:
+            yield blobs, read_blob
+        finally:
+            process.stdin.close()
+
+
+def export_snapshot(args, out_dir, commit_sha, blobs, read_blob):
+    @cache
+    def git_show_json(path):
+        return json.loads(read_blob(path)) if path in blobs else None
+
+    @cache
+    def source_digest(path):
+        return hashlib.sha256(read_blob(path)).hexdigest()
+
+    dag = git_show_json("dag/derivation_dag.json")
+    if not isinstance(dag, dict) or not isinstance(dag.get("nodes"), list):
+        raise ValueError("Snapshot lacks a valid dag/derivation_dag.json")
+    audit = git_show_json("dag/tripartite_correspondence_audit.json") or {}
+    reloc_map = git_show_json("dag/derivations/lean_receipt_relocations.json") or {}
 
     nodes_by_id = {n["id"]: n for n in dag.get("nodes", [])}
     audit_by_id = {n["id"]: n for n in audit.get("nodes", [])}
@@ -1136,20 +1170,9 @@ def main():
             for orig in reloc_rev.get(r, []):
                 file_owners[orig].add(nid)
 
-    # Enumerate all tracked files at commit_sha
-    ls_out = subprocess.check_output(
-        ["git", "ls-tree", "-r", "-z", commit_sha],
-        cwd=repo_root,
-    ).decode("utf-8")
-
-    tracked_set = set()
+    tracked_set = set(blobs)
     target_entries = []
-    for entry in ls_out.split("\0"):
-        if not entry:
-            continue
-        meta, path = entry.split("\t", 1)
-        _, _, blob_sha = meta.split(" ")
-        tracked_set.add(path)
+    for path, blob_sha in blobs.items():
         p_low = path.lower()
         if path.startswith("dag/derivations/") and p_low.endswith(".md"):
             target_entries.append((path, blob_sha))
@@ -1170,20 +1193,15 @@ def main():
             in_edges=in_edges,
             tracked_set=tracked_set,
             reloc_map=reloc_map,
-            git_json_loader=lambda p: git_show_json(p, None),
+            git_json_loader=git_show_json,
+            source_digest=source_digest,
         )
         for nid in nodes_by_id
     }
 
-    path_bytes = {}
-    path_sha256 = {}
-    sha_to_paths = defaultdict(list)
-    for path, _ in target_entries:
-        raw = subprocess.check_output(["git", "show", f"{commit_sha}:{path}"], cwd=repo_root)
-        path_bytes[path] = raw
-        h = hashlib.sha256(raw).hexdigest()
-        path_sha256[path] = h
-        sha_to_paths[h].append(path)
+    paths_by_blob = defaultdict(list)
+    for path, blob in target_entries:
+        paths_by_blob[blob].append(path)
 
     sections_path = out_dir / "vertex_ai_sections.jsonl"
     chunks_path = out_dir / "vertex_ai_chunks.jsonl"
@@ -1204,14 +1222,14 @@ def main():
         sections_path.open("w", encoding="utf-8", newline="\n") as sec_f,
         chunks_path.open("w", encoding="utf-8", newline="\n") as chk_f,
     ):
-        for path, _ in target_entries:
-            raw = path_bytes[path]
-            h = path_sha256[path]
+        for path, blob in target_entries:
+            raw = read_blob(path)
+            h = hashlib.sha256(raw).hexdigest()
             owners = sorted(file_owners.get(path, set()))
             source_category, role, edition, file_status, disposition = classify_source_file(path, owners, nodes_by_id)
             category_counts[source_category] += 1
 
-            dup_group = sha_to_paths[h]
+            dup_group = paths_by_blob[blob]
             canonical_dup = dup_group[0]
             alias_target = None
             if path != canonical_dup:
@@ -1509,10 +1527,10 @@ def main():
                 r["exclusion_reason"] or "",
             ])
 
-    sec_sha = hashlib.sha256(sections_path.read_bytes()).hexdigest()
-    chk_sha = hashlib.sha256(chunks_path.read_bytes()).hexdigest()
-    crd_sha = hashlib.sha256(cards_path.read_bytes()).hexdigest()
-    man_sha = hashlib.sha256(manifest_jsonl_path.read_bytes()).hexdigest()
+    sec_sha = file_sha256(sections_path)
+    chk_sha = file_sha256(chunks_path)
+    crd_sha = file_sha256(cards_path)
+    man_sha = file_sha256(manifest_jsonl_path)
     summary = {
         "snapshot_revision": commit_sha,
         "declared_input_scope": (

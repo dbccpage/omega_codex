@@ -201,7 +201,8 @@ class TestExporterAndResearchMemory(unittest.TestCase):
                 in_edges=in_edges,
                 tracked_set=tracked_set,
                 reloc_map={},
-                git_json_loader=lambda _: None,
+                git_json_loader=lambda _: {"verified": True, "source": "lean4/Verified.lean", "source_sha256": "a" * 64},
+                source_digest=lambda _: "a" * 64,
             )
             for nid in nodes_by_id
         }
@@ -250,6 +251,39 @@ class TestExporterAndResearchMemory(unittest.TestCase):
         self.assertEqual(c_der02["motivation_links"][0]["kind"], "motivates_bridge")
         self.assertEqual(c_der02["inference_steps"][0]["jointly_required_premises"], [])
 
+    def test_stale_or_unbound_receipts_do_not_promote_a_card(self):
+        node_id = "DER-1"
+        check, receipt, lean, proof = "suite.rs", "run.json", "A.lean", "proof.json"
+        digest = "1" * 64
+        audited = {"check": check, "receipt": receipt, "status": "MUTATION_EXECUTION_VERIFIED",
+                   "commit_binding": "MATCH", "attestation": "SELF_REPORTED_RECEIPT"}
+        mechanism = {"gated_execution_status": "VERIFIED", "gated_checks": [audited]}
+        run = {"schema": "omega_codex.gated_execution_receipt/2", "nodes": [node_id], "check": check,
+               "result": "PASS", "exit_code": 0, "tests_run": 1, "errors": 0, "failures": 0, "skipped": 0,
+               "bound_sha256": {check: digest}}
+        lean_record = {"verified": True, "source": lean, "source_sha256": digest}
+        records = {proof: lean_record, receipt: run}
+        inputs = {check: digest, lean: digest}
+        def state():
+            return exporter_mod.resolve_evidence_state(
+                node_id, {node_id: {"artifacts": {"lean_file": lean, "receipt_json": proof, "rust_checks": [check]}}},
+                {node_id: {"facets": {"mechanization": mechanism}}}, {}, {check, receipt, lean, proof}, {},
+                records.get, inputs.get,
+            )
+        self.assertTrue(state()["rust_current_receipt"])
+        self.assertTrue(state()["lean_receipt_verified"])
+        self.assertFalse(state()["rust_independently_replayed"])
+        inputs[check] = "2" * 64
+        inputs[lean] = "2" * 64
+        self.assertFalse(state()["rust_current_receipt"])
+        self.assertFalse(state()["lean_receipt_verified"])
+        inputs[check] = digest
+        mechanism["gated_execution_status"] = "UNVERIFIED"
+        self.assertFalse(state()["rust_current_receipt"])
+        mechanism["gated_execution_status"] = "VERIFIED"
+        run["bound_sha256"] = {}
+        self.assertFalse(state()["rust_current_receipt"])
+
     def test_finding_2_snapshot_resolution_and_atomic_import_validation(self):
         """Review Finding #2:
         - Unknown snapshot prefix raises ValueError (no silent fallback to latest).
@@ -288,7 +322,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             exp_dir = tmp / "bad_export"
             exp_dir.mkdir()
             bad_card = json.dumps({"result_id": "DER-01", "snapshot_revision": "WRONG-REVISION"}) + "\n"
-            (exp_dir / "result_cards.jsonl").write_text(bad_card, encoding="utf-8")
+            (exp_dir / "result_cards.jsonl").write_bytes(bad_card.encode("utf-8"))
             (exp_dir / "vertex_ai_sections.jsonl").write_text("", encoding="utf-8")
             (exp_dir / "vertex_ai_chunks.jsonl").write_text("", encoding="utf-8")
             (exp_dir / "vertex_ai_manifest.jsonl").write_text("", encoding="utf-8")
@@ -672,15 +706,19 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             (tmp / "code/rust").mkdir(parents=True)
 
             # Create real tracked Lean file, Lean receipt, Rust checks, and gated execution receipt
-            (tmp / "lean4/Alpha.lean").write_text("theorem three_window_frustrated_parity_obstruction : True := trivial\n", encoding="utf-8")
+            (tmp / "lean4/Alpha.lean").write_bytes(b"theorem three_window_frustrated_parity_obstruction : True := trivial\n")
             (tmp / "dag/derivations/01_test/alpha_lean_receipt.json").write_text(
-                json.dumps({"status": "PASS", "verified": True, "zero_sorry": True}),
+                json.dumps({"verified": True, "source": "lean4/Alpha.lean", "source_sha256": hashlib.sha256((tmp / "lean4/Alpha.lean").read_bytes()).hexdigest()}),
                 encoding="utf-8",
             )
             for i in range(1, 7):
-                (tmp / f"code/rust/test_{i}.rs").write_text(f"#[test] fn t_{i}() {{}}\n", encoding="utf-8")
+                (tmp / f"code/rust/test_{i}.rs").write_bytes(f"#[test] fn t_{i}() {{}}\n".encode())
             (tmp / "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_1.json").write_text(
-                json.dumps({"status": "MUTATION_EXECUTION_VERIFIED", "independent_replay": {"agrees": True}}),
+                json.dumps({
+                    "schema": "omega_codex.gated_execution_receipt/2", "nodes": ["DER-52"], "result": "PASS",
+                    "check": "code/rust/test_1.rs", "tests_run": 1, "skipped": 0, "exit_code": 0, "errors": 0, "failures": 0,
+                    "bound_sha256": {"code/rust/test_1.rs": hashlib.sha256((tmp / "code/rust/test_1.rs").read_bytes()).hexdigest()},
+                }),
                 encoding="utf-8",
             )
 
@@ -814,6 +852,19 @@ class TestExporterAndResearchMemory(unittest.TestCase):
                     {"from": "DER-52", "to": "OWE-51", "kind": "motivates_bridge", "reason": "Motivates OWE-51"},
                 ],
             }
+            audit_row = {
+                "id": "DER-52",
+                "facets": {"mechanization": {
+                    "gated_execution_status": "VERIFIED",
+                    "gated_checks": [{
+                        "check": "code/rust/test_1.rs", "commit_binding": "MATCH",
+                        "receipt": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_1.json",
+                        "status": "MUTATION_EXECUTION_VERIFIED", "attestation": "INDEPENDENTLY_REPLAYED",
+                        "independent_replay": {"agrees": True},
+                    }],
+                }},
+            }
+            (tmp / "dag/tripartite_correspondence_audit.json").write_text(json.dumps({"nodes": [audit_row]}), encoding="utf-8")
             (tmp / "dag/derivation_dag.json").write_text(json.dumps(mini_dag), encoding="utf-8")
 
             mixed_md = (
@@ -857,7 +908,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             out1 = tmp / "export1"
             subprocess.run(
                 [
-                    "python3",
+                    sys.executable,
                     str(EXPORTER_SCRIPT),
                     "--repo-root",
                     str(tmp),
@@ -910,7 +961,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
 
             def run_mem(*cli_args):
                 out = subprocess.check_output(
-                    ["python3", str(MEMORY_SCRIPT), "--db", str(fixture_db), *cli_args],
+                    [sys.executable, str(MEMORY_SCRIPT), "--db", str(fixture_db), *cli_args],
                     cwd=tmp,
                     text=True,
                 )
@@ -994,7 +1045,7 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             out2 = tmp / "export2"
             subprocess.run(
                 [
-                    "python3",
+                    sys.executable,
                     str(EXPORTER_SCRIPT),
                     "--repo-root",
                     str(tmp),

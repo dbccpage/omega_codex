@@ -261,12 +261,16 @@ def _validate_export_bundle(export_dir: Path) -> tuple[dict, str, Path, Path, Pa
     ]
     for fpath, sha_key in sha_checks:
         expected_sha = summary.get(sha_key)
-        if expected_sha:
-            actual_sha = hashlib.sha256(fpath.read_bytes()).hexdigest()
-            if actual_sha != expected_sha:
-                raise ValueError(
-                    f"SHA-256 mismatch for {fpath.name}: summary {sha_key}={expected_sha}, actual={actual_sha}"
-                )
+        if not isinstance(expected_sha, str) or not re.fullmatch(r"[0-9a-f]{64}", expected_sha):
+            raise ValueError(f"Missing or invalid {sha_key}")
+        with fpath.open("rb") as stream:
+            actual_sha = hashlib.file_digest(stream, "sha256").hexdigest()
+        if actual_sha != expected_sha:
+            raise ValueError(f"SHA-256 mismatch for {fpath.name}: expected {expected_sha}, actual={actual_sha}")
+
+    for key in ("total_result_cards", "total_exported_sections", "total_exported_chunks", "manifest_rows"):
+        if type(summary.get(key)) is not int or summary[key] < 0:
+            raise ValueError(f"Missing or invalid {key}")
 
     return summary, snap, cards_file, sec_file, chk_file, man_file
 
@@ -1325,7 +1329,11 @@ def cmd_build_packet(
             final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
 
         if final_tokens > token_budget:
-            prelim_status = "INSUFFICIENT_CONTEXT_BUDGET" if not included_cards else "PARTIAL_BUDGET_TRUNCATED"
+            final_pkt = render_packet([], {}, [], [], [], [], "INSUFFICIENT_CONTEXT_BUDGET", 0)
+            final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
+            if final_tokens > token_budget:
+                raise ValueError(f"Packet envelope requires at least {final_tokens} estimated tokens")
+            prelim_status = "INSUFFICIENT_CONTEXT_BUDGET"
 
         final_pkt["budget_status"] = prelim_status
         final_pkt["estimated_tokens_used"] = final_tokens

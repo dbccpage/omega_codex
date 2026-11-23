@@ -4,9 +4,9 @@
 - **Place in the Derivation**: Rung 1 open bridge obligation (`OWE-05`)
 - **Canonical Reading Entry**: [`dag/derivations/owe_05_occurrence_license/README.md`](README.md)
 - **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `owe_05_occurrence_license/README.md` for `OWE-05`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `campaign.md`)
-- **Primary DAG Claims Covered**: 1 (`OWED`: 1; status details: `OPEN_PROOF_OBLIGATION`: 1)
+- **Primary DAG Claims Covered**: 2 (one derived result and one open obligation)
 
-## File Inventory Summary
+## File inventory before the edge-without-nodes addition
 
 ### Role Breakdown
 
@@ -57,3 +57,16 @@ Every claim assigned primarily to `dag/derivations/owe_05_occurrence_license/` i
   - **Dossier / source references**: `dag/derivations/01_pregenesis/foundation_notes/research_map.md`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`pg_r_gap_diamond_to_root_terms`) plus a source-bound verification receipt.
+
+
+### DER-9167 · An edge without nodes
+
+**Statement.** A supplied occurrence has two formal positions. Within-occurrence equality is invariant under exchange, and every locally distinct filling gives the same answers. Two disjoint edges on four occupants and a path on three agree on every such question. Only the path has a shared end. No predicate of the complete local answer table classifies touching in every locally distinct filling. An inhabited occurrence index also excludes a filling on the empty vertex type. OWE-05 remains open for the binding and coverage of a received mark.
+
+**Holds On (Terms).** `S0_lean_core_host`, supplied by OWE-01.
+
+**Discharges / Extends.** The construction uses DER-9140. Its comparison motivates OWE-05, which remains open.
+
+**Counterexamples / Excluded Scope.** A path and two disjoint edges agree on the complete table of within-occurrence equality questions. They differ on the existence of a shared end.
+
+**Lean / Rust / Receipt Pointers.** The registered Lean module has seven theorems, including `no_local_junction_classifier`. [Derivation](edge_without_nodes/README.md) · [Lean module](../../../lean4/WitnessedDifference/EdgeWithoutNodes.lean) · [Source-bound receipt](edge_without_nodes/lean.json)
