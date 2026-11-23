@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-23T00:51:39Z",
+  "generated_at_utc": "2026-11-23T02:45:19Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,13 +10,13 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "ba488eb37299d72e601d72064328342f37a3c270569fa0860c520332222cd234",
+  "readme_sha256": "f5b16be5ea02b2f422e36f4251c722f6558891d4acdaf775caae0033e386e28a",
   "totals": {
     "module_count": 7,
-    "theorem_count": 201,
-    "axiom_free_theorem_count": 130,
-    "propext_only_theorem_count": 46,
-    "propext_and_quot_sound_theorem_count": 25,
+    "theorem_count": 200,
+    "axiom_free_theorem_count": 131,
+    "propext_only_theorem_count": 43,
+    "propext_and_quot_sound_theorem_count": 26,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
   },
@@ -1224,32 +1224,23 @@
     {
       "module": "PreregisteredTabletopSeal",
       "source_path": "experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
-      "sha256": "c511773013f5e3392aaca37792d892658da8648e9a2ad5c9f1d352421bf83b45",
+      "sha256": "235c549acd3d2b3b8b2b689d3584fa95d6fc8517a1b0c11195116ecddf66f247",
       "command": "lean experiments/chalmers/lean4/PreregisteredTabletopSeal.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 35,
+      "theorem_count": 34,
       "theorems": [
-        "Chalmers.PreregisteredTabletopSeal.sealGate_iff",
-        "Chalmers.PreregisteredTabletopSeal.unsealAttribution_some_iff",
-        "Chalmers.PreregisteredTabletopSeal.unsealAttribution_rejects_defects",
-        "Chalmers.PreregisteredTabletopSeal.der16571_account_controls",
+        "Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata",
+        "Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater",
+        "Chalmers.PreregisteredTabletopSeal.sealGateScheduled_rejects_anchor_metadata_or_late_commit",
         "Chalmers.PreregisteredTabletopSeal.der16571_proxy_disagrees_and_answer_recovery",
-        "Chalmers.PreregisteredTabletopSeal.postselectionFree_iff",
-        "Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_defects",
-        "Chalmers.PreregisteredTabletopSeal.postselectionFree_fixture_controls",
-        "Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_and_empty_guard",
+        "Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_dropped_or_gap",
+        "Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_ge_two",
         "Chalmers.PreregisteredTabletopSeal.pairedZeroCov_iff",
-        "Chalmers.PreregisteredTabletopSeal.pairedZeroCov_rejects_empty_and_correlated",
-        "Chalmers.PreregisteredTabletopSeal.pairedZeroCov_fixture_controls",
-        "Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings",
-        "Chalmers.PreregisteredTabletopSeal.TrialArmGate_iff",
-        "Chalmers.PreregisteredTabletopSeal.TrialArmGate_seal_conditions",
-        "Chalmers.PreregisteredTabletopSeal.TrialArmGate_rejects_defects",
-        "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block",
-        "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_fixture_controls",
+        "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_residual_pair_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_cell_universal_rejection",
         "Chalmers.PreregisteredTabletopSeal.Opponent.seal_violation_rejected",
         "Chalmers.PreregisteredTabletopSeal.Opponent.retrospective_forgery_rejected",
         "Chalmers.PreregisteredTabletopSeal.Opponent.preregistered_dry_run_accepted",
@@ -1266,25 +1257,31 @@
         "Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_exact_counts",
         "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_leakage_rejected",
         "Chalmers.PreregisteredTabletopSeal.Opponent.blinded_replay_control_accepted",
-        "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts"
+        "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts",
+        "Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings",
+        "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block",
+        "Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked",
+        "Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator",
+        "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected",
+        "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected"
       ],
       "missing_axiom_prints": [],
       "disallowed_axioms": [],
       "axiom_census": [
         {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.sealGate_iff",
+          "theorem": "Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater",
           "axioms": []
         },
         {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.unsealAttribution_some_iff",
-          "axioms": []
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.unsealAttribution_rejects_defects",
-          "axioms": []
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.der16571_account_controls",
+          "theorem": "Chalmers.PreregisteredTabletopSeal.sealGateScheduled_rejects_anchor_metadata_or_late_commit",
           "axioms": []
         },
         {
@@ -1294,19 +1291,11 @@
           ]
         },
         {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.postselectionFree_iff",
+          "theorem": "Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_dropped_or_gap",
           "axioms": []
         },
         {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_defects",
-          "axioms": []
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.postselectionFree_fixture_controls",
-          "axioms": []
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_and_empty_guard",
+          "theorem": "Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_ge_two",
           "axioms": []
         },
         {
@@ -1314,45 +1303,13 @@
           "axioms": []
         },
         {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.pairedZeroCov_rejects_empty_and_correlated",
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_residual_pair_rejected",
           "axioms": []
         },
         {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.pairedZeroCov_fixture_controls",
-          "axioms": []
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings",
-          "axioms": []
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.TrialArmGate_iff",
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_cell_universal_rejection",
           "axioms": [
-            "propext"
-          ]
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.TrialArmGate_seal_conditions",
-          "axioms": [
-            "propext"
-          ]
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.TrialArmGate_rejects_defects",
-          "axioms": [
-            "propext"
-          ]
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block",
-          "axioms": [
-            "propext"
-          ]
-        },
-        {
-          "theorem": "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_fixture_controls",
-          "axioms": [
-            "propext"
+            "Quot.sound"
           ]
         },
         {
@@ -1422,27 +1379,52 @@
         {
           "theorem": "Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts",
           "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected",
+          "axioms": []
+        },
+        {
+          "theorem": "Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected",
+          "axioms": []
         }
       ],
       "print_axioms_stdout": [
-        "'Chalmers.PreregisteredTabletopSeal.sealGate_iff' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.unsealAttribution_some_iff' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.unsealAttribution_rejects_defects' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.der16571_account_controls' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.sealGateScheduled_rejects_anchor_metadata_or_late_commit' does not depend on any axioms",
         "'Chalmers.PreregisteredTabletopSeal.der16571_proxy_disagrees_and_answer_recovery' depends on axioms: [propext]",
-        "'Chalmers.PreregisteredTabletopSeal.postselectionFree_iff' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_defects' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.postselectionFree_fixture_controls' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_and_empty_guard' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_dropped_or_gap' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_ge_two' does not depend on any axioms",
         "'Chalmers.PreregisteredTabletopSeal.pairedZeroCov_iff' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.pairedZeroCov_rejects_empty_and_correlated' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.pairedZeroCov_fixture_controls' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.TrialArmGate_iff' depends on axioms: [propext]",
-        "'Chalmers.PreregisteredTabletopSeal.TrialArmGate_seal_conditions' depends on axioms: [propext]",
-        "'Chalmers.PreregisteredTabletopSeal.TrialArmGate_rejects_defects' depends on axioms: [propext]",
-        "'Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block' depends on axioms: [propext]",
-        "'Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_fixture_controls' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_residual_pair_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_cell_universal_rejection' depends on axioms: [Quot.sound]",
         "'Chalmers.PreregisteredTabletopSeal.Opponent.seal_violation_rejected' does not depend on any axioms",
         "'Chalmers.PreregisteredTabletopSeal.Opponent.retrospective_forgery_rejected' does not depend on any axioms",
         "'Chalmers.PreregisteredTabletopSeal.Opponent.preregistered_dry_run_accepted' does not depend on any axioms",
@@ -1459,7 +1441,15 @@
         "'Chalmers.PreregisteredTabletopSeal.Opponent.initial_word_exact_counts' does not depend on any axioms",
         "'Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_leakage_rejected' does not depend on any axioms",
         "'Chalmers.PreregisteredTabletopSeal.Opponent.blinded_replay_control_accepted' does not depend on any axioms",
-        "'Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts' does not depend on any axioms"
+        "'Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator' depends on axioms: [propext]",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected' does not depend on any axioms",
+        "'Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected' does not depend on any axioms"
       ]
     },
     {

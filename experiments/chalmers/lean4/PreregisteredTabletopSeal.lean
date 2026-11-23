@@ -1,16 +1,19 @@
 import Init
 
 /-!
-Preregistered Tabletop Commitment-Seal & Statistical Gate Calculus (`M5-Harness`).
+Preregistered Tabletop Commitment-Seal, `IssuedSchedule` Custody & Statistical Gate Calculus (`M5-Harness`).
 
-Consolidated from verified off-context swarm certificates (`evidence/m5_tabletop_seal_harness_swarm_receipt.json`):
+Consolidated from verified off-context swarm certificates (`evidence/m5_tabletop_seal_harness_swarm_receipt.json`)
+and hardened for Wave-1 review (`#521`):
 - Proposer (`01_proposer_fugu_ultra`, `fugu:fugu-ultra`, `resp-b6462ec82ffc`,
   `sha256:f48c888dbc3d5ec83fd5029156bac84aabbfee1127ee23ebe53134a5947323d6`)
 - Opponent (`02_opponent_openai_frontier`, `openai:gpt-6.2-sol`, `resp_0b47cc5a10e546aa016b0380b7653c87d2a75421752842336f`,
   `sha256:ab2f96d8fad9b2198a039342def05d4df9bd9b689f4104d3873ecd71a4d99366`)
 
-All results hold conditionally on their declared terms (`Terms`, `supplies_terms`, `holds_on`).
-All concrete witnesses are synthetic dry-run fixtures (`0` live human trials and `0` live hardware trials claimed).
+Scope on declared terms (`Terms`, `supplies_terms`, `holds_on`):
+- Certifies synthetic custody and hostile-regression checks against a supplied `IssuedSchedule`.
+- Independently hardware/clock-anchored live schedule issuance prior to review remains open.
+- Exactly `0` live human trials and `0` live hardware trials are claimed.
 -/
 
 namespace Chalmers.PreregisteredTabletopSeal
@@ -35,7 +38,7 @@ private theorem band_false_right {x y : Bool} (h : y = false) : (x && y) = false
   subst h
   cases x <;> rfl
 
-/-! ## 1. `DER-16571` Pre-Review Commitment Seal Ordering, Readback & Unsealing -/
+/-! ## 1. Protocol Arms, `IssuedSchedule` & Full-Tuple Commitment Digest Recomputation -/
 
 inductive Answer where
   | yes
@@ -44,15 +47,131 @@ inductive Answer where
   | noticedLater
   deriving DecidableEq
 
+/-- Scheduled response outcome admitted into the trial denominator (`DER-16571` + `AB-PHYS-09`).
+Validly pre-review committed `cannotTell` responses are admitted as `.undecidedCannotTell`
+(contributing `0` binary hits while remaining in the scheduled denominator `N`). -/
+inductive AdmissibleResponse where
+  | binary (val : Bool)
+  | undecidedCannotTell
+  deriving DecidableEq
+
+inductive TrialArm where
+  | mOrbPad
+  | cRimFresh
+  | sd04bShift
+  deriving DecidableEq
+
+inductive ProtocolId where
+  | qp03
+  | ch01
+  | sd04b
+  deriving DecidableEq
+
+def armProtocol : TrialArm → ProtocolId
+  | .mOrbPad => .qp03
+  | .cRimFresh => .ch01
+  | .sd04bShift => .sd04b
+
+def answerCode : Answer → Nat
+  | .yes => 1
+  | .no => 2
+  | .cannotTell => 3
+  | .noticedLater => 4
+
+def armCode : TrialArm → Nat
+  | .mOrbPad => 1
+  | .cRimFresh => 2
+  | .sd04bShift => 3
+
+/-- Canonical framed pre-image tuple for per-slot commitment digest recomputation. -/
+def frameCommitmentTuple (scheduleId scheduleDigest : Nat) (arm : TrialArm)
+    (speaker event blockId slotId commitTick salt : Nat) (ans : Answer) :
+    List Nat :=
+  [scheduleId, scheduleDigest, armCode arm, speaker, event, blockId, slotId,
+    commitTick, salt, answerCode ans]
+
+theorem frameCommitmentTuple_injective_metadata
+    {sid sdig : Nat} {arm : TrialArm}
+    {sp1 ev1 blk1 sl1 tk1 sa1 sp2 ev2 blk2 sl2 tk2 sa2 : Nat}
+    {ans1 ans2 : Answer}
+    (h :
+      frameCommitmentTuple sid sdig arm sp1 ev1 blk1 sl1 tk1 sa1 ans1 =
+      frameCommitmentTuple sid sdig arm sp2 ev2 blk2 sl2 tk2 sa2 ans2) :
+    sp1 = sp2 ∧ ev1 = ev2 ∧ blk1 = blk2 ∧ sl1 = sl2 ∧
+      tk1 = tk2 ∧ sa1 = sa2 ∧ ans1 = ans2 := by
+  unfold frameCommitmentTuple at h
+  injection h with _ h1
+  injection h1 with _ h2
+  injection h2 with _ h3
+  injection h3 with hsp h4
+  injection h4 with hev h5
+  injection h5 with hblk h6
+  injection h6 with hsl h7
+  injection h7 with htk h8
+  injection h8 with hsa h9
+  injection h9 with hans _
+  have hans' : ans1 = ans2 := by
+    cases ans1 <;> cases ans2 <;> first | rfl | cases hans
+  exact ⟨hsp, hev, hblk, hsl, htk, hsa, hans'⟩
+
+/-- Deterministic modular polynomial mixer over framed words for finite kernel custody checks. -/
+def polyMixMod (words : List Nat) : Nat :=
+  words.foldl (fun acc w => (acc * 131 + w + 1) % 1000000007) 5381
+
+/-- Deterministic per-slot salt derived from `(scheduleId, scheduleDigest, arm, blockId, speaker, event, slotId)`. -/
+def deriveSlotSalt (scheduleId scheduleDigest : Nat) (arm : TrialArm)
+    (blockId speaker event slotId : Nat) : Nat :=
+  polyMixMod [1001, scheduleId, scheduleDigest, armCode arm, blockId, speaker, event, slotId]
+
+/-- Recomputes the commitment digest over the full tuple
+`(scheduleId, scheduleDigest, arm, speaker, event, blockId, slotId, commitTick, salt, answer)`. -/
+def recomputeCommitmentDigest (scheduleId scheduleDigest : Nat) (arm : TrialArm)
+    (speaker event blockId slotId commitTick salt : Nat) (ans : Answer) : Nat :=
+  polyMixMod
+    (2002 :: frameCommitmentTuple scheduleId scheduleDigest arm
+      speaker event blockId slotId commitTick salt ans)
+
+structure SealAnchorRecord where
+  speaker : Nat
+  event : Nat
+  blockId : Nat
+  slotId : Nat
+  commitTick : Nat
+  salt : Nat
+  commitmentDigest : Nat
+  deriving DecidableEq
+
 structure SealedAccount where
   speaker : Nat
   event : Nat
+  blockId : Nat
+  slotId : Nat
   commitTick : Nat
   reviewTick : Nat
   sealedBeforeReview : Bool
   confirmedAtReadback : Bool
-  commitMatchesReveal : Bool
+  salt : Nat
+  commitmentDigest : Nat
   answer : Answer
+  deriving DecidableEq
+
+/-- Supplied preregistered schedule (`IssuedSchedule`) against which submissions are checked. -/
+structure IssuedSchedule where
+  scheduleId : Nat
+  scheduleDigest : Nat
+  arm : TrialArm
+  protocol : ProtocolId
+  expectedSpeaker : Nat
+  expectedEvent : Nat
+  blockId : Nat
+  plannedSlots : Nat
+  declaredFallbacks : List Nat
+  plannedHeldOutCells : List Nat
+  minPairsPerCell : Nat
+  plannedReportCells : List Nat
+  orbPadCases : List (Int × Int × Int)
+  rimReferenceTrace : List (Nat × Nat)
+  sd04bShiftPlan : List (Nat × Nat)
   deriving DecidableEq
 
 def answerBool : Answer → Option Bool
@@ -61,188 +180,149 @@ def answerBool : Answer → Option Bool
   | .cannotTell => none
   | .noticedLater => none
 
-/-- Pre-review seal gate on declared terms: speaker/event match, strict `commitTick < reviewTick`,
-`sealedBeforeReview`, `confirmedAtReadback`, and cryptographic reveal parity `commitMatchesReveal`. -/
-def sealGate (s e : Nat) (a : SealedAccount) : Bool :=
-  decide (a.speaker = s) && decide (a.event = e) &&
-    decide (a.commitTick < a.reviewTick) && a.sealedBeforeReview &&
-    a.confirmedAtReadback && a.commitMatchesReveal
+def answerAdmissible : Answer → Option AdmissibleResponse
+  | .yes => some (.binary true)
+  | .no => some (.binary false)
+  | .cannotTell => some .undecidedCannotTell
+  | .noticedLater => none
 
-def gateOpt (g : Bool) (o : Option Bool) : Option Bool :=
-  match g with
-  | true => o
-  | false => none
+def responseBinaryHit (resp : AdmissibleResponse) (target : Bool) : Nat :=
+  match resp with
+  | .binary b => if b == target then 1 else 0
+  | .undecidedCannotTell => 0
 
-def unsealAttribution (s e : Nat) (a : SealedAccount) : Option Bool :=
-  gateOpt (sealGate s e a) (answerBool a.answer)
+/-- Full schedule-bound and digest-recomputed pre-review seal gate for scheduled slot `expectedSlot`. -/
+def sealGateScheduled (sched : IssuedSchedule) (expectedSlot : Nat)
+    (anchor : SealAnchorRecord) (acct : SealedAccount) : Bool :=
+  let expectedSalt :=
+    deriveSlotSalt sched.scheduleId sched.scheduleDigest sched.arm
+      sched.blockId sched.expectedSpeaker sched.expectedEvent expectedSlot
+  let recomputedDigest :=
+    recomputeCommitmentDigest sched.scheduleId sched.scheduleDigest sched.arm
+      acct.speaker acct.event acct.blockId acct.slotId acct.commitTick acct.salt acct.answer
+  decide (anchor.speaker = sched.expectedSpeaker) &&
+    decide (anchor.event = sched.expectedEvent) &&
+    decide (anchor.blockId = sched.blockId) &&
+    decide (anchor.slotId = expectedSlot) &&
+    decide (anchor.salt = expectedSalt) &&
+    decide (acct.speaker = anchor.speaker) &&
+    decide (acct.event = anchor.event) &&
+    decide (acct.blockId = anchor.blockId) &&
+    decide (acct.slotId = anchor.slotId) &&
+    decide (acct.commitTick = anchor.commitTick) &&
+    decide (acct.salt = anchor.salt) &&
+    decide (acct.commitmentDigest = anchor.commitmentDigest) &&
+    decide (recomputedDigest = anchor.commitmentDigest) &&
+    decide (acct.commitTick < acct.reviewTick) &&
+    acct.sealedBeforeReview &&
+    acct.confirmedAtReadback
 
-private theorem gateOpt_of_false {g : Bool} (o : Option Bool) (h : g = false) :
-    gateOpt g o = none := by
-  subst h
-  rfl
+def unsealAttribution (sched : IssuedSchedule) (expectedSlot : Nat)
+    (anchor : SealAnchorRecord) (acct : SealedAccount) : Option Bool :=
+  if sealGateScheduled sched expectedSlot anchor acct then
+    answerBool acct.answer
+  else
+    none
 
-private theorem gateOpt_of_true {g : Bool} (o : Option Bool) (h : g = true) :
-    gateOpt g o = o := by
-  subst h
-  rfl
+def unsealScheduledResponse (sched : IssuedSchedule) (expectedSlot : Nat)
+    (anchor : SealAnchorRecord) (acct : SealedAccount) : Option AdmissibleResponse :=
+  if sealGateScheduled sched expectedSlot anchor acct then
+    answerAdmissible acct.answer
+  else
+    none
 
-private theorem gateOpt_of_none (g : Bool) {o : Option Bool} (h : o = none) :
-    gateOpt g o = none := by
-  subst h
-  cases g <;> rfl
+def mintValidSlotPair (sched : IssuedSchedule) (slotId commitTick reviewTick : Nat)
+    (sb cr : Bool) (ans : Answer) : SealAnchorRecord × SealedAccount :=
+  let salt :=
+    deriveSlotSalt sched.scheduleId sched.scheduleDigest sched.arm
+      sched.blockId sched.expectedSpeaker sched.expectedEvent slotId
+  let dig :=
+    recomputeCommitmentDigest sched.scheduleId sched.scheduleDigest sched.arm
+      sched.expectedSpeaker sched.expectedEvent sched.blockId slotId commitTick salt ans
+  ( ⟨sched.expectedSpeaker, sched.expectedEvent, sched.blockId, slotId, commitTick, salt, dig⟩,
+    ⟨sched.expectedSpeaker, sched.expectedEvent, sched.blockId, slotId, commitTick, reviewTick,
+      sb, cr, salt, dig, ans⟩ )
 
-private theorem gate_of_gateOpt_some {g : Bool} {o : Option Bool} {b : Bool}
-    (h : gateOpt g o = some b) : g = true := by
-  cases g with
-  | true => rfl
-  | false =>
-    have h1 : (none : Option Bool) = some b := h
-    cases h1
+theorem unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater
+    (sched : IssuedSchedule) (slot : Nat) (anchor : SealAnchorRecord) (acct : SealedAccount) :
+    (sealGateScheduled sched slot anchor acct = true →
+      acct.answer = .cannotTell →
+      unsealScheduledResponse sched slot anchor acct = some .undecidedCannotTell ∧
+      unsealAttribution sched slot anchor acct = none) ∧
+    (acct.answer = .noticedLater →
+      unsealScheduledResponse sched slot anchor acct = none ∧
+      unsealAttribution sched slot anchor acct = none) := by
+  refine ⟨?_, ?_⟩
+  · intro hg hc
+    unfold unsealScheduledResponse unsealAttribution
+    rw [hg, hc]
+    exact ⟨rfl, rfl⟩
+  · intro hn
+    unfold unsealScheduledResponse unsealAttribution
+    cases hg : sealGateScheduled sched slot anchor acct <;> rw [hn] <;> exact ⟨rfl, rfl⟩
 
-private theorem value_of_gateOpt_some {g : Bool} {o : Option Bool} {b : Bool}
-    (h : gateOpt g o = some b) : o = some b := by
-  cases g with
-  | true => exact h
-  | false =>
-    have h1 : (none : Option Bool) = some b := h
-    cases h1
-
-private theorem exists_of_isSome {o : Option Bool} (h : o.isSome = true) :
-    ∃ b, o = some b := by
-  cases o with
-  | none =>
-    have h1 : false = true := h
-    cases h1
-  | some b => exact ⟨b, rfl⟩
-
-private theorem isSome_of_eq_none {o : Option Bool} (h : o = none) : o.isSome = false := by
-  subst h
-  rfl
-
-theorem sealGate_iff (s e : Nat) (a : SealedAccount) :
-    sealGate s e a = true ↔
-      (a.speaker = s ∧ a.event = e ∧ a.commitTick < a.reviewTick ∧
-        a.sealedBeforeReview = true ∧ a.confirmedAtReadback = true ∧
-        a.commitMatchesReveal = true) := by
-  constructor
-  · intro h
-    unfold sealGate at h
-    have h5 := band_left h
-    have hm := band_right h
-    have h4 := band_left h5
-    have hc := band_right h5
-    have h3 := band_left h4
-    have hs := band_right h4
-    have h2 := band_left h3
-    have ht := band_right h3
-    have h1 := band_left h2
-    have he := band_right h2
-    exact ⟨of_decide_eq_true h1, of_decide_eq_true he, of_decide_eq_true ht, hs, hc, hm⟩
-  · intro ⟨h1, h2, h3, h4, h5, h6⟩
-    unfold sealGate
-    exact band_intro (band_intro (band_intro (band_intro (band_intro
-      (decide_eq_true h1) (decide_eq_true h2)) (decide_eq_true h3)) h4) h5) h6
-
-theorem unsealAttribution_some_iff (s e : Nat) (a : SealedAccount) (b : Bool) :
-    unsealAttribution s e a = some b ↔
-      (sealGate s e a = true ∧
-        ((b = true ∧ a.answer = .yes) ∨ (b = false ∧ a.answer = .no))) := by
-  constructor
-  · intro h
-    unfold unsealAttribution at h
-    have hg : sealGate s e a = true := gate_of_gateOpt_some h
-    have hv : answerBool a.answer = some b := value_of_gateOpt_some h
-    refine ⟨hg, ?_⟩
-    cases ha : a.answer with
-    | yes =>
-      rw [ha] at hv
-      injection hv with hb
-      exact Or.inl ⟨hb.symm, rfl⟩
-    | no =>
-      rw [ha] at hv
-      injection hv with hb
-      exact Or.inr ⟨hb.symm, rfl⟩
-    | cannotTell =>
-      rw [ha] at hv
-      cases hv
-    | noticedLater =>
-      rw [ha] at hv
-      cases hv
-  · intro ⟨hg, hbranch⟩
-    unfold unsealAttribution
-    rw [gateOpt_of_true _ hg]
-    cases hbranch with
-    | inl hy =>
-      rw [hy.1, hy.2]
-      rfl
-    | inr hn =>
-      rw [hn.1, hn.2]
-      rfl
-
-theorem unsealAttribution_rejects_defects (s e : Nat) (a : SealedAccount)
+theorem sealGateScheduled_rejects_anchor_metadata_or_late_commit
+    (sched : IssuedSchedule) (slot : Nat) (anchor : SealAnchorRecord) (acct : SealedAccount)
     (hbad :
-      a.speaker ≠ s ∨ a.event ≠ e ∨ a.reviewTick ≤ a.commitTick ∨
-        a.sealedBeforeReview = false ∨ a.confirmedAtReadback = false ∨
-        a.commitMatchesReveal = false ∨ a.answer = .cannotTell ∨
-        a.answer = .noticedLater) :
-    unsealAttribution s e a = none := by
-  cases h : unsealAttribution s e a with
-  | none => rfl
-  | some b =>
-    have ⟨hg, hbranch⟩ := (unsealAttribution_some_iff s e a b).mp h
-    have ⟨hs, he, hlt, hsb, hcr, hcm⟩ := (sealGate_iff s e a).mp hg
+      anchor.speaker ≠ sched.expectedSpeaker ∨
+      anchor.event ≠ sched.expectedEvent ∨
+      anchor.blockId ≠ sched.blockId ∨
+      anchor.slotId ≠ slot ∨
+      recomputeCommitmentDigest sched.scheduleId sched.scheduleDigest sched.arm
+        acct.speaker acct.event acct.blockId acct.slotId acct.commitTick acct.salt acct.answer ≠
+        anchor.commitmentDigest ∨
+      acct.reviewTick ≤ acct.commitTick ∨
+      acct.sealedBeforeReview = false ∨
+      acct.confirmedAtReadback = false) :
+    sealGateScheduled sched slot anchor acct = false := by
+  cases hg : sealGateScheduled sched slot anchor acct with
+  | false => rfl
+  | true =>
+    unfold sealGateScheduled at hg
+    have c15 := band_left hg
+    have hcr := band_right hg
+    have c14 := band_left c15
+    have hsb := band_right c15
+    have c13 := band_left c14
+    have hlt := of_decide_eq_true (band_right c14)
+    have c12 := band_left c13
+    have hdig := of_decide_eq_true (band_right c13)
+    have c11 := band_left c12
+    have c10 := band_left c11
+    have c9 := band_left c10
+    have c8 := band_left c9
+    have c7 := band_left c8
+    have c6 := band_left c7
+    have c5 := band_left c6
+    have c4 := band_left c5
+    have hsl := of_decide_eq_true (band_right c4)
+    have c3 := band_left c4
+    have hblk := of_decide_eq_true (band_right c3)
+    have c2 := band_left c3
+    have hev := of_decide_eq_true (band_right c2)
+    have hsp := of_decide_eq_true (band_left c2)
     apply False.elim
     cases hbad with
-    | inl d => exact d hs
+    | inl d => exact d hsp
     | inr r1 =>
       cases r1 with
-      | inl d => exact d he
+      | inl d => exact d hev
       | inr r2 =>
         cases r2 with
-        | inl d => exact Nat.lt_irrefl a.commitTick (Nat.lt_of_lt_of_le hlt d)
+        | inl d => exact d hblk
         | inr r3 =>
           cases r3 with
-          | inl d =>
-            rw [hsb] at d
-            cases d
+          | inl d => exact d hsl
           | inr r4 =>
             cases r4 with
-            | inl d =>
-              rw [hcr] at d
-              cases d
+            | inl d => exact d hdig
             | inr r5 =>
               cases r5 with
-              | inl d =>
-                rw [hcm] at d
-                cases d
+              | inl d => exact Nat.lt_irrefl _ (Nat.lt_of_lt_of_le hlt d)
               | inr r6 =>
                 cases r6 with
-                | inl d =>
-                  cases hbranch with
-                  | inl hy => rw [hy.2] at d; cases d
-                  | inr hn => rw [hn.2] at d; cases d
-                | inr d =>
-                  cases hbranch with
-                  | inl hy => rw [hy.2] at d; cases d
-                  | inr hn => rw [hn.2] at d; cases d
-
-def mkAccount (commitTick reviewTick : Nat) (sb cr cm : Bool) (ans : Answer) :
-    SealedAccount :=
-  SealedAccount.mk 7 42 commitTick reviewTick sb cr cm ans
-
-theorem der16571_account_controls :
-    unsealAttribution 7 42 (mkAccount 3 9 true true true .yes) = some true ∧
-    unsealAttribution 7 42 (mkAccount 3 9 true true true .no) = some false ∧
-    unsealAttribution 8 42 (mkAccount 3 9 true true true .yes) = none ∧
-    unsealAttribution 7 43 (mkAccount 3 9 true true true .yes) = none ∧
-    unsealAttribution 7 42 (mkAccount 9 9 true true true .yes) = none ∧
-    unsealAttribution 7 42 (mkAccount 10 9 true true true .yes) = none ∧
-    unsealAttribution 7 42 (mkAccount 3 9 false true true .yes) = none ∧
-    unsealAttribution 7 42 (mkAccount 3 9 true false true .yes) = none ∧
-    unsealAttribution 7 42 (mkAccount 3 9 true true false .yes) = none ∧
-    unsealAttribution 7 42 (mkAccount 3 9 true true true .cannotTell) = none ∧
-    unsealAttribution 7 42 (mkAccount 3 9 true true true .noticedLater) = none := by
-  decide
+                | inl d => rw [hsb] at d; cases d
+                | inr d => rw [hcr] at d; cases d
 
 def pulse4 (i : Fin 4) : Fin 2 := if i.val < 2 then 0 else 1
 def sealedAnswer4 (i : Fin 4) : Bool := i.val % 2 == 0
@@ -272,26 +352,22 @@ theorem der16571_proxy_disagrees_and_answer_recovery :
     unfold proxyHits4 pulse4 sealedAnswer4
     change (if pred 0 == true then 1 else 0) + (if pred 0 == false then 1 else 0) +
       (if pred 1 == true then 1 else 0) + (if pred 1 == false then 1 else 0) = 2
-    rw [h0, h1]
-    decide
+    rw [h0, h1]; decide
   · refine ⟨⟨0, by change pred 0 ≠ true; rw [h0]; decide⟩, ?_⟩
     unfold proxyHits4 pulse4 sealedAnswer4
     change (if pred 0 == true then 1 else 0) + (if pred 0 == false then 1 else 0) +
       (if pred 1 == true then 1 else 0) + (if pred 1 == false then 1 else 0) = 2
-    rw [h0, h1]
-    decide
+    rw [h0, h1]; decide
   · refine ⟨⟨1, by change pred 0 ≠ false; rw [h0]; decide⟩, ?_⟩
     unfold proxyHits4 pulse4 sealedAnswer4
     change (if pred 0 == true then 1 else 0) + (if pred 0 == false then 1 else 0) +
       (if pred 1 == true then 1 else 0) + (if pred 1 == false then 1 else 0) = 2
-    rw [h0, h1]
-    decide
+    rw [h0, h1]; decide
   · refine ⟨⟨1, by change pred 0 ≠ false; rw [h0]; decide⟩, ?_⟩
     unfold proxyHits4 pulse4 sealedAnswer4
     change (if pred 0 == true then 1 else 0) + (if pred 0 == false then 1 else 0) +
       (if pred 1 == true then 1 else 0) + (if pred 1 == false then 1 else 0) = 2
-    rw [h0, h1]
-    decide
+    rw [h0, h1]; decide
 
 /-! ## 2. `AB-PHYS-09` Scheduled-Slot Completeness & Missed-Click Postselection Gate -/
 
@@ -312,6 +388,10 @@ def memNat (x : Nat) : List Nat → Bool
   | [] => false
   | y :: ys => Nat.beq x y || memNat x ys
 
+def rangeFrom (start : Nat) : Nat → List Nat
+  | 0 => []
+  | k + 1 => start :: rangeFrom (start + 1) k
+
 def slotOk (fs : List Nat) (r : SlotRecord) : Bool :=
   match r.clicked, r.fallback with
   | true, _ => true
@@ -322,166 +402,54 @@ def allSlotsOk (fs : List Nat) : List SlotRecord → Bool
   | [] => true
   | r :: rs => slotOk fs r && allSlotsOk fs rs
 
+/-- Scheduled-slot completeness gate (`AB-PHYS-09`): requires `issuedSlots > 0`,
+`recordedSlots = issuedSlots`, contiguous slot IDs `0 .. issuedSlots - 1`, and every
+missed click mapped to a declared fallback. -/
 def postselectionFree (b : ScheduledBlock) : Bool :=
-  decide (0 < b.issuedSlots) && decide (b.recordedSlots = b.issuedSlots) &&
+  decide (0 < b.issuedSlots) &&
+    decide (b.recordedSlots = b.issuedSlots) &&
     decide (b.outcomes.length = b.issuedSlots) &&
+    decide (b.outcomes.map (·.slot) = rangeFrom 0 b.issuedSlots) &&
     allSlotsOk b.declaredFallbacks b.outcomes
 
-private theorem slotOk_iff_missed (fs : List Nat) (r : SlotRecord) :
-    slotOk fs r = true ↔
-      (r.clicked = false → ∃ f, r.fallback = some f ∧ memNat f fs = true) := by
-  cases r with
-  | mk slot clicked fallback =>
-    cases clicked with
-    | true =>
-      constructor
-      · intro _ hc; cases hc
-      · intro _; rfl
-    | false =>
-      cases fallback with
-      | none =>
-        constructor
-        · intro h; cases h
-        · intro h
-          have ⟨f, hf, _⟩ := h rfl
-          cases hf
-      | some f =>
-        constructor
-        · intro h _; exact ⟨f, rfl, h⟩
-        · intro h
-          have ⟨g, hg, hm⟩ := h rfl
-          injection hg with hfg
-          subst hfg
-          exact hm
-
-private theorem allSlotsOk_iff (fs : List Nat) :
-    (rs : List SlotRecord) →
-      (allSlotsOk fs rs = true ↔
-        ∀ r : SlotRecord, List.Mem r rs → r.clicked = false →
-          ∃ f, r.fallback = some f ∧ memNat f fs = true)
-  | [] => by
-      constructor
-      · intro _ r hm; nomatch hm
-      · intro _; rfl
-  | r :: xs => by
-      constructor
-      · intro h q hmem hc
-        cases hmem with
-        | head _ => exact (slotOk_iff_missed fs r).mp (band_left h) hc
-        | tail _ hm => exact (allSlotsOk_iff fs xs).mp (band_right h) q hm hc
-      · intro hall
-        have hr : slotOk fs r = true :=
-          (slotOk_iff_missed fs r).mpr (fun hc => hall r (List.Mem.head xs) hc)
-        have hxs : allSlotsOk fs xs = true :=
-          (allSlotsOk_iff fs xs).mpr (fun q hm hc => hall q (List.Mem.tail r hm) hc)
-        exact band_intro hr hxs
-
-theorem postselectionFree_iff (b : ScheduledBlock) :
-    postselectionFree b = true ↔
-      (0 < b.issuedSlots ∧ b.recordedSlots = b.issuedSlots ∧
-        b.outcomes.length = b.issuedSlots ∧
-        (∀ r : SlotRecord, List.Mem r b.outcomes → r.clicked = false →
-          ∃ f, r.fallback = some f ∧ memNat f b.declaredFallbacks = true)) := by
-  constructor
-  · intro h
-    unfold postselectionFree at h
-    have h3 := band_left h
-    have hA := band_right h
-    have h2 := band_left h3
-    have hL := band_right h3
-    have h0 := band_left h2
-    have hR := band_right h2
-    exact ⟨of_decide_eq_true h0, of_decide_eq_true hR, of_decide_eq_true hL,
-      (allSlotsOk_iff b.declaredFallbacks b.outcomes).mp hA⟩
-  · intro ⟨h0, hR, hL, hall⟩
-    unfold postselectionFree
-    exact band_intro (band_intro (band_intro
-      (decide_eq_true h0) (decide_eq_true hR)) (decide_eq_true hL))
-      ((allSlotsOk_iff b.declaredFallbacks b.outcomes).mpr hall)
-
-theorem postselectionFree_rejects_defects (b : ScheduledBlock)
+theorem postselectionFree_rejects_dropped_or_gap (b : ScheduledBlock)
     (hbad :
-      b.issuedSlots = 0 ∨ b.recordedSlots ≠ b.issuedSlots ∨
-        b.outcomes.length ≠ b.issuedSlots ∨
-        (∃ r : SlotRecord, List.Mem r b.outcomes ∧ r.clicked = false ∧
-          (r.fallback = none ∨
-            ∃ f, r.fallback = some f ∧ memNat f b.declaredFallbacks = false))) :
+      b.issuedSlots = 0 ∨
+      b.recordedSlots ≠ b.issuedSlots ∨
+      b.outcomes.length ≠ b.issuedSlots ∨
+      b.outcomes.map (·.slot) ≠ rangeFrom 0 b.issuedSlots) :
     postselectionFree b = false := by
   cases hp : postselectionFree b with
   | false => rfl
   | true =>
-    have ⟨h0, hR, hL, hall⟩ := (postselectionFree_iff b).mp hp
+    unfold postselectionFree at hp
+    have c4 := band_left hp
+    have hids := of_decide_eq_true (band_right c4)
+    have c3 := band_left c4
+    have hlen := of_decide_eq_true (band_right c3)
+    have c2 := band_left c3
+    have hrec := of_decide_eq_true (band_right c2)
+    have hpos := of_decide_eq_true (band_left c2)
     apply False.elim
     cases hbad with
-    | inl d =>
-      rw [d] at h0
-      exact Nat.lt_irrefl 0 h0
+    | inl d => rw [d] at hpos; exact Nat.lt_irrefl 0 hpos
     | inr r1 =>
       cases r1 with
-      | inl d => exact d hR
+      | inl d => exact d hrec
       | inr r2 =>
         cases r2 with
-        | inl d => exact d hL
-        | inr r3 =>
-          have ⟨r, hmem, hc, hfb⟩ := r3
-          have ⟨g, hg, hmg⟩ := hall r hmem hc
-          cases hfb with
-          | inl hnone =>
-            rw [hnone] at hg
-            cases hg
-          | inr hbadf =>
-            have ⟨f, hf, hmf⟩ := hbadf
-            rw [hf] at hg
-            injection hg with hfg
-            subst hfg
-            rw [hmg] at hmf
-            cases hmf
+        | inl d => exact d hlen
+        | inr d => exact d hids
 
-def mkSlot (i : Nat) (c : Bool) (f : Option Nat) : SlotRecord :=
-  SlotRecord.mk i c f
-
-def goodBlock : ScheduledBlock :=
-  ScheduledBlock.mk 4 4 [900, 901]
-    [mkSlot 0 true none, mkSlot 1 false (some 900), mkSlot 2 true none,
-      mkSlot 3 false (some 901)]
-
-def emptyBlock : ScheduledBlock :=
-  ScheduledBlock.mk 0 0 [900] []
-
-def droppedBlock : ScheduledBlock :=
-  ScheduledBlock.mk 4 3 [900, 901]
-    [mkSlot 0 true none, mkSlot 2 true none, mkSlot 3 false (some 901)]
-
-def gapBlock : ScheduledBlock :=
-  ScheduledBlock.mk 4 4 [900, 901]
-    [mkSlot 0 true none, mkSlot 2 true none, mkSlot 3 false (some 901)]
-
-def unmappedBlock : ScheduledBlock :=
-  ScheduledBlock.mk 4 4 [900, 901]
-    [mkSlot 0 true none, mkSlot 1 false none, mkSlot 2 true none,
-      mkSlot 3 false (some 901)]
-
-def undeclaredBlock : ScheduledBlock :=
-  ScheduledBlock.mk 4 4 [900, 901]
-    [mkSlot 0 true none, mkSlot 1 false (some 777), mkSlot 2 true none,
-      mkSlot 3 false (some 901)]
-
-theorem postselectionFree_fixture_controls :
-    postselectionFree goodBlock = true ∧
-    postselectionFree emptyBlock = false ∧
-    postselectionFree droppedBlock = false ∧
-    postselectionFree gapBlock = false ∧
-    postselectionFree unmappedBlock = false ∧
-    postselectionFree undeclaredBlock = false := by
-  decide
-
-/-! ## 3. `AB-PHYS-13` Cleared-Denominator Exact Integer Paired-Error Covariance Gate -/
+/-! ## 3. `AB-PHYS-13` Cleared-Denominator Covariance (`n ≥ 2`) & Planned Cell Occupancy -/
 
 def exactZeroCov (N : Nat) (sumA sumB sumAB : Int) : Bool :=
   decide ((N : Int) * sumAB = sumA * sumB)
 
+/-- Covariance gate (`AB-PHYS-13`): requires `2 ≤ N` (rejecting both empty `N = 0` vacuity and
+singleton `N = 1` identity `1 * (a * b) = a * b`) plus cleared-denominator `N * sumAB = sumA * sumB`. -/
 def zeroCovGate (N : Nat) (sumA sumB sumAB : Int) : Bool :=
-  decide (0 < N) && exactZeroCov N sumA sumB sumAB
+  decide (2 ≤ N) && exactZeroCov N sumA sumB sumAB
 
 def pairSumA : List (Int × Int) → Int
   | [] => 0
@@ -495,225 +463,117 @@ def pairSumAB : List (Int × Int) → Int
   | [] => 0
   | p :: ps => p.1 * p.2 + pairSumAB ps
 
-/-- Exact paired-error zero-covariance check (`AB-PHYS-13`) taking `N` and all three sums from
-the same unfiltered list of paired residuals. -/
 def pairedZeroCov (ps : List (Int × Int)) : Bool :=
   zeroCovGate ps.length (pairSumA ps) (pairSumB ps) (pairSumAB ps)
 
-theorem zeroCovGate_iff_and_empty_guard (N : Nat) (sumA sumB sumAB : Int) :
-    (zeroCovGate N sumA sumB sumAB = true ↔
-      (0 < N ∧ (N : Int) * sumAB = sumA * sumB)) ∧
-    zeroCovGate 0 sumA sumB sumAB = false ∧
-    exactZeroCov 0 0 3 5 = true := by
-  refine ⟨?_, ?_, by decide⟩
-  · constructor
-    · intro h
-      unfold zeroCovGate exactZeroCov at h
-      exact ⟨of_decide_eq_true (band_left h), of_decide_eq_true (band_right h)⟩
-    · intro ⟨hN, hcov⟩
-      unfold zeroCovGate exactZeroCov
-      exact band_intro (decide_eq_true hN) (decide_eq_true hcov)
-  · unfold zeroCovGate
-    exact band_false_left (decide_eq_false (Nat.lt_irrefl 0))
+theorem zeroCovGate_iff_ge_two (N : Nat) (sumA sumB sumAB : Int) :
+    zeroCovGate N sumA sumB sumAB = true ↔
+      (2 ≤ N ∧ (N : Int) * sumAB = sumA * sumB) := by
+  constructor
+  · intro h
+    unfold zeroCovGate exactZeroCov at h
+    exact ⟨of_decide_eq_true (band_left h), of_decide_eq_true (band_right h)⟩
+  · intro ⟨hN, hcov⟩
+    unfold zeroCovGate exactZeroCov
+    exact band_intro (decide_eq_true hN) (decide_eq_true hcov)
 
 theorem pairedZeroCov_iff (ps : List (Int × Int)) :
     pairedZeroCov ps = true ↔
-      (0 < ps.length ∧
+      (2 ≤ ps.length ∧
         (ps.length : Int) * pairSumAB ps = pairSumA ps * pairSumB ps) :=
-  (zeroCovGate_iff_and_empty_guard ps.length (pairSumA ps) (pairSumB ps) (pairSumAB ps)).1
+  zeroCovGate_iff_ge_two ps.length (pairSumA ps) (pairSumB ps) (pairSumAB ps)
 
-theorem pairedZeroCov_rejects_empty_and_correlated (ps : List (Int × Int)) :
+/-- Regression R4 (universal): every empty cell and every singleton residual pair `(a, b)` (`n = 1`)
+is rejected by `pairedZeroCov`, even though `1 * (a * b) = a * b` holds algebraically. -/
+theorem regression_r4_singleton_residual_pair_rejected :
     pairedZeroCov [] = false ∧
-    ((ps.length : Int) * pairSumAB ps ≠ pairSumA ps * pairSumB ps →
+    (∀ a b : Int, pairedZeroCov [(a, b)] = false) ∧
+    (∀ ps : List (Int × Int),
+      (ps.length : Int) * pairSumAB ps ≠ pairSumA ps * pairSumB ps →
       pairedZeroCov ps = false) := by
-  refine ⟨by decide, ?_⟩
-  intro hne
-  cases hp : pairedZeroCov ps with
-  | false => rfl
-  | true =>
-    have ⟨_, heq⟩ := (pairedZeroCov_iff ps).mp hp
-    exact False.elim (hne heq)
+  refine ⟨by decide, ?_, ?_⟩
+  · intro a b
+    unfold pairedZeroCov zeroCovGate
+    have hlen : [(a, b)].length = 1 := rfl
+    rw [hlen]
+    exact band_false_left (by decide)
+  · intro ps hne
+    cases hp : pairedZeroCov ps with
+    | false => rfl
+    | true =>
+      have ⟨_, heq⟩ := (pairedZeroCov_iff ps).mp hp
+      exact False.elim (hne heq)
 
-def balancedCell : List (Int × Int) := [(1, 1), (1, -1), (-1, 1), (-1, -1)]
-def offsetFactorialCell : List (Int × Int) := [(1, 2), (1, 5), (3, 2), (3, 5)]
-def correlatedCell : List (Int × Int) := [(1, 1), (-1, -1), (2, 2), (-2, -2)]
-def anticorrelatedCell : List (Int × Int) := [(1, -1), (-1, 1)]
-
-theorem pairedZeroCov_fixture_controls :
-    pairedZeroCov balancedCell = true ∧
-    pairedZeroCov offsetFactorialCell = true ∧
-    pairedZeroCov correlatedCell = false ∧
-    pairedZeroCov anticorrelatedCell = false := by
-  decide
-
-/-! ## 4. Combined Trial-Arm Gate & Zero-Live-Trials Firewall (`QP-03`, `CH-01`, `SD-04B`) -/
-
-inductive TrialArm where
-  | mOrbPad
-  | cRimFresh
-  | sd04bShift
+structure HeldOutCellResiduals where
+  cellId : Nat
+  pairs : List (Int × Int)
   deriving DecidableEq
 
-inductive ProtocolId where
-  | qp03
-  | ch01
-  | sd04b
+def allHeldOutCellsValid (minPairs : Nat) : List HeldOutCellResiduals → Bool
+  | [] => true
+  | c :: cs =>
+      decide (minPairs ≤ c.pairs.length) &&
+      pairedZeroCov c.pairs &&
+      allHeldOutCellsValid minPairs cs
+
+def nonEmptyNatList : List Nat → Bool
+  | [] => false
+  | _ :: _ => true
+
+/-- Per-cell conditional covariance gate (`AB-PHYS-13`): checks `Cov(r_A, r_B | cell) = 0`
+inside every planned held-out stimulus cell with at least `minPairs ≥ 2` paired observations. -/
+def scheduledHeldOutCovGate (plannedCells : List Nat) (minPairs : Nat)
+    (cells : List HeldOutCellResiduals) : Bool :=
+  nonEmptyNatList plannedCells &&
+    decide (2 ≤ minPairs) &&
+    decide (cells.map (·.cellId) = plannedCells) &&
+    allHeldOutCellsValid minPairs cells
+
+/-! ## 4. Conditioned Report-Cell Occupancy (`≥ 2` Distinct Conditions) & Constant-Rate Gate -/
+
+structure ConditionedCellObs where
+  reportCell : Nat
+  conditionId : Nat
+  rateNumerator : Int
   deriving DecidableEq
 
-def armProtocol : TrialArm → ProtocolId
-  | .mOrbPad => .qp03
-  | .cRimFresh => .ch01
-  | .sd04bShift => .sd04b
+def distinctNats : List Nat → List Nat
+  | [] => []
+  | x :: xs =>
+      let rest := distinctNats xs
+      if memNat x rest then rest else x :: rest
 
-def protocolBeq : ProtocolId → ProtocolId → Bool
-  | .qp03, .qp03 => true
-  | .ch01, .ch01 => true
-  | .sd04b, .sd04b => true
-  | _, _ => false
+def allRatesEqual : List Int → Bool
+  | [] => false
+  | r :: rs => rs.all (fun x => decide (x = r))
 
-private theorem protocolBeq_iff (p q : ProtocolId) :
-    protocolBeq p q = true ↔ p = q := by
-  cases p <;> cases q <;> decide
+def cellObsValid (obs : List ConditionedCellObs) (cellId : Nat) : Bool :=
+  let cellRows := obs.filter (fun o => Nat.beq o.reportCell cellId)
+  let conds := distinctNats (cellRows.map (·.conditionId))
+  let rates := cellRows.map (·.rateNumerator)
+  decide (2 ≤ conds.length) && allRatesEqual rates
 
-structure TrialArmRecord where
-  arm : TrialArm
-  declaredProtocol : ProtocolId
-  speaker : Nat
-  event : Nat
-  account : SealedAccount
-  block : ScheduledBlock
-  residuals : List (Int × Int)
-  liveTrialsClaimed : Nat
+/-- Requires every planned report cell to be inhabited by at least `2` distinct upstream conditions
+with identical outcome rate across those conditions (blocking 1-condition-per-cell degeneracies). -/
+def conditionedCellNoLeakageGate (plannedReportCells : List Nat)
+    (obs : List ConditionedCellObs) : Bool :=
+  nonEmptyNatList plannedReportCells &&
+    plannedReportCells.all (cellObsValid obs)
 
-def TrialArmGate (t : TrialArmRecord) : Bool :=
-  protocolBeq (armProtocol t.arm) t.declaredProtocol &&
-    (unsealAttribution t.speaker t.event t.account).isSome &&
-    postselectionFree t.block && pairedZeroCov t.residuals
+private theorem nat_beq_refl : (n : Nat) → Nat.beq n n = true
+  | 0 => rfl
+  | n + 1 => nat_beq_refl n
 
-def dryRunTrialArmGate (t : TrialArmRecord) : Bool :=
-  TrialArmGate t && decide (t.liveTrialsClaimed = 0)
+/-- Regression R5 (universal): if a planned report cell has only a single observation (hence only `1`
+observed condition), `conditionedCellNoLeakageGate` rejects it (`false`). -/
+theorem regression_r5_single_condition_cell_universal_rejection
+    (c cond : Nat) (rate : Int) :
+    conditionedCellNoLeakageGate [c] [⟨c, cond, rate⟩] = false := by
+  unfold conditionedCellNoLeakageGate List.all cellObsValid List.filter
+  rw [nat_beq_refl c]
+  rfl
 
-theorem TrialArm_protocol_bindings :
-    armProtocol .mOrbPad = .qp03 ∧
-    armProtocol .cRimFresh = .ch01 ∧
-    armProtocol .sd04bShift = .sd04b :=
-  ⟨rfl, rfl, rfl⟩
-
-theorem TrialArmGate_iff (t : TrialArmRecord) :
-    TrialArmGate t = true ↔
-      (armProtocol t.arm = t.declaredProtocol ∧
-        (unsealAttribution t.speaker t.event t.account).isSome = true ∧
-        postselectionFree t.block = true ∧
-        pairedZeroCov t.residuals = true) := by
-  constructor
-  · intro h
-    unfold TrialArmGate at h
-    have h3 := band_left h
-    have hZ := band_right h
-    have h2 := band_left h3
-    have hS := band_right h3
-    have hP := band_left h2
-    have hU := band_right h2
-    exact ⟨(protocolBeq_iff _ _).mp hP, hU, hS, hZ⟩
-  · intro ⟨hP, hU, hS, hZ⟩
-    unfold TrialArmGate
-    exact band_intro (band_intro (band_intro ((protocolBeq_iff _ _).mpr hP) hU) hS) hZ
-
-theorem TrialArmGate_seal_conditions (t : TrialArmRecord)
-    (h : TrialArmGate t = true) :
-    sealGate t.speaker t.event t.account = true ∧
-      (t.account.answer = .yes ∨ t.account.answer = .no) := by
-  have hU := ((TrialArmGate_iff t).mp h).2.1
-  cases exists_of_isSome hU with
-  | intro b hb =>
-    have ⟨hg, hbr⟩ := (unsealAttribution_some_iff t.speaker t.event t.account b).mp hb
-    refine ⟨hg, ?_⟩
-    cases hbr with
-    | inl hy => exact Or.inl hy.2
-    | inr hn => exact Or.inr hn.2
-
-theorem TrialArmGate_rejects_defects (t : TrialArmRecord)
-    (hbad :
-      armProtocol t.arm ≠ t.declaredProtocol ∨
-        unsealAttribution t.speaker t.event t.account = none ∨
-        postselectionFree t.block = false ∨
-        pairedZeroCov t.residuals = false) :
-    TrialArmGate t = false := by
-  cases hg : TrialArmGate t with
-  | false => rfl
-  | true =>
-    have ⟨hP, hU, hS, hZ⟩ := (TrialArmGate_iff t).mp hg
-    apply False.elim
-    cases hbad with
-    | inl d => exact d hP
-    | inr r1 =>
-      cases r1 with
-      | inl d =>
-        have hf := isSome_of_eq_none d
-        rw [hU] at hf
-        cases hf
-      | inr r2 =>
-        cases r2 with
-        | inl d => rw [hS] at d; cases d
-        | inr d => rw [hZ] at d; cases d
-
-theorem dryRunTrialArmGate_iff_and_live_block (t : TrialArmRecord) :
-    (dryRunTrialArmGate t = true ↔
-      (TrialArmGate t = true ∧ t.liveTrialsClaimed = 0)) ∧
-    (t.liveTrialsClaimed ≠ 0 → dryRunTrialArmGate t = false) := by
-  refine ⟨?_, ?_⟩
-  · constructor
-    · intro h
-      unfold dryRunTrialArmGate at h
-      exact ⟨band_left h, of_decide_eq_true (band_right h)⟩
-    · intro ⟨hg, hz⟩
-      unfold dryRunTrialArmGate
-      exact band_intro hg (decide_eq_true hz)
-  · intro hnz
-    unfold dryRunTrialArmGate
-    exact band_false_right (decide_eq_false hnz)
-
-def mkArm (arm : TrialArm) (p : ProtocolId) (acct : SealedAccount)
-    (blk : ScheduledBlock) (res : List (Int × Int)) (live : Nat) : TrialArmRecord :=
-  TrialArmRecord.mk arm p 7 42 acct blk res live
-
-def orbArm : TrialArmRecord :=
-  mkArm .mOrbPad .qp03 (mkAccount 3 9 true true true .yes) goodBlock balancedCell 0
-
-def rimArm : TrialArmRecord :=
-  mkArm .cRimFresh .ch01 (mkAccount 2 5 true true true .no) goodBlock offsetFactorialCell 0
-
-def shiftArm : TrialArmRecord :=
-  mkArm .sd04bShift .sd04b (mkAccount 1 4 true true true .yes) goodBlock balancedCell 0
-
-def mismatchArm : TrialArmRecord :=
-  mkArm .mOrbPad .ch01 (mkAccount 3 9 true true true .yes) goodBlock balancedCell 0
-
-def retroArm : TrialArmRecord :=
-  mkArm .cRimFresh .ch01 (mkAccount 2 5 true true true .noticedLater) goodBlock balancedCell 0
-
-def postselectedArm : TrialArmRecord :=
-  mkArm .sd04bShift .sd04b (mkAccount 1 4 true true true .yes) droppedBlock balancedCell 0
-
-def correlatedArm : TrialArmRecord :=
-  mkArm .mOrbPad .qp03 (mkAccount 3 9 true true true .yes) goodBlock correlatedCell 0
-
-def liveArm : TrialArmRecord :=
-  mkArm .mOrbPad .qp03 (mkAccount 3 9 true true true .yes) goodBlock balancedCell 1
-
-theorem dryRunTrialArmGate_fixture_controls :
-    dryRunTrialArmGate orbArm = true ∧
-    dryRunTrialArmGate rimArm = true ∧
-    dryRunTrialArmGate shiftArm = true ∧
-    TrialArmGate mismatchArm = false ∧
-    TrialArmGate retroArm = false ∧
-    TrialArmGate postselectedArm = false ∧
-    TrialArmGate correlatedArm = false ∧
-    TrialArmGate liveArm = true ∧
-    dryRunTrialArmGate liveArm = false := by
-  decide
-
-/-! ## 5. Adversarial Counterexample Suite (`02_opponent_openai_frontier`) -/
+/-! ## 5. Adversarial Counterexample Submodule (`02_opponent_openai_frontier`) -/
 
 namespace Opponent
 
@@ -934,16 +794,13 @@ def sumAB (rows : List ErrorPair) : Int := rows.foldl (fun s r => s + r.rA * r.r
 def clearedCov (rows : List ErrorPair) : Int :=
   Int.ofNat rows.length * sumAB rows - sumA rows * sumB rows
 
-def covarianceGate (rows : List ErrorPair) : Bool := decide (clearedCov rows = 0)
+def covarianceGate (rows : List ErrorPair) : Bool :=
+  decide (2 ≤ rows.length) && decide (clearedCov rows = 0)
 
 theorem nonzero_covariance_rejected (rows : List ErrorPair) (h : clearedCov rows ≠ 0) :
     covarianceGate rows = false := by
-  cases hg : covarianceGate rows with
-  | false => rfl
-  | true =>
-    have hz : clearedCov rows = 0 :=
-      of_decide_eq_true (show decide (clearedCov rows = 0) = true from hg)
-    exact False.elim (h hz)
+  unfold covarianceGate
+  exact band_false_right (decide_eq_false h)
 
 theorem paired_error_attack_rejected :
     pairedAttack.length = 4 ∧ sumA pairedAttack = 0 ∧ sumB pairedAttack = 0 ∧
@@ -995,6 +852,7 @@ structure ReplayRow where
   forecastTick : Nat
   forecast : Nat
   firstCueTick : Option Nat
+  deriving DecidableEq
 
 def shiftPlan : List (Nat × Nat) := [(0, 10), (1, 20), (2, 20), (3, 10)]
 
@@ -1014,10 +872,14 @@ def earlyCueCount (rows : List ReplayRow) : Nat := (rows.filter earlyCue).length
 def forecastHits (rows : List ReplayRow) : Nat :=
   (rows.filter (fun r => r.forecast == r.shiftTick)).length
 
-def replayGate (rows : List ReplayRow) : Bool :=
-  decide (rows.map (fun r => (r.id, r.shiftTick)) = shiftPlan) &&
+def replayGateForPlan (plan : List (Nat × Nat)) (rows : List ReplayRow) : Bool :=
+  decide (2 ≤ plan.length) &&
+    decide (rows.map (fun r => (r.id, r.shiftTick)) = plan) &&
     decide (earlyCueCount rows = 0) &&
     rows.all (fun r => decide (r.forecastTick < r.shiftTick))
+
+def replayGate (rows : List ReplayRow) : Bool :=
+  replayGateForPlan shiftPlan rows
 
 theorem yoked_replay_leakage_rejected :
     yokedRows.map (fun r => (r.id, r.shiftTick)) = shiftPlan ∧
@@ -1038,26 +900,290 @@ theorem yoked_replay_exact_counts :
 
 end Opponent
 
+/-! ## 6. Combined `IssuedSchedule`-Bound Entry Point & Regressions `R1`–`R5` -/
+
+structure ArmSpecificPayload where
+  orbPadTrials : List (Int × Int × Int)
+  rimSubmittedDen : Nat
+  rimWordRows : List (Nat × Nat)
+  sd04bReplayRows : Option (List Opponent.ReplayRow)
+  deriving DecidableEq
+
+structure TrialArmRecord where
+  arm : TrialArm
+  declaredProtocol : ProtocolId
+  blockId : Nat
+  sealedSlots : List (SealAnchorRecord × SealedAccount)
+  block : ScheduledBlock
+  heldOutCells : List HeldOutCellResiduals
+  conditionedObs : List ConditionedCellObs
+  armPayload : ArmSpecificPayload
+  liveTrialsClaimed : Nat
+  deriving DecidableEq
+
+def scheduleWellFormed (sched : IssuedSchedule) : Bool :=
+  decide (armProtocol sched.arm = sched.protocol) &&
+    decide (2 ≤ sched.plannedSlots) &&
+    nonEmptyNatList sched.plannedHeldOutCells &&
+    decide (2 ≤ sched.minPairsPerCell) &&
+    nonEmptyNatList sched.plannedReportCells
+
+def allSlotsUnsealAdmissible (sched : IssuedSchedule) :
+    Nat → List (SealAnchorRecord × SealedAccount) → Bool
+  | _, [] => true
+  | idx, (anchor, acct) :: rest =>
+      (unsealScheduledResponse sched idx anchor acct).isSome &&
+      allSlotsUnsealAdmissible sched (idx + 1) rest
+
+def unsealedSlotResponses (sched : IssuedSchedule) :
+    Nat → List (SealAnchorRecord × SealedAccount) → List AdmissibleResponse
+  | _, [] => []
+  | idx, (anchor, acct) :: rest =>
+      match unsealScheduledResponse sched idx anchor acct with
+      | some r => r :: unsealedSlotResponses sched (idx + 1) rest
+      | none => unsealedSlotResponses sched (idx + 1) rest
+
+def countBinaryHits : List AdmissibleResponse → List Bool → Nat
+  | r :: rs, t :: ts => responseBinaryHit r t + countBinaryHits rs ts
+  | _, _ => 0
+
+def armSpecificGate (sched : IssuedSchedule) (payload : ArmSpecificPayload) : Bool :=
+  match sched.arm with
+  | .mOrbPad =>
+      decide (2 ≤ sched.orbPadCases.length) &&
+      decide (payload.orbPadTrials = sched.orbPadCases)
+  | .cRimFresh =>
+      decide (2 ≤ sched.rimReferenceTrace.length) &&
+      decide (payload.rimSubmittedDen = sched.rimReferenceTrace.length) &&
+      decide (payload.rimWordRows = sched.rimReferenceTrace)
+  | .sd04bShift =>
+      match payload.sd04bReplayRows with
+      | none => false
+      | some rows => Opponent.replayGateForPlan sched.sd04bShiftPlan rows
+
+/-- Common combined structural gate bound to `IssuedSchedule` across all three prospective arms. -/
+def TrialArmGate (sched : IssuedSchedule) (t : TrialArmRecord) : Bool :=
+  scheduleWellFormed sched &&
+    decide (t.arm = sched.arm) &&
+    decide (t.declaredProtocol = sched.protocol) &&
+    decide (t.blockId = sched.blockId) &&
+    decide (t.block.issuedSlots = sched.plannedSlots) &&
+    decide (t.block.declaredFallbacks = sched.declaredFallbacks) &&
+    postselectionFree t.block &&
+    decide (t.sealedSlots.length = sched.plannedSlots) &&
+    allSlotsUnsealAdmissible sched 0 t.sealedSlots &&
+    scheduledHeldOutCovGate sched.plannedHeldOutCells sched.minPairsPerCell t.heldOutCells &&
+    conditionedCellNoLeakageGate sched.plannedReportCells t.conditionedObs &&
+    armSpecificGate sched t.armPayload
+
+def dryRunTrialArmGate (sched : IssuedSchedule) (t : TrialArmRecord) : Bool :=
+  TrialArmGate sched t && decide (t.liveTrialsClaimed = 0)
+
+theorem TrialArm_protocol_bindings :
+    armProtocol .mOrbPad = .qp03 ∧
+    armProtocol .cRimFresh = .ch01 ∧
+    armProtocol .sd04bShift = .sd04b :=
+  ⟨rfl, rfl, rfl⟩
+
+theorem dryRunTrialArmGate_iff_and_live_block (sched : IssuedSchedule) (t : TrialArmRecord) :
+    (dryRunTrialArmGate sched t = true ↔
+      (TrialArmGate sched t = true ∧ t.liveTrialsClaimed = 0)) ∧
+    (t.liveTrialsClaimed ≠ 0 → dryRunTrialArmGate sched t = false) := by
+  refine ⟨?_, ?_⟩
+  · constructor
+    · intro h
+      unfold dryRunTrialArmGate at h
+      exact ⟨band_left h, of_decide_eq_true (band_right h)⟩
+    · intro ⟨hg, hz⟩
+      unfold dryRunTrialArmGate
+      exact band_intro hg (decide_eq_true hz)
+  · intro hnz
+    unfold dryRunTrialArmGate
+    exact band_false_right (decide_eq_false hnz)
+
+/-! ### Canonical IssuedSchedules & Concrete Regressions `R1`–`R5` -/
+
+def balancedCell : List (Int × Int) := [(1, 1), (1, -1), (-1, 1), (-1, -1)]
+def offsetFactorialCell : List (Int × Int) := [(1, 2), (1, 5), (3, 2), (3, 5)]
+
+def twoCondReportObs : List ConditionedCellObs :=
+  [ ⟨0, 10, 98⟩, ⟨0, 11, 98⟩,
+    ⟨1, 10, 4⟩,  ⟨1, 11, 4⟩ ]
+
+def singleCondReportObs : List ConditionedCellObs :=
+  [ ⟨0, 10, 98⟩,
+    ⟨1, 10, 4⟩ ]
+
+def goodBlock4 : ScheduledBlock :=
+  ScheduledBlock.mk 4 4 [900, 901]
+    [ ⟨0, true, none⟩, ⟨1, false, some 900⟩, ⟨2, true, none⟩, ⟨3, false, some 901⟩ ]
+
+def issuedOrbSchedule : IssuedSchedule :=
+  ⟨1, 501, .mOrbPad, .qp03, 7, 42, 101, 4, [900, 901], [0, 1], 4, [0, 1],
+    [(1, 1, 1), (1, 1, -1), (1, -1, 1), (1, -1, -1)], [], []⟩
+
+def issuedRimSchedule : IssuedSchedule :=
+  ⟨2, 502, .cRimFresh, .ch01, 7, 42, 202, 4, [900, 901], [0, 1], 4, [0, 1],
+    [], [(0, 2), (1, 9), (2, 2), (3, 7)], []⟩
+
+def issuedSd04bSchedule : IssuedSchedule :=
+  ⟨3, 503, .sd04bShift, .sd04b, 7, 42, 303, 4, [900, 901], [0, 1], 4, [0, 1],
+    [], [], Opponent.shiftPlan⟩
+
+def mkFourSealedSlots (sched : IssuedSchedule) (a0 a1 a2 a3 : Answer) :
+    List (SealAnchorRecord × SealedAccount) :=
+  [ mintValidSlotPair sched 0 3 9 true true a0,
+    mintValidSlotPair sched 1 3 9 true true a1,
+    mintValidSlotPair sched 2 3 9 true true a2,
+    mintValidSlotPair sched 3 3 9 true true a3 ]
+
+def validHeldOutTwoCells : List HeldOutCellResiduals :=
+  [ ⟨0, balancedCell⟩, ⟨1, offsetFactorialCell⟩ ]
+
+def cleanOrbSubmission : TrialArmRecord :=
+  ⟨.mOrbPad, .qp03, 101,
+    mkFourSealedSlots issuedOrbSchedule .yes .no .yes .no,
+    goodBlock4, validHeldOutTwoCells, twoCondReportObs,
+    ⟨issuedOrbSchedule.orbPadCases, 0, [], none⟩, 0⟩
+
+def cleanRimSubmission : TrialArmRecord :=
+  ⟨.cRimFresh, .ch01, 202,
+    mkFourSealedSlots issuedRimSchedule .no .yes .no .yes,
+    goodBlock4, validHeldOutTwoCells, twoCondReportObs,
+    ⟨[], 4, [(0, 2), (1, 9), (2, 2), (3, 7)], none⟩, 0⟩
+
+def cleanSd04bSubmission : TrialArmRecord :=
+  ⟨.sd04bShift, .sd04b, 303,
+    mkFourSealedSlots issuedSd04bSchedule .yes .yes .no .yes,
+    goodBlock4, validHeldOutTwoCells, twoCondReportObs,
+    ⟨[], 0, [], some Opponent.blindRows⟩, 0⟩
+
+theorem clean_scheduled_arms_accepted_and_live_blocked :
+    dryRunTrialArmGate issuedOrbSchedule cleanOrbSubmission = true ∧
+    dryRunTrialArmGate issuedRimSchedule cleanRimSubmission = true ∧
+    dryRunTrialArmGate issuedSd04bSchedule cleanSd04bSubmission = true ∧
+    TrialArmGate issuedOrbSchedule { cleanOrbSubmission with liveTrialsClaimed := 1 } = true ∧
+    dryRunTrialArmGate issuedOrbSchedule { cleanOrbSubmission with liveTrialsClaimed := 1 } = false := by
+  decide
+
+/-- Regression R1: `SD-04B` submission with `1` self-declared slot, `1` residual pair, and no replay
+trace (`sd04bReplayRows = none`) is rejected by `TrialArmGate` and `dryRunTrialArmGate`
+(both jointly and when any single one of the three `R1` defects is injected). -/
+def r1SelfDeclaredSd04bAttack : TrialArmRecord :=
+  ⟨.sd04bShift, .sd04b, 303,
+    [mintValidSlotPair issuedSd04bSchedule 0 3 9 true true .yes],
+    ScheduledBlock.mk 1 1 [900, 901] [⟨0, true, none⟩],
+    [⟨0, [(1, 1)]⟩],
+    twoCondReportObs,
+    ⟨[], 0, [], none⟩, 0⟩
+
+theorem regression_r1_sd04b_singleton_self_declared_no_replay_rejected :
+    TrialArmGate issuedSd04bSchedule r1SelfDeclaredSd04bAttack = false ∧
+    dryRunTrialArmGate issuedSd04bSchedule r1SelfDeclaredSd04bAttack = false ∧
+    TrialArmGate issuedSd04bSchedule
+      { cleanSd04bSubmission with armPayload := ⟨[], 0, [], none⟩ } = false ∧
+    TrialArmGate issuedSd04bSchedule
+      { cleanSd04bSubmission with
+          block := ScheduledBlock.mk 1 1 [900, 901] [⟨0, true, none⟩] } = false ∧
+    (∀ sched : IssuedSchedule, ∀ t : TrialArmRecord,
+      sched.arm = .sd04bShift →
+      t.armPayload.sd04bReplayRows = none →
+      TrialArmGate sched t = false) := by
+  refine ⟨by decide, by decide, by decide, by decide, ?_⟩
+  intro sched t harm hnone
+  unfold TrialArmGate armSpecificGate
+  rw [harm, hnone]
+  exact band_false_right rfl
+
+/-- Regression R2: Mutating anchor `speaker`, `event`, `blockId`, and `salt` metadata while leaving
+`commitmentDigest` unchanged is rejected both when the account stays unmutated and when the account
+is co-mutated to the forged metadata. -/
+def r2BasePair : SealAnchorRecord × SealedAccount :=
+  mintValidSlotPair issuedOrbSchedule 0 3 9 true true .yes
+
+def r2MutatedAnchorOnly : SealAnchorRecord :=
+  { r2BasePair.1 with speaker := 8, event := 99, blockId := 555, salt := 7777 }
+
+def r2CoMutatedAccountSameDigest : SealedAccount :=
+  { r2BasePair.2 with speaker := 8, event := 99, blockId := 555, salt := 7777 }
+
+def r2SubmissionMutatedAnchor : TrialArmRecord :=
+  { cleanOrbSubmission with
+      sealedSlots := (r2MutatedAnchorOnly, r2BasePair.2) :: cleanOrbSubmission.sealedSlots.drop 1 }
+
+def r2SubmissionCoMutatedSameDigest : TrialArmRecord :=
+  { cleanOrbSubmission with
+      sealedSlots :=
+        (r2MutatedAnchorOnly, r2CoMutatedAccountSameDigest) ::
+          cleanOrbSubmission.sealedSlots.drop 1 }
+
+theorem regression_r2_anchor_metadata_mutation_same_digest_rejected :
+    r2MutatedAnchorOnly.commitmentDigest = r2BasePair.1.commitmentDigest ∧
+    r2CoMutatedAccountSameDigest.commitmentDigest = r2BasePair.1.commitmentDigest ∧
+    sealGateScheduled issuedOrbSchedule 0 r2MutatedAnchorOnly r2BasePair.2 = false ∧
+    sealGateScheduled issuedOrbSchedule 0 r2MutatedAnchorOnly r2CoMutatedAccountSameDigest = false ∧
+    TrialArmGate issuedOrbSchedule r2SubmissionMutatedAnchor = false ∧
+    TrialArmGate issuedOrbSchedule r2SubmissionCoMutatedSameDigest = false := by
+  decide
+
+/-- Regression R3: A validly committed pre-review `cannotTell` response is accepted by
+`TrialArmGate` / `dryRunTrialArmGate`, retained in the full scheduled denominator `N = 4`, and
+contributes `0` binary hits, whereas dropping that `cannotTell` row (`3` slots) is rejected. -/
+def r3CannotTellSubmission : TrialArmRecord :=
+  { cleanRimSubmission with
+      sealedSlots := mkFourSealedSlots issuedRimSchedule .yes .cannotTell .no .yes }
+
+def r3DroppedCannotTellSubmission : TrialArmRecord :=
+  { r3CannotTellSubmission with
+      sealedSlots := r3CannotTellSubmission.sealedSlots.take 3,
+      block := ScheduledBlock.mk 4 3 [900, 901] (goodBlock4.outcomes.take 3) }
+
+theorem regression_r3_valid_cannotTell_accepted_and_retained_in_denominator :
+    dryRunTrialArmGate issuedRimSchedule r3CannotTellSubmission = true ∧
+    (unsealedSlotResponses issuedRimSchedule 0 r3CannotTellSubmission.sealedSlots).length =
+      issuedRimSchedule.plannedSlots ∧
+    unsealedSlotResponses issuedRimSchedule 0 r3CannotTellSubmission.sealedSlots =
+      [.binary true, .undecidedCannotTell, .binary false, .binary true] ∧
+    countBinaryHits
+      (unsealedSlotResponses issuedRimSchedule 0 r3CannotTellSubmission.sealedSlots)
+      [true, true, false, true] = 3 ∧
+    TrialArmGate issuedRimSchedule r3DroppedCannotTellSubmission = false := by
+  decide
+
+/-- Regression R4 (combined gate witness): a submission with singleton residual cell (`n = 1`)
+is rejected by `scheduledHeldOutCovGate` and `TrialArmGate`. -/
+def r4SingletonCellSubmission : TrialArmRecord :=
+  { cleanOrbSubmission with
+      heldOutCells := [⟨0, [(1, 1)]⟩, ⟨1, offsetFactorialCell⟩] }
+
+theorem regression_r4_singleton_cell_submission_rejected :
+    scheduledHeldOutCovGate [0, 1] 2 r4SingletonCellSubmission.heldOutCells = false ∧
+    TrialArmGate issuedOrbSchedule r4SingletonCellSubmission = false := by
+  decide
+
+/-- Regression R5 (combined gate witness): observing only `1` condition per report cell (`singleCondReportObs`)
+is rejected by `conditionedCellNoLeakageGate` and `TrialArmGate`, whereas `2` distinct conditions per
+report cell with constant rate (`twoCondReportObs`) is accepted. -/
+def r5SingleConditionSubmission : TrialArmRecord :=
+  { cleanOrbSubmission with conditionedObs := singleCondReportObs }
+
+theorem regression_r5_single_condition_per_cell_submission_rejected :
+    conditionedCellNoLeakageGate [0, 1] singleCondReportObs = false ∧
+    conditionedCellNoLeakageGate [0, 1] twoCondReportObs = true ∧
+    TrialArmGate issuedOrbSchedule r5SingleConditionSubmission = false := by
+  decide
+
 end Chalmers.PreregisteredTabletopSeal
 
-#print axioms Chalmers.PreregisteredTabletopSeal.sealGate_iff
-#print axioms Chalmers.PreregisteredTabletopSeal.unsealAttribution_some_iff
-#print axioms Chalmers.PreregisteredTabletopSeal.unsealAttribution_rejects_defects
-#print axioms Chalmers.PreregisteredTabletopSeal.der16571_account_controls
+#print axioms Chalmers.PreregisteredTabletopSeal.frameCommitmentTuple_injective_metadata
+#print axioms Chalmers.PreregisteredTabletopSeal.unsealScheduledResponse_admits_cannotTell_and_rejects_noticedLater
+#print axioms Chalmers.PreregisteredTabletopSeal.sealGateScheduled_rejects_anchor_metadata_or_late_commit
 #print axioms Chalmers.PreregisteredTabletopSeal.der16571_proxy_disagrees_and_answer_recovery
-#print axioms Chalmers.PreregisteredTabletopSeal.postselectionFree_iff
-#print axioms Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_defects
-#print axioms Chalmers.PreregisteredTabletopSeal.postselectionFree_fixture_controls
-#print axioms Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_and_empty_guard
+#print axioms Chalmers.PreregisteredTabletopSeal.postselectionFree_rejects_dropped_or_gap
+#print axioms Chalmers.PreregisteredTabletopSeal.zeroCovGate_iff_ge_two
 #print axioms Chalmers.PreregisteredTabletopSeal.pairedZeroCov_iff
-#print axioms Chalmers.PreregisteredTabletopSeal.pairedZeroCov_rejects_empty_and_correlated
-#print axioms Chalmers.PreregisteredTabletopSeal.pairedZeroCov_fixture_controls
-#print axioms Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings
-#print axioms Chalmers.PreregisteredTabletopSeal.TrialArmGate_iff
-#print axioms Chalmers.PreregisteredTabletopSeal.TrialArmGate_seal_conditions
-#print axioms Chalmers.PreregisteredTabletopSeal.TrialArmGate_rejects_defects
-#print axioms Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block
-#print axioms Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_fixture_controls
+#print axioms Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_residual_pair_rejected
+#print axioms Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_cell_universal_rejection
 #print axioms Chalmers.PreregisteredTabletopSeal.Opponent.seal_violation_rejected
 #print axioms Chalmers.PreregisteredTabletopSeal.Opponent.retrospective_forgery_rejected
 #print axioms Chalmers.PreregisteredTabletopSeal.Opponent.preregistered_dry_run_accepted
@@ -1075,3 +1201,11 @@ end Chalmers.PreregisteredTabletopSeal
 #print axioms Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_leakage_rejected
 #print axioms Chalmers.PreregisteredTabletopSeal.Opponent.blinded_replay_control_accepted
 #print axioms Chalmers.PreregisteredTabletopSeal.Opponent.yoked_replay_exact_counts
+#print axioms Chalmers.PreregisteredTabletopSeal.TrialArm_protocol_bindings
+#print axioms Chalmers.PreregisteredTabletopSeal.dryRunTrialArmGate_iff_and_live_block
+#print axioms Chalmers.PreregisteredTabletopSeal.clean_scheduled_arms_accepted_and_live_blocked
+#print axioms Chalmers.PreregisteredTabletopSeal.regression_r1_sd04b_singleton_self_declared_no_replay_rejected
+#print axioms Chalmers.PreregisteredTabletopSeal.regression_r2_anchor_metadata_mutation_same_digest_rejected
+#print axioms Chalmers.PreregisteredTabletopSeal.regression_r3_valid_cannotTell_accepted_and_retained_in_denominator
+#print axioms Chalmers.PreregisteredTabletopSeal.regression_r4_singleton_cell_submission_rejected
+#print axioms Chalmers.PreregisteredTabletopSeal.regression_r5_single_condition_per_cell_submission_rejected

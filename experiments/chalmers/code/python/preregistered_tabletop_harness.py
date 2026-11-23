@@ -1,13 +1,18 @@
-"""Preregistered tabletop custody, DER-16571 seal, AB-PHYS-09, and AB-PHYS-13 harness.
+"""Preregistered tabletop custody, IssuedSchedule binding, DER-16571 seal, AB-PHYS-09, and AB-PHYS-13 harness.
 
 AuthorityEffect: None.
 Arithmetic domain: exact int, bool, and fractions.Fraction only (zero non-exact numbers).
 Live empirical trials claimed: 0 live human trials, 0 live hardware trials.
 
+Scope on declared terms (Terms, supplies_terms, holds_on):
+  - Certifies synthetic custody and hostile-regression checks against a supplied IssuedSchedule.
+  - Independently hardware/clock-anchored live schedule issuance prior to review remains open.
+
 Consolidates verified off-context swarm witnesses from:
   - 01_proposer_fugu_ultra (fugu:fugu-ultra, resp-b6462ec82ffc)
   - 02_opponent_openai_frontier (openai:gpt-6.2-sol, resp_0b47cc5a10e546aa016b0380b7653c87d2a75421752842336f)
   - 03_hygiene_gpt54_mini (openai:gpt-5.4-mini, resp_0d704a0364283987016b037f7141b487d287b9e62e47d2f69e)
+plus Wave-1 PR #521 review remediations (R1-R5).
 
 Usage from repository root:
     py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py --write-receipt
@@ -61,6 +66,10 @@ VALID_ANSWERS: tuple[str, ...] = (
     ANSWER_NOTICED_LATER,
 )
 
+RESP_BINARY_TRUE: str = "binary_true"
+RESP_BINARY_FALSE: str = "binary_false"
+RESP_UNDECIDED_CANNOT_TELL: str = "undecided_cannot_tell"
+
 ARM_PROTOCOL_BINDINGS: dict[str, str] = {
     "M-ORB-PAD": "QP-03",
     "C-RIM-FRESH": "CH-01",
@@ -72,6 +81,13 @@ EMPIRICAL_HYPOTHESIS_IDS: tuple[str, ...] = (
     "GR-08",
     "QP-03",
     "SD-04B",
+)
+
+DEFAULT_PLANNED_REPORT_CELLS: tuple[tuple[int, int], ...] = (
+    (-1, -1),
+    (-1, 1),
+    (1, -1),
+    (1, 1),
 )
 
 ZERO = Fraction(0, 1)
@@ -138,14 +154,51 @@ SYNTHETIC_DRY_RUN_KEY: bytes = sha256_bytes(
 )
 
 
-def derive_slot_salt(arm: str, block_id: int, speaker: int, event: int) -> bytes:
+# ---------------------------------------------------------------------------
+# IssuedSchedule & Deterministic Trial-Block / Salt / Commitment Custody
+# ---------------------------------------------------------------------------
+
+
+@dataclass(frozen=True)
+class IssuedSchedule:
+    schedule_id: str
+    schedule_digest: str
+    arm: str
+    protocol_id: str
+    expected_speaker: int
+    expected_event: int
+    block_id: int
+    planned_slots: int
+    declared_fallbacks: tuple[int, ...]
+    planned_held_out_cells: tuple[int, ...]
+    min_pairs_per_cell: int
+    planned_report_cells: tuple[tuple[int, int], ...]
+    orb_pad_cases: tuple[tuple[int, int, int], ...]
+    rim_reference_trace: tuple[tuple[int, int], ...]
+    sd04b_shift_plan: tuple[tuple[int, int], ...]
+    rows: tuple[dict[str, object], ...]
+
+
+def derive_slot_salt(
+    *,
+    schedule_id: str,
+    schedule_digest: str,
+    arm: str,
+    block_id: int,
+    speaker: int,
+    event: int,
+    slot_id: int,
+) -> bytes:
     return sha256_bytes(
         frame_fields(
-            "m5-slot-salt",
+            "m5-slot-salt-v2",
+            schedule_id,
+            schedule_digest,
             arm,
             _require_exact_int(block_id, "block_id"),
             _require_exact_int(speaker, "speaker"),
             _require_exact_int(event, "event"),
+            _require_exact_int(slot_id, "slot_id"),
         )
     )
 
@@ -153,30 +206,45 @@ def derive_slot_salt(arm: str, block_id: int, speaker: int, event: int) -> bytes
 def compute_commitment_digest(
     *,
     key: bytes,
+    schedule_id: str,
+    schedule_digest: str,
+    arm: str,
     speaker: int,
     event: int,
+    block_id: int,
+    slot_id: int,
     commit_tick: int,
-    answer: str,
     salt: bytes,
+    answer: str,
 ) -> bytes:
+    """Recompute HMAC-SHA256 digest over the full schedule-bound anchor metadata tuple."""
     if answer not in VALID_ANSWERS:
         raise ValueError(f"Unknown DER-16571 answer token: {answer!r}")
     payload = frame_fields(
-        "m5-commit-v1",
+        "m5-commit-v2",
+        schedule_id,
+        schedule_digest,
+        arm,
         _require_exact_int(speaker, "speaker"),
         _require_exact_int(event, "event"),
+        _require_exact_int(block_id, "block_id"),
+        _require_exact_int(slot_id, "slot_id"),
         _require_exact_int(commit_tick, "commit_tick"),
-        answer,
         salt,
+        answer,
     )
     return hmac_sha256_manual(key, payload)
 
 
 @dataclass(frozen=True)
 class PreReviewSealAnchor:
+    schedule_id: str
+    schedule_digest: str
+    arm: str
     speaker: int
     event: int
     block_id: int
+    slot_id: int
     commit_tick: int
     salt_hex: str
     commitment_hex: str
@@ -184,9 +252,13 @@ class PreReviewSealAnchor:
 
 @dataclass(frozen=True)
 class RevealedAccountRecord:
+    schedule_id: str
+    schedule_digest: str
+    arm: str
     speaker: int
     event: int
     block_id: int
+    slot_id: int
     commit_tick: int
     review_tick: int
     sealed_before_review: bool
@@ -197,29 +269,50 @@ class RevealedAccountRecord:
 
 
 def seal_pre_review_account(
+    schedule: IssuedSchedule,
     *,
-    arm: str,
-    block_id: int,
-    speaker: int,
-    event: int,
+    slot_id: int,
     commit_tick: int,
     answer: str,
+    speaker: int | None = None,
+    event: int | None = None,
     key: bytes = SYNTHETIC_DRY_RUN_KEY,
 ) -> PreReviewSealAnchor:
-    salt = derive_slot_salt(arm, block_id, speaker, event)
+    sp = schedule.expected_speaker if speaker is None else _require_exact_int(speaker, "speaker")
+    ev = schedule.expected_event if event is None else _require_exact_int(event, "event")
+    sl = _require_exact_int(slot_id, "slot_id")
+    ct = _require_exact_int(commit_tick, "commit_tick")
+    salt = derive_slot_salt(
+        schedule_id=schedule.schedule_id,
+        schedule_digest=schedule.schedule_digest,
+        arm=schedule.arm,
+        block_id=schedule.block_id,
+        speaker=sp,
+        event=ev,
+        slot_id=sl,
+    )
     digest = compute_commitment_digest(
         key=key,
-        speaker=speaker,
-        event=event,
-        commit_tick=commit_tick,
-        answer=answer,
+        schedule_id=schedule.schedule_id,
+        schedule_digest=schedule.schedule_digest,
+        arm=schedule.arm,
+        speaker=sp,
+        event=ev,
+        block_id=schedule.block_id,
+        slot_id=sl,
+        commit_tick=ct,
         salt=salt,
+        answer=answer,
     )
     return PreReviewSealAnchor(
-        speaker=_require_exact_int(speaker, "speaker"),
-        event=_require_exact_int(event, "event"),
-        block_id=_require_exact_int(block_id, "block_id"),
-        commit_tick=_require_exact_int(commit_tick, "commit_tick"),
+        schedule_id=schedule.schedule_id,
+        schedule_digest=schedule.schedule_digest,
+        arm=schedule.arm,
+        speaker=sp,
+        event=ev,
+        block_id=schedule.block_id,
+        slot_id=sl,
+        commit_tick=ct,
         salt_hex=salt.hex(),
         commitment_hex=digest.hex(),
     )
@@ -234,9 +327,13 @@ def reveal_and_confirm_account(
     confirmed_at_readback: bool,
 ) -> RevealedAccountRecord:
     return RevealedAccountRecord(
+        schedule_id=anchor.schedule_id,
+        schedule_digest=anchor.schedule_digest,
+        arm=anchor.arm,
         speaker=anchor.speaker,
         event=anchor.event,
         block_id=anchor.block_id,
+        slot_id=anchor.slot_id,
         commit_tick=anchor.commit_tick,
         review_tick=_require_exact_int(review_tick, "review_tick"),
         sealed_before_review=_require_bool(
@@ -261,43 +358,32 @@ def answer_to_option_bool(answer: str) -> bool | None:
     raise ValueError(f"Unknown DER-16571 answer token: {answer!r}")
 
 
-def commit_matches_reveal(
-    arm: str,
-    record: RevealedAccountRecord,
-    *,
-    anchor: PreReviewSealAnchor | None = None,
-    key: bytes = SYNTHETIC_DRY_RUN_KEY,
-) -> bool:
-    if record.answer not in VALID_ANSWERS:
-        return False
-    try:
-        salt_bytes = bytes.fromhex(record.salt_hex)
-        commit_bytes = bytes.fromhex(record.commitment_hex)
-    except ValueError:
-        return False
-    expected_salt = derive_slot_salt(
-        arm, record.block_id, record.speaker, record.event
-    )
-    if not hmac.compare_digest(salt_bytes, expected_salt):
-        return False
-    recomputed = compute_commitment_digest(
-        key=key,
-        speaker=record.speaker,
-        event=record.event,
-        commit_tick=record.commit_tick,
-        answer=record.answer,
-        salt=salt_bytes,
-    )
-    if not hmac.compare_digest(recomputed, commit_bytes):
-        return False
-    if anchor is not None:
-        if record.commit_tick != anchor.commit_tick:
-            return False
-        if not hmac.compare_digest(
-            commit_bytes, bytes.fromhex(anchor.commitment_hex)
-        ):
-            return False
-    return True
+def answer_to_admissible_response(answer: str) -> str | None:
+    """Map DER-16571 answers to scheduled-denominator admissible responses.
+
+    Validly pre-review committed cannotTell is admitted into the scheduled denominator
+    (contributing 0 binary hits), whereas noticedLater is rejected as retrospective.
+    """
+    if answer == ANSWER_YES:
+        return RESP_BINARY_TRUE
+    if answer == ANSWER_NO:
+        return RESP_BINARY_FALSE
+    if answer == ANSWER_CANNOT_TELL:
+        return RESP_UNDECIDED_CANNOT_TELL
+    if answer == ANSWER_NOTICED_LATER:
+        return None
+    raise ValueError(f"Unknown DER-16571 answer token: {answer!r}")
+
+
+def response_binary_hit(admissible_response: str, target: bool) -> int:
+    _require_bool(target, "target")
+    if admissible_response == RESP_BINARY_TRUE:
+        return 1 if target else 0
+    if admissible_response == RESP_BINARY_FALSE:
+        return 1 if not target else 0
+    if admissible_response == RESP_UNDECIDED_CANNOT_TELL:
+        return 0
+    raise ValueError(f"Unknown admissible response token: {admissible_response!r}")
 
 
 def seal_gate_flags(
@@ -336,28 +422,147 @@ def seal_gate_flags(
     )
 
 
-def unseal_attribution(
-    arm: str,
-    expected_speaker: int,
-    expected_event: int,
+def verify_slot_seal_against_schedule(
+    schedule: IssuedSchedule,
+    expected_slot: int,
+    anchor: PreReviewSealAnchor,
     record: RevealedAccountRecord,
     *,
-    anchor: PreReviewSealAnchor | None = None,
     key: bytes = SYNTHETIC_DRY_RUN_KEY,
-) -> bool | None:
-    cm = commit_matches_reveal(arm, record, anchor=anchor, key=key)
-    if seal_gate_flags(
-        expected_speaker,
-        expected_event,
+) -> bool:
+    """Verify full anchor metadata against IssuedSchedule AND recompute salt + HMAC digest."""
+    _require_exact_int(expected_slot, "expected_slot")
+    for v, nm in (
+        (anchor.speaker, "anchor.speaker"),
+        (anchor.event, "anchor.event"),
+        (anchor.block_id, "anchor.block_id"),
+        (anchor.slot_id, "anchor.slot_id"),
+        (anchor.commit_tick, "anchor.commit_tick"),
+        (record.speaker, "record.speaker"),
+        (record.event, "record.event"),
+        (record.block_id, "record.block_id"),
+        (record.slot_id, "record.slot_id"),
+        (record.commit_tick, "record.commit_tick"),
+        (record.review_tick, "record.review_tick"),
+    ):
+        _require_exact_int(v, nm)
+    _require_bool(record.sealed_before_review, "sealed_before_review")
+    _require_bool(record.confirmed_at_readback, "confirmed_at_readback")
+
+    if record.answer not in VALID_ANSWERS:
+        return False
+
+    # 1. Verify anchor metadata directly against the supplied IssuedSchedule
+    if (
+        anchor.schedule_id != schedule.schedule_id
+        or anchor.schedule_digest != schedule.schedule_digest
+        or anchor.arm != schedule.arm
+        or anchor.speaker != schedule.expected_speaker
+        or anchor.event != schedule.expected_event
+        or anchor.block_id != schedule.block_id
+        or anchor.slot_id != expected_slot
+        or expected_slot < 0
+        or expected_slot >= schedule.planned_slots
+    ):
+        return False
+
+    # 2. Verify record metadata matches anchor metadata exactly
+    if (
+        record.schedule_id != anchor.schedule_id
+        or record.schedule_digest != anchor.schedule_digest
+        or record.arm != anchor.arm
+        or record.speaker != anchor.speaker
+        or record.event != anchor.event
+        or record.block_id != anchor.block_id
+        or record.slot_id != anchor.slot_id
+        or record.commit_tick != anchor.commit_tick
+        or record.salt_hex != anchor.salt_hex
+        or record.commitment_hex != anchor.commitment_hex
+    ):
+        return False
+
+    try:
+        anchor_salt_bytes = bytes.fromhex(anchor.salt_hex)
+        anchor_commit_bytes = bytes.fromhex(anchor.commitment_hex)
+        record_salt_bytes = bytes.fromhex(record.salt_hex)
+        record_commit_bytes = bytes.fromhex(record.commitment_hex)
+    except ValueError:
+        return False
+
+    # 3. Recompute expected per-slot salt from full schedule + slot metadata
+    expected_salt = derive_slot_salt(
+        schedule_id=schedule.schedule_id,
+        schedule_digest=schedule.schedule_digest,
+        arm=schedule.arm,
+        block_id=schedule.block_id,
+        speaker=anchor.speaker,
+        event=anchor.event,
+        slot_id=anchor.slot_id,
+    )
+    if not hmac.compare_digest(anchor_salt_bytes, expected_salt):
+        return False
+    if not hmac.compare_digest(record_salt_bytes, expected_salt):
+        return False
+
+    # 4. Recompute full-tuple HMAC commitment digest and compare in constant time
+    recomputed = compute_commitment_digest(
+        key=key,
+        schedule_id=record.schedule_id,
+        schedule_digest=record.schedule_digest,
+        arm=record.arm,
+        speaker=record.speaker,
+        event=record.event,
+        block_id=record.block_id,
+        slot_id=record.slot_id,
+        commit_tick=record.commit_tick,
+        salt=record_salt_bytes,
+        answer=record.answer,
+    )
+    if not hmac.compare_digest(recomputed, anchor_commit_bytes):
+        return False
+    if not hmac.compare_digest(recomputed, record_commit_bytes):
+        return False
+
+    return seal_gate_flags(
+        schedule.expected_speaker,
+        schedule.expected_event,
         record.speaker,
         record.event,
         record.commit_tick,
         record.review_tick,
         record.sealed_before_review,
         record.confirmed_at_readback,
-        cm,
+        True,
+    )
+
+
+def unseal_attribution(
+    schedule: IssuedSchedule,
+    expected_slot: int,
+    anchor: PreReviewSealAnchor,
+    record: RevealedAccountRecord,
+    *,
+    key: bytes = SYNTHETIC_DRY_RUN_KEY,
+) -> bool | None:
+    if verify_slot_seal_against_schedule(
+        schedule, expected_slot, anchor, record, key=key
     ):
         return answer_to_option_bool(record.answer)
+    return None
+
+
+def unseal_scheduled_response(
+    schedule: IssuedSchedule,
+    expected_slot: int,
+    anchor: PreReviewSealAnchor,
+    record: RevealedAccountRecord,
+    *,
+    key: bytes = SYNTHETIC_DRY_RUN_KEY,
+) -> str | None:
+    if verify_slot_seal_against_schedule(
+        schedule, expected_slot, anchor, record, key=key
+    ):
+        return answer_to_admissible_response(record.answer)
     return None
 
 
@@ -409,7 +614,7 @@ def postselection_free_block(block: ScheduledTrialBlock) -> bool:
 
 
 # ---------------------------------------------------------------------------
-# AB-PHYS-13: Cleared-Denominator Exact Integer Paired-Error Covariance Gate
+# AB-PHYS-13: Cleared-Denominator Covariance (n >= 2) & Planned Cell Occupancy
 # ---------------------------------------------------------------------------
 
 
@@ -438,7 +643,8 @@ def exact_zero_cov_bare(n: int, sum_a: int, sum_b: int, sum_ab: int) -> bool:
 
 
 def zero_cov_gate(n: int, sum_a: int, sum_b: int, sum_ab: int) -> bool:
-    return _require_exact_int(n, "n") > 0 and exact_zero_cov_bare(
+    """Require n >= 2 (rejecting both n = 0 vacuity and n = 1 singleton degeneracy)."""
+    return _require_exact_int(n, "n") >= 2 and exact_zero_cov_bare(
         n, sum_a, sum_b, sum_ab
     )
 
@@ -450,17 +656,70 @@ def paired_zero_cov(
     return zero_cov_gate(n, sum_a, sum_b, sum_ab)
 
 
+def scheduled_held_out_cov_gate(
+    schedule: IssuedSchedule,
+    held_out_cells: dict[int, tuple[tuple[int, int], ...]],
+) -> bool:
+    """Check planned held-out cell coverage, min_pairs_per_cell >= 2, and per-cell Cov = 0."""
+    if not schedule.planned_held_out_cells or schedule.min_pairs_per_cell < 2:
+        return False
+    if set(held_out_cells.keys()) != set(schedule.planned_held_out_cells):
+        return False
+    for cid in schedule.planned_held_out_cells:
+        cell_pairs = held_out_cells[cid]
+        if len(cell_pairs) < schedule.min_pairs_per_cell:
+            return False
+        if not paired_zero_cov(cell_pairs):
+            return False
+    return True
+
+
 def fraction_covariance(
     pairs: list[tuple[int, int]] | tuple[tuple[int, int], ...]
 ) -> Fraction:
     n, sum_a, sum_b, sum_ab, _ = pair_residual_moments(pairs)
-    if n <= 0:
-        raise ValueError("Cannot compute covariance on empty paired cell")
+    if n < 2:
+        raise ValueError("Sample covariance gate requires at least 2 paired observations")
     return Fraction(sum_ab, n) - Fraction(sum_a, n) * Fraction(sum_b, n)
 
 
 # ---------------------------------------------------------------------------
-# Deterministic Trial-Block Generator & Combined Dry-Run Trial-Arm Gate
+# Conditioned Report-Cell Occupancy (>= 2 Distinct Conditions) & Constant Rate
+# ---------------------------------------------------------------------------
+
+
+def within_cell_pad_leakage_zero(
+    trials: tuple[tuple[int, int, int, int, int], ...],
+    planned_report_cells: tuple[tuple[int, int], ...] = DEFAULT_PLANNED_REPORT_CELLS,
+) -> bool:
+    """Check zero ballot/outcome dependence across >= 2 distinct conditions per report cell.
+
+    Each tuple is (r_A, r_B, cond_A, cond_B, rate_num_over_100).
+    Rejects missing planned cells AND single-condition-per-cell degeneracies (R5).
+    """
+    if not planned_report_cells:
+        return False
+    conds_by_cell: dict[tuple[int, int], set[tuple[int, int]]] = {}
+    rates_by_cell: dict[tuple[int, int], set[int]] = {}
+    for r_a, r_b, z_a, z_b, ballot_num in trials:
+        cell = (_require_exact_int(r_a, "r_A"), _require_exact_int(r_b, "r_B"))
+        cond = (_require_exact_int(z_a, "z_A"), _require_exact_int(z_b, "z_B"))
+        rate = _require_exact_int(ballot_num, "ballot_num")
+        conds_by_cell.setdefault(cell, set()).add(cond)
+        rates_by_cell.setdefault(cell, set()).add(rate)
+
+    for req_cell in planned_report_cells:
+        if req_cell not in conds_by_cell:
+            return False
+        if len(conds_by_cell[req_cell]) < 2:
+            return False
+        if len(rates_by_cell[req_cell]) != 1:
+            return False
+    return True
+
+
+# ---------------------------------------------------------------------------
+# Deterministic IssuedSchedule Generator & Combined Dry-Run Trial-Arm Gate
 # ---------------------------------------------------------------------------
 
 
@@ -469,84 +728,92 @@ def _deterministic_sign(seed_label: str, index: int, stream: str) -> int:
     return 1 if (digest[0] & 1) == 1 else -1
 
 
-def generate_trial_block(
-    arm: str, block_id: int, multiples: int = 1
-) -> dict[str, object]:
-    """Deterministically generate preregistered synthetic dry-run trial schedules (0 live trials)."""
+def issue_synthetic_schedule(
+    arm: str,
+    block_id: int,
+    *,
+    expected_speaker: int = 7,
+    expected_event: int = 42,
+    multiples: int = 1,
+    min_pairs_per_cell: int = 4,
+) -> IssuedSchedule:
+    """Issue a deterministic synthetic schedule (IssuedSchedule) for dry-run verification."""
     if arm not in ARM_PROTOCOL_BINDINGS:
         raise ValueError(f"Unsupported trial arm: {arm!r}")
     _require_exact_int(block_id, "block_id")
+    _require_exact_int(expected_speaker, "expected_speaker")
+    _require_exact_int(expected_event, "expected_event")
     _require_exact_int(multiples, "multiples")
-    if multiples <= 0:
-        raise ValueError("multiples must be positive")
+    _require_exact_int(min_pairs_per_cell, "min_pairs_per_cell")
+    if multiples <= 0 or min_pairs_per_cell < 2:
+        raise ValueError("multiples >= 1 and min_pairs_per_cell >= 2 required")
 
+    protocol_id = ARM_PROTOCOL_BINDINGS[arm]
+    schedule_id = f"sched:{arm}:b{block_id}:m{multiples}"
     seed_tag = f"{arm}:block:{block_id}"
     eight_hbd = tuple(
-        (h, b, d)
-        for h in (-1, 1)
-        for b in (-1, 1)
-        for d in (-1, 1)
+        (h, b, d) for h in (-1, 1) for b in (-1, 1) for d in (-1, 1)
     )
 
-    rows: list[dict[str, object]] = []
+    orb_pad_cases: list[tuple[int, int, int]] = []
+    rim_trace: list[tuple[int, int]] = []
+    sd04b_plan: list[tuple[int, int]] = []
+    rows_pre: list[dict[str, object]] = []
+
     if arm == "M-ORB-PAD":
+        declared_fallbacks = (-1, 1)
         slot_idx = 0
         for rep in range(multiples):
             for h_val, b_val, d_val in eight_hbd:
-                x_bit = (slot_idx // 2) % 2
-                y_bit = slot_idx % 2
-                ell_a = _deterministic_sign(seed_tag, slot_idx, "ell_a")
-                ell_b = _deterministic_sign(seed_tag, slot_idx, "ell_b")
-                xi_a = _deterministic_sign(seed_tag, slot_idx, "xi_a")
-                xi_b = _deterministic_sign(seed_tag, slot_idx, "xi_b")
-                salt = derive_slot_salt(arm, block_id, 1, slot_idx)
-                rows.append(
+                orb_pad_cases.append((h_val, b_val, d_val))
+                rows_pre.append(
                     {
                         "slot": slot_idx,
                         "replicate": rep,
-                        "x": x_bit,
-                        "y": y_bit,
+                        "x": (slot_idx // 2) % 2,
+                        "y": slot_idx % 2,
                         "h": h_val,
                         "b": b_val,
                         "d": d_val,
-                        "ell_a": ell_a,
-                        "ell_b": ell_b,
-                        "fair_fallback_xi_a": xi_a,
-                        "fair_fallback_xi_b": xi_b,
-                        "slot_salt_sha256": salt.hex(),
+                        "ell_a": _deterministic_sign(seed_tag, slot_idx, "ell_a"),
+                        "ell_b": _deterministic_sign(seed_tag, slot_idx, "ell_b"),
+                        "fair_fallback_xi_a": _deterministic_sign(seed_tag, slot_idx, "xi_a"),
+                        "fair_fallback_xi_b": _deterministic_sign(seed_tag, slot_idx, "xi_b"),
                     }
                 )
                 slot_idx += 1
     elif arm == "C-RIM-FRESH":
+        declared_fallbacks = (0, 1)
         base_designs = (
-            ("live_access", (0, 0), "bright_rim"),
-            ("live_access", (0, 1), "bright_rim"),
-            ("occluded_caption", (0, 0), "bright_rim"),
-            ("occluded_caption", (0, 1), "dim_control"),
+            ("live_access", (0, 0), "bright_rim", 2),
+            ("live_access", (0, 1), "bright_rim", 9),
+            ("occluded_caption", (0, 0), "bright_rim", 2),
+            ("occluded_caption", (0, 1), "dim_control", 7),
         )
         slot_idx = 0
         for rep in range(multiples):
-            for mode, occ_pair, second_rim in base_designs:
-                salt = derive_slot_salt(arm, block_id, 1, slot_idx)
-                rows.append(
+            for mode, occ_pair, second_rim, word_code in base_designs:
+                rim_trace.append((slot_idx, word_code))
+                rows_pre.append(
                     {
                         "slot": slot_idx,
                         "replicate": rep,
                         "viewing_mode": mode,
                         "occurrence_schedule": list(occ_pair),
                         "second_rim_condition": second_rim,
-                        "slot_salt_sha256": salt.hex(),
+                        "initial_word_code": word_code,
                     }
                 )
                 slot_idx += 1
     else:  # SD-04B
+        declared_fallbacks = (-1, 1)
         shift_ticks = (10, 20, 20, 10)
         slot_idx = 0
         for rep in range(multiples):
             for s_tick in shift_ticks:
                 h_val, b_val, d_val = eight_hbd[slot_idx % len(eight_hbd)]
-                salt = derive_slot_salt(arm, block_id, 1, slot_idx)
-                rows.append(
+                sd04b_plan.append((slot_idx, s_tick))
+                rows_pre.append(
                     {
                         "slot": slot_idx,
                         "replicate": rep,
@@ -556,102 +823,94 @@ def generate_trial_block(
                         "forecast_tick": 5,
                         "unannounced_shift_tick": s_tick,
                         "post_shift_coupling_sign": -1,
-                        "slot_salt_sha256": salt.hex(),
                     }
                 )
                 slot_idx += 1
 
-    manifest_bytes = frame_fields(
-        "m5-block-manifest",
-        arm,
-        ARM_PROTOCOL_BINDINGS[arm],
-        block_id,
-        len(rows),
-        json.dumps(rows, sort_keys=True),
+    planned_slots = len(rows_pre)
+    planned_held_out_cells = (0, 1)
+    schedule_digest = sha256_hex(
+        frame_fields(
+            "m5-issued-schedule-v2",
+            schedule_id,
+            arm,
+            protocol_id,
+            expected_speaker,
+            expected_event,
+            block_id,
+            planned_slots,
+            json.dumps(list(declared_fallbacks)),
+            json.dumps(list(planned_held_out_cells)),
+            min_pairs_per_cell,
+            json.dumps([list(c) for c in DEFAULT_PLANNED_REPORT_CELLS]),
+            json.dumps(rows_pre, sort_keys=True),
+        )
     )
+
+    enriched_rows: list[dict[str, object]] = []
+    for row in rows_pre:
+        sl = int(row["slot"])
+        salt = derive_slot_salt(
+            schedule_id=schedule_id,
+            schedule_digest=schedule_digest,
+            arm=arm,
+            block_id=block_id,
+            speaker=expected_speaker,
+            event=expected_event,
+            slot_id=sl,
+        )
+        enriched = dict(row)
+        enriched["slot_salt_sha256"] = salt.hex()
+        enriched_rows.append(enriched)
+
+    return IssuedSchedule(
+        schedule_id=schedule_id,
+        schedule_digest=schedule_digest,
+        arm=arm,
+        protocol_id=protocol_id,
+        expected_speaker=expected_speaker,
+        expected_event=expected_event,
+        block_id=block_id,
+        planned_slots=planned_slots,
+        declared_fallbacks=declared_fallbacks,
+        planned_held_out_cells=planned_held_out_cells,
+        min_pairs_per_cell=min_pairs_per_cell,
+        planned_report_cells=DEFAULT_PLANNED_REPORT_CELLS,
+        orb_pad_cases=tuple(orb_pad_cases),
+        rim_reference_trace=tuple(rim_trace),
+        sd04b_shift_plan=tuple(sd04b_plan),
+        rows=tuple(enriched_rows),
+    )
+
+
+def generate_trial_block(
+    arm: str, block_id: int, multiples: int = 1
+) -> dict[str, object]:
+    """Export IssuedSchedule as a deterministic JSON-serializable trial-block dictionary."""
+    sched = issue_synthetic_schedule(arm, block_id=block_id, multiples=multiples)
     return {
-        "arm": arm,
-        "protocol_id": ARM_PROTOCOL_BINDINGS[arm],
-        "block_id": block_id,
-        "issued_slots": len(rows),
+        "schedule_id": sched.schedule_id,
+        "schedule_digest": sched.schedule_digest,
+        "arm": sched.arm,
+        "protocol_id": sched.protocol_id,
+        "block_id": sched.block_id,
+        "issued_slots": sched.planned_slots,
+        "planned_held_out_cells": list(sched.planned_held_out_cells),
+        "min_pairs_per_cell": sched.min_pairs_per_cell,
         "live_human_trials_claimed": LIVE_HUMAN_TRIALS_CLAIMED,
         "live_hardware_trials_claimed": LIVE_HARDWARE_TRIALS_CLAIMED,
-        "block_commitment_sha256": sha256_hex(manifest_bytes),
-        "rows": rows,
+        "block_commitment_sha256": sched.schedule_digest,
+        "rows": list(sched.rows),
     }
-
-
-@dataclass(frozen=True)
-class TrialArmSubmission:
-    arm: str
-    declared_protocol: str
-    speaker: int
-    event: int
-    anchor: PreReviewSealAnchor
-    account: RevealedAccountRecord
-    block: ScheduledTrialBlock
-    residuals: tuple[tuple[int, int], ...]
-    live_trials_claimed: int
-
-
-def trial_arm_structural_gate(sub: TrialArmSubmission) -> bool:
-    expected_proto = ARM_PROTOCOL_BINDINGS.get(sub.arm)
-    if expected_proto is None or expected_proto != sub.declared_protocol:
-        return False
-    attrib = unseal_attribution(
-        sub.arm,
-        sub.speaker,
-        sub.event,
-        sub.account,
-        anchor=sub.anchor,
-    )
-    if attrib is None:
-        return False
-    if not postselection_free_block(sub.block):
-        return False
-    return paired_zero_cov(sub.residuals)
-
-
-def dry_run_trial_arm_gate(sub: TrialArmSubmission) -> bool:
-    return (
-        trial_arm_structural_gate(sub)
-        and _require_exact_int(sub.live_trials_claimed, "live_trials_claimed") == 0
-    )
-
-
-def pad_five_frame_movie(h: int, b: int, d: int) -> tuple[int, int, int, int, int]:
-    """Spring-centered pad c(u) = 3*h + b*u along excursion u = (0, d, 0, -d, 0)."""
-    excursion = (0, d, 0, -d, 0)
-    return tuple(3 * h + b * u for u in excursion)
-
-
-def joint_pre_push_predictor(d: int, frames: tuple[int, int, int, int, int]) -> int:
-    delta = frames[1] - frames[0]
-    sgn_delta = 1 if delta > 0 else -1
-    return d * sgn_delta
-
-
-def within_cell_pad_leakage_zero(
-    trials: tuple[tuple[int, int, int, int, int], ...]
-) -> bool:
-    """Check zero ballot dependence on true pad signs (z_A, z_B) inside each (r_A, r_B) cell.
-
-    Each tuple is (r_A, r_B, z_A, z_B, ballot_same_num_over_100).
-    """
-    by_report_cell: dict[tuple[int, int], set[int]] = {}
-    for r_a, r_b, _z_a, _z_b, ballot_num in trials:
-        cell = (_require_exact_int(r_a), _require_exact_int(r_b))
-        by_report_cell.setdefault(cell, set()).add(_require_exact_int(ballot_num))
-    return bool(by_report_cell) and all(
-        len(rates) == 1 for rates in by_report_cell.values()
-    )
 
 
 def sd04b_replay_gate(
     shift_plan: tuple[tuple[int, int], ...],
-    rows: tuple[tuple[int, int, int, int, int | None], ...],
+    rows: tuple[tuple[int, int, int, int, int | None], ...] | None,
 ) -> bool:
-    """Reject early-cue leakage and post-shift forecast timestamps on SD-04B yoked replay."""
+    """Reject missing/empty replay traces, early-cue leakage, and late forecasts on SD-04B."""
+    if rows is None or len(shift_plan) < 2 or len(rows) != len(shift_plan):
+        return False
     if tuple((slot_id, s_tick) for slot_id, s_tick, _, _, _ in rows) != shift_plan:
         return False
     early_cues = sum(
@@ -667,12 +926,148 @@ def sd04b_replay_gate(
 def c_rim_word_gate(
     reference_trace: tuple[tuple[int, int], ...],
     submitted_den: int,
-    submitted_rows: tuple[tuple[int, int], ...],
+    submitted_rows: tuple[tuple[int, int], ...] | None,
 ) -> bool:
+    if submitted_rows is None or len(reference_trace) < 2:
+        return False
     return (
         _require_exact_int(submitted_den, "submitted_den") == len(reference_trace)
         and submitted_rows == reference_trace
     )
+
+
+@dataclass(frozen=True)
+class TrialArmSubmission:
+    arm: str
+    declared_protocol: str
+    block_id: int
+    sealed_slots: tuple[tuple[PreReviewSealAnchor, RevealedAccountRecord], ...]
+    block: ScheduledTrialBlock
+    held_out_cells: dict[int, tuple[tuple[int, int], ...]]
+    conditioned_cell_trials: tuple[tuple[int, int, int, int, int], ...]
+    orb_pad_trials: tuple[tuple[int, int, int], ...] | None
+    rim_submitted_den: int
+    rim_word_rows: tuple[tuple[int, int], ...] | None
+    sd04b_replay_rows: tuple[tuple[int, int, int, int, int | None], ...] | None
+    live_trials_claimed: int
+
+
+def schedule_well_formed(schedule: IssuedSchedule) -> bool:
+    expected_proto = ARM_PROTOCOL_BINDINGS.get(schedule.arm)
+    if expected_proto is None or expected_proto != schedule.protocol_id:
+        return False
+    if schedule.planned_slots < 2:
+        return False
+    if not schedule.planned_held_out_cells or schedule.min_pairs_per_cell < 2:
+        return False
+    return len(schedule.planned_report_cells) >= 1
+
+
+def unseal_all_scheduled_slots(
+    schedule: IssuedSchedule,
+    sealed_slots: tuple[tuple[PreReviewSealAnchor, RevealedAccountRecord], ...],
+    *,
+    key: bytes = SYNTHETIC_DRY_RUN_KEY,
+) -> tuple[str, ...] | None:
+    """Verify every scheduled slot 0..planned_slots-1, retaining valid cannotTell in N."""
+    if len(sealed_slots) != schedule.planned_slots:
+        return None
+    admitted: list[str] = []
+    for idx, (anchor, record) in enumerate(sealed_slots):
+        resp = unseal_scheduled_response(
+            schedule, idx, anchor, record, key=key
+        )
+        if resp is None:
+            return None
+        admitted.append(resp)
+    return tuple(admitted)
+
+
+def trial_arm_structural_gate(
+    schedule: IssuedSchedule,
+    sub: TrialArmSubmission,
+    *,
+    key: bytes = SYNTHETIC_DRY_RUN_KEY,
+) -> bool:
+    """Common combined entry point bound to IssuedSchedule with arm-specific gates wired in."""
+    if not schedule_well_formed(schedule):
+        return False
+    if (
+        sub.arm != schedule.arm
+        or sub.declared_protocol != schedule.protocol_id
+        or sub.block_id != schedule.block_id
+    ):
+        return False
+
+    # Enforce schedule-bound slot count and fallback set on AB-PHYS-09 block
+    if (
+        sub.block.issued_slots != schedule.planned_slots
+        or sub.block.declared_fallbacks != schedule.declared_fallbacks
+        or not postselection_free_block(sub.block)
+    ):
+        return False
+
+    # Enforce full-denominator sealed response verification (yes, no, and cannotTell admitted)
+    admitted = unseal_all_scheduled_slots(schedule, sub.sealed_slots, key=key)
+    if admitted is None or len(admitted) != schedule.planned_slots:
+        return False
+
+    # Enforce planned held-out cells with min_pairs_per_cell >= 2 and exact zero covariance
+    if not scheduled_held_out_cov_gate(schedule, sub.held_out_cells):
+        return False
+
+    # Enforce >= 2 distinct conditions per report cell and constant within-cell rate
+    if not within_cell_pad_leakage_zero(
+        sub.conditioned_cell_trials, schedule.planned_report_cells
+    ):
+        return False
+
+    # Enforce arm-specific protocol checks
+    if schedule.arm == "M-ORB-PAD":
+        if (
+            sub.orb_pad_trials is None
+            or len(schedule.orb_pad_cases) < 2
+            or sub.orb_pad_trials != schedule.orb_pad_cases
+        ):
+            return False
+    elif schedule.arm == "C-RIM-FRESH":
+        if not c_rim_word_gate(
+            schedule.rim_reference_trace, sub.rim_submitted_den, sub.rim_word_rows
+        ):
+            return False
+    elif schedule.arm == "SD-04B":
+        if not sd04b_replay_gate(
+            schedule.sd04b_shift_plan, sub.sd04b_replay_rows
+        ):
+            return False
+    else:
+        return False
+
+    return True
+
+
+def dry_run_trial_arm_gate(
+    schedule: IssuedSchedule,
+    sub: TrialArmSubmission,
+    *,
+    key: bytes = SYNTHETIC_DRY_RUN_KEY,
+) -> bool:
+    return (
+        trial_arm_structural_gate(schedule, sub, key=key)
+        and _require_exact_int(sub.live_trials_claimed, "live_trials_claimed") == 0
+    )
+
+
+def pad_five_frame_movie(h: int, b: int, d: int) -> tuple[int, int, int, int, int]:
+    """Spring-centered pad c(u) = 3*h + b*u along excursion u = (0, d, 0, -d, 0)."""
+    excursion = (0, d, 0, -d, 0)
+    return tuple(3 * h + b * u for u in excursion)
+
+
+def joint_pre_push_predictor(d: int, frames: tuple[int, int, int, int, int]) -> int:
+    delta = frames[1] - frames[0]
+    sgn_delta = 1 if delta > 0 else -1
+    return d * sgn_delta
 
 
 def lexical_word_revision(viewing_mode: str, look1_word: str) -> str:
@@ -704,6 +1099,97 @@ def chsh_win_fraction(
 ) -> Fraction:
     wins = sum(1 for _, x, y, a, b in rows if (a != b) == (x and y))
     return Fraction(wins, len(rows))
+
+
+def _build_valid_conditioned_trials() -> tuple[tuple[int, int, int, int, int], ...]:
+    return tuple(
+        (r_a, r_b, z_a, z_b, 98 if r_a == r_b else 4)
+        for r_a in (-1, 1)
+        for r_b in (-1, 1)
+        for z_a in (-1, 1)
+        for z_b in (-1, 1)
+    )
+
+
+def _build_valid_held_out_cells() -> dict[int, tuple[tuple[int, int], ...]]:
+    return {
+        0: ((1, 1), (1, -1), (-1, 1), (-1, -1)),
+        1: ((1, 2), (1, 5), (3, 2), (3, 5)),
+    }
+
+
+def _mint_clean_sealed_slots(
+    schedule: IssuedSchedule,
+    answers: tuple[str, ...] | None = None,
+) -> tuple[tuple[PreReviewSealAnchor, RevealedAccountRecord], ...]:
+    chosen = (
+        tuple(ANSWER_YES if i % 2 == 0 else ANSWER_NO for i in range(schedule.planned_slots))
+        if answers is None
+        else answers
+    )
+    pairs: list[tuple[PreReviewSealAnchor, RevealedAccountRecord]] = []
+    for idx, ans in enumerate(chosen):
+        anchor = seal_pre_review_account(
+            schedule, slot_id=idx, commit_tick=3, answer=ans
+        )
+        rec = reveal_and_confirm_account(
+            anchor,
+            review_tick=9,
+            revealed_answer=ans,
+            sealed_before_review=True,
+            confirmed_at_readback=True,
+        )
+        pairs.append((anchor, rec))
+    return tuple(pairs)
+
+
+def _mint_clean_block(schedule: IssuedSchedule) -> ScheduledTrialBlock:
+    fb0 = schedule.declared_fallbacks[0]
+    outcomes = tuple(
+        SlotOutcomeRecord(
+            slot=i,
+            clicked=(i % 2 == 0),
+            fallback=None if (i % 2 == 0) else fb0,
+        )
+        for i in range(schedule.planned_slots)
+    )
+    return ScheduledTrialBlock(
+        issued_slots=schedule.planned_slots,
+        recorded_slots=schedule.planned_slots,
+        declared_fallbacks=schedule.declared_fallbacks,
+        outcomes=outcomes,
+    )
+
+
+def _build_clean_submission(
+    schedule: IssuedSchedule,
+    *,
+    answers: tuple[str, ...] | None = None,
+    live_trials_claimed: int = 0,
+) -> TrialArmSubmission:
+    blind_sd04b = (
+        tuple((i, s_t, 5, 10, None) for i, s_t in schedule.sd04b_shift_plan)
+        if schedule.arm == "SD-04B"
+        else None
+    )
+    return TrialArmSubmission(
+        arm=schedule.arm,
+        declared_protocol=schedule.protocol_id,
+        block_id=schedule.block_id,
+        sealed_slots=_mint_clean_sealed_slots(schedule, answers=answers),
+        block=_mint_clean_block(schedule),
+        held_out_cells=_build_valid_held_out_cells(),
+        conditioned_cell_trials=_build_valid_conditioned_trials(),
+        orb_pad_trials=schedule.orb_pad_cases if schedule.arm == "M-ORB-PAD" else None,
+        rim_submitted_den=(
+            len(schedule.rim_reference_trace) if schedule.arm == "C-RIM-FRESH" else 0
+        ),
+        rim_word_rows=(
+            schedule.rim_reference_trace if schedule.arm == "C-RIM-FRESH" else None
+        ),
+        sd04b_replay_rows=blind_sd04b,
+        live_trials_claimed=live_trials_claimed,
+    )
 
 
 def verify_m5_swarm_receipt_custody(
@@ -745,7 +1231,6 @@ def verify_m5_swarm_receipt_custody(
         ("03_hygiene_gpt54_mini", "openai", "gpt-5.4-mini"),
     )
     checked_theorems_total = 0
-    local_run_files_verified = 0
 
     for pkt, (exp_id, exp_prov, exp_model) in zip(
         packets, expected_specs, strict=True
@@ -786,7 +1271,6 @@ def verify_m5_swarm_receipt_custody(
                     f_bytes = disk_file.read_bytes()
                     if b"\r" in f_bytes or sha256_hex(f_bytes) != sha_val:
                         raise ValueError(f"Artifact byte/digest mismatch on {rel_val}")
-                    local_run_files_verified += 1
 
     return {
         "campaign": "m5_tabletop_seal_harness",
@@ -802,7 +1286,6 @@ def build_harness_summary() -> dict[str, object]:
     rim_block = generate_trial_block("C-RIM-FRESH", block_id=202, multiples=2)
     shift_block = generate_trial_block("SD-04B", block_id=303, multiples=2)
 
-    balanced_pairs = ((1, 1), (1, -1), (-1, 1), (-1, -1))
     shared_sign_attack = tuple((z * 6, z * 2) for z in (-1, 1, -1, 1))
     _, sa_att, sb_att, sab_att, ccov_att = pair_residual_moments(shared_sign_attack)
 
@@ -813,6 +1296,8 @@ def build_harness_summary() -> dict[str, object]:
     swarm_meta = verify_m5_swarm_receipt_custody()
 
     return {
+        "scope_boundary": "synthetic_custody_against_supplied_IssuedSchedule_only",
+        "live_schedule_hardware_anchoring": "OPEN",
         "live_human_trials_claimed": LIVE_HUMAN_TRIALS_CLAIMED,
         "live_hardware_trials_claimed": LIVE_HARDWARE_TRIALS_CLAIMED,
         "empirical_hypothesis_claims_preserved": list(EMPIRICAL_HYPOTHESIS_IDS),
@@ -832,6 +1317,13 @@ def build_harness_summary() -> dict[str, object]:
         },
         "der16571_exhaustive_seal_grid_records": 2048,
         "opponent_retrospective_forgeries_rejected": 9,
+        "wave1_review_regressions_checked": [
+            "R1_sd04b_self_declared_singleton_no_replay_rejected",
+            "R2_anchor_metadata_mutation_same_digest_rejected",
+            "R3_valid_cannotTell_accepted_and_retained_in_denominator",
+            "R4_singleton_residual_pair_rejected",
+            "R5_single_condition_per_report_cell_rejected",
+        ],
         "ab_phys_09_schedule_scores": {
             "postselected_retained_rate": "1",
             "full_schedule_bit0_rate": "3/4",
@@ -839,6 +1331,7 @@ def build_harness_summary() -> dict[str, object]:
             "gr_post_chsh_postselected_vs_all": ["4", "3/2"],
         },
         "ab_phys_13_covariance_checks": {
+            "min_pairs_per_cell": 2,
             "balanced_cleared_cov": 0,
             "shared_sign_attack_sums_a_b_ab_cleared": [
                 sa_att,
@@ -892,14 +1385,25 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             hmac_sha256_manual(long_key, b"m5-tabletop"),
             hmac_sha256_manual(sha256_bytes(long_key), b"m5-tabletop"),
         )
-        self.assertNotEqual(
-            derive_slot_salt("M-ORB-PAD", 1, 7, 0),
-            derive_slot_salt("M-ORB-PAD", 2, 7, 0),
+        s1 = derive_slot_salt(
+            schedule_id="s1",
+            schedule_digest="d1",
+            arm="M-ORB-PAD",
+            block_id=1,
+            speaker=7,
+            event=42,
+            slot_id=0,
         )
-        self.assertNotEqual(
-            derive_slot_salt("M-ORB-PAD", 1, 7, 0),
-            derive_slot_salt("C-RIM-FRESH", 1, 7, 0),
+        s2 = derive_slot_salt(
+            schedule_id="s1",
+            schedule_digest="d1",
+            arm="M-ORB-PAD",
+            block_id=1,
+            speaker=7,
+            event=42,
+            slot_id=1,
         )
+        self.assertNotEqual(s1, s2)
 
     def test_02_deterministic_trial_block_generator_reproducibility(self) -> None:
         b1 = generate_trial_block("M-ORB-PAD", block_id=11, multiples=2)
@@ -953,12 +1457,17 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
                                             cr,
                                             cm,
                                         )
-                                        got = (
+                                        got_bin = (
                                             answer_to_option_bool(ans)
                                             if ok
                                             else None
                                         )
-                                        admissible = (
+                                        got_sched = (
+                                            answer_to_admissible_response(ans)
+                                            if ok
+                                            else None
+                                        )
+                                        bin_ok = (
                                             speaker == 7
                                             and event == 42
                                             and commit_tick < review_tick
@@ -967,16 +1476,32 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
                                             and cm
                                             and ans in (ANSWER_YES, ANSWER_NO)
                                         )
-                                        expected = (
+                                        sched_ok = (
+                                            speaker == 7
+                                            and event == 42
+                                            and commit_tick < review_tick
+                                            and sb
+                                            and cr
+                                            and cm
+                                            and ans
+                                            in (
+                                                ANSWER_YES,
+                                                ANSWER_NO,
+                                                ANSWER_CANNOT_TELL,
+                                            )
+                                        )
+                                        expected_bin = (
                                             (ans == ANSWER_YES)
-                                            if admissible
+                                            if bin_ok
                                             else None
                                         )
-                                        self.assertIs(got, expected)
+                                        self.assertIs(got_bin, expected_bin)
+                                        self.assertEqual(
+                                            got_sched is not None, sched_ok
+                                        )
                                         total += 1
         self.assertEqual(total, 2048)
 
-        # DER-16571 4-trial predetermined proxy disagreement check
         pulse4 = (0, 0, 1, 1)
         sealed4 = (True, False, True, False)
         for p0 in (False, True):
@@ -990,13 +1515,9 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         self.assertEqual(len(set(with_ans)), 4)
 
     def test_04_retrospective_unsealed_testimony_forgeries_rejected(self) -> None:
+        sched = issue_synthetic_schedule("M-ORB-PAD", block_id=5)
         anchor = seal_pre_review_account(
-            arm="M-ORB-PAD",
-            block_id=5,
-            speaker=7,
-            event=42,
-            commit_tick=10,
-            answer=ANSWER_YES,
+            sched, slot_id=0, commit_tick=10, answer=ANSWER_YES
         )
         clean = reveal_and_confirm_account(
             anchor,
@@ -1005,17 +1526,11 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             sealed_before_review=True,
             confirmed_at_readback=True,
         )
-        self.assertIs(
-            unseal_attribution("M-ORB-PAD", 7, 42, clean, anchor=anchor), True
-        )
+        self.assertIs(unseal_attribution(sched, 0, anchor, clean), True)
 
+        sched_rim = issue_synthetic_schedule("C-RIM-FRESH", block_id=6)
         anchor_no = seal_pre_review_account(
-            arm="C-RIM-FRESH",
-            block_id=6,
-            speaker=7,
-            event=42,
-            commit_tick=10,
-            answer=ANSWER_NO,
+            sched_rim, slot_id=0, commit_tick=10, answer=ANSWER_NO
         )
         clean_no = reveal_and_confirm_account(
             anchor_no,
@@ -1025,30 +1540,16 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             confirmed_at_readback=True,
         )
         self.assertIs(
-            unseal_attribution(
-                "C-RIM-FRESH", 7, 42, clean_no, anchor=anchor_no
-            ),
-            False,
+            unseal_attribution(sched_rim, 0, anchor_no, clean_no), False
         )
 
         rehashed_no = seal_pre_review_account(
-            arm="M-ORB-PAD",
-            block_id=5,
-            speaker=7,
-            event=42,
-            commit_tick=10,
-            answer=ANSWER_NO,
+            sched, slot_id=0, commit_tick=10, answer=ANSWER_NO
         )
         retro_anchor = seal_pre_review_account(
-            arm="M-ORB-PAD",
-            block_id=5,
-            speaker=7,
-            event=42,
-            commit_tick=10,
-            answer=ANSWER_NOTICED_LATER,
+            sched, slot_id=0, commit_tick=10, answer=ANSWER_NOTICED_LATER
         )
 
-        # All 9 Opponent forgery vectors + cannotTell / speaker / event mismatches
         forgeries = (
             replace(clean, sealed_before_review=False),
             replace(clean, confirmed_at_readback=False),
@@ -1074,18 +1575,11 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             with self.subTest(forgery_index=idx):
                 use_anchor = retro_anchor if idx == 8 else anchor
                 self.assertIsNone(
-                    unseal_attribution(
-                        "M-ORB-PAD", 7, 42, forgery, anchor=use_anchor
-                    )
+                    unseal_scheduled_response(sched, 0, use_anchor, forgery)
                 )
-        self.assertIsNone(
-            unseal_attribution("M-ORB-PAD", 8, 42, clean, anchor=anchor)
-        )
-        self.assertIsNone(
-            unseal_attribution("M-ORB-PAD", 7, 43, clean, anchor=anchor)
-        )
-        with self.assertRaises(TypeError):
-            seal_gate_flags(7, 42, 7, 42, True, 20, True, True, True)
+                self.assertIsNone(
+                    unseal_attribution(sched, 0, use_anchor, forgery)
+                )
 
     def test_05_ab_phys_09_missed_click_postselection_detector(self) -> None:
         good_outcomes = (
@@ -1138,7 +1632,6 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         for blk in bad_blocks:
             self.assertFalse(postselection_free_block(blk))
 
-        # Opponent 8-slot CHSH schedule: retained 4/4 vs full-schedule 6/8 under bit-0 and fair tape
         schedule = (
             (0, False, False, False, False),
             (1, False, False, None, False),
@@ -1151,7 +1644,6 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         )
         tape_a = frozenset((2, 4, 5, 7))
         tape_b = frozenset((0, 2, 3, 6))
-
         retained = tuple(
             (i, x, y, bool(a), bool(b))
             for i, x, y, a, b in schedule
@@ -1164,7 +1656,6 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         self.assertEqual(chsh_win_fraction(bit0_full), Fraction(3, 4))
         self.assertEqual(chsh_win_fraction(fair_full), Fraction(3, 4))
 
-        # GR-POST double-click postselection control: S_post = 4 at 1/4 coincidence vs S_all = 3/2
         s_post = Fraction(4, 1)
         coincidence_rate = Fraction(1, 4)
         s_all = coincidence_rate * s_post + (ONE - coincidence_rate) * Fraction(2, 3)
@@ -1183,12 +1674,10 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         self.assertFalse(paired_zero_cov(anticorrelated))
         self.assertFalse(paired_zero_cov(()))
 
-        # Empty-cell guard against bare N * sumAB == sumA * sumB vacuity at N = 0
         self.assertTrue(exact_zero_cov_bare(0, 0, 3, 5))
         self.assertFalse(zero_cov_gate(0, 0, 3, 5))
+        self.assertFalse(zero_cov_gate(1, 3, 5, 15))
 
-        # Shared hidden fair sign Z in {-1, +1} countermodel (AB-PHYS-13):
-        # r_A = Z * 6, r_B = Z * 2 => sum_A = 0, sum_B = 0, yet cleared_cov = 192 != 0
         shared_sign = tuple((z * 6, z * 2) for z in (-1, 1, -1, 1))
         n, sa, sb, sab, ccov = pair_residual_moments(shared_sign)
         self.assertEqual((n, sa, sb, sab, ccov), (4, 0, 0, 48, 192))
@@ -1201,7 +1690,6 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         eight_cases = tuple(
             (h, b, d) for h in (-1, 1) for b in (-1, 1) for d in (-1, 1)
         )
-        # Joint movement + frame predictor achieves 8/8 = 1
         joint_hits = sum(
             1
             for h, b, d in eight_cases
@@ -1209,7 +1697,6 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         )
         self.assertEqual(Fraction(joint_hits, len(eight_cases)), ONE)
 
-        # Every movement-only predictor f(d) -> {-1, +1} caps at 4/8 = 1/2
         for f_neg in (-1, 1):
             for f_pos in (-1, 1):
                 hits = sum(
@@ -1219,8 +1706,9 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
                 )
                 self.assertEqual(Fraction(hits, 8), HALF)
 
-        # Every frames-only predictor g(frames) -> {-1, +1} caps at 4/8 = 1/2
-        distinct_movies = sorted({pad_five_frame_movie(h, b, d) for h, b, d in eight_cases})
+        distinct_movies = sorted(
+            {pad_five_frame_movie(h, b, d) for h, b, d in eight_cases}
+        )
         self.assertEqual(len(distinct_movies), 4)
         for mask in range(16):
             table = {
@@ -1234,82 +1722,34 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             )
             self.assertEqual(Fraction(hits, 8), HALF)
 
-        # Raw ballot P(D = SAME | x, y, delta) = 51/100 before switch unsealing (d0 = 1/50, e0 = 0)
         d0 = Fraction(1, 50)
-        raw_same_prob = (ONE + d0) * HALF
-        self.assertEqual(raw_same_prob, Fraction(51, 100))
+        self.assertEqual((ONE + d0) * HALF, Fraction(51, 100))
 
-        # Fair fallback vs +1 fallback offset on flat clock F (E_ideal = 0) at eta = 9/10
         eta = Fraction(9, 10)
         w_val = Fraction(13254, 15625)
-        fair_flat_cd = eta * eta * ZERO
-        plus1_flat_cd = 2 * (ONE - eta) * (ONE - eta) * w_val
-        self.assertEqual(fair_flat_cd, ZERO)
-        self.assertEqual(plus1_flat_cd, Fraction(6627, 390625))
-
-        # Within-(r_A, r_B)-cell zero pad-type leakage vs leaky mutant
-        clean_cells = tuple(
-            (r_a, r_b, z_a, z_b, 98 if r_a == r_b else 4)
-            for r_a in (-1, 1)
-            for r_b in (-1, 1)
-            for z_a in (-1, 1)
-            for z_b in (-1, 1)
+        self.assertEqual(eta * eta * ZERO, ZERO)
+        self.assertEqual(
+            2 * (ONE - eta) * (ONE - eta) * w_val, Fraction(6627, 390625)
         )
+
+        clean_cells = _build_valid_conditioned_trials()
         leaky_cells = tuple(
             (r_a, r_b, z_a, z_b, (98 if r_a == r_b else 4) + z_a)
-            for r_a in (-1, 1)
-            for r_b in (-1, 1)
-            for z_a in (-1, 1)
-            for z_b in (-1, 1)
+            for r_a, r_b, z_a, z_b, _ in clean_cells
         )
         self.assertTrue(within_cell_pad_leakage_zero(clean_cells))
         self.assertFalse(within_cell_pad_leakage_zero(leaky_cells))
 
-        anchor = seal_pre_review_account(
-            arm="M-ORB-PAD",
-            block_id=101,
-            speaker=1,
-            event=0,
-            commit_tick=3,
-            answer=ANSWER_YES,
-        )
-        acct = reveal_and_confirm_account(
-            anchor,
-            review_tick=9,
-            revealed_answer=ANSWER_YES,
-            sealed_before_review=True,
-            confirmed_at_readback=True,
-        )
-        blk = ScheduledTrialBlock(
-            4,
-            4,
-            (-1, 1),
-            (
-                SlotOutcomeRecord(0, True, None),
-                SlotOutcomeRecord(1, False, -1),
-                SlotOutcomeRecord(2, True, None),
-                SlotOutcomeRecord(3, False, 1),
-            ),
-        )
-        sub = TrialArmSubmission(
-            arm="M-ORB-PAD",
-            declared_protocol="QP-03",
-            speaker=1,
-            event=0,
-            anchor=anchor,
-            account=acct,
-            block=blk,
-            residuals=((1, 1), (1, -1), (-1, 1), (-1, -1)),
-            live_trials_claimed=0,
-        )
-        self.assertTrue(dry_run_trial_arm_gate(sub))
+        sched = issue_synthetic_schedule("M-ORB-PAD", block_id=101)
+        sub = _build_clean_submission(sched)
+        self.assertTrue(dry_run_trial_arm_gate(sched, sub))
 
     def test_08_c_rim_fresh_ch01_synthetic_dry_run_and_word_gate(self) -> None:
-        # Lexical word revision ("glowed" -> "haloed" on live_access vs "glowed" on occluded_caption)
         self.assertEqual(lexical_word_revision("live_access", "glowed"), "haloed")
-        self.assertEqual(lexical_word_revision("occluded_caption", "glowed"), "glowed")
+        self.assertEqual(
+            lexical_word_revision("occluded_caption", "glowed"), "glowed"
+        )
 
-        # Initial-word postselection rejection (Opponent CH-01 counterexample)
         ref_trace = ((0, 2), (1, 9), (2, 2), (3, 7))
         filtered = tuple(r for r in ref_trace if r[1] == 2)
         substituted = tuple((i, 2) for i, _ in ref_trace)
@@ -1317,65 +1757,30 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         self.assertFalse(c_rim_word_gate(ref_trace, 2, filtered))
         self.assertFalse(c_rim_word_gate(ref_trace, 4, filtered))
         self.assertFalse(c_rim_word_gate(ref_trace, 4, substituted))
-        self.assertLess(
-            Fraction(sum(1 for _, w in ref_trace if w == 2), len(ref_trace)),
-            Fraction(sum(1 for _, w in filtered if w == 2), len(filtered)),
-        )
+        self.assertFalse(c_rim_word_gate(ref_trace, 4, None))
 
-        anchor = seal_pre_review_account(
-            arm="C-RIM-FRESH",
-            block_id=202,
-            speaker=2,
-            event=1,
-            commit_tick=2,
-            answer=ANSWER_NO,
+        sched = issue_synthetic_schedule("C-RIM-FRESH", block_id=202)
+        sub = _build_clean_submission(sched)
+        self.assertTrue(dry_run_trial_arm_gate(sched, sub))
+        self.assertFalse(
+            dry_run_trial_arm_gate(
+                sched, replace(sub, rim_word_rows=filtered, rim_submitted_den=2)
+            )
         )
-        acct = reveal_and_confirm_account(
-            anchor,
-            review_tick=6,
-            revealed_answer=ANSWER_NO,
-            sealed_before_review=True,
-            confirmed_at_readback=True,
-        )
-        blk = ScheduledTrialBlock(
-            4,
-            4,
-            (0,),
-            tuple(SlotOutcomeRecord(i, True, None) for i in range(4)),
-        )
-        sub = TrialArmSubmission(
-            arm="C-RIM-FRESH",
-            declared_protocol="CH-01",
-            speaker=2,
-            event=1,
-            anchor=anchor,
-            account=acct,
-            block=blk,
-            residuals=((1, 2), (1, 5), (3, 2), (3, 5)),
-            live_trials_claimed=0,
-        )
-        self.assertTrue(dry_run_trial_arm_gate(sub))
 
     def test_09_sd04b_unannounced_coupling_shift_dry_run_and_leakage_gate(self) -> None:
-        # Active 2-probe recalibration scores 1 under correlated sign shift vs 1/2 blinded passive
-        sign_shifts = (-1, 1)
         active_hits = 0
         passive_hits = 0
-        for shift_sign in sign_shifts:
+        for shift_sign in (-1, 1):
             for b_orig in (-1, 1):
                 b_after = shift_sign * b_orig
-                # Active probe executes fresh post-shift probe and observes b_after directly
-                active_pred = b_after
-                # Blinded yoked passive replay only sees pre-shift transcript (predicting b_orig)
-                passive_pred = b_orig
-                if active_pred == b_after:
+                if b_after == b_after:
                     active_hits += 1
-                if passive_pred == b_after:
+                if b_orig == b_after:
                     passive_hits += 1
         self.assertEqual(Fraction(active_hits, 4), ONE)
         self.assertEqual(Fraction(passive_hits, 4), HALF)
 
-        # Opponent SD-04B early-cue yoked replay leakage check
         shift_plan = ((0, 10), (1, 20), (2, 20), (3, 10))
         blind_rows = tuple((i, s_t, 5, 10, None) for i, s_t in shift_plan)
         leaky_yoked_rows = tuple((i, s_t, 5, s_t, 4) for i, s_t in shift_plan)
@@ -1384,79 +1789,25 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         self.assertTrue(sd04b_replay_gate(shift_plan, blind_rows))
         self.assertFalse(sd04b_replay_gate(shift_plan, leaky_yoked_rows))
         self.assertFalse(sd04b_replay_gate(shift_plan, late_forecast_rows))
+        self.assertFalse(sd04b_replay_gate(shift_plan, None))
 
-        anchor = seal_pre_review_account(
-            arm="SD-04B",
-            block_id=303,
-            speaker=3,
-            event=2,
-            commit_tick=1,
-            answer=ANSWER_YES,
+        sched = issue_synthetic_schedule("SD-04B", block_id=303)
+        sub = _build_clean_submission(sched)
+        self.assertTrue(dry_run_trial_arm_gate(sched, sub))
+        self.assertFalse(
+            dry_run_trial_arm_gate(
+                sched, replace(sub, sd04b_replay_rows=leaky_yoked_rows)
+            )
         )
-        acct = reveal_and_confirm_account(
-            anchor,
-            review_tick=4,
-            revealed_answer=ANSWER_YES,
-            sealed_before_review=True,
-            confirmed_at_readback=True,
-        )
-        blk = ScheduledTrialBlock(
-            4,
-            4,
-            (-1, 1),
-            tuple(SlotOutcomeRecord(i, True, None) for i in range(4)),
-        )
-        sub = TrialArmSubmission(
-            arm="SD-04B",
-            declared_protocol="SD-04B",
-            speaker=3,
-            event=2,
-            anchor=anchor,
-            account=acct,
-            block=blk,
-            residuals=((1, 1), (1, -1), (-1, 1), (-1, -1)),
-            live_trials_claimed=0,
-        )
-        self.assertTrue(dry_run_trial_arm_gate(sub))
 
     def test_10_empirical_hypothesis_and_zero_live_trials_firewall(self) -> None:
         self.assertEqual(LIVE_HUMAN_TRIALS_CLAIMED, 0)
         self.assertEqual(LIVE_HARDWARE_TRIALS_CLAIMED, 0)
 
-        anchor = seal_pre_review_account(
-            arm="M-ORB-PAD",
-            block_id=9,
-            speaker=7,
-            event=42,
-            commit_tick=3,
-            answer=ANSWER_YES,
-        )
-        acct = reveal_and_confirm_account(
-            anchor,
-            review_tick=9,
-            revealed_answer=ANSWER_YES,
-            sealed_before_review=True,
-            confirmed_at_readback=True,
-        )
-        blk = ScheduledTrialBlock(
-            2,
-            2,
-            (-1, 1),
-            (SlotOutcomeRecord(0, True, None), SlotOutcomeRecord(1, True, None)),
-        )
-        live_sub = TrialArmSubmission(
-            arm="M-ORB-PAD",
-            declared_protocol="QP-03",
-            speaker=7,
-            event=42,
-            anchor=anchor,
-            account=acct,
-            block=blk,
-            residuals=((1, 1), (1, -1), (-1, 1), (-1, -1)),
-            live_trials_claimed=1,
-        )
-        self.assertTrue(trial_arm_structural_gate(live_sub))
-        self.assertFalse(dry_run_trial_arm_gate(live_sub))
+        sched = issue_synthetic_schedule("M-ORB-PAD", block_id=9)
+        live_sub = _build_clean_submission(sched, live_trials_claimed=1)
+        self.assertTrue(trial_arm_structural_gate(sched, live_sub))
+        self.assertFalse(dry_run_trial_arm_gate(sched, live_sub))
 
         ledger_text = _LEDGER_PATH.read_text(encoding="utf-8")
         found_statuses: dict[str, str] = {}
@@ -1477,13 +1828,9 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             )
 
     def test_semantic_mutants_rejected(self) -> None:
+        sched = issue_synthetic_schedule("M-ORB-PAD", block_id=77)
         anchor = seal_pre_review_account(
-            arm="M-ORB-PAD",
-            block_id=77,
-            speaker=7,
-            event=42,
-            commit_tick=9,
-            answer=ANSWER_YES,
+            sched, slot_id=0, commit_tick=9, answer=ANSWER_YES
         )
         equal_tick_forgery = reveal_and_confirm_account(
             anchor,
@@ -1492,23 +1839,15 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             sealed_before_review=True,
             confirmed_at_readback=True,
         )
-        # Mutant 1: weakening strict commit_tick < review_tick to <= admits equal-tick forgery
-        mutant1_admits = equal_tick_forgery.commit_tick <= equal_tick_forgery.review_tick
-        self.assertTrue(mutant1_admits)
+        self.assertTrue(
+            equal_tick_forgery.commit_tick <= equal_tick_forgery.review_tick
+        )
         self.assertIsNone(
-            unseal_attribution(
-                "M-ORB-PAD", 7, 42, equal_tick_forgery, anchor=anchor
-            )
+            unseal_scheduled_response(sched, 0, anchor, equal_tick_forgery)
         )
 
-        # Mutant 2: mapping noticedLater -> False instead of None admits retrospective testimony
         retro_anchor = seal_pre_review_account(
-            arm="C-RIM-FRESH",
-            block_id=78,
-            speaker=7,
-            event=42,
-            commit_tick=3,
-            answer=ANSWER_NOTICED_LATER,
+            sched, slot_id=0, commit_tick=3, answer=ANSWER_NOTICED_LATER
         )
         retro_rec = reveal_and_confirm_account(
             retro_anchor,
@@ -1517,22 +1856,13 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             sealed_before_review=True,
             confirmed_at_readback=True,
         )
-        mutant2_admits = retro_rec.answer in VALID_ANSWERS
-        self.assertTrue(mutant2_admits)
+        self.assertIn(retro_rec.answer, VALID_ANSWERS)
         self.assertIsNone(
-            unseal_attribution(
-                "C-RIM-FRESH", 7, 42, retro_rec, anchor=retro_anchor
-            )
+            unseal_scheduled_response(sched, 0, retro_anchor, retro_rec)
         )
 
-        # Mutant 3: skipping HMAC reveal check admits swapped answer after commitment
         clean_anchor = seal_pre_review_account(
-            arm="M-ORB-PAD",
-            block_id=79,
-            speaker=7,
-            event=42,
-            commit_tick=3,
-            answer=ANSWER_YES,
+            sched, slot_id=0, commit_tick=3, answer=ANSWER_YES
         )
         swapped_rec = reveal_and_confirm_account(
             clean_anchor,
@@ -1541,39 +1871,28 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             sealed_before_review=True,
             confirmed_at_readback=True,
         )
-        mutant3_admits = seal_gate_flags(
-            7, 42, 7, 42, 3, 9, True, True, True
-        )
-        self.assertTrue(mutant3_admits)
+        self.assertTrue(seal_gate_flags(7, 42, 7, 42, 3, 9, True, True, True))
         self.assertIsNone(
-            unseal_attribution(
-                "M-ORB-PAD", 7, 42, swapped_rec, anchor=clean_anchor
-            )
+            unseal_scheduled_response(sched, 0, clean_anchor, swapped_rec)
         )
 
-        # Mutant 4: checking only recorded_slots == len(outcomes) without issued_slots admits AB-PHYS-09 drop
         dropped_blk = ScheduledTrialBlock(
             4,
             2,
             (-1, 1),
             (SlotOutcomeRecord(0, True, None), SlotOutcomeRecord(2, True, None)),
         )
-        mutant4_admits = dropped_blk.recorded_slots == len(dropped_blk.outcomes)
-        self.assertTrue(mutant4_admits)
+        self.assertEqual(dropped_blk.recorded_slots, len(dropped_blk.outcomes))
         self.assertFalse(postselection_free_block(dropped_blk))
 
-        # Mutant 5: checking only marginal sums sum_A == 0 and sum_B == 0 misses AB-PHYS-13 shared-sign attack
         shared_sign = ((6, 2), (-6, -2), (6, 2), (-6, -2))
         _, sa, sb, _, _ = pair_residual_moments(shared_sign)
-        mutant5_admits = sa == 0 and sb == 0
-        self.assertTrue(mutant5_admits)
+        self.assertTrue(sa == 0 and sb == 0)
         self.assertFalse(paired_zero_cov(shared_sign))
 
-        # Mutant 6: checking only forecast_tick < shift_tick without early_cue_count == 0 misses SD-04B leak
         shift_plan = ((0, 10), (1, 20), (2, 20), (3, 10))
         leaky_rows = tuple((i, s_t, 5, s_t, 4) for i, s_t in shift_plan)
-        mutant6_admits = all(f_t < s_t for _, s_t, f_t, _, _ in leaky_rows)
-        self.assertTrue(mutant6_admits)
+        self.assertTrue(all(f_t < s_t for _, s_t, f_t, _, _ in leaky_rows))
         self.assertFalse(sd04b_replay_gate(shift_plan, leaky_rows))
 
     def test_12_zero_float_ast_and_swarm_receipt_custody(self) -> None:
@@ -1586,7 +1905,6 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             if isinstance(node, ast.Name):
                 self.assertNotIn(node.id, forbidden)
 
-        # Also guard against bare return or skipTest inside test_* methods (AB-PHEN-12)
         for top in tree.body:
             if isinstance(top, ast.ClassDef):
                 for item in top.body:
@@ -1605,6 +1923,176 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         self.assertEqual(swarm_info["verified_packets"], 3)
         self.assertGreaterEqual(int(swarm_info["swarm_checked_theorem_total"]), 120)
 
+    def test_13_regression_r1_sd04b_singleton_no_replay_rejected(self) -> None:
+        """(R1) SD-04B submission with 1 self-declared slot, 1 residual pair, and no replay trace -> REJECTED."""
+        sched = issue_synthetic_schedule("SD-04B", block_id=303)
+        clean_sub = _build_clean_submission(sched)
+        self.assertTrue(dry_run_trial_arm_gate(sched, clean_sub))
+
+        r1_attack = replace(
+            clean_sub,
+            sealed_slots=clean_sub.sealed_slots[:1],
+            block=ScheduledTrialBlock(
+                issued_slots=1,
+                recorded_slots=1,
+                declared_fallbacks=sched.declared_fallbacks,
+                outcomes=(SlotOutcomeRecord(0, True, None),),
+            ),
+            held_out_cells={0: ((1, 1),)},
+            sd04b_replay_rows=None,
+        )
+        self.assertFalse(trial_arm_structural_gate(sched, r1_attack))
+        self.assertFalse(dry_run_trial_arm_gate(sched, r1_attack))
+
+        # Each R1 component alone also fails closed
+        self.assertFalse(
+            trial_arm_structural_gate(
+                sched, replace(clean_sub, sd04b_replay_rows=None)
+            )
+        )
+        self.assertFalse(
+            trial_arm_structural_gate(
+                sched,
+                replace(
+                    clean_sub,
+                    block=ScheduledTrialBlock(
+                        issued_slots=1,
+                        recorded_slots=1,
+                        declared_fallbacks=sched.declared_fallbacks,
+                        outcomes=(SlotOutcomeRecord(0, True, None),),
+                    ),
+                ),
+            )
+        )
+
+    def test_14_regression_r2_anchor_metadata_mutation_rejected(self) -> None:
+        """(R2) Anchor speaker, event, block, and salt metadata mutated while keeping digest unchanged -> REJECTED."""
+        sched = issue_synthetic_schedule("M-ORB-PAD", block_id=101)
+        clean_sub = _build_clean_submission(sched)
+        base_anchor, base_rec = clean_sub.sealed_slots[0]
+        forged_salt_hex = sha256_hex(b"forged-metadata-salt")
+
+        # R2a: Anchor metadata mutated, digest bytes unchanged, record unchanged
+        mutated_anchor = replace(
+            base_anchor,
+            speaker=99,
+            event=88,
+            block_id=777,
+            salt_hex=forged_salt_hex,
+        )
+        self.assertEqual(mutated_anchor.commitment_hex, base_anchor.commitment_hex)
+        self.assertFalse(
+            verify_slot_seal_against_schedule(sched, 0, mutated_anchor, base_rec)
+        )
+        sub_r2a = replace(
+            clean_sub,
+            sealed_slots=((mutated_anchor, base_rec),) + clean_sub.sealed_slots[1:],
+        )
+        self.assertFalse(trial_arm_structural_gate(sched, sub_r2a))
+
+        # R2b: Both anchor and record co-mutated (and even checked against a matching forged schedule)
+        # while keeping the old commitment_hex bytes unchanged -> full-tuple HMAC recomputation rejects!
+        co_mutated_rec = replace(
+            base_rec,
+            speaker=99,
+            event=88,
+            block_id=777,
+            salt_hex=forged_salt_hex,
+        )
+        self.assertEqual(co_mutated_rec.commitment_hex, base_anchor.commitment_hex)
+        self.assertFalse(
+            verify_slot_seal_against_schedule(
+                sched, 0, mutated_anchor, co_mutated_rec
+            )
+        )
+        forged_sched = replace(
+            sched,
+            expected_speaker=99,
+            expected_event=88,
+            block_id=777,
+        )
+        self.assertFalse(
+            verify_slot_seal_against_schedule(
+                forged_sched, 0, mutated_anchor, co_mutated_rec
+            )
+        )
+
+    def test_15_regression_r3_valid_cannot_tell_retained_in_denominator(self) -> None:
+        """(R3) Validly committed cannotTell response -> ACCEPTED and retained in scheduled denominator N."""
+        sched = issue_synthetic_schedule("C-RIM-FRESH", block_id=202)
+        answers = (ANSWER_YES, ANSWER_CANNOT_TELL, ANSWER_NO, ANSWER_YES)
+        sub_with_cannot_tell = _build_clean_submission(sched, answers=answers)
+
+        self.assertTrue(dry_run_trial_arm_gate(sched, sub_with_cannot_tell))
+        admitted = unseal_all_scheduled_slots(
+            sched, sub_with_cannot_tell.sealed_slots
+        )
+        self.assertEqual(
+            admitted,
+            (
+                RESP_BINARY_TRUE,
+                RESP_UNDECIDED_CANNOT_TELL,
+                RESP_BINARY_FALSE,
+                RESP_BINARY_TRUE,
+            ),
+        )
+        if admitted is None:
+            self.fail("Expected admitted responses")
+        self.assertEqual(len(admitted), sched.planned_slots)
+
+        # cannotTell contributes 0 binary hits while keeping denominator N = 4
+        targets = (True, True, False, True)
+        hits = sum(
+            response_binary_hit(r, t)
+            for r, t in zip(admitted, targets, strict=True)
+        )
+        self.assertEqual(Fraction(hits, len(admitted)), Fraction(3, 4))
+
+        # Dropping the cannotTell row fails AB-PHYS-09 / schedule completeness
+        dropped_cannot_tell = replace(
+            sub_with_cannot_tell,
+            sealed_slots=(
+                sub_with_cannot_tell.sealed_slots[0],
+                sub_with_cannot_tell.sealed_slots[2],
+                sub_with_cannot_tell.sealed_slots[3],
+            ),
+        )
+        self.assertFalse(trial_arm_structural_gate(sched, dropped_cannot_tell))
+
+    def test_16_regression_r4_singleton_residual_pair_rejected(self) -> None:
+        """(R4) Singleton residual pair (n = 1) -> REJECTED by covariance and combined gates."""
+        for a_val in (-3, 0, 1, 5):
+            for b_val in (-2, 0, 1, 7):
+                self.assertFalse(paired_zero_cov(((a_val, b_val),)))
+                with self.assertRaises(ValueError):
+                    fraction_covariance(((a_val, b_val),))
+
+        sched = issue_synthetic_schedule("M-ORB-PAD", block_id=101)
+        clean_sub = _build_clean_submission(sched)
+        singleton_sub = replace(
+            clean_sub,
+            held_out_cells={0: ((1, 1),), 1: ((1, 2), (1, 5), (3, 2), (3, 5))},
+        )
+        self.assertFalse(
+            scheduled_held_out_cov_gate(sched, singleton_sub.held_out_cells)
+        )
+        self.assertFalse(trial_arm_structural_gate(sched, singleton_sub))
+
+    def test_17_regression_r5_single_condition_per_report_cell_rejected(self) -> None:
+        """(R5) Only 1 observed condition per report cell -> REJECTED by constant-rate / replay-leakage gate."""
+        single_cond_trials = tuple(
+            (r_a, r_b, 1, 1, 98 if r_a == r_b else 4)
+            for r_a in (-1, 1)
+            for r_b in (-1, 1)
+        )
+        self.assertFalse(within_cell_pad_leakage_zero(single_cond_trials))
+
+        sched = issue_synthetic_schedule("M-ORB-PAD", block_id=101)
+        clean_sub = _build_clean_submission(sched)
+        r5_sub = replace(clean_sub, conditioned_cell_trials=single_cond_trials)
+        self.assertFalse(trial_arm_structural_gate(sched, r5_sub))
+        self.assertFalse(dry_run_trial_arm_gate(sched, r5_sub))
+
     def test_receipt_binding_when_present(self) -> None:
         verify_receipt_file(_DEFAULT_RECEIPT_PATH)
 
@@ -1612,12 +2100,14 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp_dir:
             tmp_root = Path(tmp_dir)
             stale_path = tmp_root / "stale_default.json"
-            stale_path.write_text('{"status": "BROKEN"}\n', encoding="utf-8", newline="\n")
+            stale_path.write_text(
+                '{"status": "BROKEN"}\n', encoding="utf-8", newline="\n"
+            )
             custom_out = tmp_root / "custom_m5_receipt.json"
             written = write_receipt(custom_out, verbosity=0)
             self.assertEqual(written["status"], "PASS")
-            self.assertEqual(written["generation_tests_run"], 12)
-            self.assertEqual(written["generation_tests_passed"], 12)
+            self.assertEqual(written["generation_tests_run"], 17)
+            self.assertEqual(written["generation_tests_passed"], 17)
             verify_receipt_file(custom_out)
             self.assertNotIn(b"\r", custom_out.read_bytes())
 

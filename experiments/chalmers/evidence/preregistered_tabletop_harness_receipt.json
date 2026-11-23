@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "omega_codex.chalmers.preregistered_tabletop_harness.v1",
   "status": "PASS",
-  "checked_at_utc": "2026-11-23T00:48:27+00:00",
+  "checked_at_utc": "2026-11-23T02:35:19+00:00",
   "generation_command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py --write-receipt experiments/chalmers/evidence/preregistered_tabletop_harness_receipt.json",
   "command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v",
   "python_version": "3.12.10",
@@ -11,9 +11,9 @@
   "live_human_trials_claimed": 0,
   "live_hardware_trials_claimed": 0,
   "source_path": "experiments/chalmers/code/python/preregistered_tabletop_harness.py",
-  "source_sha256": "0ad00f74fd92a86e4be8ba551318966af001159761932515d46ba5ba70d80f83",
-  "generation_tests_run": 12,
-  "generation_tests_passed": 12,
+  "source_sha256": "a9748d13260c6d1b556502c44919cad0a826057d8d286186799e81957b8257af",
+  "generation_tests_run": 17,
+  "generation_tests_passed": 17,
   "generation_test_names": [
     "test_01_rfc4231_hmac_sha256_and_salted_commitment_vectors",
     "test_02_deterministic_trial_block_generator_reproducibility",
@@ -26,6 +26,11 @@
     "test_09_sd04b_unannounced_coupling_shift_dry_run_and_leakage_gate",
     "test_10_empirical_hypothesis_and_zero_live_trials_firewall",
     "test_12_zero_float_ast_and_swarm_receipt_custody",
+    "test_13_regression_r1_sd04b_singleton_no_replay_rejected",
+    "test_14_regression_r2_anchor_metadata_mutation_rejected",
+    "test_15_regression_r3_valid_cannot_tell_retained_in_denominator",
+    "test_16_regression_r4_singleton_residual_pair_rejected",
+    "test_17_regression_r5_single_condition_per_report_cell_rejected",
     "test_semantic_mutants_rejected"
   ],
   "post_write_binding_check": {
@@ -35,7 +40,7 @@
   "full_suite_replay": {
     "command": "py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py -v",
     "executed_during_generation": false,
-    "total_test_count": 14,
+    "total_test_count": 19,
     "replay_only_test_count": 2,
     "replay_only_test_names": [
       "test_receipt_binding_when_present",
@@ -53,12 +58,19 @@
       "test_09_sd04b_unannounced_coupling_shift_dry_run_and_leakage_gate",
       "test_10_empirical_hypothesis_and_zero_live_trials_firewall",
       "test_12_zero_float_ast_and_swarm_receipt_custody",
+      "test_13_regression_r1_sd04b_singleton_no_replay_rejected",
+      "test_14_regression_r2_anchor_metadata_mutation_rejected",
+      "test_15_regression_r3_valid_cannot_tell_retained_in_denominator",
+      "test_16_regression_r4_singleton_residual_pair_rejected",
+      "test_17_regression_r5_single_condition_per_report_cell_rejected",
       "test_receipt_binding_when_present",
       "test_semantic_mutants_rejected",
       "test_write_receipt_custom_path_with_stale_default"
     ]
   },
   "audit_summary": {
+    "scope_boundary": "synthetic_custody_against_supplied_IssuedSchedule_only",
+    "live_schedule_hardware_anchoring": "OPEN",
     "live_human_trials_claimed": 0,
     "live_hardware_trials_claimed": 0,
     "empirical_hypothesis_claims_preserved": [
@@ -70,19 +82,26 @@
     "generated_dry_run_blocks": {
       "M-ORB-PAD": {
         "issued_slots": 16,
-        "block_commitment_sha256": "51f7b79a0442ea12e3fb2d31fba5c8e934cb792e20336ddea08a80efd015c31a"
+        "block_commitment_sha256": "24e3e1a430236213a78d648bb86387844c21e45365855d9f7bd783d679681a24"
       },
       "C-RIM-FRESH": {
         "issued_slots": 8,
-        "block_commitment_sha256": "cf7b06719e9edcf6b059baa493030a72a16fea5668f56c1911873494f6331608"
+        "block_commitment_sha256": "d02fcdb687bd460a71ef2a57ef8a2ea9d4932f99a637c409b88de95367c7f75e"
       },
       "SD-04B": {
         "issued_slots": 8,
-        "block_commitment_sha256": "a705bd5b0b13e94c3a6f346a2857aca7dc22075a5110ade2ad1e95275f9f6733"
+        "block_commitment_sha256": "8313158da10d4658f80b7a44911341113f9267af558d86c64e3e4f00ff00374a"
       }
     },
     "der16571_exhaustive_seal_grid_records": 2048,
     "opponent_retrospective_forgeries_rejected": 9,
+    "wave1_review_regressions_checked": [
+      "R1_sd04b_self_declared_singleton_no_replay_rejected",
+      "R2_anchor_metadata_mutation_same_digest_rejected",
+      "R3_valid_cannotTell_accepted_and_retained_in_denominator",
+      "R4_singleton_residual_pair_rejected",
+      "R5_single_condition_per_report_cell_rejected"
+    ],
     "ab_phys_09_schedule_scores": {
       "postselected_retained_rate": "1",
       "full_schedule_bit0_rate": "3/4",
@@ -93,6 +112,7 @@
       ]
     },
     "ab_phys_13_covariance_checks": {
+      "min_pairs_per_cell": 2,
       "balanced_cleared_cov": 0,
       "shared_sign_attack_sums_a_b_ab_cleared": [
         0,
