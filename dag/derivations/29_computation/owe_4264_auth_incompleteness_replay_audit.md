@@ -24,8 +24,12 @@ The existing Rust workspace member `code/rust/src/auth_incompleteness/` (`tfqm_a
 
 Updating those four Rust paths and restoring the exact LF `lean-toolchain` restored the full offline test suite:
 
-- Command: `cargo test --offline --manifest-path code/rust/Cargo.toml -p tfqm_auth_incompleteness`
-- Result: **32 passed, 0 failed** (`carrier_candidates`: 8/8; `replay_packet`: 24/24, covering all 23 replay cases, 21 rejected tamper mutations, and formal Lean 4.35.0 replay of the bound original Lean files).
+- Command 1 (offline unit & integration tests): `cargo test --offline --manifest-path code/rust/Cargo.toml -p tfqm_auth_incompleteness`
+  - Result: **32 passed, 0 failed** (`carrier_candidates`: 8/8; `replay_packet`: 24/24, covering all 23 replay cases and 21 rejected tamper mutations).
+- Command 2 (explicit formal Lean replay—required because `formal_replay_of_bound_original_lean_files` returns early if `elan` is absent):
+  - `elan --version` -> `elan 4.1.2 (58e8d545e 2025-05-26)`
+  - `code/rust/target/debug/auth_incompleteness_replay.exe --formal-replay` (uses `DEFAULT_TOOLCHAIN = "leanprover/lean4:v4.35.0"`)
+  - Result (exit `0`): `"verification_status": "verified"`, `"formal_replay": "pass"`, `"terminal": "open"`, saved verbatim to [`experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json`](../../../experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json).
 
 ## 3. Why `OWE-4264` Remains Open Under `validate_derivation_dag`
 

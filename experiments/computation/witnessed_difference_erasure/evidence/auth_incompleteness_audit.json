@@ -38,7 +38,16 @@
       "code/rust/src/auth_incompleteness/lib.rs",
       "code/rust/src/auth_incompleteness/tests/replay_packet.rs",
       "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/reconstructed/lean-toolchain"
-    ]
+    ],
+    "explicit_formal_replay": {
+      "command": "code/rust/target/debug/auth_incompleteness_replay.exe --formal-replay",
+      "elan_version": "elan 4.1.2 (58e8d545e 2025-05-26)",
+      "toolchain": "leanprover/lean4:v4.35.0",
+      "verification_status": "verified",
+      "formal_replay": "pass",
+      "terminal": "open",
+      "receipt_path": "experiments/computation/witnessed_difference_erasure/evidence/auth_incompleteness_formal_replay.json"
+    }
   },
   "files": [
     {

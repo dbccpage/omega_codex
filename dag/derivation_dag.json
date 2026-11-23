@@ -10006,6 +10006,36 @@
         "Quot.sound",
         "propext"
       ]
+    },
+    {
+      "module": "Computation.ParsimoniousPatchAlgebra",
+      "source": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json",
+      "theorems_checked": 20,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.FanoRetractionAndMatchgates",
+      "source": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_fano_retraction_and_matchgates_verification.json",
+      "theorems_checked": 29,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    {
+      "module": "Computation.ReplacementCostAndReversalBarrier",
+      "source": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+      "receipt": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json",
+      "theorems_checked": 26,
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ]
     }
   ],
   "nodes": [
@@ -173415,7 +173445,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Witnessed-Difference Erasure Threshold, Punctured-Fano x5 Context Compression, and Clocked Machine Reduction",
-      "statement": "In lean4/Computation/WitnessedDifferenceErasure.lean (core-only Lean 4.33.0, 27 public theorems, 10 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): over two fixed readout poles (Bool), erasing one witness bit from a 3-occurrence marked difference report yields Monotone NAE-3-SAT (forget_marks, mixedBit_iff, mixedBit_eq_nae). Retaining that witness bit reduces compatibility to negative-edge balance in SignedGraphBalance (DER-155) and 2-colourability in TagColouring (DER-192) (marked_iff_gauge, marked_sat_iff_two_colourable, marked_sat_implies_even_closed). Seven Fano reports have no two-pole readout (seven_impossible, fanoComplete_unsat), while six punctured Fano reports force boundary agreement a = b = c with exact interior multiplicity 5 on 000 and 111 and 0 elsewhere (six_forces_agreement, six_realizes_agreement, boundary_iff, extension_count), yielding exact arbitrary-context satisfiability and x5 counting compression (replace_in_context, replace_fano_in_reports, countModels_fano_compression). A 7-report strictly linear punctured-Fano negation gadget (negGadget_forces_opposite, negGadget_uniform_and_linear) reduces signed NAE-3-SAT (DER-16210) and clocked LocalTableau.Machine acceptance (DER-16200) to pure monotone AllMixed (signed_nae_iff_monotone_mixed, local_machine_iff_monotone_mixed). Scope: does not settle OWE-51 and establishes no super-polynomial lower bound.",
+      "statement": "In lean4/Computation/WitnessedDifferenceErasure.lean (core-only Lean 4.33.0, 27 public theorems, 10 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): over two fixed readout poles (Bool), erasing one witness bit from a 3-occurrence marked difference report yields Monotone NAE-3-SAT (forget_marks, mixedBit_iff, mixedBit_eq_nae). Retaining that witness bit reduces compatibility to negative-edge balance in SignedGraphBalance (DER-155) and 2-colourability in TagColouring (DER-192) (marked_iff_gauge, marked_sat_iff_two_colourable, marked_sat_implies_even_closed). Seven Fano reports have no two-pole readout (seven_impossible, fanoComplete_unsat), while six punctured Fano reports force boundary agreement a = b = c with exact interior multiplicity 5 on 000 and 111 and 0 elsewhere (six_forces_agreement, six_realizes_agreement, boundary_iff, extension_count), yielding exact arbitrary-context satisfiability and x5 counting compression on boundary-agreeing ambient assignments (rho a = rho b = rho c, equivalently on a quotiented single boundary coordinate; empty-context countModels 7 fanoPatch = 10 = 5 x 2 vs countModels 3 [] = 8) (replace_in_context, replace_fano_in_reports, countModels_fano_compression). A 7-report strictly linear punctured-Fano negation gadget (negGadget_forces_opposite, negGadget_uniform_and_linear) compiles signed NAE-3-SAT (DER-16210) and clocked LocalTableau.Machine acceptance (DER-16200) to pure monotone 3-occurrence AllMixed reports of exact length 22 * nClauses (signedToMonotone_length, signed_nae_iff_monotone_mixed, local_machine_iff_monotone_mixed), retaining repeated-port triples such as (flag, bot, bot) from SATGraphGadgets.cnf_to_nae. Scope: does not settle OWE-51 and establishes no super-polynomial lower bound.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -173471,7 +173501,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Exact Classification of Boundary Relations Realized by Witnessed-Difference Patches",
-      "statement": "In lean4/Computation/DifferencePatchAlgebra.lean (core-only Lean 4.33.0, 15 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): a decidable k-ary Boolean relation R is boundary-realizable by a finite monotone 3-uniform witnessed-difference patch iff R is invariant under global pole flip b -> !b (mixed_flip, allMixed_flip, boundaryRealized_poleFlip_invariant, splitNae_spec, chainSplits_spec, poleFlip_invariant_boundaryRealized, boundary_relation_classification). Concrete multiplicity contrasts show a 5-vertex non-linear patch forcing binary equality EQ_2 with interior multiplicity 4 (eq2NonLinear_boundary_iff, eq2NonLinear_count) and a 2-edge tree on 4 boundary ports forbidding (0,0,1,1) and (1,1,0,0) with non-uniform multiplicity histogram 0:2, 1:10, 2:4 (twoEdgeTree_boundary_iff, twoEdgeTree_count_histogram). Scope: characterizes realizable relations without claiming patch-size minimality; OWE-51 stays open.",
+      "statement": "In lean4/Computation/DifferencePatchAlgebra.lean (core-only Lean 4.33.0, 15 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): a decidable k-ary Boolean relation R is boundary-realizable by a finite monotone 3-occurrence witnessed-difference patch (BoundaryRealized, permitting repeated ports) iff R is invariant under global pole flip b -> !b (mixed_flip, allMixed_flip, boundaryRealized_poleFlip_invariant, splitNae_spec, chainSplits_spec, poleFlip_invariant_boundaryRealized, boundary_relation_classification). Concrete multiplicity contrasts show a 5-vertex non-linear patch forcing binary equality EQ_2 with interior multiplicity 4 (eq2NonLinear_boundary_iff, eq2NonLinear_count) and a 2-edge tree on 4 boundary ports forbidding (0,0,1,1) and (1,1,0,0) with non-uniform multiplicity histogram 0:2, 1:10, 2:4 (twoEdgeTree_boundary_iff, twoEdgeTree_count_histogram). The baseline Fano-gadget ternary census classifies 9 constructions as linear and 7 as non-linear (upgraded to all 16 strictly linear x1 and arbitrary arity k in DER-44982). Scope: characterizes realizable relations without claiming patch-size minimality; OWE-51 stays open.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -173515,7 +173545,7 @@
       "status_detail": "LEAN4_VERIFIED",
       "layer": "9_COMPUTATION_AND_COMPLEXITY",
       "title": "Local Replacement Obstructions, Parsimonious Double-Punctured AG(2,3), and Hyperforest 3-Boundary Transparency",
-      "statement": "In lean4/Computation/LocalReplacementObstructions.lean (core-only Lean 4.33.0, 17 public theorems, 7 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): punctured-Fano 7-vertex 6-triple replacement is incomplete on linear 3-hypergraphs because K_5^(3) (k5_unsat) and the strictly linear affine plane AG(2,3) (9 vertices, 12 lines; ag23_uniform_and_linear, ag23_unsat, ag23_eleven_impossible) have zero two-pole readouts while every 7-vertex subset of AG(2,3) spans at most 5 lines (ag23_no_7v_6e_subpatch). Deleting two intersecting lines from AG(2,3) leaves a 10-line linear Fano-free patch forcing boundary agreement a = b = c with unique interior assignment (a, !a, !a, a, !a, !a) (ten_forces_agreement, ten_boundary_iff, ten_interior_unique, ten_extension_count) and parsimonious x1 arbitrary-context count preservation (countModels_ten_parsimonious). Every finite 3-uniform hyperforest is satisfiable and 3-boundary transparent on any three distinct non-edge ports (hyperforest_three_boundary_transparent, hyperforest_sat, hyperforest_forces_no_binary_relation, hyperforest_forces_no_nonedge_ternary_relation), establishing |B| = 4 as the exact threshold for acyclic constraint forcing. Scope: external high-girth 3-chromatic existence (Erdos-Hajnal 1966) is imported, not mechanized here; OWE-51 stays open.",
+      "statement": "In lean4/Computation/LocalReplacementObstructions.lean (core-only Lean 4.33.0, 17 public theorems, 7 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): punctured-Fano replacement misses Fano-free unsatisfiable cores, witnessed by non-linear K_5^(3) (k5_unsat) and the strictly linear 9-vertex 12-line affine plane AG(2,3) / STS(9) (ag23_uniform_and_linear, ag23_unsat, ag23_eleven_impossible), in which every 7-vertex subset spans at most 5 lines (ag23_no_7v_6e_subpatch). Deleting two intersecting lines of AG(2,3) yields a 10-line linear Fano-free patch ag23TenPatch forcing a = b = c with unique interior realization (a, !a, !a, a, !a, !a) and exact x1 parsimonious counting compression on boundary-agreeing ambient assignments (empty-context countModels 9 ag23TenPatch = 2) (ten_forces_agreement, ten_realizes_agreement, ten_boundary_iff, ten_interior_unique, ten_extension_count, countModels_ten_parsimonious). On Boolean support (excluding a boundary assignment when the boundary contains no whole hyperedge), every finite 3-uniform hyperforest is satisfiable and 3-boundary transparent on any 3 distinct non-edge ports (hyperforest_distinct_ports, hyperforest_three_boundary_transparent, hyperforest_sat, hyperforest_forces_no_binary_relation, hyperforest_forces_no_nonedge_ternary_relation), fixing |B| = 4 as the exact threshold for acyclic Boolean-support exclusion (whereas exact multiplicity already detects structure at |B| = 2, DER-44984). Scope: high-girth 3-chromatic hypergraph existence is imported; OWE-51 stays open.",
       "research_map_refs": [
         "N01",
         "N21"
@@ -173647,6 +173677,168 @@
         "rust_checks": [],
         "doc_refs": [
           "dag/derivations/29_computation/der_44981_cost_model_independence.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44982",
+      "code": "COMP-PARSIMONIOUS-PATCH-ALGEBRA",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Arbitrary-Arity Strictly Linear Parsimonious (x1) Witnessed-Difference Patch Algebra",
+      "statement": "In lean4/Computation/ParsimoniousPatchAlgebra.lean (core-only Lean 4.33.0, 20 public theorems, 4 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): upgrades DER-44978 to strict 3-uniform linearity (StrictlyLinear: 3 distinct ports per report and at most 1 shared port between distinct reports) and exact x1 parsimony (unique interior realization on every allowed tuple, zero on every forbidden tuple). At arity 3, all 16 pole-flip-invariant masks are explicitly realized on 27 vertices with 30 to 34 strictly linear triples (ternaryPatch27_strictlyLinear_all16, ternaryPatch27_exact_one). Using the deterministic self-dual 3-to-1 gate relOr3 forced by 3 distinct-variable signed NAE-3 clauses (relOr3_flip, relOr3_eq_anchor_iff, detGate_iff), width-k antipodal splitting (antipodalSplitClauses_distinct, antipodalSplitClauses_iff), and an ag23TenPatch variable-chain compiler (compileLinear_strictlyLinear, compileLinear_allMixed_iff), every decidable k-ary Boolean relation R on Fin k -> Bool is strictly linearly x1 parsimoniously realizable iff R (!b) = R b for all b (arbitrary_arity_linear_parsimonious). Scope: characterizes expressible boundary relations without claiming minimum patch size; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ParsimoniousPatchAlgebra.lean",
+        "lean_module": "Computation.ParsimoniousPatchAlgebra",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_parsimonious_patch_algebra_verification.json",
+        "lean_theorems": [
+          "shareAtMostOne_of_subset_singleton",
+          "shareAtMostOne_of_disjoint",
+          "ag23TenFin_strictlyLinear",
+          "uniform3_mapReport",
+          "shareAtMostOne_mapReport",
+          "strictlyLinear_map",
+          "ag23TenFin_allMixed_iff",
+          "ternaryPatch27_strictlyLinear_all16",
+          "ternaryPatch27_exact_one",
+          "relOr3_flip",
+          "relOr3_eq_anchor_iff",
+          "detGate_iff",
+          "chainPortMap_injective",
+          "compileLinear_strictlyLinear",
+          "compileLinear_allMixed_iff",
+          "mem_allSplitVars",
+          "antipodalSplitClauses_distinct",
+          "antipodalSplitClauses_iff",
+          "mem_allVecs",
+          "arbitrary_arity_linear_parsimonious"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44983",
+      "code": "COMP-FANO-RETRACTION-AND-MATCHGATES",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Fano Dual-Interface Retraction, Matchgate Crossing Algebra, and Exponential Affine-Cover Lower Bound",
+      "statement": "In lean4/Computation/FanoRetractionAndMatchgates.lean (core-only Lean 4.33.0, 29 public theorems, 11 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): mechanizes the Holographic Retraction Gambit and its exact extensions. The surviving-line interface of fanoPatch realizes mixedBit directly (present_line_iff, all_rows_lift_iff) and three parallel rotations scale exact counts by 3^m (three_rotations, total_rotated_count). Under explicit PolyTimeClasses finite-test and recoding hypotheses (DER-191), polynomial-time reduction of every NP language to the fixed 3-bit deleted-line Fano target is equivalent to PEqualsNP (encoder_spec, reduces_iff_inP, universality_iff_pequalsnp). Under the pole-flip-invariant exchange sign, an explicit constant-size section coexists with failed LGGR.PrimitiveDifference.DeltaCongruent (DER-16038) (section_and_failed_sign_descent, no_binary_exchange_factor), while odd fibre cardinality 5 blocks per-fibre +/-1 cancellation (odd_fibre_survives_signs). The Walsh-Hadamard NAE table is [6, 0, -2, 0] (walsh_nae_table), 4-terminal ordinary crossing X has Pfaffian residual 1250 repaired by X = F + 50P (crossing_residuals, crossing_and_correction, closed_cancellation), unit-wire crossings satisfy F o P = P o F = -P and P o P = P so consecutive same-pair crossings cancel 4 -> 1 in every external linear closure (unit_crossing_algebra, double_crossing_cancels_in_any_closure), k-crossing single-wire fans collapse 2^k -> 2 (crossing_fan_two_terms), contrasting with disjoint pairs (disjoint_crossings_closure). On the linearly decidable m-link loose NAE chain (easy_chain_linear_witness, chainRelReadouts_legal), every cover of the 2*3^m legal readouts by binary affine subspaces inside the support satisfies 3^m <= sectors.length * 2^m (affine_subspace_chain_card_le, easy_chain_affine_cover_lower_bound). Scope: planar matchgate contraction is imported; OWE-51 stays open.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+        "lean_module": "Computation.FanoRetractionAndMatchgates",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_fano_retraction_and_matchgates_verification.json",
+        "lean_theorems": [
+          "encoder_spec",
+          "reduces_iff_inP",
+          "universality_iff_pequalsnp",
+          "canonical_present_line",
+          "present_line_iff",
+          "all_rows_lift_iff",
+          "present_line_count",
+          "three_rotations",
+          "fixed_readout_weight",
+          "total_rotated_count",
+          "exchange_global_flip",
+          "section_and_failed_sign_descent",
+          "no_binary_exchange_factor",
+          "odd_fibre_survives_signs",
+          "walsh_nae_table",
+          "wire_is_weighted_equality",
+          "crossing_residuals",
+          "crossing_and_correction",
+          "closed_cancellation",
+          "unit_crossing_algebra",
+          "double_crossing_cancels_in_any_closure",
+          "crossing_fan_two_terms",
+          "disjoint_crossings_closure",
+          "chainLinkTuples_length",
+          "chainRelReadouts_length",
+          "easy_chain_linear_witness",
+          "chainRelReadouts_legal",
+          "affine_subspace_chain_card_le",
+          "easy_chain_affine_cover_lower_bound"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
+          "experiments/computation/witnessed_difference_erasure/paper.md"
+        ]
+      }
+    },
+    {
+      "id": "DER-44984",
+      "code": "COMP-REPLACEMENT-COST-AND-REVERSAL-BARRIER",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "9_COMPUTATION_AND_COMPLEXITY",
+      "title": "Local-Replacement Cost Systems (SupportDeriv vs CountDeriv) and Bounded-Degree Graph Reversal Defect Barrier",
+      "statement": "In lean4/Computation/ReplacementCostAndReversalBarrier.lean (core-only Lean 4.33.0, 26 public theorems, 3 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): formalizes two explicit local-replacement systems SupportDeriv (Boolean support) and CountDeriv (exact multiplicity) with declared peakArity and totalEntries cost measures (supportDeriv_sound, supportDeriv_refutation_sound, countDeriv_sound, countDeriv_refutation_sound, supportDeriv_local), separates them on single-edge NAE(0,1,2) (flat true vs (1,2,2,1) at peakArity 3 and totalEntries 12, singleEdge_support_vs_count, singleEdge_two_system_fixture), lifts DER-44979 hyperforest transparency into SupportDeriv blindness on any 3 non-edge boundary ports (supportDeriv_hyperforest_le3_trivial), and refutes fanoComplete at peakArity 7 and totalEntries 599 (fano_support_refutation). Checks all 5 Review526 witnesses (empty_context_counts, chain_route, hub_flip_cost, hub_sum, star_peak), upgrades all-length t-copy chain gluing to an inductive theorem for every t : Nat with simultaneous defect <= 2 (chain_reversal_peak_le_two), and establishes the bounded-degree graph/expander single-port reversal defect barrier (cross_edge_has_defect, graphDefect_ge_cutSize, graph_discrete_ivt, graph_expander_reversal_barrier), instantiated on the 3-regular Petersen graph (10 vertices, 15 edges, 150 reports, max occurrence degree <= 9, exhaustive bisection >= 5 over all 1024 cuts, forcing >= 5 simultaneous defects vs the 15-block chain's <= 2, petersen_3regular, petersen_bisection_ge_five, petersen_reversal_barrier). Scope: charges local table-replacement and single-flip reconfiguration costs without settling OWE-51.",
+      "research_map_refs": [
+        "N01",
+        "N21"
+      ],
+      "holds_on": [
+        "S0_lean_core_host"
+      ],
+      "defines_terms": [],
+      "artifacts": {
+        "lean_file": "lean4/Computation/ReplacementCostAndReversalBarrier.lean",
+        "lean_module": "Computation.ReplacementCostAndReversalBarrier",
+        "receipt_json": "dag/derivations/29_computation/evidence/lean_receipts/computation_replacement_cost_and_reversal_barrier_verification.json",
+        "lean_theorems": [
+          "singleEdge_support_vs_count",
+          "supportDeriv_sound",
+          "supportDeriv_refutation_sound",
+          "countDeriv_sound",
+          "countDeriv_refutation_sound",
+          "supportDeriv_local",
+          "singleEdge_two_system_fixture",
+          "supportDeriv_hyperforest_le3_trivial",
+          "fano_support_refutation",
+          "empty_context_counts",
+          "chain_route",
+          "hub_flip_cost",
+          "hub_sum",
+          "star_peak",
+          "totalDefect_append",
+          "chainAssembly_length",
+          "chainPoleVal_complement",
+          "flipWalk_trans",
+          "chain_reversal_peak_le_two",
+          "cross_edge_has_defect",
+          "graphDefect_ge_cutSize",
+          "graph_discrete_ivt",
+          "graph_expander_reversal_barrier",
+          "petersen_3regular",
+          "petersen_bisection_ge_five",
+          "petersen_reversal_barrier"
+        ],
+        "rust_checks": [],
+        "doc_refs": [
+          "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
           "experiments/computation/witnessed_difference_erasure/paper.md"
         ]
       }
@@ -240318,6 +240510,84 @@
       "to": "OWE-51",
       "kind": "motivates_bridge",
       "note": "Shows PEqualsNP is independent of the four abstract PolyTimeClasses laws via a bounded-query oracle algebra without settling OWE-51."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44982",
+      "kind": "supplies_terms",
+      "note": "DER-44982 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44983",
+      "kind": "supplies_terms",
+      "note": "DER-44983 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "OWE-01",
+      "to": "DER-44984",
+      "kind": "supplies_terms",
+      "note": "DER-44984 names S0_lean_core_host, provided by OWE-01."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44982",
+      "kind": "derives",
+      "note": "uses AllMixed and mixedBit_iff from DER-44977."
+    },
+    {
+      "from": "DER-44978",
+      "to": "DER-44982",
+      "kind": "derives",
+      "note": "upgrades DER-44978 boundary classification to strict 3-uniform linearity and exact x1 parsimony."
+    },
+    {
+      "from": "DER-44979",
+      "to": "DER-44982",
+      "kind": "derives",
+      "note": "uses ag23TenPatch, ten_interior_unique, and ag23_unsat from DER-44979 to build the strictly linear x1 variable-chain compiler."
+    },
+    {
+      "from": "DER-191",
+      "to": "DER-44983",
+      "kind": "derives",
+      "note": "imports PolyTimeClasses structures to establish conditional fixed-target completeness equivalence with PEqualsNP."
+    },
+    {
+      "from": "DER-16038",
+      "to": "DER-44983",
+      "kind": "derives",
+      "note": "imports LGGR.PrimitiveDifference to exhibit a legal section coexisting with failed DeltaCongruent."
+    },
+    {
+      "from": "DER-44977",
+      "to": "DER-44983",
+      "kind": "derives",
+      "note": "imports punctured Fano patch predicates from DER-44977 for surviving-line cover, matchgate crossing algebra, and easy-chain affine cover bounds."
+    },
+    {
+      "from": "DER-44979",
+      "to": "DER-44984",
+      "kind": "derives",
+      "note": "imports ag23TenPatch, ten_forces_agreement, and Hyperforest 3-boundary transparency from DER-44979 for SupportDeriv blindness and reversal barriers."
+    },
+    {
+      "from": "DER-44982",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Upgrades boundary realizability to strict 3-uniform linearity and exact x1 parsimony for all arities without settling OWE-51."
+    },
+    {
+      "from": "DER-44983",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Establishes dual-interface Fano covers, matchgate crossing cancellation, and exponential easy-chain affine-cover lower bounds without settling OWE-51."
+    },
+    {
+      "from": "DER-44984",
+      "to": "OWE-51",
+      "kind": "motivates_bridge",
+      "note": "Separates SupportDeriv from CountDeriv and establishes all-length chain vs bounded-degree graph reversal defect barriers without settling OWE-51."
     }
   ],
   "terms_catalog": {
@@ -240440,7 +240710,7 @@
   },
   "buckets": {
     "DERIVED": {
-      "count": 2073,
+      "count": 2076,
       "definition": "Checked in Lean 4.33.0 (constructive core, zero sorry, zero Classical.choice, zero Mathlib, allowed axioms restricted to propext and Quot.sound) and/or Rust check programs with source-bound verification receipts under dag/derivations/."
     },
     "OWED": {
