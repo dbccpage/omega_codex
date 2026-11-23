@@ -257,6 +257,28 @@ class ClosedInterferometerLoop:
         )
 
 
+@dataclass(frozen=True)
+class ErasedConnectionLoopRecord:
+    """Connection-erased loop record keeping four timelike legs and recomb_phase
+    while omitting the assigned 4-edge S_3 connection `conn`."""
+
+    split_leg: LorentzLeg
+    upper_travel_leg: LorentzLeg
+    hold_leg: LorentzLeg
+    lower_recomb_leg: LorentzLeg
+    recomb_phase: QSqrt2I
+
+
+def erase_connection(loop: ClosedInterferometerLoop) -> ErasedConnectionLoopRecord:
+    return ErasedConnectionLoopRecord(
+        split_leg=loop.split_leg,
+        upper_travel_leg=loop.upper_travel_leg,
+        hold_leg=loop.hold_leg,
+        lower_recomb_leg=loop.lower_recomb_leg,
+        recomb_phase=loop.recomb_phase,
+    )
+
+
 def _quarter_turn_phase(dtau: Fraction) -> QSqrt2I:
     quarter_steps = dtau * 4
     if quarter_steps.denominator != 1:
@@ -572,6 +594,19 @@ def verify_closed_interferometer_and_1296_regaugings() -> dict[str, object]:
         ):
             raise ValueError("Regauged connection-exchange or i-phase control failed")
 
+    # Connection-erasure non-recovery check (pre-M3 Packet 03 grounding)
+    erased_sr = erase_connection(sr_loop)
+    erased_sr_gr_conn = erase_connection(sr_legs_gr_conn)
+    if (
+        erased_sr != erased_sr_gr_conn
+        or sr_res0["holonomy"] == ctrl_sr_gr["holonomy"]
+        or sr_res0["p_plus_fwd"] == ctrl_sr_gr["p_plus_fwd"]
+    ):
+        raise ValueError("Erased-connection non-recovery witness failed")
+    for g in all_gauges:
+        if erase_connection(sr_loop.regauge(g)) != erase_connection(sr_legs_gr_conn.regauge(g)):
+            raise ValueError("Regauged erased-connection equality failed")
+
     # Carroll radial orthonormal-frame boost-connection N'(ell) dt rectangle benchmark (dt = 1)
     r1_rect, r2_rect = Fraction(4, 3), Fraction(16, 7)
     rindler_boost_rect = Fraction(7, 5) - Fraction(7, 5)
@@ -683,6 +718,7 @@ def verify_closed_interferometer_and_1296_regaugings() -> dict[str, object]:
             "gr_legs_sr_conn": ctrl_gr_sr["p_plus_fwd"].format_exact(),
             "sr_flat_phase_i": ctrl_phase_i["p_plus_fwd"].format_exact(),
         },
+        "erased_connection_loses_holonomy_and_readout": True,
         "carroll_radial_boost_rectangle": {
             "rindler_loop": str(rindler_boost_rect),
             "schwarzschild_r1_rate": str(schwarz_rate_r1),
@@ -1128,6 +1164,7 @@ class ClosedInterferometerReggeAuditTests(unittest.TestCase):
                 "sr_flat_phase_i": "1/2",
             },
         )
+        self.assertTrue(res["erased_connection_loses_holonomy_and_readout"])
         self.assertEqual(
             res["carroll_radial_boost_rectangle"],
             {

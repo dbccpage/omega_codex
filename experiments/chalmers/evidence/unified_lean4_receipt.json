@@ -2,7 +2,7 @@
   "AuthorityEffect": "None",
   "schema": "chalmers_unified_lean4_receipt_v1",
   "status": "PASS",
-  "generated_at_utc": "2026-11-23T02:40:34Z",
+  "generated_at_utc": "2026-11-23T04:40:23Z",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "build_mode": "standalone_direct_lean_import_init_only",
   "allowed_axioms": [
@@ -10,12 +10,12 @@
     "Quot.sound"
   ],
   "readme_path": "experiments/chalmers/lean4/README.md",
-  "readme_sha256": "7ae6712c07449a041b60df240a6e33cda3e77547254f2c99cbb13a0e9b771262",
+  "readme_sha256": "4eab1988ddde62cf184ab8a692d2fdbeb80891cc98f012f424c05e03b731d02e",
   "totals": {
     "module_count": 7,
-    "theorem_count": 181,
+    "theorem_count": 182,
     "axiom_free_theorem_count": 102,
-    "propext_only_theorem_count": 51,
+    "propext_only_theorem_count": 52,
     "propext_and_quot_sound_theorem_count": 28,
     "disallowed_axiom_theorem_count": 0,
     "all_exit_zero": true
@@ -1224,13 +1224,13 @@
     {
       "module": "ClosedInterferometerRegge",
       "source_path": "experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
-      "sha256": "13495e9ef13bae57a6ee0e967ecef7d9afa3eaa90e240f0ed7c00946b8b11927",
+      "sha256": "ba1c1fa3d758600d1537acced961e5d2ee6ee92e6cddbfb7a2eb3ad5d115668b",
       "command": "lean experiments/chalmers/lean4/ClosedInterferometerRegge.lean",
       "exit_code": 0,
       "imports": [
         "Init"
       ],
-      "theorem_count": 15,
+      "theorem_count": 16,
       "theorems": [
         "Chalmers.ClosedInterferometerRegge.s3_group_and_conjugacy_laws",
         "Chalmers.ClosedInterferometerRegge.plaquette_holonomy_regauge_conjugation",
@@ -1238,6 +1238,7 @@
         "Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant",
         "Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings",
         "Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls",
+        "Chalmers.ClosedInterferometerRegge.erased_connection_loses_holonomy_and_detector_readout_recovery",
         "Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512",
         "Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary",
         "Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell",
@@ -1283,6 +1284,12 @@
         },
         {
           "theorem": "Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls",
+          "axioms": [
+            "propext"
+          ]
+        },
+        {
+          "theorem": "Chalmers.ClosedInterferometerRegge.erased_connection_loses_holonomy_and_detector_readout_recovery",
           "axioms": [
             "propext"
           ]
@@ -1350,6 +1357,7 @@
         "'Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls' depends on axioms: [propext]",
+        "'Chalmers.ClosedInterferometerRegge.erased_connection_loses_holonomy_and_detector_readout_recovery' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary' depends on axioms: [propext]",
         "'Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell' depends on axioms: [propext]",

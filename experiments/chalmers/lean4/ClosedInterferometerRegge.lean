@@ -21,7 +21,9 @@ on declared **terms** (`Terms`, `supplies_terms`, `holds_on`):
    (`[s01, s12] = c021 != e`, `4 * p_+ = 2`), invariant across all `6^4 = 1,296` four-vertex
    `S3` regaugings (`closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings`),
    paired with connection-exchange and `i`-phase diagnostic controls
-   (`interferometer_reads_assigned_connection_and_phase_controls`) and the exact Carroll radial
+   (`interferometer_reads_assigned_connection_and_phase_controls`), constructive connection-erasure
+   non-recovery of both plaquette holonomy and detector readout `4 * p_+`
+   (`erased_connection_loses_holonomy_and_detector_readout_recovery`), and the exact Carroll radial
    orthonormal-frame boost-connection rectangle benchmark (`95/512` vs `0` in
    `carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512`).
 3. Contractible `2x2` Thomas-Wigner coboundary factorization over any group law (`GridBoard G`),
@@ -541,6 +543,72 @@ theorem interferometer_reads_assigned_connection_and_phase_controls :
   · rw [closedLoopPPlusNum4_regauge]; decide
   · rw [closedLoopPPlusNum4_regauge]; decide
   · rw [closedLoopPPlusNum4_regauge]; decide
+
+/-- Connection-erased loop record keeping the four timelike Minkowski leg displacements and
+recombination phase while erasing the assigned 4-edge `S3` connection `conn` (grounding `M3`
+Packet `03` projection-loss non-recovery while keeping `SD-08D` geometry-derived transport open). -/
+structure ErasedConnectionLoopRecord where
+  splitLeg : LorentzLeg
+  upperTravelLeg : LorentzLeg
+  holdLeg : LorentzLeg
+  lowerRecombLeg : LorentzLeg
+  recombPhase : PhaseMu4
+  deriving DecidableEq, Repr
+
+/-- Forgetful map erasing `conn` from a `ClosedInterferometerLoop`. -/
+def eraseConnection (L : ClosedInterferometerLoop) : ErasedConnectionLoopRecord where
+  splitLeg := L.splitLeg
+  upperTravelLeg := L.upperTravelLeg
+  holdLeg := L.holdLeg
+  lowerRecombLeg := L.lowerRecombLeg
+  recombPhase := L.recombPhase
+
+/-- Connection-erasure non-recovery theorem (`SD-08B` / `SD-08D` / `M3` Packet `03` grounding):
+`srBoostDiamondLoop` and `srLegsWithGrConnLoop` have identical connection-erased records
+(`eraseConnection srBoostDiamondLoop = eraseConnection srLegsWithGrConnLoop`), yet have distinct
+plaquette holonomies (`.e` vs. `.c021`) and distinct detector readouts (`4 * p_+ = 4` vs.
+`4 * p_+ = 2`, invariant across all `6^4 = 1,296` four-vertex `S3` regaugings); hence neither
+the plaquette holonomy nor the detector readout `4 * p_+` factors through `eraseConnection`. -/
+theorem erased_connection_loses_holonomy_and_detector_readout_recovery :
+    eraseConnection srBoostDiamondLoop = eraseConnection srLegsWithGrConnLoop ∧
+    srBoostDiamondLoop.conn.holonomy = .e ∧
+    srLegsWithGrConnLoop.conn.holonomy = .c021 ∧
+    srBoostDiamondLoop.conn.holonomy ≠ srLegsWithGrConnLoop.conn.holonomy ∧
+    srBoostDiamondLoop.closedLoopPPlusNum4 = 4 ∧
+    srLegsWithGrConnLoop.closedLoopPPlusNum4 = 2 ∧
+    srBoostDiamondLoop.closedLoopPPlusNum4 ≠ srLegsWithGrConnLoop.closedLoopPPlusNum4 ∧
+    (¬ ∃ f : ErasedConnectionLoopRecord → S3,
+        f (eraseConnection srBoostDiamondLoop) = srBoostDiamondLoop.conn.holonomy ∧
+        f (eraseConnection srLegsWithGrConnLoop) = srLegsWithGrConnLoop.conn.holonomy) ∧
+    (¬ ∃ f : ErasedConnectionLoopRecord → Int,
+        f (eraseConnection srBoostDiamondLoop) = srBoostDiamondLoop.closedLoopPPlusNum4 ∧
+        f (eraseConnection srLegsWithGrConnLoop) = srLegsWithGrConnLoop.closedLoopPPlusNum4) ∧
+    (∀ g g' : VertexGauge,
+      eraseConnection (srBoostDiamondLoop.regauge g) =
+        eraseConnection (srLegsWithGrConnLoop.regauge g') ∧
+      ¬ ∃ f : ErasedConnectionLoopRecord → Int,
+        f (eraseConnection (srBoostDiamondLoop.regauge g)) =
+          (srBoostDiamondLoop.regauge g).closedLoopPPlusNum4 ∧
+        f (eraseConnection (srLegsWithGrConnLoop.regauge g')) =
+          (srLegsWithGrConnLoop.regauge g').closedLoopPPlusNum4) := by
+  have hErase : eraseConnection srBoostDiamondLoop = eraseConnection srLegsWithGrConnLoop := rfl
+  have hHolNe : srBoostDiamondLoop.conn.holonomy ≠ srLegsWithGrConnLoop.conn.holonomy := by decide
+  have hPNe : srBoostDiamondLoop.closedLoopPPlusNum4 ≠ srLegsWithGrConnLoop.closedLoopPPlusNum4 := by
+    decide
+  refine ⟨hErase, rfl, rfl, hHolNe, rfl, rfl, hPNe, ?_, ?_, ?_⟩
+  · intro ⟨f, hf1, hf2⟩
+    exact hHolNe (hf1.symm.trans ((congrArg f hErase).trans hf2))
+  · intro ⟨f, hf1, hf2⟩
+    exact hPNe (hf1.symm.trans ((congrArg f hErase).trans hf2))
+  · intro g g'
+    have hErReg :
+        eraseConnection (srBoostDiamondLoop.regauge g) =
+          eraseConnection (srLegsWithGrConnLoop.regauge g') := rfl
+    refine ⟨hErReg, ?_⟩
+    intro ⟨f, hf1, hf2⟩
+    rw [closedLoopPPlusNum4_regauge] at hf1
+    rw [closedLoopPPlusNum4_regauge] at hf2
+    exact hPNe (hf1.symm.trans ((congrArg f hErReg).trans hf2))
 
 /-- Exact Carroll radial orthonormal-frame boost-connection (`N'(ell) dt`) rectangle benchmark
 over unit coordinate time (`dt = 1`) across static-hold heights (`SD-08B`, with two-arm timelike
@@ -1490,6 +1558,7 @@ end Chalmers.ClosedInterferometerRegge
 #print axioms Chalmers.ClosedInterferometerRegge.gr_tidal_plaquette_regauging_invariant
 #print axioms Chalmers.ClosedInterferometerRegge.closed_loop_separates_sr_rindler_from_gr_tidal_across_all_vertex_regaugings
 #print axioms Chalmers.ClosedInterferometerRegge.interferometer_reads_assigned_connection_and_phase_controls
+#print axioms Chalmers.ClosedInterferometerRegge.erased_connection_loses_holonomy_and_detector_readout_recovery
 #print axioms Chalmers.ClosedInterferometerRegge.carroll_radial_boost_rectangle_rindler_zero_vs_schwarzschild_95_512
 #print axioms Chalmers.ClosedInterferometerRegge.thomas_wigner_flat_holonomy_factors_as_pure_coboundary
 #print axioms Chalmers.ClosedInterferometerRegge.rindler_matches_single_edge_hold_not_tidal_2cell
