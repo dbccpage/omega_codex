@@ -9,9 +9,8 @@ description = "Traces, witnesses, and replay ledger for the omega_engine workspa
 authors = ["Engine contributors"]
 license = "PolyForm-Noncommercial-1.0.0"
 
-# Upstream unit tests and examples are not built here; code/rust only links the library.
+# Unit tests compile and run cleanly inside the workspace.
 [lib]
-test = false
 doctest = false
 
 [dependencies]

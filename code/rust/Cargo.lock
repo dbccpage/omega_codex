@@ -702,6 +702,7 @@ name = "engine_contracts"
 version = "0.1.0"
 dependencies = [
  "blake3",
+ "engine_category_theory",
  "engine_functional",
  "engine_kernel",
  "engine_policy",
@@ -2048,6 +2049,10 @@ dependencies = [
  "syn 2.0.119",
  "thiserror",
 ]
+
+[[package]]
+name = "omega_ooutwire_primitives"
+version = "0.1.0"
 
 [[package]]
 name = "omega_qed"
