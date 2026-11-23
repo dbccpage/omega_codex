@@ -254,7 +254,11 @@ def classify_source_file(rel_path: str, owners: list[str], nodes_by_id: dict) ->
     elif "/historical/" in rel_path or "/before_" in rel_path or top == "archive_review" or "/legacy_" in rel_path:
         edition = "archive_snapshot"
         source_category = "historical_and_superseded"
-    elif any(o.startswith(("OWE-3", "OWE-4", "OWE-6")) for o in owners) and not any(o.startswith("DER-") for o in owners):
+    elif owners and all(
+        "recovered_claim_intake_2026_11_16" in nodes_by_id.get(owner, {}).get("holds_on", [])
+        or nodes_by_id.get(owner, {}).get("status_detail") in {"ARCHIVED_UNREPLAYED_PAPER", "UNRECONSTRUCTED_EMPIRICAL_WORKFLOW"}
+        for owner in owners
+    ):
         edition = "historical_intake"
         source_category = "historical_and_superseded"
     else:

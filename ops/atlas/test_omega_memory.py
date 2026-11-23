@@ -450,6 +450,18 @@ class TestExporterAndResearchMemory(unittest.TestCase):
             self.assertIn("huge_term", pkt_ok["included_term_definitions"])
             self.assertLessEqual(pkt_ok["estimated_tokens_used"], pkt_ok["token_budget"])
 
+    def test_source_edition_uses_registered_intake_terms(self):
+        path = "dag/derivations/08_succession/owe_34_translation.md"
+        nodes = {
+            "OWE-34": {"holds_on": ["translation_event_list_selection_terms"], "status_detail": "PRICED_PROOF_OBLIGATION"},
+            "OWE-4186": {"holds_on": ["recovered_claim_intake_2026_11_16"], "status_detail": "OPEN_PROOF_OBLIGATION"},
+        }
+        edition = lambda owners: exporter_mod.classify_source_file(path, owners, nodes)[2]
+        self.assertEqual(edition(["OWE-34"]), "active_codex")
+        self.assertEqual(edition(["OWE-4186"]), "historical_intake")
+        self.assertEqual(edition(list(nodes)), "active_codex")
+        self.assertEqual(exporter_mod.classify_source_file("dag/derivations/tfqm/copy.md", list(nodes), nodes)[2], "tfqm_pinned")
+
     def test_finding_4_open_section_in_result_named_file_and_negated_claims(self):
         """Review Finding #4:
         1. `der_01.md` owned by `DER-01` and `OWE-02` with heading `# Open question` and body
