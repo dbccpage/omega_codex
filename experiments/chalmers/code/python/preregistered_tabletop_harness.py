@@ -12,7 +12,7 @@ Consolidates verified off-context swarm witnesses from:
   - 01_proposer_fugu_ultra (fugu:fugu-ultra, resp-b6462ec82ffc)
   - 02_opponent_openai_frontier (openai:gpt-6.2-sol, resp_0b47cc5a10e546aa016b0380b7653c87d2a75421752842336f)
   - 03_hygiene_gpt54_mini (openai:gpt-5.4-mini, resp_0d704a0364283987016b037f7141b487d287b9e62e47d2f69e)
-plus Wave-1 PR #521 review remediations (R1-R5).
+plus Wave-1 PR #521 & #524 P1 review remediations (R1-R7).
 
 Usage from repository root:
     py -3.12 experiments/chalmers/code/python/preregistered_tabletop_harness.py --write-receipt
@@ -90,6 +90,10 @@ DEFAULT_PLANNED_REPORT_CELLS: tuple[tuple[int, int], ...] = (
     (1, 1),
 )
 
+ALL_EIGHT_HBD_CASES: frozenset[tuple[int, int, int]] = frozenset(
+    (h, b, d) for h in (-1, 1) for b in (-1, 1) for d in (-1, 1)
+)
+
 ZERO = Fraction(0, 1)
 HALF = Fraction(1, 2)
 ONE = Fraction(1, 1)
@@ -154,9 +158,281 @@ SYNTHETIC_DRY_RUN_KEY: bytes = sha256_bytes(
 )
 
 
-# ---------------------------------------------------------------------------
-# IssuedSchedule & Deterministic Trial-Block / Salt / Commitment Custody
-# ---------------------------------------------------------------------------
+def _canonicalize_row_value(val: object, label: str) -> object:
+    if type(val) is int:
+        return val
+    if type(val) is str:
+        return val
+    if isinstance(val, (list, tuple)):
+        return [_canonicalize_row_value(item, label) for item in val]
+    raise TypeError(f"{label} row payload value has unsupported type: {type(val).__name__}")
+
+
+def canonical_schedule_row_payload(row: dict[str, object]) -> dict[str, object]:
+    """Strip derived slot_salt_sha256 and normalize exact row condition payload for hashing."""
+    if not isinstance(row, dict):
+        raise TypeError(f"Schedule row must be dict, got {type(row).__name__}")
+    cleaned: dict[str, object] = {}
+    for k, v in row.items():
+        if type(k) is not str:
+            raise TypeError("Schedule row keys must be str")
+        if k == "slot_salt_sha256":
+            continue
+        cleaned[k] = _canonicalize_row_value(v, f"row[{k!r}]")
+    return cleaned
+
+
+def compute_issued_schedule_digest(schedule: IssuedSchedule) -> str:
+    """Recompute canonical row-bound SHA-256 digest of an IssuedSchedule from its issued rows."""
+    if type(schedule.schedule_id) is not str or type(schedule.arm) is not str or type(schedule.protocol_id) is not str:
+        raise TypeError("schedule_id, arm, and protocol_id must be str")
+    if not isinstance(schedule.rows, (tuple, list)):
+        raise TypeError("schedule.rows must be a tuple or list of row dicts")
+    canon_rows = [canonical_schedule_row_payload(r) for r in schedule.rows]
+    canon_fallbacks = [
+        _require_exact_int(x, "declared_fallback") for x in schedule.declared_fallbacks
+    ]
+    canon_held_out = [
+        _require_exact_int(c, "planned_held_out_cell")
+        for c in schedule.planned_held_out_cells
+    ]
+    canon_report_cells = [
+        [_require_exact_int(a, "report_cell_a"), _require_exact_int(b, "report_cell_b")]
+        for a, b in schedule.planned_report_cells
+    ]
+    return sha256_hex(
+        frame_fields(
+            "m5-issued-schedule-v3",
+            schedule.schedule_id,
+            schedule.arm,
+            schedule.protocol_id,
+            _require_exact_int(schedule.expected_speaker, "expected_speaker"),
+            _require_exact_int(schedule.expected_event, "expected_event"),
+            _require_exact_int(schedule.block_id, "block_id"),
+            _require_exact_int(schedule.planned_slots, "planned_slots"),
+            json.dumps(canon_fallbacks, separators=(",", ":")),
+            json.dumps(canon_held_out, separators=(",", ":")),
+            _require_exact_int(schedule.min_pairs_per_cell, "min_pairs_per_cell"),
+            json.dumps(canon_report_cells, separators=(",", ":")),
+            json.dumps(canon_rows, sort_keys=True, separators=(",", ":")),
+        )
+    )
+
+
+def derive_orb_pad_cases_from_rows(
+    rows: tuple[dict[str, object], ...] | list[dict[str, object]],
+) -> tuple[tuple[int, int, int], ...] | None:
+    """Derive M-ORB-PAD (h, b, d) sequence from issued rows and enforce full 8-case coverage."""
+    if not isinstance(rows, (tuple, list)) or len(rows) < 8:
+        return None
+    derived: list[tuple[int, int, int]] = []
+    for idx, row in enumerate(rows):
+        if not isinstance(row, dict):
+            return None
+        slot = row.get("slot")
+        rep = row.get("replicate")
+        x_val = row.get("x")
+        y_val = row.get("y")
+        h_val = row.get("h")
+        b_val = row.get("b")
+        d_val = row.get("d")
+        if (
+            type(slot) is not int
+            or slot != idx
+            or type(rep) is not int
+            or rep < 0
+            or type(x_val) is not int
+            or x_val not in (0, 1)
+            or type(y_val) is not int
+            or y_val not in (0, 1)
+            or type(h_val) is not int
+            or h_val not in (-1, 1)
+            or type(b_val) is not int
+            or b_val not in (-1, 1)
+            or type(d_val) is not int
+            or d_val not in (-1, 1)
+        ):
+            return None
+        for stream_key in ("ell_a", "ell_b", "fair_fallback_xi_a", "fair_fallback_xi_b"):
+            sv = row.get(stream_key)
+            if type(sv) is not int or sv not in (-1, 1):
+                return None
+        derived.append((h_val, b_val, d_val))
+    if set(derived) != ALL_EIGHT_HBD_CASES:
+        return None
+    return tuple(derived)
+
+
+def derive_rim_reference_trace_from_rows(
+    rows: tuple[dict[str, object], ...] | list[dict[str, object]],
+) -> tuple[tuple[int, int], ...] | None:
+    """Derive C-RIM-FRESH (slot, word_code) trace from issued rows and enforce fresh/occluded coverage."""
+    if not isinstance(rows, (tuple, list)) or len(rows) < 2:
+        return None
+    derived: list[tuple[int, int]] = []
+    modes_seen: set[str] = set()
+    rims_seen: set[str] = set()
+    words_seen: set[int] = set()
+    for idx, row in enumerate(rows):
+        if not isinstance(row, dict):
+            return None
+        slot = row.get("slot")
+        rep = row.get("replicate")
+        mode = row.get("viewing_mode")
+        occ = row.get("occurrence_schedule")
+        rim_cond = row.get("second_rim_condition")
+        word_code = row.get("initial_word_code")
+        if (
+            type(slot) is not int
+            or slot != idx
+            or type(rep) is not int
+            or rep < 0
+            or type(mode) is not str
+            or mode not in ("live_access", "occluded_caption")
+            or not isinstance(occ, (list, tuple))
+            or len(occ) != 2
+            or any(type(v) is not int or v not in (0, 1) for v in occ)
+            or type(rim_cond) is not str
+            or rim_cond not in ("bright_rim", "dim_control")
+            or type(word_code) is not int
+            or word_code < 0
+        ):
+            return None
+        modes_seen.add(mode)
+        rims_seen.add(rim_cond)
+        words_seen.add(word_code)
+        derived.append((slot, word_code))
+    if (
+        modes_seen != {"live_access", "occluded_caption"}
+        or rims_seen != {"bright_rim", "dim_control"}
+        or len(words_seen) < 2
+    ):
+        return None
+    return tuple(derived)
+
+
+def derive_sd04b_shift_plan_from_rows(
+    rows: tuple[dict[str, object], ...] | list[dict[str, object]],
+) -> tuple[tuple[int, int], ...] | None:
+    """Derive SD-04B (slot, unannounced_shift_tick) plan from issued rows and enforce pre/post coverage."""
+    if not isinstance(rows, (tuple, list)) or len(rows) < 2:
+        return None
+    derived: list[tuple[int, int]] = []
+    shift_ticks_seen: set[int] = set()
+    for idx, row in enumerate(rows):
+        if not isinstance(row, dict):
+            return None
+        slot = row.get("slot")
+        rep = row.get("replicate")
+        h_val = row.get("h")
+        b_val = row.get("b")
+        d_val = row.get("d")
+        f_tick = row.get("forecast_tick")
+        s_tick = row.get("unannounced_shift_tick")
+        post_sign = row.get("post_shift_coupling_sign")
+        if (
+            type(slot) is not int
+            or slot != idx
+            or type(rep) is not int
+            or rep < 0
+            or type(h_val) is not int
+            or h_val not in (-1, 1)
+            or type(b_val) is not int
+            or b_val not in (-1, 1)
+            or type(d_val) is not int
+            or d_val not in (-1, 1)
+            or type(f_tick) is not int
+            or f_tick < 0
+            or type(s_tick) is not int
+            or s_tick <= f_tick
+            or type(post_sign) is not int
+            or post_sign not in (-1, 1)
+        ):
+            return None
+        shift_ticks_seen.add(s_tick)
+        derived.append((slot, s_tick))
+    if len(shift_ticks_seen) < 2:
+        return None
+    return tuple(derived)
+
+
+def verify_issued_schedule(schedule: IssuedSchedule) -> bool:
+    """Verify IssuedSchedule row non-emptiness, canonical row digest, slot salts, and arm completeness."""
+    expected_proto = ARM_PROTOCOL_BINDINGS.get(schedule.arm)
+    if expected_proto is None or expected_proto != schedule.protocol_id:
+        return False
+    if not isinstance(schedule.rows, (tuple, list)) or len(schedule.rows) < 2:
+        return False
+    planned = _require_exact_int(schedule.planned_slots, "planned_slots")
+    if planned < 2 or planned != len(schedule.rows):
+        return False
+    if (
+        not schedule.declared_fallbacks
+        or not schedule.planned_held_out_cells
+        or _require_exact_int(schedule.min_pairs_per_cell, "min_pairs_per_cell") < 2
+        or len(schedule.planned_report_cells) < 1
+    ):
+        return False
+    if type(schedule.schedule_digest) is not str:
+        return False
+    try:
+        recomputed_digest = compute_issued_schedule_digest(schedule)
+    except TypeError:
+        return False
+    if not hmac.compare_digest(schedule.schedule_digest, recomputed_digest):
+        return False
+
+    for idx, row in enumerate(schedule.rows):
+        if not isinstance(row, dict) or row.get("slot") != idx:
+            return False
+        if "slot_salt_sha256" in row:
+            salt_hex = row["slot_salt_sha256"]
+            if type(salt_hex) is not str:
+                return False
+            try:
+                row_salt = bytes.fromhex(salt_hex)
+            except ValueError:
+                return False
+            expected_salt = derive_slot_salt(
+                schedule_id=schedule.schedule_id,
+                schedule_digest=schedule.schedule_digest,
+                arm=schedule.arm,
+                block_id=schedule.block_id,
+                speaker=schedule.expected_speaker,
+                event=schedule.expected_event,
+                slot_id=idx,
+            )
+            if not hmac.compare_digest(row_salt, expected_salt):
+                return False
+
+    if schedule.arm == "M-ORB-PAD":
+        derived_orb = derive_orb_pad_cases_from_rows(schedule.rows)
+        if derived_orb is None:
+            return False
+        return (
+            schedule.orb_pad_cases == derived_orb
+            and schedule.rim_reference_trace == ()
+            and schedule.sd04b_shift_plan == ()
+        )
+    if schedule.arm == "C-RIM-FRESH":
+        derived_rim = derive_rim_reference_trace_from_rows(schedule.rows)
+        if derived_rim is None:
+            return False
+        return (
+            schedule.rim_reference_trace == derived_rim
+            and schedule.orb_pad_cases == ()
+            and schedule.sd04b_shift_plan == ()
+        )
+    if schedule.arm == "SD-04B":
+        derived_sd04b = derive_sd04b_shift_plan_from_rows(schedule.rows)
+        if derived_sd04b is None:
+            return False
+        return (
+            schedule.sd04b_shift_plan == derived_sd04b
+            and schedule.orb_pad_cases == ()
+            and schedule.rim_reference_trace == ()
+        )
+    return False
 
 
 @dataclass(frozen=True)
@@ -450,6 +726,10 @@ def verify_slot_seal_against_schedule(
     _require_bool(record.confirmed_at_readback, "confirmed_at_readback")
 
     if record.answer not in VALID_ANSWERS:
+        return False
+
+    # 0. Verify the supplied IssuedSchedule itself (row non-emptiness, row digest, arm completeness)
+    if not verify_issued_schedule(schedule):
         return False
 
     # 1. Verify anchor metadata directly against the supplied IssuedSchedule
@@ -829,23 +1109,25 @@ def issue_synthetic_schedule(
 
     planned_slots = len(rows_pre)
     planned_held_out_cells = (0, 1)
-    schedule_digest = sha256_hex(
-        frame_fields(
-            "m5-issued-schedule-v2",
-            schedule_id,
-            arm,
-            protocol_id,
-            expected_speaker,
-            expected_event,
-            block_id,
-            planned_slots,
-            json.dumps(list(declared_fallbacks)),
-            json.dumps(list(planned_held_out_cells)),
-            min_pairs_per_cell,
-            json.dumps([list(c) for c in DEFAULT_PLANNED_REPORT_CELLS]),
-            json.dumps(rows_pre, sort_keys=True),
-        )
+    draft_schedule = IssuedSchedule(
+        schedule_id=schedule_id,
+        schedule_digest="",
+        arm=arm,
+        protocol_id=protocol_id,
+        expected_speaker=expected_speaker,
+        expected_event=expected_event,
+        block_id=block_id,
+        planned_slots=planned_slots,
+        declared_fallbacks=declared_fallbacks,
+        planned_held_out_cells=planned_held_out_cells,
+        min_pairs_per_cell=min_pairs_per_cell,
+        planned_report_cells=DEFAULT_PLANNED_REPORT_CELLS,
+        orb_pad_cases=tuple(orb_pad_cases),
+        rim_reference_trace=tuple(rim_trace),
+        sd04b_shift_plan=tuple(sd04b_plan),
+        rows=tuple(rows_pre),
     )
+    schedule_digest = compute_issued_schedule_digest(draft_schedule)
 
     enriched_rows: list[dict[str, object]] = []
     for row in rows_pre:
@@ -863,24 +1145,35 @@ def issue_synthetic_schedule(
         enriched["slot_salt_sha256"] = salt.hex()
         enriched_rows.append(enriched)
 
-    return IssuedSchedule(
-        schedule_id=schedule_id,
+    return replace(
+        draft_schedule,
         schedule_digest=schedule_digest,
-        arm=arm,
-        protocol_id=protocol_id,
-        expected_speaker=expected_speaker,
-        expected_event=expected_event,
-        block_id=block_id,
-        planned_slots=planned_slots,
-        declared_fallbacks=declared_fallbacks,
-        planned_held_out_cells=planned_held_out_cells,
-        min_pairs_per_cell=min_pairs_per_cell,
-        planned_report_cells=DEFAULT_PLANNED_REPORT_CELLS,
-        orb_pad_cases=tuple(orb_pad_cases),
-        rim_reference_trace=tuple(rim_trace),
-        sd04b_shift_plan=tuple(sd04b_plan),
         rows=tuple(enriched_rows),
     )
+
+
+def rebuild_schedule_with_recomputed_digest(schedule: IssuedSchedule) -> IssuedSchedule:
+    """Recompute schedule_digest from schedule.rows and refresh per-row slot_salt_sha256."""
+    stripped_rows = [canonical_schedule_row_payload(r) for r in schedule.rows]
+    draft = replace(schedule, schedule_digest="", rows=tuple(stripped_rows))
+    fresh_digest = compute_issued_schedule_digest(draft)
+    refreshed_rows: list[dict[str, object]] = []
+    for row in stripped_rows:
+        enriched = dict(row)
+        slot_val = row.get("slot")
+        if type(slot_val) is int:
+            salt = derive_slot_salt(
+                schedule_id=schedule.schedule_id,
+                schedule_digest=fresh_digest,
+                arm=schedule.arm,
+                block_id=schedule.block_id,
+                speaker=schedule.expected_speaker,
+                event=schedule.expected_event,
+                slot_id=slot_val,
+            )
+            enriched["slot_salt_sha256"] = salt.hex()
+        refreshed_rows.append(enriched)
+    return replace(draft, schedule_digest=fresh_digest, rows=tuple(refreshed_rows))
 
 
 def generate_trial_block(
@@ -953,14 +1246,8 @@ class TrialArmSubmission:
 
 
 def schedule_well_formed(schedule: IssuedSchedule) -> bool:
-    expected_proto = ARM_PROTOCOL_BINDINGS.get(schedule.arm)
-    if expected_proto is None or expected_proto != schedule.protocol_id:
-        return False
-    if schedule.planned_slots < 2:
-        return False
-    if not schedule.planned_held_out_cells or schedule.min_pairs_per_cell < 2:
-        return False
-    return len(schedule.planned_report_cells) >= 1
+    """Delegate directly to full row-digest and arm-completeness verification."""
+    return verify_issued_schedule(schedule)
 
 
 def unseal_all_scheduled_slots(
@@ -970,6 +1257,8 @@ def unseal_all_scheduled_slots(
     key: bytes = SYNTHETIC_DRY_RUN_KEY,
 ) -> tuple[str, ...] | None:
     """Verify every scheduled slot 0..planned_slots-1, retaining valid cannotTell in N."""
+    if not verify_issued_schedule(schedule):
+        return None
     if len(sealed_slots) != schedule.planned_slots:
         return None
     admitted: list[str] = []
@@ -989,8 +1278,8 @@ def trial_arm_structural_gate(
     *,
     key: bytes = SYNTHETIC_DRY_RUN_KEY,
 ) -> bool:
-    """Common combined entry point bound to IssuedSchedule with arm-specific gates wired in."""
-    if not schedule_well_formed(schedule):
+    """Common combined entry point bound to IssuedSchedule with row-derived arm gates."""
+    if not verify_issued_schedule(schedule):
         return False
     if (
         sub.arm != schedule.arm
@@ -1022,22 +1311,25 @@ def trial_arm_structural_gate(
     ):
         return False
 
-    # Enforce arm-specific protocol checks
+    # Derive expected arm-specific case sequence strictly from schedule.rows
     if schedule.arm == "M-ORB-PAD":
+        derived_orb = derive_orb_pad_cases_from_rows(schedule.rows)
         if (
-            sub.orb_pad_trials is None
-            or len(schedule.orb_pad_cases) < 2
-            or sub.orb_pad_trials != schedule.orb_pad_cases
+            derived_orb is None
+            or sub.orb_pad_trials is None
+            or sub.orb_pad_trials != derived_orb
         ):
             return False
     elif schedule.arm == "C-RIM-FRESH":
-        if not c_rim_word_gate(
-            schedule.rim_reference_trace, sub.rim_submitted_den, sub.rim_word_rows
+        derived_rim = derive_rim_reference_trace_from_rows(schedule.rows)
+        if derived_rim is None or not c_rim_word_gate(
+            derived_rim, sub.rim_submitted_den, sub.rim_word_rows
         ):
             return False
     elif schedule.arm == "SD-04B":
-        if not sd04b_replay_gate(
-            schedule.sd04b_shift_plan, sub.sd04b_replay_rows
+        derived_sd04b = derive_sd04b_shift_plan_from_rows(schedule.rows)
+        if derived_sd04b is None or not sd04b_replay_gate(
+            derived_sd04b, sub.sd04b_replay_rows
         ):
             return False
     else:
@@ -1323,6 +1615,8 @@ def build_harness_summary() -> dict[str, object]:
             "R3_valid_cannotTell_accepted_and_retained_in_denominator",
             "R4_singleton_residual_pair_rejected",
             "R5_single_condition_per_report_cell_rejected",
+            "R6_m_orb_pad_schedule_condition_cloning_rejected",
+            "R7_empty_schedule_rows_rejected_all_three_arms",
         ],
         "ab_phys_09_schedule_scores": {
             "postselected_retained_rate": "1",
@@ -2093,6 +2387,171 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
         self.assertFalse(trial_arm_structural_gate(sched, r5_sub))
         self.assertFalse(dry_run_trial_arm_gate(sched, r5_sub))
 
+    def test_18_m_orb_pad_schedule_condition_cloning_rejected(self) -> None:
+        """(R6) Replace 8 distinct M-ORB-PAD conditions with 8 copies of condition 0 -> REJECTED."""
+        sched = issue_synthetic_schedule("M-ORB-PAD", block_id=101)
+        clean_sub = _build_clean_submission(sched)
+        self.assertTrue(verify_issued_schedule(sched))
+        self.assertTrue(dry_run_trial_arm_gate(sched, clean_sub))
+
+        first_cond = sched.orb_pad_cases[0]
+        cloned_cases_8 = (first_cond,) * 8
+
+        # Variant A: Mutate schedule.orb_pad_cases and submission.orb_pad_trials under original digest & seals
+        sched_case_list_only = replace(sched, orb_pad_cases=cloned_cases_8)
+        sub_cloned_orig_seals = replace(clean_sub, orb_pad_trials=cloned_cases_8)
+        self.assertEqual(sched_case_list_only.schedule_digest, sched.schedule_digest)
+        self.assertFalse(verify_issued_schedule(sched_case_list_only))
+        self.assertFalse(trial_arm_structural_gate(sched, sub_cloned_orig_seals))
+        self.assertFalse(
+            trial_arm_structural_gate(sched_case_list_only, sub_cloned_orig_seals)
+        )
+        self.assertFalse(
+            dry_run_trial_arm_gate(sched_case_list_only, sub_cloned_orig_seals)
+        )
+
+        # Variant B: Clone row 0 across all 8 schedule rows AND orb_pad_cases under original digest & seals
+        cloned_rows_8: list[dict[str, object]] = []
+        base_row_0 = canonical_schedule_row_payload(sched.rows[0])
+        for slot_i in range(8):
+            r_copy = dict(base_row_0)
+            r_copy["slot"] = slot_i
+            cloned_rows_8.append(r_copy)
+
+        sched_rows_cloned_orig_digest = replace(
+            sched,
+            orb_pad_cases=cloned_cases_8,
+            rows=tuple(cloned_rows_8),
+        )
+        self.assertNotEqual(
+            compute_issued_schedule_digest(sched_rows_cloned_orig_digest),
+            sched_rows_cloned_orig_digest.schedule_digest,
+        )
+        self.assertFalse(verify_issued_schedule(sched_rows_cloned_orig_digest))
+        self.assertFalse(
+            verify_slot_seal_against_schedule(
+                sched_rows_cloned_orig_digest,
+                0,
+                clean_sub.sealed_slots[0][0],
+                clean_sub.sealed_slots[0][1],
+            )
+        )
+        self.assertFalse(
+            trial_arm_structural_gate(
+                sched_rows_cloned_orig_digest, sub_cloned_orig_seals
+            )
+        )
+        self.assertFalse(
+            dry_run_trial_arm_gate(
+                sched_rows_cloned_orig_digest, sub_cloned_orig_seals
+            )
+        )
+
+        # Variant C: Even if schedule_digest, row salts, and all 8 slot seals are freshly recomputed on 8 copies
+        # of condition 0, the row-derived 8-case counterphase completeness check still REJECTS it!
+        sched_rows_cloned_rehashed = rebuild_schedule_with_recomputed_digest(
+            sched_rows_cloned_orig_digest
+        )
+        self.assertEqual(
+            sched_rows_cloned_rehashed.schedule_digest,
+            compute_issued_schedule_digest(sched_rows_cloned_rehashed),
+        )
+        self.assertIsNone(
+            derive_orb_pad_cases_from_rows(sched_rows_cloned_rehashed.rows)
+        )
+        sub_cloned_rehashed_seals = replace(
+            _build_clean_submission(sched_rows_cloned_rehashed),
+            orb_pad_trials=cloned_cases_8,
+        )
+        self.assertFalse(verify_issued_schedule(sched_rows_cloned_rehashed))
+        self.assertFalse(
+            trial_arm_structural_gate(
+                sched_rows_cloned_rehashed, sub_cloned_rehashed_seals
+            )
+        )
+        self.assertFalse(
+            dry_run_trial_arm_gate(
+                sched_rows_cloned_rehashed, sub_cloned_rehashed_seals
+            )
+        )
+
+    def test_19_empty_schedule_rows_rejected_all_three_arms(self) -> None:
+        """(R7) Removing every schedule row is rejected across M-ORB-PAD, C-RIM-FRESH, and SD-04B."""
+        for arm_name, blk_id in (
+            ("M-ORB-PAD", 101),
+            ("C-RIM-FRESH", 202),
+            ("SD-04B", 303),
+        ):
+            with self.subTest(arm=arm_name):
+                sched = issue_synthetic_schedule(arm_name, block_id=blk_id)
+                clean_sub = _build_clean_submission(sched)
+                self.assertTrue(dry_run_trial_arm_gate(sched, clean_sub))
+
+                # Variant A: Empty rows=() while keeping planned_slots, case tuples, original digest & seals
+                empty_rows_orig_digest = replace(sched, rows=())
+                self.assertFalse(verify_issued_schedule(empty_rows_orig_digest))
+                self.assertFalse(
+                    trial_arm_structural_gate(empty_rows_orig_digest, clean_sub)
+                )
+                self.assertFalse(
+                    dry_run_trial_arm_gate(empty_rows_orig_digest, clean_sub)
+                )
+
+                # Variant B: Empty rows=() with recomputed digest while keeping planned_slots > 0
+                empty_rows_rehashed_nonzero = rebuild_schedule_with_recomputed_digest(
+                    empty_rows_orig_digest
+                )
+                self.assertEqual(
+                    empty_rows_rehashed_nonzero.schedule_digest,
+                    compute_issued_schedule_digest(empty_rows_rehashed_nonzero),
+                )
+                self.assertFalse(verify_issued_schedule(empty_rows_rehashed_nonzero))
+                self.assertFalse(
+                    trial_arm_structural_gate(
+                        empty_rows_rehashed_nonzero, clean_sub
+                    )
+                )
+
+                # Variant C: Empty rows=(), planned_slots=0, empty case lists, both original and recomputed digest
+                empty_zero_orig = replace(
+                    sched,
+                    planned_slots=0,
+                    orb_pad_cases=(),
+                    rim_reference_trace=(),
+                    sd04b_shift_plan=(),
+                    rows=(),
+                )
+                empty_zero_rehashed = rebuild_schedule_with_recomputed_digest(
+                    empty_zero_orig
+                )
+                empty_sub = TrialArmSubmission(
+                    arm=arm_name,
+                    declared_protocol=sched.protocol_id,
+                    block_id=blk_id,
+                    sealed_slots=(),
+                    block=ScheduledTrialBlock(
+                        issued_slots=0,
+                        recorded_slots=0,
+                        declared_fallbacks=sched.declared_fallbacks,
+                        outcomes=(),
+                    ),
+                    held_out_cells=clean_sub.held_out_cells,
+                    conditioned_cell_trials=clean_sub.conditioned_cell_trials,
+                    orb_pad_trials=() if arm_name == "M-ORB-PAD" else None,
+                    rim_submitted_den=0,
+                    rim_word_rows=() if arm_name == "C-RIM-FRESH" else None,
+                    sd04b_replay_rows=() if arm_name == "SD-04B" else None,
+                    live_trials_claimed=0,
+                )
+                for candidate_sched in (empty_zero_orig, empty_zero_rehashed):
+                    self.assertFalse(verify_issued_schedule(candidate_sched))
+                    self.assertFalse(
+                        trial_arm_structural_gate(candidate_sched, empty_sub)
+                    )
+                    self.assertFalse(
+                        dry_run_trial_arm_gate(candidate_sched, empty_sub)
+                    )
+
     def test_receipt_binding_when_present(self) -> None:
         verify_receipt_file(_DEFAULT_RECEIPT_PATH)
 
@@ -2106,8 +2565,8 @@ class PreregisteredTabletopHarnessTests(unittest.TestCase):
             custom_out = tmp_root / "custom_m5_receipt.json"
             written = write_receipt(custom_out, verbosity=0)
             self.assertEqual(written["status"], "PASS")
-            self.assertEqual(written["generation_tests_run"], 17)
-            self.assertEqual(written["generation_tests_passed"], 17)
+            self.assertEqual(written["generation_tests_run"], 19)
+            self.assertEqual(written["generation_tests_passed"], 19)
             verify_receipt_file(custom_out)
             self.assertNotIn(b"\r", custom_out.read_bytes())
 
