@@ -11,7 +11,7 @@
 //! Replaces scripts/verify_qm_atlas_loc.py and code/python/tests/test_qm_atlas_loc.py (removed).
 
 use std::path::{Path, PathBuf};
-use theory_of_finite_qm::qm::textbook_problems::{build_qm_question_atlas, run_textbook_atlas};
+use engine_quantum_physics::qm::textbook_problems::{build_qm_question_atlas, run_textbook_atlas};
 
 const FORBIDDEN_CLAIM_WORDS: [&str; 14] = [
     "proves",

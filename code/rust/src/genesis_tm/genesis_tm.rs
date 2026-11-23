@@ -12,7 +12,7 @@
 //! physical Church-Turing thesis, derives the identity convention, or supplies unbounded blanks:
 //! the blank supply is the explicit growth of the word at the right and left ends.
 //!
-//! This file has no dependencies beyond `std`, so it is both a module of the `tfqm_wdp` crate and
+//! This file has no dependencies beyond `std`, so it serves as
 //! the root of the standalone crate `tfqm_genesis_tm` in `code/rust/src/genesis_tm`.
 
 use std::collections::{BTreeMap, BTreeSet, VecDeque};

@@ -996,12 +996,54 @@ pub fn resolve_runner(root: &Path, check_rel: &str) -> Option<Runner> {
         };
     }
     let in_crate = check_rel.strip_prefix("code/rust/")?;
-    if !in_crate.starts_with("tests/") {
-        return None;
-    }
+    let test_tail = in_crate.strip_prefix("tests/")?;
     let packages = [
         ("code/rust/Cargo.toml", KERNEL_PACKAGE, in_crate.to_owned()),
-        ("code/rust/src/tfqm_import/Cargo.toml", "theory_of_finite_qm", format!("../../{in_crate}")),
+        (
+            "code/rust/tests/tfqm_engine/Cargo.toml",
+            "tfqm_engine_integration_tests",
+            format!("../{test_tail}"),
+        ),
+        (
+            "code/rust/src/quantum_physics/Cargo.toml",
+            "engine_quantum_physics",
+            format!("../../{in_crate}"),
+        ),
+        (
+            "code/rust/src/qed/Cargo.toml",
+            "omega_qed",
+            format!("../../{in_crate}"),
+        ),
+        (
+            "code/rust/src/mub/Cargo.toml",
+            "omega_mub",
+            format!("../../{in_crate}"),
+        ),
+        (
+            "code/rust/src/majorana/Cargo.toml",
+            "engine_majorana",
+            format!("../../{in_crate}"),
+        ),
+        (
+            "code/rust/src/runtime/runtime/Cargo.toml",
+            "engine_runtime",
+            format!("../../../{in_crate}"),
+        ),
+        (
+            "code/rust/src/checks/normal_forms/Cargo.toml",
+            "normal_forms",
+            format!("../../../{in_crate}"),
+        ),
+        (
+            "code/rust/src/fsp/Cargo.toml",
+            "tfqm_fsp",
+            format!("../../{in_crate}"),
+        ),
+        (
+            "code/rust/src/core/omega_codex_kernels/Cargo.toml",
+            KERNEL_PACKAGE,
+            format!("../../../{in_crate}"),
+        ),
     ];
     packages.iter().find_map(|(manifest_path, package, target_path)| {
         let manifest = std::fs::read_to_string(root.join(manifest_path)).ok()?;
@@ -1088,7 +1130,22 @@ fn run_check(root: &Path, check_rel: &str) -> Result<CheckRun, String> {
     match &runner {
         Runner::Bin { package, name } => cmd.args(["run", "--offline", "-q", "-p", package, "--bin", name]),
         Runner::Test { package, name } => {
-            cmd.args(["test", "--offline", "-p", package, "--test", name, "--", "--nocapture"])
+            if package == "tfqm_engine_integration_tests" {
+                cmd.args([
+                    "test",
+                    "--offline",
+                    "--manifest-path",
+                    "tests/tfqm_engine/Cargo.toml",
+                    "-p",
+                    package,
+                    "--test",
+                    name,
+                    "--",
+                    "--nocapture",
+                ])
+            } else {
+                cmd.args(["test", "--offline", "-p", package, "--test", name, "--", "--nocapture"])
+            }
         }
     };
     let out = cmd
@@ -1121,7 +1178,7 @@ mod tests {
         let repo = codex_check_common::repo_root();
         assert_eq!(
             resolve_runner(&repo, "code/rust/tests/ready_intake.rs"),
-            Some(Runner::Test { package: "theory_of_finite_qm".into(), name: "ready_intake".into() })
+            Some(Runner::Test { package: "tfqm_engine_integration_tests".into(), name: "ready_intake".into() })
         );
         let root = Path::new("/nowhere");
         assert_eq!(

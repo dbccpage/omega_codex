@@ -196,7 +196,7 @@ fn oracle(sample: i64) -> Result<i64, ClaimError> {
 }
 
 fn library_agrees(value: i64) -> Result<(), ClaimError> {
-    let (alpha, fractional) = theory_of_finite_qm::campaigns::contextuality_f2::verify()
+    let (alpha, fractional) = engine_quantum_physics::campaigns::contextuality_f2::verify()
         .map_err(|_| violated("c5", 0, value))?;
     require(alpha as i64 == value, "independence", alpha as i64, value)?;
     ratio_is(&fractional, 5, 2)

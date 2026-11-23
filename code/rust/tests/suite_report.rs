@@ -155,9 +155,139 @@ fn oracle(sample: i64) -> Result<i64, ClaimError> {
     Ok(looped)
 }
 
+fn campaign_inventory_holds() -> Result<(), &'static str> {
+    const NAMES: &[&str] = &[
+        "advanced_targets",
+        "atomic_dirac",
+        "audit_map",
+        "axiom_selection",
+        "boost_composition",
+        "born_gleason",
+        "born_normalization",
+        "bound_spectra",
+        "branch_finegraining",
+        "buildability",
+        "busch_effects",
+        "cancellations",
+        "carrier",
+        "causal_order",
+        "channel_census",
+        "clock_tower_control",
+        "cochain",
+        "commuting_obs",
+        "composite_mub",
+        "context_barrier",
+        "context_parity",
+        "context_thresholds",
+        "contextuality_f2",
+        "continuum",
+        "continuum_lift",
+        "cptp_channel",
+        "density_matrix",
+        "derivation_closure",
+        "discrete_dynamics",
+        "discrete_walk",
+        "dressed_qed",
+        "dynamics",
+        "dynamics_dichotomy",
+        "electroweak_dfm",
+        "embedding_relativity",
+        "engine_bridge",
+        "everett",
+        "everett_tree",
+        "expressibility",
+        "finite_geometry_host",
+        "finite_qm_engine",
+        "foundational_targets",
+        "foundations",
+        "four_wall_operad",
+        "frame_function",
+        "gleason",
+        "gleason_cyclotomic",
+        "growth_refinement",
+        "heisenberg_unique",
+        "higher_dim",
+        "higher_entangle",
+        "holonomy_bridge",
+        "import_bundle",
+        "interference",
+        "lattice_gauge",
+        "locality_limit",
+        "lorentz_boost",
+        "matrix_recovery",
+        "mermin_peres",
+        "mub_reports",
+        "no_signalling",
+        "nonabelian_dfm",
+        "norm_frontier",
+        "operational_closure",
+        "page_wootters",
+        "pauli_spin_stat",
+        "phase_fiber",
+        "qcd_confinement",
+        "qed_hadronic",
+        "quadratic_readout",
+        "quantum_correlation",
+        "quantum_protocols",
+        "quantum_walk",
+        "refinement_tower",
+        "regge_gravity",
+        "residual_density",
+        "rotation_groups",
+        "rungs",
+        "sector_conditioning",
+        "separating_preds",
+        "simplicial_qm",
+        "spectral_claims",
+        "stabilizer_codes",
+        "stinespring",
+        "symanzik_two_forest",
+        "tensor_correlation",
+        "terminal_price_list",
+        "toric",
+        "tower",
+        "tower_completion",
+        "vacuum_polarization",
+        "ward_takahashi",
+        "weyl_ccr_residual",
+    ];
+    if NAMES.len() != 93 {
+        return Err("campaign module count is not 93");
+    }
+    let registries = [
+        include_str!("../src/quantum_physics/src/campaigns/mod.rs"),
+        include_str!("../src/qed/src/campaigns/mod.rs"),
+    ];
+    let mut modules: std::collections::BTreeSet<&str> = registries
+        .iter()
+        .flat_map(|registry| registry.lines())
+        .filter_map(|line| line.trim().strip_prefix("pub mod ")?.strip_suffix(';'))
+        .collect();
+    if include_str!("../src/quantum_physics/src/lib.rs").lines().any(|line| line.trim() == "pub mod engine_bridge;") {
+        modules.insert("engine_bridge");
+    }
+    if !NAMES.iter().all(|name| modules.contains(name)) {
+        return Err("a historical campaign is absent from its successor library");
+    }
+    let mut mass = 0u64;
+    for (index, name) in NAMES.iter().enumerate() {
+        if name.is_empty() || NAMES[..index].contains(name) {
+            return Err("campaign module name invalid or duplicated");
+        }
+        mass = mass.checked_add((index as u64).checked_add(1).ok_or("index")?).ok_or("mass")?;
+    }
+    let n = NAMES.len() as u64;
+    if mass != n * (n + 1) / 2 {
+        return Err("campaign index mass disagrees with n(n+1)/2");
+    }
+    Ok(())
+}
+
 fn library_agrees(value: i64) -> Result<(), ClaimError> {
-    theory_of_finite_qm::crate_root_inventory_holds().map_err(|_| violated("root inventory", 0, value))?;
-    theory_of_finite_qm::campaigns::campaign_inventory_holds().map_err(|_| violated("campaign inventory", 0, value))?;
+    tfqm_fsp::fsp_crate_invariants_hold()
+        .and_then(|()| omega_quantum_physics::domain::domain_invariants_hold())
+        .map_err(|_| violated("root inventory", 0, value))?;
+    campaign_inventory_holds().map_err(|_| violated("campaign inventory", 0, value))?;
     require(value == 10, "root mass", value, 10)
 }
 

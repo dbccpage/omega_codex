@@ -7,7 +7,7 @@
 //! Scope fence: 20 steps from the blank tape only; no halting claim for any machine.
 
 use std::collections::BTreeMap;
-use tfqm_wdp::genesis_tm::{run_both, Config, Dir, Machine, Stmt};
+use tfqm_genesis_tm::{run_both, Config, Dir, Machine, Stmt};
 
 /// Halt, or one of 2 next states times {write 0, write 1, left, right}.
 fn options() -> Vec<Option<(u32, Stmt)>> {

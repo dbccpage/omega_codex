@@ -27,7 +27,7 @@ const SUITES: &[Suite] = &[
         ],
     },
     Suite {
-        package: "tfqm_linear_algebra",
+        package: "algebraic_fields",
         target: &["--lib"],
         cases: &[
             "linear_algebra::smith_form::admitted_smith_challenges::smith_grid_matches_determinantal_divisors_and_unimodular_transforms",
@@ -43,7 +43,7 @@ const SUITES: &[Suite] = &[
         ],
     },
     Suite {
-        package: "tfqm_finite_probability",
+        package: "engine_finite_probability",
         target: &["--lib"],
         cases: &[
             "pfp_old_image_injective::tests::pfp_old_image_injective_law_forces_injective_and_counts_match_closed_form",
@@ -65,7 +65,7 @@ const SUITES: &[Suite] = &[
         ],
     },
     Suite {
-        package: "theory_of_finite_qm",
+        package: "engine_wdp",
         target: &["--example", "grade_one_quadratic_encoding"],
         cases: &[
             "quadratic_encoding_checks_all_declared_pairs",
