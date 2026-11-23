@@ -6021,6 +6021,30 @@
       "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/gauss_norm/evidence/lean.json"
     },
     {
+      "module": "PhaseKernels.FiniteFieldGaussNorm",
+      "namespace": "PhaseKernels.FiniteFieldGaussNorm.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.GaussNorm"
+      ],
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/evidence/lean.json"
+    },
+    {
+      "module": "PhaseKernels.PrimeGaussSignLaw",
+      "namespace": "PhaseKernels.PrimeGaussSignLaw.",
+      "allowed_axioms": [
+        "propext",
+        "Quot.sound"
+      ],
+      "imports": [
+        "PhaseKernels.FiniteFieldGaussNorm"
+      ],
+      "receipt": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/evidence/lean.json"
+    },
+    {
       "module": "PhaseKernels.QuadraticCycle",
       "namespace": "QuadraticCycle.",
       "allowed_axioms": [

@@ -1,0 +1,239 @@
+{
+  "verified": true,
+  "source": "lean4/PhaseKernels/FiniteFieldGaussNorm.lean",
+  "source_sha256": "aecc38a26cfcaa389034b023325b488ce2507d6dfc211fb846b448a0dea6a0c7",
+  "direct_imports": {
+    "lean4/PhaseKernels/GaussNorm.lean": "00b266b92ac92857d18e351417c399645787f24d9d618dde040a7d132013577f"
+  },
+  "import_closure": {
+    "lean4/PhaseKernels/GaussNorm.lean": "00b266b92ac92857d18e351417c399645787f24d9d618dde040a7d132013577f",
+    "lean4/PhaseKernels/QuadraticMassKeeping.lean": "faa03378423ce17a95852f288f9b56fef0ec6c5379de32b87b9b70d2d7c63762"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 79,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "natMul_eq_sumTo": [
+      "propext"
+    ],
+    "natMul_one": [
+      "propext"
+    ],
+    "PhaseKernels.FiniteFieldGaussNorm.one_mul": [],
+    "PhaseKernels.FiniteFieldGaussNorm.zero_mul": [],
+    "neg_add": [],
+    "PhaseKernels.FiniteFieldGaussNorm.add_mul": [],
+    "PhaseKernels.FiniteFieldGaussNorm.sub_eq_zero_iff": [],
+    "PhaseKernels.FiniteFieldGaussNorm.mul_neg": [],
+    "natMul_add": [
+      "propext"
+    ],
+    "mul_natMul_one": [
+      "propext"
+    ],
+    "sumList_perm": [
+      "propext"
+    ],
+    "sumList_map": [
+      "propext"
+    ],
+    "sumList_congr": [],
+    "sumList_zero": [
+      "propext"
+    ],
+    "sumList_add": [],
+    "mul_sumList": [
+      "propext"
+    ],
+    "star_sumList": [
+      "propext"
+    ],
+    "sumList_comm": [
+      "propext"
+    ],
+    "sumList_const_one": [
+      "propext"
+    ],
+    "sumList_filter_ite": [
+      "propext"
+    ],
+    "perm_extract": [],
+    "perm_of_nodup_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "nodup_map_of_inj": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_eq_nil_of_not_mem": [
+      "propext"
+    ],
+    "sumFin_bijection": [
+      "propext",
+      "Quot.sound"
+    ],
+    "filter_eq_length_one": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sumFin_single": [
+      "propext",
+      "Quot.sound"
+    ],
+    "FinAbGroup.zero_add": [],
+    "FinAbGroup.neg_add": [],
+    "sumFin_translate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "char_sum_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "char_sum_trivial": [
+      "propext"
+    ],
+    "gauss_abs_radical": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gauss_abs_nondeg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "PhaseKernels.FiniteFieldGaussNorm.FinField.one_mul": [],
+    "add_right_cancel": [],
+    "mul_zero": [],
+    "PhaseKernels.FiniteFieldGaussNorm.FinField.zero_mul": [],
+    "PhaseKernels.FiniteFieldGaussNorm.FinField.add_mul": [],
+    "neg_unique": [],
+    "PhaseKernels.FiniteFieldGaussNorm.FinField.mul_neg": [],
+    "neg_mul": [],
+    "neg_add_distrib": [],
+    "add_add_add_comm": [],
+    "mul_ne_zero": [],
+    "PhaseKernels.FiniteFieldGaussNorm.FinField.sub_eq_zero_iff": [],
+    "sub_self": [],
+    "two_mul": [],
+    "quad_expand": [],
+    "quad_diff": [],
+    "StarAddChar.mul_star": [],
+    "linear_char_sum_eq_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "linear_char_sum_zero": [
+      "propext"
+    ],
+    "quad_gauss_norm_sq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "std_inner": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_inner_same_basis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mub_std_chirp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mub_chirp_chirp": [
+      "propext",
+      "Quot.sound"
+    ],
+    "std_basis_expansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "std_basis_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_scaled_expansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "inner_chirp_lincomb": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_linear_indep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_basis_expansion": [
+      "propext",
+      "Quot.sound"
+    ],
+    "chirp_basis_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eNorm_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_nonneg_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sq_eq_zero_int": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eNorm_eq_zero_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eisenstein_nzd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_gauss_norm_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_mub_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMod3_add": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMod3_mul": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMod3_sumList": [
+      "propext",
+      "Quot.sound"
+    ],
+    "eMod3_omegaPow": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_chirp_entry_mod3": [
+      "propext",
+      "Quot.sound"
+    ],
+    "gf9_chirp_not_eisenstein_basis": [
+      "propext",
+      "Quot.sound"
+    ],
+    "z9_degenerate_radical_norm_27": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
