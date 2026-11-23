@@ -2,26 +2,7 @@
 //! DAG id, the Lean module it mirrors, and the legacy source it was ported from.
 
 // DER-16202 reads these sibling modules. The test target imports the same paths.
-// DER-16206 reads the existing excess table and shift sum. It does not build a second table.
-// DER-16207 builds no second table. The parent, the octant, and the volume denominator are integers.
-// DER-16208 builds no second table. The modulus, the endpoints, and the labels are integers.
-// DER-16209 builds no second table. The coordinates and the factors are reduced rationals.
-// DER-16210 builds no second table. The atoms, the signs, and the edge counts are integers.
-// DER-16212 builds no second table. The cells, the budgets, and the counts are integers.
-// DER-16213 builds no second table. The entries, the dimensions, and the fixed counts are integers.
-// DER-16214 builds no second table. The widths, the branch products, and the list entries are integers.
-// DER-16215 builds no second table. The entries, the directions, and the units are integers.
-// DER-16216 builds no second table. The residues, the pairs, and the orders are integers.
-// DER-16218 builds no second table. The signs, the dots, and the multiplier are integers.
-// DER-16219 builds no second table. The marks, the values, and the paddings are integers.
-// DER-16220 builds no second table. The terms, the residues, and the powers are integers.
-// DER-16221 builds no second table. The names, the coefficients, and the coordinates are integers.
-// DER-16222 builds no second table. The cells, the states, and the step counts are integers.
-// DER-16224 builds no second table. The cells, the pads, and the step counts are integers.
-// DER-16225 builds no second table. The counts, the edit lengths, and the two prices are integers.
-// DER-16226 builds no second table. The codes, the pairs, and the bounds are integers.
-// DER-16227 builds no second table. The pairs, the counters, and the bounds are integers.
-// DER-16228 builds no second table. The bits, the names, and the bounds are integers.
+// DER-16206 reads the existing excess table and shift sum.
 use super::certificate_verifier;
 use super::information::change_cost;
 use super::own_language;
