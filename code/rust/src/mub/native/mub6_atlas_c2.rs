@@ -417,23 +417,30 @@ mod tests {
 
     #[test]
     fn write_c2_and_pilot_artifacts() {
-        let tmp = std::env::temp_dir().join(format!("omega_mub_atlas_c2_{}", std::process::id()));
-        let c2 = write_atlas_c2_report_artifact_to_dir(&tmp).expect("write c2");
+        struct TempDirGuard(std::path::PathBuf);
+        impl Drop for TempDirGuard {
+            fn drop(&mut self) {
+                let _ = std::fs::remove_dir_all(&self.0);
+            }
+        }
+        let tmp = TempDirGuard(
+            std::env::temp_dir().join(format!("omega_mub_atlas_c2_{}", std::process::id())),
+        );
+        let c2 = write_atlas_c2_report_artifact_to_dir(&tmp.0).expect("write c2");
         assert!(c2.exists());
         let pilot = write_pilot_to_dir(
-            &tmp,
+            &tmp.0,
             "kernel_reflection_pilot_dita_0_8_narrow_cell.json",
             &kernel_reflection_pilot_dita_0_8_narrow(),
         )
         .expect("write pilot");
         assert!(pilot.exists());
         let wide = write_pilot_to_dir(
-            &tmp,
+            &tmp.0,
             "kernel_reflection_pilot_dita_0_8_wide_cell.json",
             &kernel_reflection_pilot_dita_0_8_wide(),
         )
         .expect("write wide");
         assert!(wide.exists());
-        let _ = std::fs::remove_dir_all(&tmp);
     }
 }

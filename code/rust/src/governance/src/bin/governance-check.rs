@@ -132,7 +132,11 @@ fn affected_sources(r: &Repo, changed: &[String]) -> Result<Vec<String>, Fatal> 
     }
     let mut out = BTreeSet::new();
     for path in changed {
-        if r.policy.spec_for(path).is_some() && r.root.join(path).is_file() {
+        if let Some(src) = Policy::source_of_canonical_rust_record(path)
+            .filter(|s| r.policy.spec_for(s).is_some() && r.root.join(s).is_file())
+        {
+            out.insert(src);
+        } else if r.policy.spec_for(path).is_some() && r.root.join(path).is_file() {
             out.insert(path.clone());
         } else if let Some(base) = path.strip_suffix(&r.policy.companion.suffix) {
             out.extend(sources_of_companion(r, path, base));
@@ -266,13 +270,19 @@ fn plan_baseline(r: &Repo, paths: &[String], may_add: bool, reason: Option<&str>
 fn cmd_explain(r: &Repo, path: &str) -> Result<bool, Fatal> {
     let spec = r.policy.spec_for(path).ok_or_else(|| format!("{path} is in no governed population of {POLICY_PATH}"))?;
     let file = verify_file(&r.policy, &r.baseline, &r.root, path).ok_or("not governed")?;
-    let companion = r.policy.companion_path(path, |p| r.root.join(p).is_file());
     println!("source:    {path} ({:?}, {})", spec.kind(), spec.language());
     println!("sha256:    {}", file.sha256.as_deref().unwrap_or("unreadable"));
-    println!("companion: {companion}{}", if r.root.join(&companion).is_file() { "" } else { " (missing)" });
-    println!("baseline:  {:?}", file.baseline);
-    if let (Some(sha256), Ok(text)) = (file.sha256.clone(), std::fs::read_to_string(r.root.join(&companion))) {
-        explain_descriptor(r, path, &sha256, &companion, &text, spec.kind(), spec.language());
+    match r.policy.resolve_companion(path, |p| r.root.join(p).is_file()) {
+        governance::CompanionResolution::Conflict { canonical, legacy } => {
+            println!("companion: CONFLICT ({canonical} and {legacy})");
+        }
+        governance::CompanionResolution::Resolved(companion) => {
+            println!("companion: {companion}{}", if r.root.join(&companion).is_file() { "" } else { " (missing)" });
+            println!("baseline:  {:?}", file.baseline);
+            if let (Some(sha256), Ok(text)) = (file.sha256.clone(), std::fs::read_to_string(r.root.join(&companion))) {
+                explain_descriptor(r, path, &sha256, &companion, &text, spec.kind(), spec.language());
+            }
+        }
     }
     let ok = !file.failed();
     match &file.outcome {
@@ -462,6 +472,12 @@ mod tests {
         assert!(cmd_explain(&r, "code/a.rs").unwrap());
         assert!(!cmd_explain(&r, "code/m.py").unwrap());
         assert!(cmd_explain(&r, "README.md").is_err());
+
+        // Canonical folder record reverse mapping and explain
+        scored(&t.0, "code/rust/src/c/lib.rs", "governance/rust/records/src/c/lib.rs/record.contract.score.yaml");
+        let can_changed = vec!["governance/rust/records/src/c/lib.rs/record.contract.score.yaml".to_owned()];
+        assert_eq!(affected_sources(&r, &can_changed).unwrap(), ["code/rust/src/c/lib.rs"]);
+        assert!(cmd_explain(&r, "code/rust/src/c/lib.rs").unwrap());
     }
 
     #[test]

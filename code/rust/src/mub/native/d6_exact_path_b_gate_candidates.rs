@@ -383,12 +383,19 @@ mod tests {
 
     #[test]
     fn write_path_b_artifact() {
-        let tmp = std::env::temp_dir().join(format!("omega_mub_path_b_{}", std::process::id()));
-        let p = write_path_b_gate_candidate_artifact_to_dir(&tmp).expect("write");
+        struct TempDirGuard(std::path::PathBuf);
+        impl Drop for TempDirGuard {
+            fn drop(&mut self) {
+                let _ = std::fs::remove_dir_all(&self.0);
+            }
+        }
+        let tmp = TempDirGuard(
+            std::env::temp_dir().join(format!("omega_mub_path_b_{}", std::process::id())),
+        );
+        let p = write_path_b_gate_candidate_artifact_to_dir(&tmp.0).expect("write");
         assert!(p.exists());
         let raw = std::fs::read_to_string(&p).unwrap();
         assert!(raw.contains("TOMBSTONED_AS_NO_GO_TRACKER"));
         assert!(raw.contains("OpenResidual"));
-        let _ = std::fs::remove_dir_all(&tmp);
     }
 }
