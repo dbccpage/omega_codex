@@ -21,7 +21,7 @@ pub const SCHEMA: &str = "ait.computability_carrier_candidates.v1";
 pub const REQUIRED_TOP_LEVEL: [&str; 5] = ["schema_version", "authority_effect", "admission_status", "required_admission_fields", "candidates"];
 pub const REQUIRED_IDS: [&str; 4] = ["AIT-DTM0", "PO-022", "PO-023", "AIT-PACKET4"];
 pub const FIELD_STATUSES: [&str; 3] = ["open", "partial", "closed"];
-pub const PROSE_DIR: &str = "atlas/archive/papers/foundations/authorization_incompleteness/";
+pub const PROSE_DIR: &str = "atlas/archive/quantum_like_files/fsp/authorization_incompleteness/";
 pub const RECORD_RELATIVE: &str =
     "coda_university/coda_research/authorization_an_incompleteness_theory/computability_carrier_candidates.json";
 

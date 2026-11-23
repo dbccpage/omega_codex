@@ -1,6 +1,6 @@
 # Golden Rust Workspace Architecture (`code/rust`)
 
-**Status:** Active target architecture (Slice 1 — Foundation & `L0 core/` Unification)
+**Status:** Active target architecture (Slice 2 — `L1 math/` & `L2 physics/` Twin Unification)
 **AuthorityEffect:** None. Human specification and clean-architecture taxonomy; operational enforcement lives in `Cargo.toml`, compiler/Clippy lints, and compiled Rust tests (`code/rust/src/checks/` and `code/rust/src/governance/`).
 
 ---
@@ -58,8 +58,8 @@ Existing pinned crate paths keep their current locations while new layers (`src/
 
 Full machine-readable inventory and twin diffs live in `governance/rust/manifests/golden_rust_audit.json` and `governance/rust/manifests/golden_rust_audit.md`.
 
-1. **Slice 1 (current):** `ARCHITECTURE.md` + `L0 core/` unification (`engine_kernel`, `engine_types`, `engine_policy`, `engine_replay`, `engine_certifiers`, `engine_contracts`) + `omega_ooutwire_primitives` import from PFP.
-2. **Slice 2:** `L1 math/` & `L2 physics/` twin unification (`solvers`, `wdp_engine`, `mub`, `quantum_physics`, `holonomy`, `functional`, `lggr`/`epk`, and minor delta merges in `linear_algebra`, `homology`, `majorana`, `number_theory`, `general_relativity`, `sheaf_theory`, `category_theory`).
-3. **Slice 3:** `L4 src/sciences/` (`omega_biology`, `omega_chemistry`, `omega_economics`, `omega_machine_learning`) & `L5 src/protocol/` (`pfp`, `pfp_runtime`, `pfp_operads`, `core_adversary`, `core_obstruction_transfer`, `epistemic_immune_system`, `pfp_immune`, `operads`, `operad_canon`, `intelligence`, `prompt_civilization` unified with `prompt_evolution`, `sandbox`).
+1. **Slice 1 (merged):** `ARCHITECTURE.md` + `L0 core/` unification (`engine_kernel`, `engine_types`, `engine_policy`, `engine_replay`, `engine_certifiers`, `engine_contracts`) + `omega_ooutwire_primitives` import from PFP.
+2. **Slice 2 (current):** `L1 math/` & `L2 physics/` unification — deferred `engine_types` exact-rational diagnostics (`diagnostic_vector`, `xi_diagnostic`, `dual_witness`) paired with `engine_functional` (`ast_dependency_complex`, `regime_obstruction`, `quantum_gaps`, `xi`, `norms`, `phi1`), `engine_solvers` (`cert_claim_terms_gate`, `cert_cohomology_c011`, `cert_reasoning_gates`, `router_swarm_learning_client`, `solver_f2_cubic_fibre_peel`), `lggr_evaluation` (`witnesses`), and `engine_wdp` (`action_observation`, `institution`, `institution_ic`, `mutation_suite`, `observation_cost::parse_canonical_rational`, `bin/obl04_correspondence`, and `omega_ooutwire_primitives` dependency).
+3. **Slice 3 (next):** `L4 src/sciences/` (`omega_biology`, `omega_chemistry`, `omega_economics`, `omega_machine_learning`) & `L5 src/protocol/` (`pfp`, `pfp_runtime`, `pfp_operads`, `core_adversary`, `core_obstruction_transfer`, `epistemic_immune_system`, `pfp_immune`, `operads`, `operad_canon`, `intelligence`, `prompt_civilization` unified with `prompt_evolution`, `sandbox`).
 4. **Slice 4:** `L6 src/runtime/` & `L7 src/tools/` (`omega_engines`, `omega_woland`, `omega_symbol_game*`, `auto_p`, `omega_atpu`, `omega_search`, `omega_prompt_workbench`, `omega_mcp_client`, `alpha_engine`, `omega_*` harnesses, `pfp_cli`, `pfp_native_sidecar_host`).
 5. **Slice 5:** Orphan / standalone workspace cleanup (`tests/` deduplication, remaining unique TFQM MUB/six_module/l4a_six artifacts), `code/rust` clippy/unwrap hardening, and coordinated DAG/receipt updates.

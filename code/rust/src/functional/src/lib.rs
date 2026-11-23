@@ -8,6 +8,7 @@
 pub struct FunctionalLayerBoundary;
 
 pub mod aggregation;
+pub mod ast_dependency_complex;
 pub mod binary_degree;
 pub mod born_probabilities;
 pub mod circle_piecewise_linear;
@@ -35,6 +36,7 @@ pub mod protected_linear_quotient;
 pub mod projection_leakage;
 pub mod projection_transfer;
 pub mod quantum_gaps;
+pub mod regime_obstruction;
 pub mod residual;
 pub mod residual_splitting;
 pub mod simplicial_defect;
@@ -54,7 +56,7 @@ pub use phi1::{ExactPhi1Certificate, Phi1Functional, VerifiedExactPhi1};
 pub use phi2::{ExactPhi2Certificate, Phi2Functional, VerifiedExactPhi2};
 pub use phi3::{ExactPhi3Certificate, Phi3Functional, VerifiedExactPhi3};
 pub use phi4::{ExactPhi4Certificate, Phi4Functional, VerifiedExactPhi4};
-pub use xi::{DensityLift, XiFunctional, XiResult};
+pub use xi::{DensityLift, XiBounds, XiFunctional, XiResult};
 
 /// Sum of three integer numerators over one positive common denominator, reduced by gcd.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]

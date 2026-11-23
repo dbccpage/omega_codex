@@ -1,0 +1,86 @@
+{
+  "verified": true,
+  "source": "lean4/Computation/WitnessedOccurrenceCost.lean",
+  "source_sha256": "1f111a32aa0a023a67eb0cbfde142a60a9c82d0240034fd4bf6e2425be5f57bd",
+  "direct_imports": {
+    "lean4/Computation/CostModelIndependence.lean": "1f0b881e194f198e94e92fa9b92ad46593e78e1860bd11c396719c0df53f4f64"
+  },
+  "import_closure": {
+    "lean4/Computation/CostModelIndependence.lean": "1f0b881e194f198e94e92fa9b92ad46593e78e1860bd11c396719c0df53f4f64",
+    "lean4/Computation/DifferencePatchAlgebra.lean": "4a1be33deff439873080ba86fc2bc8c013aac87a73e3c6837e15b196bf96bdfd",
+    "lean4/Computation/ErasureCountingAndBarriers.lean": "b995e90e8a40f81e9e544f7706247a39b9a760cfcca05cd811a00bf7985d6786",
+    "lean4/Computation/LocalReplacementObstructions.lean": "3fe3988616a33afcfd6b06fde1e6eadf59a9f9effeeb703ba5f1653c3ee69772",
+    "lean4/Computation/LocalTableau.lean": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
+    "lean4/Computation/PolyTimeClasses.lean": "7469254ee23b8ff969efac6ce73c772975c510ac086f3cdf99c29a13b1dc1135",
+    "lean4/Computation/Rewriting.lean": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13",
+    "lean4/Computation/SATGraphGadgets.lean": "7b4b6970c4ed6b0189d7db76c03fd467ad5f62ca07a94a8eba4e846e81fa5578",
+    "lean4/Computation/SignCancellation.lean": "3002ebff591d12a79faa1793434f0e4a9623ebb820b46dde5fe396a174871b6c",
+    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+    "lean4/Computation/WitnessedDifferenceErasure.lean": "a3f5e5fb19f94a0ff27f992c4ddbd5603646fa7cb5b20763db25dbb23052d262",
+    "lean4/WitnessedDifference/SignedGraphBalance.lean": "97ec51c40904692327e124007901873ec6077a88e6d742f7882baa7ee0429cf9"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 21,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "accepted_pair_settles_first_end": [],
+    "eraseRelSecondEnd_in_NP": [],
+    "pequalsnp_iff_second_end_erasure": [],
+    "pequalsnp_iff_paired_second_end_erasure": [],
+    "fnModel_charge_eq_output_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fnModel_inP_iff_decidablePred": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fnModel_np_iff_decidablePred": [
+      "propext",
+      "Quot.sound"
+    ],
+    "fnModel_retains_distinct_occurrences_and_opposite_verdicts": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oOutLenModel_charge_eq_output_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "querySameLen_single_query_on_supplied_second_end": [
+      "propext",
+      "Quot.sound"
+    ],
+    "searchLang_in_NP_outLen": [
+      "propext",
+      "Quot.sound"
+    ],
+    "no_oprog_decides_diag_outLen": [
+      "propext",
+      "Quot.sound"
+    ],
+    "searchLang_not_in_P_diag_outLen": [
+      "propext",
+      "Quot.sound"
+    ],
+    "diag_outLen_not_PEqualsNP": [
+      "propext",
+      "Quot.sound"
+    ],
+    "grammar_vs_output_length_charge_separation": [
+      "propext",
+      "Quot.sound"
+    ],
+    "section_exists_on_shared_first_end": [],
+    "no_section_on_two_fibre_respects_swap": [],
+    "no_section_respects_swap": [],
+    "no_section_fixed_by_swap": [],
+    "shared_first_end_two_targets": [],
+    "fano_two_witness_shared_first_end": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
+}
