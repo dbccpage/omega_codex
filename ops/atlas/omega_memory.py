@@ -12,6 +12,7 @@ Implements the free 3-layer architecture recommended in the PR #515 review:
 import argparse
 import hashlib
 import json
+import math
 import os
 import re
 import sqlite3
@@ -19,6 +20,7 @@ import subprocess
 import urllib.error
 import urllib.request
 from contextlib import contextmanager
+from contextlib import closing
 from pathlib import Path
 
 DEFAULT_OPENAI_STORES = [
@@ -27,12 +29,24 @@ DEFAULT_OPENAI_STORES = [
     "vs_6b0285ff175881918e93ad23bd423242",
 ]
 
-TOKEN_ESTIMATE_METHOD = "whitespace_words_x1.35_heuristic"
+TOKEN_ESTIMATE_METHOD = "max_words_x1.35_and_utf8_bytes_div4"
 
 
 def estimate_tokens(text: str) -> int:
-    # Conservative 1.35 heuristic tokens per whitespace word
-    return max(1, int(len(text.split()) * 1.35))
+    # A size floor accounts for code, identifiers and long strings without spaces.
+    return max(1, math.ceil(len(text.split()) * 1.35), math.ceil(len(text.encode("utf-8")) / 4))
+
+
+def packet_wire_size(packet: dict) -> int:
+    # Include the digits of the reported estimate in the measured output.
+    measured = dict(packet)
+    estimate = 0
+    while True:
+        measured["estimated_tokens_used"] = estimate
+        size = estimate_tokens(json.dumps(measured, ensure_ascii=False) + "\n")
+        if size == estimate:
+            return size
+        estimate = size
 
 
 def init_db(conn: sqlite3.Connection):
@@ -757,6 +771,140 @@ def cmd_get_dependencies(db_path: Path, result_id: str, depth: int = 2, snapshot
         conn.close()
 
 
+def term_cluster(db_path: Path, result_id: str, depth: int, snapshot: str | None, terms: list[str]) -> dict:
+    if depth not in (1, 2):
+        raise ValueError("Choose a term-cluster depth of 1 or 2")
+    cone = cmd_get_dependencies(db_path, result_id, depth, snapshot)
+    nodes = cone["nodes"]
+    root_id = result_id.upper()
+    if root_id not in nodes:
+        raise ValueError(f"Unknown result: {result_id}")
+    root_terms = set(nodes[root_id]["holds_on"])
+    required = set(terms)
+    if not required <= root_terms:
+        raise ValueError(f"Terms absent from {root_id}: {sorted(required - root_terms)}")
+    others = {rid: root_terms.intersection(node["holds_on"]) for rid, node in nodes.items() if rid != root_id}
+    if not required:
+        # Prefer the largest overlap with the root, then the group with the most members.
+        overlaps = {frozenset(value) for value in others.values() if value}
+        if overlaps:
+            required = min(overlaps, key=lambda value: (
+                -len(value), -sum(value <= overlap for overlap in others.values()), sorted(value)
+            ))
+    members = sorted(rid for rid, overlap in others.items() if required and required <= overlap)
+    selected = [root_id, *members[:9]]
+    shared = root_terms.intersection(*(set(nodes[rid]["holds_on"]) for rid in selected)) if members else set()
+    card = cmd_get_result(db_path, root_id, cone["snapshot_revision"], follow_discharge=False)["result_card"]
+    return {
+        "snapshot_revision": cone["snapshot_revision"], "root_result_id": root_id, "depth": depth,
+        "cone_node_count": len(nodes), "matching_node_count": len(members) + 1,
+        "shared_terms": sorted(shared),
+        "term_definitions": {term: card.get("holds_on_definitions", {}).get(term, []) for term in sorted(shared)},
+        "nodes": [nodes[rid] for rid in selected],
+        "edges": [edge for edge in cone["edges"] if edge["from"] in selected and edge["to"] in selected],
+    }
+
+
+def work_queue(card: dict) -> tuple[str, str] | None:
+    state = card.get("evidence_state")
+    if card.get("effective_status") in {"OPEN", "PRICED_OPEN"}:
+        return "Q4", card["effective_status"]
+    if not isinstance(state, dict):
+        return None
+    if state.get("missing_registered_rust_paths"):
+        return "Q1", "missing_registered_rust_paths"
+    if state.get("lean_source_present") and state.get("lean_receipt_present") is False:
+        return "Q1", "lean_source_without_receipt"
+    if state.get("gated_execution_summary") == "RECORDED_UNDER_PYTHON":
+        return "Q2", "RECORDED_UNDER_PYTHON"
+    if card.get("bucket") == "DERIVED" and not (state.get("lean_receipt_verified") and state.get("rust_current_receipt")):
+        return "Q3", "derived_evidence_gap"
+    return None
+
+
+def cmd_work_queue(db_path: Path, snapshot: str | None, queue: str | None, limit: int) -> dict:
+    if limit < 0:
+        raise ValueError("Queue limit must be nonnegative")
+    queues = {name: {"count": 0, "items": []} for name in ("Q1", "Q2", "Q3", "Q4")}
+    unqueued = 0
+    with closing(sqlite3.connect(str(db_path))) as conn:
+        conn.execute("BEGIN")
+        snap = get_latest_snapshot(conn, snapshot)
+        rows = conn.execute("SELECT card_json FROM result_cards WHERE snapshot_revision = ? ORDER BY result_id", (snap,))
+        for (raw,) in rows:
+            card = json.loads(raw)
+            assignment = work_queue(card)
+            if assignment is None:
+                unqueued += 1
+                continue
+            name, reason = assignment
+            entry = queues[name]
+            entry["count"] += 1
+            if (queue is None or name == queue) and len(entry["items"]) < limit:
+                entry["items"].append({"result_id": card["result_id"], "reason": reason})
+    return {"snapshot_revision": snap, "unqueued": unqueued,
+            "queues": queues if queue is None else {queue: queues[queue]}}
+
+
+def cmd_embedding_delta(db_path: Path, previous: str, current: str | None, limit: int) -> dict:
+    if limit < 0:
+        raise ValueError("Embedding delta limit must be nonnegative")
+    # One representative per distinct text across active sections and chunks.
+    query = """
+        SELECT embedding_text_sha256, min(record_id) FROM (
+            SELECT embedding_text_sha256, section_id AS record_id FROM sections
+            WHERE snapshot_revision = ? AND edition = 'active_codex' AND role != 'generated_index'
+            UNION ALL
+            SELECT embedding_text_sha256, chunk_id AS record_id FROM chunks
+            WHERE snapshot_revision = ? AND edition = 'active_codex' AND role != 'generated_index'
+        ) GROUP BY embedding_text_sha256 ORDER BY embedding_text_sha256
+    """
+    with closing(sqlite3.connect(str(db_path))) as conn:
+        conn.execute("BEGIN")
+        before = get_latest_snapshot(conn, previous)
+        after = get_latest_snapshot(conn, current)
+        known = {row[0] for row in conn.execute(query, (before, before))}
+        total = new_count = 0
+        items = []
+        for digest, record_id in conn.execute(query, (after, after)):
+            total += 1
+            if digest not in known:
+                new_count += 1
+                if len(items) < limit:
+                    items.append({"embedding_text_sha256": digest, "record_id": record_id})
+    reused = total - new_count
+    return {"previous_revision": before, "snapshot_revision": after, "active_unique_texts": total,
+            "reused": reused, "new": new_count, "removed": len(known) - reused,
+            "omitted_new": new_count - len(items), "items": items}
+
+
+def cmd_check_card(db_path: Path, result_id: str, path: str, snapshot: str | None, repo_root: Path) -> dict:
+    import export_vertex_ai_markdown as exporter
+
+    rid = result_id.upper()
+    with closing(sqlite3.connect(str(db_path))) as conn:
+        snap = get_latest_snapshot(conn, snapshot)
+        sections = conn.execute("""
+            SELECT asserted_claims_json, heading_path_json, line_start, line_end, source_blob_sha256
+            FROM sections WHERE snapshot_revision = ? AND source_path = ?
+            AND edition = 'active_codex' AND role = 'derivation_text'
+            ORDER BY line_start
+        """, (snap, path))
+        matches = [(start, end, digest) for claims, heading, start, end, digest in sections
+                   if json.loads(claims) == [rid] and exporter.canonical_claim(json.loads(heading)) == rid]
+    if len(matches) != 1:
+        raise ValueError(f"Expected one active claim section for {rid} in {path}, found {len(matches)}")
+    start, end, digest = matches[0]
+    source = cmd_fetch_source(repo_root, path, snap, start, end)
+    if source["source_blob_sha256"] != digest:
+        raise ValueError(f"Indexed source digest differs for {path}")
+    fields = exporter.card_fields({"body": source["text"]})
+    if tuple(fields) != exporter.CARD_FIELDS:
+        raise ValueError(f"Expected five leading fields in order for {rid}, found {fields}")
+    return {"result_id": rid, "snapshot_revision": snap, "source_path": path, "line_span": [start, end],
+            "source_blob_sha256": digest, "fields": fields}
+
+
 def sanitize_fts_query(q: str) -> str:
     tokens = re.findall(r"[A-Za-z0-9_]+", q)
     if not tokens:
@@ -869,6 +1017,7 @@ def cmd_search(
                 "bm25_score": score,
                 "source_path": ck["source_path"],
                 "line_span": ck["line_span"],
+                "source_blob_sha256": ck.get("source_blob_sha256"),
                 "source_category": ck["source_category"],
                 "edition": ck["edition"],
                 "role": ck["role"],
@@ -904,12 +1053,14 @@ def cmd_fetch_source(
     end_line: int | None = None,
 ) -> dict:
     """Fetch exact source lines from Git at `revision:path`."""
-    commit_sha = subprocess.check_output(["git", "rev-parse", revision], cwd=repo_root, text=True).strip()
+    commit_sha = subprocess.check_output(["git", "rev-parse", "--verify", "--end-of-options", f"{revision}^{{commit}}"], cwd=repo_root, text=True).strip()
     raw = subprocess.check_output(["git", "show", f"{commit_sha}:{path}"], cwd=repo_root)
     blob_sha256 = hashlib.sha256(raw).hexdigest()
     lines = raw.decode("utf-8", errors="replace").splitlines()
-    s = max(1, start_line or 1)
-    e = min(len(lines), end_line or len(lines))
+    s = 1 if start_line is None else start_line
+    e = len(lines) if end_line is None else end_line
+    if (start_line is not None or end_line is not None) and not 1 <= s <= e <= len(lines):
+        raise ValueError(f"Requested span {s}..{e} outside {path} (1..{len(lines)})")
     excerpt = "\n".join(lines[s - 1 : e])
     return {
         "snapshot_revision": commit_sha,
@@ -974,7 +1125,7 @@ def _warnings_for_card(c: dict) -> list[str]:
 def cmd_build_packet(
     db_path: Path,
     question: str,
-    token_budget: int = 6000,
+    token_budget: int = 3000,
     snapshot: str | None = None,
     include_historical: bool = False,
 ) -> dict:
@@ -983,7 +1134,7 @@ def cmd_build_packet(
     - Each result card and its required `holds_on` term definitions form an atomic applicability bundle.
     - Never allows the first card or first term definition to bypass `token_budget`.
     - Measures token usage against the serialized JSON packet (including envelope metadata, warnings,
-      and dependencies) using `whitespace_words_x1.35_heuristic`.
+      and dependencies) using the larger of the whitespace and UTF-8 size estimates.
     - If even the first applicability bundle cannot fit within `token_budget`, omits it and returns
       `budget_status: "INSUFFICIENT_CONTEXT_BUDGET"` with `estimated_tokens_used <= token_budget`.
     - Reports `COMPLETE_WITHIN_BUDGET` ONLY when `len(omitted_by_budget) == 0` AND `estimated_tokens_used <= token_budget`.
@@ -1006,8 +1157,9 @@ def cmd_build_packet(
         for em in search_res["exact_matches"]:
             c = em["result_card"]
             enqueue_card(c, f"exact_match ({em['matched_via']})")
+        for em in search_res["exact_matches"]:
             for dc in em.get("discharging_results", []):
-                enqueue_card(dc, f"discharges {c['result_id']}")
+                enqueue_card(dc, f"discharges {em['result_card']['result_id']}")
 
         # 2. Top BM25 card hits + their discharging results
         for h in search_res["result_card_hits"][:6]:
@@ -1044,11 +1196,21 @@ def cmd_build_packet(
                         if drow:
                             enqueue_card(json.loads(drow[0]), f"discharges {c['result_id']}")
 
+        exact_ids_only = bool(search_res["exact_matches"]) and all(
+            re.fullmatch(r"(?:DER|OWE|TFQ|IMG)[-_]\d{1,5}", token, re.IGNORECASE)
+            for token in question.split()
+        )
+        if exact_ids_only:
+            candidate_cards = [(card, reason) for card, reason in candidate_cards
+                               if reason.startswith(("exact_match", "discharges "))]
+        requested_docs = {path for match in search_res["exact_matches"] for path in match["result_card"].get("doc_refs", [])}
+        requested_ids = {match["result_card"]["result_id"] for match in search_res["exact_matches"]}
         included_cards = []
         included_terms = {}
         included_dependencies = []
         included_passages = []
         omitted_by_budget = []
+        omitted_count = 0
         missing_evidence_warnings = []
         minimum_required_tokens_for_first_bundle = None
 
@@ -1074,6 +1236,7 @@ def cmd_build_packet(
                 "included_dependencies": deps_list,
                 "included_passages": passages_list,
                 "missing_evidence_warnings": warnings_list,
+                "omitted_count": omitted_count,
                 "omitted_by_budget": omitted_list,
             }
             if minimum_required_tokens_for_first_bundle is not None:
@@ -1099,7 +1262,7 @@ def cmd_build_packet(
                 "PARTIAL_BUDGET_TRUNCATED",
                 token_budget,
             )
-            return estimate_tokens(json.dumps(draft, ensure_ascii=False))
+            return packet_wire_size(draft)
 
         # Pack atomic applicability bundles (result_card + all its required holds_on term definitions + warnings + dependencies)
         for c, reason in candidate_cards:
@@ -1135,6 +1298,12 @@ def cmd_build_packet(
                 "rust_checks": c["rust_checks"],
                 "verification_mode": c["verification_mode"],
                 "receipt_binding_scope": c["receipt_binding_scope"],
+                "evidence_state": {key: c.get("evidence_state", {}).get(key) for key in (
+                    "lean_source_present", "lean_receipt_present", "lean_receipt_verified",
+                    "missing_registered_rust_paths", "gated_execution_summary", "rust_current_receipt",
+                )},
+                "source_spans": c.get("source_spans", []),
+                "negative_witnesses": c.get("negative_witnesses", []),
                 "counterexamples_and_excluded_scope": c["counterexamples_and_excluded_scope"],
             }
 
@@ -1159,12 +1328,47 @@ def cmd_build_packet(
                 omitted_by_budget,
             )
 
+            budget_headroom = 12
+            if reason.startswith("exact_match") and cand_total_toks + budget_headroom > token_budget:
+                # Keep the full claim and every supplier statement. Drop repeated metadata first.
+                compact_card = {key: compact_card[key] for key in (
+                    "result_id", "title", "bucket", "effective_status", "statement", "holds_on",
+                    "discharged_by", "evidence_state", "counterexamples_and_excluded_scope",
+                    "negative_witnesses", "source_spans", "lean_file", "lean_receipt", "rust_checks",
+                )}
+                compact_card["source_spans"] = compact_card["source_spans"][:1]
+                compact_card["packet_detail"] = "claim_terms_and_typed_links"
+                new_terms = dict(included_terms)
+                for term, definitions in c.get("holds_on_definitions", {}).items():
+                    if term in new_terms:
+                        continue
+                    suppliers = []
+                    for definition in definitions:
+                        supplier = {"supplier_id": definition["supplier_id"],
+                                    "status_detail": definition.get("status_detail", "")}
+                        if definition["supplier_id"] == rid and definition.get("statement") == c["statement"]:
+                            supplier["statement_from_result"] = rid
+                        else:
+                            supplier["statement"] = definition.get("statement", "")
+                        suppliers.append(supplier)
+                    new_terms[term] = suppliers
+                new_deps = list(included_dependencies)
+                basis = (link for link in c.get("incoming_dependencies", [])
+                         if link["kind"] in {"supplies_terms", "derives", "extends_to", "discharges"})
+                for link in list(basis)[:6]:
+                    entry = {"from": link["from"], "to": rid, "kind": link["kind"]}
+                    if entry not in new_deps:
+                        new_deps.append(entry)
+                new_cards = included_cards + [compact_card]
+                cand_total_toks = packet_tokens(new_cards, new_terms, new_deps, included_passages,
+                                                new_warnings, omitted_by_budget)
+
             bundle_only_toks = estimate_tokens(
                 json.dumps(
                     {
                         "card": compact_card,
                         "required_terms": {
-                            t: c.get("holds_on_definitions", {}).get(t, [])
+                            t: new_terms.get(t, [])
                             for t in c.get("holds_on", [])
                         },
                     },
@@ -1172,8 +1376,6 @@ def cmd_build_packet(
                 )
             )
 
-            # Enforce token_budget strictly (reserve headroom for omitted_by_budget records when more candidates remain)
-            budget_headroom = 65 if len(candidate_cards) > 1 else 15
             if cand_total_toks + budget_headroom <= token_budget:
                 included_cards = new_cards
                 included_terms = new_terms
@@ -1182,6 +1384,7 @@ def cmd_build_packet(
             else:
                 if not included_cards and minimum_required_tokens_for_first_bundle is None:
                     minimum_required_tokens_for_first_bundle = cand_total_toks
+                omitted_count += 1
                 omit_entry = {
                     "kind": "applicability_bundle",
                     "id": rid,
@@ -1202,11 +1405,16 @@ def cmd_build_packet(
                     omitted_by_budget = cand_omitted
                     missing_evidence_warnings = new_warnings
                 elif not omitted_by_budget:
-                    omitted_by_budget = [omit_entry]
+                    brief = [{"kind": "applicability_bundle", "id": rid}]
+                    if packet_tokens(included_cards, included_terms, included_dependencies, included_passages,
+                                     missing_evidence_warnings, brief) <= token_budget:
+                        omitted_by_budget = brief
 
         # 4. Pack top source passages when budget permits
         seen_sections = set()
         for ch in search_res["chunk_hits"]:
+            if exact_ids_only and ch["source_path"] not in requested_docs and not requested_ids.intersection(ch["asserted_claims"]):
+                continue
             psec_id = ch["parent_section_id"]
             if psec_id in seen_sections:
                 continue
@@ -1251,6 +1459,7 @@ def cmd_build_packet(
                 "parent_section_id": psec_id,
                 "source_path": ch["source_path"],
                 "line_span": ch["line_span"],
+                "source_blob_sha256": ch["source_blob_sha256"],
                 "edition": ch["edition"],
                 "section_status": ch["section_status"],
                 "asserted_claims": ch["asserted_claims"],
@@ -1269,6 +1478,7 @@ def cmd_build_packet(
                 seen_sections.add(psec_id)
                 included_passages = cand_passages
             else:
+                omitted_count += 1
                 omit_p = {
                     "kind": "passage",
                     "id": ch["chunk_id"],
@@ -1287,14 +1497,13 @@ def cmd_build_packet(
                     cand_omitted,
                 ) <= token_budget:
                     omitted_by_budget = cand_omitted
-                elif not omitted_by_budget:
-                    omitted_by_budget = [omit_p]
+
 
         # Compute final serialized token estimate and budget_status
         prelim_status = (
             "INSUFFICIENT_CONTEXT_BUDGET"
-            if (omitted_by_budget and not included_cards)
-            else ("PARTIAL_BUDGET_TRUNCATED" if omitted_by_budget else "COMPLETE_WITHIN_BUDGET")
+            if (omitted_count and not included_cards)
+            else ("PARTIAL_BUDGET_TRUNCATED" if omitted_count else "COMPLETE_WITHIN_BUDGET")
         )
         final_pkt = render_packet(
             included_cards,
@@ -1306,10 +1515,10 @@ def cmd_build_packet(
             prelim_status,
             0,
         )
-        final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
+        final_tokens = packet_wire_size(final_pkt)
 
         # Guarantee estimated_tokens_used <= token_budget by trimming excess omitted_by_budget / passages if needed
-        while final_tokens > token_budget and len(omitted_by_budget) > 1:
+        while final_tokens > token_budget and omitted_by_budget:
             omitted_by_budget.pop()
             final_pkt = render_packet(
                 included_cards,
@@ -1321,10 +1530,11 @@ def cmd_build_packet(
                 prelim_status,
                 0,
             )
-            final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
+            final_tokens = packet_wire_size(final_pkt)
 
         while final_tokens > token_budget and included_passages:
             p_dropped = included_passages.pop()
+            omitted_count += 1
             if not omitted_by_budget:
                 omitted_by_budget.append({
                     "kind": "passage",
@@ -1342,11 +1552,11 @@ def cmd_build_packet(
                 prelim_status,
                 0,
             )
-            final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
+            final_tokens = packet_wire_size(final_pkt)
 
         if final_tokens > token_budget:
             final_pkt = render_packet([], {}, [], [], [], [], "INSUFFICIENT_CONTEXT_BUDGET", 0)
-            final_tokens = estimate_tokens(json.dumps(final_pkt, ensure_ascii=False))
+            final_tokens = packet_wire_size(final_pkt)
             if final_tokens > token_budget:
                 raise ValueError(f"Packet envelope requires at least {final_tokens} estimated tokens")
             prelim_status = "INSUFFICIENT_CONTEXT_BUDGET"
@@ -1458,6 +1668,24 @@ def main():
     p_dep.add_argument("--depth", type=int, default=2, help="Traversal depth (default: 2)")
     p_dep.add_argument("--snapshot", default=None, help="Optional snapshot commit prefix")
 
+    p_dep.add_argument("--term-cluster", action="store_true", help="Select up to ten claims with shared terms")
+    p_dep.add_argument("--term", action="append", default=[], help="Require this root term in every selected claim")
+
+    p_queue = sub.add_parser("work-queue", help="Route indexed evidence into four research queues")
+    p_queue.add_argument("--queue", choices=("Q1", "Q2", "Q3", "Q4"))
+    p_queue.add_argument("--snapshot")
+    p_queue.add_argument("--limit", type=int, default=10, help="Maximum sample per queue (0 gives counts)")
+
+    p_delta = sub.add_parser("embedding-delta", help="Compare active text hashes between indexed snapshots")
+    p_delta.add_argument("--from-snapshot", required=True)
+    p_delta.add_argument("--snapshot", help="Target snapshot (defaults to the latest indexed)")
+    p_delta.add_argument("--limit", type=int, default=25, help="Maximum distinct new hashes to print")
+
+    p_card = sub.add_parser("check-card", help="Check the five fields of one active claim section")
+    p_card.add_argument("result_id")
+    p_card.add_argument("path", help="Repository-relative path of the touched active Markdown")
+    p_card.add_argument("--snapshot")
+
     p_search = sub.add_parser("search", help="Search result cards and bounded chunks via exact lookup + FTS5 BM25")
     p_search.add_argument("query", help="Search query or theorem/claim question")
     p_search.add_argument("--limit", type=int, default=8, help="Max hits per category")
@@ -1472,7 +1700,7 @@ def main():
 
     p_pkt = sub.add_parser("build-packet", help="Assemble a bounded, source-pinned evidence packet for a research question")
     p_pkt.add_argument("question", help="Research question or target claim/theorem")
-    p_pkt.add_argument("--token-budget", type=int, default=6000, help="Maximum packet token budget (default: 6000)")
+    p_pkt.add_argument("--token-budget", type=int, default=3000, help="Local packet budget, up to 4000 estimated tokens (default: 3000)")
     p_pkt.add_argument("--snapshot", default=None, help="Optional snapshot commit prefix")
     p_pkt.add_argument("--include-historical", action="store_true", help="Include historical archive passages")
 
@@ -1494,13 +1722,24 @@ def main():
     elif args.cmd == "get-result":
         res = cmd_get_result(db_path, args.identifier, snapshot=args.snapshot)
     elif args.cmd == "get-dependencies":
-        res = cmd_get_dependencies(db_path, args.result_id, depth=args.depth, snapshot=args.snapshot)
+        if args.term_cluster or args.term:
+            res = term_cluster(db_path, args.result_id, args.depth, args.snapshot, args.term)
+        else:
+            res = cmd_get_dependencies(db_path, args.result_id, depth=args.depth, snapshot=args.snapshot)
+    elif args.cmd == "work-queue":
+        res = cmd_work_queue(db_path, args.snapshot, args.queue, args.limit)
+    elif args.cmd == "embedding-delta":
+        res = cmd_embedding_delta(db_path, args.from_snapshot, args.snapshot, args.limit)
+    elif args.cmd == "check-card":
+        res = cmd_check_card(db_path, args.result_id, args.path, args.snapshot, Path(__file__).resolve().parents[2])
     elif args.cmd == "search":
         res = cmd_search(db_path, args.query, limit=args.limit, snapshot=args.snapshot, include_historical=args.include_historical)
     elif args.cmd == "fetch-source":
         repo_root = Path(__file__).resolve().parents[2]
         res = cmd_fetch_source(repo_root, args.path, revision=args.revision, start_line=args.start_line, end_line=args.end_line)
     elif args.cmd == "build-packet":
+        if not 0 < args.token_budget <= 4000:
+            parser.error("build-packet requires a positive budget of at most 4000 estimated tokens")
         res = cmd_build_packet(db_path, args.question, token_budget=args.token_budget, snapshot=args.snapshot, include_historical=args.include_historical)
     elif args.cmd == "openai-inventory":
         res = cmd_openai_inventory(args.stores, args.allow_openai)
@@ -1509,7 +1748,7 @@ def main():
     else:
         raise ValueError(f"Unknown command: {args.cmd}")
 
-    print(json.dumps(res, indent=2, ensure_ascii=False))
+    print(json.dumps(res, indent=None if args.cmd == "build-packet" else 2, ensure_ascii=False))
 
 
 if __name__ == "__main__":
