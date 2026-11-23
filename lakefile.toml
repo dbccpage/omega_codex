@@ -179,6 +179,7 @@ roots = [
   "WitnessedDifference.OccurrenceChartGluing",
   "WitnessedDifference.MarkBytePositions",
   "WitnessedDifference.OmegaOneHandoff",
+  "WitnessedDifference.OmegaOnePaths",
   "WitnessedDifference.ReceiptPartnerIncidence",
   "WitnessedDifference.FourIntervalGluing",
   "WitnessedDifference.SharedCarrierGluing",
