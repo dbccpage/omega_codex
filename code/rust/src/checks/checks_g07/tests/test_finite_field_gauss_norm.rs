@@ -1,6 +1,6 @@
 //! Exact Rust verification checks for `PhaseKernels.FiniteFieldGaussNorm`
-//! (Slice 1 port of GRH `GaussSumModulusOfLattice.gauss_abs`; discharges `OWE-3003` and
-//! `OWE-3127`, and covers the prime-power / linear-character portion of `OWE-3123`).
+//! (Slice 1 port of GRH `GaussSumModulusOfLattice.gauss_abs`; checks Gram identities in `OWE-3003`,
+//! discharges `OWE-3127`, and covers the prime-power / linear-character portion of `OWE-3123`).
 
 use omega_codex_kernels::spine::information::phase_kernels::finite_field_gauss_norm::{
     cyclic_group_gauss_norm_and_radical, ExplicitFinField,
@@ -74,6 +74,11 @@ fn control_degenerate_radical_matches_gauss_abs_radical_formula() {
     assert!(equals_integer(&ns, 27, &phi9));
     assert!(!equals_integer(&ns, 9, &phi9));
 
+    // The same radical gives zero if the linear phase is nontrivial on it.
+    let (ns_nontrivial, rad_nontrivial) = cyclic_group_gauss_norm_and_radical(9, 3, 1);
+    assert_eq!(rad_nontrivial, 3);
+    assert!(equals_integer(&ns_nontrivial, 0, &phi9));
+
     // Also check Z/15 with a = 5 (|rad| = 5 -> |G|^2 = 15 * 5 = 75)
     let (ns15, rad15) = cyclic_group_gauss_norm_and_radical(15, 5, 0);
     let phi15 = cyclotomic(15);
@@ -117,4 +122,3 @@ fn cyclic_group_gauss_norm_overflow_safe_for_extreme_i64() {
         );
     }
 }
-

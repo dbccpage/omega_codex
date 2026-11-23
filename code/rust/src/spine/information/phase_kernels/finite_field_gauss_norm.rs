@@ -1,7 +1,8 @@
 //! Exact finite-field Gauss-sum norm and odd-characteristic complete MUB checks.
 //!
 //! Mirrors `lean4/PhaseKernels/FiniteFieldGaussNorm.lean` (Slice 1 port of GRH's
-//! `GaussSumModulusOfLattice.gauss_abs`, discharging `OWE-3003` and `OWE-3127` and covering
+//! `GaussSumModulusOfLattice.gauss_abs`, checking the Gram identities in `OWE-3003`,
+//! discharging `OWE-3127`, and covering
 //! the prime-power / linear-character portion of `OWE-3123`).
 //!
 //! All arithmetic is exact over `𝔽_p[x]/(f(x))` and `ℤ[ζ_p]/(Φ_p)` — zero floats.
@@ -377,7 +378,9 @@ impl ExplicitFinField {
 }
 
 /// General finite-abelian-group quadratic Gauss sum `∑_{x < n} ζ_n^{a x^2 + b x}` on `ℤ/n`
-/// together with its exact radical size `gcd(2 a, n)` (for comparing `|G|^2 = n · |rad|`).
+/// together with its exact radical size `gcd(2 a, n)`.
+/// The formula `|G|^2 = n · |rad|` requires the phase to be trivial on the radical.
+/// A nontrivial restriction instead gives `|G|^2 = 0`.
 ///
 /// Coefficients are reduced modulo `n` in `i128` before multiplication so extreme `i64`
 /// inputs (such as `i64::MAX` or `i64::MIN`) cannot overflow in debug or release builds.

@@ -572,5 +572,3 @@ required-features = ["grp_c"]
 name = "test_prime_gauss_sign_law"
 path = "tests/test_prime_gauss_sign_law.rs"
 required-features = ["grp_c"]
-
-
